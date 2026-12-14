@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "set": "lost-episodes-saga",
+  "backers": [
+    {
+      "id": "lost-episodes-133-orange-volcano",
+      "number": "133",
+      "name": "Orange Volcano",
+      "pur": 2,
+      "stages": [
+        4500000,
+        4400000,
+        4300000,
+        4200000,
+        4100000,
+        4000000
+      ],
+      "characters": [],
+      "style_restriction": "Orange",
+      "power": "Energy attack costing 3 stages. DAMAGE: 9 life cards. Discard a Non-Combat card in play. Empower 4. Put a Dragon Ball your opponent controls on the bottom of its owner's Life Deck.",
+      "native_path": "native/backers/lost-episodes-133-orange-volcano.json",
+      "native_sha256": "b6cc6f281dcd08ede3240fb9ffea11fb0506694b89a1ab296d0f35c8fe3a7e33"
+    },
+    {
+      "id": "lost-episodes-136-red-angered-search",
+      "number": "136",
+      "name": "Red Angered Search",
+      "pur": 1,
+      "stages": [
+        1500000,
+        1400000,
+        1300000,
+        1200000,
+        1100000,
+        1000000
+      ],
+      "characters": [],
+      "style_restriction": "Red",
+      "power": "Ability. Search your opponent's Life Deck for a Dragon Ball and play it under their control. No one can use its effects this turn. Your next Red attack this Combat is Focused.",
+      "native_path": "native/backers/lost-episodes-136-red-angered-search.json",
+      "native_sha256": "9f0a14cc4986d7f555a0a2efd0b5a94f78c17ac8b62bb2d334e018170b1f2fff"
+    },
+    {
+      "id": "lost-episodes-145-saiyan-lunge",
+      "number": "145",
+      "name": "Saiyan Lunge",
+      "pur": 6,
+      "stages": [
+        2750000,
+        2650000,
+        2550000,
+        2450000,
+        2350000,
+        2250000
+      ],
+      "characters": [],
+      "style_restriction": "Saiyan",
+      "power": "Saiyan Heritage only. Physical attack. DAMAGE: AT +7 stages. This Combat, for your card effects, treat your opponent as having used no card in any of their Attack Phases.",
+      "restriction": "Saiyan Heritage only.",
+      "native_path": "native/backers/lost-episodes-145-saiyan-lunge.json",
+      "native_sha256": "f7137bfd8d6869678b9d1bb3b8f17d4fab919dd6b1b0b95d0affc02299684f7b"
+    },
+    {
+      "id": "lost-episodes-149-trunks-thoughts",
+      "number": "149",
+      "name": "Trunks' Thoughts",
+      "pur": 3,
+      "stages": [
+        3000000,
+        2999999,
+        2999998,
+        2999997,
+        2999996,
+        2999995
+      ],
+      "characters": [
+        "Trunks"
+      ],
+      "style_restriction": null,
+      "power": "POWER: Train an Ability. If Trunks is your MP, Shift a Trunks card other than \"Trunks' Thoughts.\"",
+      "native_path": "native/backers/lost-episodes-149-trunks-thoughts.json",
+      "native_sha256": "24142273c22b4ab60b037b5c45de195e713bae913e4956470bc8bd918c3a7f54"
+    }
+  ]
+}

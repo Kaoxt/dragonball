@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-137-red-debt",
+  "number": "137",
+  "svg_sha256": "5b18bf45750438f392f27df66845a53ab834859f94d8c86904e949bc6b158bc2",
+  "art_sha256": "f62be35782045d00f5362ac2c7ea39f12c6afdda68b4b0c28cd87f818251cc78",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. POWER: Until the end of your",
+      "baseline": 1049.3,
+      "width": 747.593,
+      "icon_inline": false
+    },
+    {
+      "text": "next turn, your opponent's Combat cards",
+      "baseline": 1108.3,
+      "width": 724.0240000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "without Starburst cost +3 stages to use.",
+      "baseline": 1167.3,
+      "width": 711.2840000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "72d19569978d9fb3fa10c285f4012f5c58ec5e4995d99f139d1deff49f7b7f6a",
+      "sha256": "0a285af5d410f9ebddb49ff4c4b4b53af71d24c451a2fb73271e29fe0ab45be0",
+      "bytes": 1457522,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.27
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "de272f6e3ab59cebcd6a3cc619606baa289c513dcfe69cf73d05a0d2f55d2090",
+      "sha256": "a734f4682b29b2582166901e5323ff282a5cbb5fb17fd75970d84bf259c92c9c",
+      "bytes": 4152496,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

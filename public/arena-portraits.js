@@ -11,7 +11,7 @@ const sharedPortraits = new Map([
 const available = new Set(`
 android-13 android-14 android-15 android-16 android-17 android-18 android-19 android-20 arqua
 baby baby-gohan baby-goten baby-vegeta bee bido bojack bon-para-para broly bujin bulla bulma captain-ginyu
-cardinal-mutchy-mutchy cell cell-jr chapuchai chi-chi chiaotzu cooler den-goku dende dodoria dolltaki dr-myuu dr-willow
+cardinal-mutchy-mutchy cell cell-jr chapuchai chi-chi chiaotzu cooler den-goku dende dodoria dolltaki don-para-para dr-myuu dr-willow
 eis-shenron elder-kai emperor-pilaf frieza froug garlic-jr general-rilldo giru gogeta gohan goku goten gotenks
 grand-kai guldo haze-shenron hercule hercule-goku icarus jeice jewel kabito-kai king-cold king-kai kogu
 korin krillin ledgic luud mai majin-babidi majin-bibidi majin-buu majin-buus-kamikaze-ghost majin-dabura

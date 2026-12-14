@@ -167228,5 +167228,6204 @@ export const catalog = [
       4866667,
       5000000
     ]
+  },
+  {
+    "id": "lost-episodes-101-wanted-poster-goku",
+    "number": "101",
+    "name": "Wanted Poster: Goku",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-101-wanted-poster-goku.webp?v=3338b457fec4",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-101-wanted-poster-goku.webp?v=790709e6f787",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 1. POWER: Discard a Setup from your hand to attach this card to your Goku.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22324",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22324_carte.jpg",
+    "sourceNumber": "101",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    }
+  },
+  {
+    "id": "lost-episodes-102-wanted-poster-pan",
+    "number": "102",
+    "name": "Wanted Poster: Pan",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-102-wanted-poster-pan.webp?v=4bcd0ed461ce",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-102-wanted-poster-pan.webp?v=9a48a03d88bb",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 1. POWER: Discard an Event from your hand to attach this card to your Pan.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22325",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22325_carte.jpg",
+    "sourceNumber": "102",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    }
+  },
+  {
+    "id": "lost-episodes-103-wanted-poster-trunks",
+    "number": "103",
+    "name": "Wanted Poster: Trunks",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-103-wanted-poster-trunks.webp?v=19bb0717f2e7",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-103-wanted-poster-trunks.webp?v=5ca5a13f9a8c",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 1. POWER: Discard a Physical Combat or Energy Combat card from your hand to attach this card to your Trunks.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22326",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22326_carte.jpg",
+    "sourceNumber": "103",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    }
+  },
+  {
+    "id": "lost-episodes-104-zoonama-the-autocrat",
+    "number": "104",
+    "name": "Zoonama, the Autocrat",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Uncommon",
+    "rarityStars": 3,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-104-zoonama-the-autocrat.webp?v=eb826e5d6744",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-104-zoonama-the-autocrat.webp?v=c484a39ccb15",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Your Freestyle physical attacks deal +4 stages and +4 life cards.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22327",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22327_carte.jpg",
+    "sourceNumber": "104",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "alignment": "Villain",
+    "level": 2,
+    "pur": 4,
+    "personalityName": "Zoonama",
+    "powerStages": [
+      4800000,
+      4680000,
+      4560000,
+      4440000,
+      4320000,
+      4200000,
+      4080000,
+      3960000,
+      3840000,
+      3720000,
+      3600000,
+      3480000,
+      3360000,
+      3240000,
+      3120000,
+      3000000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      3000000,
+      3120000,
+      3240000,
+      3360000,
+      3480000,
+      3600000,
+      3720000,
+      3840000,
+      3960000,
+      4080000,
+      4200000,
+      4320000,
+      4440000,
+      4560000,
+      4680000,
+      4800000
+    ]
+  },
+  {
+    "id": "lost-episodes-105-the-power-of-the-dragon",
+    "number": "105",
+    "name": "The Power of the Dragon",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Event",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-105-the-power-of-the-dragon.webp?v=f9d7a28edf23",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-105-the-power-of-the-dragon.webp?v=d6cfd11e2ba0",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Limit 1 per deck. Endurance 0. POWER: Play an Ally from your Life Deck or discard pile at 3 stages above 0. Shuffle all Dragon Balls in play that your opponent owns into their Life Deck.",
+    "endurance": 0,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22328",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22328_carte.jpg",
+    "sourceNumber": "105",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "limitPerDeck": 1
+  },
+  {
+    "id": "lost-episodes-106-black-blinding-beams",
+    "number": "106",
+    "name": "Black Blinding Beams",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Black",
+    "type": "Energy Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-106-black-blinding-beams.webp?v=f3f464e1a303",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-106-black-blinding-beams.webp?v=20d2e7c81ecc",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 11 life cards. Masked. If stopped, discard a Non-Combat card your opponent controls.",
+    "endurance": 1,
+    "printedCost": 3,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22329",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22329_carte.jpg",
+    "sourceNumber": "106",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "attackPanel": {
+      "life_cards": 11,
+      "stages": null
+    }
+  },
+  {
+    "id": "lost-episodes-107-black-ground-hugging-drill",
+    "number": "107",
+    "name": "Black Ground Hugging Drill",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Black",
+    "type": "Drill",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-107-black-ground-hugging-drill.webp?v=1484a9ab4131",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-107-black-ground-hugging-drill.webp?v=1953051e08e7",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 1. When you use a Non-Combat card to discard one or more cards from your opponent's hand, put a Masked attack on top of your Life Deck.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22330",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22330_carte.jpg",
+    "sourceNumber": "107",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    }
+  },
+  {
+    "id": "lost-episodes-108-black-maniacal-laughter",
+    "number": "108",
+    "name": "Black Maniacal Laughter",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Black",
+    "type": "Event",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-108-black-maniacal-laughter.webp?v=e145b8ec0ec4",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-108-black-maniacal-laughter.webp?v=63bd9ab0a0a5",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 1. POWER: Discard the top X cards of your opponent's Life Deck. X is the number of cards in your hand. If you control Black Science Mastery, count the cards in both hands instead.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22331",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22331_carte.jpg",
+    "sourceNumber": "108",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": [
+        "Use Black Science Mastery for the two-hand calculation. Otherwise, count only your hand."
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-109-black-reflection",
+    "number": "109",
+    "name": "Black Reflection",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Black",
+    "type": "Event",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-109-black-reflection.webp?v=ff1c69f9bf4d",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-109-black-reflection.webp?v=86dc07085609",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 0. Starburst. Stops any attack. Discard the top X cards of your opponent's Life Deck. X is your MP's PUR. Banish after use.",
+    "endurance": 0,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22332",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22332_carte.jpg",
+    "sourceNumber": "109",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "starburst": true
+  },
+  {
+    "id": "lost-episodes-110-black-sparring-block",
+    "number": "110",
+    "name": "Black Sparring Block",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Black",
+    "type": "Physical Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-110-black-sparring-block.webp?v=053b1a7d881f",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-110-black-sparring-block.webp?v=b9ee119830e8",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 0. Starburst. Stops a physical attack. Reveal the top 3 cards of your Life Deck. You may put any Masked attacks revealed into your hand. Put the rest on the bottom of your Life Deck in any order. Banish after use.",
+    "endurance": 0,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22333",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22333_carte.jpg",
+    "sourceNumber": "110",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "starburst": true
+  },
+  {
+    "id": "lost-episodes-111-blue-ball-fascination",
+    "number": "111",
+    "name": "Blue Ball Fascination",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Blue",
+    "type": "Setup",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-111-blue-ball-fascination.webp?v=b3ccbfa1487f",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-111-blue-ball-fascination.webp?v=df9a6c674fe0",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 1. Use when entering Combat. You may shuffle 3 cards from your discard pile into your Life Deck.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22334",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22334_carte.jpg",
+    "sourceNumber": "111",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    }
+  },
+  {
+    "id": "lost-episodes-112-blue-energy-deflection",
+    "number": "112",
+    "name": "Blue Energy Deflection",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Blue",
+    "type": "Energy Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-112-blue-energy-deflection.webp?v=141059fd95a4",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-112-blue-energy-deflection.webp?v=d401d2d36100",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 0. Starburst. Prevent 12 life cards of damage from an energy attack. You may discard a Setup you control to search your Life Deck for a Setup and play it. Banish after use.",
+    "endurance": 0,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22335",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22335_carte.jpg",
+    "sourceNumber": "112",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "starburst": true
+  },
+  {
+    "id": "lost-episodes-113-blue-hostage-drill",
+    "number": "113",
+    "name": "Blue Hostage Drill",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Blue",
+    "type": "Drill",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-113-blue-hostage-drill.webp?v=430ab4cbe52c",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-113-blue-hostage-drill.webp?v=49d015371bff",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 0. Immediately after an opposing attack deals damage (if any), you may choose a personality in play to lose 5 stages, to a minimum of 0. If you choose an Ally, discard it instead.",
+    "endurance": 0,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22336",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22336_carte.jpg",
+    "sourceNumber": "113",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    }
+  },
+  {
+    "id": "lost-episodes-114-blue-moment-of-peace",
+    "number": "114",
+    "name": "Blue Moment of Peace",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Blue",
+    "type": "Setup",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-114-blue-moment-of-peace.webp?v=928b4394220c",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-114-blue-moment-of-peace.webp?v=a549cacfd723",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 0. Stops all attacks for the rest of Combat. Neither player may play or capture Dragon Balls for the rest of Combat. Banish after use.",
+    "endurance": 0,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22337",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22337_carte.jpg",
+    "sourceNumber": "114",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    }
+  },
+  {
+    "id": "lost-episodes-115-blue-present",
+    "number": "115",
+    "name": "Blue Present",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Blue",
+    "type": "Event",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-115-blue-present.webp?v=21368ddfea54",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-115-blue-present.webp?v=32996efc97ca",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 1. POWER: Augment a Blue card with printed Endurance 0. Gain 3 stages. Banish after use.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22338",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22338_carte.jpg",
+    "sourceNumber": "115",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    }
+  },
+  {
+    "id": "lost-episodes-116-blue-trunks-energy-discharge",
+    "number": "116",
+    "name": "Blue Trunks' Energy Discharge",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Blue",
+    "type": "Energy Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-116-blue-trunks-energy-discharge.webp?v=77cbfa3c5f60",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-116-blue-trunks-energy-discharge.webp?v=861b2e35f0c7",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 0. Energy attack costing 5 stages. DAMAGE: 17 life cards. The next time this Combat you Augment one or more Setups into play, you may put an Energy Combat card from your discard pile into your hand. Banish after use.",
+    "endurance": 0,
+    "printedCost": 5,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22339",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22339_carte.jpg",
+    "sourceNumber": "116",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "attackPanel": {
+      "life_cards": 17,
+      "stages": null
+    }
+  },
+  {
+    "id": "lost-episodes-117-bon-para-para-the-joyous",
+    "number": "117",
+    "name": "Bon Para Para, the Joyous",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-117-bon-para-para-the-joyous.webp?v=4ab8fb4a48cc",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-117-bon-para-para-the-joyous.webp?v=97e033acd6be",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "If Bon Para Para is your MP, your \"Para Para\" Allies may control Combat even when he is 2 or more stages above 0. Your \"Para Para\" attacks from hand are Masked.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22340",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22340_carte.jpg",
+    "sourceNumber": "117",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "alignment": "Villain",
+    "level": 3,
+    "pur": 4,
+    "personalityName": "Bon Para Para",
+    "powerStages": [
+      3500000,
+      3460000,
+      3420000,
+      3380000,
+      3340000,
+      3300000,
+      3260000,
+      3220000,
+      3180000,
+      3140000,
+      3100000,
+      3060000,
+      3020000,
+      2980000,
+      2940000,
+      2900000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      2900000,
+      2940000,
+      2980000,
+      3020000,
+      3060000,
+      3100000,
+      3140000,
+      3180000,
+      3220000,
+      3260000,
+      3300000,
+      3340000,
+      3380000,
+      3420000,
+      3460000,
+      3500000
+    ]
+  },
+  {
+    "id": "lost-episodes-118-don-para-para",
+    "number": "118",
+    "name": "Don Para Para",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-118-don-para-para.webp?v=433d321bfdb8",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-118-don-para-para.webp?v=e85bd4e8df2c",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Physical attack. DAMAGE: 12 stages. HIT: Capture a Dragon Ball. If you control 2 other \"Para Para\" personalities, this attack is Focused.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22341",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22341_carte.jpg",
+    "sourceNumber": "118",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "alignment": "Villain",
+    "level": 1,
+    "pur": 1,
+    "personalityName": "Don Para Para",
+    "powerStages": [
+      2600000,
+      2500000,
+      2400000,
+      2300000,
+      2200000,
+      2100000,
+      2000000,
+      1900000,
+      1800000,
+      1700000,
+      1600000,
+      1500000,
+      1400000,
+      1300000,
+      1200000,
+      1100000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      1100000,
+      1200000,
+      1300000,
+      1400000,
+      1500000,
+      1600000,
+      1700000,
+      1800000,
+      1900000,
+      2000000,
+      2100000,
+      2200000,
+      2300000,
+      2400000,
+      2500000,
+      2600000
+    ],
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "fixed",
+        "value": 12
+      }
+    }
+  },
+  {
+    "id": "lost-episodes-119-dragon-ball-everlasting",
+    "number": "119",
+    "name": "Dragon Ball Everlasting",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-119-dragon-ball-everlasting.webp?v=dfb079469eb8",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-119-dragon-ball-everlasting.webp?v=5b90fbfe82d5",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Limit 1 per deck. Endurance 1. POWER: Shuffle a Dragon Ball from your Banished Zone into your Life Deck. Banish after use.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22342",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22342_carte.jpg",
+    "sourceNumber": "119",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "limitPerDeck": 1
+  },
+  {
+    "id": "lost-episodes-120-emperor-pilaf-the-appalled",
+    "number": "120",
+    "name": "Emperor Pilaf, the Appalled",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-120-emperor-pilaf-the-appalled.webp?v=36c42fed1410",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-120-emperor-pilaf-the-appalled.webp?v=bd8ecbef5faf",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Your attacks deal +X life cards. X is the number of Dragon Balls in play. Once per Combat during your Attack Phase, you may search your Life Deck for an Ally and play it at 5 stages above 0.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22343",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22343_carte.jpg",
+    "sourceNumber": "120",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "alignment": "Villain",
+    "level": 3,
+    "pur": 6,
+    "personalityName": "Emperor Pilaf",
+    "powerStages": [
+      20000,
+      19400,
+      18800,
+      18200,
+      17600,
+      17000,
+      16400,
+      15800,
+      15200,
+      14600,
+      14000,
+      13400,
+      12800,
+      12200,
+      11600,
+      11000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      11000,
+      11600,
+      12200,
+      12800,
+      13400,
+      14000,
+      14600,
+      15200,
+      15800,
+      16400,
+      17000,
+      17600,
+      18200,
+      18800,
+      19400,
+      20000
+    ]
+  },
+  {
+    "id": "lost-episodes-121-foreshadowing",
+    "number": "121",
+    "name": "Foreshadowing",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-121-foreshadowing.webp?v=4c075bfa7f76",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-121-foreshadowing.webp?v=b397d48a98b5",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 1. Physical attack. DAMAGE: 5 stages and 5 life cards. Your opponent must stop this attack twice to stop it.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22344",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22344_carte.jpg",
+    "sourceNumber": "121",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "attackPanel": {
+      "life_cards": 5,
+      "stages": {
+        "base": "fixed",
+        "value": 5
+      }
+    }
+  },
+  {
+    "id": "lost-episodes-122-giru-the-rescuer",
+    "number": "122",
+    "name": "Giru, the Rescuer",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-122-giru-the-rescuer.webp?v=b7e5e1e59cf4",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-122-giru-the-rescuer.webp?v=c70e15e2c2e0",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Dragon Balls you control cannot be banished.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22345",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22345_carte.jpg",
+    "sourceNumber": "122",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "alignment": "Hero",
+    "level": 1,
+    "pur": 2,
+    "personalityName": "Giru",
+    "powerStages": [
+      800,
+      780,
+      760,
+      740,
+      720,
+      700,
+      680,
+      660,
+      640,
+      620,
+      600,
+      580,
+      560,
+      540,
+      520,
+      500,
+      0
+    ],
+    "powerLevels": [
+      0,
+      500,
+      520,
+      540,
+      560,
+      580,
+      600,
+      620,
+      640,
+      660,
+      680,
+      700,
+      720,
+      740,
+      760,
+      780,
+      800
+    ]
+  },
+  {
+    "id": "lost-episodes-123-giru-the-fearful",
+    "number": "123",
+    "name": "Giru, the Fearful",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-123-giru-the-fearful.webp?v=d770e2d8de3d",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-123-giru-the-fearful.webp?v=c731f356ec9b",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Dragon Balls you control cannot be banished. Once per Combat during your Attack Phase, you may shuffle a Dragon Ball you control into its owner's Life Deck to capture a Dragon Ball your opponent controls.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22346",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22346_carte.jpg",
+    "sourceNumber": "123",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "alignment": "Hero",
+    "level": 4,
+    "pur": 5,
+    "personalityName": "Giru",
+    "powerStages": [
+      15000,
+      14800,
+      14600,
+      14400,
+      14200,
+      14000,
+      13800,
+      13600,
+      13400,
+      13200,
+      13000,
+      12800,
+      12600,
+      12400,
+      12200,
+      12000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      12000,
+      12200,
+      12400,
+      12600,
+      12800,
+      13000,
+      13200,
+      13400,
+      13600,
+      13800,
+      14000,
+      14200,
+      14400,
+      14600,
+      14800,
+      15000
+    ]
+  },
+  {
+    "id": "lost-episodes-124-goku-the-determined",
+    "number": "124",
+    "name": "Goku, the Determined",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-124-goku-the-determined.webp?v=2e416367c098",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-124-goku-the-determined.webp?v=4b92064faebc",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Your Saiyan attacks without \"Banish after use\" deal +3 life cards. Put those attacks on the bottom of your Life Deck after use.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22347",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22347_carte.jpg",
+    "sourceNumber": "124",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "alignment": "Hero",
+    "level": 2,
+    "pur": 5,
+    "personalityName": "Goku",
+    "powerStages": [
+      6500000,
+      6440000,
+      6380000,
+      6320000,
+      6260000,
+      6200000,
+      6140000,
+      6080000,
+      6020000,
+      5960000,
+      5900000,
+      5840000,
+      5780000,
+      5720000,
+      5660000,
+      5600000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      5600000,
+      5660000,
+      5720000,
+      5780000,
+      5840000,
+      5900000,
+      5960000,
+      6020000,
+      6080000,
+      6140000,
+      6200000,
+      6260000,
+      6320000,
+      6380000,
+      6440000,
+      6500000
+    ]
+  },
+  {
+    "id": "lost-episodes-125-gust-of-wind",
+    "number": "125",
+    "name": "Gust of Wind",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Event",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-125-gust-of-wind.webp?v=7cafc345d2ee",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-125-gust-of-wind.webp?v=ba498fa10bdc",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Limit 1 per deck. Endurance 0. POWER: You may advance or lower your opponent's MP to any level. Banish after use.",
+    "endurance": 0,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22348",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22348_carte.jpg",
+    "sourceNumber": "125",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "limitPerDeck": 1
+  },
+  {
+    "id": "lost-episodes-126-impressive-entrance",
+    "number": "126",
+    "name": "Impressive Entrance",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Event",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-126-impressive-entrance.webp?v=c6bed8787b57",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-126-impressive-entrance.webp?v=7c21761c99f0",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 2. POWER: If you declared a Tokui-Waza, you may ignore the cost of your next attack this Combat. That attack deals +4 life cards. Banish after use.",
+    "endurance": 2,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22349",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22349_carte.jpg",
+    "sourceNumber": "126",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    }
+  },
+  {
+    "id": "lost-episodes-127-king-kai-sensei",
+    "number": "127",
+    "name": "King Kai Sensei",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Sensei",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-127-king-kai-sensei.webp?v=800506741c8f",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-127-king-kai-sensei.webp?v=7fc18fff2aca",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Opposing non-damage card effects discard or banish 2 fewer cards from your discard pile or the top of your Life Deck (minimum 1).",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22350",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22350_carte.jpg",
+    "sourceNumber": "127",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "senseiDeckSize": 8
+  },
+  {
+    "id": "lost-episodes-128-ledgic",
+    "number": "128",
+    "name": "Ledgic",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-128-ledgic.webp?v=8d3cb8bec153",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-128-ledgic.webp?v=a80fff9472fe",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "When your opponent stops one of your Styled Masked attacks, you may discard a Masked attack from your hand to use the stopped attack's HIT effects.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://zbindr.io/products/dbz-gt/sets/lost-episodes",
+    "sourceScan": "https://static.zbindr.io/cards/dbz-gt/lost-episodes/128.jpg",
+    "sourceNumber": "128",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "alignment": "Villain",
+    "level": 1,
+    "pur": 3,
+    "personalityName": "Ledgic",
+    "powerStages": [
+      3600000,
+      3480000,
+      3360000,
+      3240000,
+      3120000,
+      3000000,
+      2880000,
+      2760000,
+      2640000,
+      2520000,
+      2400000,
+      2280000,
+      2160000,
+      2040000,
+      1920000,
+      1800000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      1800000,
+      1920000,
+      2040000,
+      2160000,
+      2280000,
+      2400000,
+      2520000,
+      2640000,
+      2760000,
+      2880000,
+      3000000,
+      3120000,
+      3240000,
+      3360000,
+      3480000,
+      3600000
+    ]
+  },
+  {
+    "id": "lost-episodes-129-mai-the-bold",
+    "number": "129",
+    "name": "Mai, the Bold",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-129-mai-the-bold.webp?v=dc3316f15c9b",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-129-mai-the-bold.webp?v=7f40bfa7fa44",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Starburst. Stops any attack. Your opponent may perform no more than 2 Styled attacks this Combat.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22352",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22352_carte.jpg",
+    "sourceNumber": "129",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": [
+        "Stop any attack. Your opponent may not perform more than 2 Styled attacks this Combat."
+      ]
+    },
+    "alignment": "Villain",
+    "level": 3,
+    "pur": 4,
+    "personalityName": "Mai",
+    "powerStages": [
+      1800,
+      1760,
+      1720,
+      1680,
+      1640,
+      1600,
+      1560,
+      1520,
+      1480,
+      1440,
+      1400,
+      1360,
+      1320,
+      1280,
+      1240,
+      1200,
+      0
+    ],
+    "powerLevels": [
+      0,
+      1200,
+      1240,
+      1280,
+      1320,
+      1360,
+      1400,
+      1440,
+      1480,
+      1520,
+      1560,
+      1600,
+      1640,
+      1680,
+      1720,
+      1760,
+      1800
+    ],
+    "starburst": true
+  },
+  {
+    "id": "lost-episodes-130-orange-burst",
+    "number": "130",
+    "name": "Orange Burst",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Orange",
+    "type": "Energy Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-130-orange-burst.webp?v=09b64c371692",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-130-orange-burst.webp?v=16f125540a14",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 0. Energy attack costing 3 stages. DAMAGE: 10 life cards. Focused. Empower 6. Remain 1.",
+    "endurance": 0,
+    "printedCost": 3,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22353",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22353_carte.jpg",
+    "sourceNumber": "130",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "empower": 6,
+    "remain": 1,
+    "attackPanel": {
+      "life_cards": 10,
+      "stages": null
+    }
+  },
+  {
+    "id": "lost-episodes-131-orange-gokus-energy-volley",
+    "number": "131",
+    "name": "Orange Goku's Energy Volley",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Orange",
+    "type": "Energy Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-131-orange-gokus-energy-volley.webp?v=817408461612",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-131-orange-gokus-energy-volley.webp?v=f0217545fde8",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 13 life cards. Focused. This Combat, your other Focused attacks deal +3 life cards. Banish life cards taken as damage from those attacks.",
+    "endurance": 1,
+    "printedCost": 4,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22354",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22354_carte.jpg",
+    "sourceNumber": "131",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "attackPanel": {
+      "life_cards": 13,
+      "stages": null
+    }
+  },
+  {
+    "id": "lost-episodes-132-orange-left-ki-blast",
+    "number": "132",
+    "name": "Orange Left Ki Blast",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Orange",
+    "type": "Energy Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-132-orange-left-ki-blast.webp?v=c51b3a64a483",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-132-orange-left-ki-blast.webp?v=f7c5985809a1",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 0. Energy attack costing 4 stages. DAMAGE: 13 life cards. Focused. For the rest of Combat, you may ignore all costs of your other Focused attacks. Banish after use.",
+    "endurance": 0,
+    "printedCost": 4,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22355",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22355_carte.jpg",
+    "sourceNumber": "132",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "attackPanel": {
+      "life_cards": 13,
+      "stages": null
+    }
+  },
+  {
+    "id": "lost-episodes-133-orange-volcano",
+    "number": "133",
+    "name": "Orange Volcano",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Orange",
+    "type": "Setup",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-133-orange-volcano.webp?v=6fcf2b0f364e",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-133-orange-volcano.webp?v=3b6d07b7cfb1",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 9 life cards. Discard a Non-Combat card in play. Empower 4. Put a Dragon Ball your opponent controls on the bottom of its owner's Life Deck.",
+    "endurance": 1,
+    "printedCost": 3,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22356",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22356_carte.jpg",
+    "sourceNumber": "133",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "empower": 4,
+    "attackPanel": {
+      "life_cards": 9,
+      "stages": null
+    },
+    "gtBacker": {
+      "verified": true,
+      "characters": [],
+      "style": "Orange",
+      "pur": 2,
+      "stages": [
+        4500000,
+        4400000,
+        4300000,
+        4200000,
+        4100000,
+        4000000
+      ],
+      "power": {
+        "rules": "Energy attack costing 3 stages. DAMAGE: 9 life cards. Discard a Non-Combat card in play. Empower 4. Put a Dragon Ball your opponent controls on the bottom of its owner's Life Deck.",
+        "attack": "energy",
+        "cost": 3,
+        "damage": "9 life cards"
+      },
+      "originalEndurance": 1,
+      "native": {
+        "pur": {
+          "text": "2",
+          "bounds": [
+            92.71,
+            878.29,
+            34.58000000000001,
+            60.42000000000007
+          ],
+          "paths": [
+            {
+              "d": "M106.295 890.64V898.62H92.71V888.835Q92.71 883.895 95.465 881.0925Q98.22 878.29 104.68 878.29H114.94Q121.4 878.29 124.25 881.0925Q127.1 883.895 127.1 888.835V896.435Q127.1 900.995 125.77 904.225Q124.44 907.455 121.685 910.97L109.525 928.735H127.29V938.71H92.995V929.495L109.715 907.075Q112.09 904.035 112.8975 901.755Q113.705 899.475 113.705 896.34V890.64Q113.705 889.31 113.135 888.7875Q112.565 888.265 111.14 888.265H108.765Q107.435 888.265 106.865 888.7875Q106.295 889.31 106.295 890.64Z",
+              "fill": "#f4f4f2",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "text": "4,500,000",
+            "bounds": [
+              855.531,
+              160.008909,
+              175.46900000000005,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M857.589 185.341909V180.147909H877.287V185.341909H857.589ZM855.531 185.341909V179.265909L866.164 160.008909H873.22L858.863 185.341909H855.531ZM867.536 174.022909H874.151V191.172909H867.536V174.022909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M879.1 183.920909H886.205V187.840909L881.305 198.277909H879.1V183.920909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M896.985 180.637909V184.802909Q896.985 185.439909 897.279 185.733909Q897.573 186.027909 898.308 186.027909H900.023Q900.758 186.027909 901.052 185.733909Q901.346 185.439909 901.346 184.802909V177.403909Q901.346 176.717909 901.052 176.448409Q900.758 176.178909 900.023 176.178909H894.437V171.033909H902.032Q905.364 171.033909 906.8095 172.479409Q908.255 173.924909 908.255 176.472909V185.733909Q908.255 188.281909 906.8095 189.727409Q905.364 191.172909 902.032 191.172909H896.201Q892.869 191.172909 891.4235 189.727409Q889.978 188.281909 889.978 185.733909V180.637909H896.985ZM897.181 176.178909H890.272V160.008909H907.912V165.153909H897.181V176.178909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M930.305 165.447909V185.733909Q930.305 188.281909 928.884 189.727409Q927.463 191.172909 924.131 191.172909H918.055Q914.723 191.172909 913.2775 189.727409Q911.832 188.281909 911.832 185.733909V165.447909Q911.832 162.899909 913.2775 161.454409Q914.723 160.008909 918.055 160.008909H924.131Q927.463 160.008909 928.884 161.454409Q930.305 162.899909 930.305 165.447909ZM923.298 184.802909V166.378909Q923.298 165.692909 923.004 165.423409Q922.71 165.153909 921.975 165.153909H920.162Q919.427 165.153909 919.133 165.423409Q918.839 165.692909 918.839 166.378909V184.802909Q918.839 185.439909 919.133 185.733909Q919.427 186.027909 920.162 186.027909H921.975Q922.71 186.027909 923.004 185.733909Q923.298 185.439909 923.298 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 165.447909V185.733909Q952.796 188.281909 951.375 189.727409Q949.954 191.172909 946.622 191.172909H940.546Q937.214 191.172909 935.7685 189.727409Q934.323 188.281909 934.323 185.733909V165.447909Q934.323 162.899909 935.7685 161.454409Q937.214 160.008909 940.546 160.008909H946.622Q949.954 160.008909 951.375 161.454409Q952.796 162.899909 952.796 165.447909ZM945.789 184.802909V166.378909Q945.789 165.692909 945.495 165.423409Q945.201 165.153909 944.466 165.153909H942.653Q941.918 165.153909 941.624 165.423409Q941.33 165.692909 941.33 166.378909V184.802909Q941.33 185.439909 941.624 185.733909Q941.918 186.027909 942.653 186.027909H944.466Q945.201 186.027909 945.495 185.733909Q945.789 185.439909 945.789 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 183.920909H963.723V187.840909L958.823 198.277909H956.618V183.920909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 165.447909V185.733909Q986.018 188.281909 984.597 189.727409Q983.176 191.172909 979.844 191.172909H973.768Q970.436 191.172909 968.9905 189.727409Q967.545 188.281909 967.545 185.733909V165.447909Q967.545 162.899909 968.9905 161.454409Q970.436 160.008909 973.768 160.008909H979.844Q983.176 160.008909 984.597 161.454409Q986.018 162.899909 986.018 165.447909ZM979.011 184.802909V166.378909Q979.011 165.692909 978.717 165.423409Q978.423 165.153909 977.688 165.153909H975.875Q975.14 165.153909 974.846 165.423409Q974.552 165.692909 974.552 166.378909V184.802909Q974.552 185.439909 974.846 185.733909Q975.14 186.027909 975.875 186.027909H977.688Q978.423 186.027909 978.717 185.733909Q979.011 185.439909 979.011 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 165.447909V185.733909Q1008.509 188.281909 1007.088 189.727409Q1005.667 191.172909 1002.335 191.172909H996.259Q992.927 191.172909 991.4815 189.727409Q990.036 188.281909 990.036 185.733909V165.447909Q990.036 162.899909 991.4815 161.454409Q992.927 160.008909 996.259 160.008909H1002.335Q1005.667 160.008909 1007.088 161.454409Q1008.509 162.899909 1008.509 165.447909ZM1001.502 184.802909V166.378909Q1001.502 165.692909 1001.208 165.423409Q1000.914 165.153909 1000.179 165.153909H998.366Q997.631 165.153909 997.337 165.423409Q997.043 165.692909 997.043 166.378909V184.802909Q997.043 185.439909 997.337 185.733909Q997.631 186.027909 998.366 186.027909H1000.179Q1000.914 186.027909 1001.208 185.733909Q1001.502 185.439909 1001.502 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 165.447909V185.733909Q1031 188.281909 1029.579 189.727409Q1028.158 191.172909 1024.826 191.172909H1018.75Q1015.418 191.172909 1013.9725 189.727409Q1012.527 188.281909 1012.527 185.733909V165.447909Q1012.527 162.899909 1013.9725 161.454409Q1015.418 160.008909 1018.75 160.008909H1024.826Q1028.158 160.008909 1029.579 161.454409Q1031 162.899909 1031 165.447909ZM1023.993 184.802909V166.378909Q1023.993 165.692909 1023.699 165.423409Q1023.405 165.153909 1022.67 165.153909H1020.857Q1020.122 165.153909 1019.828 165.423409Q1019.534 165.692909 1019.534 166.378909V184.802909Q1019.534 185.439909 1019.828 185.733909Q1020.122 186.027909 1020.857 186.027909H1022.67Q1023.405 186.027909 1023.699 185.733909Q1023.993 185.439909 1023.993 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "4,400,000",
+            "bounds": [
+              855.139,
+              224.690727,
+              175.861,
+              38.26899999999998
+            ],
+            "paths": [
+              {
+                "d": "M857.197 250.023727V244.829727H876.895V250.023727H857.197ZM855.139 250.023727V243.947727L865.772 224.690727H872.828L858.471 250.023727H855.139ZM867.144 238.704727H873.759V255.854727H867.144V238.704727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M878.708 248.602727H885.813V252.522727L880.913 262.959727H878.708V248.602727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M890.125 250.023727V244.829727H909.823V250.023727H890.125ZM888.067 250.023727V243.947727L898.7 224.690727H905.756L891.399 250.023727H888.067ZM900.072 238.704727H906.687V255.854727H900.072V238.704727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M930.305 230.129727V250.415727Q930.305 252.963727 928.884 254.409227Q927.463 255.854727 924.131 255.854727H918.055Q914.723 255.854727 913.2775 254.409227Q911.832 252.963727 911.832 250.415727V230.129727Q911.832 227.581727 913.2775 226.136227Q914.723 224.690727 918.055 224.690727H924.131Q927.463 224.690727 928.884 226.136227Q930.305 227.581727 930.305 230.129727ZM923.298 249.484727V231.060727Q923.298 230.374727 923.004 230.105227Q922.71 229.835727 921.975 229.835727H920.162Q919.427 229.835727 919.133 230.105227Q918.839 230.374727 918.839 231.060727V249.484727Q918.839 250.121727 919.133 250.415727Q919.427 250.709727 920.162 250.709727H921.975Q922.71 250.709727 923.004 250.415727Q923.298 250.121727 923.298 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 230.129727V250.415727Q952.796 252.963727 951.375 254.409227Q949.954 255.854727 946.622 255.854727H940.546Q937.214 255.854727 935.7685 254.409227Q934.323 252.963727 934.323 250.415727V230.129727Q934.323 227.581727 935.7685 226.136227Q937.214 224.690727 940.546 224.690727H946.622Q949.954 224.690727 951.375 226.136227Q952.796 227.581727 952.796 230.129727ZM945.789 249.484727V231.060727Q945.789 230.374727 945.495 230.105227Q945.201 229.835727 944.466 229.835727H942.653Q941.918 229.835727 941.624 230.105227Q941.33 230.374727 941.33 231.060727V249.484727Q941.33 250.121727 941.624 250.415727Q941.918 250.709727 942.653 250.709727H944.466Q945.201 250.709727 945.495 250.415727Q945.789 250.121727 945.789 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 248.602727H963.723V252.522727L958.823 262.959727H956.618V248.602727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 230.129727V250.415727Q986.018 252.963727 984.597 254.409227Q983.176 255.854727 979.844 255.854727H973.768Q970.436 255.854727 968.9905 254.409227Q967.545 252.963727 967.545 250.415727V230.129727Q967.545 227.581727 968.9905 226.136227Q970.436 224.690727 973.768 224.690727H979.844Q983.176 224.690727 984.597 226.136227Q986.018 227.581727 986.018 230.129727ZM979.011 249.484727V231.060727Q979.011 230.374727 978.717 230.105227Q978.423 229.835727 977.688 229.835727H975.875Q975.14 229.835727 974.846 230.105227Q974.552 230.374727 974.552 231.060727V249.484727Q974.552 250.121727 974.846 250.415727Q975.14 250.709727 975.875 250.709727H977.688Q978.423 250.709727 978.717 250.415727Q979.011 250.121727 979.011 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 230.129727V250.415727Q1008.509 252.963727 1007.088 254.409227Q1005.667 255.854727 1002.335 255.854727H996.259Q992.927 255.854727 991.4815 254.409227Q990.036 252.963727 990.036 250.415727V230.129727Q990.036 227.581727 991.4815 226.136227Q992.927 224.690727 996.259 224.690727H1002.335Q1005.667 224.690727 1007.088 226.136227Q1008.509 227.581727 1008.509 230.129727ZM1001.502 249.484727V231.060727Q1001.502 230.374727 1001.208 230.105227Q1000.914 229.835727 1000.179 229.835727H998.366Q997.631 229.835727 997.337 230.105227Q997.043 230.374727 997.043 231.060727V249.484727Q997.043 250.121727 997.337 250.415727Q997.631 250.709727 998.366 250.709727H1000.179Q1000.914 250.709727 1001.208 250.415727Q1001.502 250.121727 1001.502 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 230.129727V250.415727Q1031 252.963727 1029.579 254.409227Q1028.158 255.854727 1024.826 255.854727H1018.75Q1015.418 255.854727 1013.9725 254.409227Q1012.527 252.963727 1012.527 250.415727V230.129727Q1012.527 227.581727 1013.9725 226.136227Q1015.418 224.690727 1018.75 224.690727H1024.826Q1028.158 224.690727 1029.579 226.136227Q1031 227.581727 1031 230.129727ZM1023.993 249.484727V231.060727Q1023.993 230.374727 1023.699 230.105227Q1023.405 229.835727 1022.67 229.835727H1020.857Q1020.122 229.835727 1019.828 230.105227Q1019.534 230.374727 1019.534 231.060727V249.484727Q1019.534 250.121727 1019.828 250.415727Q1020.122 250.709727 1020.857 250.709727H1022.67Q1023.405 250.709727 1023.699 250.415727Q1023.993 250.121727 1023.993 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "4,300,000",
+            "bounds": [
+              856.217,
+              289.372545,
+              174.78300000000002,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M858.275 314.705545V309.511545H877.973V314.705545H858.275ZM856.217 314.705545V308.629545L866.85 289.372545H873.906L859.549 314.705545H856.217ZM868.222 303.386545H874.837V320.536545H868.222V303.386545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M879.786 313.284545H886.891V317.204545L881.991 327.641545H879.786V313.284545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M897.034 295.742545V299.417545H889.978V294.811545Q889.978 292.263545 891.4235 290.818045Q892.869 289.372545 896.201 289.372545H901.689Q905.021 289.372545 906.442 290.818045Q907.863 292.263545 907.863 294.811545V300.103545Q907.863 301.769545 907.3975 302.921045Q906.932 304.072545 905.658 304.660545Q906.932 305.150545 907.3975 306.204045Q907.863 307.257545 907.863 308.923545V315.097545Q907.863 317.645545 906.442 319.091045Q905.021 320.536545 901.689 320.536545H896.201Q892.869 320.536545 891.4235 319.091045Q889.978 317.645545 889.978 315.097545V310.540545H897.034V314.166545Q897.034 314.803545 897.328 315.097545Q897.622 315.391545 898.308 315.391545H899.631Q900.415 315.391545 900.6845 315.097545Q900.954 314.803545 900.954 314.166545V308.384545Q900.954 307.698545 900.6845 307.429045Q900.415 307.159545 899.631 307.159545H895.809V302.308545H899.631Q900.415 302.308545 900.6845 302.039045Q900.954 301.769545 900.954 301.132545V295.742545Q900.954 295.056545 900.6845 294.787045Q900.415 294.517545 899.631 294.517545H898.308Q897.622 294.517545 897.328 294.787045Q897.034 295.056545 897.034 295.742545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M930.305 294.811545V315.097545Q930.305 317.645545 928.884 319.091045Q927.463 320.536545 924.131 320.536545H918.055Q914.723 320.536545 913.2775 319.091045Q911.832 317.645545 911.832 315.097545V294.811545Q911.832 292.263545 913.2775 290.818045Q914.723 289.372545 918.055 289.372545H924.131Q927.463 289.372545 928.884 290.818045Q930.305 292.263545 930.305 294.811545ZM923.298 314.166545V295.742545Q923.298 295.056545 923.004 294.787045Q922.71 294.517545 921.975 294.517545H920.162Q919.427 294.517545 919.133 294.787045Q918.839 295.056545 918.839 295.742545V314.166545Q918.839 314.803545 919.133 315.097545Q919.427 315.391545 920.162 315.391545H921.975Q922.71 315.391545 923.004 315.097545Q923.298 314.803545 923.298 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 294.811545V315.097545Q952.796 317.645545 951.375 319.091045Q949.954 320.536545 946.622 320.536545H940.546Q937.214 320.536545 935.7685 319.091045Q934.323 317.645545 934.323 315.097545V294.811545Q934.323 292.263545 935.7685 290.818045Q937.214 289.372545 940.546 289.372545H946.622Q949.954 289.372545 951.375 290.818045Q952.796 292.263545 952.796 294.811545ZM945.789 314.166545V295.742545Q945.789 295.056545 945.495 294.787045Q945.201 294.517545 944.466 294.517545H942.653Q941.918 294.517545 941.624 294.787045Q941.33 295.056545 941.33 295.742545V314.166545Q941.33 314.803545 941.624 315.097545Q941.918 315.391545 942.653 315.391545H944.466Q945.201 315.391545 945.495 315.097545Q945.789 314.803545 945.789 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 313.284545H963.723V317.204545L958.823 327.641545H956.618V313.284545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 294.811545V315.097545Q986.018 317.645545 984.597 319.091045Q983.176 320.536545 979.844 320.536545H973.768Q970.436 320.536545 968.9905 319.091045Q967.545 317.645545 967.545 315.097545V294.811545Q967.545 292.263545 968.9905 290.818045Q970.436 289.372545 973.768 289.372545H979.844Q983.176 289.372545 984.597 290.818045Q986.018 292.263545 986.018 294.811545ZM979.011 314.166545V295.742545Q979.011 295.056545 978.717 294.787045Q978.423 294.517545 977.688 294.517545H975.875Q975.14 294.517545 974.846 294.787045Q974.552 295.056545 974.552 295.742545V314.166545Q974.552 314.803545 974.846 315.097545Q975.14 315.391545 975.875 315.391545H977.688Q978.423 315.391545 978.717 315.097545Q979.011 314.803545 979.011 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 294.811545V315.097545Q1008.509 317.645545 1007.088 319.091045Q1005.667 320.536545 1002.335 320.536545H996.259Q992.927 320.536545 991.4815 319.091045Q990.036 317.645545 990.036 315.097545V294.811545Q990.036 292.263545 991.4815 290.818045Q992.927 289.372545 996.259 289.372545H1002.335Q1005.667 289.372545 1007.088 290.818045Q1008.509 292.263545 1008.509 294.811545ZM1001.502 314.166545V295.742545Q1001.502 295.056545 1001.208 294.787045Q1000.914 294.517545 1000.179 294.517545H998.366Q997.631 294.517545 997.337 294.787045Q997.043 295.056545 997.043 295.742545V314.166545Q997.043 314.803545 997.337 315.097545Q997.631 315.391545 998.366 315.391545H1000.179Q1000.914 315.391545 1001.208 315.097545Q1001.502 314.803545 1001.502 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 294.811545V315.097545Q1031 317.645545 1029.579 319.091045Q1028.158 320.536545 1024.826 320.536545H1018.75Q1015.418 320.536545 1013.9725 319.091045Q1012.527 317.645545 1012.527 315.097545V294.811545Q1012.527 292.263545 1013.9725 290.818045Q1015.418 289.372545 1018.75 289.372545H1024.826Q1028.158 289.372545 1029.579 290.818045Q1031 292.263545 1031 294.811545ZM1023.993 314.166545V295.742545Q1023.993 295.056545 1023.699 294.787045Q1023.405 294.517545 1022.67 294.517545H1020.857Q1020.122 294.517545 1019.828 294.787045Q1019.534 295.056545 1019.534 295.742545V314.166545Q1019.534 314.803545 1019.828 315.097545Q1020.122 315.391545 1020.857 315.391545H1022.67Q1023.405 315.391545 1023.699 315.097545Q1023.993 314.803545 1023.993 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "4,200,000",
+            "bounds": [
+              857.001,
+              354.054364,
+              173.99900000000002,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M859.059 379.387364V374.193364H878.757V379.387364H859.059ZM857.001 379.387364V373.311364L867.634 354.054364H874.69L860.333 379.387364H857.001ZM869.006 368.068364H875.621V385.218364H869.006V368.068364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M880.57 377.966364H887.675V381.886364L882.775 392.323364H880.57V377.966364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M897.671 360.424364V364.540364H890.664V359.493364Q890.664 356.945364 892.085 355.499864Q893.506 354.054364 896.838 354.054364H902.13Q905.462 354.054364 906.932 355.499864Q908.402 356.945364 908.402 359.493364V363.413364Q908.402 365.765364 907.716 367.431364Q907.03 369.097364 905.609 370.910364L899.337 380.073364H908.5V385.218364H890.811V380.465364L899.435 368.901364Q900.66 367.333364 901.0765 366.157364Q901.493 364.981364 901.493 363.364364V360.424364Q901.493 359.738364 901.199 359.468864Q900.905 359.199364 900.17 359.199364H898.945Q898.259 359.199364 897.965 359.468864Q897.671 359.738364 897.671 360.424364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M930.305 359.493364V379.779364Q930.305 382.327364 928.884 383.772864Q927.463 385.218364 924.131 385.218364H918.055Q914.723 385.218364 913.2775 383.772864Q911.832 382.327364 911.832 379.779364V359.493364Q911.832 356.945364 913.2775 355.499864Q914.723 354.054364 918.055 354.054364H924.131Q927.463 354.054364 928.884 355.499864Q930.305 356.945364 930.305 359.493364ZM923.298 378.848364V360.424364Q923.298 359.738364 923.004 359.468864Q922.71 359.199364 921.975 359.199364H920.162Q919.427 359.199364 919.133 359.468864Q918.839 359.738364 918.839 360.424364V378.848364Q918.839 379.485364 919.133 379.779364Q919.427 380.073364 920.162 380.073364H921.975Q922.71 380.073364 923.004 379.779364Q923.298 379.485364 923.298 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 359.493364V379.779364Q952.796 382.327364 951.375 383.772864Q949.954 385.218364 946.622 385.218364H940.546Q937.214 385.218364 935.7685 383.772864Q934.323 382.327364 934.323 379.779364V359.493364Q934.323 356.945364 935.7685 355.499864Q937.214 354.054364 940.546 354.054364H946.622Q949.954 354.054364 951.375 355.499864Q952.796 356.945364 952.796 359.493364ZM945.789 378.848364V360.424364Q945.789 359.738364 945.495 359.468864Q945.201 359.199364 944.466 359.199364H942.653Q941.918 359.199364 941.624 359.468864Q941.33 359.738364 941.33 360.424364V378.848364Q941.33 379.485364 941.624 379.779364Q941.918 380.073364 942.653 380.073364H944.466Q945.201 380.073364 945.495 379.779364Q945.789 379.485364 945.789 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 377.966364H963.723V381.886364L958.823 392.323364H956.618V377.966364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 359.493364V379.779364Q986.018 382.327364 984.597 383.772864Q983.176 385.218364 979.844 385.218364H973.768Q970.436 385.218364 968.9905 383.772864Q967.545 382.327364 967.545 379.779364V359.493364Q967.545 356.945364 968.9905 355.499864Q970.436 354.054364 973.768 354.054364H979.844Q983.176 354.054364 984.597 355.499864Q986.018 356.945364 986.018 359.493364ZM979.011 378.848364V360.424364Q979.011 359.738364 978.717 359.468864Q978.423 359.199364 977.688 359.199364H975.875Q975.14 359.199364 974.846 359.468864Q974.552 359.738364 974.552 360.424364V378.848364Q974.552 379.485364 974.846 379.779364Q975.14 380.073364 975.875 380.073364H977.688Q978.423 380.073364 978.717 379.779364Q979.011 379.485364 979.011 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 359.493364V379.779364Q1008.509 382.327364 1007.088 383.772864Q1005.667 385.218364 1002.335 385.218364H996.259Q992.927 385.218364 991.4815 383.772864Q990.036 382.327364 990.036 379.779364V359.493364Q990.036 356.945364 991.4815 355.499864Q992.927 354.054364 996.259 354.054364H1002.335Q1005.667 354.054364 1007.088 355.499864Q1008.509 356.945364 1008.509 359.493364ZM1001.502 378.848364V360.424364Q1001.502 359.738364 1001.208 359.468864Q1000.914 359.199364 1000.179 359.199364H998.366Q997.631 359.199364 997.337 359.468864Q997.043 359.738364 997.043 360.424364V378.848364Q997.043 379.485364 997.337 379.779364Q997.631 380.073364 998.366 380.073364H1000.179Q1000.914 380.073364 1001.208 379.779364Q1001.502 379.485364 1001.502 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 359.493364V379.779364Q1031 382.327364 1029.579 383.772864Q1028.158 385.218364 1024.826 385.218364H1018.75Q1015.418 385.218364 1013.9725 383.772864Q1012.527 382.327364 1012.527 379.779364V359.493364Q1012.527 356.945364 1013.9725 355.499864Q1015.418 354.054364 1018.75 354.054364H1024.826Q1028.158 354.054364 1029.579 355.499864Q1031 356.945364 1031 359.493364ZM1023.993 378.848364V360.424364Q1023.993 359.738364 1023.699 359.468864Q1023.405 359.199364 1022.67 359.199364H1020.857Q1020.122 359.199364 1019.828 359.468864Q1019.534 359.738364 1019.534 360.424364V378.848364Q1019.534 379.485364 1019.828 379.779364Q1020.122 380.073364 1020.857 380.073364H1022.67Q1023.405 380.073364 1023.699 379.779364Q1023.993 379.485364 1023.993 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "4,100,000",
+            "bounds": [
+              863.126,
+              418.736182,
+              167.87400000000002,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M865.184 444.069182V438.875182H884.882V444.069182H865.184ZM863.126 444.069182V437.993182L873.759 418.736182H880.815L866.458 444.069182H863.126ZM875.131 432.750182H881.746V449.900182H875.131V432.750182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M886.695 442.648182H893.8V446.568182L888.9 457.005182H886.695V442.648182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M904.972 418.736182V423.881182H896.544V418.736182H904.972ZM900.611 418.736182H907.618V449.900182H900.611V418.736182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M930.305 424.175182V444.461182Q930.305 447.009182 928.884 448.454682Q927.463 449.900182 924.131 449.900182H918.055Q914.723 449.900182 913.2775 448.454682Q911.832 447.009182 911.832 444.461182V424.175182Q911.832 421.627182 913.2775 420.181682Q914.723 418.736182 918.055 418.736182H924.131Q927.463 418.736182 928.884 420.181682Q930.305 421.627182 930.305 424.175182ZM923.298 443.530182V425.106182Q923.298 424.420182 923.004 424.150682Q922.71 423.881182 921.975 423.881182H920.162Q919.427 423.881182 919.133 424.150682Q918.839 424.420182 918.839 425.106182V443.530182Q918.839 444.167182 919.133 444.461182Q919.427 444.755182 920.162 444.755182H921.975Q922.71 444.755182 923.004 444.461182Q923.298 444.167182 923.298 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 424.175182V444.461182Q952.796 447.009182 951.375 448.454682Q949.954 449.900182 946.622 449.900182H940.546Q937.214 449.900182 935.7685 448.454682Q934.323 447.009182 934.323 444.461182V424.175182Q934.323 421.627182 935.7685 420.181682Q937.214 418.736182 940.546 418.736182H946.622Q949.954 418.736182 951.375 420.181682Q952.796 421.627182 952.796 424.175182ZM945.789 443.530182V425.106182Q945.789 424.420182 945.495 424.150682Q945.201 423.881182 944.466 423.881182H942.653Q941.918 423.881182 941.624 424.150682Q941.33 424.420182 941.33 425.106182V443.530182Q941.33 444.167182 941.624 444.461182Q941.918 444.755182 942.653 444.755182H944.466Q945.201 444.755182 945.495 444.461182Q945.789 444.167182 945.789 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 442.648182H963.723V446.568182L958.823 457.005182H956.618V442.648182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 424.175182V444.461182Q986.018 447.009182 984.597 448.454682Q983.176 449.900182 979.844 449.900182H973.768Q970.436 449.900182 968.9905 448.454682Q967.545 447.009182 967.545 444.461182V424.175182Q967.545 421.627182 968.9905 420.181682Q970.436 418.736182 973.768 418.736182H979.844Q983.176 418.736182 984.597 420.181682Q986.018 421.627182 986.018 424.175182ZM979.011 443.530182V425.106182Q979.011 424.420182 978.717 424.150682Q978.423 423.881182 977.688 423.881182H975.875Q975.14 423.881182 974.846 424.150682Q974.552 424.420182 974.552 425.106182V443.530182Q974.552 444.167182 974.846 444.461182Q975.14 444.755182 975.875 444.755182H977.688Q978.423 444.755182 978.717 444.461182Q979.011 444.167182 979.011 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 424.175182V444.461182Q1008.509 447.009182 1007.088 448.454682Q1005.667 449.900182 1002.335 449.900182H996.259Q992.927 449.900182 991.4815 448.454682Q990.036 447.009182 990.036 444.461182V424.175182Q990.036 421.627182 991.4815 420.181682Q992.927 418.736182 996.259 418.736182H1002.335Q1005.667 418.736182 1007.088 420.181682Q1008.509 421.627182 1008.509 424.175182ZM1001.502 443.530182V425.106182Q1001.502 424.420182 1001.208 424.150682Q1000.914 423.881182 1000.179 423.881182H998.366Q997.631 423.881182 997.337 424.150682Q997.043 424.420182 997.043 425.106182V443.530182Q997.043 444.167182 997.337 444.461182Q997.631 444.755182 998.366 444.755182H1000.179Q1000.914 444.755182 1001.208 444.461182Q1001.502 444.167182 1001.502 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 424.175182V444.461182Q1031 447.009182 1029.579 448.454682Q1028.158 449.900182 1024.826 449.900182H1018.75Q1015.418 449.900182 1013.9725 448.454682Q1012.527 447.009182 1012.527 444.461182V424.175182Q1012.527 421.627182 1013.9725 420.181682Q1015.418 418.736182 1018.75 418.736182H1024.826Q1028.158 418.736182 1029.579 420.181682Q1031 421.627182 1031 424.175182ZM1023.993 443.530182V425.106182Q1023.993 424.420182 1023.699 424.150682Q1023.405 423.881182 1022.67 423.881182H1020.857Q1020.122 423.881182 1019.828 424.150682Q1019.534 424.420182 1019.534 425.106182V443.530182Q1019.534 444.167182 1019.828 444.461182Q1020.122 444.755182 1020.857 444.755182H1022.67Q1023.405 444.755182 1023.699 444.461182Q1023.993 444.167182 1023.993 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "4,000,000",
+            "bounds": [
+              854.845,
+              483.418,
+              176.15499999999997,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M856.903 508.751V503.557H876.601V508.751H856.903ZM854.845 508.751V502.675L865.478 483.418H872.534L858.177 508.751H854.845ZM866.85 497.432H873.465V514.582H866.85V497.432Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M878.414 507.33H885.519V511.25L880.619 521.687H878.414V507.33Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M907.814 488.857V509.143Q907.814 511.691 906.393 513.1365Q904.972 514.582 901.64 514.582H895.564Q892.232 514.582 890.7865 513.1365Q889.341 511.691 889.341 509.143V488.857Q889.341 486.309 890.7865 484.8635Q892.232 483.418 895.564 483.418H901.64Q904.972 483.418 906.393 484.8635Q907.814 486.309 907.814 488.857ZM900.807 508.212V489.788Q900.807 489.102 900.513 488.8325Q900.219 488.563 899.484 488.563H897.671Q896.936 488.563 896.642 488.8325Q896.348 489.102 896.348 489.788V508.212Q896.348 508.849 896.642 509.143Q896.936 509.437 897.671 509.437H899.484Q900.219 509.437 900.513 509.143Q900.807 508.849 900.807 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M930.305 488.857V509.143Q930.305 511.691 928.884 513.1365Q927.463 514.582 924.131 514.582H918.055Q914.723 514.582 913.2775 513.1365Q911.832 511.691 911.832 509.143V488.857Q911.832 486.309 913.2775 484.8635Q914.723 483.418 918.055 483.418H924.131Q927.463 483.418 928.884 484.8635Q930.305 486.309 930.305 488.857ZM923.298 508.212V489.788Q923.298 489.102 923.004 488.8325Q922.71 488.563 921.975 488.563H920.162Q919.427 488.563 919.133 488.8325Q918.839 489.102 918.839 489.788V508.212Q918.839 508.849 919.133 509.143Q919.427 509.437 920.162 509.437H921.975Q922.71 509.437 923.004 509.143Q923.298 508.849 923.298 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 488.857V509.143Q952.796 511.691 951.375 513.1365Q949.954 514.582 946.622 514.582H940.546Q937.214 514.582 935.7685 513.1365Q934.323 511.691 934.323 509.143V488.857Q934.323 486.309 935.7685 484.8635Q937.214 483.418 940.546 483.418H946.622Q949.954 483.418 951.375 484.8635Q952.796 486.309 952.796 488.857ZM945.789 508.212V489.788Q945.789 489.102 945.495 488.8325Q945.201 488.563 944.466 488.563H942.653Q941.918 488.563 941.624 488.8325Q941.33 489.102 941.33 489.788V508.212Q941.33 508.849 941.624 509.143Q941.918 509.437 942.653 509.437H944.466Q945.201 509.437 945.495 509.143Q945.789 508.849 945.789 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 507.33H963.723V511.25L958.823 521.687H956.618V507.33Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 488.857V509.143Q986.018 511.691 984.597 513.1365Q983.176 514.582 979.844 514.582H973.768Q970.436 514.582 968.9905 513.1365Q967.545 511.691 967.545 509.143V488.857Q967.545 486.309 968.9905 484.8635Q970.436 483.418 973.768 483.418H979.844Q983.176 483.418 984.597 484.8635Q986.018 486.309 986.018 488.857ZM979.011 508.212V489.788Q979.011 489.102 978.717 488.8325Q978.423 488.563 977.688 488.563H975.875Q975.14 488.563 974.846 488.8325Q974.552 489.102 974.552 489.788V508.212Q974.552 508.849 974.846 509.143Q975.14 509.437 975.875 509.437H977.688Q978.423 509.437 978.717 509.143Q979.011 508.849 979.011 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 488.857V509.143Q1008.509 511.691 1007.088 513.1365Q1005.667 514.582 1002.335 514.582H996.259Q992.927 514.582 991.4815 513.1365Q990.036 511.691 990.036 509.143V488.857Q990.036 486.309 991.4815 484.8635Q992.927 483.418 996.259 483.418H1002.335Q1005.667 483.418 1007.088 484.8635Q1008.509 486.309 1008.509 488.857ZM1001.502 508.212V489.788Q1001.502 489.102 1001.208 488.8325Q1000.914 488.563 1000.179 488.563H998.366Q997.631 488.563 997.337 488.8325Q997.043 489.102 997.043 489.788V508.212Q997.043 508.849 997.337 509.143Q997.631 509.437 998.366 509.437H1000.179Q1000.914 509.437 1001.208 509.143Q1001.502 508.849 1001.502 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 488.857V509.143Q1031 511.691 1029.579 513.1365Q1028.158 514.582 1024.826 514.582H1018.75Q1015.418 514.582 1013.9725 513.1365Q1012.527 511.691 1012.527 509.143V488.857Q1012.527 486.309 1013.9725 484.8635Q1015.418 483.418 1018.75 483.418H1024.826Q1028.158 483.418 1029.579 484.8635Q1031 486.309 1031 488.857ZM1023.993 508.212V489.788Q1023.993 489.102 1023.699 488.8325Q1023.405 488.563 1022.67 488.563H1020.857Q1020.122 488.563 1019.828 488.8325Q1019.534 489.102 1019.534 489.788V508.212Q1019.534 508.849 1019.828 509.143Q1020.122 509.437 1020.857 509.437H1022.67Q1023.405 509.437 1023.699 509.143Q1023.993 508.849 1023.993 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          }
+        ],
+        "power": {
+          "text": "Energy attack costing 3 stages. DAMAGE: 9 life cards. Discard a Non-Combat card in play. Empower 4. Put a Dragon Ball your opponent controls on the bottom of its owner's Life Deck.",
+          "bounds": [
+            168.4435,
+            1013.53,
+            722.113,
+            272.16200000000003
+          ],
+          "paths": [
+            {
+              "d": "M295.554078 1020.929H285.313078Q285.068078 1020.929 285.068078 1021.174V1028.916Q285.068078 1029.161 285.313078 1029.161H291.193078Q291.438078 1029.161 291.609578 1029.3325Q291.781078 1029.504 291.781078 1029.749V1034.502Q291.781078 1034.747 291.609578 1034.9185Q291.438078 1035.09 291.193078 1035.09H285.313078Q285.068078 1035.09 285.068078 1035.335V1043.126Q285.068078 1043.371 285.313078 1043.371H295.554078Q295.799078 1043.371 295.970578 1043.5425Q296.142078 1043.714 296.142078 1043.959V1048.712Q296.142078 1048.957 295.970578 1049.1285Q295.799078 1049.3 295.554078 1049.3H278.747078Q278.502078 1049.3 278.330578 1049.1285Q278.159078 1048.957 278.159078 1048.712V1015.588Q278.159078 1015.343 278.330578 1015.1715Q278.502078 1015 278.747078 1015H295.554078Q295.799078 1015 295.970578 1015.1715Q296.142078 1015.343 296.142078 1015.588V1020.341Q296.142078 1020.586 295.970578 1020.7575Q295.799078 1020.929 295.554078 1020.929Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M317.702078 1032.101V1048.712Q317.702078 1048.957 317.530578 1049.1285Q317.359078 1049.3 317.114078 1049.3H311.381078Q311.136078 1049.3 310.964578 1049.1285Q310.793078 1048.957 310.793078 1048.712V1032.64Q310.793078 1031.219 310.229578 1030.435Q309.666078 1029.651 308.588078 1029.651Q307.461078 1029.651 306.848578 1030.4595Q306.236078 1031.268 306.236078 1032.738V1048.712Q306.236078 1048.957 306.064578 1049.1285Q305.893078 1049.3 305.648078 1049.3H299.915078Q299.670078 1049.3 299.498578 1049.1285Q299.327078 1048.957 299.327078 1048.712V1024.702Q299.327078 1024.457 299.498578 1024.2855Q299.670078 1024.114 299.915078 1024.114H305.648078Q305.893078 1024.114 306.064578 1024.2855Q306.236078 1024.457 306.236078 1024.702V1025.633Q306.236078 1025.78 306.358578 1025.78Q306.481078 1025.78 306.677078 1025.584Q308.245078 1023.722 311.038078 1023.722Q314.370078 1023.722 316.036078 1025.927Q317.702078 1028.132 317.702078 1032.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M338.821078 1038.863H328.041078Q327.796078 1038.863 327.796078 1039.108V1040.921Q327.796078 1042.146 328.457578 1042.9545Q329.119078 1043.763 330.148078 1043.763Q331.079078 1043.763 331.667078 1043.1505Q332.255078 1042.538 332.451078 1041.607Q332.598078 1041.117 333.088078 1041.117L338.723078 1041.411Q338.968078 1041.411 339.139578 1041.5825Q339.311078 1041.754 339.262078 1042.048Q338.919078 1045.821 336.640578 1047.7565Q334.362078 1049.692 330.148078 1049.692Q325.787078 1049.692 323.337078 1047.5115Q320.887078 1045.331 320.887078 1041.46V1031.954Q320.887078 1028.23 323.361578 1025.976Q325.836078 1023.722 330.148078 1023.722Q334.460078 1023.722 336.934578 1025.976Q339.409078 1028.23 339.409078 1031.954V1038.275Q339.409078 1038.52 339.237578 1038.6915Q339.066078 1038.863 338.821078 1038.863ZM327.796078 1032.444V1034.355Q327.796078 1034.6 328.041078 1034.6H332.255078Q332.500078 1034.6 332.500078 1034.355V1032.444Q332.500078 1031.219 331.838578 1030.435Q331.177078 1029.651 330.148078 1029.651Q329.119078 1029.651 328.457578 1030.435Q327.796078 1031.219 327.796078 1032.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M355.922078 1024.31Q356.314078 1024.555 356.216078 1025.045L355.285078 1030.778Q355.236078 1031.317 354.599078 1031.17Q354.060078 1030.974 353.276078 1030.974Q352.541078 1030.974 352.002078 1031.17Q350.875078 1031.366 350.189078 1032.5175Q349.503078 1033.669 349.503078 1035.188V1048.663Q349.503078 1048.908 349.331578 1049.0795Q349.160078 1049.251 348.915078 1049.251H343.182078Q342.937078 1049.251 342.765578 1049.0795Q342.594078 1048.908 342.594078 1048.663V1024.702Q342.594078 1024.457 342.765578 1024.2855Q342.937078 1024.114 343.182078 1024.114H348.915078Q349.160078 1024.114 349.331578 1024.2855Q349.503078 1024.457 349.503078 1024.702V1026.613Q349.503078 1026.809 349.576578 1026.8335Q349.650078 1026.858 349.748078 1026.711Q351.071078 1023.82 353.864078 1023.82Q355.187078 1023.82 355.922078 1024.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M370.279078 1024.114H376.012078Q376.257078 1024.114 376.428578 1024.2855Q376.600078 1024.457 376.600078 1024.702V1048.124Q376.600078 1053.563 374.027578 1056.503Q371.455078 1059.443 364.791078 1059.443Q363.468078 1059.443 362.733078 1059.394Q362.145078 1059.345 362.145078 1058.757V1053.955Q362.145078 1053.318 362.782078 1053.416Q365.673078 1053.514 367.167578 1052.8525Q368.662078 1052.191 369.176578 1050.868Q369.691078 1049.545 369.691078 1047.389Q369.691078 1047.242 369.593078 1047.242Q369.495078 1047.242 369.397078 1047.389Q368.515078 1048.565 367.265578 1049.0305Q366.016078 1049.496 364.840078 1049.496Q361.459078 1049.496 359.793078 1047.3155Q358.127078 1045.135 358.127078 1041.264V1031.954Q358.127078 1027.985 359.817578 1025.8535Q361.508078 1023.722 364.840078 1023.722Q367.829078 1023.722 369.397078 1025.927Q369.495078 1026.074 369.593078 1026.025Q369.691078 1025.976 369.691078 1025.829V1024.702Q369.691078 1024.457 369.862578 1024.2855Q370.034078 1024.114 370.279078 1024.114ZM369.691078 1040.725V1032.444Q369.691078 1031.219 369.029578 1030.435Q368.368078 1029.651 367.339078 1029.651Q366.310078 1029.651 365.673078 1030.435Q365.036078 1031.219 365.036078 1032.444V1040.725Q365.036078 1041.95 365.673078 1042.734Q366.310078 1043.518 367.339078 1043.518Q368.368078 1043.518 369.029578 1042.734Q369.691078 1041.95 369.691078 1040.725Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M379.785078 1058.463V1053.955Q379.785078 1053.367 380.226078 1053.367Q382.774078 1053.318 383.852078 1052.5585Q384.930078 1051.799 385.077078 1049.447L385.028078 1049.153L378.854078 1024.702V1024.506Q378.854078 1024.065 379.393078 1024.065H385.567078Q386.155078 1024.065 386.204078 1024.604L388.458078 1039.157Q388.507078 1039.353 388.605078 1039.353Q388.703078 1039.353 388.752078 1039.157L390.908078 1024.604Q390.957078 1024.065 391.545078 1024.065L397.719078 1024.163Q398.405078 1024.163 398.258078 1024.8L391.790078 1050.231Q390.810078 1053.808 389.707578 1055.5965Q388.605078 1057.385 386.473578 1058.218Q384.342078 1059.051 380.324078 1059.051H380.079078Q379.981078 1059.051 379.883078 1058.8795Q379.785078 1058.708 379.785078 1058.463Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M429.079078 1031.905V1048.712Q429.079078 1048.957 428.907578 1049.1285Q428.736078 1049.3 428.491078 1049.3H422.758078Q422.513078 1049.3 422.341578 1049.1285Q422.170078 1048.957 422.170078 1048.712V1047.634Q422.170078 1047.487 422.072078 1047.438Q421.974078 1047.389 421.876078 1047.536Q420.259078 1049.594 416.878078 1049.692Q414.036078 1049.692 411.953578 1048.124Q409.871078 1046.556 409.871078 1042.146Q409.871078 1037.589 412.394578 1035.874Q414.918078 1034.159 419.671078 1034.159H421.925078Q422.170078 1034.159 422.170078 1033.914V1032.689Q422.170078 1031.366 421.459578 1030.5085Q420.749078 1029.651 419.671078 1029.651Q418.838078 1029.651 418.274578 1030.1655Q417.711078 1030.68 417.564078 1031.611Q417.515078 1032.199 416.927078 1032.199L411.047078 1032.15Q410.459078 1032.15 410.459078 1031.562Q410.704078 1027.985 413.252078 1025.8535Q415.800078 1023.722 419.720078 1023.722Q423.885078 1023.722 426.482078 1025.976Q429.079078 1028.23 429.079078 1031.905ZM422.170078 1041.558V1039.255Q422.170078 1039.01 421.925078 1039.01H419.916078Q418.593078 1039.01 417.784578 1039.7695Q416.976078 1040.529 416.976078 1041.852Q416.976078 1043.077 417.588578 1043.714Q418.201078 1044.351 419.230078 1044.351Q420.357078 1044.351 421.263578 1043.5915Q422.170078 1042.832 422.170078 1041.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M443.338078 1028.965H440.594078Q440.349078 1028.965 440.349078 1029.21V1040.872Q440.349078 1042.293 440.888078 1042.832Q441.427078 1043.371 442.505078 1043.322H442.848078Q443.093078 1043.322 443.264578 1043.4935Q443.436078 1043.665 443.436078 1043.91V1048.712Q443.436078 1048.957 443.264578 1049.1285Q443.093078 1049.3 442.848078 1049.3H440.888078Q437.311078 1049.3 435.498078 1048.0995Q433.685078 1046.899 433.685078 1043.518V1029.21Q433.685078 1028.965 433.440078 1028.965H431.823078Q431.578078 1028.965 431.406578 1028.7935Q431.235078 1028.622 431.235078 1028.377V1024.702Q431.235078 1024.457 431.406578 1024.2855Q431.578078 1024.114 431.823078 1024.114H433.440078Q433.685078 1024.114 433.685078 1023.869V1018.43Q433.685078 1018.185 433.856578 1018.0135Q434.028078 1017.842 434.273078 1017.842H439.761078Q440.006078 1017.842 440.177578 1018.0135Q440.349078 1018.185 440.349078 1018.43V1023.869Q440.349078 1024.114 440.594078 1024.114H443.338078Q443.583078 1024.114 443.754578 1024.2855Q443.926078 1024.457 443.926078 1024.702V1028.377Q443.926078 1028.622 443.754578 1028.7935Q443.583078 1028.965 443.338078 1028.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M457.597078 1028.965H454.853078Q454.608078 1028.965 454.608078 1029.21V1040.872Q454.608078 1042.293 455.147078 1042.832Q455.686078 1043.371 456.764078 1043.322H457.107078Q457.352078 1043.322 457.523578 1043.4935Q457.695078 1043.665 457.695078 1043.91V1048.712Q457.695078 1048.957 457.523578 1049.1285Q457.352078 1049.3 457.107078 1049.3H455.147078Q451.570078 1049.3 449.757078 1048.0995Q447.944078 1046.899 447.944078 1043.518V1029.21Q447.944078 1028.965 447.699078 1028.965H446.082078Q445.837078 1028.965 445.665578 1028.7935Q445.494078 1028.622 445.494078 1028.377V1024.702Q445.494078 1024.457 445.665578 1024.2855Q445.837078 1024.114 446.082078 1024.114H447.699078Q447.944078 1024.114 447.944078 1023.869V1018.43Q447.944078 1018.185 448.115578 1018.0135Q448.287078 1017.842 448.532078 1017.842H454.020078Q454.265078 1017.842 454.436578 1018.0135Q454.608078 1018.185 454.608078 1018.43V1023.869Q454.608078 1024.114 454.853078 1024.114H457.597078Q457.842078 1024.114 458.013578 1024.2855Q458.185078 1024.457 458.185078 1024.702V1028.377Q458.185078 1028.622 458.013578 1028.7935Q457.842078 1028.965 457.597078 1028.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M479.451078 1031.905V1048.712Q479.451078 1048.957 479.279578 1049.1285Q479.108078 1049.3 478.863078 1049.3H473.130078Q472.885078 1049.3 472.713578 1049.1285Q472.542078 1048.957 472.542078 1048.712V1047.634Q472.542078 1047.487 472.444078 1047.438Q472.346078 1047.389 472.248078 1047.536Q470.631078 1049.594 467.250078 1049.692Q464.408078 1049.692 462.325578 1048.124Q460.243078 1046.556 460.243078 1042.146Q460.243078 1037.589 462.766578 1035.874Q465.290078 1034.159 470.043078 1034.159H472.297078Q472.542078 1034.159 472.542078 1033.914V1032.689Q472.542078 1031.366 471.831578 1030.5085Q471.121078 1029.651 470.043078 1029.651Q469.210078 1029.651 468.646578 1030.1655Q468.083078 1030.68 467.936078 1031.611Q467.887078 1032.199 467.299078 1032.199L461.419078 1032.15Q460.831078 1032.15 460.831078 1031.562Q461.076078 1027.985 463.624078 1025.8535Q466.172078 1023.722 470.092078 1023.722Q474.257078 1023.722 476.854078 1025.976Q479.451078 1028.23 479.451078 1031.905ZM472.542078 1041.558V1039.255Q472.542078 1039.01 472.297078 1039.01H470.288078Q468.965078 1039.01 468.156578 1039.7695Q467.348078 1040.529 467.348078 1041.852Q467.348078 1043.077 467.960578 1043.714Q468.573078 1044.351 469.602078 1044.351Q470.729078 1044.351 471.635578 1043.5915Q472.542078 1042.832 472.542078 1041.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M482.489078 1041.46V1031.954Q482.489078 1028.23 484.963578 1025.976Q487.438078 1023.722 491.750078 1023.722Q496.062078 1023.722 498.536578 1025.927Q501.011078 1028.132 501.011078 1031.66V1032.542Q501.011078 1032.787 500.839578 1032.9585Q500.668078 1033.13 500.423078 1033.13L494.690078 1033.375Q494.102078 1033.375 494.102078 1032.787V1032.199Q494.102078 1031.121 493.440578 1030.386Q492.779078 1029.651 491.750078 1029.651Q490.672078 1029.651 490.035078 1030.435Q489.398078 1031.219 489.398078 1032.493V1040.921Q489.398078 1042.195 490.035078 1042.979Q490.672078 1043.763 491.750078 1043.763Q492.779078 1043.763 493.440578 1043.0035Q494.102078 1042.244 494.102078 1041.215V1040.578Q494.102078 1040.333 494.273578 1040.1615Q494.445078 1039.99 494.690078 1039.99L500.423078 1040.039Q500.668078 1040.039 500.839578 1040.2105Q501.011078 1040.382 501.011078 1040.627V1041.754Q501.011078 1045.38 498.536578 1047.536Q496.062078 1049.692 491.750078 1049.692Q487.438078 1049.692 484.963578 1047.487Q482.489078 1045.282 482.489078 1041.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M504.098078 1048.712V1015.588Q504.098078 1015.343 504.269578 1015.1715Q504.441078 1015 504.686078 1015H510.419078Q510.664078 1015 510.835578 1015.1715Q511.007078 1015.343 511.007078 1015.588V1031.807Q511.007078 1032.003 511.105078 1032.0275Q511.203078 1032.052 511.301078 1031.905L515.564078 1024.506Q515.760078 1024.114 516.299078 1024.114H522.179078Q522.522078 1024.114 522.644578 1024.31Q522.767078 1024.506 522.571078 1024.8L517.279078 1033.032Q517.181078 1033.228 517.230078 1033.375L523.208078 1048.614Q523.257078 1048.712 523.257078 1048.859Q523.257078 1049.3 522.718078 1049.3H516.789078Q516.299078 1049.3 516.152078 1048.81L513.016078 1039.108Q512.967078 1038.961 512.869078 1038.9365Q512.771078 1038.912 512.722078 1039.059L511.105078 1041.607Q511.007078 1041.803 511.007078 1041.901V1048.712Q511.007078 1048.957 510.835578 1049.1285Q510.664078 1049.3 510.419078 1049.3H504.686078Q504.441078 1049.3 504.269578 1049.1285Q504.098078 1048.957 504.098078 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M535.556078 1041.46V1031.954Q535.556078 1028.23 538.030578 1025.976Q540.505078 1023.722 544.817078 1023.722Q549.129078 1023.722 551.603578 1025.927Q554.078078 1028.132 554.078078 1031.66V1032.542Q554.078078 1032.787 553.906578 1032.9585Q553.735078 1033.13 553.490078 1033.13L547.757078 1033.375Q547.169078 1033.375 547.169078 1032.787V1032.199Q547.169078 1031.121 546.507578 1030.386Q545.846078 1029.651 544.817078 1029.651Q543.739078 1029.651 543.102078 1030.435Q542.465078 1031.219 542.465078 1032.493V1040.921Q542.465078 1042.195 543.102078 1042.979Q543.739078 1043.763 544.817078 1043.763Q545.846078 1043.763 546.507578 1043.0035Q547.169078 1042.244 547.169078 1041.215V1040.578Q547.169078 1040.333 547.340578 1040.1615Q547.512078 1039.99 547.757078 1039.99L553.490078 1040.039Q553.735078 1040.039 553.906578 1040.2105Q554.078078 1040.382 554.078078 1040.627V1041.754Q554.078078 1045.38 551.603578 1047.536Q549.129078 1049.692 544.817078 1049.692Q540.505078 1049.692 538.030578 1047.487Q535.556078 1045.282 535.556078 1041.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M556.822078 1041.46V1031.954Q556.822078 1028.23 559.321078 1025.976Q561.820078 1023.722 566.132078 1023.722Q570.493078 1023.722 572.992078 1025.976Q575.491078 1028.23 575.491078 1031.954V1041.46Q575.491078 1045.282 573.016578 1047.487Q570.542078 1049.692 566.132078 1049.692Q561.771078 1049.692 559.296578 1047.487Q556.822078 1045.282 556.822078 1041.46ZM568.582078 1040.921V1032.444Q568.582078 1031.219 567.896078 1030.435Q567.210078 1029.651 566.132078 1029.651Q565.054078 1029.651 564.392578 1030.435Q563.731078 1031.219 563.731078 1032.444V1040.921Q563.731078 1042.146 564.392578 1042.93Q565.054078 1043.714 566.132078 1043.714Q567.210078 1043.714 567.896078 1042.93Q568.582078 1042.146 568.582078 1040.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M578.137078 1042.342V1041.999Q578.137078 1041.754 578.308578 1041.5825Q578.480078 1041.411 578.725078 1041.411H584.115078Q584.360078 1041.411 584.531578 1041.5825Q584.703078 1041.754 584.703078 1041.999V1042.146Q584.703078 1043.175 585.438078 1043.8365Q586.173078 1044.498 587.251078 1044.498Q588.231078 1044.498 588.794578 1043.9345Q589.358078 1043.371 589.358078 1042.489Q589.358078 1041.411 588.427078 1040.7985Q587.496078 1040.186 586.344578 1039.7695Q585.193078 1039.353 584.752078 1039.206Q582.057078 1038.226 580.219578 1036.4865Q578.382078 1034.747 578.382078 1031.464Q578.382078 1027.887 580.734078 1025.829Q583.086078 1023.771 587.006078 1023.771Q591.073078 1023.771 593.449578 1025.927Q595.826078 1028.083 595.826078 1031.758Q595.826078 1032.003 595.654578 1032.1745Q595.483078 1032.346 595.238078 1032.346H589.995078Q589.750078 1032.346 589.578578 1032.1745Q589.407078 1032.003 589.407078 1031.758V1031.366Q589.407078 1030.386 588.794578 1029.7735Q588.182078 1029.161 587.202078 1029.161Q586.173078 1029.161 585.585078 1029.8225Q584.997078 1030.484 584.997078 1031.366Q584.997078 1032.542 586.001578 1033.2035Q587.006078 1033.865 589.064078 1034.649Q591.171078 1035.433 592.665578 1036.2415Q594.160078 1037.05 595.238078 1038.5445Q596.316078 1040.039 596.316078 1042.293Q596.316078 1045.674 593.841578 1047.6585Q591.367078 1049.643 587.251078 1049.643Q583.086078 1049.643 580.611578 1047.6585Q578.137078 1045.674 578.137078 1042.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M609.889078 1028.965H607.145078Q606.900078 1028.965 606.900078 1029.21V1040.872Q606.900078 1042.293 607.439078 1042.832Q607.978078 1043.371 609.056078 1043.322H609.399078Q609.644078 1043.322 609.815578 1043.4935Q609.987078 1043.665 609.987078 1043.91V1048.712Q609.987078 1048.957 609.815578 1049.1285Q609.644078 1049.3 609.399078 1049.3H607.439078Q603.862078 1049.3 602.049078 1048.0995Q600.236078 1046.899 600.236078 1043.518V1029.21Q600.236078 1028.965 599.991078 1028.965H598.374078Q598.129078 1028.965 597.957578 1028.7935Q597.786078 1028.622 597.786078 1028.377V1024.702Q597.786078 1024.457 597.957578 1024.2855Q598.129078 1024.114 598.374078 1024.114H599.991078Q600.236078 1024.114 600.236078 1023.869V1018.43Q600.236078 1018.185 600.407578 1018.0135Q600.579078 1017.842 600.824078 1017.842H606.312078Q606.557078 1017.842 606.728578 1018.0135Q606.900078 1018.185 606.900078 1018.43V1023.869Q606.900078 1024.114 607.145078 1024.114H609.889078Q610.134078 1024.114 610.305578 1024.2855Q610.477078 1024.457 610.477078 1024.702V1028.377Q610.477078 1028.622 610.305578 1028.7935Q610.134078 1028.965 609.889078 1028.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M612.878078 1017.401Q612.878078 1015.686 613.956078 1014.608Q615.034078 1013.53 616.749078 1013.53Q618.464078 1013.53 619.517578 1014.608Q620.571078 1015.686 620.571078 1017.401Q620.571078 1019.067 619.493078 1020.1695Q618.415078 1021.272 616.749078 1021.272Q615.083078 1021.272 613.980578 1020.1695Q612.878078 1019.067 612.878078 1017.401ZM613.368078 1048.712V1024.702Q613.368078 1024.457 613.539578 1024.2855Q613.711078 1024.114 613.956078 1024.114H619.689078Q619.934078 1024.114 620.105578 1024.2855Q620.277078 1024.457 620.277078 1024.702V1048.712Q620.277078 1048.957 620.105578 1049.1285Q619.934078 1049.3 619.689078 1049.3H613.956078Q613.711078 1049.3 613.539578 1049.1285Q613.368078 1048.957 613.368078 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M642.376078 1032.101V1048.712Q642.376078 1048.957 642.204578 1049.1285Q642.033078 1049.3 641.788078 1049.3H636.055078Q635.810078 1049.3 635.638578 1049.1285Q635.467078 1048.957 635.467078 1048.712V1032.64Q635.467078 1031.219 634.903578 1030.435Q634.340078 1029.651 633.262078 1029.651Q632.135078 1029.651 631.522578 1030.4595Q630.910078 1031.268 630.910078 1032.738V1048.712Q630.910078 1048.957 630.738578 1049.1285Q630.567078 1049.3 630.322078 1049.3H624.589078Q624.344078 1049.3 624.172578 1049.1285Q624.001078 1048.957 624.001078 1048.712V1024.702Q624.001078 1024.457 624.172578 1024.2855Q624.344078 1024.114 624.589078 1024.114H630.322078Q630.567078 1024.114 630.738578 1024.2855Q630.910078 1024.457 630.910078 1024.702V1025.633Q630.910078 1025.78 631.032578 1025.78Q631.155078 1025.78 631.351078 1025.584Q632.919078 1023.722 635.712078 1023.722Q639.044078 1023.722 640.710078 1025.927Q642.376078 1028.132 642.376078 1032.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M657.713078 1024.114H663.446078Q663.691078 1024.114 663.862578 1024.2855Q664.034078 1024.457 664.034078 1024.702V1048.124Q664.034078 1053.563 661.461578 1056.503Q658.889078 1059.443 652.225078 1059.443Q650.902078 1059.443 650.167078 1059.394Q649.579078 1059.345 649.579078 1058.757V1053.955Q649.579078 1053.318 650.216078 1053.416Q653.107078 1053.514 654.601578 1052.8525Q656.096078 1052.191 656.610578 1050.868Q657.125078 1049.545 657.125078 1047.389Q657.125078 1047.242 657.027078 1047.242Q656.929078 1047.242 656.831078 1047.389Q655.949078 1048.565 654.699578 1049.0305Q653.450078 1049.496 652.274078 1049.496Q648.893078 1049.496 647.227078 1047.3155Q645.561078 1045.135 645.561078 1041.264V1031.954Q645.561078 1027.985 647.251578 1025.8535Q648.942078 1023.722 652.274078 1023.722Q655.263078 1023.722 656.831078 1025.927Q656.929078 1026.074 657.027078 1026.025Q657.125078 1025.976 657.125078 1025.829V1024.702Q657.125078 1024.457 657.296578 1024.2855Q657.468078 1024.114 657.713078 1024.114ZM657.125078 1040.725V1032.444Q657.125078 1031.219 656.463578 1030.435Q655.802078 1029.651 654.773078 1029.651Q653.744078 1029.651 653.107078 1030.435Q652.470078 1031.219 652.470078 1032.444V1040.725Q652.470078 1041.95 653.107078 1042.734Q653.744078 1043.518 654.773078 1043.518Q655.802078 1043.518 656.463578 1042.734Q657.125078 1041.95 657.125078 1040.725Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M695.247078 1038.422Q695.247078 1040.578 695.051078 1042.097Q694.659078 1045.625 692.331578 1047.6585Q690.004078 1049.692 686.084078 1049.692Q682.017078 1049.692 679.469078 1047.536Q676.921078 1045.38 676.725078 1041.803Q676.578078 1040.48 676.578078 1038.961Q676.578078 1038.373 677.166078 1038.373H682.899078Q683.487078 1038.373 683.487078 1038.961Q683.487078 1040.088 683.634078 1041.068Q683.781078 1042.342 684.418078 1043.0525Q685.055078 1043.763 686.084078 1043.763Q687.064078 1043.763 687.701078 1043.077Q688.338078 1042.391 688.534078 1041.215Q688.681078 1039.5 688.681078 1037.687Q688.681078 1035.384 688.436078 1034.061Q688.240078 1032.934 687.627578 1032.3215Q687.015078 1031.709 686.084078 1031.709Q685.349078 1031.709 684.614078 1032.346Q684.320078 1032.542 684.222078 1032.542Q684.026078 1032.542 683.781078 1032.297L680.841078 1029.308Q680.645078 1029.112 680.645078 1028.867Q680.645078 1028.671 680.792078 1028.475L686.721078 1021.174Q686.819078 1021.076 686.770078 1020.978Q686.721078 1020.88 686.574078 1020.88H677.754078Q677.509078 1020.88 677.337578 1020.7085Q677.166078 1020.537 677.166078 1020.292V1015.588Q677.166078 1015.343 677.337578 1015.1715Q677.509078 1015 677.754078 1015H694.610078Q694.855078 1015 695.026578 1015.1715Q695.198078 1015.343 695.198078 1015.588V1020.488Q695.198078 1020.88 694.953078 1021.223L689.465078 1028.132Q689.416078 1028.23 689.416078 1028.328Q689.416078 1028.426 689.514078 1028.426Q691.670078 1028.622 693.164578 1030.386Q694.659078 1032.15 695.002078 1034.796Q695.247078 1036.658 695.247078 1038.422Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M707.791078 1042.342V1041.999Q707.791078 1041.754 707.962578 1041.5825Q708.134078 1041.411 708.379078 1041.411H713.769078Q714.014078 1041.411 714.185578 1041.5825Q714.357078 1041.754 714.357078 1041.999V1042.146Q714.357078 1043.175 715.092078 1043.8365Q715.827078 1044.498 716.905078 1044.498Q717.885078 1044.498 718.448578 1043.9345Q719.012078 1043.371 719.012078 1042.489Q719.012078 1041.411 718.081078 1040.7985Q717.150078 1040.186 715.998578 1039.7695Q714.847078 1039.353 714.406078 1039.206Q711.711078 1038.226 709.873578 1036.4865Q708.036078 1034.747 708.036078 1031.464Q708.036078 1027.887 710.388078 1025.829Q712.740078 1023.771 716.660078 1023.771Q720.727078 1023.771 723.103578 1025.927Q725.480078 1028.083 725.480078 1031.758Q725.480078 1032.003 725.308578 1032.1745Q725.137078 1032.346 724.892078 1032.346H719.649078Q719.404078 1032.346 719.232578 1032.1745Q719.061078 1032.003 719.061078 1031.758V1031.366Q719.061078 1030.386 718.448578 1029.7735Q717.836078 1029.161 716.856078 1029.161Q715.827078 1029.161 715.239078 1029.8225Q714.651078 1030.484 714.651078 1031.366Q714.651078 1032.542 715.655578 1033.2035Q716.660078 1033.865 718.718078 1034.649Q720.825078 1035.433 722.319578 1036.2415Q723.814078 1037.05 724.892078 1038.5445Q725.970078 1040.039 725.970078 1042.293Q725.970078 1045.674 723.495578 1047.6585Q721.021078 1049.643 716.905078 1049.643Q712.740078 1049.643 710.265578 1047.6585Q707.791078 1045.674 707.791078 1042.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M739.543078 1028.965H736.799078Q736.554078 1028.965 736.554078 1029.21V1040.872Q736.554078 1042.293 737.093078 1042.832Q737.632078 1043.371 738.710078 1043.322H739.053078Q739.298078 1043.322 739.469578 1043.4935Q739.641078 1043.665 739.641078 1043.91V1048.712Q739.641078 1048.957 739.469578 1049.1285Q739.298078 1049.3 739.053078 1049.3H737.093078Q733.516078 1049.3 731.703078 1048.0995Q729.890078 1046.899 729.890078 1043.518V1029.21Q729.890078 1028.965 729.645078 1028.965H728.028078Q727.783078 1028.965 727.611578 1028.7935Q727.440078 1028.622 727.440078 1028.377V1024.702Q727.440078 1024.457 727.611578 1024.2855Q727.783078 1024.114 728.028078 1024.114H729.645078Q729.890078 1024.114 729.890078 1023.869V1018.43Q729.890078 1018.185 730.061578 1018.0135Q730.233078 1017.842 730.478078 1017.842H735.966078Q736.211078 1017.842 736.382578 1018.0135Q736.554078 1018.185 736.554078 1018.43V1023.869Q736.554078 1024.114 736.799078 1024.114H739.543078Q739.788078 1024.114 739.959578 1024.2855Q740.131078 1024.457 740.131078 1024.702V1028.377Q740.131078 1028.622 739.959578 1028.7935Q739.788078 1028.965 739.543078 1028.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M761.397078 1031.905V1048.712Q761.397078 1048.957 761.225578 1049.1285Q761.054078 1049.3 760.809078 1049.3H755.076078Q754.831078 1049.3 754.659578 1049.1285Q754.488078 1048.957 754.488078 1048.712V1047.634Q754.488078 1047.487 754.390078 1047.438Q754.292078 1047.389 754.194078 1047.536Q752.577078 1049.594 749.196078 1049.692Q746.354078 1049.692 744.271578 1048.124Q742.189078 1046.556 742.189078 1042.146Q742.189078 1037.589 744.712578 1035.874Q747.236078 1034.159 751.989078 1034.159H754.243078Q754.488078 1034.159 754.488078 1033.914V1032.689Q754.488078 1031.366 753.777578 1030.5085Q753.067078 1029.651 751.989078 1029.651Q751.156078 1029.651 750.592578 1030.1655Q750.029078 1030.68 749.882078 1031.611Q749.833078 1032.199 749.245078 1032.199L743.365078 1032.15Q742.777078 1032.15 742.777078 1031.562Q743.022078 1027.985 745.570078 1025.8535Q748.118078 1023.722 752.038078 1023.722Q756.203078 1023.722 758.800078 1025.976Q761.397078 1028.23 761.397078 1031.905ZM754.488078 1041.558V1039.255Q754.488078 1039.01 754.243078 1039.01H752.234078Q750.911078 1039.01 750.102578 1039.7695Q749.294078 1040.529 749.294078 1041.852Q749.294078 1043.077 749.906578 1043.714Q750.519078 1044.351 751.548078 1044.351Q752.675078 1044.351 753.581578 1043.5915Q754.488078 1042.832 754.488078 1041.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M776.587078 1024.114H782.320078Q782.565078 1024.114 782.736578 1024.2855Q782.908078 1024.457 782.908078 1024.702V1048.124Q782.908078 1053.563 780.335578 1056.503Q777.763078 1059.443 771.099078 1059.443Q769.776078 1059.443 769.041078 1059.394Q768.453078 1059.345 768.453078 1058.757V1053.955Q768.453078 1053.318 769.090078 1053.416Q771.981078 1053.514 773.475578 1052.8525Q774.970078 1052.191 775.484578 1050.868Q775.999078 1049.545 775.999078 1047.389Q775.999078 1047.242 775.901078 1047.242Q775.803078 1047.242 775.705078 1047.389Q774.823078 1048.565 773.573578 1049.0305Q772.324078 1049.496 771.148078 1049.496Q767.767078 1049.496 766.101078 1047.3155Q764.435078 1045.135 764.435078 1041.264V1031.954Q764.435078 1027.985 766.125578 1025.8535Q767.816078 1023.722 771.148078 1023.722Q774.137078 1023.722 775.705078 1025.927Q775.803078 1026.074 775.901078 1026.025Q775.999078 1025.976 775.999078 1025.829V1024.702Q775.999078 1024.457 776.170578 1024.2855Q776.342078 1024.114 776.587078 1024.114ZM775.999078 1040.725V1032.444Q775.999078 1031.219 775.337578 1030.435Q774.676078 1029.651 773.647078 1029.651Q772.618078 1029.651 771.981078 1030.435Q771.344078 1031.219 771.344078 1032.444V1040.725Q771.344078 1041.95 771.981078 1042.734Q772.618078 1043.518 773.647078 1043.518Q774.676078 1043.518 775.337578 1042.734Q775.999078 1041.95 775.999078 1040.725Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M803.978078 1038.863H793.198078Q792.953078 1038.863 792.953078 1039.108V1040.921Q792.953078 1042.146 793.614578 1042.9545Q794.276078 1043.763 795.305078 1043.763Q796.236078 1043.763 796.824078 1043.1505Q797.412078 1042.538 797.608078 1041.607Q797.755078 1041.117 798.245078 1041.117L803.880078 1041.411Q804.125078 1041.411 804.296578 1041.5825Q804.468078 1041.754 804.419078 1042.048Q804.076078 1045.821 801.797578 1047.7565Q799.519078 1049.692 795.305078 1049.692Q790.944078 1049.692 788.494078 1047.5115Q786.044078 1045.331 786.044078 1041.46V1031.954Q786.044078 1028.23 788.518578 1025.976Q790.993078 1023.722 795.305078 1023.722Q799.617078 1023.722 802.091578 1025.976Q804.566078 1028.23 804.566078 1031.954V1038.275Q804.566078 1038.52 804.394578 1038.6915Q804.223078 1038.863 803.978078 1038.863ZM792.953078 1032.444V1034.355Q792.953078 1034.6 793.198078 1034.6H797.412078Q797.657078 1034.6 797.657078 1034.355V1032.444Q797.657078 1031.219 796.995578 1030.435Q796.334078 1029.651 795.305078 1029.651Q794.276078 1029.651 793.614578 1030.435Q792.953078 1031.219 792.953078 1032.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M807.065078 1042.342V1041.999Q807.065078 1041.754 807.236578 1041.5825Q807.408078 1041.411 807.653078 1041.411H813.043078Q813.288078 1041.411 813.459578 1041.5825Q813.631078 1041.754 813.631078 1041.999V1042.146Q813.631078 1043.175 814.366078 1043.8365Q815.101078 1044.498 816.179078 1044.498Q817.159078 1044.498 817.722578 1043.9345Q818.286078 1043.371 818.286078 1042.489Q818.286078 1041.411 817.355078 1040.7985Q816.424078 1040.186 815.272578 1039.7695Q814.121078 1039.353 813.680078 1039.206Q810.985078 1038.226 809.147578 1036.4865Q807.310078 1034.747 807.310078 1031.464Q807.310078 1027.887 809.662078 1025.829Q812.014078 1023.771 815.934078 1023.771Q820.001078 1023.771 822.377578 1025.927Q824.754078 1028.083 824.754078 1031.758Q824.754078 1032.003 824.582578 1032.1745Q824.411078 1032.346 824.166078 1032.346H818.923078Q818.678078 1032.346 818.506578 1032.1745Q818.335078 1032.003 818.335078 1031.758V1031.366Q818.335078 1030.386 817.722578 1029.7735Q817.110078 1029.161 816.130078 1029.161Q815.101078 1029.161 814.513078 1029.8225Q813.925078 1030.484 813.925078 1031.366Q813.925078 1032.542 814.929578 1033.2035Q815.934078 1033.865 817.992078 1034.649Q820.099078 1035.433 821.593578 1036.2415Q823.088078 1037.05 824.166078 1038.5445Q825.244078 1040.039 825.244078 1042.293Q825.244078 1045.674 822.769578 1047.6585Q820.295078 1049.643 816.179078 1049.643Q812.014078 1049.643 809.539578 1047.6585Q807.065078 1045.674 807.065078 1042.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M827.694078 1045.625Q827.694078 1043.91 828.772078 1042.832Q829.850078 1041.754 831.565078 1041.754Q833.280078 1041.754 834.358078 1042.832Q835.436078 1043.91 835.436078 1045.625Q835.436078 1047.291 834.333578 1048.3935Q833.231078 1049.496 831.565078 1049.496Q829.899078 1049.496 828.796578 1048.3935Q827.694078 1047.291 827.694078 1045.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M255.688 1107.712V1074.588Q255.688 1074.343 255.8595 1074.1715Q256.031 1074 256.276 1074H265.145Q269.604 1074 272.299 1076.597Q274.994 1079.194 274.994 1083.506V1098.794Q274.994 1103.106 272.299 1105.703Q269.604 1108.3 265.145 1108.3H256.276Q256.031 1108.3 255.8595 1108.1285Q255.688 1107.957 255.688 1107.712ZM262.842 1102.371 265.047 1102.322Q266.37 1102.273 267.203 1101.195Q268.036 1100.117 268.085 1098.353V1083.947Q268.085 1082.085 267.252 1081.007Q266.419 1079.929 264.998 1079.929H262.842Q262.597 1079.929 262.597 1080.174V1102.126Q262.597 1102.371 262.842 1102.371Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M292.781 1107.761 291.997 1103.057Q291.997 1102.812 291.703 1102.812H285.48Q285.186 1102.812 285.186 1103.057L284.402 1107.761Q284.353 1108.3 283.765 1108.3H278.032Q277.395 1108.3 277.542 1107.663L284.745 1074.539Q284.843 1074 285.382 1074H291.997Q292.536 1074 292.634 1074.539L299.788 1107.663L299.837 1107.859Q299.837 1108.3 299.298 1108.3H293.418Q292.83 1108.3 292.781 1107.761ZM286.362 1097.471H290.772Q291.017 1097.471 290.968 1097.226L288.665 1083.849Q288.616 1083.702 288.518 1083.702Q288.42 1083.702 288.371 1083.849L286.166 1097.226Q286.166 1097.471 286.362 1097.471Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M319.045 1074H324.729Q324.974 1074 325.1455 1074.1715Q325.317 1074.343 325.317 1074.588V1107.712Q325.317 1107.957 325.1455 1108.1285Q324.974 1108.3 324.729 1108.3H318.996Q318.751 1108.3 318.5795 1108.1285Q318.408 1107.957 318.408 1107.712V1085.711Q318.408 1085.515 318.31 1085.515Q318.212 1085.515 318.114 1085.662L314.292 1092.424Q314.047 1092.816 313.9 1092.816Q313.753 1092.816 313.508 1092.424L309.686 1085.662Q309.588 1085.515 309.49 1085.515Q309.392 1085.515 309.392 1085.711V1107.712Q309.392 1107.957 309.2205 1108.1285Q309.049 1108.3 308.804 1108.3H303.071Q302.826 1108.3 302.6545 1108.1285Q302.483 1107.957 302.483 1107.712V1074.588Q302.483 1074.343 302.6545 1074.1715Q302.826 1074 303.071 1074H308.706Q309.196 1074 309.441 1074.392L313.802 1082.183Q313.949 1082.379 314.096 1082.183L318.31 1074.392Q318.506 1074 319.045 1074Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M343.251 1107.761 342.467 1103.057Q342.467 1102.812 342.173 1102.812H335.95Q335.656 1102.812 335.656 1103.057L334.872 1107.761Q334.823 1108.3 334.235 1108.3H328.502Q327.865 1108.3 328.012 1107.663L335.215 1074.539Q335.313 1074 335.852 1074H342.467Q343.006 1074 343.104 1074.539L350.258 1107.663L350.307 1107.859Q350.307 1108.3 349.768 1108.3H343.888Q343.3 1108.3 343.251 1107.761ZM336.832 1097.471H341.242Q341.487 1097.471 341.438 1097.226L339.135 1083.849Q339.086 1083.702 338.988 1083.702Q338.89 1083.702 338.841 1083.849L336.636 1097.226Q336.636 1097.471 336.832 1097.471Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M352.61 1099.431V1082.869Q352.61 1078.655 355.2805 1076.1315Q357.951 1073.608 362.361 1073.608Q366.771 1073.608 369.466 1076.156Q372.161 1078.704 372.161 1082.918V1084.78Q372.161 1085.025 371.9895 1085.1965Q371.818 1085.368 371.573 1085.368H365.84Q365.595 1085.368 365.4235 1085.1965Q365.252 1085.025 365.252 1084.78V1082.82Q365.252 1081.35 364.468 1080.4435Q363.684 1079.537 362.361 1079.537Q361.087 1079.537 360.303 1080.4435Q359.519 1081.35 359.519 1082.82V1099.48Q359.519 1100.95 360.303 1101.8565Q361.087 1102.763 362.361 1102.763Q363.684 1102.763 364.468 1101.8565Q365.252 1100.95 365.252 1099.48V1095.56Q365.252 1095.315 365.007 1095.315H362.851Q362.606 1095.315 362.4345 1095.1435Q362.263 1094.972 362.263 1094.727V1090.366Q362.263 1090.121 362.4345 1089.9495Q362.606 1089.778 362.851 1089.778H371.573Q371.818 1089.778 371.9895 1089.9495Q372.161 1090.121 372.161 1090.366V1099.431Q372.161 1103.645 369.466 1106.1685Q366.771 1108.692 362.361 1108.692Q357.951 1108.692 355.2805 1106.1685Q352.61 1103.645 352.61 1099.431Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M393.378 1079.929H383.137Q382.892 1079.929 382.892 1080.174V1087.916Q382.892 1088.161 383.137 1088.161H389.017Q389.262 1088.161 389.4335 1088.3325Q389.605 1088.504 389.605 1088.749V1093.502Q389.605 1093.747 389.4335 1093.9185Q389.262 1094.09 389.017 1094.09H383.137Q382.892 1094.09 382.892 1094.335V1102.126Q382.892 1102.371 383.137 1102.371H393.378Q393.623 1102.371 393.7945 1102.5425Q393.966 1102.714 393.966 1102.959V1107.712Q393.966 1107.957 393.7945 1108.1285Q393.623 1108.3 393.378 1108.3H376.571Q376.326 1108.3 376.1545 1108.1285Q375.983 1107.957 375.983 1107.712V1074.588Q375.983 1074.343 376.1545 1074.1715Q376.326 1074 376.571 1074H393.378Q393.623 1074 393.7945 1074.1715Q393.966 1074.343 393.966 1074.588V1079.341Q393.966 1079.586 393.7945 1079.7575Q393.623 1079.929 393.378 1079.929Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M398.229 1088.308Q398.229 1086.593 399.307 1085.515Q400.385 1084.437 402.1 1084.437Q403.815 1084.437 404.893 1085.515Q405.971 1086.593 405.971 1088.308Q405.971 1089.974 404.8685 1091.0765Q403.766 1092.179 402.1 1092.179Q400.434 1092.179 399.3315 1091.0765Q398.229 1089.974 398.229 1088.308ZM398.229 1104.38Q398.229 1102.665 399.307 1101.587Q400.385 1100.509 402.1 1100.509Q403.815 1100.509 404.893 1101.587Q405.971 1102.665 405.971 1104.38Q405.971 1106.046 404.8685 1107.1485Q403.766 1108.251 402.1 1108.251Q400.434 1108.251 399.3315 1107.1485Q398.229 1106.046 398.229 1104.38Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M428.952 1108.692Q424.934 1108.692 422.435 1106.3155Q419.936 1103.939 419.936 1099.921V1098.451Q419.936 1098.206 420.1075 1098.0345Q420.279 1097.863 420.524 1097.863H426.257Q426.502 1097.863 426.6735 1098.0345Q426.845 1098.206 426.845 1098.451V1099.529Q426.845 1100.852 427.4575 1101.734Q428.07 1102.616 428.952 1102.616Q430.03 1102.616 430.6915 1101.7585Q431.353 1100.901 431.353 1099.529V1094.629Q431.353 1094.482 431.255 1094.4575Q431.157 1094.433 431.059 1094.531Q429.491 1095.854 427.433 1095.854Q424.003 1095.854 421.9205 1093.6Q419.838 1091.346 419.593 1087.573Q419.446 1086.25 419.446 1084.682Q419.446 1083.604 419.544 1081.742Q419.691 1077.871 422.19 1075.7395Q424.689 1073.608 428.854 1073.608Q432.774 1073.608 435.1995 1075.568Q437.625 1077.528 438.066 1081.399Q438.262 1082.967 438.262 1084.094L438.311 1099.921Q438.36 1103.939 435.7875 1106.3155Q433.215 1108.692 428.952 1108.692ZM431.353 1085.172Q431.353 1083.359 431.255 1082.134Q431.108 1080.86 430.4955 1080.174Q429.883 1079.488 428.903 1079.488Q427.923 1079.488 427.3105 1080.223Q426.698 1080.958 426.551 1082.281Q426.453 1083.457 426.453 1085.172Q426.453 1086.299 426.6 1088.21Q426.796 1089.337 427.384 1089.974Q427.972 1090.611 428.903 1090.611Q429.834 1090.611 430.4465 1089.9495Q431.059 1089.288 431.255 1088.112Q431.353 1086.838 431.353 1085.172Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M451.345 1107.712V1074.588Q451.345 1074.343 451.5165 1074.1715Q451.688 1074 451.933 1074H457.666Q457.911 1074 458.0825 1074.1715Q458.254 1074.343 458.254 1074.588V1107.712Q458.254 1107.957 458.0825 1108.1285Q457.911 1108.3 457.666 1108.3H451.933Q451.688 1108.3 451.5165 1108.1285Q451.345 1107.957 451.345 1107.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M461.39 1076.401Q461.39 1074.686 462.468 1073.608Q463.546 1072.53 465.261 1072.53Q466.976 1072.53 468.0295 1073.608Q469.083 1074.686 469.083 1076.401Q469.083 1078.067 468.005 1079.1695Q466.927 1080.272 465.261 1080.272Q463.595 1080.272 462.4925 1079.1695Q461.39 1078.067 461.39 1076.401ZM461.88 1107.712V1083.702Q461.88 1083.457 462.0515 1083.2855Q462.223 1083.114 462.468 1083.114H468.201Q468.446 1083.114 468.6175 1083.2855Q468.789 1083.457 468.789 1083.702V1107.712Q468.789 1107.957 468.6175 1108.1285Q468.446 1108.3 468.201 1108.3H462.468Q462.223 1108.3 462.0515 1108.1285Q461.88 1107.957 461.88 1107.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M484.224 1083.702V1087.377Q484.224 1087.622 484.0525 1087.7935Q483.881 1087.965 483.636 1087.965H480.941Q480.696 1087.965 480.696 1088.21V1107.712Q480.696 1107.957 480.5245 1108.1285Q480.353 1108.3 480.108 1108.3H474.424Q474.179 1108.3 474.0075 1108.1285Q473.836 1107.957 473.836 1107.712V1088.21Q473.836 1087.965 473.591 1087.965H472.121Q471.876 1087.965 471.7045 1087.7935Q471.533 1087.622 471.533 1087.377V1083.702Q471.533 1083.457 471.7045 1083.2855Q471.876 1083.114 472.121 1083.114H473.591Q473.836 1083.114 473.836 1082.869V1081.546Q473.836 1077.136 476.0655 1075.4455Q478.295 1073.755 483.146 1073.853H483.342Q483.587 1073.853 483.7585 1074.0245Q483.93 1074.196 483.93 1074.441L483.881 1078.361Q483.881 1078.606 483.7095 1078.7775Q483.538 1078.949 483.293 1078.949H483.195Q480.696 1078.998 480.696 1081.987V1082.869Q480.696 1083.114 480.941 1083.114H483.636Q483.881 1083.114 484.0525 1083.2855Q484.224 1083.457 484.224 1083.702Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M504.706 1097.863H493.926Q493.681 1097.863 493.681 1098.108V1099.921Q493.681 1101.146 494.3425 1101.9545Q495.004 1102.763 496.033 1102.763Q496.964 1102.763 497.552 1102.1505Q498.14 1101.538 498.336 1100.607Q498.483 1100.117 498.973 1100.117L504.608 1100.411Q504.853 1100.411 505.0245 1100.5825Q505.196 1100.754 505.147 1101.048Q504.804 1104.821 502.5255 1106.7565Q500.247 1108.692 496.033 1108.692Q491.672 1108.692 489.222 1106.5115Q486.772 1104.331 486.772 1100.46V1090.954Q486.772 1087.23 489.2465 1084.976Q491.721 1082.722 496.033 1082.722Q500.345 1082.722 502.8195 1084.976Q505.294 1087.23 505.294 1090.954V1097.275Q505.294 1097.52 505.1225 1097.6915Q504.951 1097.863 504.706 1097.863ZM493.681 1091.444V1093.355Q493.681 1093.6 493.926 1093.6H498.14Q498.385 1093.6 498.385 1093.355V1091.444Q498.385 1090.219 497.7235 1089.435Q497.062 1088.651 496.033 1088.651Q495.004 1088.651 494.3425 1089.435Q493.681 1090.219 493.681 1091.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M517.936 1100.46V1090.954Q517.936 1087.23 520.4105 1084.976Q522.885 1082.722 527.197 1082.722Q531.509 1082.722 533.9835 1084.927Q536.458 1087.132 536.458 1090.66V1091.542Q536.458 1091.787 536.2865 1091.9585Q536.115 1092.13 535.87 1092.13L530.137 1092.375Q529.549 1092.375 529.549 1091.787V1091.199Q529.549 1090.121 528.8875 1089.386Q528.226 1088.651 527.197 1088.651Q526.119 1088.651 525.482 1089.435Q524.845 1090.219 524.845 1091.493V1099.921Q524.845 1101.195 525.482 1101.979Q526.119 1102.763 527.197 1102.763Q528.226 1102.763 528.8875 1102.0035Q529.549 1101.244 529.549 1100.215V1099.578Q529.549 1099.333 529.7205 1099.1615Q529.892 1098.99 530.137 1098.99L535.87 1099.039Q536.115 1099.039 536.2865 1099.2105Q536.458 1099.382 536.458 1099.627V1100.754Q536.458 1104.38 533.9835 1106.536Q531.509 1108.692 527.197 1108.692Q522.885 1108.692 520.4105 1106.487Q517.936 1104.282 517.936 1100.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M558.018 1090.905V1107.712Q558.018 1107.957 557.8465 1108.1285Q557.675 1108.3 557.43 1108.3H551.697Q551.452 1108.3 551.2805 1108.1285Q551.109 1107.957 551.109 1107.712V1106.634Q551.109 1106.487 551.011 1106.438Q550.913 1106.389 550.815 1106.536Q549.198 1108.594 545.817 1108.692Q542.975 1108.692 540.8925 1107.124Q538.81 1105.556 538.81 1101.146Q538.81 1096.589 541.3335 1094.874Q543.857 1093.159 548.61 1093.159H550.864Q551.109 1093.159 551.109 1092.914V1091.689Q551.109 1090.366 550.3985 1089.5085Q549.688 1088.651 548.61 1088.651Q547.777 1088.651 547.2135 1089.1655Q546.65 1089.68 546.503 1090.611Q546.454 1091.199 545.866 1091.199L539.986 1091.15Q539.398 1091.15 539.398 1090.562Q539.643 1086.985 542.191 1084.8535Q544.739 1082.722 548.659 1082.722Q552.824 1082.722 555.421 1084.976Q558.018 1087.23 558.018 1090.905ZM551.109 1100.558V1098.255Q551.109 1098.01 550.864 1098.01H548.855Q547.532 1098.01 546.7235 1098.7695Q545.915 1099.529 545.915 1100.852Q545.915 1102.077 546.5275 1102.714Q547.14 1103.351 548.169 1103.351Q549.296 1103.351 550.2025 1102.5915Q551.109 1101.832 551.109 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M574.727 1083.31Q575.119 1083.555 575.021 1084.045L574.09 1089.778Q574.041 1090.317 573.404 1090.17Q572.865 1089.974 572.081 1089.974Q571.346 1089.974 570.807 1090.17Q569.68 1090.366 568.994 1091.5175Q568.308 1092.669 568.308 1094.188V1107.663Q568.308 1107.908 568.1365 1108.0795Q567.965 1108.251 567.72 1108.251H561.987Q561.742 1108.251 561.5705 1108.0795Q561.399 1107.908 561.399 1107.663V1083.702Q561.399 1083.457 561.5705 1083.2855Q561.742 1083.114 561.987 1083.114H567.72Q567.965 1083.114 568.1365 1083.2855Q568.308 1083.457 568.308 1083.702V1085.613Q568.308 1085.809 568.3815 1085.8335Q568.455 1085.858 568.553 1085.711Q569.876 1082.82 572.669 1082.82Q573.992 1082.82 574.727 1083.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M589.035 1074H594.768Q595.013 1074 595.1845 1074.1715Q595.356 1074.343 595.356 1074.588V1107.712Q595.356 1107.957 595.1845 1108.1285Q595.013 1108.3 594.768 1108.3H589.035Q588.79 1108.3 588.6185 1108.1285Q588.447 1107.957 588.447 1107.712V1106.928Q588.447 1106.781 588.349 1106.7565Q588.251 1106.732 588.153 1106.83Q586.487 1108.692 583.743 1108.692Q580.362 1108.692 578.647 1106.5115Q576.932 1104.331 576.932 1100.46V1090.954Q576.932 1086.985 578.6715 1084.8535Q580.411 1082.722 583.743 1082.722Q584.821 1082.722 585.997 1083.1385Q587.173 1083.555 588.153 1084.633Q588.251 1084.731 588.349 1084.7065Q588.447 1084.682 588.447 1084.535V1074.588Q588.447 1074.343 588.6185 1074.1715Q588.79 1074 589.035 1074ZM588.447 1100.607V1090.807Q588.3 1089.827 587.663 1089.239Q587.026 1088.651 586.144 1088.651Q585.115 1088.651 584.478 1089.435Q583.841 1090.219 583.841 1091.444V1099.97Q583.841 1101.195 584.478 1101.979Q585.115 1102.763 586.144 1102.763Q587.026 1102.763 587.663 1102.175Q588.3 1101.587 588.447 1100.607Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M598.394 1101.342V1100.999Q598.394 1100.754 598.5655 1100.5825Q598.737 1100.411 598.982 1100.411H604.372Q604.617 1100.411 604.7885 1100.5825Q604.96 1100.754 604.96 1100.999V1101.146Q604.96 1102.175 605.695 1102.8365Q606.43 1103.498 607.508 1103.498Q608.488 1103.498 609.0515 1102.9345Q609.615 1102.371 609.615 1101.489Q609.615 1100.411 608.684 1099.7985Q607.753 1099.186 606.6015 1098.7695Q605.45 1098.353 605.009 1098.206Q602.314 1097.226 600.4765 1095.4865Q598.639 1093.747 598.639 1090.464Q598.639 1086.887 600.991 1084.829Q603.343 1082.771 607.263 1082.771Q611.33 1082.771 613.7065 1084.927Q616.083 1087.083 616.083 1090.758Q616.083 1091.003 615.9115 1091.1745Q615.74 1091.346 615.495 1091.346H610.252Q610.007 1091.346 609.8355 1091.1745Q609.664 1091.003 609.664 1090.758V1090.366Q609.664 1089.386 609.0515 1088.7735Q608.439 1088.161 607.459 1088.161Q606.43 1088.161 605.842 1088.8225Q605.254 1089.484 605.254 1090.366Q605.254 1091.542 606.2585 1092.2035Q607.263 1092.865 609.321 1093.649Q611.428 1094.433 612.9225 1095.2415Q614.417 1096.05 615.495 1097.5445Q616.573 1099.039 616.573 1101.293Q616.573 1104.674 614.0985 1106.6585Q611.624 1108.643 607.508 1108.643Q603.343 1108.643 600.8685 1106.6585Q598.394 1104.674 598.394 1101.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M619.023 1104.625Q619.023 1102.91 620.101 1101.832Q621.179 1100.754 622.894 1100.754Q624.609 1100.754 625.687 1101.832Q626.765 1102.91 626.765 1104.625Q626.765 1106.291 625.6625 1107.3935Q624.56 1108.496 622.894 1108.496Q621.228 1108.496 620.1255 1107.3935Q619.023 1106.291 619.023 1104.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M640.289 1107.712V1074.588Q640.289 1074.343 640.4605 1074.1715Q640.632 1074 640.877 1074H649.746Q654.205 1074 656.9 1076.597Q659.595 1079.194 659.595 1083.506V1098.794Q659.595 1103.106 656.9 1105.703Q654.205 1108.3 649.746 1108.3H640.877Q640.632 1108.3 640.4605 1108.1285Q640.289 1107.957 640.289 1107.712ZM647.443 1102.371 649.648 1102.322Q650.971 1102.273 651.804 1101.195Q652.637 1100.117 652.686 1098.353V1083.947Q652.686 1082.085 651.853 1081.007Q651.02 1079.929 649.599 1079.929H647.443Q647.198 1079.929 647.198 1080.174V1102.126Q647.198 1102.371 647.443 1102.371Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M662.927 1076.401Q662.927 1074.686 664.005 1073.608Q665.083 1072.53 666.798 1072.53Q668.513 1072.53 669.5665 1073.608Q670.62 1074.686 670.62 1076.401Q670.62 1078.067 669.542 1079.1695Q668.464 1080.272 666.798 1080.272Q665.132 1080.272 664.0295 1079.1695Q662.927 1078.067 662.927 1076.401ZM663.417 1107.712V1083.702Q663.417 1083.457 663.5885 1083.2855Q663.76 1083.114 664.005 1083.114H669.738Q669.983 1083.114 670.1545 1083.2855Q670.326 1083.457 670.326 1083.702V1107.712Q670.326 1107.957 670.1545 1108.1285Q669.983 1108.3 669.738 1108.3H664.005Q663.76 1108.3 663.5885 1108.1285Q663.417 1107.957 663.417 1107.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M673.364 1101.342V1100.999Q673.364 1100.754 673.5355 1100.5825Q673.707 1100.411 673.952 1100.411H679.342Q679.587 1100.411 679.7585 1100.5825Q679.93 1100.754 679.93 1100.999V1101.146Q679.93 1102.175 680.665 1102.8365Q681.4 1103.498 682.478 1103.498Q683.458 1103.498 684.0215 1102.9345Q684.585 1102.371 684.585 1101.489Q684.585 1100.411 683.654 1099.7985Q682.723 1099.186 681.5715 1098.7695Q680.42 1098.353 679.979 1098.206Q677.284 1097.226 675.4465 1095.4865Q673.609 1093.747 673.609 1090.464Q673.609 1086.887 675.961 1084.829Q678.313 1082.771 682.233 1082.771Q686.3 1082.771 688.6765 1084.927Q691.053 1087.083 691.053 1090.758Q691.053 1091.003 690.8815 1091.1745Q690.71 1091.346 690.465 1091.346H685.222Q684.977 1091.346 684.8055 1091.1745Q684.634 1091.003 684.634 1090.758V1090.366Q684.634 1089.386 684.0215 1088.7735Q683.409 1088.161 682.429 1088.161Q681.4 1088.161 680.812 1088.8225Q680.224 1089.484 680.224 1090.366Q680.224 1091.542 681.2285 1092.2035Q682.233 1092.865 684.291 1093.649Q686.398 1094.433 687.8925 1095.2415Q689.387 1096.05 690.465 1097.5445Q691.543 1099.039 691.543 1101.293Q691.543 1104.674 689.0685 1106.6585Q686.594 1108.643 682.478 1108.643Q678.313 1108.643 675.8385 1106.6585Q673.364 1104.674 673.364 1101.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M693.895 1100.46V1090.954Q693.895 1087.23 696.3695 1084.976Q698.844 1082.722 703.156 1082.722Q707.468 1082.722 709.9425 1084.927Q712.417 1087.132 712.417 1090.66V1091.542Q712.417 1091.787 712.2455 1091.9585Q712.074 1092.13 711.829 1092.13L706.096 1092.375Q705.508 1092.375 705.508 1091.787V1091.199Q705.508 1090.121 704.8465 1089.386Q704.185 1088.651 703.156 1088.651Q702.078 1088.651 701.441 1089.435Q700.804 1090.219 700.804 1091.493V1099.921Q700.804 1101.195 701.441 1101.979Q702.078 1102.763 703.156 1102.763Q704.185 1102.763 704.8465 1102.0035Q705.508 1101.244 705.508 1100.215V1099.578Q705.508 1099.333 705.6795 1099.1615Q705.851 1098.99 706.096 1098.99L711.829 1099.039Q712.074 1099.039 712.2455 1099.2105Q712.417 1099.382 712.417 1099.627V1100.754Q712.417 1104.38 709.9425 1106.536Q707.468 1108.692 703.156 1108.692Q698.844 1108.692 696.3695 1106.487Q693.895 1104.282 693.895 1100.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M733.977 1090.905V1107.712Q733.977 1107.957 733.8055 1108.1285Q733.634 1108.3 733.389 1108.3H727.656Q727.411 1108.3 727.2395 1108.1285Q727.068 1107.957 727.068 1107.712V1106.634Q727.068 1106.487 726.97 1106.438Q726.872 1106.389 726.774 1106.536Q725.157 1108.594 721.776 1108.692Q718.934 1108.692 716.8515 1107.124Q714.769 1105.556 714.769 1101.146Q714.769 1096.589 717.2925 1094.874Q719.816 1093.159 724.569 1093.159H726.823Q727.068 1093.159 727.068 1092.914V1091.689Q727.068 1090.366 726.3575 1089.5085Q725.647 1088.651 724.569 1088.651Q723.736 1088.651 723.1725 1089.1655Q722.609 1089.68 722.462 1090.611Q722.413 1091.199 721.825 1091.199L715.945 1091.15Q715.357 1091.15 715.357 1090.562Q715.602 1086.985 718.15 1084.8535Q720.698 1082.722 724.618 1082.722Q728.783 1082.722 731.38 1084.976Q733.977 1087.23 733.977 1090.905ZM727.068 1100.558V1098.255Q727.068 1098.01 726.823 1098.01H724.814Q723.491 1098.01 722.6825 1098.7695Q721.874 1099.529 721.874 1100.852Q721.874 1102.077 722.4865 1102.714Q723.099 1103.351 724.128 1103.351Q725.255 1103.351 726.1615 1102.5915Q727.068 1101.832 727.068 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M750.686 1083.31Q751.078 1083.555 750.98 1084.045L750.049 1089.778Q750 1090.317 749.363 1090.17Q748.824 1089.974 748.04 1089.974Q747.305 1089.974 746.766 1090.17Q745.639 1090.366 744.953 1091.5175Q744.267 1092.669 744.267 1094.188V1107.663Q744.267 1107.908 744.0955 1108.0795Q743.924 1108.251 743.679 1108.251H737.946Q737.701 1108.251 737.5295 1108.0795Q737.358 1107.908 737.358 1107.663V1083.702Q737.358 1083.457 737.5295 1083.2855Q737.701 1083.114 737.946 1083.114H743.679Q743.924 1083.114 744.0955 1083.2855Q744.267 1083.457 744.267 1083.702V1085.613Q744.267 1085.809 744.3405 1085.8335Q744.414 1085.858 744.512 1085.711Q745.835 1082.82 748.628 1082.82Q749.951 1082.82 750.686 1083.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M764.994 1074H770.727Q770.972 1074 771.1435 1074.1715Q771.315 1074.343 771.315 1074.588V1107.712Q771.315 1107.957 771.1435 1108.1285Q770.972 1108.3 770.727 1108.3H764.994Q764.749 1108.3 764.5775 1108.1285Q764.406 1107.957 764.406 1107.712V1106.928Q764.406 1106.781 764.308 1106.7565Q764.21 1106.732 764.112 1106.83Q762.446 1108.692 759.702 1108.692Q756.321 1108.692 754.606 1106.5115Q752.891 1104.331 752.891 1100.46V1090.954Q752.891 1086.985 754.6305 1084.8535Q756.37 1082.722 759.702 1082.722Q760.78 1082.722 761.956 1083.1385Q763.132 1083.555 764.112 1084.633Q764.21 1084.731 764.308 1084.7065Q764.406 1084.682 764.406 1084.535V1074.588Q764.406 1074.343 764.5775 1074.1715Q764.749 1074 764.994 1074ZM764.406 1100.607V1090.807Q764.259 1089.827 763.622 1089.239Q762.985 1088.651 762.103 1088.651Q761.074 1088.651 760.437 1089.435Q759.8 1090.219 759.8 1091.444V1099.97Q759.8 1101.195 760.437 1101.979Q761.074 1102.763 762.103 1102.763Q762.985 1102.763 763.622 1102.175Q764.259 1101.587 764.406 1100.607Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M803.312 1090.905V1107.712Q803.312 1107.957 803.1405 1108.1285Q802.969 1108.3 802.724 1108.3H796.991Q796.746 1108.3 796.5745 1108.1285Q796.403 1107.957 796.403 1107.712V1106.634Q796.403 1106.487 796.305 1106.438Q796.207 1106.389 796.109 1106.536Q794.492 1108.594 791.111 1108.692Q788.269 1108.692 786.1865 1107.124Q784.104 1105.556 784.104 1101.146Q784.104 1096.589 786.6275 1094.874Q789.151 1093.159 793.904 1093.159H796.158Q796.403 1093.159 796.403 1092.914V1091.689Q796.403 1090.366 795.6925 1089.5085Q794.982 1088.651 793.904 1088.651Q793.071 1088.651 792.5075 1089.1655Q791.944 1089.68 791.797 1090.611Q791.748 1091.199 791.16 1091.199L785.28 1091.15Q784.692 1091.15 784.692 1090.562Q784.937 1086.985 787.485 1084.8535Q790.033 1082.722 793.953 1082.722Q798.118 1082.722 800.715 1084.976Q803.312 1087.23 803.312 1090.905ZM796.403 1100.558V1098.255Q796.403 1098.01 796.158 1098.01H794.149Q792.826 1098.01 792.0175 1098.7695Q791.209 1099.529 791.209 1100.852Q791.209 1102.077 791.8215 1102.714Q792.434 1103.351 793.463 1103.351Q794.59 1103.351 795.4965 1102.5915Q796.403 1101.832 796.403 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M211.686 1133H217.37Q217.615 1133 217.7865 1133.1715Q217.958 1133.343 217.958 1133.588V1166.712Q217.958 1166.957 217.7865 1167.1285Q217.615 1167.3 217.37 1167.3H210.902Q210.412 1167.3 210.265 1166.81L204.189 1147.847Q204.14 1147.7 204.0175 1147.7245Q203.895 1147.749 203.895 1147.896L203.944 1166.712Q203.944 1166.957 203.7725 1167.1285Q203.601 1167.3 203.356 1167.3H197.672Q197.427 1167.3 197.2555 1167.1285Q197.084 1166.957 197.084 1166.712V1133.588Q197.084 1133.343 197.2555 1133.1715Q197.427 1133 197.672 1133H204.091Q204.581 1133 204.728 1133.49L210.853 1152.453Q210.902 1152.6 211.0245 1152.5755Q211.147 1152.551 211.147 1152.404L211.098 1133.588Q211.098 1133.343 211.2695 1133.1715Q211.441 1133 211.686 1133Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M221.633 1159.46V1149.954Q221.633 1146.23 224.132 1143.976Q226.631 1141.722 230.943 1141.722Q235.304 1141.722 237.803 1143.976Q240.302 1146.23 240.302 1149.954V1159.46Q240.302 1163.282 237.8275 1165.487Q235.353 1167.692 230.943 1167.692Q226.582 1167.692 224.1075 1165.487Q221.633 1163.282 221.633 1159.46ZM233.393 1158.921V1150.444Q233.393 1149.219 232.707 1148.435Q232.021 1147.651 230.943 1147.651Q229.865 1147.651 229.2035 1148.435Q228.542 1149.219 228.542 1150.444V1158.921Q228.542 1160.146 229.2035 1160.93Q229.865 1161.714 230.943 1161.714Q232.021 1161.714 232.707 1160.93Q233.393 1160.146 233.393 1158.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M262.009 1150.101V1166.712Q262.009 1166.957 261.8375 1167.1285Q261.666 1167.3 261.421 1167.3H255.688Q255.443 1167.3 255.2715 1167.1285Q255.1 1166.957 255.1 1166.712V1150.64Q255.1 1149.219 254.5365 1148.435Q253.973 1147.651 252.895 1147.651Q251.768 1147.651 251.1555 1148.4595Q250.543 1149.268 250.543 1150.738V1166.712Q250.543 1166.957 250.3715 1167.1285Q250.2 1167.3 249.955 1167.3H244.222Q243.977 1167.3 243.8055 1167.1285Q243.634 1166.957 243.634 1166.712V1142.702Q243.634 1142.457 243.8055 1142.2855Q243.977 1142.114 244.222 1142.114H249.955Q250.2 1142.114 250.3715 1142.2855Q250.543 1142.457 250.543 1142.702V1143.633Q250.543 1143.78 250.6655 1143.78Q250.788 1143.78 250.984 1143.584Q252.552 1141.722 255.345 1141.722Q258.677 1141.722 260.343 1143.927Q262.009 1146.132 262.009 1150.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M264.851 1155.197V1150.444Q264.851 1150.199 265.0225 1150.0275Q265.194 1149.856 265.439 1149.856H278.13Q278.375 1149.856 278.5465 1150.0275Q278.718 1150.199 278.718 1150.444V1155.197Q278.718 1155.442 278.5465 1155.6135Q278.375 1155.785 278.13 1155.785H265.439Q265.194 1155.785 265.0225 1155.6135Q264.851 1155.442 264.851 1155.197Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M281.56 1158.039V1142.163Q281.56 1137.802 284.2305 1135.205Q286.901 1132.608 291.311 1132.608Q295.77 1132.608 298.4405 1135.205Q301.111 1137.802 301.111 1142.163V1142.702Q301.111 1142.947 300.9395 1143.1185Q300.768 1143.29 300.523 1143.29L294.79 1143.535Q294.202 1143.535 294.202 1142.996V1141.722Q294.202 1140.301 293.418 1139.419Q292.634 1138.537 291.311 1138.537Q290.037 1138.537 289.253 1139.419Q288.469 1140.301 288.469 1141.722V1158.627Q288.469 1160.048 289.253 1160.9055Q290.037 1161.763 291.311 1161.763Q292.634 1161.763 293.418 1160.9055Q294.202 1160.048 294.202 1158.627V1157.304Q294.202 1157.059 294.3735 1156.8875Q294.545 1156.716 294.79 1156.716L300.523 1156.961Q300.768 1156.961 300.9395 1157.1325Q301.111 1157.304 301.111 1157.549V1158.039Q301.111 1162.449 298.416 1165.0705Q295.721 1167.692 291.311 1167.692Q286.901 1167.692 284.2305 1165.0705Q281.56 1162.449 281.56 1158.039Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M304.149 1159.46V1149.954Q304.149 1146.23 306.648 1143.976Q309.147 1141.722 313.459 1141.722Q317.82 1141.722 320.319 1143.976Q322.818 1146.23 322.818 1149.954V1159.46Q322.818 1163.282 320.3435 1165.487Q317.869 1167.692 313.459 1167.692Q309.098 1167.692 306.6235 1165.487Q304.149 1163.282 304.149 1159.46ZM315.909 1158.921V1150.444Q315.909 1149.219 315.223 1148.435Q314.537 1147.651 313.459 1147.651Q312.381 1147.651 311.7195 1148.435Q311.058 1149.219 311.058 1150.444V1158.921Q311.058 1160.146 311.7195 1160.93Q312.381 1161.714 313.459 1161.714Q314.537 1161.714 315.223 1160.93Q315.909 1160.146 315.909 1158.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M355.697 1150.297V1166.712Q355.697 1166.957 355.5255 1167.1285Q355.354 1167.3 355.109 1167.3H349.376Q349.131 1167.3 348.9595 1167.1285Q348.788 1166.957 348.788 1166.712V1150.738Q348.788 1149.268 348.2 1148.4595Q347.612 1147.651 346.632 1147.651Q345.554 1147.651 344.9415 1148.4595Q344.329 1149.268 344.329 1150.738V1166.712Q344.329 1166.957 344.1575 1167.1285Q343.986 1167.3 343.741 1167.3H338.057Q337.812 1167.3 337.6405 1167.1285Q337.469 1166.957 337.469 1166.712V1150.738Q337.469 1149.268 336.881 1148.4595Q336.293 1147.651 335.313 1147.651Q334.235 1147.651 333.6225 1148.4595Q333.01 1149.268 333.01 1150.738V1166.712Q333.01 1166.957 332.8385 1167.1285Q332.667 1167.3 332.422 1167.3H326.689Q326.444 1167.3 326.2725 1167.1285Q326.101 1166.957 326.101 1166.712V1142.702Q326.101 1142.457 326.2725 1142.2855Q326.444 1142.114 326.689 1142.114H332.422Q332.667 1142.114 332.8385 1142.2855Q333.01 1142.457 333.01 1142.702V1143.339Q333.01 1143.486 333.108 1143.535Q333.206 1143.584 333.304 1143.486Q334.284 1142.506 335.46 1142.114Q336.636 1141.722 337.714 1141.722Q341.536 1141.722 343.202 1144.76L343.3 1144.809Q343.447 1144.809 343.643 1144.515Q344.672 1142.947 346.1175 1142.3345Q347.563 1141.722 349.033 1141.722Q352.365 1141.722 354.031 1143.976Q355.697 1146.23 355.697 1150.297Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M377.649 1149.954V1159.46Q377.649 1163.331 375.934 1165.5115Q374.219 1167.692 370.838 1167.692Q368.094 1167.692 366.428 1165.83Q366.33 1165.732 366.232 1165.7565Q366.134 1165.781 366.134 1165.928V1166.712Q366.134 1166.957 365.9625 1167.1285Q365.791 1167.3 365.546 1167.3H359.813Q359.568 1167.3 359.3965 1167.1285Q359.225 1166.957 359.225 1166.712V1133.588Q359.225 1133.343 359.3965 1133.1715Q359.568 1133 359.813 1133H365.546Q365.791 1133 365.9625 1133.1715Q366.134 1133.343 366.134 1133.588V1143.535Q366.134 1143.633 366.232 1143.633Q366.428 1143.633 366.624 1143.388Q368.29 1141.722 370.838 1141.722Q374.17 1141.722 375.9095 1143.8535Q377.649 1145.985 377.649 1149.954ZM368.437 1147.651Q367.555 1147.651 366.918 1148.239Q366.281 1148.827 366.134 1149.807V1159.607Q366.281 1160.587 366.918 1161.175Q367.555 1161.763 368.437 1161.763Q369.466 1161.763 370.103 1160.979Q370.74 1160.195 370.74 1158.97V1150.444Q370.74 1149.219 370.103 1148.435Q369.466 1147.651 368.437 1147.651Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M399.503 1149.905V1166.712Q399.503 1166.957 399.3315 1167.1285Q399.16 1167.3 398.915 1167.3H393.182Q392.937 1167.3 392.7655 1167.1285Q392.594 1166.957 392.594 1166.712V1165.634Q392.594 1165.487 392.496 1165.438Q392.398 1165.389 392.3 1165.536Q390.683 1167.594 387.302 1167.692Q384.46 1167.692 382.3775 1166.124Q380.295 1164.556 380.295 1160.146Q380.295 1155.589 382.8185 1153.874Q385.342 1152.159 390.095 1152.159H392.349Q392.594 1152.159 392.594 1151.914V1150.689Q392.594 1149.366 391.8835 1148.5085Q391.173 1147.651 390.095 1147.651Q389.262 1147.651 388.6985 1148.1655Q388.135 1148.68 387.988 1149.611Q387.939 1150.199 387.351 1150.199L381.471 1150.15Q380.883 1150.15 380.883 1149.562Q381.128 1145.985 383.676 1143.8535Q386.224 1141.722 390.144 1141.722Q394.309 1141.722 396.906 1143.976Q399.503 1146.23 399.503 1149.905ZM392.594 1159.558V1157.255Q392.594 1157.01 392.349 1157.01H390.34Q389.017 1157.01 388.2085 1157.7695Q387.4 1158.529 387.4 1159.852Q387.4 1161.077 388.0125 1161.714Q388.625 1162.351 389.654 1162.351Q390.781 1162.351 391.6875 1161.5915Q392.594 1160.832 392.594 1159.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M413.762 1146.965H411.018Q410.773 1146.965 410.773 1147.21V1158.872Q410.773 1160.293 411.312 1160.832Q411.851 1161.371 412.929 1161.322H413.272Q413.517 1161.322 413.6885 1161.4935Q413.86 1161.665 413.86 1161.91V1166.712Q413.86 1166.957 413.6885 1167.1285Q413.517 1167.3 413.272 1167.3H411.312Q407.735 1167.3 405.922 1166.0995Q404.109 1164.899 404.109 1161.518V1147.21Q404.109 1146.965 403.864 1146.965H402.247Q402.002 1146.965 401.8305 1146.7935Q401.659 1146.622 401.659 1146.377V1142.702Q401.659 1142.457 401.8305 1142.2855Q402.002 1142.114 402.247 1142.114H403.864Q404.109 1142.114 404.109 1141.869V1136.43Q404.109 1136.185 404.2805 1136.0135Q404.452 1135.842 404.697 1135.842H410.185Q410.43 1135.842 410.6015 1136.0135Q410.773 1136.185 410.773 1136.43V1141.869Q410.773 1142.114 411.018 1142.114H413.762Q414.007 1142.114 414.1785 1142.2855Q414.35 1142.457 414.35 1142.702V1146.377Q414.35 1146.622 414.1785 1146.7935Q414.007 1146.965 413.762 1146.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M426.6 1159.46V1149.954Q426.6 1146.23 429.0745 1143.976Q431.549 1141.722 435.861 1141.722Q440.173 1141.722 442.6475 1143.927Q445.122 1146.132 445.122 1149.66V1150.542Q445.122 1150.787 444.9505 1150.9585Q444.779 1151.13 444.534 1151.13L438.801 1151.375Q438.213 1151.375 438.213 1150.787V1150.199Q438.213 1149.121 437.5515 1148.386Q436.89 1147.651 435.861 1147.651Q434.783 1147.651 434.146 1148.435Q433.509 1149.219 433.509 1150.493V1158.921Q433.509 1160.195 434.146 1160.979Q434.783 1161.763 435.861 1161.763Q436.89 1161.763 437.5515 1161.0035Q438.213 1160.244 438.213 1159.215V1158.578Q438.213 1158.333 438.3845 1158.1615Q438.556 1157.99 438.801 1157.99L444.534 1158.039Q444.779 1158.039 444.9505 1158.2105Q445.122 1158.382 445.122 1158.627V1159.754Q445.122 1163.38 442.6475 1165.536Q440.173 1167.692 435.861 1167.692Q431.549 1167.692 429.0745 1165.487Q426.6 1163.282 426.6 1159.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M466.682 1149.905V1166.712Q466.682 1166.957 466.5105 1167.1285Q466.339 1167.3 466.094 1167.3H460.361Q460.116 1167.3 459.9445 1167.1285Q459.773 1166.957 459.773 1166.712V1165.634Q459.773 1165.487 459.675 1165.438Q459.577 1165.389 459.479 1165.536Q457.862 1167.594 454.481 1167.692Q451.639 1167.692 449.5565 1166.124Q447.474 1164.556 447.474 1160.146Q447.474 1155.589 449.9975 1153.874Q452.521 1152.159 457.274 1152.159H459.528Q459.773 1152.159 459.773 1151.914V1150.689Q459.773 1149.366 459.0625 1148.5085Q458.352 1147.651 457.274 1147.651Q456.441 1147.651 455.8775 1148.1655Q455.314 1148.68 455.167 1149.611Q455.118 1150.199 454.53 1150.199L448.65 1150.15Q448.062 1150.15 448.062 1149.562Q448.307 1145.985 450.855 1143.8535Q453.403 1141.722 457.323 1141.722Q461.488 1141.722 464.085 1143.976Q466.682 1146.23 466.682 1149.905ZM459.773 1159.558V1157.255Q459.773 1157.01 459.528 1157.01H457.519Q456.196 1157.01 455.3875 1157.7695Q454.579 1158.529 454.579 1159.852Q454.579 1161.077 455.1915 1161.714Q455.804 1162.351 456.833 1162.351Q457.96 1162.351 458.8665 1161.5915Q459.773 1160.832 459.773 1159.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M483.391 1142.31Q483.783 1142.555 483.685 1143.045L482.754 1148.778Q482.705 1149.317 482.068 1149.17Q481.529 1148.974 480.745 1148.974Q480.01 1148.974 479.471 1149.17Q478.344 1149.366 477.658 1150.5175Q476.972 1151.669 476.972 1153.188V1166.663Q476.972 1166.908 476.8005 1167.0795Q476.629 1167.251 476.384 1167.251H470.651Q470.406 1167.251 470.2345 1167.0795Q470.063 1166.908 470.063 1166.663V1142.702Q470.063 1142.457 470.2345 1142.2855Q470.406 1142.114 470.651 1142.114H476.384Q476.629 1142.114 476.8005 1142.2855Q476.972 1142.457 476.972 1142.702V1144.613Q476.972 1144.809 477.0455 1144.8335Q477.119 1144.858 477.217 1144.711Q478.54 1141.82 481.333 1141.82Q482.656 1141.82 483.391 1142.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M497.699 1133H503.432Q503.677 1133 503.8485 1133.1715Q504.02 1133.343 504.02 1133.588V1166.712Q504.02 1166.957 503.8485 1167.1285Q503.677 1167.3 503.432 1167.3H497.699Q497.454 1167.3 497.2825 1167.1285Q497.111 1166.957 497.111 1166.712V1165.928Q497.111 1165.781 497.013 1165.7565Q496.915 1165.732 496.817 1165.83Q495.151 1167.692 492.407 1167.692Q489.026 1167.692 487.311 1165.5115Q485.596 1163.331 485.596 1159.46V1149.954Q485.596 1145.985 487.3355 1143.8535Q489.075 1141.722 492.407 1141.722Q493.485 1141.722 494.661 1142.1385Q495.837 1142.555 496.817 1143.633Q496.915 1143.731 497.013 1143.7065Q497.111 1143.682 497.111 1143.535V1133.588Q497.111 1133.343 497.2825 1133.1715Q497.454 1133 497.699 1133ZM497.111 1159.607V1149.807Q496.964 1148.827 496.327 1148.239Q495.69 1147.651 494.808 1147.651Q493.779 1147.651 493.142 1148.435Q492.505 1149.219 492.505 1150.444V1158.97Q492.505 1160.195 493.142 1160.979Q493.779 1161.763 494.808 1161.763Q495.69 1161.763 496.327 1161.175Q496.964 1160.587 497.111 1159.607Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M517.152 1135.401Q517.152 1133.686 518.23 1132.608Q519.308 1131.53 521.023 1131.53Q522.738 1131.53 523.7915 1132.608Q524.845 1133.686 524.845 1135.401Q524.845 1137.067 523.767 1138.1695Q522.689 1139.272 521.023 1139.272Q519.357 1139.272 518.2545 1138.1695Q517.152 1137.067 517.152 1135.401ZM517.642 1166.712V1142.702Q517.642 1142.457 517.8135 1142.2855Q517.985 1142.114 518.23 1142.114H523.963Q524.208 1142.114 524.3795 1142.2855Q524.551 1142.457 524.551 1142.702V1166.712Q524.551 1166.957 524.3795 1167.1285Q524.208 1167.3 523.963 1167.3H518.23Q517.985 1167.3 517.8135 1167.1285Q517.642 1166.957 517.642 1166.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M546.65 1150.101V1166.712Q546.65 1166.957 546.4785 1167.1285Q546.307 1167.3 546.062 1167.3H540.329Q540.084 1167.3 539.9125 1167.1285Q539.741 1166.957 539.741 1166.712V1150.64Q539.741 1149.219 539.1775 1148.435Q538.614 1147.651 537.536 1147.651Q536.409 1147.651 535.7965 1148.4595Q535.184 1149.268 535.184 1150.738V1166.712Q535.184 1166.957 535.0125 1167.1285Q534.841 1167.3 534.596 1167.3H528.863Q528.618 1167.3 528.4465 1167.1285Q528.275 1166.957 528.275 1166.712V1142.702Q528.275 1142.457 528.4465 1142.2855Q528.618 1142.114 528.863 1142.114H534.596Q534.841 1142.114 535.0125 1142.2855Q535.184 1142.457 535.184 1142.702V1143.633Q535.184 1143.78 535.3065 1143.78Q535.429 1143.78 535.625 1143.584Q537.193 1141.722 539.986 1141.722Q543.318 1141.722 544.984 1143.927Q546.65 1146.132 546.65 1150.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M578.598 1149.905V1159.46Q578.598 1163.429 576.834 1165.5605Q575.07 1167.692 571.738 1167.692Q570.66 1167.692 569.484 1167.2755Q568.308 1166.859 567.328 1165.781Q567.23 1165.634 567.132 1165.683Q567.034 1165.732 567.034 1165.879V1175.826Q567.034 1176.071 566.8625 1176.2425Q566.691 1176.414 566.446 1176.414H560.713Q560.468 1176.414 560.2965 1176.2425Q560.125 1176.071 560.125 1175.826V1142.702Q560.125 1142.457 560.2965 1142.2855Q560.468 1142.114 560.713 1142.114H566.446Q566.691 1142.114 566.8625 1142.2855Q567.034 1142.457 567.034 1142.702V1143.486Q567.034 1143.584 567.132 1143.584Q567.328 1143.584 567.524 1143.339Q569.19 1141.722 571.738 1141.722Q575.119 1141.722 576.8585 1143.9025Q578.598 1146.083 578.598 1149.905ZM569.337 1147.602Q568.308 1147.602 567.671 1148.386Q567.034 1149.17 567.034 1150.444V1158.921Q567.034 1160.195 567.671 1160.979Q568.308 1161.763 569.337 1161.763Q570.415 1161.763 571.052 1160.979Q571.689 1160.195 571.689 1158.921V1150.444Q571.689 1149.17 571.052 1148.386Q570.415 1147.602 569.337 1147.602Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M581.734 1166.712V1133.588Q581.734 1133.343 581.9055 1133.1715Q582.077 1133 582.322 1133H588.055Q588.3 1133 588.4715 1133.1715Q588.643 1133.343 588.643 1133.588V1166.712Q588.643 1166.957 588.4715 1167.1285Q588.3 1167.3 588.055 1167.3H582.322Q582.077 1167.3 581.9055 1167.1285Q581.734 1166.957 581.734 1166.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M610.644 1149.905V1166.712Q610.644 1166.957 610.4725 1167.1285Q610.301 1167.3 610.056 1167.3H604.323Q604.078 1167.3 603.9065 1167.1285Q603.735 1166.957 603.735 1166.712V1165.634Q603.735 1165.487 603.637 1165.438Q603.539 1165.389 603.441 1165.536Q601.824 1167.594 598.443 1167.692Q595.601 1167.692 593.5185 1166.124Q591.436 1164.556 591.436 1160.146Q591.436 1155.589 593.9595 1153.874Q596.483 1152.159 601.236 1152.159H603.49Q603.735 1152.159 603.735 1151.914V1150.689Q603.735 1149.366 603.0245 1148.5085Q602.314 1147.651 601.236 1147.651Q600.403 1147.651 599.8395 1148.1655Q599.276 1148.68 599.129 1149.611Q599.08 1150.199 598.492 1150.199L592.612 1150.15Q592.024 1150.15 592.024 1149.562Q592.269 1145.985 594.817 1143.8535Q597.365 1141.722 601.285 1141.722Q605.45 1141.722 608.047 1143.976Q610.644 1146.23 610.644 1149.905ZM603.735 1159.558V1157.255Q603.735 1157.01 603.49 1157.01H601.481Q600.158 1157.01 599.3495 1157.7695Q598.541 1158.529 598.541 1159.852Q598.541 1161.077 599.1535 1161.714Q599.766 1162.351 600.795 1162.351Q601.922 1162.351 602.8285 1161.5915Q603.735 1160.832 603.735 1159.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M613.731 1176.463V1171.955Q613.731 1171.367 614.172 1171.367Q616.72 1171.318 617.798 1170.5585Q618.876 1169.799 619.023 1167.447L618.974 1167.153L612.8 1142.702V1142.506Q612.8 1142.065 613.339 1142.065H619.513Q620.101 1142.065 620.15 1142.604L622.404 1157.157Q622.453 1157.353 622.551 1157.353Q622.649 1157.353 622.698 1157.157L624.854 1142.604Q624.903 1142.065 625.491 1142.065L631.665 1142.163Q632.351 1142.163 632.204 1142.8L625.736 1168.231Q624.756 1171.808 623.6535 1173.5965Q622.551 1175.385 620.4195 1176.218Q618.288 1177.051 614.27 1177.051H614.025Q613.927 1177.051 613.829 1176.8795Q613.731 1176.708 613.731 1176.463Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M634.507 1163.625Q634.507 1161.91 635.585 1160.832Q636.663 1159.754 638.378 1159.754Q640.093 1159.754 641.171 1160.832Q642.249 1161.91 642.249 1163.625Q642.249 1165.291 641.1465 1166.3935Q640.044 1167.496 638.378 1167.496Q636.712 1167.496 635.6095 1166.3935Q634.507 1165.291 634.507 1163.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M673.168 1138.929H662.927Q662.682 1138.929 662.682 1139.174V1146.916Q662.682 1147.161 662.927 1147.161H668.807Q669.052 1147.161 669.2235 1147.3325Q669.395 1147.504 669.395 1147.749V1152.502Q669.395 1152.747 669.2235 1152.9185Q669.052 1153.09 668.807 1153.09H662.927Q662.682 1153.09 662.682 1153.335V1161.126Q662.682 1161.371 662.927 1161.371H673.168Q673.413 1161.371 673.5845 1161.5425Q673.756 1161.714 673.756 1161.959V1166.712Q673.756 1166.957 673.5845 1167.1285Q673.413 1167.3 673.168 1167.3H656.361Q656.116 1167.3 655.9445 1167.1285Q655.773 1166.957 655.773 1166.712V1133.588Q655.773 1133.343 655.9445 1133.1715Q656.116 1133 656.361 1133H673.168Q673.413 1133 673.5845 1133.1715Q673.756 1133.343 673.756 1133.588V1138.341Q673.756 1138.586 673.5845 1138.7575Q673.413 1138.929 673.168 1138.929Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M706.488 1150.297V1166.712Q706.488 1166.957 706.3165 1167.1285Q706.145 1167.3 705.9 1167.3H700.167Q699.922 1167.3 699.7505 1167.1285Q699.579 1166.957 699.579 1166.712V1150.738Q699.579 1149.268 698.991 1148.4595Q698.403 1147.651 697.423 1147.651Q696.345 1147.651 695.7325 1148.4595Q695.12 1149.268 695.12 1150.738V1166.712Q695.12 1166.957 694.9485 1167.1285Q694.777 1167.3 694.532 1167.3H688.848Q688.603 1167.3 688.4315 1167.1285Q688.26 1166.957 688.26 1166.712V1150.738Q688.26 1149.268 687.672 1148.4595Q687.084 1147.651 686.104 1147.651Q685.026 1147.651 684.4135 1148.4595Q683.801 1149.268 683.801 1150.738V1166.712Q683.801 1166.957 683.6295 1167.1285Q683.458 1167.3 683.213 1167.3H677.48Q677.235 1167.3 677.0635 1167.1285Q676.892 1166.957 676.892 1166.712V1142.702Q676.892 1142.457 677.0635 1142.2855Q677.235 1142.114 677.48 1142.114H683.213Q683.458 1142.114 683.6295 1142.2855Q683.801 1142.457 683.801 1142.702V1143.339Q683.801 1143.486 683.899 1143.535Q683.997 1143.584 684.095 1143.486Q685.075 1142.506 686.251 1142.114Q687.427 1141.722 688.505 1141.722Q692.327 1141.722 693.993 1144.76L694.091 1144.809Q694.238 1144.809 694.434 1144.515Q695.463 1142.947 696.9085 1142.3345Q698.354 1141.722 699.824 1141.722Q703.156 1141.722 704.822 1143.976Q706.488 1146.23 706.488 1150.297Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M728.636 1149.905V1159.46Q728.636 1163.429 726.872 1165.5605Q725.108 1167.692 721.776 1167.692Q720.698 1167.692 719.522 1167.2755Q718.346 1166.859 717.366 1165.781Q717.268 1165.634 717.17 1165.683Q717.072 1165.732 717.072 1165.879V1175.826Q717.072 1176.071 716.9005 1176.2425Q716.729 1176.414 716.484 1176.414H710.751Q710.506 1176.414 710.3345 1176.2425Q710.163 1176.071 710.163 1175.826V1142.702Q710.163 1142.457 710.3345 1142.2855Q710.506 1142.114 710.751 1142.114H716.484Q716.729 1142.114 716.9005 1142.2855Q717.072 1142.457 717.072 1142.702V1143.486Q717.072 1143.584 717.17 1143.584Q717.366 1143.584 717.562 1143.339Q719.228 1141.722 721.776 1141.722Q725.157 1141.722 726.8965 1143.9025Q728.636 1146.083 728.636 1149.905ZM719.375 1147.602Q718.346 1147.602 717.709 1148.386Q717.072 1149.17 717.072 1150.444V1158.921Q717.072 1160.195 717.709 1160.979Q718.346 1161.763 719.375 1161.763Q720.453 1161.763 721.09 1160.979Q721.727 1160.195 721.727 1158.921V1150.444Q721.727 1149.17 721.09 1148.386Q720.453 1147.602 719.375 1147.602Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M731.625 1159.46V1149.954Q731.625 1146.23 734.124 1143.976Q736.623 1141.722 740.935 1141.722Q745.296 1141.722 747.795 1143.976Q750.294 1146.23 750.294 1149.954V1159.46Q750.294 1163.282 747.8195 1165.487Q745.345 1167.692 740.935 1167.692Q736.574 1167.692 734.0995 1165.487Q731.625 1163.282 731.625 1159.46ZM743.385 1158.921V1150.444Q743.385 1149.219 742.699 1148.435Q742.013 1147.651 740.935 1147.651Q739.857 1147.651 739.1955 1148.435Q738.534 1149.219 738.534 1150.444V1158.921Q738.534 1160.146 739.1955 1160.93Q739.857 1161.714 740.935 1161.714Q742.013 1161.714 742.699 1160.93Q743.385 1160.146 743.385 1158.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M757.84 1166.761 752.548 1142.702V1142.506Q752.548 1142.065 753.087 1142.065H758.526Q759.114 1142.065 759.163 1142.604L761.27 1156.03Q761.319 1156.177 761.417 1156.177Q761.515 1156.177 761.564 1156.03L763.72 1142.604Q763.769 1142.065 764.357 1142.065H769.208Q769.796 1142.065 769.845 1142.604L772.148 1156.079Q772.197 1156.226 772.295 1156.2015Q772.393 1156.177 772.442 1156.03L774.5 1142.604Q774.549 1142.065 775.137 1142.065L780.527 1142.163Q781.164 1142.163 781.017 1142.8L775.774 1166.761Q775.676 1167.3 775.137 1167.3H769.551Q768.963 1167.3 768.914 1166.761L766.807 1154.315Q766.758 1154.168 766.66 1154.168Q766.562 1154.168 766.513 1154.315L764.504 1166.761Q764.455 1167.3 763.867 1167.3H758.477Q757.938 1167.3 757.84 1166.761Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M801.254 1156.863H790.474Q790.229 1156.863 790.229 1157.108V1158.921Q790.229 1160.146 790.8905 1160.9545Q791.552 1161.763 792.581 1161.763Q793.512 1161.763 794.1 1161.1505Q794.688 1160.538 794.884 1159.607Q795.031 1159.117 795.521 1159.117L801.156 1159.411Q801.401 1159.411 801.5725 1159.5825Q801.744 1159.754 801.695 1160.048Q801.352 1163.821 799.0735 1165.7565Q796.795 1167.692 792.581 1167.692Q788.22 1167.692 785.77 1165.5115Q783.32 1163.331 783.32 1159.46V1149.954Q783.32 1146.23 785.7945 1143.976Q788.269 1141.722 792.581 1141.722Q796.893 1141.722 799.3675 1143.976Q801.842 1146.23 801.842 1149.954V1156.275Q801.842 1156.52 801.6705 1156.6915Q801.499 1156.863 801.254 1156.863ZM790.229 1150.444V1152.355Q790.229 1152.6 790.474 1152.6H794.688Q794.933 1152.6 794.933 1152.355V1150.444Q794.933 1149.219 794.2715 1148.435Q793.61 1147.651 792.581 1147.651Q791.552 1147.651 790.8905 1148.435Q790.229 1149.219 790.229 1150.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M818.355 1142.31Q818.747 1142.555 818.649 1143.045L817.718 1148.778Q817.669 1149.317 817.032 1149.17Q816.493 1148.974 815.709 1148.974Q814.974 1148.974 814.435 1149.17Q813.308 1149.366 812.622 1150.5175Q811.936 1151.669 811.936 1153.188V1166.663Q811.936 1166.908 811.7645 1167.0795Q811.593 1167.251 811.348 1167.251H805.615Q805.37 1167.251 805.1985 1167.0795Q805.027 1166.908 805.027 1166.663V1142.702Q805.027 1142.457 805.1985 1142.2855Q805.37 1142.114 805.615 1142.114H811.348Q811.593 1142.114 811.7645 1142.2855Q811.936 1142.457 811.936 1142.702V1144.613Q811.936 1144.809 812.0095 1144.8335Q812.083 1144.858 812.181 1144.711Q813.504 1141.82 816.297 1141.82Q817.62 1141.82 818.355 1142.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M851.871 1152.992V1158.039Q851.871 1158.284 851.6995 1158.4555Q851.528 1158.627 851.283 1158.627H849.764Q849.519 1158.627 849.519 1158.872V1166.712Q849.519 1166.957 849.3475 1167.1285Q849.176 1167.3 848.931 1167.3H843.198Q842.953 1167.3 842.7815 1167.1285Q842.61 1166.957 842.61 1166.712V1158.872Q842.61 1158.627 842.365 1158.627H830.115Q829.87 1158.627 829.6985 1158.4555Q829.527 1158.284 829.527 1158.039V1154.021Q829.527 1153.58 829.625 1153.286L836.142 1133.49Q836.289 1133 836.779 1133H843.002Q843.296 1133 843.443 1133.1715Q843.59 1133.343 843.492 1133.686L837.612 1152.11Q837.563 1152.404 837.808 1152.404H842.365Q842.61 1152.404 842.61 1152.159V1147.063Q842.61 1146.818 842.7815 1146.6465Q842.953 1146.475 843.198 1146.475H848.931Q849.176 1146.475 849.3475 1146.6465Q849.519 1146.818 849.519 1147.063V1152.159Q849.519 1152.404 849.764 1152.404H851.283Q851.528 1152.404 851.6995 1152.5755Q851.871 1152.747 851.871 1152.992Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M854.174 1163.625Q854.174 1161.91 855.252 1160.832Q856.33 1159.754 858.045 1159.754Q859.76 1159.754 860.838 1160.832Q861.916 1161.91 861.916 1163.625Q861.916 1165.291 860.8135 1166.3935Q859.711 1167.496 858.045 1167.496Q856.379 1167.496 855.2765 1166.3935Q854.174 1165.291 854.174 1163.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M188.1415 1202.388Q188.1415 1206.945 185.6915 1209.689Q183.2415 1212.433 179.2725 1212.433H175.5975Q175.3525 1212.433 175.3525 1212.678V1225.712Q175.3525 1225.957 175.181 1226.1285Q175.0095 1226.3 174.7645 1226.3H169.0315Q168.7865 1226.3 168.615 1226.1285Q168.4435 1225.957 168.4435 1225.712V1192.539Q168.4435 1192.294 168.615 1192.1225Q168.7865 1191.951 169.0315 1191.951H178.9295Q181.6245 1191.951 183.7315 1193.274Q185.8385 1194.597 186.99 1196.9735Q188.1415 1199.35 188.1415 1202.388ZM181.2325 1202.535Q181.2325 1200.379 180.277 1199.154Q179.3215 1197.929 177.7535 1197.929H175.5975Q175.3525 1197.929 175.3525 1198.174V1206.798Q175.3525 1207.043 175.5975 1207.043H177.7535Q179.3215 1207.043 180.277 1205.8425Q181.2325 1204.642 181.2325 1202.535Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M202.8415 1201.114H208.5745Q208.8195 1201.114 208.991 1201.2855Q209.1625 1201.457 209.1625 1201.702V1225.712Q209.1625 1225.957 208.991 1226.1285Q208.8195 1226.3 208.5745 1226.3H202.8415Q202.5965 1226.3 202.425 1226.1285Q202.2535 1225.957 202.2535 1225.712V1224.879Q202.2535 1224.732 202.1555 1224.683Q202.0575 1224.634 201.9595 1224.781Q201.2245 1225.81 200.122 1226.2265Q199.0195 1226.643 197.5495 1226.643Q194.6095 1226.643 192.6985 1224.8545Q190.7875 1223.066 190.7875 1219.342V1201.702Q190.7875 1201.457 190.959 1201.2855Q191.1305 1201.114 191.3755 1201.114H197.1085Q197.3535 1201.114 197.525 1201.2855Q197.6965 1201.457 197.6965 1201.702V1217.823Q197.6965 1219.244 198.26 1220.0035Q198.8235 1220.763 199.9015 1220.763Q200.9795 1220.763 201.6165 1219.93Q202.2535 1219.097 202.2535 1217.676V1201.702Q202.2535 1201.457 202.425 1201.2855Q202.5965 1201.114 202.8415 1201.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M223.7645 1205.965H221.0205Q220.7755 1205.965 220.7755 1206.21V1217.872Q220.7755 1219.293 221.3145 1219.832Q221.8535 1220.371 222.9315 1220.322H223.2745Q223.5195 1220.322 223.691 1220.4935Q223.8625 1220.665 223.8625 1220.91V1225.712Q223.8625 1225.957 223.691 1226.1285Q223.5195 1226.3 223.2745 1226.3H221.3145Q217.7375 1226.3 215.9245 1225.0995Q214.1115 1223.899 214.1115 1220.518V1206.21Q214.1115 1205.965 213.8665 1205.965H212.2495Q212.0045 1205.965 211.833 1205.7935Q211.6615 1205.622 211.6615 1205.377V1201.702Q211.6615 1201.457 211.833 1201.2855Q212.0045 1201.114 212.2495 1201.114H213.8665Q214.1115 1201.114 214.1115 1200.869V1195.43Q214.1115 1195.185 214.283 1195.0135Q214.4545 1194.842 214.6995 1194.842H220.1875Q220.4325 1194.842 220.604 1195.0135Q220.7755 1195.185 220.7755 1195.43V1200.869Q220.7755 1201.114 221.0205 1201.114H223.7645Q224.0095 1201.114 224.181 1201.2855Q224.3525 1201.457 224.3525 1201.702V1205.377Q224.3525 1205.622 224.181 1205.7935Q224.0095 1205.965 223.7645 1205.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M255.4185 1208.905V1225.712Q255.4185 1225.957 255.247 1226.1285Q255.0755 1226.3 254.8305 1226.3H249.0975Q248.8525 1226.3 248.681 1226.1285Q248.5095 1225.957 248.5095 1225.712V1224.634Q248.5095 1224.487 248.4115 1224.438Q248.3135 1224.389 248.2155 1224.536Q246.5985 1226.594 243.2175 1226.692Q240.3755 1226.692 238.293 1225.124Q236.2105 1223.556 236.2105 1219.146Q236.2105 1214.589 238.734 1212.874Q241.2575 1211.159 246.0105 1211.159H248.2645Q248.5095 1211.159 248.5095 1210.914V1209.689Q248.5095 1208.366 247.799 1207.5085Q247.0885 1206.651 246.0105 1206.651Q245.1775 1206.651 244.614 1207.1655Q244.0505 1207.68 243.9035 1208.611Q243.8545 1209.199 243.2665 1209.199L237.3865 1209.15Q236.7985 1209.15 236.7985 1208.562Q237.0435 1204.985 239.5915 1202.8535Q242.1395 1200.722 246.0595 1200.722Q250.2245 1200.722 252.8215 1202.976Q255.4185 1205.23 255.4185 1208.905ZM248.5095 1218.558V1216.255Q248.5095 1216.01 248.2645 1216.01H246.2555Q244.9325 1216.01 244.124 1216.7695Q243.3155 1217.529 243.3155 1218.852Q243.3155 1220.077 243.928 1220.714Q244.5405 1221.351 245.5695 1221.351Q246.6965 1221.351 247.603 1220.5915Q248.5095 1219.832 248.5095 1218.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M268.8935 1225.712V1192.588Q268.8935 1192.343 269.065 1192.1715Q269.2365 1192 269.4815 1192H278.3505Q282.8095 1192 285.5045 1194.597Q288.1995 1197.194 288.1995 1201.506V1216.794Q288.1995 1221.106 285.5045 1223.703Q282.8095 1226.3 278.3505 1226.3H269.4815Q269.2365 1226.3 269.065 1226.1285Q268.8935 1225.957 268.8935 1225.712ZM276.0475 1220.371 278.2525 1220.322Q279.5755 1220.273 280.4085 1219.195Q281.2415 1218.117 281.2905 1216.353V1201.947Q281.2905 1200.085 280.4575 1199.007Q279.6245 1197.929 278.2035 1197.929H276.0475Q275.8025 1197.929 275.8025 1198.174V1220.126Q275.8025 1220.371 276.0475 1220.371Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M305.2515 1201.31Q305.6435 1201.555 305.5455 1202.045L304.6145 1207.778Q304.5655 1208.317 303.9285 1208.17Q303.3895 1207.974 302.6055 1207.974Q301.8705 1207.974 301.3315 1208.17Q300.2045 1208.366 299.5185 1209.5175Q298.8325 1210.669 298.8325 1212.188V1225.663Q298.8325 1225.908 298.661 1226.0795Q298.4895 1226.251 298.2445 1226.251H292.5115Q292.2665 1226.251 292.095 1226.0795Q291.9235 1225.908 291.9235 1225.663V1201.702Q291.9235 1201.457 292.095 1201.2855Q292.2665 1201.114 292.5115 1201.114H298.2445Q298.4895 1201.114 298.661 1201.2855Q298.8325 1201.457 298.8325 1201.702V1203.613Q298.8325 1203.809 298.906 1203.8335Q298.9795 1203.858 299.0775 1203.711Q300.4005 1200.82 303.1935 1200.82Q304.5165 1200.82 305.2515 1201.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M326.2725 1208.905V1225.712Q326.2725 1225.957 326.101 1226.1285Q325.9295 1226.3 325.6845 1226.3H319.9515Q319.7065 1226.3 319.535 1226.1285Q319.3635 1225.957 319.3635 1225.712V1224.634Q319.3635 1224.487 319.2655 1224.438Q319.1675 1224.389 319.0695 1224.536Q317.4525 1226.594 314.0715 1226.692Q311.2295 1226.692 309.147 1225.124Q307.0645 1223.556 307.0645 1219.146Q307.0645 1214.589 309.588 1212.874Q312.1115 1211.159 316.8645 1211.159H319.1185Q319.3635 1211.159 319.3635 1210.914V1209.689Q319.3635 1208.366 318.653 1207.5085Q317.9425 1206.651 316.8645 1206.651Q316.0315 1206.651 315.468 1207.1655Q314.9045 1207.68 314.7575 1208.611Q314.7085 1209.199 314.1205 1209.199L308.2405 1209.15Q307.6525 1209.15 307.6525 1208.562Q307.8975 1204.985 310.4455 1202.8535Q312.9935 1200.722 316.9135 1200.722Q321.0785 1200.722 323.6755 1202.976Q326.2725 1205.23 326.2725 1208.905ZM319.3635 1218.558V1216.255Q319.3635 1216.01 319.1185 1216.01H317.1095Q315.7865 1216.01 314.978 1216.7695Q314.1695 1217.529 314.1695 1218.852Q314.1695 1220.077 314.782 1220.714Q315.3945 1221.351 316.4235 1221.351Q317.5505 1221.351 318.457 1220.5915Q319.3635 1219.832 319.3635 1218.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M341.4625 1201.114H347.1955Q347.4405 1201.114 347.612 1201.2855Q347.7835 1201.457 347.7835 1201.702V1225.124Q347.7835 1230.563 345.211 1233.503Q342.6385 1236.443 335.9745 1236.443Q334.6515 1236.443 333.9165 1236.394Q333.3285 1236.345 333.3285 1235.757V1230.955Q333.3285 1230.318 333.9655 1230.416Q336.8565 1230.514 338.351 1229.8525Q339.8455 1229.191 340.36 1227.868Q340.8745 1226.545 340.8745 1224.389Q340.8745 1224.242 340.7765 1224.242Q340.6785 1224.242 340.5805 1224.389Q339.6985 1225.565 338.449 1226.0305Q337.1995 1226.496 336.0235 1226.496Q332.6425 1226.496 330.9765 1224.3155Q329.3105 1222.135 329.3105 1218.264V1208.954Q329.3105 1204.985 331.001 1202.8535Q332.6915 1200.722 336.0235 1200.722Q339.0125 1200.722 340.5805 1202.927Q340.6785 1203.074 340.7765 1203.025Q340.8745 1202.976 340.8745 1202.829V1201.702Q340.8745 1201.457 341.046 1201.2855Q341.2175 1201.114 341.4625 1201.114ZM340.8745 1217.725V1209.444Q340.8745 1208.219 340.213 1207.435Q339.5515 1206.651 338.5225 1206.651Q337.4935 1206.651 336.8565 1207.435Q336.2195 1208.219 336.2195 1209.444V1217.725Q336.2195 1218.95 336.8565 1219.734Q337.4935 1220.518 338.5225 1220.518Q339.5515 1220.518 340.213 1219.734Q340.8745 1218.95 340.8745 1217.725Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M350.9195 1218.46V1208.954Q350.9195 1205.23 353.4185 1202.976Q355.9175 1200.722 360.2295 1200.722Q364.5905 1200.722 367.0895 1202.976Q369.5885 1205.23 369.5885 1208.954V1218.46Q369.5885 1222.282 367.114 1224.487Q364.6395 1226.692 360.2295 1226.692Q355.8685 1226.692 353.394 1224.487Q350.9195 1222.282 350.9195 1218.46ZM362.6795 1217.921V1209.444Q362.6795 1208.219 361.9935 1207.435Q361.3075 1206.651 360.2295 1206.651Q359.1515 1206.651 358.49 1207.435Q357.8285 1208.219 357.8285 1209.444V1217.921Q357.8285 1219.146 358.49 1219.93Q359.1515 1220.714 360.2295 1220.714Q361.3075 1220.714 361.9935 1219.93Q362.6795 1219.146 362.6795 1217.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M391.2955 1209.101V1225.712Q391.2955 1225.957 391.124 1226.1285Q390.9525 1226.3 390.7075 1226.3H384.9745Q384.7295 1226.3 384.558 1226.1285Q384.3865 1225.957 384.3865 1225.712V1209.64Q384.3865 1208.219 383.823 1207.435Q383.2595 1206.651 382.1815 1206.651Q381.0545 1206.651 380.442 1207.4595Q379.8295 1208.268 379.8295 1209.738V1225.712Q379.8295 1225.957 379.658 1226.1285Q379.4865 1226.3 379.2415 1226.3H373.5085Q373.2635 1226.3 373.092 1226.1285Q372.9205 1225.957 372.9205 1225.712V1201.702Q372.9205 1201.457 373.092 1201.2855Q373.2635 1201.114 373.5085 1201.114H379.2415Q379.4865 1201.114 379.658 1201.2855Q379.8295 1201.457 379.8295 1201.702V1202.633Q379.8295 1202.78 379.952 1202.78Q380.0745 1202.78 380.2705 1202.584Q381.8385 1200.722 384.6315 1200.722Q387.9635 1200.722 389.6295 1202.927Q391.2955 1205.132 391.2955 1209.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M414.7665 1226.3H405.5055Q405.2605 1226.3 405.089 1226.1285Q404.9175 1225.957 404.9175 1225.712V1192.588Q404.9175 1192.343 405.089 1192.1715Q405.2605 1192 405.5055 1192H413.6885Q418.5885 1192 421.357 1194.352Q424.1255 1196.704 424.1255 1201.359Q424.1255 1206.21 420.7935 1208.415Q420.5975 1208.562 420.7445 1208.709Q424.6155 1211.453 424.6155 1216.843Q424.6155 1221.4 421.8715 1223.85Q419.1275 1226.3 414.7665 1226.3ZM411.8265 1198.174V1205.867Q411.8265 1206.112 412.0715 1206.112H413.8355Q415.5015 1206.112 416.4325 1205.0585Q417.3635 1204.005 417.3635 1202.094Q417.3635 1200.085 416.457 1199.007Q415.5505 1197.929 413.8355 1197.929H412.0715Q411.8265 1197.929 411.8265 1198.174ZM417.7065 1215.814Q417.7065 1213.658 416.7755 1212.384Q415.8445 1211.11 414.2765 1211.11H412.0715Q411.8265 1211.11 411.8265 1211.355V1220.077Q411.8265 1220.322 412.0715 1220.322H414.2275Q415.8445 1220.322 416.7755 1219.146Q417.7065 1217.97 417.7065 1215.814Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M446.1265 1208.905V1225.712Q446.1265 1225.957 445.955 1226.1285Q445.7835 1226.3 445.5385 1226.3H439.8055Q439.5605 1226.3 439.389 1226.1285Q439.2175 1225.957 439.2175 1225.712V1224.634Q439.2175 1224.487 439.1195 1224.438Q439.0215 1224.389 438.9235 1224.536Q437.3065 1226.594 433.9255 1226.692Q431.0835 1226.692 429.001 1225.124Q426.9185 1223.556 426.9185 1219.146Q426.9185 1214.589 429.442 1212.874Q431.9655 1211.159 436.7185 1211.159H438.9725Q439.2175 1211.159 439.2175 1210.914V1209.689Q439.2175 1208.366 438.507 1207.5085Q437.7965 1206.651 436.7185 1206.651Q435.8855 1206.651 435.322 1207.1655Q434.7585 1207.68 434.6115 1208.611Q434.5625 1209.199 433.9745 1209.199L428.0945 1209.15Q427.5065 1209.15 427.5065 1208.562Q427.7515 1204.985 430.2995 1202.8535Q432.8475 1200.722 436.7675 1200.722Q440.9325 1200.722 443.5295 1202.976Q446.1265 1205.23 446.1265 1208.905ZM439.2175 1218.558V1216.255Q439.2175 1216.01 438.9725 1216.01H436.9635Q435.6405 1216.01 434.832 1216.7695Q434.0235 1217.529 434.0235 1218.852Q434.0235 1220.077 434.636 1220.714Q435.2485 1221.351 436.2775 1221.351Q437.4045 1221.351 438.311 1220.5915Q439.2175 1219.832 439.2175 1218.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M449.3115 1225.712V1192.588Q449.3115 1192.343 449.483 1192.1715Q449.6545 1192 449.8995 1192H455.6325Q455.8775 1192 456.049 1192.1715Q456.2205 1192.343 456.2205 1192.588V1225.712Q456.2205 1225.957 456.049 1226.1285Q455.8775 1226.3 455.6325 1226.3H449.8995Q449.6545 1226.3 449.483 1226.1285Q449.3115 1225.957 449.3115 1225.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M459.5525 1225.712V1192.588Q459.5525 1192.343 459.724 1192.1715Q459.8955 1192 460.1405 1192H465.8735Q466.1185 1192 466.29 1192.1715Q466.4615 1192.343 466.4615 1192.588V1225.712Q466.4615 1225.957 466.29 1226.1285Q466.1185 1226.3 465.8735 1226.3H460.1405Q459.8955 1226.3 459.724 1226.1285Q459.5525 1225.957 459.5525 1225.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M479.4955 1235.463V1230.955Q479.4955 1230.367 479.9365 1230.367Q482.4845 1230.318 483.5625 1229.5585Q484.6405 1228.799 484.7875 1226.447L484.7385 1226.153L478.5645 1201.702V1201.506Q478.5645 1201.065 479.1035 1201.065H485.2775Q485.8655 1201.065 485.9145 1201.604L488.1685 1216.157Q488.2175 1216.353 488.3155 1216.353Q488.4135 1216.353 488.4625 1216.157L490.6185 1201.604Q490.6675 1201.065 491.2555 1201.065L497.4295 1201.163Q498.1155 1201.163 497.9685 1201.8L491.5005 1227.231Q490.5205 1230.808 489.418 1232.5965Q488.3155 1234.385 486.184 1235.218Q484.0525 1236.051 480.0345 1236.051H479.7895Q479.6915 1236.051 479.5935 1235.8795Q479.4955 1235.708 479.4955 1235.463Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M500.1735 1218.46V1208.954Q500.1735 1205.23 502.6725 1202.976Q505.1715 1200.722 509.4835 1200.722Q513.8445 1200.722 516.3435 1202.976Q518.8425 1205.23 518.8425 1208.954V1218.46Q518.8425 1222.282 516.368 1224.487Q513.8935 1226.692 509.4835 1226.692Q505.1225 1226.692 502.648 1224.487Q500.1735 1222.282 500.1735 1218.46ZM511.9335 1217.921V1209.444Q511.9335 1208.219 511.2475 1207.435Q510.5615 1206.651 509.4835 1206.651Q508.4055 1206.651 507.744 1207.435Q507.0825 1208.219 507.0825 1209.444V1217.921Q507.0825 1219.146 507.744 1219.93Q508.4055 1220.714 509.4835 1220.714Q510.5615 1220.714 511.2475 1219.93Q511.9335 1219.146 511.9335 1217.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M534.0325 1201.114H539.7655Q540.0105 1201.114 540.182 1201.2855Q540.3535 1201.457 540.3535 1201.702V1225.712Q540.3535 1225.957 540.182 1226.1285Q540.0105 1226.3 539.7655 1226.3H534.0325Q533.7875 1226.3 533.616 1226.1285Q533.4445 1225.957 533.4445 1225.712V1224.879Q533.4445 1224.732 533.3465 1224.683Q533.2485 1224.634 533.1505 1224.781Q532.4155 1225.81 531.313 1226.2265Q530.2105 1226.643 528.7405 1226.643Q525.8005 1226.643 523.8895 1224.8545Q521.9785 1223.066 521.9785 1219.342V1201.702Q521.9785 1201.457 522.15 1201.2855Q522.3215 1201.114 522.5665 1201.114H528.2995Q528.5445 1201.114 528.716 1201.2855Q528.8875 1201.457 528.8875 1201.702V1217.823Q528.8875 1219.244 529.451 1220.0035Q530.0145 1220.763 531.0925 1220.763Q532.1705 1220.763 532.8075 1219.93Q533.4445 1219.097 533.4445 1217.676V1201.702Q533.4445 1201.457 533.616 1201.2855Q533.7875 1201.114 534.0325 1201.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M557.4055 1201.31Q557.7975 1201.555 557.6995 1202.045L556.7685 1207.778Q556.7195 1208.317 556.0825 1208.17Q555.5435 1207.974 554.7595 1207.974Q554.0245 1207.974 553.4855 1208.17Q552.3585 1208.366 551.6725 1209.5175Q550.9865 1210.669 550.9865 1212.188V1225.663Q550.9865 1225.908 550.815 1226.0795Q550.6435 1226.251 550.3985 1226.251H544.6655Q544.4205 1226.251 544.249 1226.0795Q544.0775 1225.908 544.0775 1225.663V1201.702Q544.0775 1201.457 544.249 1201.2855Q544.4205 1201.114 544.6655 1201.114H550.3985Q550.6435 1201.114 550.815 1201.2855Q550.9865 1201.457 550.9865 1201.702V1203.613Q550.9865 1203.809 551.06 1203.8335Q551.1335 1203.858 551.2315 1203.711Q552.5545 1200.82 555.3475 1200.82Q556.6705 1200.82 557.4055 1201.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M569.4105 1218.46V1208.954Q569.4105 1205.23 571.9095 1202.976Q574.4085 1200.722 578.7205 1200.722Q583.0815 1200.722 585.5805 1202.976Q588.0795 1205.23 588.0795 1208.954V1218.46Q588.0795 1222.282 585.605 1224.487Q583.1305 1226.692 578.7205 1226.692Q574.3595 1226.692 571.885 1224.487Q569.4105 1222.282 569.4105 1218.46ZM581.1705 1217.921V1209.444Q581.1705 1208.219 580.4845 1207.435Q579.7985 1206.651 578.7205 1206.651Q577.6425 1206.651 576.981 1207.435Q576.3195 1208.219 576.3195 1209.444V1217.921Q576.3195 1219.146 576.981 1219.93Q577.6425 1220.714 578.7205 1220.714Q579.7985 1220.714 580.4845 1219.93Q581.1705 1219.146 581.1705 1217.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M610.0315 1208.905V1218.46Q610.0315 1222.429 608.2675 1224.5605Q606.5035 1226.692 603.1715 1226.692Q602.0935 1226.692 600.9175 1226.2755Q599.7415 1225.859 598.7615 1224.781Q598.6635 1224.634 598.5655 1224.683Q598.4675 1224.732 598.4675 1224.879V1234.826Q598.4675 1235.071 598.296 1235.2425Q598.1245 1235.414 597.8795 1235.414H592.1465Q591.9015 1235.414 591.73 1235.2425Q591.5585 1235.071 591.5585 1234.826V1201.702Q591.5585 1201.457 591.73 1201.2855Q591.9015 1201.114 592.1465 1201.114H597.8795Q598.1245 1201.114 598.296 1201.2855Q598.4675 1201.457 598.4675 1201.702V1202.486Q598.4675 1202.584 598.5655 1202.584Q598.7615 1202.584 598.9575 1202.339Q600.6235 1200.722 603.1715 1200.722Q606.5525 1200.722 608.292 1202.9025Q610.0315 1205.083 610.0315 1208.905ZM600.7705 1206.602Q599.7415 1206.602 599.1045 1207.386Q598.4675 1208.17 598.4675 1209.444V1217.921Q598.4675 1219.195 599.1045 1219.979Q599.7415 1220.763 600.7705 1220.763Q601.8485 1220.763 602.4855 1219.979Q603.1225 1219.195 603.1225 1217.921V1209.444Q603.1225 1208.17 602.4855 1207.386Q601.8485 1206.602 600.7705 1206.602Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M631.9835 1208.905V1218.46Q631.9835 1222.429 630.2195 1224.5605Q628.4555 1226.692 625.1235 1226.692Q624.0455 1226.692 622.8695 1226.2755Q621.6935 1225.859 620.7135 1224.781Q620.6155 1224.634 620.5175 1224.683Q620.4195 1224.732 620.4195 1224.879V1234.826Q620.4195 1235.071 620.248 1235.2425Q620.0765 1235.414 619.8315 1235.414H614.0985Q613.8535 1235.414 613.682 1235.2425Q613.5105 1235.071 613.5105 1234.826V1201.702Q613.5105 1201.457 613.682 1201.2855Q613.8535 1201.114 614.0985 1201.114H619.8315Q620.0765 1201.114 620.248 1201.2855Q620.4195 1201.457 620.4195 1201.702V1202.486Q620.4195 1202.584 620.5175 1202.584Q620.7135 1202.584 620.9095 1202.339Q622.5755 1200.722 625.1235 1200.722Q628.5045 1200.722 630.244 1202.9025Q631.9835 1205.083 631.9835 1208.905ZM622.7225 1206.602Q621.6935 1206.602 621.0565 1207.386Q620.4195 1208.17 620.4195 1209.444V1217.921Q620.4195 1219.195 621.0565 1219.979Q621.6935 1220.763 622.7225 1220.763Q623.8005 1220.763 624.4375 1219.979Q625.0745 1219.195 625.0745 1217.921V1209.444Q625.0745 1208.17 624.4375 1207.386Q623.8005 1206.602 622.7225 1206.602Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M634.9725 1218.46V1208.954Q634.9725 1205.23 637.4715 1202.976Q639.9705 1200.722 644.2825 1200.722Q648.6435 1200.722 651.1425 1202.976Q653.6415 1205.23 653.6415 1208.954V1218.46Q653.6415 1222.282 651.167 1224.487Q648.6925 1226.692 644.2825 1226.692Q639.9215 1226.692 637.447 1224.487Q634.9725 1222.282 634.9725 1218.46ZM646.7325 1217.921V1209.444Q646.7325 1208.219 646.0465 1207.435Q645.3605 1206.651 644.2825 1206.651Q643.2045 1206.651 642.543 1207.435Q641.8815 1208.219 641.8815 1209.444V1217.921Q641.8815 1219.146 642.543 1219.93Q643.2045 1220.714 644.2825 1220.714Q645.3605 1220.714 646.0465 1219.93Q646.7325 1219.146 646.7325 1217.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M675.3485 1209.101V1225.712Q675.3485 1225.957 675.177 1226.1285Q675.0055 1226.3 674.7605 1226.3H669.0275Q668.7825 1226.3 668.611 1226.1285Q668.4395 1225.957 668.4395 1225.712V1209.64Q668.4395 1208.219 667.876 1207.435Q667.3125 1206.651 666.2345 1206.651Q665.1075 1206.651 664.495 1207.4595Q663.8825 1208.268 663.8825 1209.738V1225.712Q663.8825 1225.957 663.711 1226.1285Q663.5395 1226.3 663.2945 1226.3H657.5615Q657.3165 1226.3 657.145 1226.1285Q656.9735 1225.957 656.9735 1225.712V1201.702Q656.9735 1201.457 657.145 1201.2855Q657.3165 1201.114 657.5615 1201.114H663.2945Q663.5395 1201.114 663.711 1201.2855Q663.8825 1201.457 663.8825 1201.702V1202.633Q663.8825 1202.78 664.005 1202.78Q664.1275 1202.78 664.3235 1202.584Q665.8915 1200.722 668.6845 1200.722Q672.0165 1200.722 673.6825 1202.927Q675.3485 1205.132 675.3485 1209.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M696.4675 1215.863H685.6875Q685.4425 1215.863 685.4425 1216.108V1217.921Q685.4425 1219.146 686.104 1219.9545Q686.7655 1220.763 687.7945 1220.763Q688.7255 1220.763 689.3135 1220.1505Q689.9015 1219.538 690.0975 1218.607Q690.2445 1218.117 690.7345 1218.117L696.3695 1218.411Q696.6145 1218.411 696.786 1218.5825Q696.9575 1218.754 696.9085 1219.048Q696.5655 1222.821 694.287 1224.7565Q692.0085 1226.692 687.7945 1226.692Q683.4335 1226.692 680.9835 1224.5115Q678.5335 1222.331 678.5335 1218.46V1208.954Q678.5335 1205.23 681.008 1202.976Q683.4825 1200.722 687.7945 1200.722Q692.1065 1200.722 694.581 1202.976Q697.0555 1205.23 697.0555 1208.954V1215.275Q697.0555 1215.52 696.884 1215.6915Q696.7125 1215.863 696.4675 1215.863ZM685.4425 1209.444V1211.355Q685.4425 1211.6 685.6875 1211.6H689.9015Q690.1465 1211.6 690.1465 1211.355V1209.444Q690.1465 1208.219 689.485 1207.435Q688.8235 1206.651 687.7945 1206.651Q686.7655 1206.651 686.104 1207.435Q685.4425 1208.219 685.4425 1209.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M718.6155 1209.101V1225.712Q718.6155 1225.957 718.444 1226.1285Q718.2725 1226.3 718.0275 1226.3H712.2945Q712.0495 1226.3 711.878 1226.1285Q711.7065 1225.957 711.7065 1225.712V1209.64Q711.7065 1208.219 711.143 1207.435Q710.5795 1206.651 709.5015 1206.651Q708.3745 1206.651 707.762 1207.4595Q707.1495 1208.268 707.1495 1209.738V1225.712Q707.1495 1225.957 706.978 1226.1285Q706.8065 1226.3 706.5615 1226.3H700.8285Q700.5835 1226.3 700.412 1226.1285Q700.2405 1225.957 700.2405 1225.712V1201.702Q700.2405 1201.457 700.412 1201.2855Q700.5835 1201.114 700.8285 1201.114H706.5615Q706.8065 1201.114 706.978 1201.2855Q707.1495 1201.457 707.1495 1201.702V1202.633Q707.1495 1202.78 707.272 1202.78Q707.3945 1202.78 707.5905 1202.584Q709.1585 1200.722 711.9515 1200.722Q715.2835 1200.722 716.9495 1202.927Q718.6155 1205.132 718.6155 1209.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M733.0215 1205.965H730.2775Q730.0325 1205.965 730.0325 1206.21V1217.872Q730.0325 1219.293 730.5715 1219.832Q731.1105 1220.371 732.1885 1220.322H732.5315Q732.7765 1220.322 732.948 1220.4935Q733.1195 1220.665 733.1195 1220.91V1225.712Q733.1195 1225.957 732.948 1226.1285Q732.7765 1226.3 732.5315 1226.3H730.5715Q726.9945 1226.3 725.1815 1225.0995Q723.3685 1223.899 723.3685 1220.518V1206.21Q723.3685 1205.965 723.1235 1205.965H721.5065Q721.2615 1205.965 721.09 1205.7935Q720.9185 1205.622 720.9185 1205.377V1201.702Q720.9185 1201.457 721.09 1201.2855Q721.2615 1201.114 721.5065 1201.114H723.1235Q723.3685 1201.114 723.3685 1200.869V1195.43Q723.3685 1195.185 723.54 1195.0135Q723.7115 1194.842 723.9565 1194.842H729.4445Q729.6895 1194.842 729.861 1195.0135Q730.0325 1195.185 730.0325 1195.43V1200.869Q730.0325 1201.114 730.2775 1201.114H733.0215Q733.2665 1201.114 733.438 1201.2855Q733.6095 1201.457 733.6095 1201.702V1205.377Q733.6095 1205.622 733.438 1205.7935Q733.2665 1205.965 733.0215 1205.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M745.8595 1218.46V1208.954Q745.8595 1205.23 748.334 1202.976Q750.8085 1200.722 755.1205 1200.722Q759.4325 1200.722 761.907 1202.927Q764.3815 1205.132 764.3815 1208.66V1209.542Q764.3815 1209.787 764.21 1209.9585Q764.0385 1210.13 763.7935 1210.13L758.0605 1210.375Q757.4725 1210.375 757.4725 1209.787V1209.199Q757.4725 1208.121 756.811 1207.386Q756.1495 1206.651 755.1205 1206.651Q754.0425 1206.651 753.4055 1207.435Q752.7685 1208.219 752.7685 1209.493V1217.921Q752.7685 1219.195 753.4055 1219.979Q754.0425 1220.763 755.1205 1220.763Q756.1495 1220.763 756.811 1220.0035Q757.4725 1219.244 757.4725 1218.215V1217.578Q757.4725 1217.333 757.644 1217.1615Q757.8155 1216.99 758.0605 1216.99L763.7935 1217.039Q764.0385 1217.039 764.21 1217.2105Q764.3815 1217.382 764.3815 1217.627V1218.754Q764.3815 1222.38 761.907 1224.536Q759.4325 1226.692 755.1205 1226.692Q750.8085 1226.692 748.334 1224.487Q745.8595 1222.282 745.8595 1218.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M767.1255 1218.46V1208.954Q767.1255 1205.23 769.6245 1202.976Q772.1235 1200.722 776.4355 1200.722Q780.7965 1200.722 783.2955 1202.976Q785.7945 1205.23 785.7945 1208.954V1218.46Q785.7945 1222.282 783.32 1224.487Q780.8455 1226.692 776.4355 1226.692Q772.0745 1226.692 769.6 1224.487Q767.1255 1222.282 767.1255 1218.46ZM778.8855 1217.921V1209.444Q778.8855 1208.219 778.1995 1207.435Q777.5135 1206.651 776.4355 1206.651Q775.3575 1206.651 774.696 1207.435Q774.0345 1208.219 774.0345 1209.444V1217.921Q774.0345 1219.146 774.696 1219.93Q775.3575 1220.714 776.4355 1220.714Q777.5135 1220.714 778.1995 1219.93Q778.8855 1219.146 778.8855 1217.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M807.5015 1209.101V1225.712Q807.5015 1225.957 807.33 1226.1285Q807.1585 1226.3 806.9135 1226.3H801.1805Q800.9355 1226.3 800.764 1226.1285Q800.5925 1225.957 800.5925 1225.712V1209.64Q800.5925 1208.219 800.029 1207.435Q799.4655 1206.651 798.3875 1206.651Q797.2605 1206.651 796.648 1207.4595Q796.0355 1208.268 796.0355 1209.738V1225.712Q796.0355 1225.957 795.864 1226.1285Q795.6925 1226.3 795.4475 1226.3H789.7145Q789.4695 1226.3 789.298 1226.1285Q789.1265 1225.957 789.1265 1225.712V1201.702Q789.1265 1201.457 789.298 1201.2855Q789.4695 1201.114 789.7145 1201.114H795.4475Q795.6925 1201.114 795.864 1201.2855Q796.0355 1201.457 796.0355 1201.702V1202.633Q796.0355 1202.78 796.158 1202.78Q796.2805 1202.78 796.4765 1202.584Q798.0445 1200.722 800.8375 1200.722Q804.1695 1200.722 805.8355 1202.927Q807.5015 1205.132 807.5015 1209.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M821.9075 1205.965H819.1635Q818.9185 1205.965 818.9185 1206.21V1217.872Q818.9185 1219.293 819.4575 1219.832Q819.9965 1220.371 821.0745 1220.322H821.4175Q821.6625 1220.322 821.834 1220.4935Q822.0055 1220.665 822.0055 1220.91V1225.712Q822.0055 1225.957 821.834 1226.1285Q821.6625 1226.3 821.4175 1226.3H819.4575Q815.8805 1226.3 814.0675 1225.0995Q812.2545 1223.899 812.2545 1220.518V1206.21Q812.2545 1205.965 812.0095 1205.965H810.3925Q810.1475 1205.965 809.976 1205.7935Q809.8045 1205.622 809.8045 1205.377V1201.702Q809.8045 1201.457 809.976 1201.2855Q810.1475 1201.114 810.3925 1201.114H812.0095Q812.2545 1201.114 812.2545 1200.869V1195.43Q812.2545 1195.185 812.426 1195.0135Q812.5975 1194.842 812.8425 1194.842H818.3305Q818.5755 1194.842 818.747 1195.0135Q818.9185 1195.185 818.9185 1195.43V1200.869Q818.9185 1201.114 819.1635 1201.114H821.9075Q822.1525 1201.114 822.324 1201.2855Q822.4955 1201.457 822.4955 1201.702V1205.377Q822.4955 1205.622 822.324 1205.7935Q822.1525 1205.965 821.9075 1205.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M838.6165 1201.31Q839.0085 1201.555 838.9105 1202.045L837.9795 1207.778Q837.9305 1208.317 837.2935 1208.17Q836.7545 1207.974 835.9705 1207.974Q835.2355 1207.974 834.6965 1208.17Q833.5695 1208.366 832.8835 1209.5175Q832.1975 1210.669 832.1975 1212.188V1225.663Q832.1975 1225.908 832.026 1226.0795Q831.8545 1226.251 831.6095 1226.251H825.8765Q825.6315 1226.251 825.46 1226.0795Q825.2885 1225.908 825.2885 1225.663V1201.702Q825.2885 1201.457 825.46 1201.2855Q825.6315 1201.114 825.8765 1201.114H831.6095Q831.8545 1201.114 832.026 1201.2855Q832.1975 1201.457 832.1975 1201.702V1203.613Q832.1975 1203.809 832.271 1203.8335Q832.3445 1203.858 832.4425 1203.711Q833.7655 1200.82 836.5585 1200.82Q837.8815 1200.82 838.6165 1201.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M840.8215 1218.46V1208.954Q840.8215 1205.23 843.3205 1202.976Q845.8195 1200.722 850.1315 1200.722Q854.4925 1200.722 856.9915 1202.976Q859.4905 1205.23 859.4905 1208.954V1218.46Q859.4905 1222.282 857.016 1224.487Q854.5415 1226.692 850.1315 1226.692Q845.7705 1226.692 843.296 1224.487Q840.8215 1222.282 840.8215 1218.46ZM852.5815 1217.921V1209.444Q852.5815 1208.219 851.8955 1207.435Q851.2095 1206.651 850.1315 1206.651Q849.0535 1206.651 848.392 1207.435Q847.7305 1208.219 847.7305 1209.444V1217.921Q847.7305 1219.146 848.392 1219.93Q849.0535 1220.714 850.1315 1220.714Q851.2095 1220.714 851.8955 1219.93Q852.5815 1219.146 852.5815 1217.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M862.6265 1225.712V1192.588Q862.6265 1192.343 862.798 1192.1715Q862.9695 1192 863.2145 1192H868.9475Q869.1925 1192 869.364 1192.1715Q869.5355 1192.343 869.5355 1192.588V1225.712Q869.5355 1225.957 869.364 1226.1285Q869.1925 1226.3 868.9475 1226.3H863.2145Q862.9695 1226.3 862.798 1226.1285Q862.6265 1225.957 862.6265 1225.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M872.3775 1219.342V1218.999Q872.3775 1218.754 872.549 1218.5825Q872.7205 1218.411 872.9655 1218.411H878.3555Q878.6005 1218.411 878.772 1218.5825Q878.9435 1218.754 878.9435 1218.999V1219.146Q878.9435 1220.175 879.6785 1220.8365Q880.4135 1221.498 881.4915 1221.498Q882.4715 1221.498 883.035 1220.9345Q883.5985 1220.371 883.5985 1219.489Q883.5985 1218.411 882.6675 1217.7985Q881.7365 1217.186 880.585 1216.7695Q879.4335 1216.353 878.9925 1216.206Q876.2975 1215.226 874.46 1213.4865Q872.6225 1211.747 872.6225 1208.464Q872.6225 1204.887 874.9745 1202.829Q877.3265 1200.771 881.2465 1200.771Q885.3135 1200.771 887.69 1202.927Q890.0665 1205.083 890.0665 1208.758Q890.0665 1209.003 889.895 1209.1745Q889.7235 1209.346 889.4785 1209.346H884.2355Q883.9905 1209.346 883.819 1209.1745Q883.6475 1209.003 883.6475 1208.758V1208.366Q883.6475 1207.386 883.035 1206.7735Q882.4225 1206.161 881.4425 1206.161Q880.4135 1206.161 879.8255 1206.8225Q879.2375 1207.484 879.2375 1208.366Q879.2375 1209.542 880.242 1210.2035Q881.2465 1210.865 883.3045 1211.649Q885.4115 1212.433 886.906 1213.2415Q888.4005 1214.05 889.4785 1215.5445Q890.5565 1217.039 890.5565 1219.293Q890.5565 1222.674 888.082 1224.6585Q885.6075 1226.643 881.4915 1226.643Q877.3265 1226.643 874.852 1224.6585Q872.3775 1222.674 872.3775 1219.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M189.2195 1277.46V1267.954Q189.2195 1264.23 191.7185 1261.976Q194.2175 1259.722 198.5295 1259.722Q202.8905 1259.722 205.3895 1261.976Q207.8885 1264.23 207.8885 1267.954V1277.46Q207.8885 1281.282 205.414 1283.487Q202.9395 1285.692 198.5295 1285.692Q194.1685 1285.692 191.694 1283.487Q189.2195 1281.282 189.2195 1277.46ZM200.9795 1276.921V1268.444Q200.9795 1267.219 200.2935 1266.435Q199.6075 1265.651 198.5295 1265.651Q197.4515 1265.651 196.79 1266.435Q196.1285 1267.219 196.1285 1268.444V1276.921Q196.1285 1278.146 196.79 1278.93Q197.4515 1279.714 198.5295 1279.714Q199.6075 1279.714 200.2935 1278.93Q200.9795 1278.146 200.9795 1276.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M229.5955 1268.101V1284.712Q229.5955 1284.957 229.424 1285.1285Q229.2525 1285.3 229.0075 1285.3H223.2745Q223.0295 1285.3 222.858 1285.1285Q222.6865 1284.957 222.6865 1284.712V1268.64Q222.6865 1267.219 222.123 1266.435Q221.5595 1265.651 220.4815 1265.651Q219.3545 1265.651 218.742 1266.4595Q218.1295 1267.268 218.1295 1268.738V1284.712Q218.1295 1284.957 217.958 1285.1285Q217.7865 1285.3 217.5415 1285.3H211.8085Q211.5635 1285.3 211.392 1285.1285Q211.2205 1284.957 211.2205 1284.712V1260.702Q211.2205 1260.457 211.392 1260.2855Q211.5635 1260.114 211.8085 1260.114H217.5415Q217.7865 1260.114 217.958 1260.2855Q218.1295 1260.457 218.1295 1260.702V1261.633Q218.1295 1261.78 218.252 1261.78Q218.3745 1261.78 218.5705 1261.584Q220.1385 1259.722 222.9315 1259.722Q226.2635 1259.722 227.9295 1261.927Q229.5955 1264.132 229.5955 1268.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M253.8015 1264.965H251.0575Q250.8125 1264.965 250.8125 1265.21V1276.872Q250.8125 1278.293 251.3515 1278.832Q251.8905 1279.371 252.9685 1279.322H253.3115Q253.5565 1279.322 253.728 1279.4935Q253.8995 1279.665 253.8995 1279.91V1284.712Q253.8995 1284.957 253.728 1285.1285Q253.5565 1285.3 253.3115 1285.3H251.3515Q247.7745 1285.3 245.9615 1284.0995Q244.1485 1282.899 244.1485 1279.518V1265.21Q244.1485 1264.965 243.9035 1264.965H242.2865Q242.0415 1264.965 241.87 1264.7935Q241.6985 1264.622 241.6985 1264.377V1260.702Q241.6985 1260.457 241.87 1260.2855Q242.0415 1260.114 242.2865 1260.114H243.9035Q244.1485 1260.114 244.1485 1259.869V1254.43Q244.1485 1254.185 244.32 1254.0135Q244.4915 1253.842 244.7365 1253.842H250.2245Q250.4695 1253.842 250.641 1254.0135Q250.8125 1254.185 250.8125 1254.43V1259.869Q250.8125 1260.114 251.0575 1260.114H253.8015Q254.0465 1260.114 254.218 1260.2855Q254.3895 1260.457 254.3895 1260.702V1264.377Q254.3895 1264.622 254.218 1264.7935Q254.0465 1264.965 253.8015 1264.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M275.5575 1268.101V1284.712Q275.5575 1284.957 275.386 1285.1285Q275.2145 1285.3 274.9695 1285.3H269.2365Q268.9915 1285.3 268.82 1285.1285Q268.6485 1284.957 268.6485 1284.712V1268.64Q268.6485 1267.219 268.085 1266.435Q267.5215 1265.651 266.4435 1265.651Q265.3165 1265.651 264.704 1266.4595Q264.0915 1267.268 264.0915 1268.738V1284.712Q264.0915 1284.957 263.92 1285.1285Q263.7485 1285.3 263.5035 1285.3H257.7705Q257.5255 1285.3 257.354 1285.1285Q257.1825 1284.957 257.1825 1284.712V1251.588Q257.1825 1251.343 257.354 1251.1715Q257.5255 1251 257.7705 1251H263.5035Q263.7485 1251 263.92 1251.1715Q264.0915 1251.343 264.0915 1251.588V1261.633Q264.0915 1261.78 264.214 1261.78Q264.3365 1261.78 264.5325 1261.584Q266.1005 1259.722 268.8935 1259.722Q272.2255 1259.722 273.8915 1261.927Q275.5575 1264.132 275.5575 1268.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M296.6765 1274.863H285.8965Q285.6515 1274.863 285.6515 1275.108V1276.921Q285.6515 1278.146 286.313 1278.9545Q286.9745 1279.763 288.0035 1279.763Q288.9345 1279.763 289.5225 1279.1505Q290.1105 1278.538 290.3065 1277.607Q290.4535 1277.117 290.9435 1277.117L296.5785 1277.411Q296.8235 1277.411 296.995 1277.5825Q297.1665 1277.754 297.1175 1278.048Q296.7745 1281.821 294.496 1283.7565Q292.2175 1285.692 288.0035 1285.692Q283.6425 1285.692 281.1925 1283.5115Q278.7425 1281.331 278.7425 1277.46V1267.954Q278.7425 1264.23 281.217 1261.976Q283.6915 1259.722 288.0035 1259.722Q292.3155 1259.722 294.79 1261.976Q297.2645 1264.23 297.2645 1267.954V1274.275Q297.2645 1274.52 297.093 1274.6915Q296.9215 1274.863 296.6765 1274.863ZM285.6515 1268.444V1270.355Q285.6515 1270.6 285.8965 1270.6H290.1105Q290.3555 1270.6 290.3555 1270.355V1268.444Q290.3555 1267.219 289.694 1266.435Q289.0325 1265.651 288.0035 1265.651Q286.9745 1265.651 286.313 1266.435Q285.6515 1267.219 285.6515 1268.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M328.6735 1267.954V1277.46Q328.6735 1281.331 326.9585 1283.5115Q325.2435 1285.692 321.8625 1285.692Q319.1185 1285.692 317.4525 1283.83Q317.3545 1283.732 317.2565 1283.7565Q317.1585 1283.781 317.1585 1283.928V1284.712Q317.1585 1284.957 316.987 1285.1285Q316.8155 1285.3 316.5705 1285.3H310.8375Q310.5925 1285.3 310.421 1285.1285Q310.2495 1284.957 310.2495 1284.712V1251.588Q310.2495 1251.343 310.421 1251.1715Q310.5925 1251 310.8375 1251H316.5705Q316.8155 1251 316.987 1251.1715Q317.1585 1251.343 317.1585 1251.588V1261.535Q317.1585 1261.633 317.2565 1261.633Q317.4525 1261.633 317.6485 1261.388Q319.3145 1259.722 321.8625 1259.722Q325.1945 1259.722 326.934 1261.8535Q328.6735 1263.985 328.6735 1267.954ZM319.4615 1265.651Q318.5795 1265.651 317.9425 1266.239Q317.3055 1266.827 317.1585 1267.807V1277.607Q317.3055 1278.587 317.9425 1279.175Q318.5795 1279.763 319.4615 1279.763Q320.4905 1279.763 321.1275 1278.979Q321.7645 1278.195 321.7645 1276.97V1268.444Q321.7645 1267.219 321.1275 1266.435Q320.4905 1265.651 319.4615 1265.651Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M331.7115 1277.46V1267.954Q331.7115 1264.23 334.2105 1261.976Q336.7095 1259.722 341.0215 1259.722Q345.3825 1259.722 347.8815 1261.976Q350.3805 1264.23 350.3805 1267.954V1277.46Q350.3805 1281.282 347.906 1283.487Q345.4315 1285.692 341.0215 1285.692Q336.6605 1285.692 334.186 1283.487Q331.7115 1281.282 331.7115 1277.46ZM343.4715 1276.921V1268.444Q343.4715 1267.219 342.7855 1266.435Q342.0995 1265.651 341.0215 1265.651Q339.9435 1265.651 339.282 1266.435Q338.6205 1267.219 338.6205 1268.444V1276.921Q338.6205 1278.146 339.282 1278.93Q339.9435 1279.714 341.0215 1279.714Q342.0995 1279.714 342.7855 1278.93Q343.4715 1278.146 343.4715 1276.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M364.5905 1264.965H361.8465Q361.6015 1264.965 361.6015 1265.21V1276.872Q361.6015 1278.293 362.1405 1278.832Q362.6795 1279.371 363.7575 1279.322H364.1005Q364.3455 1279.322 364.517 1279.4935Q364.6885 1279.665 364.6885 1279.91V1284.712Q364.6885 1284.957 364.517 1285.1285Q364.3455 1285.3 364.1005 1285.3H362.1405Q358.5635 1285.3 356.7505 1284.0995Q354.9375 1282.899 354.9375 1279.518V1265.21Q354.9375 1264.965 354.6925 1264.965H353.0755Q352.8305 1264.965 352.659 1264.7935Q352.4875 1264.622 352.4875 1264.377V1260.702Q352.4875 1260.457 352.659 1260.2855Q352.8305 1260.114 353.0755 1260.114H354.6925Q354.9375 1260.114 354.9375 1259.869V1254.43Q354.9375 1254.185 355.109 1254.0135Q355.2805 1253.842 355.5255 1253.842H361.0135Q361.2585 1253.842 361.43 1254.0135Q361.6015 1254.185 361.6015 1254.43V1259.869Q361.6015 1260.114 361.8465 1260.114H364.5905Q364.8355 1260.114 365.007 1260.2855Q365.1785 1260.457 365.1785 1260.702V1264.377Q365.1785 1264.622 365.007 1264.7935Q364.8355 1264.965 364.5905 1264.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M378.8495 1264.965H376.1055Q375.8605 1264.965 375.8605 1265.21V1276.872Q375.8605 1278.293 376.3995 1278.832Q376.9385 1279.371 378.0165 1279.322H378.3595Q378.6045 1279.322 378.776 1279.4935Q378.9475 1279.665 378.9475 1279.91V1284.712Q378.9475 1284.957 378.776 1285.1285Q378.6045 1285.3 378.3595 1285.3H376.3995Q372.8225 1285.3 371.0095 1284.0995Q369.1965 1282.899 369.1965 1279.518V1265.21Q369.1965 1264.965 368.9515 1264.965H367.3345Q367.0895 1264.965 366.918 1264.7935Q366.7465 1264.622 366.7465 1264.377V1260.702Q366.7465 1260.457 366.918 1260.2855Q367.0895 1260.114 367.3345 1260.114H368.9515Q369.1965 1260.114 369.1965 1259.869V1254.43Q369.1965 1254.185 369.368 1254.0135Q369.5395 1253.842 369.7845 1253.842H375.2725Q375.5175 1253.842 375.689 1254.0135Q375.8605 1254.185 375.8605 1254.43V1259.869Q375.8605 1260.114 376.1055 1260.114H378.8495Q379.0945 1260.114 379.266 1260.2855Q379.4375 1260.457 379.4375 1260.702V1264.377Q379.4375 1264.622 379.266 1264.7935Q379.0945 1264.965 378.8495 1264.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M381.8875 1277.46V1267.954Q381.8875 1264.23 384.3865 1261.976Q386.8855 1259.722 391.1975 1259.722Q395.5585 1259.722 398.0575 1261.976Q400.5565 1264.23 400.5565 1267.954V1277.46Q400.5565 1281.282 398.082 1283.487Q395.6075 1285.692 391.1975 1285.692Q386.8365 1285.692 384.362 1283.487Q381.8875 1281.282 381.8875 1277.46ZM393.6475 1276.921V1268.444Q393.6475 1267.219 392.9615 1266.435Q392.2755 1265.651 391.1975 1265.651Q390.1195 1265.651 389.458 1266.435Q388.7965 1267.219 388.7965 1268.444V1276.921Q388.7965 1278.146 389.458 1278.93Q390.1195 1279.714 391.1975 1279.714Q392.2755 1279.714 392.9615 1278.93Q393.6475 1278.146 393.6475 1276.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M433.4355 1268.297V1284.712Q433.4355 1284.957 433.264 1285.1285Q433.0925 1285.3 432.8475 1285.3H427.1145Q426.8695 1285.3 426.698 1285.1285Q426.5265 1284.957 426.5265 1284.712V1268.738Q426.5265 1267.268 425.9385 1266.4595Q425.3505 1265.651 424.3705 1265.651Q423.2925 1265.651 422.68 1266.4595Q422.0675 1267.268 422.0675 1268.738V1284.712Q422.0675 1284.957 421.896 1285.1285Q421.7245 1285.3 421.4795 1285.3H415.7955Q415.5505 1285.3 415.379 1285.1285Q415.2075 1284.957 415.2075 1284.712V1268.738Q415.2075 1267.268 414.6195 1266.4595Q414.0315 1265.651 413.0515 1265.651Q411.9735 1265.651 411.361 1266.4595Q410.7485 1267.268 410.7485 1268.738V1284.712Q410.7485 1284.957 410.577 1285.1285Q410.4055 1285.3 410.1605 1285.3H404.4275Q404.1825 1285.3 404.011 1285.1285Q403.8395 1284.957 403.8395 1284.712V1260.702Q403.8395 1260.457 404.011 1260.2855Q404.1825 1260.114 404.4275 1260.114H410.1605Q410.4055 1260.114 410.577 1260.2855Q410.7485 1260.457 410.7485 1260.702V1261.339Q410.7485 1261.486 410.8465 1261.535Q410.9445 1261.584 411.0425 1261.486Q412.0225 1260.506 413.1985 1260.114Q414.3745 1259.722 415.4525 1259.722Q419.2745 1259.722 420.9405 1262.76L421.0385 1262.809Q421.1855 1262.809 421.3815 1262.515Q422.4105 1260.947 423.856 1260.3345Q425.3015 1259.722 426.7715 1259.722Q430.1035 1259.722 431.7695 1261.976Q433.4355 1264.23 433.4355 1268.297Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M446.4205 1277.46V1267.954Q446.4205 1264.23 448.9195 1261.976Q451.4185 1259.722 455.7305 1259.722Q460.0915 1259.722 462.5905 1261.976Q465.0895 1264.23 465.0895 1267.954V1277.46Q465.0895 1281.282 462.615 1283.487Q460.1405 1285.692 455.7305 1285.692Q451.3695 1285.692 448.895 1283.487Q446.4205 1281.282 446.4205 1277.46ZM458.1805 1276.921V1268.444Q458.1805 1267.219 457.4945 1266.435Q456.8085 1265.651 455.7305 1265.651Q454.6525 1265.651 453.991 1266.435Q453.3295 1267.219 453.3295 1268.444V1276.921Q453.3295 1278.146 453.991 1278.93Q454.6525 1279.714 455.7305 1279.714Q456.8085 1279.714 457.4945 1278.93Q458.1805 1278.146 458.1805 1276.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M480.1325 1260.702V1264.377Q480.1325 1264.622 479.961 1264.7935Q479.7895 1264.965 479.5445 1264.965H476.8495Q476.6045 1264.965 476.6045 1265.21V1284.712Q476.6045 1284.957 476.433 1285.1285Q476.2615 1285.3 476.0165 1285.3H470.3325Q470.0875 1285.3 469.916 1285.1285Q469.7445 1284.957 469.7445 1284.712V1265.21Q469.7445 1264.965 469.4995 1264.965H468.0295Q467.7845 1264.965 467.613 1264.7935Q467.4415 1264.622 467.4415 1264.377V1260.702Q467.4415 1260.457 467.613 1260.2855Q467.7845 1260.114 468.0295 1260.114H469.4995Q469.7445 1260.114 469.7445 1259.869V1258.546Q469.7445 1254.136 471.974 1252.4455Q474.2035 1250.755 479.0545 1250.853H479.2505Q479.4955 1250.853 479.667 1251.0245Q479.8385 1251.196 479.8385 1251.441L479.7895 1255.361Q479.7895 1255.606 479.618 1255.7775Q479.4465 1255.949 479.2015 1255.949H479.1035Q476.6045 1255.998 476.6045 1258.987V1259.869Q476.6045 1260.114 476.8495 1260.114H479.5445Q479.7895 1260.114 479.961 1260.2855Q480.1325 1260.457 480.1325 1260.702Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M492.4315 1253.401Q492.4315 1251.686 493.5095 1250.608Q494.5875 1249.53 496.3025 1249.53Q498.0175 1249.53 499.071 1250.608Q500.1245 1251.686 500.1245 1253.401Q500.1245 1255.067 499.0465 1256.1695Q497.9685 1257.272 496.3025 1257.272Q494.6365 1257.272 493.534 1256.1695Q492.4315 1255.067 492.4315 1253.401ZM492.9215 1284.712V1260.702Q492.9215 1260.457 493.093 1260.2855Q493.2645 1260.114 493.5095 1260.114H499.2425Q499.4875 1260.114 499.659 1260.2855Q499.8305 1260.457 499.8305 1260.702V1284.712Q499.8305 1284.957 499.659 1285.1285Q499.4875 1285.3 499.2425 1285.3H493.5095Q493.2645 1285.3 493.093 1285.1285Q492.9215 1284.957 492.9215 1284.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M514.4325 1264.965H511.6885Q511.4435 1264.965 511.4435 1265.21V1276.872Q511.4435 1278.293 511.9825 1278.832Q512.5215 1279.371 513.5995 1279.322H513.9425Q514.1875 1279.322 514.359 1279.4935Q514.5305 1279.665 514.5305 1279.91V1284.712Q514.5305 1284.957 514.359 1285.1285Q514.1875 1285.3 513.9425 1285.3H511.9825Q508.4055 1285.3 506.5925 1284.0995Q504.7795 1282.899 504.7795 1279.518V1265.21Q504.7795 1264.965 504.5345 1264.965H502.9175Q502.6725 1264.965 502.501 1264.7935Q502.3295 1264.622 502.3295 1264.377V1260.702Q502.3295 1260.457 502.501 1260.2855Q502.6725 1260.114 502.9175 1260.114H504.5345Q504.7795 1260.114 504.7795 1259.869V1254.43Q504.7795 1254.185 504.951 1254.0135Q505.1225 1253.842 505.3675 1253.842H510.8555Q511.1005 1253.842 511.272 1254.0135Q511.4435 1254.185 511.4435 1254.43V1259.869Q511.4435 1260.114 511.6885 1260.114H514.4325Q514.6775 1260.114 514.849 1260.2855Q515.0205 1260.457 515.0205 1260.702V1264.377Q515.0205 1264.622 514.849 1264.7935Q514.6775 1264.965 514.4325 1264.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M517.1275 1278.342V1277.999Q517.1275 1277.754 517.299 1277.5825Q517.4705 1277.411 517.7155 1277.411H523.1055Q523.3505 1277.411 523.522 1277.5825Q523.6935 1277.754 523.6935 1277.999V1278.146Q523.6935 1279.175 524.4285 1279.8365Q525.1635 1280.498 526.2415 1280.498Q527.2215 1280.498 527.785 1279.9345Q528.3485 1279.371 528.3485 1278.489Q528.3485 1277.411 527.4175 1276.7985Q526.4865 1276.186 525.335 1275.7695Q524.1835 1275.353 523.7425 1275.206Q521.0475 1274.226 519.21 1272.4865Q517.3725 1270.747 517.3725 1267.464Q517.3725 1263.887 519.7245 1261.829Q522.0765 1259.771 525.9965 1259.771Q530.0635 1259.771 532.44 1261.927Q534.8165 1264.083 534.8165 1267.758Q534.8165 1268.003 534.645 1268.1745Q534.4735 1268.346 534.2285 1268.346H528.9855Q528.7405 1268.346 528.569 1268.1745Q528.3975 1268.003 528.3975 1267.758V1267.366Q528.3975 1266.386 527.785 1265.7735Q527.1725 1265.161 526.1925 1265.161Q525.1635 1265.161 524.5755 1265.8225Q523.9875 1266.484 523.9875 1267.366Q523.9875 1268.542 524.992 1269.2035Q525.9965 1269.865 528.0545 1270.649Q530.1615 1271.433 531.656 1272.2415Q533.1505 1273.05 534.2285 1274.5445Q535.3065 1276.039 535.3065 1278.293Q535.3065 1281.674 532.832 1283.6585Q530.3575 1285.643 526.2415 1285.643Q522.0765 1285.643 519.602 1283.6585Q517.1275 1281.674 517.1275 1278.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M547.4585 1277.46V1267.954Q547.4585 1264.23 549.9575 1261.976Q552.4565 1259.722 556.7685 1259.722Q561.1295 1259.722 563.6285 1261.976Q566.1275 1264.23 566.1275 1267.954V1277.46Q566.1275 1281.282 563.653 1283.487Q561.1785 1285.692 556.7685 1285.692Q552.4075 1285.692 549.933 1283.487Q547.4585 1281.282 547.4585 1277.46ZM559.2185 1276.921V1268.444Q559.2185 1267.219 558.5325 1266.435Q557.8465 1265.651 556.7685 1265.651Q555.6905 1265.651 555.029 1266.435Q554.3675 1267.219 554.3675 1268.444V1276.921Q554.3675 1278.146 555.029 1278.93Q555.6905 1279.714 556.7685 1279.714Q557.8465 1279.714 558.5325 1278.93Q559.2185 1278.146 559.2185 1276.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M573.6735 1284.761 568.3815 1260.702V1260.506Q568.3815 1260.065 568.9205 1260.065H574.3595Q574.9475 1260.065 574.9965 1260.604L577.1035 1274.03Q577.1525 1274.177 577.2505 1274.177Q577.3485 1274.177 577.3975 1274.03L579.5535 1260.604Q579.6025 1260.065 580.1905 1260.065H585.0415Q585.6295 1260.065 585.6785 1260.604L587.9815 1274.079Q588.0305 1274.226 588.1285 1274.2015Q588.2265 1274.177 588.2755 1274.03L590.3335 1260.604Q590.3825 1260.065 590.9705 1260.065L596.3605 1260.163Q596.9975 1260.163 596.8505 1260.8L591.6075 1284.761Q591.5095 1285.3 590.9705 1285.3H585.3845Q584.7965 1285.3 584.7475 1284.761L582.6405 1272.315Q582.5915 1272.168 582.4935 1272.168Q582.3955 1272.168 582.3465 1272.315L580.3375 1284.761Q580.2885 1285.3 579.7005 1285.3H574.3105Q573.7715 1285.3 573.6735 1284.761Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M617.8715 1268.101V1284.712Q617.8715 1284.957 617.7 1285.1285Q617.5285 1285.3 617.2835 1285.3H611.5505Q611.3055 1285.3 611.134 1285.1285Q610.9625 1284.957 610.9625 1284.712V1268.64Q610.9625 1267.219 610.399 1266.435Q609.8355 1265.651 608.7575 1265.651Q607.6305 1265.651 607.018 1266.4595Q606.4055 1267.268 606.4055 1268.738V1284.712Q606.4055 1284.957 606.234 1285.1285Q606.0625 1285.3 605.8175 1285.3H600.0845Q599.8395 1285.3 599.668 1285.1285Q599.4965 1284.957 599.4965 1284.712V1260.702Q599.4965 1260.457 599.668 1260.2855Q599.8395 1260.114 600.0845 1260.114H605.8175Q606.0625 1260.114 606.234 1260.2855Q606.4055 1260.457 606.4055 1260.702V1261.633Q606.4055 1261.78 606.528 1261.78Q606.6505 1261.78 606.8465 1261.584Q608.4145 1259.722 611.2075 1259.722Q614.5395 1259.722 616.2055 1261.927Q617.8715 1264.132 617.8715 1268.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M638.9905 1274.863H628.2105Q627.9655 1274.863 627.9655 1275.108V1276.921Q627.9655 1278.146 628.627 1278.9545Q629.2885 1279.763 630.3175 1279.763Q631.2485 1279.763 631.8365 1279.1505Q632.4245 1278.538 632.6205 1277.607Q632.7675 1277.117 633.2575 1277.117L638.8925 1277.411Q639.1375 1277.411 639.309 1277.5825Q639.4805 1277.754 639.4315 1278.048Q639.0885 1281.821 636.81 1283.7565Q634.5315 1285.692 630.3175 1285.692Q625.9565 1285.692 623.5065 1283.5115Q621.0565 1281.331 621.0565 1277.46V1267.954Q621.0565 1264.23 623.531 1261.976Q626.0055 1259.722 630.3175 1259.722Q634.6295 1259.722 637.104 1261.976Q639.5785 1264.23 639.5785 1267.954V1274.275Q639.5785 1274.52 639.407 1274.6915Q639.2355 1274.863 638.9905 1274.863ZM627.9655 1268.444V1270.355Q627.9655 1270.6 628.2105 1270.6H632.4245Q632.6695 1270.6 632.6695 1270.355V1268.444Q632.6695 1267.219 632.008 1266.435Q631.3465 1265.651 630.3175 1265.651Q629.2885 1265.651 628.627 1266.435Q627.9655 1267.219 627.9655 1268.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M656.0915 1260.31Q656.4835 1260.555 656.3855 1261.045L655.4545 1266.778Q655.4055 1267.317 654.7685 1267.17Q654.2295 1266.974 653.4455 1266.974Q652.7105 1266.974 652.1715 1267.17Q651.0445 1267.366 650.3585 1268.5175Q649.6725 1269.669 649.6725 1271.188V1284.663Q649.6725 1284.908 649.501 1285.0795Q649.3295 1285.251 649.0845 1285.251H643.3515Q643.1065 1285.251 642.935 1285.0795Q642.7635 1284.908 642.7635 1284.663V1260.702Q642.7635 1260.457 642.935 1260.2855Q643.1065 1260.114 643.3515 1260.114H649.0845Q649.3295 1260.114 649.501 1260.2855Q649.6725 1260.457 649.6725 1260.702V1262.613Q649.6725 1262.809 649.746 1262.8335Q649.8195 1262.858 649.9175 1262.711Q651.2405 1259.82 654.0335 1259.82Q655.3565 1259.82 656.0915 1260.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M658.1005 1261.535 657.5125 1251.637Q657.5125 1251.049 658.0515 1251.049H663.8335Q664.4705 1251.049 664.3725 1251.637L663.6865 1261.535Q663.6375 1261.78 663.466 1261.9515Q663.2945 1262.123 663.0495 1262.123H658.7375Q658.4925 1262.123 658.2965 1261.9515Q658.1005 1261.78 658.1005 1261.535Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M666.2835 1278.342V1277.999Q666.2835 1277.754 666.455 1277.5825Q666.6265 1277.411 666.8715 1277.411H672.2615Q672.5065 1277.411 672.678 1277.5825Q672.8495 1277.754 672.8495 1277.999V1278.146Q672.8495 1279.175 673.5845 1279.8365Q674.3195 1280.498 675.3975 1280.498Q676.3775 1280.498 676.941 1279.9345Q677.5045 1279.371 677.5045 1278.489Q677.5045 1277.411 676.5735 1276.7985Q675.6425 1276.186 674.491 1275.7695Q673.3395 1275.353 672.8985 1275.206Q670.2035 1274.226 668.366 1272.4865Q666.5285 1270.747 666.5285 1267.464Q666.5285 1263.887 668.8805 1261.829Q671.2325 1259.771 675.1525 1259.771Q679.2195 1259.771 681.596 1261.927Q683.9725 1264.083 683.9725 1267.758Q683.9725 1268.003 683.801 1268.1745Q683.6295 1268.346 683.3845 1268.346H678.1415Q677.8965 1268.346 677.725 1268.1745Q677.5535 1268.003 677.5535 1267.758V1267.366Q677.5535 1266.386 676.941 1265.7735Q676.3285 1265.161 675.3485 1265.161Q674.3195 1265.161 673.7315 1265.8225Q673.1435 1266.484 673.1435 1267.366Q673.1435 1268.542 674.148 1269.2035Q675.1525 1269.865 677.2105 1270.649Q679.3175 1271.433 680.812 1272.2415Q682.3065 1273.05 683.3845 1274.5445Q684.4625 1276.039 684.4625 1278.293Q684.4625 1281.674 681.988 1283.6585Q679.5135 1285.643 675.3975 1285.643Q671.2325 1285.643 668.758 1283.6585Q666.2835 1281.674 666.2835 1278.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M697.2515 1284.712V1251.588Q697.2515 1251.343 697.423 1251.1715Q697.5945 1251 697.8395 1251H703.5725Q703.8175 1251 703.989 1251.1715Q704.1605 1251.343 704.1605 1251.588V1279.126Q704.1605 1279.371 704.4055 1279.371H714.6955Q714.9405 1279.371 715.112 1279.5425Q715.2835 1279.714 715.2835 1279.959V1284.712Q715.2835 1284.957 715.112 1285.1285Q714.9405 1285.3 714.6955 1285.3H697.8395Q697.5945 1285.3 697.423 1285.1285Q697.2515 1284.957 697.2515 1284.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M717.4395 1253.401Q717.4395 1251.686 718.5175 1250.608Q719.5955 1249.53 721.3105 1249.53Q723.0255 1249.53 724.079 1250.608Q725.1325 1251.686 725.1325 1253.401Q725.1325 1255.067 724.0545 1256.1695Q722.9765 1257.272 721.3105 1257.272Q719.6445 1257.272 718.542 1256.1695Q717.4395 1255.067 717.4395 1253.401ZM717.9295 1284.712V1260.702Q717.9295 1260.457 718.101 1260.2855Q718.2725 1260.114 718.5175 1260.114H724.2505Q724.4955 1260.114 724.667 1260.2855Q724.8385 1260.457 724.8385 1260.702V1284.712Q724.8385 1284.957 724.667 1285.1285Q724.4955 1285.3 724.2505 1285.3H718.5175Q718.2725 1285.3 718.101 1285.1285Q717.9295 1284.957 717.9295 1284.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M740.2735 1260.702V1264.377Q740.2735 1264.622 740.102 1264.7935Q739.9305 1264.965 739.6855 1264.965H736.9905Q736.7455 1264.965 736.7455 1265.21V1284.712Q736.7455 1284.957 736.574 1285.1285Q736.4025 1285.3 736.1575 1285.3H730.4735Q730.2285 1285.3 730.057 1285.1285Q729.8855 1284.957 729.8855 1284.712V1265.21Q729.8855 1264.965 729.6405 1264.965H728.1705Q727.9255 1264.965 727.754 1264.7935Q727.5825 1264.622 727.5825 1264.377V1260.702Q727.5825 1260.457 727.754 1260.2855Q727.9255 1260.114 728.1705 1260.114H729.6405Q729.8855 1260.114 729.8855 1259.869V1258.546Q729.8855 1254.136 732.115 1252.4455Q734.3445 1250.755 739.1955 1250.853H739.3915Q739.6365 1250.853 739.808 1251.0245Q739.9795 1251.196 739.9795 1251.441L739.9305 1255.361Q739.9305 1255.606 739.759 1255.7775Q739.5875 1255.949 739.3425 1255.949H739.2445Q736.7455 1255.998 736.7455 1258.987V1259.869Q736.7455 1260.114 736.9905 1260.114H739.6855Q739.9305 1260.114 740.102 1260.2855Q740.2735 1260.457 740.2735 1260.702Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M760.7555 1274.863H749.9755Q749.7305 1274.863 749.7305 1275.108V1276.921Q749.7305 1278.146 750.392 1278.9545Q751.0535 1279.763 752.0825 1279.763Q753.0135 1279.763 753.6015 1279.1505Q754.1895 1278.538 754.3855 1277.607Q754.5325 1277.117 755.0225 1277.117L760.6575 1277.411Q760.9025 1277.411 761.074 1277.5825Q761.2455 1277.754 761.1965 1278.048Q760.8535 1281.821 758.575 1283.7565Q756.2965 1285.692 752.0825 1285.692Q747.7215 1285.692 745.2715 1283.5115Q742.8215 1281.331 742.8215 1277.46V1267.954Q742.8215 1264.23 745.296 1261.976Q747.7705 1259.722 752.0825 1259.722Q756.3945 1259.722 758.869 1261.976Q761.3435 1264.23 761.3435 1267.954V1274.275Q761.3435 1274.52 761.172 1274.6915Q761.0005 1274.863 760.7555 1274.863ZM749.7305 1268.444V1270.355Q749.7305 1270.6 749.9755 1270.6H754.1895Q754.4345 1270.6 754.4345 1270.355V1268.444Q754.4345 1267.219 753.773 1266.435Q753.1115 1265.651 752.0825 1265.651Q751.0535 1265.651 750.392 1266.435Q749.7305 1267.219 749.7305 1268.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M774.6225 1284.712V1251.588Q774.6225 1251.343 774.794 1251.1715Q774.9655 1251 775.2105 1251H784.0795Q788.5385 1251 791.2335 1253.597Q793.9285 1256.194 793.9285 1260.506V1275.794Q793.9285 1280.106 791.2335 1282.703Q788.5385 1285.3 784.0795 1285.3H775.2105Q774.9655 1285.3 774.794 1285.1285Q774.6225 1284.957 774.6225 1284.712ZM781.7765 1279.371 783.9815 1279.322Q785.3045 1279.273 786.1375 1278.195Q786.9705 1277.117 787.0195 1275.353V1260.947Q787.0195 1259.085 786.1865 1258.007Q785.3535 1256.929 783.9325 1256.929H781.7765Q781.5315 1256.929 781.5315 1257.174V1279.126Q781.5315 1279.371 781.7765 1279.371Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M815.2435 1274.863H804.4635Q804.2185 1274.863 804.2185 1275.108V1276.921Q804.2185 1278.146 804.88 1278.9545Q805.5415 1279.763 806.5705 1279.763Q807.5015 1279.763 808.0895 1279.1505Q808.6775 1278.538 808.8735 1277.607Q809.0205 1277.117 809.5105 1277.117L815.1455 1277.411Q815.3905 1277.411 815.562 1277.5825Q815.7335 1277.754 815.6845 1278.048Q815.3415 1281.821 813.063 1283.7565Q810.7845 1285.692 806.5705 1285.692Q802.2095 1285.692 799.7595 1283.5115Q797.3095 1281.331 797.3095 1277.46V1267.954Q797.3095 1264.23 799.784 1261.976Q802.2585 1259.722 806.5705 1259.722Q810.8825 1259.722 813.357 1261.976Q815.8315 1264.23 815.8315 1267.954V1274.275Q815.8315 1274.52 815.66 1274.6915Q815.4885 1274.863 815.2435 1274.863ZM804.2185 1268.444V1270.355Q804.2185 1270.6 804.4635 1270.6H808.6775Q808.9225 1270.6 808.9225 1270.355V1268.444Q808.9225 1267.219 808.261 1266.435Q807.5995 1265.651 806.5705 1265.651Q805.5415 1265.651 804.88 1266.435Q804.2185 1267.219 804.2185 1268.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M818.6735 1277.46V1267.954Q818.6735 1264.23 821.148 1261.976Q823.6225 1259.722 827.9345 1259.722Q832.2465 1259.722 834.721 1261.927Q837.1955 1264.132 837.1955 1267.66V1268.542Q837.1955 1268.787 837.024 1268.9585Q836.8525 1269.13 836.6075 1269.13L830.8745 1269.375Q830.2865 1269.375 830.2865 1268.787V1268.199Q830.2865 1267.121 829.625 1266.386Q828.9635 1265.651 827.9345 1265.651Q826.8565 1265.651 826.2195 1266.435Q825.5825 1267.219 825.5825 1268.493V1276.921Q825.5825 1278.195 826.2195 1278.979Q826.8565 1279.763 827.9345 1279.763Q828.9635 1279.763 829.625 1279.0035Q830.2865 1278.244 830.2865 1277.215V1276.578Q830.2865 1276.333 830.458 1276.1615Q830.6295 1275.99 830.8745 1275.99L836.6075 1276.039Q836.8525 1276.039 837.024 1276.2105Q837.1955 1276.382 837.1955 1276.627V1277.754Q837.1955 1281.38 834.721 1283.536Q832.2465 1285.692 827.9345 1285.692Q823.6225 1285.692 821.148 1283.487Q818.6735 1281.282 818.6735 1277.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M840.2825 1284.712V1251.588Q840.2825 1251.343 840.454 1251.1715Q840.6255 1251 840.8705 1251H846.6035Q846.8485 1251 847.02 1251.1715Q847.1915 1251.343 847.1915 1251.588V1267.807Q847.1915 1268.003 847.2895 1268.0275Q847.3875 1268.052 847.4855 1267.905L851.7485 1260.506Q851.9445 1260.114 852.4835 1260.114H858.3635Q858.7065 1260.114 858.829 1260.31Q858.9515 1260.506 858.7555 1260.8L853.4635 1269.032Q853.3655 1269.228 853.4145 1269.375L859.3925 1284.614Q859.4415 1284.712 859.4415 1284.859Q859.4415 1285.3 858.9025 1285.3H852.9735Q852.4835 1285.3 852.3365 1284.81L849.2005 1275.108Q849.1515 1274.961 849.0535 1274.9365Q848.9555 1274.912 848.9065 1275.059L847.2895 1277.607Q847.1915 1277.803 847.1915 1277.901V1284.712Q847.1915 1284.957 847.02 1285.1285Q846.8485 1285.3 846.6035 1285.3H840.8705Q840.6255 1285.3 840.454 1285.1285Q840.2825 1284.957 840.2825 1284.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M862.0385 1281.625Q862.0385 1279.91 863.1165 1278.832Q864.1945 1277.754 865.9095 1277.754Q867.6245 1277.754 868.7025 1278.832Q869.7805 1279.91 869.7805 1281.625Q869.7805 1283.291 868.678 1284.3935Q867.5755 1285.496 865.9095 1285.496Q864.2435 1285.496 863.141 1284.3935Q862.0385 1283.291 862.0385 1281.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M227.191761 1020.51992C224.821802 1021.51611 222.656035 1019.01367 223.953238 1016.95951C225.326807 1014.5138 228.759189 1015.30278 229.11447 1018.38454L235.927364 1024.5189Q238.078967 1022.1293 236.686376 1018.66592L238.527449 1017.74589Q241.516618 1022.09447 239.761422 1025.57749L259.28494 1043.15654L261.302422 1049.3L254.981734 1047.93574L235.458216 1030.35668Q232.177746 1032.46634 227.54054 1029.94809L228.263079 1028.02094Q231.853052 1029.04388 234.004655 1026.65428L227.191761 1020.51992Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M258.917477 1018.38454C258.174478 1015.92343 260.889591 1014.03111 262.796903 1015.53592C265.085637 1017.15761 263.942195 1020.48872 260.840186 1020.51992L254.027292 1026.65428Q256.178895 1029.04388 259.768868 1028.02094L260.491407 1029.94809Q255.854202 1032.46634 252.573731 1030.35668L233.050213 1047.93574L226.729525 1049.3L228.747007 1043.15654L248.270525 1025.57749Q246.515329 1022.09447 249.504498 1017.74589L251.345571 1018.66592Q249.95298 1022.1293 252.104583 1024.5189L258.917477 1018.38454Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            }
+          ]
+        }
+      },
+      "revision": "9c6987f5c37c0aa7"
+    }
+  },
+  {
+    "id": "lost-episodes-134-pan",
+    "number": "134",
+    "name": "Pan",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-134-pan.webp?v=d2d86c671782",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-134-pan.webp?v=9ff58fe3b56f",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Your attacks with \"Train\" in their power deal +3 stages.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22357",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22357_carte.jpg",
+    "sourceNumber": "134",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "alignment": "Hero",
+    "level": 1,
+    "pur": 4,
+    "personalityName": "Pan",
+    "powerStages": [
+      3600000,
+      3460000,
+      3320000,
+      3180000,
+      3040000,
+      2900000,
+      2760000,
+      2620000,
+      2480000,
+      2340000,
+      2200000,
+      2060000,
+      1920000,
+      1780000,
+      1640000,
+      1500000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      1500000,
+      1640000,
+      1780000,
+      1920000,
+      2060000,
+      2200000,
+      2340000,
+      2480000,
+      2620000,
+      2760000,
+      2900000,
+      3040000,
+      3180000,
+      3320000,
+      3460000,
+      3600000
+    ]
+  },
+  {
+    "id": "lost-episodes-135-pan",
+    "number": "135",
+    "name": "Pan",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-135-pan.webp?v=ae4074cf81c7",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-135-pan.webp?v=aa450c7f99f6",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "If this card is part of your MP, you may play Allies of the same personality as your opponent's MP. When an attached card you control is discarded or banished, you may put it on the bottom of your Life Deck instead.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22358",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22358_carte.jpg",
+    "sourceNumber": "135",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "alignment": "Hero",
+    "level": 1,
+    "pur": 5,
+    "personalityName": "Pan",
+    "powerStages": [
+      3600000,
+      3460000,
+      3320000,
+      3180000,
+      3040000,
+      2900000,
+      2760000,
+      2620000,
+      2480000,
+      2340000,
+      2200000,
+      2060000,
+      1920000,
+      1780000,
+      1640000,
+      1500000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      1500000,
+      1640000,
+      1780000,
+      1920000,
+      2060000,
+      2200000,
+      2340000,
+      2480000,
+      2620000,
+      2760000,
+      2900000,
+      3040000,
+      3180000,
+      3320000,
+      3460000,
+      3600000
+    ]
+  },
+  {
+    "id": "lost-episodes-136-red-angered-search",
+    "number": "136",
+    "name": "Red Angered Search",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Red",
+    "type": "Event",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-136-red-angered-search.webp?v=33f74fdbe441",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-136-red-angered-search.webp?v=cf943f336fef",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 0. Ability. Search your opponent's Life Deck for a Dragon Ball and play it under their control. No one can use its effects this turn. Your next Red attack this Combat is Focused.",
+    "endurance": 0,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22359",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22359_carte.jpg",
+    "sourceNumber": "136",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtBacker": {
+      "verified": true,
+      "characters": [],
+      "style": "Red",
+      "pur": 1,
+      "stages": [
+        1500000,
+        1400000,
+        1300000,
+        1200000,
+        1100000,
+        1000000
+      ],
+      "power": {
+        "rules": "Ability. Search your opponent's Life Deck for a Dragon Ball and play it under their control. No one can use its effects this turn. Your next Red attack this Combat is Focused."
+      },
+      "originalEndurance": 0,
+      "native": {
+        "pur": {
+          "text": "1",
+          "bounds": [
+            99.265,
+            878.29,
+            21.47,
+            60.42000000000007
+          ],
+          "paths": [
+            {
+              "d": "M115.605 878.29V888.265H99.265V878.29H115.605ZM107.15 878.29H120.735V938.71H107.15V878.29Z",
+              "fill": "#f4f4f2",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "text": "1,500,000",
+            "bounds": [
+              864.008,
+              160.008909,
+              166.99199999999996,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M872.436 160.008909V165.153909H864.008V160.008909H872.436ZM868.075 160.008909H875.082V191.172909H868.075V160.008909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M879.1 183.920909H886.205V187.840909L881.305 198.277909H879.1V183.920909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M896.985 180.637909V184.802909Q896.985 185.439909 897.279 185.733909Q897.573 186.027909 898.308 186.027909H900.023Q900.758 186.027909 901.052 185.733909Q901.346 185.439909 901.346 184.802909V177.403909Q901.346 176.717909 901.052 176.448409Q900.758 176.178909 900.023 176.178909H894.437V171.033909H902.032Q905.364 171.033909 906.8095 172.479409Q908.255 173.924909 908.255 176.472909V185.733909Q908.255 188.281909 906.8095 189.727409Q905.364 191.172909 902.032 191.172909H896.201Q892.869 191.172909 891.4235 189.727409Q889.978 188.281909 889.978 185.733909V180.637909H896.985ZM897.181 176.178909H890.272V160.008909H907.912V165.153909H897.181V176.178909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M930.305 165.447909V185.733909Q930.305 188.281909 928.884 189.727409Q927.463 191.172909 924.131 191.172909H918.055Q914.723 191.172909 913.2775 189.727409Q911.832 188.281909 911.832 185.733909V165.447909Q911.832 162.899909 913.2775 161.454409Q914.723 160.008909 918.055 160.008909H924.131Q927.463 160.008909 928.884 161.454409Q930.305 162.899909 930.305 165.447909ZM923.298 184.802909V166.378909Q923.298 165.692909 923.004 165.423409Q922.71 165.153909 921.975 165.153909H920.162Q919.427 165.153909 919.133 165.423409Q918.839 165.692909 918.839 166.378909V184.802909Q918.839 185.439909 919.133 185.733909Q919.427 186.027909 920.162 186.027909H921.975Q922.71 186.027909 923.004 185.733909Q923.298 185.439909 923.298 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 165.447909V185.733909Q952.796 188.281909 951.375 189.727409Q949.954 191.172909 946.622 191.172909H940.546Q937.214 191.172909 935.7685 189.727409Q934.323 188.281909 934.323 185.733909V165.447909Q934.323 162.899909 935.7685 161.454409Q937.214 160.008909 940.546 160.008909H946.622Q949.954 160.008909 951.375 161.454409Q952.796 162.899909 952.796 165.447909ZM945.789 184.802909V166.378909Q945.789 165.692909 945.495 165.423409Q945.201 165.153909 944.466 165.153909H942.653Q941.918 165.153909 941.624 165.423409Q941.33 165.692909 941.33 166.378909V184.802909Q941.33 185.439909 941.624 185.733909Q941.918 186.027909 942.653 186.027909H944.466Q945.201 186.027909 945.495 185.733909Q945.789 185.439909 945.789 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 183.920909H963.723V187.840909L958.823 198.277909H956.618V183.920909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 165.447909V185.733909Q986.018 188.281909 984.597 189.727409Q983.176 191.172909 979.844 191.172909H973.768Q970.436 191.172909 968.9905 189.727409Q967.545 188.281909 967.545 185.733909V165.447909Q967.545 162.899909 968.9905 161.454409Q970.436 160.008909 973.768 160.008909H979.844Q983.176 160.008909 984.597 161.454409Q986.018 162.899909 986.018 165.447909ZM979.011 184.802909V166.378909Q979.011 165.692909 978.717 165.423409Q978.423 165.153909 977.688 165.153909H975.875Q975.14 165.153909 974.846 165.423409Q974.552 165.692909 974.552 166.378909V184.802909Q974.552 185.439909 974.846 185.733909Q975.14 186.027909 975.875 186.027909H977.688Q978.423 186.027909 978.717 185.733909Q979.011 185.439909 979.011 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 165.447909V185.733909Q1008.509 188.281909 1007.088 189.727409Q1005.667 191.172909 1002.335 191.172909H996.259Q992.927 191.172909 991.4815 189.727409Q990.036 188.281909 990.036 185.733909V165.447909Q990.036 162.899909 991.4815 161.454409Q992.927 160.008909 996.259 160.008909H1002.335Q1005.667 160.008909 1007.088 161.454409Q1008.509 162.899909 1008.509 165.447909ZM1001.502 184.802909V166.378909Q1001.502 165.692909 1001.208 165.423409Q1000.914 165.153909 1000.179 165.153909H998.366Q997.631 165.153909 997.337 165.423409Q997.043 165.692909 997.043 166.378909V184.802909Q997.043 185.439909 997.337 185.733909Q997.631 186.027909 998.366 186.027909H1000.179Q1000.914 186.027909 1001.208 185.733909Q1001.502 185.439909 1001.502 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 165.447909V185.733909Q1031 188.281909 1029.579 189.727409Q1028.158 191.172909 1024.826 191.172909H1018.75Q1015.418 191.172909 1013.9725 189.727409Q1012.527 188.281909 1012.527 185.733909V165.447909Q1012.527 162.899909 1013.9725 161.454409Q1015.418 160.008909 1018.75 160.008909H1024.826Q1028.158 160.008909 1029.579 161.454409Q1031 162.899909 1031 165.447909ZM1023.993 184.802909V166.378909Q1023.993 165.692909 1023.699 165.423409Q1023.405 165.153909 1022.67 165.153909H1020.857Q1020.122 165.153909 1019.828 165.423409Q1019.534 165.692909 1019.534 166.378909V184.802909Q1019.534 185.439909 1019.828 185.733909Q1020.122 186.027909 1020.857 186.027909H1022.67Q1023.405 186.027909 1023.699 185.733909Q1023.993 185.439909 1023.993 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "1,400,000",
+            "bounds": [
+              863.616,
+              224.690727,
+              167.38400000000001,
+              38.26899999999998
+            ],
+            "paths": [
+              {
+                "d": "M872.044 224.690727V229.835727H863.616V224.690727H872.044ZM867.683 224.690727H874.69V255.854727H867.683V224.690727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M878.708 248.602727H885.813V252.522727L880.913 262.959727H878.708V248.602727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M890.125 250.023727V244.829727H909.823V250.023727H890.125ZM888.067 250.023727V243.947727L898.7 224.690727H905.756L891.399 250.023727H888.067ZM900.072 238.704727H906.687V255.854727H900.072V238.704727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M930.305 230.129727V250.415727Q930.305 252.963727 928.884 254.409227Q927.463 255.854727 924.131 255.854727H918.055Q914.723 255.854727 913.2775 254.409227Q911.832 252.963727 911.832 250.415727V230.129727Q911.832 227.581727 913.2775 226.136227Q914.723 224.690727 918.055 224.690727H924.131Q927.463 224.690727 928.884 226.136227Q930.305 227.581727 930.305 230.129727ZM923.298 249.484727V231.060727Q923.298 230.374727 923.004 230.105227Q922.71 229.835727 921.975 229.835727H920.162Q919.427 229.835727 919.133 230.105227Q918.839 230.374727 918.839 231.060727V249.484727Q918.839 250.121727 919.133 250.415727Q919.427 250.709727 920.162 250.709727H921.975Q922.71 250.709727 923.004 250.415727Q923.298 250.121727 923.298 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 230.129727V250.415727Q952.796 252.963727 951.375 254.409227Q949.954 255.854727 946.622 255.854727H940.546Q937.214 255.854727 935.7685 254.409227Q934.323 252.963727 934.323 250.415727V230.129727Q934.323 227.581727 935.7685 226.136227Q937.214 224.690727 940.546 224.690727H946.622Q949.954 224.690727 951.375 226.136227Q952.796 227.581727 952.796 230.129727ZM945.789 249.484727V231.060727Q945.789 230.374727 945.495 230.105227Q945.201 229.835727 944.466 229.835727H942.653Q941.918 229.835727 941.624 230.105227Q941.33 230.374727 941.33 231.060727V249.484727Q941.33 250.121727 941.624 250.415727Q941.918 250.709727 942.653 250.709727H944.466Q945.201 250.709727 945.495 250.415727Q945.789 250.121727 945.789 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 248.602727H963.723V252.522727L958.823 262.959727H956.618V248.602727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 230.129727V250.415727Q986.018 252.963727 984.597 254.409227Q983.176 255.854727 979.844 255.854727H973.768Q970.436 255.854727 968.9905 254.409227Q967.545 252.963727 967.545 250.415727V230.129727Q967.545 227.581727 968.9905 226.136227Q970.436 224.690727 973.768 224.690727H979.844Q983.176 224.690727 984.597 226.136227Q986.018 227.581727 986.018 230.129727ZM979.011 249.484727V231.060727Q979.011 230.374727 978.717 230.105227Q978.423 229.835727 977.688 229.835727H975.875Q975.14 229.835727 974.846 230.105227Q974.552 230.374727 974.552 231.060727V249.484727Q974.552 250.121727 974.846 250.415727Q975.14 250.709727 975.875 250.709727H977.688Q978.423 250.709727 978.717 250.415727Q979.011 250.121727 979.011 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 230.129727V250.415727Q1008.509 252.963727 1007.088 254.409227Q1005.667 255.854727 1002.335 255.854727H996.259Q992.927 255.854727 991.4815 254.409227Q990.036 252.963727 990.036 250.415727V230.129727Q990.036 227.581727 991.4815 226.136227Q992.927 224.690727 996.259 224.690727H1002.335Q1005.667 224.690727 1007.088 226.136227Q1008.509 227.581727 1008.509 230.129727ZM1001.502 249.484727V231.060727Q1001.502 230.374727 1001.208 230.105227Q1000.914 229.835727 1000.179 229.835727H998.366Q997.631 229.835727 997.337 230.105227Q997.043 230.374727 997.043 231.060727V249.484727Q997.043 250.121727 997.337 250.415727Q997.631 250.709727 998.366 250.709727H1000.179Q1000.914 250.709727 1001.208 250.415727Q1001.502 250.121727 1001.502 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 230.129727V250.415727Q1031 252.963727 1029.579 254.409227Q1028.158 255.854727 1024.826 255.854727H1018.75Q1015.418 255.854727 1013.9725 254.409227Q1012.527 252.963727 1012.527 250.415727V230.129727Q1012.527 227.581727 1013.9725 226.136227Q1015.418 224.690727 1018.75 224.690727H1024.826Q1028.158 224.690727 1029.579 226.136227Q1031 227.581727 1031 230.129727ZM1023.993 249.484727V231.060727Q1023.993 230.374727 1023.699 230.105227Q1023.405 229.835727 1022.67 229.835727H1020.857Q1020.122 229.835727 1019.828 230.105227Q1019.534 230.374727 1019.534 231.060727V249.484727Q1019.534 250.121727 1019.828 250.415727Q1020.122 250.709727 1020.857 250.709727H1022.67Q1023.405 250.709727 1023.699 250.415727Q1023.993 250.121727 1023.993 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "1,300,000",
+            "bounds": [
+              864.694,
+              289.372545,
+              166.30600000000004,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M873.122 289.372545V294.517545H864.694V289.372545H873.122ZM868.761 289.372545H875.768V320.536545H868.761V289.372545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M879.786 313.284545H886.891V317.204545L881.991 327.641545H879.786V313.284545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M897.034 295.742545V299.417545H889.978V294.811545Q889.978 292.263545 891.4235 290.818045Q892.869 289.372545 896.201 289.372545H901.689Q905.021 289.372545 906.442 290.818045Q907.863 292.263545 907.863 294.811545V300.103545Q907.863 301.769545 907.3975 302.921045Q906.932 304.072545 905.658 304.660545Q906.932 305.150545 907.3975 306.204045Q907.863 307.257545 907.863 308.923545V315.097545Q907.863 317.645545 906.442 319.091045Q905.021 320.536545 901.689 320.536545H896.201Q892.869 320.536545 891.4235 319.091045Q889.978 317.645545 889.978 315.097545V310.540545H897.034V314.166545Q897.034 314.803545 897.328 315.097545Q897.622 315.391545 898.308 315.391545H899.631Q900.415 315.391545 900.6845 315.097545Q900.954 314.803545 900.954 314.166545V308.384545Q900.954 307.698545 900.6845 307.429045Q900.415 307.159545 899.631 307.159545H895.809V302.308545H899.631Q900.415 302.308545 900.6845 302.039045Q900.954 301.769545 900.954 301.132545V295.742545Q900.954 295.056545 900.6845 294.787045Q900.415 294.517545 899.631 294.517545H898.308Q897.622 294.517545 897.328 294.787045Q897.034 295.056545 897.034 295.742545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M930.305 294.811545V315.097545Q930.305 317.645545 928.884 319.091045Q927.463 320.536545 924.131 320.536545H918.055Q914.723 320.536545 913.2775 319.091045Q911.832 317.645545 911.832 315.097545V294.811545Q911.832 292.263545 913.2775 290.818045Q914.723 289.372545 918.055 289.372545H924.131Q927.463 289.372545 928.884 290.818045Q930.305 292.263545 930.305 294.811545ZM923.298 314.166545V295.742545Q923.298 295.056545 923.004 294.787045Q922.71 294.517545 921.975 294.517545H920.162Q919.427 294.517545 919.133 294.787045Q918.839 295.056545 918.839 295.742545V314.166545Q918.839 314.803545 919.133 315.097545Q919.427 315.391545 920.162 315.391545H921.975Q922.71 315.391545 923.004 315.097545Q923.298 314.803545 923.298 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 294.811545V315.097545Q952.796 317.645545 951.375 319.091045Q949.954 320.536545 946.622 320.536545H940.546Q937.214 320.536545 935.7685 319.091045Q934.323 317.645545 934.323 315.097545V294.811545Q934.323 292.263545 935.7685 290.818045Q937.214 289.372545 940.546 289.372545H946.622Q949.954 289.372545 951.375 290.818045Q952.796 292.263545 952.796 294.811545ZM945.789 314.166545V295.742545Q945.789 295.056545 945.495 294.787045Q945.201 294.517545 944.466 294.517545H942.653Q941.918 294.517545 941.624 294.787045Q941.33 295.056545 941.33 295.742545V314.166545Q941.33 314.803545 941.624 315.097545Q941.918 315.391545 942.653 315.391545H944.466Q945.201 315.391545 945.495 315.097545Q945.789 314.803545 945.789 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 313.284545H963.723V317.204545L958.823 327.641545H956.618V313.284545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 294.811545V315.097545Q986.018 317.645545 984.597 319.091045Q983.176 320.536545 979.844 320.536545H973.768Q970.436 320.536545 968.9905 319.091045Q967.545 317.645545 967.545 315.097545V294.811545Q967.545 292.263545 968.9905 290.818045Q970.436 289.372545 973.768 289.372545H979.844Q983.176 289.372545 984.597 290.818045Q986.018 292.263545 986.018 294.811545ZM979.011 314.166545V295.742545Q979.011 295.056545 978.717 294.787045Q978.423 294.517545 977.688 294.517545H975.875Q975.14 294.517545 974.846 294.787045Q974.552 295.056545 974.552 295.742545V314.166545Q974.552 314.803545 974.846 315.097545Q975.14 315.391545 975.875 315.391545H977.688Q978.423 315.391545 978.717 315.097545Q979.011 314.803545 979.011 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 294.811545V315.097545Q1008.509 317.645545 1007.088 319.091045Q1005.667 320.536545 1002.335 320.536545H996.259Q992.927 320.536545 991.4815 319.091045Q990.036 317.645545 990.036 315.097545V294.811545Q990.036 292.263545 991.4815 290.818045Q992.927 289.372545 996.259 289.372545H1002.335Q1005.667 289.372545 1007.088 290.818045Q1008.509 292.263545 1008.509 294.811545ZM1001.502 314.166545V295.742545Q1001.502 295.056545 1001.208 294.787045Q1000.914 294.517545 1000.179 294.517545H998.366Q997.631 294.517545 997.337 294.787045Q997.043 295.056545 997.043 295.742545V314.166545Q997.043 314.803545 997.337 315.097545Q997.631 315.391545 998.366 315.391545H1000.179Q1000.914 315.391545 1001.208 315.097545Q1001.502 314.803545 1001.502 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 294.811545V315.097545Q1031 317.645545 1029.579 319.091045Q1028.158 320.536545 1024.826 320.536545H1018.75Q1015.418 320.536545 1013.9725 319.091045Q1012.527 317.645545 1012.527 315.097545V294.811545Q1012.527 292.263545 1013.9725 290.818045Q1015.418 289.372545 1018.75 289.372545H1024.826Q1028.158 289.372545 1029.579 290.818045Q1031 292.263545 1031 294.811545ZM1023.993 314.166545V295.742545Q1023.993 295.056545 1023.699 294.787045Q1023.405 294.517545 1022.67 294.517545H1020.857Q1020.122 294.517545 1019.828 294.787045Q1019.534 295.056545 1019.534 295.742545V314.166545Q1019.534 314.803545 1019.828 315.097545Q1020.122 315.391545 1020.857 315.391545H1022.67Q1023.405 315.391545 1023.699 315.097545Q1023.993 314.803545 1023.993 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "1,200,000",
+            "bounds": [
+              865.478,
+              354.054364,
+              165.52200000000005,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M873.906 354.054364V359.199364H865.478V354.054364H873.906ZM869.545 354.054364H876.552V385.218364H869.545V354.054364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M880.57 377.966364H887.675V381.886364L882.775 392.323364H880.57V377.966364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M897.671 360.424364V364.540364H890.664V359.493364Q890.664 356.945364 892.085 355.499864Q893.506 354.054364 896.838 354.054364H902.13Q905.462 354.054364 906.932 355.499864Q908.402 356.945364 908.402 359.493364V363.413364Q908.402 365.765364 907.716 367.431364Q907.03 369.097364 905.609 370.910364L899.337 380.073364H908.5V385.218364H890.811V380.465364L899.435 368.901364Q900.66 367.333364 901.0765 366.157364Q901.493 364.981364 901.493 363.364364V360.424364Q901.493 359.738364 901.199 359.468864Q900.905 359.199364 900.17 359.199364H898.945Q898.259 359.199364 897.965 359.468864Q897.671 359.738364 897.671 360.424364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M930.305 359.493364V379.779364Q930.305 382.327364 928.884 383.772864Q927.463 385.218364 924.131 385.218364H918.055Q914.723 385.218364 913.2775 383.772864Q911.832 382.327364 911.832 379.779364V359.493364Q911.832 356.945364 913.2775 355.499864Q914.723 354.054364 918.055 354.054364H924.131Q927.463 354.054364 928.884 355.499864Q930.305 356.945364 930.305 359.493364ZM923.298 378.848364V360.424364Q923.298 359.738364 923.004 359.468864Q922.71 359.199364 921.975 359.199364H920.162Q919.427 359.199364 919.133 359.468864Q918.839 359.738364 918.839 360.424364V378.848364Q918.839 379.485364 919.133 379.779364Q919.427 380.073364 920.162 380.073364H921.975Q922.71 380.073364 923.004 379.779364Q923.298 379.485364 923.298 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 359.493364V379.779364Q952.796 382.327364 951.375 383.772864Q949.954 385.218364 946.622 385.218364H940.546Q937.214 385.218364 935.7685 383.772864Q934.323 382.327364 934.323 379.779364V359.493364Q934.323 356.945364 935.7685 355.499864Q937.214 354.054364 940.546 354.054364H946.622Q949.954 354.054364 951.375 355.499864Q952.796 356.945364 952.796 359.493364ZM945.789 378.848364V360.424364Q945.789 359.738364 945.495 359.468864Q945.201 359.199364 944.466 359.199364H942.653Q941.918 359.199364 941.624 359.468864Q941.33 359.738364 941.33 360.424364V378.848364Q941.33 379.485364 941.624 379.779364Q941.918 380.073364 942.653 380.073364H944.466Q945.201 380.073364 945.495 379.779364Q945.789 379.485364 945.789 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 377.966364H963.723V381.886364L958.823 392.323364H956.618V377.966364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 359.493364V379.779364Q986.018 382.327364 984.597 383.772864Q983.176 385.218364 979.844 385.218364H973.768Q970.436 385.218364 968.9905 383.772864Q967.545 382.327364 967.545 379.779364V359.493364Q967.545 356.945364 968.9905 355.499864Q970.436 354.054364 973.768 354.054364H979.844Q983.176 354.054364 984.597 355.499864Q986.018 356.945364 986.018 359.493364ZM979.011 378.848364V360.424364Q979.011 359.738364 978.717 359.468864Q978.423 359.199364 977.688 359.199364H975.875Q975.14 359.199364 974.846 359.468864Q974.552 359.738364 974.552 360.424364V378.848364Q974.552 379.485364 974.846 379.779364Q975.14 380.073364 975.875 380.073364H977.688Q978.423 380.073364 978.717 379.779364Q979.011 379.485364 979.011 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 359.493364V379.779364Q1008.509 382.327364 1007.088 383.772864Q1005.667 385.218364 1002.335 385.218364H996.259Q992.927 385.218364 991.4815 383.772864Q990.036 382.327364 990.036 379.779364V359.493364Q990.036 356.945364 991.4815 355.499864Q992.927 354.054364 996.259 354.054364H1002.335Q1005.667 354.054364 1007.088 355.499864Q1008.509 356.945364 1008.509 359.493364ZM1001.502 378.848364V360.424364Q1001.502 359.738364 1001.208 359.468864Q1000.914 359.199364 1000.179 359.199364H998.366Q997.631 359.199364 997.337 359.468864Q997.043 359.738364 997.043 360.424364V378.848364Q997.043 379.485364 997.337 379.779364Q997.631 380.073364 998.366 380.073364H1000.179Q1000.914 380.073364 1001.208 379.779364Q1001.502 379.485364 1001.502 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 359.493364V379.779364Q1031 382.327364 1029.579 383.772864Q1028.158 385.218364 1024.826 385.218364H1018.75Q1015.418 385.218364 1013.9725 383.772864Q1012.527 382.327364 1012.527 379.779364V359.493364Q1012.527 356.945364 1013.9725 355.499864Q1015.418 354.054364 1018.75 354.054364H1024.826Q1028.158 354.054364 1029.579 355.499864Q1031 356.945364 1031 359.493364ZM1023.993 378.848364V360.424364Q1023.993 359.738364 1023.699 359.468864Q1023.405 359.199364 1022.67 359.199364H1020.857Q1020.122 359.199364 1019.828 359.468864Q1019.534 359.738364 1019.534 360.424364V378.848364Q1019.534 379.485364 1019.828 379.779364Q1020.122 380.073364 1020.857 380.073364H1022.67Q1023.405 380.073364 1023.699 379.779364Q1023.993 379.485364 1023.993 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "1,100,000",
+            "bounds": [
+              871.603,
+              418.736182,
+              159.39700000000005,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M880.031 418.736182V423.881182H871.603V418.736182H880.031ZM875.67 418.736182H882.677V449.900182H875.67V418.736182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M886.695 442.648182H893.8V446.568182L888.9 457.005182H886.695V442.648182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M904.972 418.736182V423.881182H896.544V418.736182H904.972ZM900.611 418.736182H907.618V449.900182H900.611V418.736182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M930.305 424.175182V444.461182Q930.305 447.009182 928.884 448.454682Q927.463 449.900182 924.131 449.900182H918.055Q914.723 449.900182 913.2775 448.454682Q911.832 447.009182 911.832 444.461182V424.175182Q911.832 421.627182 913.2775 420.181682Q914.723 418.736182 918.055 418.736182H924.131Q927.463 418.736182 928.884 420.181682Q930.305 421.627182 930.305 424.175182ZM923.298 443.530182V425.106182Q923.298 424.420182 923.004 424.150682Q922.71 423.881182 921.975 423.881182H920.162Q919.427 423.881182 919.133 424.150682Q918.839 424.420182 918.839 425.106182V443.530182Q918.839 444.167182 919.133 444.461182Q919.427 444.755182 920.162 444.755182H921.975Q922.71 444.755182 923.004 444.461182Q923.298 444.167182 923.298 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 424.175182V444.461182Q952.796 447.009182 951.375 448.454682Q949.954 449.900182 946.622 449.900182H940.546Q937.214 449.900182 935.7685 448.454682Q934.323 447.009182 934.323 444.461182V424.175182Q934.323 421.627182 935.7685 420.181682Q937.214 418.736182 940.546 418.736182H946.622Q949.954 418.736182 951.375 420.181682Q952.796 421.627182 952.796 424.175182ZM945.789 443.530182V425.106182Q945.789 424.420182 945.495 424.150682Q945.201 423.881182 944.466 423.881182H942.653Q941.918 423.881182 941.624 424.150682Q941.33 424.420182 941.33 425.106182V443.530182Q941.33 444.167182 941.624 444.461182Q941.918 444.755182 942.653 444.755182H944.466Q945.201 444.755182 945.495 444.461182Q945.789 444.167182 945.789 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 442.648182H963.723V446.568182L958.823 457.005182H956.618V442.648182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 424.175182V444.461182Q986.018 447.009182 984.597 448.454682Q983.176 449.900182 979.844 449.900182H973.768Q970.436 449.900182 968.9905 448.454682Q967.545 447.009182 967.545 444.461182V424.175182Q967.545 421.627182 968.9905 420.181682Q970.436 418.736182 973.768 418.736182H979.844Q983.176 418.736182 984.597 420.181682Q986.018 421.627182 986.018 424.175182ZM979.011 443.530182V425.106182Q979.011 424.420182 978.717 424.150682Q978.423 423.881182 977.688 423.881182H975.875Q975.14 423.881182 974.846 424.150682Q974.552 424.420182 974.552 425.106182V443.530182Q974.552 444.167182 974.846 444.461182Q975.14 444.755182 975.875 444.755182H977.688Q978.423 444.755182 978.717 444.461182Q979.011 444.167182 979.011 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 424.175182V444.461182Q1008.509 447.009182 1007.088 448.454682Q1005.667 449.900182 1002.335 449.900182H996.259Q992.927 449.900182 991.4815 448.454682Q990.036 447.009182 990.036 444.461182V424.175182Q990.036 421.627182 991.4815 420.181682Q992.927 418.736182 996.259 418.736182H1002.335Q1005.667 418.736182 1007.088 420.181682Q1008.509 421.627182 1008.509 424.175182ZM1001.502 443.530182V425.106182Q1001.502 424.420182 1001.208 424.150682Q1000.914 423.881182 1000.179 423.881182H998.366Q997.631 423.881182 997.337 424.150682Q997.043 424.420182 997.043 425.106182V443.530182Q997.043 444.167182 997.337 444.461182Q997.631 444.755182 998.366 444.755182H1000.179Q1000.914 444.755182 1001.208 444.461182Q1001.502 444.167182 1001.502 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 424.175182V444.461182Q1031 447.009182 1029.579 448.454682Q1028.158 449.900182 1024.826 449.900182H1018.75Q1015.418 449.900182 1013.9725 448.454682Q1012.527 447.009182 1012.527 444.461182V424.175182Q1012.527 421.627182 1013.9725 420.181682Q1015.418 418.736182 1018.75 418.736182H1024.826Q1028.158 418.736182 1029.579 420.181682Q1031 421.627182 1031 424.175182ZM1023.993 443.530182V425.106182Q1023.993 424.420182 1023.699 424.150682Q1023.405 423.881182 1022.67 423.881182H1020.857Q1020.122 423.881182 1019.828 424.150682Q1019.534 424.420182 1019.534 425.106182V443.530182Q1019.534 444.167182 1019.828 444.461182Q1020.122 444.755182 1020.857 444.755182H1022.67Q1023.405 444.755182 1023.699 444.461182Q1023.993 444.167182 1023.993 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "1,000,000",
+            "bounds": [
+              863.322,
+              483.418,
+              167.678,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M871.75 483.418V488.563H863.322V483.418H871.75ZM867.389 483.418H874.396V514.582H867.389V483.418Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M878.414 507.33H885.519V511.25L880.619 521.687H878.414V507.33Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M907.814 488.857V509.143Q907.814 511.691 906.393 513.1365Q904.972 514.582 901.64 514.582H895.564Q892.232 514.582 890.7865 513.1365Q889.341 511.691 889.341 509.143V488.857Q889.341 486.309 890.7865 484.8635Q892.232 483.418 895.564 483.418H901.64Q904.972 483.418 906.393 484.8635Q907.814 486.309 907.814 488.857ZM900.807 508.212V489.788Q900.807 489.102 900.513 488.8325Q900.219 488.563 899.484 488.563H897.671Q896.936 488.563 896.642 488.8325Q896.348 489.102 896.348 489.788V508.212Q896.348 508.849 896.642 509.143Q896.936 509.437 897.671 509.437H899.484Q900.219 509.437 900.513 509.143Q900.807 508.849 900.807 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M930.305 488.857V509.143Q930.305 511.691 928.884 513.1365Q927.463 514.582 924.131 514.582H918.055Q914.723 514.582 913.2775 513.1365Q911.832 511.691 911.832 509.143V488.857Q911.832 486.309 913.2775 484.8635Q914.723 483.418 918.055 483.418H924.131Q927.463 483.418 928.884 484.8635Q930.305 486.309 930.305 488.857ZM923.298 508.212V489.788Q923.298 489.102 923.004 488.8325Q922.71 488.563 921.975 488.563H920.162Q919.427 488.563 919.133 488.8325Q918.839 489.102 918.839 489.788V508.212Q918.839 508.849 919.133 509.143Q919.427 509.437 920.162 509.437H921.975Q922.71 509.437 923.004 509.143Q923.298 508.849 923.298 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 488.857V509.143Q952.796 511.691 951.375 513.1365Q949.954 514.582 946.622 514.582H940.546Q937.214 514.582 935.7685 513.1365Q934.323 511.691 934.323 509.143V488.857Q934.323 486.309 935.7685 484.8635Q937.214 483.418 940.546 483.418H946.622Q949.954 483.418 951.375 484.8635Q952.796 486.309 952.796 488.857ZM945.789 508.212V489.788Q945.789 489.102 945.495 488.8325Q945.201 488.563 944.466 488.563H942.653Q941.918 488.563 941.624 488.8325Q941.33 489.102 941.33 489.788V508.212Q941.33 508.849 941.624 509.143Q941.918 509.437 942.653 509.437H944.466Q945.201 509.437 945.495 509.143Q945.789 508.849 945.789 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 507.33H963.723V511.25L958.823 521.687H956.618V507.33Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 488.857V509.143Q986.018 511.691 984.597 513.1365Q983.176 514.582 979.844 514.582H973.768Q970.436 514.582 968.9905 513.1365Q967.545 511.691 967.545 509.143V488.857Q967.545 486.309 968.9905 484.8635Q970.436 483.418 973.768 483.418H979.844Q983.176 483.418 984.597 484.8635Q986.018 486.309 986.018 488.857ZM979.011 508.212V489.788Q979.011 489.102 978.717 488.8325Q978.423 488.563 977.688 488.563H975.875Q975.14 488.563 974.846 488.8325Q974.552 489.102 974.552 489.788V508.212Q974.552 508.849 974.846 509.143Q975.14 509.437 975.875 509.437H977.688Q978.423 509.437 978.717 509.143Q979.011 508.849 979.011 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 488.857V509.143Q1008.509 511.691 1007.088 513.1365Q1005.667 514.582 1002.335 514.582H996.259Q992.927 514.582 991.4815 513.1365Q990.036 511.691 990.036 509.143V488.857Q990.036 486.309 991.4815 484.8635Q992.927 483.418 996.259 483.418H1002.335Q1005.667 483.418 1007.088 484.8635Q1008.509 486.309 1008.509 488.857ZM1001.502 508.212V489.788Q1001.502 489.102 1001.208 488.8325Q1000.914 488.563 1000.179 488.563H998.366Q997.631 488.563 997.337 488.8325Q997.043 489.102 997.043 489.788V508.212Q997.043 508.849 997.337 509.143Q997.631 509.437 998.366 509.437H1000.179Q1000.914 509.437 1001.208 509.143Q1001.502 508.849 1001.502 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 488.857V509.143Q1031 511.691 1029.579 513.1365Q1028.158 514.582 1024.826 514.582H1018.75Q1015.418 514.582 1013.9725 513.1365Q1012.527 511.691 1012.527 509.143V488.857Q1012.527 486.309 1013.9725 484.8635Q1015.418 483.418 1018.75 483.418H1024.826Q1028.158 483.418 1029.579 484.8635Q1031 486.309 1031 488.857ZM1023.993 508.212V489.788Q1023.993 489.102 1023.699 488.8325Q1023.405 488.563 1022.67 488.563H1020.857Q1020.122 488.563 1019.828 488.8325Q1019.534 489.102 1019.534 489.788V508.212Q1019.534 508.849 1019.828 509.143Q1020.122 509.437 1020.857 509.437H1022.67Q1023.405 509.437 1023.699 509.143Q1023.993 508.849 1023.993 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          }
+        ],
+        "power": {
+          "text": "Ability. Search your opponent's Life Deck for a Dragon Ball and play it under their control. No one can use its effects this turn. Your next Red attack this Combat is Focused.",
+          "bounds": [
+            128.288,
+            1013.53,
+            802.424,
+            213.16200000000003
+          ],
+          "paths": [
+            {
+              "d": "M150.856481 1048.761 150.072481 1044.057Q150.072481 1043.812 149.778481 1043.812H143.555481Q143.261481 1043.812 143.261481 1044.057L142.477481 1048.761Q142.428481 1049.3 141.840481 1049.3H136.107481Q135.470481 1049.3 135.617481 1048.663L142.820481 1015.539Q142.918481 1015 143.457481 1015H150.072481Q150.611481 1015 150.709481 1015.539L157.863481 1048.663L157.912481 1048.859Q157.912481 1049.3 157.373481 1049.3H151.493481Q150.905481 1049.3 150.856481 1048.761ZM144.437481 1038.471H148.847481Q149.092481 1038.471 149.043481 1038.226L146.740481 1024.849Q146.691481 1024.702 146.593481 1024.702Q146.495481 1024.702 146.446481 1024.849L144.241481 1038.226Q144.241481 1038.471 144.437481 1038.471Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M178.835481 1031.954V1041.46Q178.835481 1045.331 177.120481 1047.5115Q175.405481 1049.692 172.024481 1049.692Q169.280481 1049.692 167.614481 1047.83Q167.516481 1047.732 167.418481 1047.7565Q167.320481 1047.781 167.320481 1047.928V1048.712Q167.320481 1048.957 167.148981 1049.1285Q166.977481 1049.3 166.732481 1049.3H160.999481Q160.754481 1049.3 160.582981 1049.1285Q160.411481 1048.957 160.411481 1048.712V1015.588Q160.411481 1015.343 160.582981 1015.1715Q160.754481 1015 160.999481 1015H166.732481Q166.977481 1015 167.148981 1015.1715Q167.320481 1015.343 167.320481 1015.588V1025.535Q167.320481 1025.633 167.418481 1025.633Q167.614481 1025.633 167.810481 1025.388Q169.476481 1023.722 172.024481 1023.722Q175.356481 1023.722 177.095981 1025.8535Q178.835481 1027.985 178.835481 1031.954ZM169.623481 1029.651Q168.741481 1029.651 168.104481 1030.239Q167.467481 1030.827 167.320481 1031.807V1041.607Q167.467481 1042.587 168.104481 1043.175Q168.741481 1043.763 169.623481 1043.763Q170.652481 1043.763 171.289481 1042.979Q171.926481 1042.195 171.926481 1040.97V1032.444Q171.926481 1031.219 171.289481 1030.435Q170.652481 1029.651 169.623481 1029.651Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M181.824481 1017.401Q181.824481 1015.686 182.902481 1014.608Q183.980481 1013.53 185.695481 1013.53Q187.410481 1013.53 188.463981 1014.608Q189.517481 1015.686 189.517481 1017.401Q189.517481 1019.067 188.439481 1020.1695Q187.361481 1021.272 185.695481 1021.272Q184.029481 1021.272 182.926981 1020.1695Q181.824481 1019.067 181.824481 1017.401ZM182.314481 1048.712V1024.702Q182.314481 1024.457 182.485981 1024.2855Q182.657481 1024.114 182.902481 1024.114H188.635481Q188.880481 1024.114 189.051981 1024.2855Q189.223481 1024.457 189.223481 1024.702V1048.712Q189.223481 1048.957 189.051981 1049.1285Q188.880481 1049.3 188.635481 1049.3H182.902481Q182.657481 1049.3 182.485981 1049.1285Q182.314481 1048.957 182.314481 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M192.751481 1048.712V1015.588Q192.751481 1015.343 192.922981 1015.1715Q193.094481 1015 193.339481 1015H199.072481Q199.317481 1015 199.488981 1015.1715Q199.660481 1015.343 199.660481 1015.588V1048.712Q199.660481 1048.957 199.488981 1049.1285Q199.317481 1049.3 199.072481 1049.3H193.339481Q193.094481 1049.3 192.922981 1049.1285Q192.751481 1048.957 192.751481 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M202.796481 1017.401Q202.796481 1015.686 203.874481 1014.608Q204.952481 1013.53 206.667481 1013.53Q208.382481 1013.53 209.435981 1014.608Q210.489481 1015.686 210.489481 1017.401Q210.489481 1019.067 209.411481 1020.1695Q208.333481 1021.272 206.667481 1021.272Q205.001481 1021.272 203.898981 1020.1695Q202.796481 1019.067 202.796481 1017.401ZM203.286481 1048.712V1024.702Q203.286481 1024.457 203.457981 1024.2855Q203.629481 1024.114 203.874481 1024.114H209.607481Q209.852481 1024.114 210.023981 1024.2855Q210.195481 1024.457 210.195481 1024.702V1048.712Q210.195481 1048.957 210.023981 1049.1285Q209.852481 1049.3 209.607481 1049.3H203.874481Q203.629481 1049.3 203.457981 1049.1285Q203.286481 1048.957 203.286481 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M224.797481 1028.965H222.053481Q221.808481 1028.965 221.808481 1029.21V1040.872Q221.808481 1042.293 222.347481 1042.832Q222.886481 1043.371 223.964481 1043.322H224.307481Q224.552481 1043.322 224.723981 1043.4935Q224.895481 1043.665 224.895481 1043.91V1048.712Q224.895481 1048.957 224.723981 1049.1285Q224.552481 1049.3 224.307481 1049.3H222.347481Q218.770481 1049.3 216.957481 1048.0995Q215.144481 1046.899 215.144481 1043.518V1029.21Q215.144481 1028.965 214.899481 1028.965H213.282481Q213.037481 1028.965 212.865981 1028.7935Q212.694481 1028.622 212.694481 1028.377V1024.702Q212.694481 1024.457 212.865981 1024.2855Q213.037481 1024.114 213.282481 1024.114H214.899481Q215.144481 1024.114 215.144481 1023.869V1018.43Q215.144481 1018.185 215.315981 1018.0135Q215.487481 1017.842 215.732481 1017.842H221.220481Q221.465481 1017.842 221.636981 1018.0135Q221.808481 1018.185 221.808481 1018.43V1023.869Q221.808481 1024.114 222.053481 1024.114H224.797481Q225.042481 1024.114 225.213981 1024.2855Q225.385481 1024.457 225.385481 1024.702V1028.377Q225.385481 1028.622 225.213981 1028.7935Q225.042481 1028.965 224.797481 1028.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M227.884481 1058.463V1053.955Q227.884481 1053.367 228.325481 1053.367Q230.873481 1053.318 231.951481 1052.5585Q233.029481 1051.799 233.176481 1049.447L233.127481 1049.153L226.953481 1024.702V1024.506Q226.953481 1024.065 227.492481 1024.065H233.666481Q234.254481 1024.065 234.303481 1024.604L236.557481 1039.157Q236.606481 1039.353 236.704481 1039.353Q236.802481 1039.353 236.851481 1039.157L239.007481 1024.604Q239.056481 1024.065 239.644481 1024.065L245.818481 1024.163Q246.504481 1024.163 246.357481 1024.8L239.889481 1050.231Q238.909481 1053.808 237.806981 1055.5965Q236.704481 1057.385 234.572981 1058.218Q232.441481 1059.051 228.423481 1059.051H228.178481Q228.080481 1059.051 227.982481 1058.8795Q227.884481 1058.708 227.884481 1058.463Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M248.660481 1045.625Q248.660481 1043.91 249.738481 1042.832Q250.816481 1041.754 252.531481 1041.754Q254.246481 1041.754 255.324481 1042.832Q256.402481 1043.91 256.402481 1045.625Q256.402481 1047.291 255.299981 1048.3935Q254.197481 1049.496 252.531481 1049.496Q250.865481 1049.496 249.762981 1048.3935Q248.660481 1047.291 248.660481 1045.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M269.240481 1040.725V1039.304Q269.240481 1039.059 269.411981 1038.8875Q269.583481 1038.716 269.828481 1038.716H275.463481Q275.708481 1038.716 275.879981 1038.8875Q276.051481 1039.059 276.051481 1039.304V1040.382Q276.051481 1041.901 276.835481 1042.832Q277.619481 1043.763 278.795481 1043.763Q279.971481 1043.763 280.755481 1042.881Q281.539481 1041.999 281.539481 1040.578Q281.539481 1039.108 280.559481 1038.0545Q279.579481 1037.001 276.737481 1034.943Q274.287481 1033.179 272.768481 1031.807Q271.249481 1030.435 270.171481 1028.426Q269.093481 1026.417 269.093481 1023.771Q269.093481 1019.606 271.690481 1017.107Q274.287481 1014.608 278.550481 1014.608Q282.862481 1014.608 285.483981 1017.205Q288.105481 1019.802 288.105481 1024.016V1025.192Q288.105481 1025.437 287.933981 1025.6085Q287.762481 1025.78 287.517481 1025.78H281.882481Q281.637481 1025.78 281.465981 1025.6085Q281.294481 1025.437 281.294481 1025.192V1023.869Q281.294481 1022.35 280.534981 1021.4435Q279.775481 1020.537 278.550481 1020.537Q277.374481 1020.537 276.639481 1021.3945Q275.904481 1022.252 275.904481 1023.771Q275.904481 1025.241 276.835481 1026.368Q277.766481 1027.495 280.510481 1029.504Q283.548481 1031.758 285.091981 1033.1545Q286.635481 1034.551 287.492981 1036.2415Q288.350481 1037.932 288.350481 1040.284Q288.350481 1044.596 285.704481 1047.144Q283.058481 1049.692 278.746481 1049.692Q275.904481 1049.692 273.748481 1048.565Q271.592481 1047.438 270.416481 1045.4045Q269.240481 1043.371 269.240481 1040.725Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M308.979481 1038.863H298.199481Q297.954481 1038.863 297.954481 1039.108V1040.921Q297.954481 1042.146 298.615981 1042.9545Q299.277481 1043.763 300.306481 1043.763Q301.237481 1043.763 301.825481 1043.1505Q302.413481 1042.538 302.609481 1041.607Q302.756481 1041.117 303.246481 1041.117L308.881481 1041.411Q309.126481 1041.411 309.297981 1041.5825Q309.469481 1041.754 309.420481 1042.048Q309.077481 1045.821 306.798981 1047.7565Q304.520481 1049.692 300.306481 1049.692Q295.945481 1049.692 293.495481 1047.5115Q291.045481 1045.331 291.045481 1041.46V1031.954Q291.045481 1028.23 293.519981 1025.976Q295.994481 1023.722 300.306481 1023.722Q304.618481 1023.722 307.092981 1025.976Q309.567481 1028.23 309.567481 1031.954V1038.275Q309.567481 1038.52 309.395981 1038.6915Q309.224481 1038.863 308.979481 1038.863ZM297.954481 1032.444V1034.355Q297.954481 1034.6 298.199481 1034.6H302.413481Q302.658481 1034.6 302.658481 1034.355V1032.444Q302.658481 1031.219 301.996981 1030.435Q301.335481 1029.651 300.306481 1029.651Q299.277481 1029.651 298.615981 1030.435Q297.954481 1031.219 297.954481 1032.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M331.225481 1031.905V1048.712Q331.225481 1048.957 331.053981 1049.1285Q330.882481 1049.3 330.637481 1049.3H324.904481Q324.659481 1049.3 324.487981 1049.1285Q324.316481 1048.957 324.316481 1048.712V1047.634Q324.316481 1047.487 324.218481 1047.438Q324.120481 1047.389 324.022481 1047.536Q322.405481 1049.594 319.024481 1049.692Q316.182481 1049.692 314.099981 1048.124Q312.017481 1046.556 312.017481 1042.146Q312.017481 1037.589 314.540981 1035.874Q317.064481 1034.159 321.817481 1034.159H324.071481Q324.316481 1034.159 324.316481 1033.914V1032.689Q324.316481 1031.366 323.605981 1030.5085Q322.895481 1029.651 321.817481 1029.651Q320.984481 1029.651 320.420981 1030.1655Q319.857481 1030.68 319.710481 1031.611Q319.661481 1032.199 319.073481 1032.199L313.193481 1032.15Q312.605481 1032.15 312.605481 1031.562Q312.850481 1027.985 315.398481 1025.8535Q317.946481 1023.722 321.866481 1023.722Q326.031481 1023.722 328.628481 1025.976Q331.225481 1028.23 331.225481 1031.905ZM324.316481 1041.558V1039.255Q324.316481 1039.01 324.071481 1039.01H322.062481Q320.739481 1039.01 319.930981 1039.7695Q319.122481 1040.529 319.122481 1041.852Q319.122481 1043.077 319.734981 1043.714Q320.347481 1044.351 321.376481 1044.351Q322.503481 1044.351 323.409981 1043.5915Q324.316481 1042.832 324.316481 1041.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M347.934481 1024.31Q348.326481 1024.555 348.228481 1025.045L347.297481 1030.778Q347.248481 1031.317 346.611481 1031.17Q346.072481 1030.974 345.288481 1030.974Q344.553481 1030.974 344.014481 1031.17Q342.887481 1031.366 342.201481 1032.5175Q341.515481 1033.669 341.515481 1035.188V1048.663Q341.515481 1048.908 341.343981 1049.0795Q341.172481 1049.251 340.927481 1049.251H335.194481Q334.949481 1049.251 334.777981 1049.0795Q334.606481 1048.908 334.606481 1048.663V1024.702Q334.606481 1024.457 334.777981 1024.2855Q334.949481 1024.114 335.194481 1024.114H340.927481Q341.172481 1024.114 341.343981 1024.2855Q341.515481 1024.457 341.515481 1024.702V1026.613Q341.515481 1026.809 341.588981 1026.8335Q341.662481 1026.858 341.760481 1026.711Q343.083481 1023.82 345.876481 1023.82Q347.199481 1023.82 347.934481 1024.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M350.139481 1041.46V1031.954Q350.139481 1028.23 352.613981 1025.976Q355.088481 1023.722 359.400481 1023.722Q363.712481 1023.722 366.186981 1025.927Q368.661481 1028.132 368.661481 1031.66V1032.542Q368.661481 1032.787 368.489981 1032.9585Q368.318481 1033.13 368.073481 1033.13L362.340481 1033.375Q361.752481 1033.375 361.752481 1032.787V1032.199Q361.752481 1031.121 361.090981 1030.386Q360.429481 1029.651 359.400481 1029.651Q358.322481 1029.651 357.685481 1030.435Q357.048481 1031.219 357.048481 1032.493V1040.921Q357.048481 1042.195 357.685481 1042.979Q358.322481 1043.763 359.400481 1043.763Q360.429481 1043.763 361.090981 1043.0035Q361.752481 1042.244 361.752481 1041.215V1040.578Q361.752481 1040.333 361.923981 1040.1615Q362.095481 1039.99 362.340481 1039.99L368.073481 1040.039Q368.318481 1040.039 368.489981 1040.2105Q368.661481 1040.382 368.661481 1040.627V1041.754Q368.661481 1045.38 366.186981 1047.536Q363.712481 1049.692 359.400481 1049.692Q355.088481 1049.692 352.613981 1047.487Q350.139481 1045.282 350.139481 1041.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M390.123481 1032.101V1048.712Q390.123481 1048.957 389.951981 1049.1285Q389.780481 1049.3 389.535481 1049.3H383.802481Q383.557481 1049.3 383.385981 1049.1285Q383.214481 1048.957 383.214481 1048.712V1032.64Q383.214481 1031.219 382.650981 1030.435Q382.087481 1029.651 381.009481 1029.651Q379.882481 1029.651 379.269981 1030.4595Q378.657481 1031.268 378.657481 1032.738V1048.712Q378.657481 1048.957 378.485981 1049.1285Q378.314481 1049.3 378.069481 1049.3H372.336481Q372.091481 1049.3 371.919981 1049.1285Q371.748481 1048.957 371.748481 1048.712V1015.588Q371.748481 1015.343 371.919981 1015.1715Q372.091481 1015 372.336481 1015H378.069481Q378.314481 1015 378.485981 1015.1715Q378.657481 1015.343 378.657481 1015.588V1025.633Q378.657481 1025.78 378.779981 1025.78Q378.902481 1025.78 379.098481 1025.584Q380.666481 1023.722 383.459481 1023.722Q386.791481 1023.722 388.457481 1025.927Q390.123481 1028.132 390.123481 1032.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M403.157481 1058.463V1053.955Q403.157481 1053.367 403.598481 1053.367Q406.146481 1053.318 407.224481 1052.5585Q408.302481 1051.799 408.449481 1049.447L408.400481 1049.153L402.226481 1024.702V1024.506Q402.226481 1024.065 402.765481 1024.065H408.939481Q409.527481 1024.065 409.576481 1024.604L411.830481 1039.157Q411.879481 1039.353 411.977481 1039.353Q412.075481 1039.353 412.124481 1039.157L414.280481 1024.604Q414.329481 1024.065 414.917481 1024.065L421.091481 1024.163Q421.777481 1024.163 421.630481 1024.8L415.162481 1050.231Q414.182481 1053.808 413.079981 1055.5965Q411.977481 1057.385 409.845981 1058.218Q407.714481 1059.051 403.696481 1059.051H403.451481Q403.353481 1059.051 403.255481 1058.8795Q403.157481 1058.708 403.157481 1058.463Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M423.835481 1041.46V1031.954Q423.835481 1028.23 426.334481 1025.976Q428.833481 1023.722 433.145481 1023.722Q437.506481 1023.722 440.005481 1025.976Q442.504481 1028.23 442.504481 1031.954V1041.46Q442.504481 1045.282 440.029981 1047.487Q437.555481 1049.692 433.145481 1049.692Q428.784481 1049.692 426.309981 1047.487Q423.835481 1045.282 423.835481 1041.46ZM435.595481 1040.921V1032.444Q435.595481 1031.219 434.909481 1030.435Q434.223481 1029.651 433.145481 1029.651Q432.067481 1029.651 431.405981 1030.435Q430.744481 1031.219 430.744481 1032.444V1040.921Q430.744481 1042.146 431.405981 1042.93Q432.067481 1043.714 433.145481 1043.714Q434.223481 1043.714 434.909481 1042.93Q435.595481 1042.146 435.595481 1040.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M457.694481 1024.114H463.427481Q463.672481 1024.114 463.843981 1024.2855Q464.015481 1024.457 464.015481 1024.702V1048.712Q464.015481 1048.957 463.843981 1049.1285Q463.672481 1049.3 463.427481 1049.3H457.694481Q457.449481 1049.3 457.277981 1049.1285Q457.106481 1048.957 457.106481 1048.712V1047.879Q457.106481 1047.732 457.008481 1047.683Q456.910481 1047.634 456.812481 1047.781Q456.077481 1048.81 454.974981 1049.2265Q453.872481 1049.643 452.402481 1049.643Q449.462481 1049.643 447.551481 1047.8545Q445.640481 1046.066 445.640481 1042.342V1024.702Q445.640481 1024.457 445.811981 1024.2855Q445.983481 1024.114 446.228481 1024.114H451.961481Q452.206481 1024.114 452.377981 1024.2855Q452.549481 1024.457 452.549481 1024.702V1040.823Q452.549481 1042.244 453.112981 1043.0035Q453.676481 1043.763 454.754481 1043.763Q455.832481 1043.763 456.469481 1042.93Q457.106481 1042.097 457.106481 1040.676V1024.702Q457.106481 1024.457 457.277981 1024.2855Q457.449481 1024.114 457.694481 1024.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M481.067481 1024.31Q481.459481 1024.555 481.361481 1025.045L480.430481 1030.778Q480.381481 1031.317 479.744481 1031.17Q479.205481 1030.974 478.421481 1030.974Q477.686481 1030.974 477.147481 1031.17Q476.020481 1031.366 475.334481 1032.5175Q474.648481 1033.669 474.648481 1035.188V1048.663Q474.648481 1048.908 474.476981 1049.0795Q474.305481 1049.251 474.060481 1049.251H468.327481Q468.082481 1049.251 467.910981 1049.0795Q467.739481 1048.908 467.739481 1048.663V1024.702Q467.739481 1024.457 467.910981 1024.2855Q468.082481 1024.114 468.327481 1024.114H474.060481Q474.305481 1024.114 474.476981 1024.2855Q474.648481 1024.457 474.648481 1024.702V1026.613Q474.648481 1026.809 474.721981 1026.8335Q474.795481 1026.858 474.893481 1026.711Q476.216481 1023.82 479.009481 1023.82Q480.332481 1023.82 481.067481 1024.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M493.072481 1041.46V1031.954Q493.072481 1028.23 495.571481 1025.976Q498.070481 1023.722 502.382481 1023.722Q506.743481 1023.722 509.242481 1025.976Q511.741481 1028.23 511.741481 1031.954V1041.46Q511.741481 1045.282 509.266981 1047.487Q506.792481 1049.692 502.382481 1049.692Q498.021481 1049.692 495.546981 1047.487Q493.072481 1045.282 493.072481 1041.46ZM504.832481 1040.921V1032.444Q504.832481 1031.219 504.146481 1030.435Q503.460481 1029.651 502.382481 1029.651Q501.304481 1029.651 500.642981 1030.435Q499.981481 1031.219 499.981481 1032.444V1040.921Q499.981481 1042.146 500.642981 1042.93Q501.304481 1043.714 502.382481 1043.714Q503.460481 1043.714 504.146481 1042.93Q504.832481 1042.146 504.832481 1040.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M533.693481 1031.905V1041.46Q533.693481 1045.429 531.929481 1047.5605Q530.165481 1049.692 526.833481 1049.692Q525.755481 1049.692 524.579481 1049.2755Q523.403481 1048.859 522.423481 1047.781Q522.325481 1047.634 522.227481 1047.683Q522.129481 1047.732 522.129481 1047.879V1057.826Q522.129481 1058.071 521.957981 1058.2425Q521.786481 1058.414 521.541481 1058.414H515.808481Q515.563481 1058.414 515.391981 1058.2425Q515.220481 1058.071 515.220481 1057.826V1024.702Q515.220481 1024.457 515.391981 1024.2855Q515.563481 1024.114 515.808481 1024.114H521.541481Q521.786481 1024.114 521.957981 1024.2855Q522.129481 1024.457 522.129481 1024.702V1025.486Q522.129481 1025.584 522.227481 1025.584Q522.423481 1025.584 522.619481 1025.339Q524.285481 1023.722 526.833481 1023.722Q530.214481 1023.722 531.953981 1025.9025Q533.693481 1028.083 533.693481 1031.905ZM524.432481 1029.602Q523.403481 1029.602 522.766481 1030.386Q522.129481 1031.17 522.129481 1032.444V1040.921Q522.129481 1042.195 522.766481 1042.979Q523.403481 1043.763 524.432481 1043.763Q525.510481 1043.763 526.147481 1042.979Q526.784481 1042.195 526.784481 1040.921V1032.444Q526.784481 1031.17 526.147481 1030.386Q525.510481 1029.602 524.432481 1029.602Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M555.645481 1031.905V1041.46Q555.645481 1045.429 553.881481 1047.5605Q552.117481 1049.692 548.785481 1049.692Q547.707481 1049.692 546.531481 1049.2755Q545.355481 1048.859 544.375481 1047.781Q544.277481 1047.634 544.179481 1047.683Q544.081481 1047.732 544.081481 1047.879V1057.826Q544.081481 1058.071 543.909981 1058.2425Q543.738481 1058.414 543.493481 1058.414H537.760481Q537.515481 1058.414 537.343981 1058.2425Q537.172481 1058.071 537.172481 1057.826V1024.702Q537.172481 1024.457 537.343981 1024.2855Q537.515481 1024.114 537.760481 1024.114H543.493481Q543.738481 1024.114 543.909981 1024.2855Q544.081481 1024.457 544.081481 1024.702V1025.486Q544.081481 1025.584 544.179481 1025.584Q544.375481 1025.584 544.571481 1025.339Q546.237481 1023.722 548.785481 1023.722Q552.166481 1023.722 553.905981 1025.9025Q555.645481 1028.083 555.645481 1031.905ZM546.384481 1029.602Q545.355481 1029.602 544.718481 1030.386Q544.081481 1031.17 544.081481 1032.444V1040.921Q544.081481 1042.195 544.718481 1042.979Q545.355481 1043.763 546.384481 1043.763Q547.462481 1043.763 548.099481 1042.979Q548.736481 1042.195 548.736481 1040.921V1032.444Q548.736481 1031.17 548.099481 1030.386Q547.462481 1029.602 546.384481 1029.602Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M558.634481 1041.46V1031.954Q558.634481 1028.23 561.133481 1025.976Q563.632481 1023.722 567.944481 1023.722Q572.305481 1023.722 574.804481 1025.976Q577.303481 1028.23 577.303481 1031.954V1041.46Q577.303481 1045.282 574.828981 1047.487Q572.354481 1049.692 567.944481 1049.692Q563.583481 1049.692 561.108981 1047.487Q558.634481 1045.282 558.634481 1041.46ZM570.394481 1040.921V1032.444Q570.394481 1031.219 569.708481 1030.435Q569.022481 1029.651 567.944481 1029.651Q566.866481 1029.651 566.204981 1030.435Q565.543481 1031.219 565.543481 1032.444V1040.921Q565.543481 1042.146 566.204981 1042.93Q566.866481 1043.714 567.944481 1043.714Q569.022481 1043.714 569.708481 1042.93Q570.394481 1042.146 570.394481 1040.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M599.010481 1032.101V1048.712Q599.010481 1048.957 598.838981 1049.1285Q598.667481 1049.3 598.422481 1049.3H592.689481Q592.444481 1049.3 592.272981 1049.1285Q592.101481 1048.957 592.101481 1048.712V1032.64Q592.101481 1031.219 591.537981 1030.435Q590.974481 1029.651 589.896481 1029.651Q588.769481 1029.651 588.156981 1030.4595Q587.544481 1031.268 587.544481 1032.738V1048.712Q587.544481 1048.957 587.372981 1049.1285Q587.201481 1049.3 586.956481 1049.3H581.223481Q580.978481 1049.3 580.806981 1049.1285Q580.635481 1048.957 580.635481 1048.712V1024.702Q580.635481 1024.457 580.806981 1024.2855Q580.978481 1024.114 581.223481 1024.114H586.956481Q587.201481 1024.114 587.372981 1024.2855Q587.544481 1024.457 587.544481 1024.702V1025.633Q587.544481 1025.78 587.666981 1025.78Q587.789481 1025.78 587.985481 1025.584Q589.553481 1023.722 592.346481 1023.722Q595.678481 1023.722 597.344481 1025.927Q599.010481 1028.132 599.010481 1032.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M620.129481 1038.863H609.349481Q609.104481 1038.863 609.104481 1039.108V1040.921Q609.104481 1042.146 609.765981 1042.9545Q610.427481 1043.763 611.456481 1043.763Q612.387481 1043.763 612.975481 1043.1505Q613.563481 1042.538 613.759481 1041.607Q613.906481 1041.117 614.396481 1041.117L620.031481 1041.411Q620.276481 1041.411 620.447981 1041.5825Q620.619481 1041.754 620.570481 1042.048Q620.227481 1045.821 617.948981 1047.7565Q615.670481 1049.692 611.456481 1049.692Q607.095481 1049.692 604.645481 1047.5115Q602.195481 1045.331 602.195481 1041.46V1031.954Q602.195481 1028.23 604.669981 1025.976Q607.144481 1023.722 611.456481 1023.722Q615.768481 1023.722 618.242981 1025.976Q620.717481 1028.23 620.717481 1031.954V1038.275Q620.717481 1038.52 620.545981 1038.6915Q620.374481 1038.863 620.129481 1038.863ZM609.104481 1032.444V1034.355Q609.104481 1034.6 609.349481 1034.6H613.563481Q613.808481 1034.6 613.808481 1034.355V1032.444Q613.808481 1031.219 613.146981 1030.435Q612.485481 1029.651 611.456481 1029.651Q610.427481 1029.651 609.765981 1030.435Q609.104481 1031.219 609.104481 1032.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M642.277481 1032.101V1048.712Q642.277481 1048.957 642.105981 1049.1285Q641.934481 1049.3 641.689481 1049.3H635.956481Q635.711481 1049.3 635.539981 1049.1285Q635.368481 1048.957 635.368481 1048.712V1032.64Q635.368481 1031.219 634.804981 1030.435Q634.241481 1029.651 633.163481 1029.651Q632.036481 1029.651 631.423981 1030.4595Q630.811481 1031.268 630.811481 1032.738V1048.712Q630.811481 1048.957 630.639981 1049.1285Q630.468481 1049.3 630.223481 1049.3H624.490481Q624.245481 1049.3 624.073981 1049.1285Q623.902481 1048.957 623.902481 1048.712V1024.702Q623.902481 1024.457 624.073981 1024.2855Q624.245481 1024.114 624.490481 1024.114H630.223481Q630.468481 1024.114 630.639981 1024.2855Q630.811481 1024.457 630.811481 1024.702V1025.633Q630.811481 1025.78 630.933981 1025.78Q631.056481 1025.78 631.252481 1025.584Q632.820481 1023.722 635.613481 1023.722Q638.945481 1023.722 640.611481 1025.927Q642.277481 1028.132 642.277481 1032.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M656.683481 1028.965H653.939481Q653.694481 1028.965 653.694481 1029.21V1040.872Q653.694481 1042.293 654.233481 1042.832Q654.772481 1043.371 655.850481 1043.322H656.193481Q656.438481 1043.322 656.609981 1043.4935Q656.781481 1043.665 656.781481 1043.91V1048.712Q656.781481 1048.957 656.609981 1049.1285Q656.438481 1049.3 656.193481 1049.3H654.233481Q650.656481 1049.3 648.843481 1048.0995Q647.030481 1046.899 647.030481 1043.518V1029.21Q647.030481 1028.965 646.785481 1028.965H645.168481Q644.923481 1028.965 644.751981 1028.7935Q644.580481 1028.622 644.580481 1028.377V1024.702Q644.580481 1024.457 644.751981 1024.2855Q644.923481 1024.114 645.168481 1024.114H646.785481Q647.030481 1024.114 647.030481 1023.869V1018.43Q647.030481 1018.185 647.201981 1018.0135Q647.373481 1017.842 647.618481 1017.842H653.106481Q653.351481 1017.842 653.522981 1018.0135Q653.694481 1018.185 653.694481 1018.43V1023.869Q653.694481 1024.114 653.939481 1024.114H656.683481Q656.928481 1024.114 657.099981 1024.2855Q657.271481 1024.457 657.271481 1024.702V1028.377Q657.271481 1028.622 657.099981 1028.7935Q656.928481 1028.965 656.683481 1028.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M659.525481 1025.535 658.937481 1015.637Q658.937481 1015.049 659.476481 1015.049H665.258481Q665.895481 1015.049 665.797481 1015.637L665.111481 1025.535Q665.062481 1025.78 664.890981 1025.9515Q664.719481 1026.123 664.474481 1026.123H660.162481Q659.917481 1026.123 659.721481 1025.9515Q659.525481 1025.78 659.525481 1025.535Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M667.708481 1042.342V1041.999Q667.708481 1041.754 667.879981 1041.5825Q668.051481 1041.411 668.296481 1041.411H673.686481Q673.931481 1041.411 674.102981 1041.5825Q674.274481 1041.754 674.274481 1041.999V1042.146Q674.274481 1043.175 675.009481 1043.8365Q675.744481 1044.498 676.822481 1044.498Q677.802481 1044.498 678.365981 1043.9345Q678.929481 1043.371 678.929481 1042.489Q678.929481 1041.411 677.998481 1040.7985Q677.067481 1040.186 675.915981 1039.7695Q674.764481 1039.353 674.323481 1039.206Q671.628481 1038.226 669.790981 1036.4865Q667.953481 1034.747 667.953481 1031.464Q667.953481 1027.887 670.305481 1025.829Q672.657481 1023.771 676.577481 1023.771Q680.644481 1023.771 683.020981 1025.927Q685.397481 1028.083 685.397481 1031.758Q685.397481 1032.003 685.225981 1032.1745Q685.054481 1032.346 684.809481 1032.346H679.566481Q679.321481 1032.346 679.149981 1032.1745Q678.978481 1032.003 678.978481 1031.758V1031.366Q678.978481 1030.386 678.365981 1029.7735Q677.753481 1029.161 676.773481 1029.161Q675.744481 1029.161 675.156481 1029.8225Q674.568481 1030.484 674.568481 1031.366Q674.568481 1032.542 675.572981 1033.2035Q676.577481 1033.865 678.635481 1034.649Q680.742481 1035.433 682.236981 1036.2415Q683.731481 1037.05 684.809481 1038.5445Q685.887481 1040.039 685.887481 1042.293Q685.887481 1045.674 683.412981 1047.6585Q680.938481 1049.643 676.822481 1049.643Q672.657481 1049.643 670.182981 1047.6585Q667.708481 1045.674 667.708481 1042.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M698.676481 1048.712V1015.588Q698.676481 1015.343 698.847981 1015.1715Q699.019481 1015 699.264481 1015H704.997481Q705.242481 1015 705.413981 1015.1715Q705.585481 1015.343 705.585481 1015.588V1043.126Q705.585481 1043.371 705.830481 1043.371H716.120481Q716.365481 1043.371 716.536981 1043.5425Q716.708481 1043.714 716.708481 1043.959V1048.712Q716.708481 1048.957 716.536981 1049.1285Q716.365481 1049.3 716.120481 1049.3H699.264481Q699.019481 1049.3 698.847981 1049.1285Q698.676481 1048.957 698.676481 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M718.864481 1017.401Q718.864481 1015.686 719.942481 1014.608Q721.020481 1013.53 722.735481 1013.53Q724.450481 1013.53 725.503981 1014.608Q726.557481 1015.686 726.557481 1017.401Q726.557481 1019.067 725.479481 1020.1695Q724.401481 1021.272 722.735481 1021.272Q721.069481 1021.272 719.966981 1020.1695Q718.864481 1019.067 718.864481 1017.401ZM719.354481 1048.712V1024.702Q719.354481 1024.457 719.525981 1024.2855Q719.697481 1024.114 719.942481 1024.114H725.675481Q725.920481 1024.114 726.091981 1024.2855Q726.263481 1024.457 726.263481 1024.702V1048.712Q726.263481 1048.957 726.091981 1049.1285Q725.920481 1049.3 725.675481 1049.3H719.942481Q719.697481 1049.3 719.525981 1049.1285Q719.354481 1048.957 719.354481 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M741.698481 1024.702V1028.377Q741.698481 1028.622 741.526981 1028.7935Q741.355481 1028.965 741.110481 1028.965H738.415481Q738.170481 1028.965 738.170481 1029.21V1048.712Q738.170481 1048.957 737.998981 1049.1285Q737.827481 1049.3 737.582481 1049.3H731.898481Q731.653481 1049.3 731.481981 1049.1285Q731.310481 1048.957 731.310481 1048.712V1029.21Q731.310481 1028.965 731.065481 1028.965H729.595481Q729.350481 1028.965 729.178981 1028.7935Q729.007481 1028.622 729.007481 1028.377V1024.702Q729.007481 1024.457 729.178981 1024.2855Q729.350481 1024.114 729.595481 1024.114H731.065481Q731.310481 1024.114 731.310481 1023.869V1022.546Q731.310481 1018.136 733.539981 1016.4455Q735.769481 1014.755 740.620481 1014.853H740.816481Q741.061481 1014.853 741.232981 1015.0245Q741.404481 1015.196 741.404481 1015.441L741.355481 1019.361Q741.355481 1019.606 741.183981 1019.7775Q741.012481 1019.949 740.767481 1019.949H740.669481Q738.170481 1019.998 738.170481 1022.987V1023.869Q738.170481 1024.114 738.415481 1024.114H741.110481Q741.355481 1024.114 741.526981 1024.2855Q741.698481 1024.457 741.698481 1024.702Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M762.180481 1038.863H751.400481Q751.155481 1038.863 751.155481 1039.108V1040.921Q751.155481 1042.146 751.816981 1042.9545Q752.478481 1043.763 753.507481 1043.763Q754.438481 1043.763 755.026481 1043.1505Q755.614481 1042.538 755.810481 1041.607Q755.957481 1041.117 756.447481 1041.117L762.082481 1041.411Q762.327481 1041.411 762.498981 1041.5825Q762.670481 1041.754 762.621481 1042.048Q762.278481 1045.821 759.999981 1047.7565Q757.721481 1049.692 753.507481 1049.692Q749.146481 1049.692 746.696481 1047.5115Q744.246481 1045.331 744.246481 1041.46V1031.954Q744.246481 1028.23 746.720981 1025.976Q749.195481 1023.722 753.507481 1023.722Q757.819481 1023.722 760.293981 1025.976Q762.768481 1028.23 762.768481 1031.954V1038.275Q762.768481 1038.52 762.596981 1038.6915Q762.425481 1038.863 762.180481 1038.863ZM751.155481 1032.444V1034.355Q751.155481 1034.6 751.400481 1034.6H755.614481Q755.859481 1034.6 755.859481 1034.355V1032.444Q755.859481 1031.219 755.197981 1030.435Q754.536481 1029.651 753.507481 1029.651Q752.478481 1029.651 751.816981 1030.435Q751.155481 1031.219 751.155481 1032.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M776.047481 1048.712V1015.588Q776.047481 1015.343 776.218981 1015.1715Q776.390481 1015 776.635481 1015H785.504481Q789.963481 1015 792.658481 1017.597Q795.353481 1020.194 795.353481 1024.506V1039.794Q795.353481 1044.106 792.658481 1046.703Q789.963481 1049.3 785.504481 1049.3H776.635481Q776.390481 1049.3 776.218981 1049.1285Q776.047481 1048.957 776.047481 1048.712ZM783.201481 1043.371 785.406481 1043.322Q786.729481 1043.273 787.562481 1042.195Q788.395481 1041.117 788.444481 1039.353V1024.947Q788.444481 1023.085 787.611481 1022.007Q786.778481 1020.929 785.357481 1020.929H783.201481Q782.956481 1020.929 782.956481 1021.174V1043.126Q782.956481 1043.371 783.201481 1043.371Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M816.668481 1038.863H805.888481Q805.643481 1038.863 805.643481 1039.108V1040.921Q805.643481 1042.146 806.304981 1042.9545Q806.966481 1043.763 807.995481 1043.763Q808.926481 1043.763 809.514481 1043.1505Q810.102481 1042.538 810.298481 1041.607Q810.445481 1041.117 810.935481 1041.117L816.570481 1041.411Q816.815481 1041.411 816.986981 1041.5825Q817.158481 1041.754 817.109481 1042.048Q816.766481 1045.821 814.487981 1047.7565Q812.209481 1049.692 807.995481 1049.692Q803.634481 1049.692 801.184481 1047.5115Q798.734481 1045.331 798.734481 1041.46V1031.954Q798.734481 1028.23 801.208981 1025.976Q803.683481 1023.722 807.995481 1023.722Q812.307481 1023.722 814.781981 1025.976Q817.256481 1028.23 817.256481 1031.954V1038.275Q817.256481 1038.52 817.084981 1038.6915Q816.913481 1038.863 816.668481 1038.863ZM805.643481 1032.444V1034.355Q805.643481 1034.6 805.888481 1034.6H810.102481Q810.347481 1034.6 810.347481 1034.355V1032.444Q810.347481 1031.219 809.685981 1030.435Q809.024481 1029.651 807.995481 1029.651Q806.966481 1029.651 806.304981 1030.435Q805.643481 1031.219 805.643481 1032.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M820.098481 1041.46V1031.954Q820.098481 1028.23 822.572981 1025.976Q825.047481 1023.722 829.359481 1023.722Q833.671481 1023.722 836.145981 1025.927Q838.620481 1028.132 838.620481 1031.66V1032.542Q838.620481 1032.787 838.448981 1032.9585Q838.277481 1033.13 838.032481 1033.13L832.299481 1033.375Q831.711481 1033.375 831.711481 1032.787V1032.199Q831.711481 1031.121 831.049981 1030.386Q830.388481 1029.651 829.359481 1029.651Q828.281481 1029.651 827.644481 1030.435Q827.007481 1031.219 827.007481 1032.493V1040.921Q827.007481 1042.195 827.644481 1042.979Q828.281481 1043.763 829.359481 1043.763Q830.388481 1043.763 831.049981 1043.0035Q831.711481 1042.244 831.711481 1041.215V1040.578Q831.711481 1040.333 831.882981 1040.1615Q832.054481 1039.99 832.299481 1039.99L838.032481 1040.039Q838.277481 1040.039 838.448981 1040.2105Q838.620481 1040.382 838.620481 1040.627V1041.754Q838.620481 1045.38 836.145981 1047.536Q833.671481 1049.692 829.359481 1049.692Q825.047481 1049.692 822.572981 1047.487Q820.098481 1045.282 820.098481 1041.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M841.707481 1048.712V1015.588Q841.707481 1015.343 841.878981 1015.1715Q842.050481 1015 842.295481 1015H848.028481Q848.273481 1015 848.444981 1015.1715Q848.616481 1015.343 848.616481 1015.588V1031.807Q848.616481 1032.003 848.714481 1032.0275Q848.812481 1032.052 848.910481 1031.905L853.173481 1024.506Q853.369481 1024.114 853.908481 1024.114H859.788481Q860.131481 1024.114 860.253981 1024.31Q860.376481 1024.506 860.180481 1024.8L854.888481 1033.032Q854.790481 1033.228 854.839481 1033.375L860.817481 1048.614Q860.866481 1048.712 860.866481 1048.859Q860.866481 1049.3 860.327481 1049.3H854.398481Q853.908481 1049.3 853.761481 1048.81L850.625481 1039.108Q850.576481 1038.961 850.478481 1038.9365Q850.380481 1038.912 850.331481 1039.059L848.714481 1041.607Q848.616481 1041.803 848.616481 1041.901V1048.712Q848.616481 1048.957 848.444981 1049.1285Q848.273481 1049.3 848.028481 1049.3H842.295481Q842.050481 1049.3 841.878981 1049.1285Q841.707481 1048.957 841.707481 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M885.219481 1024.702V1028.377Q885.219481 1028.622 885.047981 1028.7935Q884.876481 1028.965 884.631481 1028.965H881.936481Q881.691481 1028.965 881.691481 1029.21V1048.712Q881.691481 1048.957 881.519981 1049.1285Q881.348481 1049.3 881.103481 1049.3H875.419481Q875.174481 1049.3 875.002981 1049.1285Q874.831481 1048.957 874.831481 1048.712V1029.21Q874.831481 1028.965 874.586481 1028.965H873.116481Q872.871481 1028.965 872.699981 1028.7935Q872.528481 1028.622 872.528481 1028.377V1024.702Q872.528481 1024.457 872.699981 1024.2855Q872.871481 1024.114 873.116481 1024.114H874.586481Q874.831481 1024.114 874.831481 1023.869V1022.546Q874.831481 1018.136 877.060981 1016.4455Q879.290481 1014.755 884.141481 1014.853H884.337481Q884.582481 1014.853 884.753981 1015.0245Q884.925481 1015.196 884.925481 1015.441L884.876481 1019.361Q884.876481 1019.606 884.704981 1019.7775Q884.533481 1019.949 884.288481 1019.949H884.190481Q881.691481 1019.998 881.691481 1022.987V1023.869Q881.691481 1024.114 881.936481 1024.114H884.631481Q884.876481 1024.114 885.047981 1024.2855Q885.219481 1024.457 885.219481 1024.702Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M887.767481 1041.46V1031.954Q887.767481 1028.23 890.266481 1025.976Q892.765481 1023.722 897.077481 1023.722Q901.438481 1023.722 903.937481 1025.976Q906.436481 1028.23 906.436481 1031.954V1041.46Q906.436481 1045.282 903.961981 1047.487Q901.487481 1049.692 897.077481 1049.692Q892.716481 1049.692 890.241981 1047.487Q887.767481 1045.282 887.767481 1041.46ZM899.527481 1040.921V1032.444Q899.527481 1031.219 898.841481 1030.435Q898.155481 1029.651 897.077481 1029.651Q895.999481 1029.651 895.337981 1030.435Q894.676481 1031.219 894.676481 1032.444V1040.921Q894.676481 1042.146 895.337981 1042.93Q895.999481 1043.714 897.077481 1043.714Q898.155481 1043.714 898.841481 1042.93Q899.527481 1042.146 899.527481 1040.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M923.096481 1024.31Q923.488481 1024.555 923.390481 1025.045L922.459481 1030.778Q922.410481 1031.317 921.773481 1031.17Q921.234481 1030.974 920.450481 1030.974Q919.715481 1030.974 919.176481 1031.17Q918.049481 1031.366 917.363481 1032.5175Q916.677481 1033.669 916.677481 1035.188V1048.663Q916.677481 1048.908 916.505981 1049.0795Q916.334481 1049.251 916.089481 1049.251H910.356481Q910.111481 1049.251 909.939981 1049.0795Q909.768481 1048.908 909.768481 1048.663V1024.702Q909.768481 1024.457 909.939981 1024.2855Q910.111481 1024.114 910.356481 1024.114H916.089481Q916.334481 1024.114 916.505981 1024.2855Q916.677481 1024.457 916.677481 1024.702V1026.613Q916.677481 1026.809 916.750981 1026.8335Q916.824481 1026.858 916.922481 1026.711Q918.245481 1023.82 921.038481 1023.82Q922.361481 1023.82 923.096481 1024.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M159.0845 1090.905V1107.712Q159.0845 1107.957 158.913 1108.1285Q158.7415 1108.3 158.4965 1108.3H152.7635Q152.5185 1108.3 152.347 1108.1285Q152.1755 1107.957 152.1755 1107.712V1106.634Q152.1755 1106.487 152.0775 1106.438Q151.9795 1106.389 151.8815 1106.536Q150.2645 1108.594 146.8835 1108.692Q144.0415 1108.692 141.959 1107.124Q139.8765 1105.556 139.8765 1101.146Q139.8765 1096.589 142.4 1094.874Q144.9235 1093.159 149.6765 1093.159H151.9305Q152.1755 1093.159 152.1755 1092.914V1091.689Q152.1755 1090.366 151.465 1089.5085Q150.7545 1088.651 149.6765 1088.651Q148.8435 1088.651 148.28 1089.1655Q147.7165 1089.68 147.5695 1090.611Q147.5205 1091.199 146.9325 1091.199L141.0525 1091.15Q140.4645 1091.15 140.4645 1090.562Q140.7095 1086.985 143.2575 1084.8535Q145.8055 1082.722 149.7255 1082.722Q153.8905 1082.722 156.4875 1084.976Q159.0845 1087.23 159.0845 1090.905ZM152.1755 1100.558V1098.255Q152.1755 1098.01 151.9305 1098.01H149.9215Q148.5985 1098.01 147.79 1098.7695Q146.9815 1099.529 146.9815 1100.852Q146.9815 1102.077 147.594 1102.714Q148.2065 1103.351 149.2355 1103.351Q150.3625 1103.351 151.269 1102.5915Q152.1755 1101.832 152.1755 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M172.5595 1107.712V1074.588Q172.5595 1074.343 172.731 1074.1715Q172.9025 1074 173.1475 1074H182.0165Q186.4755 1074 189.1705 1076.597Q191.8655 1079.194 191.8655 1083.506V1098.794Q191.8655 1103.106 189.1705 1105.703Q186.4755 1108.3 182.0165 1108.3H173.1475Q172.9025 1108.3 172.731 1108.1285Q172.5595 1107.957 172.5595 1107.712ZM179.7135 1102.371 181.9185 1102.322Q183.2415 1102.273 184.0745 1101.195Q184.9075 1100.117 184.9565 1098.353V1083.947Q184.9565 1082.085 184.1235 1081.007Q183.2905 1079.929 181.8695 1079.929H179.7135Q179.4685 1079.929 179.4685 1080.174V1102.126Q179.4685 1102.371 179.7135 1102.371Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M208.9175 1083.31Q209.3095 1083.555 209.2115 1084.045L208.2805 1089.778Q208.2315 1090.317 207.5945 1090.17Q207.0555 1089.974 206.2715 1089.974Q205.5365 1089.974 204.9975 1090.17Q203.8705 1090.366 203.1845 1091.5175Q202.4985 1092.669 202.4985 1094.188V1107.663Q202.4985 1107.908 202.327 1108.0795Q202.1555 1108.251 201.9105 1108.251H196.1775Q195.9325 1108.251 195.761 1108.0795Q195.5895 1107.908 195.5895 1107.663V1083.702Q195.5895 1083.457 195.761 1083.2855Q195.9325 1083.114 196.1775 1083.114H201.9105Q202.1555 1083.114 202.327 1083.2855Q202.4985 1083.457 202.4985 1083.702V1085.613Q202.4985 1085.809 202.572 1085.8335Q202.6455 1085.858 202.7435 1085.711Q204.0665 1082.82 206.8595 1082.82Q208.1825 1082.82 208.9175 1083.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M229.9385 1090.905V1107.712Q229.9385 1107.957 229.767 1108.1285Q229.5955 1108.3 229.3505 1108.3H223.6175Q223.3725 1108.3 223.201 1108.1285Q223.0295 1107.957 223.0295 1107.712V1106.634Q223.0295 1106.487 222.9315 1106.438Q222.8335 1106.389 222.7355 1106.536Q221.1185 1108.594 217.7375 1108.692Q214.8955 1108.692 212.813 1107.124Q210.7305 1105.556 210.7305 1101.146Q210.7305 1096.589 213.254 1094.874Q215.7775 1093.159 220.5305 1093.159H222.7845Q223.0295 1093.159 223.0295 1092.914V1091.689Q223.0295 1090.366 222.319 1089.5085Q221.6085 1088.651 220.5305 1088.651Q219.6975 1088.651 219.134 1089.1655Q218.5705 1089.68 218.4235 1090.611Q218.3745 1091.199 217.7865 1091.199L211.9065 1091.15Q211.3185 1091.15 211.3185 1090.562Q211.5635 1086.985 214.1115 1084.8535Q216.6595 1082.722 220.5795 1082.722Q224.7445 1082.722 227.3415 1084.976Q229.9385 1087.23 229.9385 1090.905ZM223.0295 1100.558V1098.255Q223.0295 1098.01 222.7845 1098.01H220.7755Q219.4525 1098.01 218.644 1098.7695Q217.8355 1099.529 217.8355 1100.852Q217.8355 1102.077 218.448 1102.714Q219.0605 1103.351 220.0895 1103.351Q221.2165 1103.351 222.123 1102.5915Q223.0295 1101.832 223.0295 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M245.1285 1083.114H250.8615Q251.1065 1083.114 251.278 1083.2855Q251.4495 1083.457 251.4495 1083.702V1107.124Q251.4495 1112.563 248.877 1115.503Q246.3045 1118.443 239.6405 1118.443Q238.3175 1118.443 237.5825 1118.394Q236.9945 1118.345 236.9945 1117.757V1112.955Q236.9945 1112.318 237.6315 1112.416Q240.5225 1112.514 242.017 1111.8525Q243.5115 1111.191 244.026 1109.868Q244.5405 1108.545 244.5405 1106.389Q244.5405 1106.242 244.4425 1106.242Q244.3445 1106.242 244.2465 1106.389Q243.3645 1107.565 242.115 1108.0305Q240.8655 1108.496 239.6895 1108.496Q236.3085 1108.496 234.6425 1106.3155Q232.9765 1104.135 232.9765 1100.264V1090.954Q232.9765 1086.985 234.667 1084.8535Q236.3575 1082.722 239.6895 1082.722Q242.6785 1082.722 244.2465 1084.927Q244.3445 1085.074 244.4425 1085.025Q244.5405 1084.976 244.5405 1084.829V1083.702Q244.5405 1083.457 244.712 1083.2855Q244.8835 1083.114 245.1285 1083.114ZM244.5405 1099.725V1091.444Q244.5405 1090.219 243.879 1089.435Q243.2175 1088.651 242.1885 1088.651Q241.1595 1088.651 240.5225 1089.435Q239.8855 1090.219 239.8855 1091.444V1099.725Q239.8855 1100.95 240.5225 1101.734Q241.1595 1102.518 242.1885 1102.518Q243.2175 1102.518 243.879 1101.734Q244.5405 1100.95 244.5405 1099.725Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M254.5855 1100.46V1090.954Q254.5855 1087.23 257.0845 1084.976Q259.5835 1082.722 263.8955 1082.722Q268.2565 1082.722 270.7555 1084.976Q273.2545 1087.23 273.2545 1090.954V1100.46Q273.2545 1104.282 270.78 1106.487Q268.3055 1108.692 263.8955 1108.692Q259.5345 1108.692 257.06 1106.487Q254.5855 1104.282 254.5855 1100.46ZM266.3455 1099.921V1091.444Q266.3455 1090.219 265.6595 1089.435Q264.9735 1088.651 263.8955 1088.651Q262.8175 1088.651 262.156 1089.435Q261.4945 1090.219 261.4945 1091.444V1099.921Q261.4945 1101.146 262.156 1101.93Q262.8175 1102.714 263.8955 1102.714Q264.9735 1102.714 265.6595 1101.93Q266.3455 1101.146 266.3455 1099.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M294.9615 1091.101V1107.712Q294.9615 1107.957 294.79 1108.1285Q294.6185 1108.3 294.3735 1108.3H288.6405Q288.3955 1108.3 288.224 1108.1285Q288.0525 1107.957 288.0525 1107.712V1091.64Q288.0525 1090.219 287.489 1089.435Q286.9255 1088.651 285.8475 1088.651Q284.7205 1088.651 284.108 1089.4595Q283.4955 1090.268 283.4955 1091.738V1107.712Q283.4955 1107.957 283.324 1108.1285Q283.1525 1108.3 282.9075 1108.3H277.1745Q276.9295 1108.3 276.758 1108.1285Q276.5865 1107.957 276.5865 1107.712V1083.702Q276.5865 1083.457 276.758 1083.2855Q276.9295 1083.114 277.1745 1083.114H282.9075Q283.1525 1083.114 283.324 1083.2855Q283.4955 1083.457 283.4955 1083.702V1084.633Q283.4955 1084.78 283.618 1084.78Q283.7405 1084.78 283.9365 1084.584Q285.5045 1082.722 288.2975 1082.722Q291.6295 1082.722 293.2955 1084.927Q294.9615 1087.132 294.9615 1091.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M318.4325 1108.3H309.1715Q308.9265 1108.3 308.755 1108.1285Q308.5835 1107.957 308.5835 1107.712V1074.588Q308.5835 1074.343 308.755 1074.1715Q308.9265 1074 309.1715 1074H317.3545Q322.2545 1074 325.023 1076.352Q327.7915 1078.704 327.7915 1083.359Q327.7915 1088.21 324.4595 1090.415Q324.2635 1090.562 324.4105 1090.709Q328.2815 1093.453 328.2815 1098.843Q328.2815 1103.4 325.5375 1105.85Q322.7935 1108.3 318.4325 1108.3ZM315.4925 1080.174V1087.867Q315.4925 1088.112 315.7375 1088.112H317.5015Q319.1675 1088.112 320.0985 1087.0585Q321.0295 1086.005 321.0295 1084.094Q321.0295 1082.085 320.123 1081.007Q319.2165 1079.929 317.5015 1079.929H315.7375Q315.4925 1079.929 315.4925 1080.174ZM321.3725 1097.814Q321.3725 1095.658 320.4415 1094.384Q319.5105 1093.11 317.9425 1093.11H315.7375Q315.4925 1093.11 315.4925 1093.355V1102.077Q315.4925 1102.322 315.7375 1102.322H317.8935Q319.5105 1102.322 320.4415 1101.146Q321.3725 1099.97 321.3725 1097.814Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M349.7925 1090.905V1107.712Q349.7925 1107.957 349.621 1108.1285Q349.4495 1108.3 349.2045 1108.3H343.4715Q343.2265 1108.3 343.055 1108.1285Q342.8835 1107.957 342.8835 1107.712V1106.634Q342.8835 1106.487 342.7855 1106.438Q342.6875 1106.389 342.5895 1106.536Q340.9725 1108.594 337.5915 1108.692Q334.7495 1108.692 332.667 1107.124Q330.5845 1105.556 330.5845 1101.146Q330.5845 1096.589 333.108 1094.874Q335.6315 1093.159 340.3845 1093.159H342.6385Q342.8835 1093.159 342.8835 1092.914V1091.689Q342.8835 1090.366 342.173 1089.5085Q341.4625 1088.651 340.3845 1088.651Q339.5515 1088.651 338.988 1089.1655Q338.4245 1089.68 338.2775 1090.611Q338.2285 1091.199 337.6405 1091.199L331.7605 1091.15Q331.1725 1091.15 331.1725 1090.562Q331.4175 1086.985 333.9655 1084.8535Q336.5135 1082.722 340.4335 1082.722Q344.5985 1082.722 347.1955 1084.976Q349.7925 1087.23 349.7925 1090.905ZM342.8835 1100.558V1098.255Q342.8835 1098.01 342.6385 1098.01H340.6295Q339.3065 1098.01 338.498 1098.7695Q337.6895 1099.529 337.6895 1100.852Q337.6895 1102.077 338.302 1102.714Q338.9145 1103.351 339.9435 1103.351Q341.0705 1103.351 341.977 1102.5915Q342.8835 1101.832 342.8835 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M352.9775 1107.712V1074.588Q352.9775 1074.343 353.149 1074.1715Q353.3205 1074 353.5655 1074H359.2985Q359.5435 1074 359.715 1074.1715Q359.8865 1074.343 359.8865 1074.588V1107.712Q359.8865 1107.957 359.715 1108.1285Q359.5435 1108.3 359.2985 1108.3H353.5655Q353.3205 1108.3 353.149 1108.1285Q352.9775 1107.957 352.9775 1107.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M363.2185 1107.712V1074.588Q363.2185 1074.343 363.39 1074.1715Q363.5615 1074 363.8065 1074H369.5395Q369.7845 1074 369.956 1074.1715Q370.1275 1074.343 370.1275 1074.588V1107.712Q370.1275 1107.957 369.956 1108.1285Q369.7845 1108.3 369.5395 1108.3H363.8065Q363.5615 1108.3 363.39 1108.1285Q363.2185 1107.957 363.2185 1107.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M401.9285 1090.905V1107.712Q401.9285 1107.957 401.757 1108.1285Q401.5855 1108.3 401.3405 1108.3H395.6075Q395.3625 1108.3 395.191 1108.1285Q395.0195 1107.957 395.0195 1107.712V1106.634Q395.0195 1106.487 394.9215 1106.438Q394.8235 1106.389 394.7255 1106.536Q393.1085 1108.594 389.7275 1108.692Q386.8855 1108.692 384.803 1107.124Q382.7205 1105.556 382.7205 1101.146Q382.7205 1096.589 385.244 1094.874Q387.7675 1093.159 392.5205 1093.159H394.7745Q395.0195 1093.159 395.0195 1092.914V1091.689Q395.0195 1090.366 394.309 1089.5085Q393.5985 1088.651 392.5205 1088.651Q391.6875 1088.651 391.124 1089.1655Q390.5605 1089.68 390.4135 1090.611Q390.3645 1091.199 389.7765 1091.199L383.8965 1091.15Q383.3085 1091.15 383.3085 1090.562Q383.5535 1086.985 386.1015 1084.8535Q388.6495 1082.722 392.5695 1082.722Q396.7345 1082.722 399.3315 1084.976Q401.9285 1087.23 401.9285 1090.905ZM395.0195 1100.558V1098.255Q395.0195 1098.01 394.7745 1098.01H392.7655Q391.4425 1098.01 390.634 1098.7695Q389.8255 1099.529 389.8255 1100.852Q389.8255 1102.077 390.438 1102.714Q391.0505 1103.351 392.0795 1103.351Q393.2065 1103.351 394.113 1102.5915Q395.0195 1101.832 395.0195 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M423.6845 1091.101V1107.712Q423.6845 1107.957 423.513 1108.1285Q423.3415 1108.3 423.0965 1108.3H417.3635Q417.1185 1108.3 416.947 1108.1285Q416.7755 1107.957 416.7755 1107.712V1091.64Q416.7755 1090.219 416.212 1089.435Q415.6485 1088.651 414.5705 1088.651Q413.4435 1088.651 412.831 1089.4595Q412.2185 1090.268 412.2185 1091.738V1107.712Q412.2185 1107.957 412.047 1108.1285Q411.8755 1108.3 411.6305 1108.3H405.8975Q405.6525 1108.3 405.481 1108.1285Q405.3095 1107.957 405.3095 1107.712V1083.702Q405.3095 1083.457 405.481 1083.2855Q405.6525 1083.114 405.8975 1083.114H411.6305Q411.8755 1083.114 412.047 1083.2855Q412.2185 1083.457 412.2185 1083.702V1084.633Q412.2185 1084.78 412.341 1084.78Q412.4635 1084.78 412.6595 1084.584Q414.2275 1082.722 417.0205 1082.722Q420.3525 1082.722 422.0185 1084.927Q423.6845 1087.132 423.6845 1091.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M438.9725 1074H444.7055Q444.9505 1074 445.122 1074.1715Q445.2935 1074.343 445.2935 1074.588V1107.712Q445.2935 1107.957 445.122 1108.1285Q444.9505 1108.3 444.7055 1108.3H438.9725Q438.7275 1108.3 438.556 1108.1285Q438.3845 1107.957 438.3845 1107.712V1106.928Q438.3845 1106.781 438.2865 1106.7565Q438.1885 1106.732 438.0905 1106.83Q436.4245 1108.692 433.6805 1108.692Q430.2995 1108.692 428.5845 1106.5115Q426.8695 1104.331 426.8695 1100.46V1090.954Q426.8695 1086.985 428.609 1084.8535Q430.3485 1082.722 433.6805 1082.722Q434.7585 1082.722 435.9345 1083.1385Q437.1105 1083.555 438.0905 1084.633Q438.1885 1084.731 438.2865 1084.7065Q438.3845 1084.682 438.3845 1084.535V1074.588Q438.3845 1074.343 438.556 1074.1715Q438.7275 1074 438.9725 1074ZM438.3845 1100.607V1090.807Q438.2375 1089.827 437.6005 1089.239Q436.9635 1088.651 436.0815 1088.651Q435.0525 1088.651 434.4155 1089.435Q433.7785 1090.219 433.7785 1091.444V1099.97Q433.7785 1101.195 434.4155 1101.979Q435.0525 1102.763 436.0815 1102.763Q436.9635 1102.763 437.6005 1102.175Q438.2375 1101.587 438.3845 1100.607Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M477.4375 1090.905V1100.46Q477.4375 1104.429 475.6735 1106.5605Q473.9095 1108.692 470.5775 1108.692Q469.4995 1108.692 468.3235 1108.2755Q467.1475 1107.859 466.1675 1106.781Q466.0695 1106.634 465.9715 1106.683Q465.8735 1106.732 465.8735 1106.879V1116.826Q465.8735 1117.071 465.702 1117.2425Q465.5305 1117.414 465.2855 1117.414H459.5525Q459.3075 1117.414 459.136 1117.2425Q458.9645 1117.071 458.9645 1116.826V1083.702Q458.9645 1083.457 459.136 1083.2855Q459.3075 1083.114 459.5525 1083.114H465.2855Q465.5305 1083.114 465.702 1083.2855Q465.8735 1083.457 465.8735 1083.702V1084.486Q465.8735 1084.584 465.9715 1084.584Q466.1675 1084.584 466.3635 1084.339Q468.0295 1082.722 470.5775 1082.722Q473.9585 1082.722 475.698 1084.9025Q477.4375 1087.083 477.4375 1090.905ZM468.1765 1088.602Q467.1475 1088.602 466.5105 1089.386Q465.8735 1090.17 465.8735 1091.444V1099.921Q465.8735 1101.195 466.5105 1101.979Q467.1475 1102.763 468.1765 1102.763Q469.2545 1102.763 469.8915 1101.979Q470.5285 1101.195 470.5285 1099.921V1091.444Q470.5285 1090.17 469.8915 1089.386Q469.2545 1088.602 468.1765 1088.602Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M480.5735 1107.712V1074.588Q480.5735 1074.343 480.745 1074.1715Q480.9165 1074 481.1615 1074H486.8945Q487.1395 1074 487.311 1074.1715Q487.4825 1074.343 487.4825 1074.588V1107.712Q487.4825 1107.957 487.311 1108.1285Q487.1395 1108.3 486.8945 1108.3H481.1615Q480.9165 1108.3 480.745 1108.1285Q480.5735 1107.957 480.5735 1107.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M509.4835 1090.905V1107.712Q509.4835 1107.957 509.312 1108.1285Q509.1405 1108.3 508.8955 1108.3H503.1625Q502.9175 1108.3 502.746 1108.1285Q502.5745 1107.957 502.5745 1107.712V1106.634Q502.5745 1106.487 502.4765 1106.438Q502.3785 1106.389 502.2805 1106.536Q500.6635 1108.594 497.2825 1108.692Q494.4405 1108.692 492.358 1107.124Q490.2755 1105.556 490.2755 1101.146Q490.2755 1096.589 492.799 1094.874Q495.3225 1093.159 500.0755 1093.159H502.3295Q502.5745 1093.159 502.5745 1092.914V1091.689Q502.5745 1090.366 501.864 1089.5085Q501.1535 1088.651 500.0755 1088.651Q499.2425 1088.651 498.679 1089.1655Q498.1155 1089.68 497.9685 1090.611Q497.9195 1091.199 497.3315 1091.199L491.4515 1091.15Q490.8635 1091.15 490.8635 1090.562Q491.1085 1086.985 493.6565 1084.8535Q496.2045 1082.722 500.1245 1082.722Q504.2895 1082.722 506.8865 1084.976Q509.4835 1087.23 509.4835 1090.905ZM502.5745 1100.558V1098.255Q502.5745 1098.01 502.3295 1098.01H500.3205Q498.9975 1098.01 498.189 1098.7695Q497.3805 1099.529 497.3805 1100.852Q497.3805 1102.077 497.993 1102.714Q498.6055 1103.351 499.6345 1103.351Q500.7615 1103.351 501.668 1102.5915Q502.5745 1101.832 502.5745 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M512.5705 1117.463V1112.955Q512.5705 1112.367 513.0115 1112.367Q515.5595 1112.318 516.6375 1111.5585Q517.7155 1110.799 517.8625 1108.447L517.8135 1108.153L511.6395 1083.702V1083.506Q511.6395 1083.065 512.1785 1083.065H518.3525Q518.9405 1083.065 518.9895 1083.604L521.2435 1098.157Q521.2925 1098.353 521.3905 1098.353Q521.4885 1098.353 521.5375 1098.157L523.6935 1083.604Q523.7425 1083.065 524.3305 1083.065L530.5045 1083.163Q531.1905 1083.163 531.0435 1083.8L524.5755 1109.231Q523.5955 1112.808 522.493 1114.5965Q521.3905 1116.385 519.259 1117.218Q517.1275 1118.051 513.1095 1118.051H512.8645Q512.7665 1118.051 512.6685 1117.8795Q512.5705 1117.708 512.5705 1117.463Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M542.9995 1076.401Q542.9995 1074.686 544.0775 1073.608Q545.1555 1072.53 546.8705 1072.53Q548.5855 1072.53 549.639 1073.608Q550.6925 1074.686 550.6925 1076.401Q550.6925 1078.067 549.6145 1079.1695Q548.5365 1080.272 546.8705 1080.272Q545.2045 1080.272 544.102 1079.1695Q542.9995 1078.067 542.9995 1076.401ZM543.4895 1107.712V1083.702Q543.4895 1083.457 543.661 1083.2855Q543.8325 1083.114 544.0775 1083.114H549.8105Q550.0555 1083.114 550.227 1083.2855Q550.3985 1083.457 550.3985 1083.702V1107.712Q550.3985 1107.957 550.227 1108.1285Q550.0555 1108.3 549.8105 1108.3H544.0775Q543.8325 1108.3 543.661 1108.1285Q543.4895 1107.957 543.4895 1107.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M565.0005 1087.965H562.2565Q562.0115 1087.965 562.0115 1088.21V1099.872Q562.0115 1101.293 562.5505 1101.832Q563.0895 1102.371 564.1675 1102.322H564.5105Q564.7555 1102.322 564.927 1102.4935Q565.0985 1102.665 565.0985 1102.91V1107.712Q565.0985 1107.957 564.927 1108.1285Q564.7555 1108.3 564.5105 1108.3H562.5505Q558.9735 1108.3 557.1605 1107.0995Q555.3475 1105.899 555.3475 1102.518V1088.21Q555.3475 1087.965 555.1025 1087.965H553.4855Q553.2405 1087.965 553.069 1087.7935Q552.8975 1087.622 552.8975 1087.377V1083.702Q552.8975 1083.457 553.069 1083.2855Q553.2405 1083.114 553.4855 1083.114H555.1025Q555.3475 1083.114 555.3475 1082.869V1077.43Q555.3475 1077.185 555.519 1077.0135Q555.6905 1076.842 555.9355 1076.842H561.4235Q561.6685 1076.842 561.84 1077.0135Q562.0115 1077.185 562.0115 1077.43V1082.869Q562.0115 1083.114 562.2565 1083.114H565.0005Q565.2455 1083.114 565.417 1083.2855Q565.5885 1083.457 565.5885 1083.702V1087.377Q565.5885 1087.622 565.417 1087.7935Q565.2455 1087.965 565.0005 1087.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M590.0395 1083.114H595.7725Q596.0175 1083.114 596.189 1083.2855Q596.3605 1083.457 596.3605 1083.702V1107.712Q596.3605 1107.957 596.189 1108.1285Q596.0175 1108.3 595.7725 1108.3H590.0395Q589.7945 1108.3 589.623 1108.1285Q589.4515 1107.957 589.4515 1107.712V1106.879Q589.4515 1106.732 589.3535 1106.683Q589.2555 1106.634 589.1575 1106.781Q588.4225 1107.81 587.32 1108.2265Q586.2175 1108.643 584.7475 1108.643Q581.8075 1108.643 579.8965 1106.8545Q577.9855 1105.066 577.9855 1101.342V1083.702Q577.9855 1083.457 578.157 1083.2855Q578.3285 1083.114 578.5735 1083.114H584.3065Q584.5515 1083.114 584.723 1083.2855Q584.8945 1083.457 584.8945 1083.702V1099.823Q584.8945 1101.244 585.458 1102.0035Q586.0215 1102.763 587.0995 1102.763Q588.1775 1102.763 588.8145 1101.93Q589.4515 1101.097 589.4515 1099.676V1083.702Q589.4515 1083.457 589.623 1083.2855Q589.7945 1083.114 590.0395 1083.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M618.4595 1091.101V1107.712Q618.4595 1107.957 618.288 1108.1285Q618.1165 1108.3 617.8715 1108.3H612.1385Q611.8935 1108.3 611.722 1108.1285Q611.5505 1107.957 611.5505 1107.712V1091.64Q611.5505 1090.219 610.987 1089.435Q610.4235 1088.651 609.3455 1088.651Q608.2185 1088.651 607.606 1089.4595Q606.9935 1090.268 606.9935 1091.738V1107.712Q606.9935 1107.957 606.822 1108.1285Q606.6505 1108.3 606.4055 1108.3H600.6725Q600.4275 1108.3 600.256 1108.1285Q600.0845 1107.957 600.0845 1107.712V1083.702Q600.0845 1083.457 600.256 1083.2855Q600.4275 1083.114 600.6725 1083.114H606.4055Q606.6505 1083.114 606.822 1083.2855Q606.9935 1083.457 606.9935 1083.702V1084.633Q606.9935 1084.78 607.116 1084.78Q607.2385 1084.78 607.4345 1084.584Q609.0025 1082.722 611.7955 1082.722Q615.1275 1082.722 616.7935 1084.927Q618.4595 1087.132 618.4595 1091.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M633.7475 1074H639.4805Q639.7255 1074 639.897 1074.1715Q640.0685 1074.343 640.0685 1074.588V1107.712Q640.0685 1107.957 639.897 1108.1285Q639.7255 1108.3 639.4805 1108.3H633.7475Q633.5025 1108.3 633.331 1108.1285Q633.1595 1107.957 633.1595 1107.712V1106.928Q633.1595 1106.781 633.0615 1106.7565Q632.9635 1106.732 632.8655 1106.83Q631.1995 1108.692 628.4555 1108.692Q625.0745 1108.692 623.3595 1106.5115Q621.6445 1104.331 621.6445 1100.46V1090.954Q621.6445 1086.985 623.384 1084.8535Q625.1235 1082.722 628.4555 1082.722Q629.5335 1082.722 630.7095 1083.1385Q631.8855 1083.555 632.8655 1084.633Q632.9635 1084.731 633.0615 1084.7065Q633.1595 1084.682 633.1595 1084.535V1074.588Q633.1595 1074.343 633.331 1074.1715Q633.5025 1074 633.7475 1074ZM633.1595 1100.607V1090.807Q633.0125 1089.827 632.3755 1089.239Q631.7385 1088.651 630.8565 1088.651Q629.8275 1088.651 629.1905 1089.435Q628.5535 1090.219 628.5535 1091.444V1099.97Q628.5535 1101.195 629.1905 1101.979Q629.8275 1102.763 630.8565 1102.763Q631.7385 1102.763 632.3755 1102.175Q633.0125 1101.587 633.1595 1100.607Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M661.3835 1097.863H650.6035Q650.3585 1097.863 650.3585 1098.108V1099.921Q650.3585 1101.146 651.02 1101.9545Q651.6815 1102.763 652.7105 1102.763Q653.6415 1102.763 654.2295 1102.1505Q654.8175 1101.538 655.0135 1100.607Q655.1605 1100.117 655.6505 1100.117L661.2855 1100.411Q661.5305 1100.411 661.702 1100.5825Q661.8735 1100.754 661.8245 1101.048Q661.4815 1104.821 659.203 1106.7565Q656.9245 1108.692 652.7105 1108.692Q648.3495 1108.692 645.8995 1106.5115Q643.4495 1104.331 643.4495 1100.46V1090.954Q643.4495 1087.23 645.924 1084.976Q648.3985 1082.722 652.7105 1082.722Q657.0225 1082.722 659.497 1084.976Q661.9715 1087.23 661.9715 1090.954V1097.275Q661.9715 1097.52 661.8 1097.6915Q661.6285 1097.863 661.3835 1097.863ZM650.3585 1091.444V1093.355Q650.3585 1093.6 650.6035 1093.6H654.8175Q655.0625 1093.6 655.0625 1093.355V1091.444Q655.0625 1090.219 654.401 1089.435Q653.7395 1088.651 652.7105 1088.651Q651.6815 1088.651 651.02 1089.435Q650.3585 1090.219 650.3585 1091.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M678.4845 1083.31Q678.8765 1083.555 678.7785 1084.045L677.8475 1089.778Q677.7985 1090.317 677.1615 1090.17Q676.6225 1089.974 675.8385 1089.974Q675.1035 1089.974 674.5645 1090.17Q673.4375 1090.366 672.7515 1091.5175Q672.0655 1092.669 672.0655 1094.188V1107.663Q672.0655 1107.908 671.894 1108.0795Q671.7225 1108.251 671.4775 1108.251H665.7445Q665.4995 1108.251 665.328 1108.0795Q665.1565 1107.908 665.1565 1107.663V1083.702Q665.1565 1083.457 665.328 1083.2855Q665.4995 1083.114 665.7445 1083.114H671.4775Q671.7225 1083.114 671.894 1083.2855Q672.0655 1083.457 672.0655 1083.702V1085.613Q672.0655 1085.809 672.139 1085.8335Q672.2125 1085.858 672.3105 1085.711Q673.6335 1082.82 676.4265 1082.82Q677.7495 1082.82 678.4845 1083.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M701.7105 1087.965H698.9665Q698.7215 1087.965 698.7215 1088.21V1099.872Q698.7215 1101.293 699.2605 1101.832Q699.7995 1102.371 700.8775 1102.322H701.2205Q701.4655 1102.322 701.637 1102.4935Q701.8085 1102.665 701.8085 1102.91V1107.712Q701.8085 1107.957 701.637 1108.1285Q701.4655 1108.3 701.2205 1108.3H699.2605Q695.6835 1108.3 693.8705 1107.0995Q692.0575 1105.899 692.0575 1102.518V1088.21Q692.0575 1087.965 691.8125 1087.965H690.1955Q689.9505 1087.965 689.779 1087.7935Q689.6075 1087.622 689.6075 1087.377V1083.702Q689.6075 1083.457 689.779 1083.2855Q689.9505 1083.114 690.1955 1083.114H691.8125Q692.0575 1083.114 692.0575 1082.869V1077.43Q692.0575 1077.185 692.229 1077.0135Q692.4005 1076.842 692.6455 1076.842H698.1335Q698.3785 1076.842 698.55 1077.0135Q698.7215 1077.185 698.7215 1077.43V1082.869Q698.7215 1083.114 698.9665 1083.114H701.7105Q701.9555 1083.114 702.127 1083.2855Q702.2985 1083.457 702.2985 1083.702V1087.377Q702.2985 1087.622 702.127 1087.7935Q701.9555 1087.965 701.7105 1087.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M723.4665 1091.101V1107.712Q723.4665 1107.957 723.295 1108.1285Q723.1235 1108.3 722.8785 1108.3H717.1455Q716.9005 1108.3 716.729 1108.1285Q716.5575 1107.957 716.5575 1107.712V1091.64Q716.5575 1090.219 715.994 1089.435Q715.4305 1088.651 714.3525 1088.651Q713.2255 1088.651 712.613 1089.4595Q712.0005 1090.268 712.0005 1091.738V1107.712Q712.0005 1107.957 711.829 1108.1285Q711.6575 1108.3 711.4125 1108.3H705.6795Q705.4345 1108.3 705.263 1108.1285Q705.0915 1107.957 705.0915 1107.712V1074.588Q705.0915 1074.343 705.263 1074.1715Q705.4345 1074 705.6795 1074H711.4125Q711.6575 1074 711.829 1074.1715Q712.0005 1074.343 712.0005 1074.588V1084.633Q712.0005 1084.78 712.123 1084.78Q712.2455 1084.78 712.4415 1084.584Q714.0095 1082.722 716.8025 1082.722Q720.1345 1082.722 721.8005 1084.927Q723.4665 1087.132 723.4665 1091.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M744.5855 1097.863H733.8055Q733.5605 1097.863 733.5605 1098.108V1099.921Q733.5605 1101.146 734.222 1101.9545Q734.8835 1102.763 735.9125 1102.763Q736.8435 1102.763 737.4315 1102.1505Q738.0195 1101.538 738.2155 1100.607Q738.3625 1100.117 738.8525 1100.117L744.4875 1100.411Q744.7325 1100.411 744.904 1100.5825Q745.0755 1100.754 745.0265 1101.048Q744.6835 1104.821 742.405 1106.7565Q740.1265 1108.692 735.9125 1108.692Q731.5515 1108.692 729.1015 1106.5115Q726.6515 1104.331 726.6515 1100.46V1090.954Q726.6515 1087.23 729.126 1084.976Q731.6005 1082.722 735.9125 1082.722Q740.2245 1082.722 742.699 1084.976Q745.1735 1087.23 745.1735 1090.954V1097.275Q745.1735 1097.52 745.002 1097.6915Q744.8305 1097.863 744.5855 1097.863ZM733.5605 1091.444V1093.355Q733.5605 1093.6 733.8055 1093.6H738.0195Q738.2645 1093.6 738.2645 1093.355V1091.444Q738.2645 1090.219 737.603 1089.435Q736.9415 1088.651 735.9125 1088.651Q734.8835 1088.651 734.222 1089.435Q733.5605 1090.219 733.5605 1091.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M747.9665 1076.401Q747.9665 1074.686 749.0445 1073.608Q750.1225 1072.53 751.8375 1072.53Q753.5525 1072.53 754.606 1073.608Q755.6595 1074.686 755.6595 1076.401Q755.6595 1078.067 754.5815 1079.1695Q753.5035 1080.272 751.8375 1080.272Q750.1715 1080.272 749.069 1079.1695Q747.9665 1078.067 747.9665 1076.401ZM748.4565 1107.712V1083.702Q748.4565 1083.457 748.628 1083.2855Q748.7995 1083.114 749.0445 1083.114H754.7775Q755.0225 1083.114 755.194 1083.2855Q755.3655 1083.457 755.3655 1083.702V1107.712Q755.3655 1107.957 755.194 1108.1285Q755.0225 1108.3 754.7775 1108.3H749.0445Q748.7995 1108.3 748.628 1108.1285Q748.4565 1107.957 748.4565 1107.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M772.4175 1083.31Q772.8095 1083.555 772.7115 1084.045L771.7805 1089.778Q771.7315 1090.317 771.0945 1090.17Q770.5555 1089.974 769.7715 1089.974Q769.0365 1089.974 768.4975 1090.17Q767.3705 1090.366 766.6845 1091.5175Q765.9985 1092.669 765.9985 1094.188V1107.663Q765.9985 1107.908 765.827 1108.0795Q765.6555 1108.251 765.4105 1108.251H759.6775Q759.4325 1108.251 759.261 1108.0795Q759.0895 1107.908 759.0895 1107.663V1083.702Q759.0895 1083.457 759.261 1083.2855Q759.4325 1083.114 759.6775 1083.114H765.4105Q765.6555 1083.114 765.827 1083.2855Q765.9985 1083.457 765.9985 1083.702V1085.613Q765.9985 1085.809 766.072 1085.8335Q766.1455 1085.858 766.2435 1085.711Q767.5665 1082.82 770.3595 1082.82Q771.6825 1082.82 772.4175 1083.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M784.4225 1100.46V1090.954Q784.4225 1087.23 786.897 1084.976Q789.3715 1082.722 793.6835 1082.722Q797.9955 1082.722 800.47 1084.927Q802.9445 1087.132 802.9445 1090.66V1091.542Q802.9445 1091.787 802.773 1091.9585Q802.6015 1092.13 802.3565 1092.13L796.6235 1092.375Q796.0355 1092.375 796.0355 1091.787V1091.199Q796.0355 1090.121 795.374 1089.386Q794.7125 1088.651 793.6835 1088.651Q792.6055 1088.651 791.9685 1089.435Q791.3315 1090.219 791.3315 1091.493V1099.921Q791.3315 1101.195 791.9685 1101.979Q792.6055 1102.763 793.6835 1102.763Q794.7125 1102.763 795.374 1102.0035Q796.0355 1101.244 796.0355 1100.215V1099.578Q796.0355 1099.333 796.207 1099.1615Q796.3785 1098.99 796.6235 1098.99L802.3565 1099.039Q802.6015 1099.039 802.773 1099.2105Q802.9445 1099.382 802.9445 1099.627V1100.754Q802.9445 1104.38 800.47 1106.536Q797.9955 1108.692 793.6835 1108.692Q789.3715 1108.692 786.897 1106.487Q784.4225 1104.282 784.4225 1100.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M805.6885 1100.46V1090.954Q805.6885 1087.23 808.1875 1084.976Q810.6865 1082.722 814.9985 1082.722Q819.3595 1082.722 821.8585 1084.976Q824.3575 1087.23 824.3575 1090.954V1100.46Q824.3575 1104.282 821.883 1106.487Q819.4085 1108.692 814.9985 1108.692Q810.6375 1108.692 808.163 1106.487Q805.6885 1104.282 805.6885 1100.46ZM817.4485 1099.921V1091.444Q817.4485 1090.219 816.7625 1089.435Q816.0765 1088.651 814.9985 1088.651Q813.9205 1088.651 813.259 1089.435Q812.5975 1090.219 812.5975 1091.444V1099.921Q812.5975 1101.146 813.259 1101.93Q813.9205 1102.714 814.9985 1102.714Q816.0765 1102.714 816.7625 1101.93Q817.4485 1101.146 817.4485 1099.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M846.0645 1091.101V1107.712Q846.0645 1107.957 845.893 1108.1285Q845.7215 1108.3 845.4765 1108.3H839.7435Q839.4985 1108.3 839.327 1108.1285Q839.1555 1107.957 839.1555 1107.712V1091.64Q839.1555 1090.219 838.592 1089.435Q838.0285 1088.651 836.9505 1088.651Q835.8235 1088.651 835.211 1089.4595Q834.5985 1090.268 834.5985 1091.738V1107.712Q834.5985 1107.957 834.427 1108.1285Q834.2555 1108.3 834.0105 1108.3H828.2775Q828.0325 1108.3 827.861 1108.1285Q827.6895 1107.957 827.6895 1107.712V1083.702Q827.6895 1083.457 827.861 1083.2855Q828.0325 1083.114 828.2775 1083.114H834.0105Q834.2555 1083.114 834.427 1083.2855Q834.5985 1083.457 834.5985 1083.702V1084.633Q834.5985 1084.78 834.721 1084.78Q834.8435 1084.78 835.0395 1084.584Q836.6075 1082.722 839.4005 1082.722Q842.7325 1082.722 844.3985 1084.927Q846.0645 1087.132 846.0645 1091.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M860.4705 1087.965H857.7265Q857.4815 1087.965 857.4815 1088.21V1099.872Q857.4815 1101.293 858.0205 1101.832Q858.5595 1102.371 859.6375 1102.322H859.9805Q860.2255 1102.322 860.397 1102.4935Q860.5685 1102.665 860.5685 1102.91V1107.712Q860.5685 1107.957 860.397 1108.1285Q860.2255 1108.3 859.9805 1108.3H858.0205Q854.4435 1108.3 852.6305 1107.0995Q850.8175 1105.899 850.8175 1102.518V1088.21Q850.8175 1087.965 850.5725 1087.965H848.9555Q848.7105 1087.965 848.539 1087.7935Q848.3675 1087.622 848.3675 1087.377V1083.702Q848.3675 1083.457 848.539 1083.2855Q848.7105 1083.114 848.9555 1083.114H850.5725Q850.8175 1083.114 850.8175 1082.869V1077.43Q850.8175 1077.185 850.989 1077.0135Q851.1605 1076.842 851.4055 1076.842H856.8935Q857.1385 1076.842 857.31 1077.0135Q857.4815 1077.185 857.4815 1077.43V1082.869Q857.4815 1083.114 857.7265 1083.114H860.4705Q860.7155 1083.114 860.887 1083.2855Q861.0585 1083.457 861.0585 1083.702V1087.377Q861.0585 1087.622 860.887 1087.7935Q860.7155 1087.965 860.4705 1087.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M877.1795 1083.31Q877.5715 1083.555 877.4735 1084.045L876.5425 1089.778Q876.4935 1090.317 875.8565 1090.17Q875.3175 1089.974 874.5335 1089.974Q873.7985 1089.974 873.2595 1090.17Q872.1325 1090.366 871.4465 1091.5175Q870.7605 1092.669 870.7605 1094.188V1107.663Q870.7605 1107.908 870.589 1108.0795Q870.4175 1108.251 870.1725 1108.251H864.4395Q864.1945 1108.251 864.023 1108.0795Q863.8515 1107.908 863.8515 1107.663V1083.702Q863.8515 1083.457 864.023 1083.2855Q864.1945 1083.114 864.4395 1083.114H870.1725Q870.4175 1083.114 870.589 1083.2855Q870.7605 1083.457 870.7605 1083.702V1085.613Q870.7605 1085.809 870.834 1085.8335Q870.9075 1085.858 871.0055 1085.711Q872.3285 1082.82 875.1215 1082.82Q876.4445 1082.82 877.1795 1083.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M879.3845 1100.46V1090.954Q879.3845 1087.23 881.8835 1084.976Q884.3825 1082.722 888.6945 1082.722Q893.0555 1082.722 895.5545 1084.976Q898.0535 1087.23 898.0535 1090.954V1100.46Q898.0535 1104.282 895.579 1106.487Q893.1045 1108.692 888.6945 1108.692Q884.3335 1108.692 881.859 1106.487Q879.3845 1104.282 879.3845 1100.46ZM891.1445 1099.921V1091.444Q891.1445 1090.219 890.4585 1089.435Q889.7725 1088.651 888.6945 1088.651Q887.6165 1088.651 886.955 1089.435Q886.2935 1090.219 886.2935 1091.444V1099.921Q886.2935 1101.146 886.955 1101.93Q887.6165 1102.714 888.6945 1102.714Q889.7725 1102.714 890.4585 1101.93Q891.1445 1101.146 891.1445 1099.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M901.1895 1107.712V1074.588Q901.1895 1074.343 901.361 1074.1715Q901.5325 1074 901.7775 1074H907.5105Q907.7555 1074 907.927 1074.1715Q908.0985 1074.343 908.0985 1074.588V1107.712Q908.0985 1107.957 907.927 1108.1285Q907.7555 1108.3 907.5105 1108.3H901.7775Q901.5325 1108.3 901.361 1108.1285Q901.1895 1107.957 901.1895 1107.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M911.3815 1104.625Q911.3815 1102.91 912.4595 1101.832Q913.5375 1100.754 915.2525 1100.754Q916.9675 1100.754 918.0455 1101.832Q919.1235 1102.91 919.1235 1104.625Q919.1235 1106.291 918.021 1107.3935Q916.9185 1108.496 915.2525 1108.496Q913.5865 1108.496 912.484 1107.3935Q911.3815 1106.291 911.3815 1104.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M229.1545 1133H234.8385Q235.0835 1133 235.255 1133.1715Q235.4265 1133.343 235.4265 1133.588V1166.712Q235.4265 1166.957 235.255 1167.1285Q235.0835 1167.3 234.8385 1167.3H228.3705Q227.8805 1167.3 227.7335 1166.81L221.6575 1147.847Q221.6085 1147.7 221.486 1147.7245Q221.3635 1147.749 221.3635 1147.896L221.4125 1166.712Q221.4125 1166.957 221.241 1167.1285Q221.0695 1167.3 220.8245 1167.3H215.1405Q214.8955 1167.3 214.724 1167.1285Q214.5525 1166.957 214.5525 1166.712V1133.588Q214.5525 1133.343 214.724 1133.1715Q214.8955 1133 215.1405 1133H221.5595Q222.0495 1133 222.1965 1133.49L228.3215 1152.453Q228.3705 1152.6 228.493 1152.5755Q228.6155 1152.551 228.6155 1152.404L228.5665 1133.588Q228.5665 1133.343 228.738 1133.1715Q228.9095 1133 229.1545 1133Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M239.1015 1159.46V1149.954Q239.1015 1146.23 241.6005 1143.976Q244.0995 1141.722 248.4115 1141.722Q252.7725 1141.722 255.2715 1143.976Q257.7705 1146.23 257.7705 1149.954V1159.46Q257.7705 1163.282 255.296 1165.487Q252.8215 1167.692 248.4115 1167.692Q244.0505 1167.692 241.576 1165.487Q239.1015 1163.282 239.1015 1159.46ZM250.8615 1158.921V1150.444Q250.8615 1149.219 250.1755 1148.435Q249.4895 1147.651 248.4115 1147.651Q247.3335 1147.651 246.672 1148.435Q246.0105 1149.219 246.0105 1150.444V1158.921Q246.0105 1160.146 246.672 1160.93Q247.3335 1161.714 248.4115 1161.714Q249.4895 1161.714 250.1755 1160.93Q250.8615 1160.146 250.8615 1158.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M270.5595 1159.46V1149.954Q270.5595 1146.23 273.0585 1143.976Q275.5575 1141.722 279.8695 1141.722Q284.2305 1141.722 286.7295 1143.976Q289.2285 1146.23 289.2285 1149.954V1159.46Q289.2285 1163.282 286.754 1165.487Q284.2795 1167.692 279.8695 1167.692Q275.5085 1167.692 273.034 1165.487Q270.5595 1163.282 270.5595 1159.46ZM282.3195 1158.921V1150.444Q282.3195 1149.219 281.6335 1148.435Q280.9475 1147.651 279.8695 1147.651Q278.7915 1147.651 278.13 1148.435Q277.4685 1149.219 277.4685 1150.444V1158.921Q277.4685 1160.146 278.13 1160.93Q278.7915 1161.714 279.8695 1161.714Q280.9475 1161.714 281.6335 1160.93Q282.3195 1160.146 282.3195 1158.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M310.9355 1150.101V1166.712Q310.9355 1166.957 310.764 1167.1285Q310.5925 1167.3 310.3475 1167.3H304.6145Q304.3695 1167.3 304.198 1167.1285Q304.0265 1166.957 304.0265 1166.712V1150.64Q304.0265 1149.219 303.463 1148.435Q302.8995 1147.651 301.8215 1147.651Q300.6945 1147.651 300.082 1148.4595Q299.4695 1149.268 299.4695 1150.738V1166.712Q299.4695 1166.957 299.298 1167.1285Q299.1265 1167.3 298.8815 1167.3H293.1485Q292.9035 1167.3 292.732 1167.1285Q292.5605 1166.957 292.5605 1166.712V1142.702Q292.5605 1142.457 292.732 1142.2855Q292.9035 1142.114 293.1485 1142.114H298.8815Q299.1265 1142.114 299.298 1142.2855Q299.4695 1142.457 299.4695 1142.702V1143.633Q299.4695 1143.78 299.592 1143.78Q299.7145 1143.78 299.9105 1143.584Q301.4785 1141.722 304.2715 1141.722Q307.6035 1141.722 309.2695 1143.927Q310.9355 1146.132 310.9355 1150.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M332.0545 1156.863H321.2745Q321.0295 1156.863 321.0295 1157.108V1158.921Q321.0295 1160.146 321.691 1160.9545Q322.3525 1161.763 323.3815 1161.763Q324.3125 1161.763 324.9005 1161.1505Q325.4885 1160.538 325.6845 1159.607Q325.8315 1159.117 326.3215 1159.117L331.9565 1159.411Q332.2015 1159.411 332.373 1159.5825Q332.5445 1159.754 332.4955 1160.048Q332.1525 1163.821 329.874 1165.7565Q327.5955 1167.692 323.3815 1167.692Q319.0205 1167.692 316.5705 1165.5115Q314.1205 1163.331 314.1205 1159.46V1149.954Q314.1205 1146.23 316.595 1143.976Q319.0695 1141.722 323.3815 1141.722Q327.6935 1141.722 330.168 1143.976Q332.6425 1146.23 332.6425 1149.954V1156.275Q332.6425 1156.52 332.471 1156.6915Q332.2995 1156.863 332.0545 1156.863ZM321.0295 1150.444V1152.355Q321.0295 1152.6 321.2745 1152.6H325.4885Q325.7335 1152.6 325.7335 1152.355V1150.444Q325.7335 1149.219 325.072 1148.435Q324.4105 1147.651 323.3815 1147.651Q322.3525 1147.651 321.691 1148.435Q321.0295 1149.219 321.0295 1150.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M345.2845 1159.46V1149.954Q345.2845 1146.23 347.759 1143.976Q350.2335 1141.722 354.5455 1141.722Q358.8575 1141.722 361.332 1143.927Q363.8065 1146.132 363.8065 1149.66V1150.542Q363.8065 1150.787 363.635 1150.9585Q363.4635 1151.13 363.2185 1151.13L357.4855 1151.375Q356.8975 1151.375 356.8975 1150.787V1150.199Q356.8975 1149.121 356.236 1148.386Q355.5745 1147.651 354.5455 1147.651Q353.4675 1147.651 352.8305 1148.435Q352.1935 1149.219 352.1935 1150.493V1158.921Q352.1935 1160.195 352.8305 1160.979Q353.4675 1161.763 354.5455 1161.763Q355.5745 1161.763 356.236 1161.0035Q356.8975 1160.244 356.8975 1159.215V1158.578Q356.8975 1158.333 357.069 1158.1615Q357.2405 1157.99 357.4855 1157.99L363.2185 1158.039Q363.4635 1158.039 363.635 1158.2105Q363.8065 1158.382 363.8065 1158.627V1159.754Q363.8065 1163.38 361.332 1165.536Q358.8575 1167.692 354.5455 1167.692Q350.2335 1167.692 347.759 1165.487Q345.2845 1163.282 345.2845 1159.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M385.3665 1149.905V1166.712Q385.3665 1166.957 385.195 1167.1285Q385.0235 1167.3 384.7785 1167.3H379.0455Q378.8005 1167.3 378.629 1167.1285Q378.4575 1166.957 378.4575 1166.712V1165.634Q378.4575 1165.487 378.3595 1165.438Q378.2615 1165.389 378.1635 1165.536Q376.5465 1167.594 373.1655 1167.692Q370.3235 1167.692 368.241 1166.124Q366.1585 1164.556 366.1585 1160.146Q366.1585 1155.589 368.682 1153.874Q371.2055 1152.159 375.9585 1152.159H378.2125Q378.4575 1152.159 378.4575 1151.914V1150.689Q378.4575 1149.366 377.747 1148.5085Q377.0365 1147.651 375.9585 1147.651Q375.1255 1147.651 374.562 1148.1655Q373.9985 1148.68 373.8515 1149.611Q373.8025 1150.199 373.2145 1150.199L367.3345 1150.15Q366.7465 1150.15 366.7465 1149.562Q366.9915 1145.985 369.5395 1143.8535Q372.0875 1141.722 376.0075 1141.722Q380.1725 1141.722 382.7695 1143.976Q385.3665 1146.23 385.3665 1149.905ZM378.4575 1159.558V1157.255Q378.4575 1157.01 378.2125 1157.01H376.2035Q374.8805 1157.01 374.072 1157.7695Q373.2635 1158.529 373.2635 1159.852Q373.2635 1161.077 373.876 1161.714Q374.4885 1162.351 375.5175 1162.351Q376.6445 1162.351 377.551 1161.5915Q378.4575 1160.832 378.4575 1159.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M407.1225 1150.101V1166.712Q407.1225 1166.957 406.951 1167.1285Q406.7795 1167.3 406.5345 1167.3H400.8015Q400.5565 1167.3 400.385 1167.1285Q400.2135 1166.957 400.2135 1166.712V1150.64Q400.2135 1149.219 399.65 1148.435Q399.0865 1147.651 398.0085 1147.651Q396.8815 1147.651 396.269 1148.4595Q395.6565 1149.268 395.6565 1150.738V1166.712Q395.6565 1166.957 395.485 1167.1285Q395.3135 1167.3 395.0685 1167.3H389.3355Q389.0905 1167.3 388.919 1167.1285Q388.7475 1166.957 388.7475 1166.712V1142.702Q388.7475 1142.457 388.919 1142.2855Q389.0905 1142.114 389.3355 1142.114H395.0685Q395.3135 1142.114 395.485 1142.2855Q395.6565 1142.457 395.6565 1142.702V1143.633Q395.6565 1143.78 395.779 1143.78Q395.9015 1143.78 396.0975 1143.584Q397.6655 1141.722 400.4585 1141.722Q403.7905 1141.722 405.4565 1143.927Q407.1225 1146.132 407.1225 1150.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M432.3085 1142.114H438.0415Q438.2865 1142.114 438.458 1142.2855Q438.6295 1142.457 438.6295 1142.702V1166.712Q438.6295 1166.957 438.458 1167.1285Q438.2865 1167.3 438.0415 1167.3H432.3085Q432.0635 1167.3 431.892 1167.1285Q431.7205 1166.957 431.7205 1166.712V1165.879Q431.7205 1165.732 431.6225 1165.683Q431.5245 1165.634 431.4265 1165.781Q430.6915 1166.81 429.589 1167.2265Q428.4865 1167.643 427.0165 1167.643Q424.0765 1167.643 422.1655 1165.8545Q420.2545 1164.066 420.2545 1160.342V1142.702Q420.2545 1142.457 420.426 1142.2855Q420.5975 1142.114 420.8425 1142.114H426.5755Q426.8205 1142.114 426.992 1142.2855Q427.1635 1142.457 427.1635 1142.702V1158.823Q427.1635 1160.244 427.727 1161.0035Q428.2905 1161.763 429.3685 1161.763Q430.4465 1161.763 431.0835 1160.93Q431.7205 1160.097 431.7205 1158.676V1142.702Q431.7205 1142.457 431.892 1142.2855Q432.0635 1142.114 432.3085 1142.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M441.6675 1160.342V1159.999Q441.6675 1159.754 441.839 1159.5825Q442.0105 1159.411 442.2555 1159.411H447.6455Q447.8905 1159.411 448.062 1159.5825Q448.2335 1159.754 448.2335 1159.999V1160.146Q448.2335 1161.175 448.9685 1161.8365Q449.7035 1162.498 450.7815 1162.498Q451.7615 1162.498 452.325 1161.9345Q452.8885 1161.371 452.8885 1160.489Q452.8885 1159.411 451.9575 1158.7985Q451.0265 1158.186 449.875 1157.7695Q448.7235 1157.353 448.2825 1157.206Q445.5875 1156.226 443.75 1154.4865Q441.9125 1152.747 441.9125 1149.464Q441.9125 1145.887 444.2645 1143.829Q446.6165 1141.771 450.5365 1141.771Q454.6035 1141.771 456.98 1143.927Q459.3565 1146.083 459.3565 1149.758Q459.3565 1150.003 459.185 1150.1745Q459.0135 1150.346 458.7685 1150.346H453.5255Q453.2805 1150.346 453.109 1150.1745Q452.9375 1150.003 452.9375 1149.758V1149.366Q452.9375 1148.386 452.325 1147.7735Q451.7125 1147.161 450.7325 1147.161Q449.7035 1147.161 449.1155 1147.8225Q448.5275 1148.484 448.5275 1149.366Q448.5275 1150.542 449.532 1151.2035Q450.5365 1151.865 452.5945 1152.649Q454.7015 1153.433 456.196 1154.2415Q457.6905 1155.05 458.7685 1156.5445Q459.8465 1158.039 459.8465 1160.293Q459.8465 1163.674 457.372 1165.6585Q454.8975 1167.643 450.7815 1167.643Q446.6165 1167.643 444.142 1165.6585Q441.6675 1163.674 441.6675 1160.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M480.1325 1156.863H469.3525Q469.1075 1156.863 469.1075 1157.108V1158.921Q469.1075 1160.146 469.769 1160.9545Q470.4305 1161.763 471.4595 1161.763Q472.3905 1161.763 472.9785 1161.1505Q473.5665 1160.538 473.7625 1159.607Q473.9095 1159.117 474.3995 1159.117L480.0345 1159.411Q480.2795 1159.411 480.451 1159.5825Q480.6225 1159.754 480.5735 1160.048Q480.2305 1163.821 477.952 1165.7565Q475.6735 1167.692 471.4595 1167.692Q467.0985 1167.692 464.6485 1165.5115Q462.1985 1163.331 462.1985 1159.46V1149.954Q462.1985 1146.23 464.673 1143.976Q467.1475 1141.722 471.4595 1141.722Q475.7715 1141.722 478.246 1143.976Q480.7205 1146.23 480.7205 1149.954V1156.275Q480.7205 1156.52 480.549 1156.6915Q480.3775 1156.863 480.1325 1156.863ZM469.1075 1150.444V1152.355Q469.1075 1152.6 469.3525 1152.6H473.5665Q473.8115 1152.6 473.8115 1152.355V1150.444Q473.8115 1149.219 473.15 1148.435Q472.4885 1147.651 471.4595 1147.651Q470.4305 1147.651 469.769 1148.435Q469.1075 1149.219 469.1075 1150.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M493.3135 1135.401Q493.3135 1133.686 494.3915 1132.608Q495.4695 1131.53 497.1845 1131.53Q498.8995 1131.53 499.953 1132.608Q501.0065 1133.686 501.0065 1135.401Q501.0065 1137.067 499.9285 1138.1695Q498.8505 1139.272 497.1845 1139.272Q495.5185 1139.272 494.416 1138.1695Q493.3135 1137.067 493.3135 1135.401ZM493.8035 1166.712V1142.702Q493.8035 1142.457 493.975 1142.2855Q494.1465 1142.114 494.3915 1142.114H500.1245Q500.3695 1142.114 500.541 1142.2855Q500.7125 1142.457 500.7125 1142.702V1166.712Q500.7125 1166.957 500.541 1167.1285Q500.3695 1167.3 500.1245 1167.3H494.3915Q494.1465 1167.3 493.975 1167.1285Q493.8035 1166.957 493.8035 1166.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M515.3145 1146.965H512.5705Q512.3255 1146.965 512.3255 1147.21V1158.872Q512.3255 1160.293 512.8645 1160.832Q513.4035 1161.371 514.4815 1161.322H514.8245Q515.0695 1161.322 515.241 1161.4935Q515.4125 1161.665 515.4125 1161.91V1166.712Q515.4125 1166.957 515.241 1167.1285Q515.0695 1167.3 514.8245 1167.3H512.8645Q509.2875 1167.3 507.4745 1166.0995Q505.6615 1164.899 505.6615 1161.518V1147.21Q505.6615 1146.965 505.4165 1146.965H503.7995Q503.5545 1146.965 503.383 1146.7935Q503.2115 1146.622 503.2115 1146.377V1142.702Q503.2115 1142.457 503.383 1142.2855Q503.5545 1142.114 503.7995 1142.114H505.4165Q505.6615 1142.114 505.6615 1141.869V1136.43Q505.6615 1136.185 505.833 1136.0135Q506.0045 1135.842 506.2495 1135.842H511.7375Q511.9825 1135.842 512.154 1136.0135Q512.3255 1136.185 512.3255 1136.43V1141.869Q512.3255 1142.114 512.5705 1142.114H515.3145Q515.5595 1142.114 515.731 1142.2855Q515.9025 1142.457 515.9025 1142.702V1146.377Q515.9025 1146.622 515.731 1146.7935Q515.5595 1146.965 515.3145 1146.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M518.0095 1160.342V1159.999Q518.0095 1159.754 518.181 1159.5825Q518.3525 1159.411 518.5975 1159.411H523.9875Q524.2325 1159.411 524.404 1159.5825Q524.5755 1159.754 524.5755 1159.999V1160.146Q524.5755 1161.175 525.3105 1161.8365Q526.0455 1162.498 527.1235 1162.498Q528.1035 1162.498 528.667 1161.9345Q529.2305 1161.371 529.2305 1160.489Q529.2305 1159.411 528.2995 1158.7985Q527.3685 1158.186 526.217 1157.7695Q525.0655 1157.353 524.6245 1157.206Q521.9295 1156.226 520.092 1154.4865Q518.2545 1152.747 518.2545 1149.464Q518.2545 1145.887 520.6065 1143.829Q522.9585 1141.771 526.8785 1141.771Q530.9455 1141.771 533.322 1143.927Q535.6985 1146.083 535.6985 1149.758Q535.6985 1150.003 535.527 1150.1745Q535.3555 1150.346 535.1105 1150.346H529.8675Q529.6225 1150.346 529.451 1150.1745Q529.2795 1150.003 529.2795 1149.758V1149.366Q529.2795 1148.386 528.667 1147.7735Q528.0545 1147.161 527.0745 1147.161Q526.0455 1147.161 525.4575 1147.8225Q524.8695 1148.484 524.8695 1149.366Q524.8695 1150.542 525.874 1151.2035Q526.8785 1151.865 528.9365 1152.649Q531.0435 1153.433 532.538 1154.2415Q534.0325 1155.05 535.1105 1156.5445Q536.1885 1158.039 536.1885 1160.293Q536.1885 1163.674 533.714 1165.6585Q531.2395 1167.643 527.1235 1167.643Q522.9585 1167.643 520.484 1165.6585Q518.0095 1163.674 518.0095 1160.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M566.2745 1156.863H555.4945Q555.2495 1156.863 555.2495 1157.108V1158.921Q555.2495 1160.146 555.911 1160.9545Q556.5725 1161.763 557.6015 1161.763Q558.5325 1161.763 559.1205 1161.1505Q559.7085 1160.538 559.9045 1159.607Q560.0515 1159.117 560.5415 1159.117L566.1765 1159.411Q566.4215 1159.411 566.593 1159.5825Q566.7645 1159.754 566.7155 1160.048Q566.3725 1163.821 564.094 1165.7565Q561.8155 1167.692 557.6015 1167.692Q553.2405 1167.692 550.7905 1165.5115Q548.3405 1163.331 548.3405 1159.46V1149.954Q548.3405 1146.23 550.815 1143.976Q553.2895 1141.722 557.6015 1141.722Q561.9135 1141.722 564.388 1143.976Q566.8625 1146.23 566.8625 1149.954V1156.275Q566.8625 1156.52 566.691 1156.6915Q566.5195 1156.863 566.2745 1156.863ZM555.2495 1150.444V1152.355Q555.2495 1152.6 555.4945 1152.6H559.7085Q559.9535 1152.6 559.9535 1152.355V1150.444Q559.9535 1149.219 559.292 1148.435Q558.6305 1147.651 557.6015 1147.651Q556.5725 1147.651 555.911 1148.435Q555.2495 1149.219 555.2495 1150.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M581.7585 1142.702V1146.377Q581.7585 1146.622 581.587 1146.7935Q581.4155 1146.965 581.1705 1146.965H578.4755Q578.2305 1146.965 578.2305 1147.21V1166.712Q578.2305 1166.957 578.059 1167.1285Q577.8875 1167.3 577.6425 1167.3H571.9585Q571.7135 1167.3 571.542 1167.1285Q571.3705 1166.957 571.3705 1166.712V1147.21Q571.3705 1146.965 571.1255 1146.965H569.6555Q569.4105 1146.965 569.239 1146.7935Q569.0675 1146.622 569.0675 1146.377V1142.702Q569.0675 1142.457 569.239 1142.2855Q569.4105 1142.114 569.6555 1142.114H571.1255Q571.3705 1142.114 571.3705 1141.869V1140.546Q571.3705 1136.136 573.6 1134.4455Q575.8295 1132.755 580.6805 1132.853H580.8765Q581.1215 1132.853 581.293 1133.0245Q581.4645 1133.196 581.4645 1133.441L581.4155 1137.361Q581.4155 1137.606 581.244 1137.7775Q581.0725 1137.949 580.8275 1137.949H580.7295Q578.2305 1137.998 578.2305 1140.987V1141.869Q578.2305 1142.114 578.4755 1142.114H581.1705Q581.4155 1142.114 581.587 1142.2855Q581.7585 1142.457 581.7585 1142.702Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M596.3605 1142.702V1146.377Q596.3605 1146.622 596.189 1146.7935Q596.0175 1146.965 595.7725 1146.965H593.0775Q592.8325 1146.965 592.8325 1147.21V1166.712Q592.8325 1166.957 592.661 1167.1285Q592.4895 1167.3 592.2445 1167.3H586.5605Q586.3155 1167.3 586.144 1167.1285Q585.9725 1166.957 585.9725 1166.712V1147.21Q585.9725 1146.965 585.7275 1146.965H584.2575Q584.0125 1146.965 583.841 1146.7935Q583.6695 1146.622 583.6695 1146.377V1142.702Q583.6695 1142.457 583.841 1142.2855Q584.0125 1142.114 584.2575 1142.114H585.7275Q585.9725 1142.114 585.9725 1141.869V1140.546Q585.9725 1136.136 588.202 1134.4455Q590.4315 1132.755 595.2825 1132.853H595.4785Q595.7235 1132.853 595.895 1133.0245Q596.0665 1133.196 596.0665 1133.441L596.0175 1137.361Q596.0175 1137.606 595.846 1137.7775Q595.6745 1137.949 595.4295 1137.949H595.3315Q592.8325 1137.998 592.8325 1140.987V1141.869Q592.8325 1142.114 593.0775 1142.114H595.7725Q596.0175 1142.114 596.189 1142.2855Q596.3605 1142.457 596.3605 1142.702Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M616.8425 1156.863H606.0625Q605.8175 1156.863 605.8175 1157.108V1158.921Q605.8175 1160.146 606.479 1160.9545Q607.1405 1161.763 608.1695 1161.763Q609.1005 1161.763 609.6885 1161.1505Q610.2765 1160.538 610.4725 1159.607Q610.6195 1159.117 611.1095 1159.117L616.7445 1159.411Q616.9895 1159.411 617.161 1159.5825Q617.3325 1159.754 617.2835 1160.048Q616.9405 1163.821 614.662 1165.7565Q612.3835 1167.692 608.1695 1167.692Q603.8085 1167.692 601.3585 1165.5115Q598.9085 1163.331 598.9085 1159.46V1149.954Q598.9085 1146.23 601.383 1143.976Q603.8575 1141.722 608.1695 1141.722Q612.4815 1141.722 614.956 1143.976Q617.4305 1146.23 617.4305 1149.954V1156.275Q617.4305 1156.52 617.259 1156.6915Q617.0875 1156.863 616.8425 1156.863ZM605.8175 1150.444V1152.355Q605.8175 1152.6 606.0625 1152.6H610.2765Q610.5215 1152.6 610.5215 1152.355V1150.444Q610.5215 1149.219 609.86 1148.435Q609.1985 1147.651 608.1695 1147.651Q607.1405 1147.651 606.479 1148.435Q605.8175 1149.219 605.8175 1150.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M620.2725 1159.46V1149.954Q620.2725 1146.23 622.747 1143.976Q625.2215 1141.722 629.5335 1141.722Q633.8455 1141.722 636.32 1143.927Q638.7945 1146.132 638.7945 1149.66V1150.542Q638.7945 1150.787 638.623 1150.9585Q638.4515 1151.13 638.2065 1151.13L632.4735 1151.375Q631.8855 1151.375 631.8855 1150.787V1150.199Q631.8855 1149.121 631.224 1148.386Q630.5625 1147.651 629.5335 1147.651Q628.4555 1147.651 627.8185 1148.435Q627.1815 1149.219 627.1815 1150.493V1158.921Q627.1815 1160.195 627.8185 1160.979Q628.4555 1161.763 629.5335 1161.763Q630.5625 1161.763 631.224 1161.0035Q631.8855 1160.244 631.8855 1159.215V1158.578Q631.8855 1158.333 632.057 1158.1615Q632.2285 1157.99 632.4735 1157.99L638.2065 1158.039Q638.4515 1158.039 638.623 1158.2105Q638.7945 1158.382 638.7945 1158.627V1159.754Q638.7945 1163.38 636.32 1165.536Q633.8455 1167.692 629.5335 1167.692Q625.2215 1167.692 622.747 1165.487Q620.2725 1163.282 620.2725 1159.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M652.7595 1146.965H650.0155Q649.7705 1146.965 649.7705 1147.21V1158.872Q649.7705 1160.293 650.3095 1160.832Q650.8485 1161.371 651.9265 1161.322H652.2695Q652.5145 1161.322 652.686 1161.4935Q652.8575 1161.665 652.8575 1161.91V1166.712Q652.8575 1166.957 652.686 1167.1285Q652.5145 1167.3 652.2695 1167.3H650.3095Q646.7325 1167.3 644.9195 1166.0995Q643.1065 1164.899 643.1065 1161.518V1147.21Q643.1065 1146.965 642.8615 1146.965H641.2445Q640.9995 1146.965 640.828 1146.7935Q640.6565 1146.622 640.6565 1146.377V1142.702Q640.6565 1142.457 640.828 1142.2855Q640.9995 1142.114 641.2445 1142.114H642.8615Q643.1065 1142.114 643.1065 1141.869V1136.43Q643.1065 1136.185 643.278 1136.0135Q643.4495 1135.842 643.6945 1135.842H649.1825Q649.4275 1135.842 649.599 1136.0135Q649.7705 1136.185 649.7705 1136.43V1141.869Q649.7705 1142.114 650.0155 1142.114H652.7595Q653.0045 1142.114 653.176 1142.2855Q653.3475 1142.457 653.3475 1142.702V1146.377Q653.3475 1146.622 653.176 1146.7935Q653.0045 1146.965 652.7595 1146.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M655.4545 1160.342V1159.999Q655.4545 1159.754 655.626 1159.5825Q655.7975 1159.411 656.0425 1159.411H661.4325Q661.6775 1159.411 661.849 1159.5825Q662.0205 1159.754 662.0205 1159.999V1160.146Q662.0205 1161.175 662.7555 1161.8365Q663.4905 1162.498 664.5685 1162.498Q665.5485 1162.498 666.112 1161.9345Q666.6755 1161.371 666.6755 1160.489Q666.6755 1159.411 665.7445 1158.7985Q664.8135 1158.186 663.662 1157.7695Q662.5105 1157.353 662.0695 1157.206Q659.3745 1156.226 657.537 1154.4865Q655.6995 1152.747 655.6995 1149.464Q655.6995 1145.887 658.0515 1143.829Q660.4035 1141.771 664.3235 1141.771Q668.3905 1141.771 670.767 1143.927Q673.1435 1146.083 673.1435 1149.758Q673.1435 1150.003 672.972 1150.1745Q672.8005 1150.346 672.5555 1150.346H667.3125Q667.0675 1150.346 666.896 1150.1745Q666.7245 1150.003 666.7245 1149.758V1149.366Q666.7245 1148.386 666.112 1147.7735Q665.4995 1147.161 664.5195 1147.161Q663.4905 1147.161 662.9025 1147.8225Q662.3145 1148.484 662.3145 1149.366Q662.3145 1150.542 663.319 1151.2035Q664.3235 1151.865 666.3815 1152.649Q668.4885 1153.433 669.983 1154.2415Q671.4775 1155.05 672.5555 1156.5445Q673.6335 1158.039 673.6335 1160.293Q673.6335 1163.674 671.159 1165.6585Q668.6845 1167.643 664.5685 1167.643Q660.4035 1167.643 657.929 1165.6585Q655.4545 1163.674 655.4545 1160.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M697.0065 1146.965H694.2625Q694.0175 1146.965 694.0175 1147.21V1158.872Q694.0175 1160.293 694.5565 1160.832Q695.0955 1161.371 696.1735 1161.322H696.5165Q696.7615 1161.322 696.933 1161.4935Q697.1045 1161.665 697.1045 1161.91V1166.712Q697.1045 1166.957 696.933 1167.1285Q696.7615 1167.3 696.5165 1167.3H694.5565Q690.9795 1167.3 689.1665 1166.0995Q687.3535 1164.899 687.3535 1161.518V1147.21Q687.3535 1146.965 687.1085 1146.965H685.4915Q685.2465 1146.965 685.075 1146.7935Q684.9035 1146.622 684.9035 1146.377V1142.702Q684.9035 1142.457 685.075 1142.2855Q685.2465 1142.114 685.4915 1142.114H687.1085Q687.3535 1142.114 687.3535 1141.869V1136.43Q687.3535 1136.185 687.525 1136.0135Q687.6965 1135.842 687.9415 1135.842H693.4295Q693.6745 1135.842 693.846 1136.0135Q694.0175 1136.185 694.0175 1136.43V1141.869Q694.0175 1142.114 694.2625 1142.114H697.0065Q697.2515 1142.114 697.423 1142.2855Q697.5945 1142.457 697.5945 1142.702V1146.377Q697.5945 1146.622 697.423 1146.7935Q697.2515 1146.965 697.0065 1146.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M718.7625 1150.101V1166.712Q718.7625 1166.957 718.591 1167.1285Q718.4195 1167.3 718.1745 1167.3H712.4415Q712.1965 1167.3 712.025 1167.1285Q711.8535 1166.957 711.8535 1166.712V1150.64Q711.8535 1149.219 711.29 1148.435Q710.7265 1147.651 709.6485 1147.651Q708.5215 1147.651 707.909 1148.4595Q707.2965 1149.268 707.2965 1150.738V1166.712Q707.2965 1166.957 707.125 1167.1285Q706.9535 1167.3 706.7085 1167.3H700.9755Q700.7305 1167.3 700.559 1167.1285Q700.3875 1166.957 700.3875 1166.712V1133.588Q700.3875 1133.343 700.559 1133.1715Q700.7305 1133 700.9755 1133H706.7085Q706.9535 1133 707.125 1133.1715Q707.2965 1133.343 707.2965 1133.588V1143.633Q707.2965 1143.78 707.419 1143.78Q707.5415 1143.78 707.7375 1143.584Q709.3055 1141.722 712.0985 1141.722Q715.4305 1141.722 717.0965 1143.927Q718.7625 1146.132 718.7625 1150.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M721.8985 1135.401Q721.8985 1133.686 722.9765 1132.608Q724.0545 1131.53 725.7695 1131.53Q727.4845 1131.53 728.538 1132.608Q729.5915 1133.686 729.5915 1135.401Q729.5915 1137.067 728.5135 1138.1695Q727.4355 1139.272 725.7695 1139.272Q724.1035 1139.272 723.001 1138.1695Q721.8985 1137.067 721.8985 1135.401ZM722.3885 1166.712V1142.702Q722.3885 1142.457 722.56 1142.2855Q722.7315 1142.114 722.9765 1142.114H728.7095Q728.9545 1142.114 729.126 1142.2855Q729.2975 1142.457 729.2975 1142.702V1166.712Q729.2975 1166.957 729.126 1167.1285Q728.9545 1167.3 728.7095 1167.3H722.9765Q722.7315 1167.3 722.56 1167.1285Q722.3885 1166.957 722.3885 1166.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M732.3355 1160.342V1159.999Q732.3355 1159.754 732.507 1159.5825Q732.6785 1159.411 732.9235 1159.411H738.3135Q738.5585 1159.411 738.73 1159.5825Q738.9015 1159.754 738.9015 1159.999V1160.146Q738.9015 1161.175 739.6365 1161.8365Q740.3715 1162.498 741.4495 1162.498Q742.4295 1162.498 742.993 1161.9345Q743.5565 1161.371 743.5565 1160.489Q743.5565 1159.411 742.6255 1158.7985Q741.6945 1158.186 740.543 1157.7695Q739.3915 1157.353 738.9505 1157.206Q736.2555 1156.226 734.418 1154.4865Q732.5805 1152.747 732.5805 1149.464Q732.5805 1145.887 734.9325 1143.829Q737.2845 1141.771 741.2045 1141.771Q745.2715 1141.771 747.648 1143.927Q750.0245 1146.083 750.0245 1149.758Q750.0245 1150.003 749.853 1150.1745Q749.6815 1150.346 749.4365 1150.346H744.1935Q743.9485 1150.346 743.777 1150.1745Q743.6055 1150.003 743.6055 1149.758V1149.366Q743.6055 1148.386 742.993 1147.7735Q742.3805 1147.161 741.4005 1147.161Q740.3715 1147.161 739.7835 1147.8225Q739.1955 1148.484 739.1955 1149.366Q739.1955 1150.542 740.2 1151.2035Q741.2045 1151.865 743.2625 1152.649Q745.3695 1153.433 746.864 1154.2415Q748.3585 1155.05 749.4365 1156.5445Q750.5145 1158.039 750.5145 1160.293Q750.5145 1163.674 748.04 1165.6585Q745.5655 1167.643 741.4495 1167.643Q737.2845 1167.643 734.81 1165.6585Q732.3355 1163.674 732.3355 1160.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M773.8875 1146.965H771.1435Q770.8985 1146.965 770.8985 1147.21V1158.872Q770.8985 1160.293 771.4375 1160.832Q771.9765 1161.371 773.0545 1161.322H773.3975Q773.6425 1161.322 773.814 1161.4935Q773.9855 1161.665 773.9855 1161.91V1166.712Q773.9855 1166.957 773.814 1167.1285Q773.6425 1167.3 773.3975 1167.3H771.4375Q767.8605 1167.3 766.0475 1166.0995Q764.2345 1164.899 764.2345 1161.518V1147.21Q764.2345 1146.965 763.9895 1146.965H762.3725Q762.1275 1146.965 761.956 1146.7935Q761.7845 1146.622 761.7845 1146.377V1142.702Q761.7845 1142.457 761.956 1142.2855Q762.1275 1142.114 762.3725 1142.114H763.9895Q764.2345 1142.114 764.2345 1141.869V1136.43Q764.2345 1136.185 764.406 1136.0135Q764.5775 1135.842 764.8225 1135.842H770.3105Q770.5555 1135.842 770.727 1136.0135Q770.8985 1136.185 770.8985 1136.43V1141.869Q770.8985 1142.114 771.1435 1142.114H773.8875Q774.1325 1142.114 774.304 1142.2855Q774.4755 1142.457 774.4755 1142.702V1146.377Q774.4755 1146.622 774.304 1146.7935Q774.1325 1146.965 773.8875 1146.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M789.1265 1142.114H794.8595Q795.1045 1142.114 795.276 1142.2855Q795.4475 1142.457 795.4475 1142.702V1166.712Q795.4475 1166.957 795.276 1167.1285Q795.1045 1167.3 794.8595 1167.3H789.1265Q788.8815 1167.3 788.71 1167.1285Q788.5385 1166.957 788.5385 1166.712V1165.879Q788.5385 1165.732 788.4405 1165.683Q788.3425 1165.634 788.2445 1165.781Q787.5095 1166.81 786.407 1167.2265Q785.3045 1167.643 783.8345 1167.643Q780.8945 1167.643 778.9835 1165.8545Q777.0725 1164.066 777.0725 1160.342V1142.702Q777.0725 1142.457 777.244 1142.2855Q777.4155 1142.114 777.6605 1142.114H783.3935Q783.6385 1142.114 783.81 1142.2855Q783.9815 1142.457 783.9815 1142.702V1158.823Q783.9815 1160.244 784.545 1161.0035Q785.1085 1161.763 786.1865 1161.763Q787.2645 1161.763 787.9015 1160.93Q788.5385 1160.097 788.5385 1158.676V1142.702Q788.5385 1142.457 788.71 1142.2855Q788.8815 1142.114 789.1265 1142.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M812.4995 1142.31Q812.8915 1142.555 812.7935 1143.045L811.8625 1148.778Q811.8135 1149.317 811.1765 1149.17Q810.6375 1148.974 809.8535 1148.974Q809.1185 1148.974 808.5795 1149.17Q807.4525 1149.366 806.7665 1150.5175Q806.0805 1151.669 806.0805 1153.188V1166.663Q806.0805 1166.908 805.909 1167.0795Q805.7375 1167.251 805.4925 1167.251H799.7595Q799.5145 1167.251 799.343 1167.0795Q799.1715 1166.908 799.1715 1166.663V1142.702Q799.1715 1142.457 799.343 1142.2855Q799.5145 1142.114 799.7595 1142.114H805.4925Q805.7375 1142.114 805.909 1142.2855Q806.0805 1142.457 806.0805 1142.702V1144.613Q806.0805 1144.809 806.154 1144.8335Q806.2275 1144.858 806.3255 1144.711Q807.6485 1141.82 810.4415 1141.82Q811.7645 1141.82 812.4995 1142.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M833.4225 1150.101V1166.712Q833.4225 1166.957 833.251 1167.1285Q833.0795 1167.3 832.8345 1167.3H827.1015Q826.8565 1167.3 826.685 1167.1285Q826.5135 1166.957 826.5135 1166.712V1150.64Q826.5135 1149.219 825.95 1148.435Q825.3865 1147.651 824.3085 1147.651Q823.1815 1147.651 822.569 1148.4595Q821.9565 1149.268 821.9565 1150.738V1166.712Q821.9565 1166.957 821.785 1167.1285Q821.6135 1167.3 821.3685 1167.3H815.6355Q815.3905 1167.3 815.219 1167.1285Q815.0475 1166.957 815.0475 1166.712V1142.702Q815.0475 1142.457 815.219 1142.2855Q815.3905 1142.114 815.6355 1142.114H821.3685Q821.6135 1142.114 821.785 1142.2855Q821.9565 1142.457 821.9565 1142.702V1143.633Q821.9565 1143.78 822.079 1143.78Q822.2015 1143.78 822.3975 1143.584Q823.9655 1141.722 826.7585 1141.722Q830.0905 1141.722 831.7565 1143.927Q833.4225 1146.132 833.4225 1150.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M836.7055 1163.625Q836.7055 1161.91 837.7835 1160.832Q838.8615 1159.754 840.5765 1159.754Q842.2915 1159.754 843.3695 1160.832Q844.4475 1161.91 844.4475 1163.625Q844.4475 1165.291 843.345 1166.3935Q842.2425 1167.496 840.5765 1167.496Q838.9105 1167.496 837.808 1166.3935Q836.7055 1165.291 836.7055 1163.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M135.246 1225.663V1212.923L135.197 1212.629L128.337 1192.686Q128.288 1192.588 128.288 1192.441Q128.288 1192 128.827 1192H134.854Q135.393 1192 135.54 1192.49L138.578 1204.201Q138.627 1204.348 138.725 1204.348Q138.823 1204.348 138.872 1204.201L141.91 1192.49Q142.057 1192 142.596 1192H148.623Q148.917 1192 149.064 1192.1715Q149.211 1192.343 149.113 1192.686L142.204 1212.629L142.155 1212.923V1225.663Q142.155 1225.908 141.9835 1226.0795Q141.812 1226.251 141.567 1226.251H135.834Q135.589 1226.251 135.4175 1226.0795Q135.246 1225.908 135.246 1225.663Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M151.857 1218.46V1208.954Q151.857 1205.23 154.356 1202.976Q156.855 1200.722 161.167 1200.722Q165.528 1200.722 168.027 1202.976Q170.526 1205.23 170.526 1208.954V1218.46Q170.526 1222.282 168.0515 1224.487Q165.577 1226.692 161.167 1226.692Q156.806 1226.692 154.3315 1224.487Q151.857 1222.282 151.857 1218.46ZM163.617 1217.921V1209.444Q163.617 1208.219 162.931 1207.435Q162.245 1206.651 161.167 1206.651Q160.089 1206.651 159.4275 1207.435Q158.766 1208.219 158.766 1209.444V1217.921Q158.766 1219.146 159.4275 1219.93Q160.089 1220.714 161.167 1220.714Q162.245 1220.714 162.931 1219.93Q163.617 1219.146 163.617 1217.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M185.716 1201.114H191.449Q191.694 1201.114 191.8655 1201.2855Q192.037 1201.457 192.037 1201.702V1225.712Q192.037 1225.957 191.8655 1226.1285Q191.694 1226.3 191.449 1226.3H185.716Q185.471 1226.3 185.2995 1226.1285Q185.128 1225.957 185.128 1225.712V1224.879Q185.128 1224.732 185.03 1224.683Q184.932 1224.634 184.834 1224.781Q184.099 1225.81 182.9965 1226.2265Q181.894 1226.643 180.424 1226.643Q177.484 1226.643 175.573 1224.8545Q173.662 1223.066 173.662 1219.342V1201.702Q173.662 1201.457 173.8335 1201.2855Q174.005 1201.114 174.25 1201.114H179.983Q180.228 1201.114 180.3995 1201.2855Q180.571 1201.457 180.571 1201.702V1217.823Q180.571 1219.244 181.1345 1220.0035Q181.698 1220.763 182.776 1220.763Q183.854 1220.763 184.491 1219.93Q185.128 1219.097 185.128 1217.676V1201.702Q185.128 1201.457 185.2995 1201.2855Q185.471 1201.114 185.716 1201.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M209.089 1201.31Q209.481 1201.555 209.383 1202.045L208.452 1207.778Q208.403 1208.317 207.766 1208.17Q207.227 1207.974 206.443 1207.974Q205.708 1207.974 205.169 1208.17Q204.042 1208.366 203.356 1209.5175Q202.67 1210.669 202.67 1212.188V1225.663Q202.67 1225.908 202.4985 1226.0795Q202.327 1226.251 202.082 1226.251H196.349Q196.104 1226.251 195.9325 1226.0795Q195.761 1225.908 195.761 1225.663V1201.702Q195.761 1201.457 195.9325 1201.2855Q196.104 1201.114 196.349 1201.114H202.082Q202.327 1201.114 202.4985 1201.2855Q202.67 1201.457 202.67 1201.702V1203.613Q202.67 1203.809 202.7435 1203.8335Q202.817 1203.858 202.915 1203.711Q204.238 1200.82 207.031 1200.82Q208.354 1200.82 209.089 1201.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M239.812 1209.101V1225.712Q239.812 1225.957 239.6405 1226.1285Q239.469 1226.3 239.224 1226.3H233.491Q233.246 1226.3 233.0745 1226.1285Q232.903 1225.957 232.903 1225.712V1209.64Q232.903 1208.219 232.3395 1207.435Q231.776 1206.651 230.698 1206.651Q229.571 1206.651 228.9585 1207.4595Q228.346 1208.268 228.346 1209.738V1225.712Q228.346 1225.957 228.1745 1226.1285Q228.003 1226.3 227.758 1226.3H222.025Q221.78 1226.3 221.6085 1226.1285Q221.437 1225.957 221.437 1225.712V1201.702Q221.437 1201.457 221.6085 1201.2855Q221.78 1201.114 222.025 1201.114H227.758Q228.003 1201.114 228.1745 1201.2855Q228.346 1201.457 228.346 1201.702V1202.633Q228.346 1202.78 228.4685 1202.78Q228.591 1202.78 228.787 1202.584Q230.355 1200.722 233.148 1200.722Q236.48 1200.722 238.146 1202.927Q239.812 1205.132 239.812 1209.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M260.931 1215.863H250.151Q249.906 1215.863 249.906 1216.108V1217.921Q249.906 1219.146 250.5675 1219.9545Q251.229 1220.763 252.258 1220.763Q253.189 1220.763 253.777 1220.1505Q254.365 1219.538 254.561 1218.607Q254.708 1218.117 255.198 1218.117L260.833 1218.411Q261.078 1218.411 261.2495 1218.5825Q261.421 1218.754 261.372 1219.048Q261.029 1222.821 258.7505 1224.7565Q256.472 1226.692 252.258 1226.692Q247.897 1226.692 245.447 1224.5115Q242.997 1222.331 242.997 1218.46V1208.954Q242.997 1205.23 245.4715 1202.976Q247.946 1200.722 252.258 1200.722Q256.57 1200.722 259.0445 1202.976Q261.519 1205.23 261.519 1208.954V1215.275Q261.519 1215.52 261.3475 1215.6915Q261.176 1215.863 260.931 1215.863ZM249.906 1209.444V1211.355Q249.906 1211.6 250.151 1211.6H254.365Q254.61 1211.6 254.61 1211.355V1209.444Q254.61 1208.219 253.9485 1207.435Q253.287 1206.651 252.258 1206.651Q251.229 1206.651 250.5675 1207.435Q249.906 1208.219 249.906 1209.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M263.675 1225.614 269.261 1213.854Q269.31 1213.707 269.261 1213.56L263.675 1201.8Q263.577 1201.604 263.577 1201.506Q263.577 1201.114 264.116 1201.114H270.388Q270.878 1201.114 271.074 1201.555L273.475 1207.092Q273.622 1207.386 273.769 1207.092L276.17 1201.555Q276.366 1201.114 276.856 1201.114H283.079Q283.422 1201.114 283.5445 1201.2855Q283.667 1201.457 283.52 1201.8L277.934 1213.56Q277.885 1213.707 277.934 1213.854L283.52 1225.614Q283.618 1225.81 283.618 1225.908Q283.618 1226.3 283.079 1226.3H276.856Q276.317 1226.3 276.17 1225.859L273.769 1220.126Q273.622 1219.734 273.475 1220.126L271.074 1225.859Q270.927 1226.3 270.388 1226.3H264.116Q263.773 1226.3 263.6505 1226.1285Q263.528 1225.957 263.675 1225.614Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M297.093 1205.965H294.349Q294.104 1205.965 294.104 1206.21V1217.872Q294.104 1219.293 294.643 1219.832Q295.182 1220.371 296.26 1220.322H296.603Q296.848 1220.322 297.0195 1220.4935Q297.191 1220.665 297.191 1220.91V1225.712Q297.191 1225.957 297.0195 1226.1285Q296.848 1226.3 296.603 1226.3H294.643Q291.066 1226.3 289.253 1225.0995Q287.44 1223.899 287.44 1220.518V1206.21Q287.44 1205.965 287.195 1205.965H285.578Q285.333 1205.965 285.1615 1205.7935Q284.99 1205.622 284.99 1205.377V1201.702Q284.99 1201.457 285.1615 1201.2855Q285.333 1201.114 285.578 1201.114H287.195Q287.44 1201.114 287.44 1200.869V1195.43Q287.44 1195.185 287.6115 1195.0135Q287.783 1194.842 288.028 1194.842H293.516Q293.761 1194.842 293.9325 1195.0135Q294.104 1195.185 294.104 1195.43V1200.869Q294.104 1201.114 294.349 1201.114H297.093Q297.338 1201.114 297.5095 1201.2855Q297.681 1201.457 297.681 1201.702V1205.377Q297.681 1205.622 297.5095 1205.7935Q297.338 1205.965 297.093 1205.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M323.406 1225.81 319.633 1212.286Q319.535 1212.09 319.388 1212.09H317.722Q317.477 1212.09 317.477 1212.335V1225.712Q317.477 1225.957 317.3055 1226.1285Q317.134 1226.3 316.889 1226.3H311.156Q310.911 1226.3 310.7395 1226.1285Q310.568 1225.957 310.568 1225.712V1192.588Q310.568 1192.343 310.7395 1192.1715Q310.911 1192 311.156 1192H321.054Q323.749 1192 325.856 1193.2985Q327.963 1194.597 329.1145 1196.949Q330.266 1199.301 330.266 1202.339Q330.266 1205.23 329.1635 1207.435Q328.061 1209.64 326.101 1210.865Q326.003 1210.914 325.954 1210.9875Q325.905 1211.061 325.954 1211.159L330.462 1225.614L330.511 1225.81Q330.511 1226.3 329.972 1226.3H324.092Q323.553 1226.3 323.406 1225.81ZM317.477 1198.174V1206.553Q317.477 1206.798 317.722 1206.798H319.927Q321.446 1206.798 322.4015 1205.5975Q323.357 1204.397 323.357 1202.388Q323.357 1200.33 322.4015 1199.1295Q321.446 1197.929 319.927 1197.929H317.722Q317.477 1197.929 317.477 1198.174Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M350.944 1215.863H340.164Q339.919 1215.863 339.919 1216.108V1217.921Q339.919 1219.146 340.5805 1219.9545Q341.242 1220.763 342.271 1220.763Q343.202 1220.763 343.79 1220.1505Q344.378 1219.538 344.574 1218.607Q344.721 1218.117 345.211 1218.117L350.846 1218.411Q351.091 1218.411 351.2625 1218.5825Q351.434 1218.754 351.385 1219.048Q351.042 1222.821 348.7635 1224.7565Q346.485 1226.692 342.271 1226.692Q337.91 1226.692 335.46 1224.5115Q333.01 1222.331 333.01 1218.46V1208.954Q333.01 1205.23 335.4845 1202.976Q337.959 1200.722 342.271 1200.722Q346.583 1200.722 349.0575 1202.976Q351.532 1205.23 351.532 1208.954V1215.275Q351.532 1215.52 351.3605 1215.6915Q351.189 1215.863 350.944 1215.863ZM339.919 1209.444V1211.355Q339.919 1211.6 340.164 1211.6H344.378Q344.623 1211.6 344.623 1211.355V1209.444Q344.623 1208.219 343.9615 1207.435Q343.3 1206.651 342.271 1206.651Q341.242 1206.651 340.5805 1207.435Q339.919 1208.219 339.919 1209.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M366.477 1192H372.21Q372.455 1192 372.6265 1192.1715Q372.798 1192.343 372.798 1192.588V1225.712Q372.798 1225.957 372.6265 1226.1285Q372.455 1226.3 372.21 1226.3H366.477Q366.232 1226.3 366.0605 1226.1285Q365.889 1225.957 365.889 1225.712V1224.928Q365.889 1224.781 365.791 1224.7565Q365.693 1224.732 365.595 1224.83Q363.929 1226.692 361.185 1226.692Q357.804 1226.692 356.089 1224.5115Q354.374 1222.331 354.374 1218.46V1208.954Q354.374 1204.985 356.1135 1202.8535Q357.853 1200.722 361.185 1200.722Q362.263 1200.722 363.439 1201.1385Q364.615 1201.555 365.595 1202.633Q365.693 1202.731 365.791 1202.7065Q365.889 1202.682 365.889 1202.535V1192.588Q365.889 1192.343 366.0605 1192.1715Q366.232 1192 366.477 1192ZM365.889 1218.607V1208.807Q365.742 1207.827 365.105 1207.239Q364.468 1206.651 363.586 1206.651Q362.557 1206.651 361.92 1207.435Q361.283 1208.219 361.283 1209.444V1217.97Q361.283 1219.195 361.92 1219.979Q362.557 1220.763 363.586 1220.763Q364.468 1220.763 365.105 1220.175Q365.742 1219.587 365.889 1218.607Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M404.795 1208.905V1225.712Q404.795 1225.957 404.6235 1226.1285Q404.452 1226.3 404.207 1226.3H398.474Q398.229 1226.3 398.0575 1226.1285Q397.886 1225.957 397.886 1225.712V1224.634Q397.886 1224.487 397.788 1224.438Q397.69 1224.389 397.592 1224.536Q395.975 1226.594 392.594 1226.692Q389.752 1226.692 387.6695 1225.124Q385.587 1223.556 385.587 1219.146Q385.587 1214.589 388.1105 1212.874Q390.634 1211.159 395.387 1211.159H397.641Q397.886 1211.159 397.886 1210.914V1209.689Q397.886 1208.366 397.1755 1207.5085Q396.465 1206.651 395.387 1206.651Q394.554 1206.651 393.9905 1207.1655Q393.427 1207.68 393.28 1208.611Q393.231 1209.199 392.643 1209.199L386.763 1209.15Q386.175 1209.15 386.175 1208.562Q386.42 1204.985 388.968 1202.8535Q391.516 1200.722 395.436 1200.722Q399.601 1200.722 402.198 1202.976Q404.795 1205.23 404.795 1208.905ZM397.886 1218.558V1216.255Q397.886 1216.01 397.641 1216.01H395.632Q394.309 1216.01 393.5005 1216.7695Q392.692 1217.529 392.692 1218.852Q392.692 1220.077 393.3045 1220.714Q393.917 1221.351 394.946 1221.351Q396.073 1221.351 396.9795 1220.5915Q397.886 1219.832 397.886 1218.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M419.054 1205.965H416.31Q416.065 1205.965 416.065 1206.21V1217.872Q416.065 1219.293 416.604 1219.832Q417.143 1220.371 418.221 1220.322H418.564Q418.809 1220.322 418.9805 1220.4935Q419.152 1220.665 419.152 1220.91V1225.712Q419.152 1225.957 418.9805 1226.1285Q418.809 1226.3 418.564 1226.3H416.604Q413.027 1226.3 411.214 1225.0995Q409.401 1223.899 409.401 1220.518V1206.21Q409.401 1205.965 409.156 1205.965H407.539Q407.294 1205.965 407.1225 1205.7935Q406.951 1205.622 406.951 1205.377V1201.702Q406.951 1201.457 407.1225 1201.2855Q407.294 1201.114 407.539 1201.114H409.156Q409.401 1201.114 409.401 1200.869V1195.43Q409.401 1195.185 409.5725 1195.0135Q409.744 1194.842 409.989 1194.842H415.477Q415.722 1194.842 415.8935 1195.0135Q416.065 1195.185 416.065 1195.43V1200.869Q416.065 1201.114 416.31 1201.114H419.054Q419.299 1201.114 419.4705 1201.2855Q419.642 1201.457 419.642 1201.702V1205.377Q419.642 1205.622 419.4705 1205.7935Q419.299 1205.965 419.054 1205.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M433.313 1205.965H430.569Q430.324 1205.965 430.324 1206.21V1217.872Q430.324 1219.293 430.863 1219.832Q431.402 1220.371 432.48 1220.322H432.823Q433.068 1220.322 433.2395 1220.4935Q433.411 1220.665 433.411 1220.91V1225.712Q433.411 1225.957 433.2395 1226.1285Q433.068 1226.3 432.823 1226.3H430.863Q427.286 1226.3 425.473 1225.0995Q423.66 1223.899 423.66 1220.518V1206.21Q423.66 1205.965 423.415 1205.965H421.798Q421.553 1205.965 421.3815 1205.7935Q421.21 1205.622 421.21 1205.377V1201.702Q421.21 1201.457 421.3815 1201.2855Q421.553 1201.114 421.798 1201.114H423.415Q423.66 1201.114 423.66 1200.869V1195.43Q423.66 1195.185 423.8315 1195.0135Q424.003 1194.842 424.248 1194.842H429.736Q429.981 1194.842 430.1525 1195.0135Q430.324 1195.185 430.324 1195.43V1200.869Q430.324 1201.114 430.569 1201.114H433.313Q433.558 1201.114 433.7295 1201.2855Q433.901 1201.457 433.901 1201.702V1205.377Q433.901 1205.622 433.7295 1205.7935Q433.558 1205.965 433.313 1205.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M455.167 1208.905V1225.712Q455.167 1225.957 454.9955 1226.1285Q454.824 1226.3 454.579 1226.3H448.846Q448.601 1226.3 448.4295 1226.1285Q448.258 1225.957 448.258 1225.712V1224.634Q448.258 1224.487 448.16 1224.438Q448.062 1224.389 447.964 1224.536Q446.347 1226.594 442.966 1226.692Q440.124 1226.692 438.0415 1225.124Q435.959 1223.556 435.959 1219.146Q435.959 1214.589 438.4825 1212.874Q441.006 1211.159 445.759 1211.159H448.013Q448.258 1211.159 448.258 1210.914V1209.689Q448.258 1208.366 447.5475 1207.5085Q446.837 1206.651 445.759 1206.651Q444.926 1206.651 444.3625 1207.1655Q443.799 1207.68 443.652 1208.611Q443.603 1209.199 443.015 1209.199L437.135 1209.15Q436.547 1209.15 436.547 1208.562Q436.792 1204.985 439.34 1202.8535Q441.888 1200.722 445.808 1200.722Q449.973 1200.722 452.57 1202.976Q455.167 1205.23 455.167 1208.905ZM448.258 1218.558V1216.255Q448.258 1216.01 448.013 1216.01H446.004Q444.681 1216.01 443.8725 1216.7695Q443.064 1217.529 443.064 1218.852Q443.064 1220.077 443.6765 1220.714Q444.289 1221.351 445.318 1221.351Q446.445 1221.351 447.3515 1220.5915Q448.258 1219.832 448.258 1218.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M458.205 1218.46V1208.954Q458.205 1205.23 460.6795 1202.976Q463.154 1200.722 467.466 1200.722Q471.778 1200.722 474.2525 1202.927Q476.727 1205.132 476.727 1208.66V1209.542Q476.727 1209.787 476.5555 1209.9585Q476.384 1210.13 476.139 1210.13L470.406 1210.375Q469.818 1210.375 469.818 1209.787V1209.199Q469.818 1208.121 469.1565 1207.386Q468.495 1206.651 467.466 1206.651Q466.388 1206.651 465.751 1207.435Q465.114 1208.219 465.114 1209.493V1217.921Q465.114 1219.195 465.751 1219.979Q466.388 1220.763 467.466 1220.763Q468.495 1220.763 469.1565 1220.0035Q469.818 1219.244 469.818 1218.215V1217.578Q469.818 1217.333 469.9895 1217.1615Q470.161 1216.99 470.406 1216.99L476.139 1217.039Q476.384 1217.039 476.5555 1217.2105Q476.727 1217.382 476.727 1217.627V1218.754Q476.727 1222.38 474.2525 1224.536Q471.778 1226.692 467.466 1226.692Q463.154 1226.692 460.6795 1224.487Q458.205 1222.282 458.205 1218.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M479.814 1225.712V1192.588Q479.814 1192.343 479.9855 1192.1715Q480.157 1192 480.402 1192H486.135Q486.38 1192 486.5515 1192.1715Q486.723 1192.343 486.723 1192.588V1208.807Q486.723 1209.003 486.821 1209.0275Q486.919 1209.052 487.017 1208.905L491.28 1201.506Q491.476 1201.114 492.015 1201.114H497.895Q498.238 1201.114 498.3605 1201.31Q498.483 1201.506 498.287 1201.8L492.995 1210.032Q492.897 1210.228 492.946 1210.375L498.924 1225.614Q498.973 1225.712 498.973 1225.859Q498.973 1226.3 498.434 1226.3H492.505Q492.015 1226.3 491.868 1225.81L488.732 1216.108Q488.683 1215.961 488.585 1215.9365Q488.487 1215.912 488.438 1216.059L486.821 1218.607Q486.723 1218.803 486.723 1218.901V1225.712Q486.723 1225.957 486.5515 1226.1285Q486.38 1226.3 486.135 1226.3H480.402Q480.157 1226.3 479.9855 1226.1285Q479.814 1225.957 479.814 1225.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M522.493 1205.965H519.749Q519.504 1205.965 519.504 1206.21V1217.872Q519.504 1219.293 520.043 1219.832Q520.582 1220.371 521.66 1220.322H522.003Q522.248 1220.322 522.4195 1220.4935Q522.591 1220.665 522.591 1220.91V1225.712Q522.591 1225.957 522.4195 1226.1285Q522.248 1226.3 522.003 1226.3H520.043Q516.466 1226.3 514.653 1225.0995Q512.84 1223.899 512.84 1220.518V1206.21Q512.84 1205.965 512.595 1205.965H510.978Q510.733 1205.965 510.5615 1205.7935Q510.39 1205.622 510.39 1205.377V1201.702Q510.39 1201.457 510.5615 1201.2855Q510.733 1201.114 510.978 1201.114H512.595Q512.84 1201.114 512.84 1200.869V1195.43Q512.84 1195.185 513.0115 1195.0135Q513.183 1194.842 513.428 1194.842H518.916Q519.161 1194.842 519.3325 1195.0135Q519.504 1195.185 519.504 1195.43V1200.869Q519.504 1201.114 519.749 1201.114H522.493Q522.738 1201.114 522.9095 1201.2855Q523.081 1201.457 523.081 1201.702V1205.377Q523.081 1205.622 522.9095 1205.7935Q522.738 1205.965 522.493 1205.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M544.249 1209.101V1225.712Q544.249 1225.957 544.0775 1226.1285Q543.906 1226.3 543.661 1226.3H537.928Q537.683 1226.3 537.5115 1226.1285Q537.34 1225.957 537.34 1225.712V1209.64Q537.34 1208.219 536.7765 1207.435Q536.213 1206.651 535.135 1206.651Q534.008 1206.651 533.3955 1207.4595Q532.783 1208.268 532.783 1209.738V1225.712Q532.783 1225.957 532.6115 1226.1285Q532.44 1226.3 532.195 1226.3H526.462Q526.217 1226.3 526.0455 1226.1285Q525.874 1225.957 525.874 1225.712V1192.588Q525.874 1192.343 526.0455 1192.1715Q526.217 1192 526.462 1192H532.195Q532.44 1192 532.6115 1192.1715Q532.783 1192.343 532.783 1192.588V1202.633Q532.783 1202.78 532.9055 1202.78Q533.028 1202.78 533.224 1202.584Q534.792 1200.722 537.585 1200.722Q540.917 1200.722 542.583 1202.927Q544.249 1205.132 544.249 1209.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M547.385 1194.401Q547.385 1192.686 548.463 1191.608Q549.541 1190.53 551.256 1190.53Q552.971 1190.53 554.0245 1191.608Q555.078 1192.686 555.078 1194.401Q555.078 1196.067 554 1197.1695Q552.922 1198.272 551.256 1198.272Q549.59 1198.272 548.4875 1197.1695Q547.385 1196.067 547.385 1194.401ZM547.875 1225.712V1201.702Q547.875 1201.457 548.0465 1201.2855Q548.218 1201.114 548.463 1201.114H554.196Q554.441 1201.114 554.6125 1201.2855Q554.784 1201.457 554.784 1201.702V1225.712Q554.784 1225.957 554.6125 1226.1285Q554.441 1226.3 554.196 1226.3H548.463Q548.218 1226.3 548.0465 1226.1285Q547.875 1225.957 547.875 1225.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M557.822 1219.342V1218.999Q557.822 1218.754 557.9935 1218.5825Q558.165 1218.411 558.41 1218.411H563.8Q564.045 1218.411 564.2165 1218.5825Q564.388 1218.754 564.388 1218.999V1219.146Q564.388 1220.175 565.123 1220.8365Q565.858 1221.498 566.936 1221.498Q567.916 1221.498 568.4795 1220.9345Q569.043 1220.371 569.043 1219.489Q569.043 1218.411 568.112 1217.7985Q567.181 1217.186 566.0295 1216.7695Q564.878 1216.353 564.437 1216.206Q561.742 1215.226 559.9045 1213.4865Q558.067 1211.747 558.067 1208.464Q558.067 1204.887 560.419 1202.829Q562.771 1200.771 566.691 1200.771Q570.758 1200.771 573.1345 1202.927Q575.511 1205.083 575.511 1208.758Q575.511 1209.003 575.3395 1209.1745Q575.168 1209.346 574.923 1209.346H569.68Q569.435 1209.346 569.2635 1209.1745Q569.092 1209.003 569.092 1208.758V1208.366Q569.092 1207.386 568.4795 1206.7735Q567.867 1206.161 566.887 1206.161Q565.858 1206.161 565.27 1206.8225Q564.682 1207.484 564.682 1208.366Q564.682 1209.542 565.6865 1210.2035Q566.691 1210.865 568.749 1211.649Q570.856 1212.433 572.3505 1213.2415Q573.845 1214.05 574.923 1215.5445Q576.001 1217.039 576.001 1219.293Q576.001 1222.674 573.5265 1224.6585Q571.052 1226.643 566.936 1226.643Q562.771 1226.643 560.2965 1224.6585Q557.822 1222.674 557.822 1219.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M588.3 1217.039V1201.163Q588.3 1196.802 590.9705 1194.205Q593.641 1191.608 598.051 1191.608Q602.51 1191.608 605.1805 1194.205Q607.851 1196.802 607.851 1201.163V1201.702Q607.851 1201.947 607.6795 1202.1185Q607.508 1202.29 607.263 1202.29L601.53 1202.535Q600.942 1202.535 600.942 1201.996V1200.722Q600.942 1199.301 600.158 1198.419Q599.374 1197.537 598.051 1197.537Q596.777 1197.537 595.993 1198.419Q595.209 1199.301 595.209 1200.722V1217.627Q595.209 1219.048 595.993 1219.9055Q596.777 1220.763 598.051 1220.763Q599.374 1220.763 600.158 1219.9055Q600.942 1219.048 600.942 1217.627V1216.304Q600.942 1216.059 601.1135 1215.8875Q601.285 1215.716 601.53 1215.716L607.263 1215.961Q607.508 1215.961 607.6795 1216.1325Q607.851 1216.304 607.851 1216.549V1217.039Q607.851 1221.449 605.156 1224.0705Q602.461 1226.692 598.051 1226.692Q593.641 1226.692 590.9705 1224.0705Q588.3 1221.449 588.3 1217.039Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M610.889 1218.46V1208.954Q610.889 1205.23 613.388 1202.976Q615.887 1200.722 620.199 1200.722Q624.56 1200.722 627.059 1202.976Q629.558 1205.23 629.558 1208.954V1218.46Q629.558 1222.282 627.0835 1224.487Q624.609 1226.692 620.199 1226.692Q615.838 1226.692 613.3635 1224.487Q610.889 1222.282 610.889 1218.46ZM622.649 1217.921V1209.444Q622.649 1208.219 621.963 1207.435Q621.277 1206.651 620.199 1206.651Q619.121 1206.651 618.4595 1207.435Q617.798 1208.219 617.798 1209.444V1217.921Q617.798 1219.146 618.4595 1219.93Q619.121 1220.714 620.199 1220.714Q621.277 1220.714 621.963 1219.93Q622.649 1219.146 622.649 1217.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M662.437 1209.297V1225.712Q662.437 1225.957 662.2655 1226.1285Q662.094 1226.3 661.849 1226.3H656.116Q655.871 1226.3 655.6995 1226.1285Q655.528 1225.957 655.528 1225.712V1209.738Q655.528 1208.268 654.94 1207.4595Q654.352 1206.651 653.372 1206.651Q652.294 1206.651 651.6815 1207.4595Q651.069 1208.268 651.069 1209.738V1225.712Q651.069 1225.957 650.8975 1226.1285Q650.726 1226.3 650.481 1226.3H644.797Q644.552 1226.3 644.3805 1226.1285Q644.209 1225.957 644.209 1225.712V1209.738Q644.209 1208.268 643.621 1207.4595Q643.033 1206.651 642.053 1206.651Q640.975 1206.651 640.3625 1207.4595Q639.75 1208.268 639.75 1209.738V1225.712Q639.75 1225.957 639.5785 1226.1285Q639.407 1226.3 639.162 1226.3H633.429Q633.184 1226.3 633.0125 1226.1285Q632.841 1225.957 632.841 1225.712V1201.702Q632.841 1201.457 633.0125 1201.2855Q633.184 1201.114 633.429 1201.114H639.162Q639.407 1201.114 639.5785 1201.2855Q639.75 1201.457 639.75 1201.702V1202.339Q639.75 1202.486 639.848 1202.535Q639.946 1202.584 640.044 1202.486Q641.024 1201.506 642.2 1201.114Q643.376 1200.722 644.454 1200.722Q648.276 1200.722 649.942 1203.76L650.04 1203.809Q650.187 1203.809 650.383 1203.515Q651.412 1201.947 652.8575 1201.3345Q654.303 1200.722 655.773 1200.722Q659.105 1200.722 660.771 1202.976Q662.437 1205.23 662.437 1209.297Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M684.389 1208.954V1218.46Q684.389 1222.331 682.674 1224.5115Q680.959 1226.692 677.578 1226.692Q674.834 1226.692 673.168 1224.83Q673.07 1224.732 672.972 1224.7565Q672.874 1224.781 672.874 1224.928V1225.712Q672.874 1225.957 672.7025 1226.1285Q672.531 1226.3 672.286 1226.3H666.553Q666.308 1226.3 666.1365 1226.1285Q665.965 1225.957 665.965 1225.712V1192.588Q665.965 1192.343 666.1365 1192.1715Q666.308 1192 666.553 1192H672.286Q672.531 1192 672.7025 1192.1715Q672.874 1192.343 672.874 1192.588V1202.535Q672.874 1202.633 672.972 1202.633Q673.168 1202.633 673.364 1202.388Q675.03 1200.722 677.578 1200.722Q680.91 1200.722 682.6495 1202.8535Q684.389 1204.985 684.389 1208.954ZM675.177 1206.651Q674.295 1206.651 673.658 1207.239Q673.021 1207.827 672.874 1208.807V1218.607Q673.021 1219.587 673.658 1220.175Q674.295 1220.763 675.177 1220.763Q676.206 1220.763 676.843 1219.979Q677.48 1219.195 677.48 1217.97V1209.444Q677.48 1208.219 676.843 1207.435Q676.206 1206.651 675.177 1206.651Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M706.243 1208.905V1225.712Q706.243 1225.957 706.0715 1226.1285Q705.9 1226.3 705.655 1226.3H699.922Q699.677 1226.3 699.5055 1226.1285Q699.334 1225.957 699.334 1225.712V1224.634Q699.334 1224.487 699.236 1224.438Q699.138 1224.389 699.04 1224.536Q697.423 1226.594 694.042 1226.692Q691.2 1226.692 689.1175 1225.124Q687.035 1223.556 687.035 1219.146Q687.035 1214.589 689.5585 1212.874Q692.082 1211.159 696.835 1211.159H699.089Q699.334 1211.159 699.334 1210.914V1209.689Q699.334 1208.366 698.6235 1207.5085Q697.913 1206.651 696.835 1206.651Q696.002 1206.651 695.4385 1207.1655Q694.875 1207.68 694.728 1208.611Q694.679 1209.199 694.091 1209.199L688.211 1209.15Q687.623 1209.15 687.623 1208.562Q687.868 1204.985 690.416 1202.8535Q692.964 1200.722 696.884 1200.722Q701.049 1200.722 703.646 1202.976Q706.243 1205.23 706.243 1208.905ZM699.334 1218.558V1216.255Q699.334 1216.01 699.089 1216.01H697.08Q695.757 1216.01 694.9485 1216.7695Q694.14 1217.529 694.14 1218.852Q694.14 1220.077 694.7525 1220.714Q695.365 1221.351 696.394 1221.351Q697.521 1221.351 698.4275 1220.5915Q699.334 1219.832 699.334 1218.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M720.502 1205.965H717.758Q717.513 1205.965 717.513 1206.21V1217.872Q717.513 1219.293 718.052 1219.832Q718.591 1220.371 719.669 1220.322H720.012Q720.257 1220.322 720.4285 1220.4935Q720.6 1220.665 720.6 1220.91V1225.712Q720.6 1225.957 720.4285 1226.1285Q720.257 1226.3 720.012 1226.3H718.052Q714.475 1226.3 712.662 1225.0995Q710.849 1223.899 710.849 1220.518V1206.21Q710.849 1205.965 710.604 1205.965H708.987Q708.742 1205.965 708.5705 1205.7935Q708.399 1205.622 708.399 1205.377V1201.702Q708.399 1201.457 708.5705 1201.2855Q708.742 1201.114 708.987 1201.114H710.604Q710.849 1201.114 710.849 1200.869V1195.43Q710.849 1195.185 711.0205 1195.0135Q711.192 1194.842 711.437 1194.842H716.925Q717.17 1194.842 717.3415 1195.0135Q717.513 1195.185 717.513 1195.43V1200.869Q717.513 1201.114 717.758 1201.114H720.502Q720.747 1201.114 720.9185 1201.2855Q721.09 1201.457 721.09 1201.702V1205.377Q721.09 1205.622 720.9185 1205.7935Q720.747 1205.965 720.502 1205.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M733.291 1194.401Q733.291 1192.686 734.369 1191.608Q735.447 1190.53 737.162 1190.53Q738.877 1190.53 739.9305 1191.608Q740.984 1192.686 740.984 1194.401Q740.984 1196.067 739.906 1197.1695Q738.828 1198.272 737.162 1198.272Q735.496 1198.272 734.3935 1197.1695Q733.291 1196.067 733.291 1194.401ZM733.781 1225.712V1201.702Q733.781 1201.457 733.9525 1201.2855Q734.124 1201.114 734.369 1201.114H740.102Q740.347 1201.114 740.5185 1201.2855Q740.69 1201.457 740.69 1201.702V1225.712Q740.69 1225.957 740.5185 1226.1285Q740.347 1226.3 740.102 1226.3H734.369Q734.124 1226.3 733.9525 1226.1285Q733.781 1225.957 733.781 1225.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M743.728 1219.342V1218.999Q743.728 1218.754 743.8995 1218.5825Q744.071 1218.411 744.316 1218.411H749.706Q749.951 1218.411 750.1225 1218.5825Q750.294 1218.754 750.294 1218.999V1219.146Q750.294 1220.175 751.029 1220.8365Q751.764 1221.498 752.842 1221.498Q753.822 1221.498 754.3855 1220.9345Q754.949 1220.371 754.949 1219.489Q754.949 1218.411 754.018 1217.7985Q753.087 1217.186 751.9355 1216.7695Q750.784 1216.353 750.343 1216.206Q747.648 1215.226 745.8105 1213.4865Q743.973 1211.747 743.973 1208.464Q743.973 1204.887 746.325 1202.829Q748.677 1200.771 752.597 1200.771Q756.664 1200.771 759.0405 1202.927Q761.417 1205.083 761.417 1208.758Q761.417 1209.003 761.2455 1209.1745Q761.074 1209.346 760.829 1209.346H755.586Q755.341 1209.346 755.1695 1209.1745Q754.998 1209.003 754.998 1208.758V1208.366Q754.998 1207.386 754.3855 1206.7735Q753.773 1206.161 752.793 1206.161Q751.764 1206.161 751.176 1206.8225Q750.588 1207.484 750.588 1208.366Q750.588 1209.542 751.5925 1210.2035Q752.597 1210.865 754.655 1211.649Q756.762 1212.433 758.2565 1213.2415Q759.751 1214.05 760.829 1215.5445Q761.907 1217.039 761.907 1219.293Q761.907 1222.674 759.4325 1224.6585Q756.958 1226.643 752.842 1226.643Q748.677 1226.643 746.2025 1224.6585Q743.728 1222.674 743.728 1219.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M792.042 1197.929H781.85Q781.605 1197.929 781.605 1198.174V1205.916Q781.605 1206.161 781.85 1206.161H787.681Q787.926 1206.161 788.0975 1206.3325Q788.269 1206.504 788.269 1206.749V1211.502Q788.269 1211.747 788.0975 1211.9185Q787.926 1212.09 787.681 1212.09H781.85Q781.605 1212.09 781.605 1212.335V1225.712Q781.605 1225.957 781.4335 1226.1285Q781.262 1226.3 781.017 1226.3H775.284Q775.039 1226.3 774.8675 1226.1285Q774.696 1225.957 774.696 1225.712V1192.588Q774.696 1192.343 774.8675 1192.1715Q775.039 1192 775.284 1192H792.042Q792.287 1192 792.4585 1192.1715Q792.63 1192.343 792.63 1192.588V1197.341Q792.63 1197.586 792.4585 1197.7575Q792.287 1197.929 792.042 1197.929Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M794.688 1218.46V1208.954Q794.688 1205.23 797.187 1202.976Q799.686 1200.722 803.998 1200.722Q808.359 1200.722 810.858 1202.976Q813.357 1205.23 813.357 1208.954V1218.46Q813.357 1222.282 810.8825 1224.487Q808.408 1226.692 803.998 1226.692Q799.637 1226.692 797.1625 1224.487Q794.688 1222.282 794.688 1218.46ZM806.448 1217.921V1209.444Q806.448 1208.219 805.762 1207.435Q805.076 1206.651 803.998 1206.651Q802.92 1206.651 802.2585 1207.435Q801.597 1208.219 801.597 1209.444V1217.921Q801.597 1219.146 802.2585 1219.93Q802.92 1220.714 803.998 1220.714Q805.076 1220.714 805.762 1219.93Q806.448 1219.146 806.448 1217.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M816.346 1218.46V1208.954Q816.346 1205.23 818.8205 1202.976Q821.295 1200.722 825.607 1200.722Q829.919 1200.722 832.3935 1202.927Q834.868 1205.132 834.868 1208.66V1209.542Q834.868 1209.787 834.6965 1209.9585Q834.525 1210.13 834.28 1210.13L828.547 1210.375Q827.959 1210.375 827.959 1209.787V1209.199Q827.959 1208.121 827.2975 1207.386Q826.636 1206.651 825.607 1206.651Q824.529 1206.651 823.892 1207.435Q823.255 1208.219 823.255 1209.493V1217.921Q823.255 1219.195 823.892 1219.979Q824.529 1220.763 825.607 1220.763Q826.636 1220.763 827.2975 1220.0035Q827.959 1219.244 827.959 1218.215V1217.578Q827.959 1217.333 828.1305 1217.1615Q828.302 1216.99 828.547 1216.99L834.28 1217.039Q834.525 1217.039 834.6965 1217.2105Q834.868 1217.382 834.868 1217.627V1218.754Q834.868 1222.38 832.3935 1224.536Q829.919 1226.692 825.607 1226.692Q821.295 1226.692 818.8205 1224.487Q816.346 1222.282 816.346 1218.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M849.813 1201.114H855.546Q855.791 1201.114 855.9625 1201.2855Q856.134 1201.457 856.134 1201.702V1225.712Q856.134 1225.957 855.9625 1226.1285Q855.791 1226.3 855.546 1226.3H849.813Q849.568 1226.3 849.3965 1226.1285Q849.225 1225.957 849.225 1225.712V1224.879Q849.225 1224.732 849.127 1224.683Q849.029 1224.634 848.931 1224.781Q848.196 1225.81 847.0935 1226.2265Q845.991 1226.643 844.521 1226.643Q841.581 1226.643 839.67 1224.8545Q837.759 1223.066 837.759 1219.342V1201.702Q837.759 1201.457 837.9305 1201.2855Q838.102 1201.114 838.347 1201.114H844.08Q844.325 1201.114 844.4965 1201.2855Q844.668 1201.457 844.668 1201.702V1217.823Q844.668 1219.244 845.2315 1220.0035Q845.795 1220.763 846.873 1220.763Q847.951 1220.763 848.588 1219.93Q849.225 1219.097 849.225 1217.676V1201.702Q849.225 1201.457 849.3965 1201.2855Q849.568 1201.114 849.813 1201.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M859.172 1219.342V1218.999Q859.172 1218.754 859.3435 1218.5825Q859.515 1218.411 859.76 1218.411H865.15Q865.395 1218.411 865.5665 1218.5825Q865.738 1218.754 865.738 1218.999V1219.146Q865.738 1220.175 866.473 1220.8365Q867.208 1221.498 868.286 1221.498Q869.266 1221.498 869.8295 1220.9345Q870.393 1220.371 870.393 1219.489Q870.393 1218.411 869.462 1217.7985Q868.531 1217.186 867.3795 1216.7695Q866.228 1216.353 865.787 1216.206Q863.092 1215.226 861.2545 1213.4865Q859.417 1211.747 859.417 1208.464Q859.417 1204.887 861.769 1202.829Q864.121 1200.771 868.041 1200.771Q872.108 1200.771 874.4845 1202.927Q876.861 1205.083 876.861 1208.758Q876.861 1209.003 876.6895 1209.1745Q876.518 1209.346 876.273 1209.346H871.03Q870.785 1209.346 870.6135 1209.1745Q870.442 1209.003 870.442 1208.758V1208.366Q870.442 1207.386 869.8295 1206.7735Q869.217 1206.161 868.237 1206.161Q867.208 1206.161 866.62 1206.8225Q866.032 1207.484 866.032 1208.366Q866.032 1209.542 867.0365 1210.2035Q868.041 1210.865 870.099 1211.649Q872.206 1212.433 873.7005 1213.2415Q875.195 1214.05 876.273 1215.5445Q877.351 1217.039 877.351 1219.293Q877.351 1222.674 874.8765 1224.6585Q872.402 1226.643 868.286 1226.643Q864.121 1226.643 861.6465 1224.6585Q859.172 1222.674 859.172 1219.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M897.637 1215.863H886.857Q886.612 1215.863 886.612 1216.108V1217.921Q886.612 1219.146 887.2735 1219.9545Q887.935 1220.763 888.964 1220.763Q889.895 1220.763 890.483 1220.1505Q891.071 1219.538 891.267 1218.607Q891.414 1218.117 891.904 1218.117L897.539 1218.411Q897.784 1218.411 897.9555 1218.5825Q898.127 1218.754 898.078 1219.048Q897.735 1222.821 895.4565 1224.7565Q893.178 1226.692 888.964 1226.692Q884.603 1226.692 882.153 1224.5115Q879.703 1222.331 879.703 1218.46V1208.954Q879.703 1205.23 882.1775 1202.976Q884.652 1200.722 888.964 1200.722Q893.276 1200.722 895.7505 1202.976Q898.225 1205.23 898.225 1208.954V1215.275Q898.225 1215.52 898.0535 1215.6915Q897.882 1215.863 897.637 1215.863ZM886.612 1209.444V1211.355Q886.612 1211.6 886.857 1211.6H891.071Q891.316 1211.6 891.316 1211.355V1209.444Q891.316 1208.219 890.6545 1207.435Q889.993 1206.651 888.964 1206.651Q887.935 1206.651 887.2735 1207.435Q886.612 1208.219 886.612 1209.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M913.17 1192H918.903Q919.148 1192 919.3195 1192.1715Q919.491 1192.343 919.491 1192.588V1225.712Q919.491 1225.957 919.3195 1226.1285Q919.148 1226.3 918.903 1226.3H913.17Q912.925 1226.3 912.7535 1226.1285Q912.582 1225.957 912.582 1225.712V1224.928Q912.582 1224.781 912.484 1224.7565Q912.386 1224.732 912.288 1224.83Q910.622 1226.692 907.878 1226.692Q904.497 1226.692 902.782 1224.5115Q901.067 1222.331 901.067 1218.46V1208.954Q901.067 1204.985 902.8065 1202.8535Q904.546 1200.722 907.878 1200.722Q908.956 1200.722 910.132 1201.1385Q911.308 1201.555 912.288 1202.633Q912.386 1202.731 912.484 1202.7065Q912.582 1202.682 912.582 1202.535V1192.588Q912.582 1192.343 912.7535 1192.1715Q912.925 1192 913.17 1192ZM912.582 1218.607V1208.807Q912.435 1207.827 911.798 1207.239Q911.161 1206.651 910.279 1206.651Q909.25 1206.651 908.613 1207.435Q907.976 1208.219 907.976 1209.444V1217.97Q907.976 1219.195 908.613 1219.979Q909.25 1220.763 910.279 1220.763Q911.161 1220.763 911.798 1220.175Q912.435 1219.587 912.582 1218.607Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M922.97 1222.625Q922.97 1220.91 924.048 1219.832Q925.126 1218.754 926.841 1218.754Q928.556 1218.754 929.634 1219.832Q930.712 1220.91 930.712 1222.625Q930.712 1224.291 929.6095 1225.3935Q928.507 1226.496 926.841 1226.496Q925.175 1226.496 924.0725 1225.3935Q922.97 1224.291 922.97 1222.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            }
+          ]
+        }
+      },
+      "revision": "2724da87e8e0e277"
+    }
+  },
+  {
+    "id": "lost-episodes-137-red-debt",
+    "number": "137",
+    "name": "Red Debt",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Red",
+    "type": "Setup",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-137-red-debt.webp?v=0a285af5d410",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-137-red-debt.webp?v=a734f4682b29",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 3. POWER: Until the end of your next turn, your opponent's Combat cards without Starburst cost +3 stages to use.",
+    "endurance": 3,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22360",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22360_carte.jpg",
+    "sourceNumber": "137",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    }
+  },
+  {
+    "id": "lost-episodes-138-red-losing-battle",
+    "number": "138",
+    "name": "Red Losing Battle",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Red",
+    "type": "Setup",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-138-red-losing-battle.webp?v=f87d8f544a13",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-138-red-losing-battle.webp?v=39cb26abbb58",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 1. Use when you Train a card. You may banish a card from your hand to put the Trained card into your hand instead of under your Mastery. Banish after use.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22361",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22361_carte.jpg",
+    "sourceNumber": "138",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    }
+  },
+  {
+    "id": "lost-episodes-139-red-tooth-removal",
+    "number": "139",
+    "name": "Red Tooth Removal",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Red",
+    "type": "Physical Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-139-red-tooth-removal.webp?v=99582b6e2c7e",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-139-red-tooth-removal.webp?v=6b87e461d466",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 2. Physical attack. DAMAGE: 11 stages. Banish 5 cards from your Sensei Deck to make the HIT effects of your next Red attack secondary effects instead.",
+    "endurance": 2,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22362",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22362_carte.jpg",
+    "sourceNumber": "139",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "fixed",
+        "value": 11
+      }
+    }
+  },
+  {
+    "id": "lost-episodes-140-red-unsuspecting-trip",
+    "number": "140",
+    "name": "Red Unsuspecting Trip",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Red",
+    "type": "Physical Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-140-red-unsuspecting-trip.webp?v=2b6ff301dd35",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-140-red-unsuspecting-trip.webp?v=aeb378443503",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 2. Physical attack. DAMAGE: 4 stages. For the rest of Combat, you may use any HIT effects on your Red cards a second time.",
+    "endurance": 2,
+    "printedCost": 0,
+    "source": "https://zbindr.io/products/dbz-gt/sets/lost-episodes",
+    "sourceScan": "https://static.zbindr.io/cards/dbz-gt/lost-episodes/140.jpg",
+    "sourceNumber": "140",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "fixed",
+        "value": 4
+      }
+    }
+  },
+  {
+    "id": "lost-episodes-141-saiyan-catch",
+    "number": "141",
+    "name": "Saiyan Catch",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Saiyan",
+    "type": "Physical Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-141-saiyan-catch.webp?v=b2acce3788d3",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-141-saiyan-catch.webp?v=8cfccc511afa",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 10. Starburst. Stops a physical attack.",
+    "endurance": 10,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22364",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22364_carte.jpg",
+    "sourceNumber": "141",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "starburst": true
+  },
+  {
+    "id": "lost-episodes-142-saiyan-charged-attack",
+    "number": "142",
+    "name": "Saiyan Charged Attack",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Saiyan",
+    "type": "Energy Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-142-saiyan-charged-attack.webp?v=84e1d40389d8",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-142-saiyan-charged-attack.webp?v=08b1eab0403f",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 0. Energy attack costing 5 stages. DAMAGE: 16 life cards. Shift a Saiyan attack. Empower 4. You may banish 8 cards from your discard pile to lower your opponent's MP 1 level.",
+    "endurance": 0,
+    "printedCost": 5,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22365",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22365_carte.jpg",
+    "sourceNumber": "142",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "empower": 4,
+    "attackPanel": {
+      "life_cards": 16,
+      "stages": null
+    }
+  },
+  {
+    "id": "lost-episodes-143-saiyan-chase",
+    "number": "143",
+    "name": "Saiyan Chase",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Saiyan",
+    "type": "Physical Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-143-saiyan-chase.webp?v=c8fd65e7de5d",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-143-saiyan-chase.webp?v=e34bb9f3f988",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. Masked. If this card is in your discard pile when your Mastery shuffles cards into your Life Deck, you may banish this card to draw a card.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22366",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22366_carte.jpg",
+    "sourceNumber": "143",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "AT",
+        "modifier": 5
+      }
+    }
+  },
+  {
+    "id": "lost-episodes-144-saiyan-goodbye",
+    "number": "144",
+    "name": "Saiyan Goodbye",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Saiyan",
+    "type": "Event",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-144-saiyan-goodbye.webp?v=2e4ebc91b726",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-144-saiyan-goodbye.webp?v=a64914f11218",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 2. POWER: Discard up to 3 Allies in play. If you played a \"Saiyan Heritage only.\" card earlier this Combat, discard up to 3 Non-Combat cards in play.",
+    "endurance": 2,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22367",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22367_carte.jpg",
+    "sourceNumber": "144",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    }
+  },
+  {
+    "id": "lost-episodes-145-saiyan-lunge",
+    "number": "145",
+    "name": "Saiyan Lunge",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Saiyan",
+    "type": "Physical Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-145-saiyan-lunge.webp?v=bb58b465cd8b",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-145-saiyan-lunge.webp?v=5ed6164c24e6",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Saiyan Heritage only. Endurance 0. Physical attack. DAMAGE: AT +7 stages. This Combat, for your card effects, treat your opponent as having used no card in any of their Attack Phases.",
+    "endurance": 0,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22368",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22368_carte.jpg",
+    "sourceNumber": "145",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "restriction": "Saiyan Heritage only.",
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "AT",
+        "modifier": 7
+      }
+    },
+    "gtBacker": {
+      "verified": true,
+      "characters": [],
+      "style": "Saiyan",
+      "pur": 6,
+      "stages": [
+        2750000,
+        2650000,
+        2550000,
+        2450000,
+        2350000,
+        2250000
+      ],
+      "power": {
+        "rules": "Saiyan Heritage only. Physical attack. DAMAGE: AT +7 stages. This Combat, for your card effects, treat your opponent as having used no card in any of their Attack Phases.",
+        "attack": "physical",
+        "cost": 0,
+        "damage": "AT +7 stages"
+      },
+      "originalEndurance": 0,
+      "native": {
+        "pur": {
+          "text": "6",
+          "bounds": [
+            92.14,
+            878.29,
+            35.72,
+            60.42000000000007
+          ],
+          "paths": [
+            {
+              "d": "M114.56 926.36V915.055Q114.56 913.725 114.0375 913.2025Q113.515 912.68 111.995 912.68H101.83V903.085H115.795Q122.255 903.085 125.0575 905.8875Q127.86 908.69 127.86 913.535V928.165Q127.86 933.105 125.0575 935.9075Q122.255 938.71 115.795 938.71H109.525V928.735H111.995Q113.515 928.735 114.0375 928.165Q114.56 927.595 114.56 926.36ZM105.44 890.64V926.36Q105.44 927.595 106.01 928.165Q106.58 928.735 107.91 928.735H110.38V938.71H104.205Q97.745 938.71 94.9425 935.9075Q92.14 933.105 92.14 928.165V888.835Q92.14 883.895 94.9425 881.0925Q97.745 878.29 104.205 878.29H110.38V888.265H107.91Q106.58 888.265 106.01 888.7875Q105.44 889.31 105.44 890.64ZM113.895 896.91V890.64Q113.895 889.31 113.3725 888.7875Q112.85 888.265 111.33 888.265H109.05V878.29H115.13Q121.59 878.29 124.3925 881.0925Q127.195 883.895 127.195 888.835V896.91H113.895Z",
+              "fill": "#f4f4f2",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "text": "2,750,000",
+            "bounds": [
+              862.391,
+              160.008909,
+              168.60900000000004,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M869.398 166.378909V170.494909H862.391V165.447909Q862.391 162.899909 863.812 161.454409Q865.233 160.008909 868.565 160.008909H873.857Q877.189 160.008909 878.659 161.454409Q880.129 162.899909 880.129 165.447909V169.367909Q880.129 171.719909 879.443 173.385909Q878.757 175.051909 877.336 176.864909L871.064 186.027909H880.227V191.172909H862.538V186.419909L871.162 174.855909Q872.387 173.287909 872.8035 172.111909Q873.22 170.935909 873.22 169.318909V166.378909Q873.22 165.692909 872.926 165.423409Q872.632 165.153909 871.897 165.153909H870.672Q869.986 165.153909 869.692 165.423409Q869.398 165.692909 869.398 166.378909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M883.363 183.920909H890.468V187.840909L885.568 198.277909H883.363V183.920909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M908.598 160.008909V165.496909H892.722V160.008909H908.598ZM910.264 160.008909V163.928909L901.248 191.172909H893.996L904.727 160.008909H910.264Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M919.476 180.637909V184.802909Q919.476 185.439909 919.77 185.733909Q920.064 186.027909 920.799 186.027909H922.514Q923.249 186.027909 923.543 185.733909Q923.837 185.439909 923.837 184.802909V177.403909Q923.837 176.717909 923.543 176.448409Q923.249 176.178909 922.514 176.178909H916.928V171.033909H924.523Q927.855 171.033909 929.3005 172.479409Q930.746 173.924909 930.746 176.472909V185.733909Q930.746 188.281909 929.3005 189.727409Q927.855 191.172909 924.523 191.172909H918.692Q915.36 191.172909 913.9145 189.727409Q912.469 188.281909 912.469 185.733909V180.637909H919.476ZM919.672 176.178909H912.763V160.008909H930.403V165.153909H919.672V176.178909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 165.447909V185.733909Q952.796 188.281909 951.375 189.727409Q949.954 191.172909 946.622 191.172909H940.546Q937.214 191.172909 935.7685 189.727409Q934.323 188.281909 934.323 185.733909V165.447909Q934.323 162.899909 935.7685 161.454409Q937.214 160.008909 940.546 160.008909H946.622Q949.954 160.008909 951.375 161.454409Q952.796 162.899909 952.796 165.447909ZM945.789 184.802909V166.378909Q945.789 165.692909 945.495 165.423409Q945.201 165.153909 944.466 165.153909H942.653Q941.918 165.153909 941.624 165.423409Q941.33 165.692909 941.33 166.378909V184.802909Q941.33 185.439909 941.624 185.733909Q941.918 186.027909 942.653 186.027909H944.466Q945.201 186.027909 945.495 185.733909Q945.789 185.439909 945.789 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 183.920909H963.723V187.840909L958.823 198.277909H956.618V183.920909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 165.447909V185.733909Q986.018 188.281909 984.597 189.727409Q983.176 191.172909 979.844 191.172909H973.768Q970.436 191.172909 968.9905 189.727409Q967.545 188.281909 967.545 185.733909V165.447909Q967.545 162.899909 968.9905 161.454409Q970.436 160.008909 973.768 160.008909H979.844Q983.176 160.008909 984.597 161.454409Q986.018 162.899909 986.018 165.447909ZM979.011 184.802909V166.378909Q979.011 165.692909 978.717 165.423409Q978.423 165.153909 977.688 165.153909H975.875Q975.14 165.153909 974.846 165.423409Q974.552 165.692909 974.552 166.378909V184.802909Q974.552 185.439909 974.846 185.733909Q975.14 186.027909 975.875 186.027909H977.688Q978.423 186.027909 978.717 185.733909Q979.011 185.439909 979.011 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 165.447909V185.733909Q1008.509 188.281909 1007.088 189.727409Q1005.667 191.172909 1002.335 191.172909H996.259Q992.927 191.172909 991.4815 189.727409Q990.036 188.281909 990.036 185.733909V165.447909Q990.036 162.899909 991.4815 161.454409Q992.927 160.008909 996.259 160.008909H1002.335Q1005.667 160.008909 1007.088 161.454409Q1008.509 162.899909 1008.509 165.447909ZM1001.502 184.802909V166.378909Q1001.502 165.692909 1001.208 165.423409Q1000.914 165.153909 1000.179 165.153909H998.366Q997.631 165.153909 997.337 165.423409Q997.043 165.692909 997.043 166.378909V184.802909Q997.043 185.439909 997.337 185.733909Q997.631 186.027909 998.366 186.027909H1000.179Q1000.914 186.027909 1001.208 185.733909Q1001.502 185.439909 1001.502 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 165.447909V185.733909Q1031 188.281909 1029.579 189.727409Q1028.158 191.172909 1024.826 191.172909H1018.75Q1015.418 191.172909 1013.9725 189.727409Q1012.527 188.281909 1012.527 185.733909V165.447909Q1012.527 162.899909 1013.9725 161.454409Q1015.418 160.008909 1018.75 160.008909H1024.826Q1028.158 160.008909 1029.579 161.454409Q1031 162.899909 1031 165.447909ZM1023.993 184.802909V166.378909Q1023.993 165.692909 1023.699 165.423409Q1023.405 165.153909 1022.67 165.153909H1020.857Q1020.122 165.153909 1019.828 165.423409Q1019.534 165.692909 1019.534 166.378909V184.802909Q1019.534 185.439909 1019.828 185.733909Q1020.122 186.027909 1020.857 186.027909H1022.67Q1023.405 186.027909 1023.699 185.733909Q1023.993 185.439909 1023.993 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "2,650,000",
+            "bounds": [
+              858.471,
+              224.690727,
+              172.529,
+              38.26899999999998
+            ],
+            "paths": [
+              {
+                "d": "M865.478 231.060727V235.176727H858.471V230.129727Q858.471 227.581727 859.892 226.136227Q861.313 224.690727 864.645 224.690727H869.937Q873.269 224.690727 874.739 226.136227Q876.209 227.581727 876.209 230.129727V234.049727Q876.209 236.401727 875.523 238.067727Q874.837 239.733727 873.416 241.546727L867.144 250.709727H876.307V255.854727H858.618V251.101727L867.242 239.537727Q868.467 237.969727 868.8835 236.793727Q869.3 235.617727 869.3 234.000727V231.060727Q869.3 230.374727 869.006 230.105227Q868.712 229.835727 867.977 229.835727H866.752Q866.066 229.835727 865.772 230.105227Q865.478 230.374727 865.478 231.060727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M879.443 248.602727H886.548V252.522727L881.648 262.959727H879.443V248.602727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M901.934 249.484727V243.653727Q901.934 242.967727 901.6645 242.698227Q901.395 242.428727 900.611 242.428727H895.368V237.479727H902.571Q905.903 237.479727 907.3485 238.925227Q908.794 240.370727 908.794 242.869727V250.415727Q908.794 252.963727 907.3485 254.409227Q905.903 255.854727 902.571 255.854727H899.337V250.709727H900.611Q901.395 250.709727 901.6645 250.415727Q901.934 250.121727 901.934 249.484727ZM897.23 231.060727V249.484727Q897.23 250.121727 897.524 250.415727Q897.818 250.709727 898.504 250.709727H899.778V255.854727H896.593Q893.261 255.854727 891.8155 254.409227Q890.37 252.963727 890.37 250.415727V230.129727Q890.37 227.581727 891.8155 226.136227Q893.261 224.690727 896.593 224.690727H899.778V229.835727H898.504Q897.818 229.835727 897.524 230.105227Q897.23 230.374727 897.23 231.060727ZM901.591 234.294727V231.060727Q901.591 230.374727 901.3215 230.105227Q901.052 229.835727 900.268 229.835727H899.092V224.690727H902.228Q905.56 224.690727 907.0055 226.136227Q908.451 227.581727 908.451 230.129727V234.294727H901.591Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M919.476 245.319727V249.484727Q919.476 250.121727 919.77 250.415727Q920.064 250.709727 920.799 250.709727H922.514Q923.249 250.709727 923.543 250.415727Q923.837 250.121727 923.837 249.484727V242.085727Q923.837 241.399727 923.543 241.130227Q923.249 240.860727 922.514 240.860727H916.928V235.715727H924.523Q927.855 235.715727 929.3005 237.161227Q930.746 238.606727 930.746 241.154727V250.415727Q930.746 252.963727 929.3005 254.409227Q927.855 255.854727 924.523 255.854727H918.692Q915.36 255.854727 913.9145 254.409227Q912.469 252.963727 912.469 250.415727V245.319727H919.476ZM919.672 240.860727H912.763V224.690727H930.403V229.835727H919.672V240.860727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 230.129727V250.415727Q952.796 252.963727 951.375 254.409227Q949.954 255.854727 946.622 255.854727H940.546Q937.214 255.854727 935.7685 254.409227Q934.323 252.963727 934.323 250.415727V230.129727Q934.323 227.581727 935.7685 226.136227Q937.214 224.690727 940.546 224.690727H946.622Q949.954 224.690727 951.375 226.136227Q952.796 227.581727 952.796 230.129727ZM945.789 249.484727V231.060727Q945.789 230.374727 945.495 230.105227Q945.201 229.835727 944.466 229.835727H942.653Q941.918 229.835727 941.624 230.105227Q941.33 230.374727 941.33 231.060727V249.484727Q941.33 250.121727 941.624 250.415727Q941.918 250.709727 942.653 250.709727H944.466Q945.201 250.709727 945.495 250.415727Q945.789 250.121727 945.789 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 248.602727H963.723V252.522727L958.823 262.959727H956.618V248.602727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 230.129727V250.415727Q986.018 252.963727 984.597 254.409227Q983.176 255.854727 979.844 255.854727H973.768Q970.436 255.854727 968.9905 254.409227Q967.545 252.963727 967.545 250.415727V230.129727Q967.545 227.581727 968.9905 226.136227Q970.436 224.690727 973.768 224.690727H979.844Q983.176 224.690727 984.597 226.136227Q986.018 227.581727 986.018 230.129727ZM979.011 249.484727V231.060727Q979.011 230.374727 978.717 230.105227Q978.423 229.835727 977.688 229.835727H975.875Q975.14 229.835727 974.846 230.105227Q974.552 230.374727 974.552 231.060727V249.484727Q974.552 250.121727 974.846 250.415727Q975.14 250.709727 975.875 250.709727H977.688Q978.423 250.709727 978.717 250.415727Q979.011 250.121727 979.011 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 230.129727V250.415727Q1008.509 252.963727 1007.088 254.409227Q1005.667 255.854727 1002.335 255.854727H996.259Q992.927 255.854727 991.4815 254.409227Q990.036 252.963727 990.036 250.415727V230.129727Q990.036 227.581727 991.4815 226.136227Q992.927 224.690727 996.259 224.690727H1002.335Q1005.667 224.690727 1007.088 226.136227Q1008.509 227.581727 1008.509 230.129727ZM1001.502 249.484727V231.060727Q1001.502 230.374727 1001.208 230.105227Q1000.914 229.835727 1000.179 229.835727H998.366Q997.631 229.835727 997.337 230.105227Q997.043 230.374727 997.043 231.060727V249.484727Q997.043 250.121727 997.337 250.415727Q997.631 250.709727 998.366 250.709727H1000.179Q1000.914 250.709727 1001.208 250.415727Q1001.502 250.121727 1001.502 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 230.129727V250.415727Q1031 252.963727 1029.579 254.409227Q1028.158 255.854727 1024.826 255.854727H1018.75Q1015.418 255.854727 1013.9725 254.409227Q1012.527 252.963727 1012.527 250.415727V230.129727Q1012.527 227.581727 1013.9725 226.136227Q1015.418 224.690727 1018.75 224.690727H1024.826Q1028.158 224.690727 1029.579 226.136227Q1031 227.581727 1031 230.129727ZM1023.993 249.484727V231.060727Q1023.993 230.374727 1023.699 230.105227Q1023.405 229.835727 1022.67 229.835727H1020.857Q1020.122 229.835727 1019.828 230.105227Q1019.534 230.374727 1019.534 231.060727V249.484727Q1019.534 250.121727 1019.828 250.415727Q1020.122 250.709727 1020.857 250.709727H1022.67Q1023.405 250.709727 1023.699 250.415727Q1023.993 250.121727 1023.993 249.484727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "2,550,000",
+            "bounds": [
+              858.814,
+              289.372545,
+              172.18600000000004,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M865.821 295.742545V299.858545H858.814V294.811545Q858.814 292.263545 860.235 290.818045Q861.656 289.372545 864.988 289.372545H870.28Q873.612 289.372545 875.082 290.818045Q876.552 292.263545 876.552 294.811545V298.731545Q876.552 301.083545 875.866 302.749545Q875.18 304.415545 873.759 306.228545L867.487 315.391545H876.65V320.536545H858.961V315.783545L867.585 304.219545Q868.81 302.651545 869.2265 301.475545Q869.643 300.299545 869.643 298.682545V295.742545Q869.643 295.056545 869.349 294.787045Q869.055 294.517545 868.32 294.517545H867.095Q866.409 294.517545 866.115 294.787045Q865.821 295.056545 865.821 295.742545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M879.786 313.284545H886.891V317.204545L881.991 327.641545H879.786V313.284545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M897.671 310.001545V314.166545Q897.671 314.803545 897.965 315.097545Q898.259 315.391545 898.994 315.391545H900.709Q901.444 315.391545 901.738 315.097545Q902.032 314.803545 902.032 314.166545V306.767545Q902.032 306.081545 901.738 305.812045Q901.444 305.542545 900.709 305.542545H895.123V300.397545H902.718Q906.05 300.397545 907.4955 301.843045Q908.941 303.288545 908.941 305.836545V315.097545Q908.941 317.645545 907.4955 319.091045Q906.05 320.536545 902.718 320.536545H896.887Q893.555 320.536545 892.1095 319.091045Q890.664 317.645545 890.664 315.097545V310.001545H897.671ZM897.867 305.542545H890.958V289.372545H908.598V294.517545H897.867V305.542545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M919.476 310.001545V314.166545Q919.476 314.803545 919.77 315.097545Q920.064 315.391545 920.799 315.391545H922.514Q923.249 315.391545 923.543 315.097545Q923.837 314.803545 923.837 314.166545V306.767545Q923.837 306.081545 923.543 305.812045Q923.249 305.542545 922.514 305.542545H916.928V300.397545H924.523Q927.855 300.397545 929.3005 301.843045Q930.746 303.288545 930.746 305.836545V315.097545Q930.746 317.645545 929.3005 319.091045Q927.855 320.536545 924.523 320.536545H918.692Q915.36 320.536545 913.9145 319.091045Q912.469 317.645545 912.469 315.097545V310.001545H919.476ZM919.672 305.542545H912.763V289.372545H930.403V294.517545H919.672V305.542545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 294.811545V315.097545Q952.796 317.645545 951.375 319.091045Q949.954 320.536545 946.622 320.536545H940.546Q937.214 320.536545 935.7685 319.091045Q934.323 317.645545 934.323 315.097545V294.811545Q934.323 292.263545 935.7685 290.818045Q937.214 289.372545 940.546 289.372545H946.622Q949.954 289.372545 951.375 290.818045Q952.796 292.263545 952.796 294.811545ZM945.789 314.166545V295.742545Q945.789 295.056545 945.495 294.787045Q945.201 294.517545 944.466 294.517545H942.653Q941.918 294.517545 941.624 294.787045Q941.33 295.056545 941.33 295.742545V314.166545Q941.33 314.803545 941.624 315.097545Q941.918 315.391545 942.653 315.391545H944.466Q945.201 315.391545 945.495 315.097545Q945.789 314.803545 945.789 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 313.284545H963.723V317.204545L958.823 327.641545H956.618V313.284545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 294.811545V315.097545Q986.018 317.645545 984.597 319.091045Q983.176 320.536545 979.844 320.536545H973.768Q970.436 320.536545 968.9905 319.091045Q967.545 317.645545 967.545 315.097545V294.811545Q967.545 292.263545 968.9905 290.818045Q970.436 289.372545 973.768 289.372545H979.844Q983.176 289.372545 984.597 290.818045Q986.018 292.263545 986.018 294.811545ZM979.011 314.166545V295.742545Q979.011 295.056545 978.717 294.787045Q978.423 294.517545 977.688 294.517545H975.875Q975.14 294.517545 974.846 294.787045Q974.552 295.056545 974.552 295.742545V314.166545Q974.552 314.803545 974.846 315.097545Q975.14 315.391545 975.875 315.391545H977.688Q978.423 315.391545 978.717 315.097545Q979.011 314.803545 979.011 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 294.811545V315.097545Q1008.509 317.645545 1007.088 319.091045Q1005.667 320.536545 1002.335 320.536545H996.259Q992.927 320.536545 991.4815 319.091045Q990.036 317.645545 990.036 315.097545V294.811545Q990.036 292.263545 991.4815 290.818045Q992.927 289.372545 996.259 289.372545H1002.335Q1005.667 289.372545 1007.088 290.818045Q1008.509 292.263545 1008.509 294.811545ZM1001.502 314.166545V295.742545Q1001.502 295.056545 1001.208 294.787045Q1000.914 294.517545 1000.179 294.517545H998.366Q997.631 294.517545 997.337 294.787045Q997.043 295.056545 997.043 295.742545V314.166545Q997.043 314.803545 997.337 315.097545Q997.631 315.391545 998.366 315.391545H1000.179Q1000.914 315.391545 1001.208 315.097545Q1001.502 314.803545 1001.502 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 294.811545V315.097545Q1031 317.645545 1029.579 319.091045Q1028.158 320.536545 1024.826 320.536545H1018.75Q1015.418 320.536545 1013.9725 319.091045Q1012.527 317.645545 1012.527 315.097545V294.811545Q1012.527 292.263545 1013.9725 290.818045Q1015.418 289.372545 1018.75 289.372545H1024.826Q1028.158 289.372545 1029.579 290.818045Q1031 292.263545 1031 294.811545ZM1023.993 314.166545V295.742545Q1023.993 295.056545 1023.699 294.787045Q1023.405 294.517545 1022.67 294.517545H1020.857Q1020.122 294.517545 1019.828 294.787045Q1019.534 295.056545 1019.534 295.742545V314.166545Q1019.534 314.803545 1019.828 315.097545Q1020.122 315.391545 1020.857 315.391545H1022.67Q1023.405 315.391545 1023.699 315.097545Q1023.993 314.803545 1023.993 314.166545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "2,450,000",
+            "bounds": [
+              858.422,
+              354.054364,
+              172.57799999999997,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M865.429 360.424364V364.540364H858.422V359.493364Q858.422 356.945364 859.843 355.499864Q861.264 354.054364 864.596 354.054364H869.888Q873.22 354.054364 874.69 355.499864Q876.16 356.945364 876.16 359.493364V363.413364Q876.16 365.765364 875.474 367.431364Q874.788 369.097364 873.367 370.910364L867.095 380.073364H876.258V385.218364H858.569V380.465364L867.193 368.901364Q868.418 367.333364 868.8345 366.157364Q869.251 364.981364 869.251 363.364364V360.424364Q869.251 359.738364 868.957 359.468864Q868.663 359.199364 867.928 359.199364H866.703Q866.017 359.199364 865.723 359.468864Q865.429 359.738364 865.429 360.424364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M879.394 377.966364H886.499V381.886364L881.599 392.323364H879.394V377.966364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M890.811 379.387364V374.193364H910.509V379.387364H890.811ZM888.753 379.387364V373.311364L899.386 354.054364H906.442L892.085 379.387364H888.753ZM900.758 368.068364H907.373V385.218364H900.758V368.068364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M919.476 374.683364V378.848364Q919.476 379.485364 919.77 379.779364Q920.064 380.073364 920.799 380.073364H922.514Q923.249 380.073364 923.543 379.779364Q923.837 379.485364 923.837 378.848364V371.449364Q923.837 370.763364 923.543 370.493864Q923.249 370.224364 922.514 370.224364H916.928V365.079364H924.523Q927.855 365.079364 929.3005 366.524864Q930.746 367.970364 930.746 370.518364V379.779364Q930.746 382.327364 929.3005 383.772864Q927.855 385.218364 924.523 385.218364H918.692Q915.36 385.218364 913.9145 383.772864Q912.469 382.327364 912.469 379.779364V374.683364H919.476ZM919.672 370.224364H912.763V354.054364H930.403V359.199364H919.672V370.224364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 359.493364V379.779364Q952.796 382.327364 951.375 383.772864Q949.954 385.218364 946.622 385.218364H940.546Q937.214 385.218364 935.7685 383.772864Q934.323 382.327364 934.323 379.779364V359.493364Q934.323 356.945364 935.7685 355.499864Q937.214 354.054364 940.546 354.054364H946.622Q949.954 354.054364 951.375 355.499864Q952.796 356.945364 952.796 359.493364ZM945.789 378.848364V360.424364Q945.789 359.738364 945.495 359.468864Q945.201 359.199364 944.466 359.199364H942.653Q941.918 359.199364 941.624 359.468864Q941.33 359.738364 941.33 360.424364V378.848364Q941.33 379.485364 941.624 379.779364Q941.918 380.073364 942.653 380.073364H944.466Q945.201 380.073364 945.495 379.779364Q945.789 379.485364 945.789 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 377.966364H963.723V381.886364L958.823 392.323364H956.618V377.966364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 359.493364V379.779364Q986.018 382.327364 984.597 383.772864Q983.176 385.218364 979.844 385.218364H973.768Q970.436 385.218364 968.9905 383.772864Q967.545 382.327364 967.545 379.779364V359.493364Q967.545 356.945364 968.9905 355.499864Q970.436 354.054364 973.768 354.054364H979.844Q983.176 354.054364 984.597 355.499864Q986.018 356.945364 986.018 359.493364ZM979.011 378.848364V360.424364Q979.011 359.738364 978.717 359.468864Q978.423 359.199364 977.688 359.199364H975.875Q975.14 359.199364 974.846 359.468864Q974.552 359.738364 974.552 360.424364V378.848364Q974.552 379.485364 974.846 379.779364Q975.14 380.073364 975.875 380.073364H977.688Q978.423 380.073364 978.717 379.779364Q979.011 379.485364 979.011 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 359.493364V379.779364Q1008.509 382.327364 1007.088 383.772864Q1005.667 385.218364 1002.335 385.218364H996.259Q992.927 385.218364 991.4815 383.772864Q990.036 382.327364 990.036 379.779364V359.493364Q990.036 356.945364 991.4815 355.499864Q992.927 354.054364 996.259 354.054364H1002.335Q1005.667 354.054364 1007.088 355.499864Q1008.509 356.945364 1008.509 359.493364ZM1001.502 378.848364V360.424364Q1001.502 359.738364 1001.208 359.468864Q1000.914 359.199364 1000.179 359.199364H998.366Q997.631 359.199364 997.337 359.468864Q997.043 359.738364 997.043 360.424364V378.848364Q997.043 379.485364 997.337 379.779364Q997.631 380.073364 998.366 380.073364H1000.179Q1000.914 380.073364 1001.208 379.779364Q1001.502 379.485364 1001.502 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 359.493364V379.779364Q1031 382.327364 1029.579 383.772864Q1028.158 385.218364 1024.826 385.218364H1018.75Q1015.418 385.218364 1013.9725 383.772864Q1012.527 382.327364 1012.527 379.779364V359.493364Q1012.527 356.945364 1013.9725 355.499864Q1015.418 354.054364 1018.75 354.054364H1024.826Q1028.158 354.054364 1029.579 355.499864Q1031 356.945364 1031 359.493364ZM1023.993 378.848364V360.424364Q1023.993 359.738364 1023.699 359.468864Q1023.405 359.199364 1022.67 359.199364H1020.857Q1020.122 359.199364 1019.828 359.468864Q1019.534 359.738364 1019.534 360.424364V378.848364Q1019.534 379.485364 1019.828 379.779364Q1020.122 380.073364 1020.857 380.073364H1022.67Q1023.405 380.073364 1023.699 379.779364Q1023.993 379.485364 1023.993 378.848364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "2,350,000",
+            "bounds": [
+              859.5,
+              418.736182,
+              171.5,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M866.507 425.106182V429.222182H859.5V424.175182Q859.5 421.627182 860.921 420.181682Q862.342 418.736182 865.674 418.736182H870.966Q874.298 418.736182 875.768 420.181682Q877.238 421.627182 877.238 424.175182V428.095182Q877.238 430.447182 876.552 432.113182Q875.866 433.779182 874.445 435.592182L868.173 444.755182H877.336V449.900182H859.647V445.147182L868.271 433.583182Q869.496 432.015182 869.9125 430.839182Q870.329 429.663182 870.329 428.046182V425.106182Q870.329 424.420182 870.035 424.150682Q869.741 423.881182 869.006 423.881182H867.781Q867.095 423.881182 866.801 424.150682Q866.507 424.420182 866.507 425.106182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M880.472 442.648182H887.577V446.568182L882.677 457.005182H880.472V442.648182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M897.72 425.106182V428.781182H890.664V424.175182Q890.664 421.627182 892.1095 420.181682Q893.555 418.736182 896.887 418.736182H902.375Q905.707 418.736182 907.128 420.181682Q908.549 421.627182 908.549 424.175182V429.467182Q908.549 431.133182 908.0835 432.284682Q907.618 433.436182 906.344 434.024182Q907.618 434.514182 908.0835 435.567682Q908.549 436.621182 908.549 438.287182V444.461182Q908.549 447.009182 907.128 448.454682Q905.707 449.900182 902.375 449.900182H896.887Q893.555 449.900182 892.1095 448.454682Q890.664 447.009182 890.664 444.461182V439.904182H897.72V443.530182Q897.72 444.167182 898.014 444.461182Q898.308 444.755182 898.994 444.755182H900.317Q901.101 444.755182 901.3705 444.461182Q901.64 444.167182 901.64 443.530182V437.748182Q901.64 437.062182 901.3705 436.792682Q901.101 436.523182 900.317 436.523182H896.495V431.672182H900.317Q901.101 431.672182 901.3705 431.402682Q901.64 431.133182 901.64 430.496182V425.106182Q901.64 424.420182 901.3705 424.150682Q901.101 423.881182 900.317 423.881182H898.994Q898.308 423.881182 898.014 424.150682Q897.72 424.420182 897.72 425.106182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M919.476 439.365182V443.530182Q919.476 444.167182 919.77 444.461182Q920.064 444.755182 920.799 444.755182H922.514Q923.249 444.755182 923.543 444.461182Q923.837 444.167182 923.837 443.530182V436.131182Q923.837 435.445182 923.543 435.175682Q923.249 434.906182 922.514 434.906182H916.928V429.761182H924.523Q927.855 429.761182 929.3005 431.206682Q930.746 432.652182 930.746 435.200182V444.461182Q930.746 447.009182 929.3005 448.454682Q927.855 449.900182 924.523 449.900182H918.692Q915.36 449.900182 913.9145 448.454682Q912.469 447.009182 912.469 444.461182V439.365182H919.476ZM919.672 434.906182H912.763V418.736182H930.403V423.881182H919.672V434.906182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 424.175182V444.461182Q952.796 447.009182 951.375 448.454682Q949.954 449.900182 946.622 449.900182H940.546Q937.214 449.900182 935.7685 448.454682Q934.323 447.009182 934.323 444.461182V424.175182Q934.323 421.627182 935.7685 420.181682Q937.214 418.736182 940.546 418.736182H946.622Q949.954 418.736182 951.375 420.181682Q952.796 421.627182 952.796 424.175182ZM945.789 443.530182V425.106182Q945.789 424.420182 945.495 424.150682Q945.201 423.881182 944.466 423.881182H942.653Q941.918 423.881182 941.624 424.150682Q941.33 424.420182 941.33 425.106182V443.530182Q941.33 444.167182 941.624 444.461182Q941.918 444.755182 942.653 444.755182H944.466Q945.201 444.755182 945.495 444.461182Q945.789 444.167182 945.789 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 442.648182H963.723V446.568182L958.823 457.005182H956.618V442.648182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 424.175182V444.461182Q986.018 447.009182 984.597 448.454682Q983.176 449.900182 979.844 449.900182H973.768Q970.436 449.900182 968.9905 448.454682Q967.545 447.009182 967.545 444.461182V424.175182Q967.545 421.627182 968.9905 420.181682Q970.436 418.736182 973.768 418.736182H979.844Q983.176 418.736182 984.597 420.181682Q986.018 421.627182 986.018 424.175182ZM979.011 443.530182V425.106182Q979.011 424.420182 978.717 424.150682Q978.423 423.881182 977.688 423.881182H975.875Q975.14 423.881182 974.846 424.150682Q974.552 424.420182 974.552 425.106182V443.530182Q974.552 444.167182 974.846 444.461182Q975.14 444.755182 975.875 444.755182H977.688Q978.423 444.755182 978.717 444.461182Q979.011 444.167182 979.011 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 424.175182V444.461182Q1008.509 447.009182 1007.088 448.454682Q1005.667 449.900182 1002.335 449.900182H996.259Q992.927 449.900182 991.4815 448.454682Q990.036 447.009182 990.036 444.461182V424.175182Q990.036 421.627182 991.4815 420.181682Q992.927 418.736182 996.259 418.736182H1002.335Q1005.667 418.736182 1007.088 420.181682Q1008.509 421.627182 1008.509 424.175182ZM1001.502 443.530182V425.106182Q1001.502 424.420182 1001.208 424.150682Q1000.914 423.881182 1000.179 423.881182H998.366Q997.631 423.881182 997.337 424.150682Q997.043 424.420182 997.043 425.106182V443.530182Q997.043 444.167182 997.337 444.461182Q997.631 444.755182 998.366 444.755182H1000.179Q1000.914 444.755182 1001.208 444.461182Q1001.502 444.167182 1001.502 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 424.175182V444.461182Q1031 447.009182 1029.579 448.454682Q1028.158 449.900182 1024.826 449.900182H1018.75Q1015.418 449.900182 1013.9725 448.454682Q1012.527 447.009182 1012.527 444.461182V424.175182Q1012.527 421.627182 1013.9725 420.181682Q1015.418 418.736182 1018.75 418.736182H1024.826Q1028.158 418.736182 1029.579 420.181682Q1031 421.627182 1031 424.175182ZM1023.993 443.530182V425.106182Q1023.993 424.420182 1023.699 424.150682Q1023.405 423.881182 1022.67 423.881182H1020.857Q1020.122 423.881182 1019.828 424.150682Q1019.534 424.420182 1019.534 425.106182V443.530182Q1019.534 444.167182 1019.828 444.461182Q1020.122 444.755182 1020.857 444.755182H1022.67Q1023.405 444.755182 1023.699 444.461182Q1023.993 444.167182 1023.993 443.530182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "2,250,000",
+            "bounds": [
+              860.284,
+              483.418,
+              170.716,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M867.291 489.788V493.904H860.284V488.857Q860.284 486.309 861.705 484.8635Q863.126 483.418 866.458 483.418H871.75Q875.082 483.418 876.552 484.8635Q878.022 486.309 878.022 488.857V492.777Q878.022 495.129 877.336 496.795Q876.65 498.461 875.229 500.274L868.957 509.437H878.12V514.582H860.431V509.829L869.055 498.265Q870.28 496.697 870.6965 495.521Q871.113 494.345 871.113 492.728V489.788Q871.113 489.102 870.819 488.8325Q870.525 488.563 869.79 488.563H868.565Q867.879 488.563 867.585 488.8325Q867.291 489.102 867.291 489.788Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M881.256 507.33H888.361V511.25L883.461 521.687H881.256V507.33Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M898.357 489.788V493.904H891.35V488.857Q891.35 486.309 892.771 484.8635Q894.192 483.418 897.524 483.418H902.816Q906.148 483.418 907.618 484.8635Q909.088 486.309 909.088 488.857V492.777Q909.088 495.129 908.402 496.795Q907.716 498.461 906.295 500.274L900.023 509.437H909.186V514.582H891.497V509.829L900.121 498.265Q901.346 496.697 901.7625 495.521Q902.179 494.345 902.179 492.728V489.788Q902.179 489.102 901.885 488.8325Q901.591 488.563 900.856 488.563H899.631Q898.945 488.563 898.651 488.8325Q898.357 489.102 898.357 489.788Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M919.476 504.047V508.212Q919.476 508.849 919.77 509.143Q920.064 509.437 920.799 509.437H922.514Q923.249 509.437 923.543 509.143Q923.837 508.849 923.837 508.212V500.813Q923.837 500.127 923.543 499.8575Q923.249 499.588 922.514 499.588H916.928V494.443H924.523Q927.855 494.443 929.3005 495.8885Q930.746 497.334 930.746 499.882V509.143Q930.746 511.691 929.3005 513.1365Q927.855 514.582 924.523 514.582H918.692Q915.36 514.582 913.9145 513.1365Q912.469 511.691 912.469 509.143V504.047H919.476ZM919.672 499.588H912.763V483.418H930.403V488.563H919.672V499.588Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 488.857V509.143Q952.796 511.691 951.375 513.1365Q949.954 514.582 946.622 514.582H940.546Q937.214 514.582 935.7685 513.1365Q934.323 511.691 934.323 509.143V488.857Q934.323 486.309 935.7685 484.8635Q937.214 483.418 940.546 483.418H946.622Q949.954 483.418 951.375 484.8635Q952.796 486.309 952.796 488.857ZM945.789 508.212V489.788Q945.789 489.102 945.495 488.8325Q945.201 488.563 944.466 488.563H942.653Q941.918 488.563 941.624 488.8325Q941.33 489.102 941.33 489.788V508.212Q941.33 508.849 941.624 509.143Q941.918 509.437 942.653 509.437H944.466Q945.201 509.437 945.495 509.143Q945.789 508.849 945.789 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 507.33H963.723V511.25L958.823 521.687H956.618V507.33Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 488.857V509.143Q986.018 511.691 984.597 513.1365Q983.176 514.582 979.844 514.582H973.768Q970.436 514.582 968.9905 513.1365Q967.545 511.691 967.545 509.143V488.857Q967.545 486.309 968.9905 484.8635Q970.436 483.418 973.768 483.418H979.844Q983.176 483.418 984.597 484.8635Q986.018 486.309 986.018 488.857ZM979.011 508.212V489.788Q979.011 489.102 978.717 488.8325Q978.423 488.563 977.688 488.563H975.875Q975.14 488.563 974.846 488.8325Q974.552 489.102 974.552 489.788V508.212Q974.552 508.849 974.846 509.143Q975.14 509.437 975.875 509.437H977.688Q978.423 509.437 978.717 509.143Q979.011 508.849 979.011 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 488.857V509.143Q1008.509 511.691 1007.088 513.1365Q1005.667 514.582 1002.335 514.582H996.259Q992.927 514.582 991.4815 513.1365Q990.036 511.691 990.036 509.143V488.857Q990.036 486.309 991.4815 484.8635Q992.927 483.418 996.259 483.418H1002.335Q1005.667 483.418 1007.088 484.8635Q1008.509 486.309 1008.509 488.857ZM1001.502 508.212V489.788Q1001.502 489.102 1001.208 488.8325Q1000.914 488.563 1000.179 488.563H998.366Q997.631 488.563 997.337 488.8325Q997.043 489.102 997.043 489.788V508.212Q997.043 508.849 997.337 509.143Q997.631 509.437 998.366 509.437H1000.179Q1000.914 509.437 1001.208 509.143Q1001.502 508.849 1001.502 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 488.857V509.143Q1031 511.691 1029.579 513.1365Q1028.158 514.582 1024.826 514.582H1018.75Q1015.418 514.582 1013.9725 513.1365Q1012.527 511.691 1012.527 509.143V488.857Q1012.527 486.309 1013.9725 484.8635Q1015.418 483.418 1018.75 483.418H1024.826Q1028.158 483.418 1029.579 484.8635Q1031 486.309 1031 488.857ZM1023.993 508.212V489.788Q1023.993 489.102 1023.699 488.8325Q1023.405 488.563 1022.67 488.563H1020.857Q1020.122 488.563 1019.828 488.8325Q1019.534 489.102 1019.534 489.788V508.212Q1019.534 508.849 1019.828 509.143Q1020.122 509.437 1020.857 509.437H1022.67Q1023.405 509.437 1023.699 509.143Q1023.993 508.849 1023.993 508.212Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          }
+        ],
+        "power": {
+          "text": "Saiyan Heritage only. Physical attack. DAMAGE: AT +7 stages. This Combat, for your card effects, treat your opponent as having used no card in any of their Attack Phases.",
+          "bounds": [
+            132.7862,
+            1013.53,
+            793.4276,
+            222.52099999999996
+          ],
+          "paths": [
+            {
+              "d": "M168.686422 1040.725V1039.304Q168.686422 1039.059 168.857922 1038.8875Q169.029422 1038.716 169.274422 1038.716H174.909422Q175.154422 1038.716 175.325922 1038.8875Q175.497422 1039.059 175.497422 1039.304V1040.382Q175.497422 1041.901 176.281422 1042.832Q177.065422 1043.763 178.241422 1043.763Q179.417422 1043.763 180.201422 1042.881Q180.985422 1041.999 180.985422 1040.578Q180.985422 1039.108 180.005422 1038.0545Q179.025422 1037.001 176.183422 1034.943Q173.733422 1033.179 172.214422 1031.807Q170.695422 1030.435 169.617422 1028.426Q168.539422 1026.417 168.539422 1023.771Q168.539422 1019.606 171.136422 1017.107Q173.733422 1014.608 177.996422 1014.608Q182.308422 1014.608 184.929922 1017.205Q187.551422 1019.802 187.551422 1024.016V1025.192Q187.551422 1025.437 187.379922 1025.6085Q187.208422 1025.78 186.963422 1025.78H181.328422Q181.083422 1025.78 180.911922 1025.6085Q180.740422 1025.437 180.740422 1025.192V1023.869Q180.740422 1022.35 179.980922 1021.4435Q179.221422 1020.537 177.996422 1020.537Q176.820422 1020.537 176.085422 1021.3945Q175.350422 1022.252 175.350422 1023.771Q175.350422 1025.241 176.281422 1026.368Q177.212422 1027.495 179.956422 1029.504Q182.994422 1031.758 184.537922 1033.1545Q186.081422 1034.551 186.938922 1036.2415Q187.796422 1037.932 187.796422 1040.284Q187.796422 1044.596 185.150422 1047.144Q182.504422 1049.692 178.192422 1049.692Q175.350422 1049.692 173.194422 1048.565Q171.038422 1047.438 169.862422 1045.4045Q168.686422 1043.371 168.686422 1040.725Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M209.307422 1031.905V1048.712Q209.307422 1048.957 209.135922 1049.1285Q208.964422 1049.3 208.719422 1049.3H202.986422Q202.741422 1049.3 202.569922 1049.1285Q202.398422 1048.957 202.398422 1048.712V1047.634Q202.398422 1047.487 202.300422 1047.438Q202.202422 1047.389 202.104422 1047.536Q200.487422 1049.594 197.106422 1049.692Q194.264422 1049.692 192.181922 1048.124Q190.099422 1046.556 190.099422 1042.146Q190.099422 1037.589 192.622922 1035.874Q195.146422 1034.159 199.899422 1034.159H202.153422Q202.398422 1034.159 202.398422 1033.914V1032.689Q202.398422 1031.366 201.687922 1030.5085Q200.977422 1029.651 199.899422 1029.651Q199.066422 1029.651 198.502922 1030.1655Q197.939422 1030.68 197.792422 1031.611Q197.743422 1032.199 197.155422 1032.199L191.275422 1032.15Q190.687422 1032.15 190.687422 1031.562Q190.932422 1027.985 193.480422 1025.8535Q196.028422 1023.722 199.948422 1023.722Q204.113422 1023.722 206.710422 1025.976Q209.307422 1028.23 209.307422 1031.905ZM202.398422 1041.558V1039.255Q202.398422 1039.01 202.153422 1039.01H200.144422Q198.821422 1039.01 198.012922 1039.7695Q197.204422 1040.529 197.204422 1041.852Q197.204422 1043.077 197.816922 1043.714Q198.429422 1044.351 199.458422 1044.351Q200.585422 1044.351 201.491922 1043.5915Q202.398422 1042.832 202.398422 1041.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M212.296422 1017.401Q212.296422 1015.686 213.374422 1014.608Q214.452422 1013.53 216.167422 1013.53Q217.882422 1013.53 218.935922 1014.608Q219.989422 1015.686 219.989422 1017.401Q219.989422 1019.067 218.911422 1020.1695Q217.833422 1021.272 216.167422 1021.272Q214.501422 1021.272 213.398922 1020.1695Q212.296422 1019.067 212.296422 1017.401ZM212.786422 1048.712V1024.702Q212.786422 1024.457 212.957922 1024.2855Q213.129422 1024.114 213.374422 1024.114H219.107422Q219.352422 1024.114 219.523922 1024.2855Q219.695422 1024.457 219.695422 1024.702V1048.712Q219.695422 1048.957 219.523922 1049.1285Q219.352422 1049.3 219.107422 1049.3H213.374422Q213.129422 1049.3 212.957922 1049.1285Q212.786422 1048.957 212.786422 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M223.125422 1058.463V1053.955Q223.125422 1053.367 223.566422 1053.367Q226.114422 1053.318 227.192422 1052.5585Q228.270422 1051.799 228.417422 1049.447L228.368422 1049.153L222.194422 1024.702V1024.506Q222.194422 1024.065 222.733422 1024.065H228.907422Q229.495422 1024.065 229.544422 1024.604L231.798422 1039.157Q231.847422 1039.353 231.945422 1039.353Q232.043422 1039.353 232.092422 1039.157L234.248422 1024.604Q234.297422 1024.065 234.885422 1024.065L241.059422 1024.163Q241.745422 1024.163 241.598422 1024.8L235.130422 1050.231Q234.150422 1053.808 233.047922 1055.5965Q231.945422 1057.385 229.813922 1058.218Q227.682422 1059.051 223.664422 1059.051H223.419422Q223.321422 1059.051 223.223422 1058.8795Q223.125422 1058.708 223.125422 1058.463Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M262.619422 1031.905V1048.712Q262.619422 1048.957 262.447922 1049.1285Q262.276422 1049.3 262.031422 1049.3H256.298422Q256.053422 1049.3 255.881922 1049.1285Q255.710422 1048.957 255.710422 1048.712V1047.634Q255.710422 1047.487 255.612422 1047.438Q255.514422 1047.389 255.416422 1047.536Q253.799422 1049.594 250.418422 1049.692Q247.576422 1049.692 245.493922 1048.124Q243.411422 1046.556 243.411422 1042.146Q243.411422 1037.589 245.934922 1035.874Q248.458422 1034.159 253.211422 1034.159H255.465422Q255.710422 1034.159 255.710422 1033.914V1032.689Q255.710422 1031.366 254.999922 1030.5085Q254.289422 1029.651 253.211422 1029.651Q252.378422 1029.651 251.814922 1030.1655Q251.251422 1030.68 251.104422 1031.611Q251.055422 1032.199 250.467422 1032.199L244.587422 1032.15Q243.999422 1032.15 243.999422 1031.562Q244.244422 1027.985 246.792422 1025.8535Q249.340422 1023.722 253.260422 1023.722Q257.425422 1023.722 260.022422 1025.976Q262.619422 1028.23 262.619422 1031.905ZM255.710422 1041.558V1039.255Q255.710422 1039.01 255.465422 1039.01H253.456422Q252.133422 1039.01 251.324922 1039.7695Q250.516422 1040.529 250.516422 1041.852Q250.516422 1043.077 251.128922 1043.714Q251.741422 1044.351 252.770422 1044.351Q253.897422 1044.351 254.803922 1043.5915Q255.710422 1042.832 255.710422 1041.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M284.375422 1032.101V1048.712Q284.375422 1048.957 284.203922 1049.1285Q284.032422 1049.3 283.787422 1049.3H278.054422Q277.809422 1049.3 277.637922 1049.1285Q277.466422 1048.957 277.466422 1048.712V1032.64Q277.466422 1031.219 276.902922 1030.435Q276.339422 1029.651 275.261422 1029.651Q274.134422 1029.651 273.521922 1030.4595Q272.909422 1031.268 272.909422 1032.738V1048.712Q272.909422 1048.957 272.737922 1049.1285Q272.566422 1049.3 272.321422 1049.3H266.588422Q266.343422 1049.3 266.171922 1049.1285Q266.000422 1048.957 266.000422 1048.712V1024.702Q266.000422 1024.457 266.171922 1024.2855Q266.343422 1024.114 266.588422 1024.114H272.321422Q272.566422 1024.114 272.737922 1024.2855Q272.909422 1024.457 272.909422 1024.702V1025.633Q272.909422 1025.78 273.031922 1025.78Q273.154422 1025.78 273.350422 1025.584Q274.918422 1023.722 277.711422 1023.722Q281.043422 1023.722 282.709422 1025.927Q284.375422 1028.132 284.375422 1032.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M310.884422 1015H316.617422Q316.862422 1015 317.033922 1015.1715Q317.205422 1015.343 317.205422 1015.588V1048.712Q317.205422 1048.957 317.033922 1049.1285Q316.862422 1049.3 316.617422 1049.3H310.884422Q310.639422 1049.3 310.467922 1049.1285Q310.296422 1048.957 310.296422 1048.712V1035.335Q310.296422 1035.09 310.051422 1035.09H305.151422Q304.906422 1035.09 304.906422 1035.335V1048.712Q304.906422 1048.957 304.734922 1049.1285Q304.563422 1049.3 304.318422 1049.3H298.585422Q298.340422 1049.3 298.168922 1049.1285Q297.997422 1048.957 297.997422 1048.712V1015.588Q297.997422 1015.343 298.168922 1015.1715Q298.340422 1015 298.585422 1015H304.318422Q304.563422 1015 304.734922 1015.1715Q304.906422 1015.343 304.906422 1015.588V1028.916Q304.906422 1029.161 305.151422 1029.161H310.051422Q310.296422 1029.161 310.296422 1028.916V1015.588Q310.296422 1015.343 310.467922 1015.1715Q310.639422 1015 310.884422 1015Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M338.814422 1038.863H328.034422Q327.789422 1038.863 327.789422 1039.108V1040.921Q327.789422 1042.146 328.450922 1042.9545Q329.112422 1043.763 330.141422 1043.763Q331.072422 1043.763 331.660422 1043.1505Q332.248422 1042.538 332.444422 1041.607Q332.591422 1041.117 333.081422 1041.117L338.716422 1041.411Q338.961422 1041.411 339.132922 1041.5825Q339.304422 1041.754 339.255422 1042.048Q338.912422 1045.821 336.633922 1047.7565Q334.355422 1049.692 330.141422 1049.692Q325.780422 1049.692 323.330422 1047.5115Q320.880422 1045.331 320.880422 1041.46V1031.954Q320.880422 1028.23 323.354922 1025.976Q325.829422 1023.722 330.141422 1023.722Q334.453422 1023.722 336.927922 1025.976Q339.402422 1028.23 339.402422 1031.954V1038.275Q339.402422 1038.52 339.230922 1038.6915Q339.059422 1038.863 338.814422 1038.863ZM327.789422 1032.444V1034.355Q327.789422 1034.6 328.034422 1034.6H332.248422Q332.493422 1034.6 332.493422 1034.355V1032.444Q332.493422 1031.219 331.831922 1030.435Q331.170422 1029.651 330.141422 1029.651Q329.112422 1029.651 328.450922 1030.435Q327.789422 1031.219 327.789422 1032.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M355.915422 1024.31Q356.307422 1024.555 356.209422 1025.045L355.278422 1030.778Q355.229422 1031.317 354.592422 1031.17Q354.053422 1030.974 353.269422 1030.974Q352.534422 1030.974 351.995422 1031.17Q350.868422 1031.366 350.182422 1032.5175Q349.496422 1033.669 349.496422 1035.188V1048.663Q349.496422 1048.908 349.324922 1049.0795Q349.153422 1049.251 348.908422 1049.251H343.175422Q342.930422 1049.251 342.758922 1049.0795Q342.587422 1048.908 342.587422 1048.663V1024.702Q342.587422 1024.457 342.758922 1024.2855Q342.930422 1024.114 343.175422 1024.114H348.908422Q349.153422 1024.114 349.324922 1024.2855Q349.496422 1024.457 349.496422 1024.702V1026.613Q349.496422 1026.809 349.569922 1026.8335Q349.643422 1026.858 349.741422 1026.711Q351.064422 1023.82 353.857422 1023.82Q355.180422 1023.82 355.915422 1024.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M358.071422 1017.401Q358.071422 1015.686 359.149422 1014.608Q360.227422 1013.53 361.942422 1013.53Q363.657422 1013.53 364.710922 1014.608Q365.764422 1015.686 365.764422 1017.401Q365.764422 1019.067 364.686422 1020.1695Q363.608422 1021.272 361.942422 1021.272Q360.276422 1021.272 359.173922 1020.1695Q358.071422 1019.067 358.071422 1017.401ZM358.561422 1048.712V1024.702Q358.561422 1024.457 358.732922 1024.2855Q358.904422 1024.114 359.149422 1024.114H364.882422Q365.127422 1024.114 365.298922 1024.2855Q365.470422 1024.457 365.470422 1024.702V1048.712Q365.470422 1048.957 365.298922 1049.1285Q365.127422 1049.3 364.882422 1049.3H359.149422Q358.904422 1049.3 358.732922 1049.1285Q358.561422 1048.957 358.561422 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M380.072422 1028.965H377.328422Q377.083422 1028.965 377.083422 1029.21V1040.872Q377.083422 1042.293 377.622422 1042.832Q378.161422 1043.371 379.239422 1043.322H379.582422Q379.827422 1043.322 379.998922 1043.4935Q380.170422 1043.665 380.170422 1043.91V1048.712Q380.170422 1048.957 379.998922 1049.1285Q379.827422 1049.3 379.582422 1049.3H377.622422Q374.045422 1049.3 372.232422 1048.0995Q370.419422 1046.899 370.419422 1043.518V1029.21Q370.419422 1028.965 370.174422 1028.965H368.557422Q368.312422 1028.965 368.140922 1028.7935Q367.969422 1028.622 367.969422 1028.377V1024.702Q367.969422 1024.457 368.140922 1024.2855Q368.312422 1024.114 368.557422 1024.114H370.174422Q370.419422 1024.114 370.419422 1023.869V1018.43Q370.419422 1018.185 370.590922 1018.0135Q370.762422 1017.842 371.007422 1017.842H376.495422Q376.740422 1017.842 376.911922 1018.0135Q377.083422 1018.185 377.083422 1018.43V1023.869Q377.083422 1024.114 377.328422 1024.114H380.072422Q380.317422 1024.114 380.488922 1024.2855Q380.660422 1024.457 380.660422 1024.702V1028.377Q380.660422 1028.622 380.488922 1028.7935Q380.317422 1028.965 380.072422 1028.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M401.926422 1031.905V1048.712Q401.926422 1048.957 401.754922 1049.1285Q401.583422 1049.3 401.338422 1049.3H395.605422Q395.360422 1049.3 395.188922 1049.1285Q395.017422 1048.957 395.017422 1048.712V1047.634Q395.017422 1047.487 394.919422 1047.438Q394.821422 1047.389 394.723422 1047.536Q393.106422 1049.594 389.725422 1049.692Q386.883422 1049.692 384.800922 1048.124Q382.718422 1046.556 382.718422 1042.146Q382.718422 1037.589 385.241922 1035.874Q387.765422 1034.159 392.518422 1034.159H394.772422Q395.017422 1034.159 395.017422 1033.914V1032.689Q395.017422 1031.366 394.306922 1030.5085Q393.596422 1029.651 392.518422 1029.651Q391.685422 1029.651 391.121922 1030.1655Q390.558422 1030.68 390.411422 1031.611Q390.362422 1032.199 389.774422 1032.199L383.894422 1032.15Q383.306422 1032.15 383.306422 1031.562Q383.551422 1027.985 386.099422 1025.8535Q388.647422 1023.722 392.567422 1023.722Q396.732422 1023.722 399.329422 1025.976Q401.926422 1028.23 401.926422 1031.905ZM395.017422 1041.558V1039.255Q395.017422 1039.01 394.772422 1039.01H392.763422Q391.440422 1039.01 390.631922 1039.7695Q389.823422 1040.529 389.823422 1041.852Q389.823422 1043.077 390.435922 1043.714Q391.048422 1044.351 392.077422 1044.351Q393.204422 1044.351 394.110922 1043.5915Q395.017422 1042.832 395.017422 1041.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M417.116422 1024.114H422.849422Q423.094422 1024.114 423.265922 1024.2855Q423.437422 1024.457 423.437422 1024.702V1048.124Q423.437422 1053.563 420.864922 1056.503Q418.292422 1059.443 411.628422 1059.443Q410.305422 1059.443 409.570422 1059.394Q408.982422 1059.345 408.982422 1058.757V1053.955Q408.982422 1053.318 409.619422 1053.416Q412.510422 1053.514 414.004922 1052.8525Q415.499422 1052.191 416.013922 1050.868Q416.528422 1049.545 416.528422 1047.389Q416.528422 1047.242 416.430422 1047.242Q416.332422 1047.242 416.234422 1047.389Q415.352422 1048.565 414.102922 1049.0305Q412.853422 1049.496 411.677422 1049.496Q408.296422 1049.496 406.630422 1047.3155Q404.964422 1045.135 404.964422 1041.264V1031.954Q404.964422 1027.985 406.654922 1025.8535Q408.345422 1023.722 411.677422 1023.722Q414.666422 1023.722 416.234422 1025.927Q416.332422 1026.074 416.430422 1026.025Q416.528422 1025.976 416.528422 1025.829V1024.702Q416.528422 1024.457 416.699922 1024.2855Q416.871422 1024.114 417.116422 1024.114ZM416.528422 1040.725V1032.444Q416.528422 1031.219 415.866922 1030.435Q415.205422 1029.651 414.176422 1029.651Q413.147422 1029.651 412.510422 1030.435Q411.873422 1031.219 411.873422 1032.444V1040.725Q411.873422 1041.95 412.510422 1042.734Q413.147422 1043.518 414.176422 1043.518Q415.205422 1043.518 415.866922 1042.734Q416.528422 1041.95 416.528422 1040.725Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M444.507422 1038.863H433.727422Q433.482422 1038.863 433.482422 1039.108V1040.921Q433.482422 1042.146 434.143922 1042.9545Q434.805422 1043.763 435.834422 1043.763Q436.765422 1043.763 437.353422 1043.1505Q437.941422 1042.538 438.137422 1041.607Q438.284422 1041.117 438.774422 1041.117L444.409422 1041.411Q444.654422 1041.411 444.825922 1041.5825Q444.997422 1041.754 444.948422 1042.048Q444.605422 1045.821 442.326922 1047.7565Q440.048422 1049.692 435.834422 1049.692Q431.473422 1049.692 429.023422 1047.5115Q426.573422 1045.331 426.573422 1041.46V1031.954Q426.573422 1028.23 429.047922 1025.976Q431.522422 1023.722 435.834422 1023.722Q440.146422 1023.722 442.620922 1025.976Q445.095422 1028.23 445.095422 1031.954V1038.275Q445.095422 1038.52 444.923922 1038.6915Q444.752422 1038.863 444.507422 1038.863ZM433.482422 1032.444V1034.355Q433.482422 1034.6 433.727422 1034.6H437.941422Q438.186422 1034.6 438.186422 1034.355V1032.444Q438.186422 1031.219 437.524922 1030.435Q436.863422 1029.651 435.834422 1029.651Q434.805422 1029.651 434.143922 1030.435Q433.482422 1031.219 433.482422 1032.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M457.737422 1041.46V1031.954Q457.737422 1028.23 460.236422 1025.976Q462.735422 1023.722 467.047422 1023.722Q471.408422 1023.722 473.907422 1025.976Q476.406422 1028.23 476.406422 1031.954V1041.46Q476.406422 1045.282 473.931922 1047.487Q471.457422 1049.692 467.047422 1049.692Q462.686422 1049.692 460.211922 1047.487Q457.737422 1045.282 457.737422 1041.46ZM469.497422 1040.921V1032.444Q469.497422 1031.219 468.811422 1030.435Q468.125422 1029.651 467.047422 1029.651Q465.969422 1029.651 465.307922 1030.435Q464.646422 1031.219 464.646422 1032.444V1040.921Q464.646422 1042.146 465.307922 1042.93Q465.969422 1043.714 467.047422 1043.714Q468.125422 1043.714 468.811422 1042.93Q469.497422 1042.146 469.497422 1040.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M498.113422 1032.101V1048.712Q498.113422 1048.957 497.941922 1049.1285Q497.770422 1049.3 497.525422 1049.3H491.792422Q491.547422 1049.3 491.375922 1049.1285Q491.204422 1048.957 491.204422 1048.712V1032.64Q491.204422 1031.219 490.640922 1030.435Q490.077422 1029.651 488.999422 1029.651Q487.872422 1029.651 487.259922 1030.4595Q486.647422 1031.268 486.647422 1032.738V1048.712Q486.647422 1048.957 486.475922 1049.1285Q486.304422 1049.3 486.059422 1049.3H480.326422Q480.081422 1049.3 479.909922 1049.1285Q479.738422 1048.957 479.738422 1048.712V1024.702Q479.738422 1024.457 479.909922 1024.2855Q480.081422 1024.114 480.326422 1024.114H486.059422Q486.304422 1024.114 486.475922 1024.2855Q486.647422 1024.457 486.647422 1024.702V1025.633Q486.647422 1025.78 486.769922 1025.78Q486.892422 1025.78 487.088422 1025.584Q488.656422 1023.722 491.449422 1023.722Q494.781422 1023.722 496.447422 1025.927Q498.113422 1028.132 498.113422 1032.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M501.445422 1048.712V1015.588Q501.445422 1015.343 501.616922 1015.1715Q501.788422 1015 502.033422 1015H507.766422Q508.011422 1015 508.182922 1015.1715Q508.354422 1015.343 508.354422 1015.588V1048.712Q508.354422 1048.957 508.182922 1049.1285Q508.011422 1049.3 507.766422 1049.3H502.033422Q501.788422 1049.3 501.616922 1049.1285Q501.445422 1048.957 501.445422 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M511.588422 1058.463V1053.955Q511.588422 1053.367 512.029422 1053.367Q514.577422 1053.318 515.655422 1052.5585Q516.733422 1051.799 516.880422 1049.447L516.831422 1049.153L510.657422 1024.702V1024.506Q510.657422 1024.065 511.196422 1024.065H517.370422Q517.958422 1024.065 518.007422 1024.604L520.261422 1039.157Q520.310422 1039.353 520.408422 1039.353Q520.506422 1039.353 520.555422 1039.157L522.711422 1024.604Q522.760422 1024.065 523.348422 1024.065L529.522422 1024.163Q530.208422 1024.163 530.061422 1024.8L523.593422 1050.231Q522.613422 1053.808 521.510922 1055.5965Q520.408422 1057.385 518.276922 1058.218Q516.145422 1059.051 512.127422 1059.051H511.882422Q511.784422 1059.051 511.686422 1058.8795Q511.588422 1058.708 511.588422 1058.463Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M532.364422 1045.625Q532.364422 1043.91 533.442422 1042.832Q534.520422 1041.754 536.235422 1041.754Q537.950422 1041.754 539.028422 1042.832Q540.106422 1043.91 540.106422 1045.625Q540.106422 1047.291 539.003922 1048.3935Q537.901422 1049.496 536.235422 1049.496Q534.569422 1049.496 533.466922 1048.3935Q532.364422 1047.291 532.364422 1045.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M627.918578 1025.388Q627.918578 1029.945 625.468578 1032.689Q623.018578 1035.433 619.049578 1035.433H615.374578Q615.129578 1035.433 615.129578 1035.678V1048.712Q615.129578 1048.957 614.958078 1049.1285Q614.786578 1049.3 614.541578 1049.3H608.808578Q608.563578 1049.3 608.392078 1049.1285Q608.220578 1048.957 608.220578 1048.712V1015.539Q608.220578 1015.294 608.392078 1015.1225Q608.563578 1014.951 608.808578 1014.951H618.706578Q621.401578 1014.951 623.508578 1016.274Q625.615578 1017.597 626.767078 1019.9735Q627.918578 1022.35 627.918578 1025.388ZM621.009578 1025.535Q621.009578 1023.379 620.054078 1022.154Q619.098578 1020.929 617.530578 1020.929H615.374578Q615.129578 1020.929 615.129578 1021.174V1029.798Q615.129578 1030.043 615.374578 1030.043H617.530578Q619.098578 1030.043 620.054078 1028.8425Q621.009578 1027.642 621.009578 1025.535Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M649.135578 1032.101V1048.712Q649.135578 1048.957 648.964078 1049.1285Q648.792578 1049.3 648.547578 1049.3H642.814578Q642.569578 1049.3 642.398078 1049.1285Q642.226578 1048.957 642.226578 1048.712V1032.64Q642.226578 1031.219 641.663078 1030.435Q641.099578 1029.651 640.021578 1029.651Q638.894578 1029.651 638.282078 1030.4595Q637.669578 1031.268 637.669578 1032.738V1048.712Q637.669578 1048.957 637.498078 1049.1285Q637.326578 1049.3 637.081578 1049.3H631.348578Q631.103578 1049.3 630.932078 1049.1285Q630.760578 1048.957 630.760578 1048.712V1015.588Q630.760578 1015.343 630.932078 1015.1715Q631.103578 1015 631.348578 1015H637.081578Q637.326578 1015 637.498078 1015.1715Q637.669578 1015.343 637.669578 1015.588V1025.633Q637.669578 1025.78 637.792078 1025.78Q637.914578 1025.78 638.110578 1025.584Q639.678578 1023.722 642.471578 1023.722Q645.803578 1023.722 647.469578 1025.927Q649.135578 1028.132 649.135578 1032.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M652.369578 1058.463V1053.955Q652.369578 1053.367 652.810578 1053.367Q655.358578 1053.318 656.436578 1052.5585Q657.514578 1051.799 657.661578 1049.447L657.612578 1049.153L651.438578 1024.702V1024.506Q651.438578 1024.065 651.977578 1024.065H658.151578Q658.739578 1024.065 658.788578 1024.604L661.042578 1039.157Q661.091578 1039.353 661.189578 1039.353Q661.287578 1039.353 661.336578 1039.157L663.492578 1024.604Q663.541578 1024.065 664.129578 1024.065L670.303578 1024.163Q670.989578 1024.163 670.842578 1024.8L664.374578 1050.231Q663.394578 1053.808 662.292078 1055.5965Q661.189578 1057.385 659.058078 1058.218Q656.926578 1059.051 652.908578 1059.051H652.663578Q652.565578 1059.051 652.467578 1058.8795Q652.369578 1058.708 652.369578 1058.463Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M672.704578 1042.342V1041.999Q672.704578 1041.754 672.876078 1041.5825Q673.047578 1041.411 673.292578 1041.411H678.682578Q678.927578 1041.411 679.099078 1041.5825Q679.270578 1041.754 679.270578 1041.999V1042.146Q679.270578 1043.175 680.005578 1043.8365Q680.740578 1044.498 681.818578 1044.498Q682.798578 1044.498 683.362078 1043.9345Q683.925578 1043.371 683.925578 1042.489Q683.925578 1041.411 682.994578 1040.7985Q682.063578 1040.186 680.912078 1039.7695Q679.760578 1039.353 679.319578 1039.206Q676.624578 1038.226 674.787078 1036.4865Q672.949578 1034.747 672.949578 1031.464Q672.949578 1027.887 675.301578 1025.829Q677.653578 1023.771 681.573578 1023.771Q685.640578 1023.771 688.017078 1025.927Q690.393578 1028.083 690.393578 1031.758Q690.393578 1032.003 690.222078 1032.1745Q690.050578 1032.346 689.805578 1032.346H684.562578Q684.317578 1032.346 684.146078 1032.1745Q683.974578 1032.003 683.974578 1031.758V1031.366Q683.974578 1030.386 683.362078 1029.7735Q682.749578 1029.161 681.769578 1029.161Q680.740578 1029.161 680.152578 1029.8225Q679.564578 1030.484 679.564578 1031.366Q679.564578 1032.542 680.569078 1033.2035Q681.573578 1033.865 683.631578 1034.649Q685.738578 1035.433 687.233078 1036.2415Q688.727578 1037.05 689.805578 1038.5445Q690.883578 1040.039 690.883578 1042.293Q690.883578 1045.674 688.409078 1047.6585Q685.934578 1049.643 681.818578 1049.643Q677.653578 1049.643 675.179078 1047.6585Q672.704578 1045.674 672.704578 1042.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M693.186578 1017.401Q693.186578 1015.686 694.264578 1014.608Q695.342578 1013.53 697.057578 1013.53Q698.772578 1013.53 699.826078 1014.608Q700.879578 1015.686 700.879578 1017.401Q700.879578 1019.067 699.801578 1020.1695Q698.723578 1021.272 697.057578 1021.272Q695.391578 1021.272 694.289078 1020.1695Q693.186578 1019.067 693.186578 1017.401ZM693.676578 1048.712V1024.702Q693.676578 1024.457 693.848078 1024.2855Q694.019578 1024.114 694.264578 1024.114H699.997578Q700.242578 1024.114 700.414078 1024.2855Q700.585578 1024.457 700.585578 1024.702V1048.712Q700.585578 1048.957 700.414078 1049.1285Q700.242578 1049.3 699.997578 1049.3H694.264578Q694.019578 1049.3 693.848078 1049.1285Q693.676578 1048.957 693.676578 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M703.966578 1041.46V1031.954Q703.966578 1028.23 706.441078 1025.976Q708.915578 1023.722 713.227578 1023.722Q717.539578 1023.722 720.014078 1025.927Q722.488578 1028.132 722.488578 1031.66V1032.542Q722.488578 1032.787 722.317078 1032.9585Q722.145578 1033.13 721.900578 1033.13L716.167578 1033.375Q715.579578 1033.375 715.579578 1032.787V1032.199Q715.579578 1031.121 714.918078 1030.386Q714.256578 1029.651 713.227578 1029.651Q712.149578 1029.651 711.512578 1030.435Q710.875578 1031.219 710.875578 1032.493V1040.921Q710.875578 1042.195 711.512578 1042.979Q712.149578 1043.763 713.227578 1043.763Q714.256578 1043.763 714.918078 1043.0035Q715.579578 1042.244 715.579578 1041.215V1040.578Q715.579578 1040.333 715.751078 1040.1615Q715.922578 1039.99 716.167578 1039.99L721.900578 1040.039Q722.145578 1040.039 722.317078 1040.2105Q722.488578 1040.382 722.488578 1040.627V1041.754Q722.488578 1045.38 720.014078 1047.536Q717.539578 1049.692 713.227578 1049.692Q708.915578 1049.692 706.441078 1047.487Q703.966578 1045.282 703.966578 1041.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M744.048578 1031.905V1048.712Q744.048578 1048.957 743.877078 1049.1285Q743.705578 1049.3 743.460578 1049.3H737.727578Q737.482578 1049.3 737.311078 1049.1285Q737.139578 1048.957 737.139578 1048.712V1047.634Q737.139578 1047.487 737.041578 1047.438Q736.943578 1047.389 736.845578 1047.536Q735.228578 1049.594 731.847578 1049.692Q729.005578 1049.692 726.923078 1048.124Q724.840578 1046.556 724.840578 1042.146Q724.840578 1037.589 727.364078 1035.874Q729.887578 1034.159 734.640578 1034.159H736.894578Q737.139578 1034.159 737.139578 1033.914V1032.689Q737.139578 1031.366 736.429078 1030.5085Q735.718578 1029.651 734.640578 1029.651Q733.807578 1029.651 733.244078 1030.1655Q732.680578 1030.68 732.533578 1031.611Q732.484578 1032.199 731.896578 1032.199L726.016578 1032.15Q725.428578 1032.15 725.428578 1031.562Q725.673578 1027.985 728.221578 1025.8535Q730.769578 1023.722 734.689578 1023.722Q738.854578 1023.722 741.451578 1025.976Q744.048578 1028.23 744.048578 1031.905ZM737.139578 1041.558V1039.255Q737.139578 1039.01 736.894578 1039.01H734.885578Q733.562578 1039.01 732.754078 1039.7695Q731.945578 1040.529 731.945578 1041.852Q731.945578 1043.077 732.558078 1043.714Q733.170578 1044.351 734.199578 1044.351Q735.326578 1044.351 736.233078 1043.5915Q737.139578 1042.832 737.139578 1041.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M747.233578 1048.712V1015.588Q747.233578 1015.343 747.405078 1015.1715Q747.576578 1015 747.821578 1015H753.554578Q753.799578 1015 753.971078 1015.1715Q754.142578 1015.343 754.142578 1015.588V1048.712Q754.142578 1048.957 753.971078 1049.1285Q753.799578 1049.3 753.554578 1049.3H747.821578Q747.576578 1049.3 747.405078 1049.1285Q747.233578 1048.957 747.233578 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M785.943578 1031.905V1048.712Q785.943578 1048.957 785.772078 1049.1285Q785.600578 1049.3 785.355578 1049.3H779.622578Q779.377578 1049.3 779.206078 1049.1285Q779.034578 1048.957 779.034578 1048.712V1047.634Q779.034578 1047.487 778.936578 1047.438Q778.838578 1047.389 778.740578 1047.536Q777.123578 1049.594 773.742578 1049.692Q770.900578 1049.692 768.818078 1048.124Q766.735578 1046.556 766.735578 1042.146Q766.735578 1037.589 769.259078 1035.874Q771.782578 1034.159 776.535578 1034.159H778.789578Q779.034578 1034.159 779.034578 1033.914V1032.689Q779.034578 1031.366 778.324078 1030.5085Q777.613578 1029.651 776.535578 1029.651Q775.702578 1029.651 775.139078 1030.1655Q774.575578 1030.68 774.428578 1031.611Q774.379578 1032.199 773.791578 1032.199L767.911578 1032.15Q767.323578 1032.15 767.323578 1031.562Q767.568578 1027.985 770.116578 1025.8535Q772.664578 1023.722 776.584578 1023.722Q780.749578 1023.722 783.346578 1025.976Q785.943578 1028.23 785.943578 1031.905ZM779.034578 1041.558V1039.255Q779.034578 1039.01 778.789578 1039.01H776.780578Q775.457578 1039.01 774.649078 1039.7695Q773.840578 1040.529 773.840578 1041.852Q773.840578 1043.077 774.453078 1043.714Q775.065578 1044.351 776.094578 1044.351Q777.221578 1044.351 778.128078 1043.5915Q779.034578 1042.832 779.034578 1041.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M800.202578 1028.965H797.458578Q797.213578 1028.965 797.213578 1029.21V1040.872Q797.213578 1042.293 797.752578 1042.832Q798.291578 1043.371 799.369578 1043.322H799.712578Q799.957578 1043.322 800.129078 1043.4935Q800.300578 1043.665 800.300578 1043.91V1048.712Q800.300578 1048.957 800.129078 1049.1285Q799.957578 1049.3 799.712578 1049.3H797.752578Q794.175578 1049.3 792.362578 1048.0995Q790.549578 1046.899 790.549578 1043.518V1029.21Q790.549578 1028.965 790.304578 1028.965H788.687578Q788.442578 1028.965 788.271078 1028.7935Q788.099578 1028.622 788.099578 1028.377V1024.702Q788.099578 1024.457 788.271078 1024.2855Q788.442578 1024.114 788.687578 1024.114H790.304578Q790.549578 1024.114 790.549578 1023.869V1018.43Q790.549578 1018.185 790.721078 1018.0135Q790.892578 1017.842 791.137578 1017.842H796.625578Q796.870578 1017.842 797.042078 1018.0135Q797.213578 1018.185 797.213578 1018.43V1023.869Q797.213578 1024.114 797.458578 1024.114H800.202578Q800.447578 1024.114 800.619078 1024.2855Q800.790578 1024.457 800.790578 1024.702V1028.377Q800.790578 1028.622 800.619078 1028.7935Q800.447578 1028.965 800.202578 1028.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M814.461578 1028.965H811.717578Q811.472578 1028.965 811.472578 1029.21V1040.872Q811.472578 1042.293 812.011578 1042.832Q812.550578 1043.371 813.628578 1043.322H813.971578Q814.216578 1043.322 814.388078 1043.4935Q814.559578 1043.665 814.559578 1043.91V1048.712Q814.559578 1048.957 814.388078 1049.1285Q814.216578 1049.3 813.971578 1049.3H812.011578Q808.434578 1049.3 806.621578 1048.0995Q804.808578 1046.899 804.808578 1043.518V1029.21Q804.808578 1028.965 804.563578 1028.965H802.946578Q802.701578 1028.965 802.530078 1028.7935Q802.358578 1028.622 802.358578 1028.377V1024.702Q802.358578 1024.457 802.530078 1024.2855Q802.701578 1024.114 802.946578 1024.114H804.563578Q804.808578 1024.114 804.808578 1023.869V1018.43Q804.808578 1018.185 804.980078 1018.0135Q805.151578 1017.842 805.396578 1017.842H810.884578Q811.129578 1017.842 811.301078 1018.0135Q811.472578 1018.185 811.472578 1018.43V1023.869Q811.472578 1024.114 811.717578 1024.114H814.461578Q814.706578 1024.114 814.878078 1024.2855Q815.049578 1024.457 815.049578 1024.702V1028.377Q815.049578 1028.622 814.878078 1028.7935Q814.706578 1028.965 814.461578 1028.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M836.315578 1031.905V1048.712Q836.315578 1048.957 836.144078 1049.1285Q835.972578 1049.3 835.727578 1049.3H829.994578Q829.749578 1049.3 829.578078 1049.1285Q829.406578 1048.957 829.406578 1048.712V1047.634Q829.406578 1047.487 829.308578 1047.438Q829.210578 1047.389 829.112578 1047.536Q827.495578 1049.594 824.114578 1049.692Q821.272578 1049.692 819.190078 1048.124Q817.107578 1046.556 817.107578 1042.146Q817.107578 1037.589 819.631078 1035.874Q822.154578 1034.159 826.907578 1034.159H829.161578Q829.406578 1034.159 829.406578 1033.914V1032.689Q829.406578 1031.366 828.696078 1030.5085Q827.985578 1029.651 826.907578 1029.651Q826.074578 1029.651 825.511078 1030.1655Q824.947578 1030.68 824.800578 1031.611Q824.751578 1032.199 824.163578 1032.199L818.283578 1032.15Q817.695578 1032.15 817.695578 1031.562Q817.940578 1027.985 820.488578 1025.8535Q823.036578 1023.722 826.956578 1023.722Q831.121578 1023.722 833.718578 1025.976Q836.315578 1028.23 836.315578 1031.905ZM829.406578 1041.558V1039.255Q829.406578 1039.01 829.161578 1039.01H827.152578Q825.829578 1039.01 825.021078 1039.7695Q824.212578 1040.529 824.212578 1041.852Q824.212578 1043.077 824.825078 1043.714Q825.437578 1044.351 826.466578 1044.351Q827.593578 1044.351 828.500078 1043.5915Q829.406578 1042.832 829.406578 1041.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M839.353578 1041.46V1031.954Q839.353578 1028.23 841.828078 1025.976Q844.302578 1023.722 848.614578 1023.722Q852.926578 1023.722 855.401078 1025.927Q857.875578 1028.132 857.875578 1031.66V1032.542Q857.875578 1032.787 857.704078 1032.9585Q857.532578 1033.13 857.287578 1033.13L851.554578 1033.375Q850.966578 1033.375 850.966578 1032.787V1032.199Q850.966578 1031.121 850.305078 1030.386Q849.643578 1029.651 848.614578 1029.651Q847.536578 1029.651 846.899578 1030.435Q846.262578 1031.219 846.262578 1032.493V1040.921Q846.262578 1042.195 846.899578 1042.979Q847.536578 1043.763 848.614578 1043.763Q849.643578 1043.763 850.305078 1043.0035Q850.966578 1042.244 850.966578 1041.215V1040.578Q850.966578 1040.333 851.138078 1040.1615Q851.309578 1039.99 851.554578 1039.99L857.287578 1040.039Q857.532578 1040.039 857.704078 1040.2105Q857.875578 1040.382 857.875578 1040.627V1041.754Q857.875578 1045.38 855.401078 1047.536Q852.926578 1049.692 848.614578 1049.692Q844.302578 1049.692 841.828078 1047.487Q839.353578 1045.282 839.353578 1041.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M860.962578 1048.712V1015.588Q860.962578 1015.343 861.134078 1015.1715Q861.305578 1015 861.550578 1015H867.283578Q867.528578 1015 867.700078 1015.1715Q867.871578 1015.343 867.871578 1015.588V1031.807Q867.871578 1032.003 867.969578 1032.0275Q868.067578 1032.052 868.165578 1031.905L872.428578 1024.506Q872.624578 1024.114 873.163578 1024.114H879.043578Q879.386578 1024.114 879.509078 1024.31Q879.631578 1024.506 879.435578 1024.8L874.143578 1033.032Q874.045578 1033.228 874.094578 1033.375L880.072578 1048.614Q880.121578 1048.712 880.121578 1048.859Q880.121578 1049.3 879.582578 1049.3H873.653578Q873.163578 1049.3 873.016578 1048.81L869.880578 1039.108Q869.831578 1038.961 869.733578 1038.9365Q869.635578 1038.912 869.586578 1039.059L867.969578 1041.607Q867.871578 1041.803 867.871578 1041.901V1048.712Q867.871578 1048.957 867.700078 1049.1285Q867.528578 1049.3 867.283578 1049.3H861.550578Q861.305578 1049.3 861.134078 1049.1285Q860.962578 1048.957 860.962578 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M882.718578 1045.625Q882.718578 1043.91 883.796578 1042.832Q884.874578 1041.754 886.589578 1041.754Q888.304578 1041.754 889.382578 1042.832Q890.460578 1043.91 890.460578 1045.625Q890.460578 1047.291 889.358078 1048.3935Q888.255578 1049.496 886.589578 1049.496Q884.923578 1049.496 883.821078 1048.3935Q882.718578 1047.291 882.718578 1045.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M132.7862 1107.712V1074.588Q132.7862 1074.343 132.9577 1074.1715Q133.1292 1074 133.3742 1074H142.2432Q146.7022 1074 149.3972 1076.597Q152.0922 1079.194 152.0922 1083.506V1098.794Q152.0922 1103.106 149.3972 1105.703Q146.7022 1108.3 142.2432 1108.3H133.3742Q133.1292 1108.3 132.9577 1108.1285Q132.7862 1107.957 132.7862 1107.712ZM139.9402 1102.371 142.1452 1102.322Q143.4682 1102.273 144.3012 1101.195Q145.1342 1100.117 145.1832 1098.353V1083.947Q145.1832 1082.085 144.3502 1081.007Q143.5172 1079.929 142.0962 1079.929H139.9402Q139.6952 1079.929 139.6952 1080.174V1102.126Q139.6952 1102.371 139.9402 1102.371Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M169.8792 1107.761 169.0952 1103.057Q169.0952 1102.812 168.8012 1102.812H162.5782Q162.2842 1102.812 162.2842 1103.057L161.5002 1107.761Q161.4512 1108.3 160.8632 1108.3H155.1302Q154.4932 1108.3 154.6402 1107.663L161.8432 1074.539Q161.9412 1074 162.4802 1074H169.0952Q169.6342 1074 169.7322 1074.539L176.8862 1107.663L176.9352 1107.859Q176.9352 1108.3 176.3962 1108.3H170.5162Q169.9282 1108.3 169.8792 1107.761ZM163.4602 1097.471H167.8702Q168.1152 1097.471 168.0662 1097.226L165.7632 1083.849Q165.7142 1083.702 165.6162 1083.702Q165.5182 1083.702 165.4692 1083.849L163.2642 1097.226Q163.2642 1097.471 163.4602 1097.471Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M196.1432 1074H201.8272Q202.0722 1074 202.2437 1074.1715Q202.4152 1074.343 202.4152 1074.588V1107.712Q202.4152 1107.957 202.2437 1108.1285Q202.0722 1108.3 201.8272 1108.3H196.0942Q195.8492 1108.3 195.6777 1108.1285Q195.5062 1107.957 195.5062 1107.712V1085.711Q195.5062 1085.515 195.4082 1085.515Q195.3102 1085.515 195.2122 1085.662L191.3902 1092.424Q191.1452 1092.816 190.9982 1092.816Q190.8512 1092.816 190.6062 1092.424L186.7842 1085.662Q186.6862 1085.515 186.5882 1085.515Q186.4902 1085.515 186.4902 1085.711V1107.712Q186.4902 1107.957 186.3187 1108.1285Q186.1472 1108.3 185.9022 1108.3H180.1692Q179.9242 1108.3 179.7527 1108.1285Q179.5812 1107.957 179.5812 1107.712V1074.588Q179.5812 1074.343 179.7527 1074.1715Q179.9242 1074 180.1692 1074H185.8042Q186.2942 1074 186.5392 1074.392L190.9002 1082.183Q191.0472 1082.379 191.1942 1082.183L195.4082 1074.392Q195.6042 1074 196.1432 1074Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M220.3492 1107.761 219.5652 1103.057Q219.5652 1102.812 219.2712 1102.812H213.0482Q212.7542 1102.812 212.7542 1103.057L211.9702 1107.761Q211.9212 1108.3 211.3332 1108.3H205.6002Q204.9632 1108.3 205.1102 1107.663L212.3132 1074.539Q212.4112 1074 212.9502 1074H219.5652Q220.1042 1074 220.2022 1074.539L227.3562 1107.663L227.4052 1107.859Q227.4052 1108.3 226.8662 1108.3H220.9862Q220.3982 1108.3 220.3492 1107.761ZM213.9302 1097.471H218.3402Q218.5852 1097.471 218.5362 1097.226L216.2332 1083.849Q216.1842 1083.702 216.0862 1083.702Q215.9882 1083.702 215.9392 1083.849L213.7342 1097.226Q213.7342 1097.471 213.9302 1097.471Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M229.7082 1099.431V1082.869Q229.7082 1078.655 232.3787 1076.1315Q235.0492 1073.608 239.4592 1073.608Q243.8692 1073.608 246.5642 1076.156Q249.2592 1078.704 249.2592 1082.918V1084.78Q249.2592 1085.025 249.0877 1085.1965Q248.9162 1085.368 248.6712 1085.368H242.9382Q242.6932 1085.368 242.5217 1085.1965Q242.3502 1085.025 242.3502 1084.78V1082.82Q242.3502 1081.35 241.5662 1080.4435Q240.7822 1079.537 239.4592 1079.537Q238.1852 1079.537 237.4012 1080.4435Q236.6172 1081.35 236.6172 1082.82V1099.48Q236.6172 1100.95 237.4012 1101.8565Q238.1852 1102.763 239.4592 1102.763Q240.7822 1102.763 241.5662 1101.8565Q242.3502 1100.95 242.3502 1099.48V1095.56Q242.3502 1095.315 242.1052 1095.315H239.9492Q239.7042 1095.315 239.5327 1095.1435Q239.3612 1094.972 239.3612 1094.727V1090.366Q239.3612 1090.121 239.5327 1089.9495Q239.7042 1089.778 239.9492 1089.778H248.6712Q248.9162 1089.778 249.0877 1089.9495Q249.2592 1090.121 249.2592 1090.366V1099.431Q249.2592 1103.645 246.5642 1106.1685Q243.8692 1108.692 239.4592 1108.692Q235.0492 1108.692 232.3787 1106.1685Q229.7082 1103.645 229.7082 1099.431Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M270.4762 1079.929H260.2352Q259.9902 1079.929 259.9902 1080.174V1087.916Q259.9902 1088.161 260.2352 1088.161H266.1152Q266.3602 1088.161 266.5317 1088.3325Q266.7032 1088.504 266.7032 1088.749V1093.502Q266.7032 1093.747 266.5317 1093.9185Q266.3602 1094.09 266.1152 1094.09H260.2352Q259.9902 1094.09 259.9902 1094.335V1102.126Q259.9902 1102.371 260.2352 1102.371H270.4762Q270.7212 1102.371 270.8927 1102.5425Q271.0642 1102.714 271.0642 1102.959V1107.712Q271.0642 1107.957 270.8927 1108.1285Q270.7212 1108.3 270.4762 1108.3H253.6692Q253.4242 1108.3 253.2527 1108.1285Q253.0812 1107.957 253.0812 1107.712V1074.588Q253.0812 1074.343 253.2527 1074.1715Q253.4242 1074 253.6692 1074H270.4762Q270.7212 1074 270.8927 1074.1715Q271.0642 1074.343 271.0642 1074.588V1079.341Q271.0642 1079.586 270.8927 1079.7575Q270.7212 1079.929 270.4762 1079.929Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M275.3272 1088.308Q275.3272 1086.593 276.4052 1085.515Q277.4832 1084.437 279.1982 1084.437Q280.9132 1084.437 281.9912 1085.515Q283.0692 1086.593 283.0692 1088.308Q283.0692 1089.974 281.9667 1091.0765Q280.8642 1092.179 279.1982 1092.179Q277.5322 1092.179 276.4297 1091.0765Q275.3272 1089.974 275.3272 1088.308ZM275.3272 1104.38Q275.3272 1102.665 276.4052 1101.587Q277.4832 1100.509 279.1982 1100.509Q280.9132 1100.509 281.9912 1101.587Q283.0692 1102.665 283.0692 1104.38Q283.0692 1106.046 281.9667 1107.1485Q280.8642 1108.251 279.1982 1108.251Q277.5322 1108.251 276.4297 1107.1485Q275.3272 1106.046 275.3272 1104.38Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M311.5872 1107.761 310.8032 1103.057Q310.8032 1102.812 310.5092 1102.812H304.2862Q303.9922 1102.812 303.9922 1103.057L303.2082 1107.761Q303.1592 1108.3 302.5712 1108.3H296.8382Q296.2012 1108.3 296.3482 1107.663L303.5512 1074.539Q303.6492 1074 304.1882 1074H310.8032Q311.3422 1074 311.4402 1074.539L318.5942 1107.663L318.6432 1107.859Q318.6432 1108.3 318.1042 1108.3H312.2242Q311.6362 1108.3 311.5872 1107.761ZM305.1682 1097.471H309.5782Q309.8232 1097.471 309.7742 1097.226L307.4712 1083.849Q307.4222 1083.702 307.3242 1083.702Q307.2262 1083.702 307.1772 1083.849L304.9722 1097.226Q304.9722 1097.471 305.1682 1097.471Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M341.0362 1074.588V1079.341Q341.0362 1079.586 340.8647 1079.7575Q340.6932 1079.929 340.4482 1079.929H334.3232Q334.0782 1079.929 334.0782 1080.174V1107.712Q334.0782 1107.957 333.9067 1108.1285Q333.7352 1108.3 333.4902 1108.3H327.7572Q327.5122 1108.3 327.3407 1108.1285Q327.1692 1107.957 327.1692 1107.712V1080.174Q327.1692 1079.929 326.9242 1079.929H321.0442Q320.7992 1079.929 320.6277 1079.7575Q320.4562 1079.586 320.4562 1079.341V1074.588Q320.4562 1074.343 320.6277 1074.1715Q320.7992 1074 321.0442 1074H340.4482Q340.6932 1074 340.8647 1074.1715Q341.0362 1074.343 341.0362 1074.588Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M372.3472 1091.052V1095.07Q372.3472 1095.315 372.1757 1095.4865Q372.0042 1095.658 371.7592 1095.658H365.5852Q365.3402 1095.658 365.3402 1095.903V1102.028Q365.3402 1102.273 365.1687 1102.4445Q364.9972 1102.616 364.7522 1102.616H360.7342Q360.4892 1102.616 360.3177 1102.4445Q360.1462 1102.273 360.1462 1102.028V1095.903Q360.1462 1095.658 359.9012 1095.658H353.7762Q353.5312 1095.658 353.3597 1095.4865Q353.1882 1095.315 353.1882 1095.07V1091.052Q353.1882 1090.807 353.3597 1090.6355Q353.5312 1090.464 353.7762 1090.464H359.9012Q360.1462 1090.464 360.1462 1090.219V1084.045Q360.1462 1083.8 360.3177 1083.6285Q360.4892 1083.457 360.7342 1083.457H364.7522Q364.9972 1083.457 365.1687 1083.6285Q365.3402 1083.8 365.3402 1084.045V1090.219Q365.3402 1090.464 365.5852 1090.464H371.7592Q372.0042 1090.464 372.1757 1090.6355Q372.3472 1090.807 372.3472 1091.052Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M377.5412 1107.614 385.5282 1080.223Q385.6262 1079.929 385.3322 1079.929H379.9422Q379.6972 1079.929 379.6972 1080.174V1081.889Q379.6972 1082.134 379.5257 1082.3055Q379.3542 1082.477 379.1092 1082.477H374.6992Q374.4542 1082.477 374.2827 1082.3055Q374.1112 1082.134 374.1112 1081.889L374.1602 1074.588Q374.1602 1074.343 374.3317 1074.1715Q374.5032 1074 374.7482 1074H392.3392Q392.5842 1074 392.7557 1074.1715Q392.9272 1074.343 392.9272 1074.588V1079.586Q392.9272 1079.782 392.8292 1080.272L384.7442 1107.81Q384.5972 1108.3 384.1072 1108.3H378.0312Q377.7372 1108.3 377.5902 1108.104Q377.4432 1107.908 377.5412 1107.614Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M404.3932 1101.342V1100.999Q404.3932 1100.754 404.5647 1100.5825Q404.7362 1100.411 404.9812 1100.411H410.3712Q410.6162 1100.411 410.7877 1100.5825Q410.9592 1100.754 410.9592 1100.999V1101.146Q410.9592 1102.175 411.6942 1102.8365Q412.4292 1103.498 413.5072 1103.498Q414.4872 1103.498 415.0507 1102.9345Q415.6142 1102.371 415.6142 1101.489Q415.6142 1100.411 414.6832 1099.7985Q413.7522 1099.186 412.6007 1098.7695Q411.4492 1098.353 411.0082 1098.206Q408.3132 1097.226 406.4757 1095.4865Q404.6382 1093.747 404.6382 1090.464Q404.6382 1086.887 406.9902 1084.829Q409.3422 1082.771 413.2622 1082.771Q417.3292 1082.771 419.7057 1084.927Q422.0822 1087.083 422.0822 1090.758Q422.0822 1091.003 421.9107 1091.1745Q421.7392 1091.346 421.4942 1091.346H416.2512Q416.0062 1091.346 415.8347 1091.1745Q415.6632 1091.003 415.6632 1090.758V1090.366Q415.6632 1089.386 415.0507 1088.7735Q414.4382 1088.161 413.4582 1088.161Q412.4292 1088.161 411.8412 1088.8225Q411.2532 1089.484 411.2532 1090.366Q411.2532 1091.542 412.2577 1092.2035Q413.2622 1092.865 415.3202 1093.649Q417.4272 1094.433 418.9217 1095.2415Q420.4162 1096.05 421.4942 1097.5445Q422.5722 1099.039 422.5722 1101.293Q422.5722 1104.674 420.0977 1106.6585Q417.6232 1108.643 413.5072 1108.643Q409.3422 1108.643 406.8677 1106.6585Q404.3932 1104.674 404.3932 1101.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M436.1452 1087.965H433.4012Q433.1562 1087.965 433.1562 1088.21V1099.872Q433.1562 1101.293 433.6952 1101.832Q434.2342 1102.371 435.3122 1102.322H435.6552Q435.9002 1102.322 436.0717 1102.4935Q436.2432 1102.665 436.2432 1102.91V1107.712Q436.2432 1107.957 436.0717 1108.1285Q435.9002 1108.3 435.6552 1108.3H433.6952Q430.1182 1108.3 428.3052 1107.0995Q426.4922 1105.899 426.4922 1102.518V1088.21Q426.4922 1087.965 426.2472 1087.965H424.6302Q424.3852 1087.965 424.2137 1087.7935Q424.0422 1087.622 424.0422 1087.377V1083.702Q424.0422 1083.457 424.2137 1083.2855Q424.3852 1083.114 424.6302 1083.114H426.2472Q426.4922 1083.114 426.4922 1082.869V1077.43Q426.4922 1077.185 426.6637 1077.0135Q426.8352 1076.842 427.0802 1076.842H432.5682Q432.8132 1076.842 432.9847 1077.0135Q433.1562 1077.185 433.1562 1077.43V1082.869Q433.1562 1083.114 433.4012 1083.114H436.1452Q436.3902 1083.114 436.5617 1083.2855Q436.7332 1083.457 436.7332 1083.702V1087.377Q436.7332 1087.622 436.5617 1087.7935Q436.3902 1087.965 436.1452 1087.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M457.9992 1090.905V1107.712Q457.9992 1107.957 457.8277 1108.1285Q457.6562 1108.3 457.4112 1108.3H451.6782Q451.4332 1108.3 451.2617 1108.1285Q451.0902 1107.957 451.0902 1107.712V1106.634Q451.0902 1106.487 450.9922 1106.438Q450.8942 1106.389 450.7962 1106.536Q449.1792 1108.594 445.7982 1108.692Q442.9562 1108.692 440.8737 1107.124Q438.7912 1105.556 438.7912 1101.146Q438.7912 1096.589 441.3147 1094.874Q443.8382 1093.159 448.5912 1093.159H450.8452Q451.0902 1093.159 451.0902 1092.914V1091.689Q451.0902 1090.366 450.3797 1089.5085Q449.6692 1088.651 448.5912 1088.651Q447.7582 1088.651 447.1947 1089.1655Q446.6312 1089.68 446.4842 1090.611Q446.4352 1091.199 445.8472 1091.199L439.9672 1091.15Q439.3792 1091.15 439.3792 1090.562Q439.6242 1086.985 442.1722 1084.8535Q444.7202 1082.722 448.6402 1082.722Q452.8052 1082.722 455.4022 1084.976Q457.9992 1087.23 457.9992 1090.905ZM451.0902 1100.558V1098.255Q451.0902 1098.01 450.8452 1098.01H448.8362Q447.5132 1098.01 446.7047 1098.7695Q445.8962 1099.529 445.8962 1100.852Q445.8962 1102.077 446.5087 1102.714Q447.1212 1103.351 448.1502 1103.351Q449.2772 1103.351 450.1837 1102.5915Q451.0902 1101.832 451.0902 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M473.1892 1083.114H478.9222Q479.1672 1083.114 479.3387 1083.2855Q479.5102 1083.457 479.5102 1083.702V1107.124Q479.5102 1112.563 476.9377 1115.503Q474.3652 1118.443 467.7012 1118.443Q466.3782 1118.443 465.6432 1118.394Q465.0552 1118.345 465.0552 1117.757V1112.955Q465.0552 1112.318 465.6922 1112.416Q468.5832 1112.514 470.0777 1111.8525Q471.5722 1111.191 472.0867 1109.868Q472.6012 1108.545 472.6012 1106.389Q472.6012 1106.242 472.5032 1106.242Q472.4052 1106.242 472.3072 1106.389Q471.4252 1107.565 470.1757 1108.0305Q468.9262 1108.496 467.7502 1108.496Q464.3692 1108.496 462.7032 1106.3155Q461.0372 1104.135 461.0372 1100.264V1090.954Q461.0372 1086.985 462.7277 1084.8535Q464.4182 1082.722 467.7502 1082.722Q470.7392 1082.722 472.3072 1084.927Q472.4052 1085.074 472.5032 1085.025Q472.6012 1084.976 472.6012 1084.829V1083.702Q472.6012 1083.457 472.7727 1083.2855Q472.9442 1083.114 473.1892 1083.114ZM472.6012 1099.725V1091.444Q472.6012 1090.219 471.9397 1089.435Q471.2782 1088.651 470.2492 1088.651Q469.2202 1088.651 468.5832 1089.435Q467.9462 1090.219 467.9462 1091.444V1099.725Q467.9462 1100.95 468.5832 1101.734Q469.2202 1102.518 470.2492 1102.518Q471.2782 1102.518 471.9397 1101.734Q472.6012 1100.95 472.6012 1099.725Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M500.5802 1097.863H489.8002Q489.5552 1097.863 489.5552 1098.108V1099.921Q489.5552 1101.146 490.2167 1101.9545Q490.8782 1102.763 491.9072 1102.763Q492.8382 1102.763 493.4262 1102.1505Q494.0142 1101.538 494.2102 1100.607Q494.3572 1100.117 494.8472 1100.117L500.4822 1100.411Q500.7272 1100.411 500.8987 1100.5825Q501.0702 1100.754 501.0212 1101.048Q500.6782 1104.821 498.3997 1106.7565Q496.1212 1108.692 491.9072 1108.692Q487.5462 1108.692 485.0962 1106.5115Q482.6462 1104.331 482.6462 1100.46V1090.954Q482.6462 1087.23 485.1207 1084.976Q487.5952 1082.722 491.9072 1082.722Q496.2192 1082.722 498.6937 1084.976Q501.1682 1087.23 501.1682 1090.954V1097.275Q501.1682 1097.52 500.9967 1097.6915Q500.8252 1097.863 500.5802 1097.863ZM489.5552 1091.444V1093.355Q489.5552 1093.6 489.8002 1093.6H494.0142Q494.2592 1093.6 494.2592 1093.355V1091.444Q494.2592 1090.219 493.5977 1089.435Q492.9362 1088.651 491.9072 1088.651Q490.8782 1088.651 490.2167 1089.435Q489.5552 1090.219 489.5552 1091.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M503.6672 1101.342V1100.999Q503.6672 1100.754 503.8387 1100.5825Q504.0102 1100.411 504.2552 1100.411H509.6452Q509.8902 1100.411 510.0617 1100.5825Q510.2332 1100.754 510.2332 1100.999V1101.146Q510.2332 1102.175 510.9682 1102.8365Q511.7032 1103.498 512.7812 1103.498Q513.7612 1103.498 514.3247 1102.9345Q514.8882 1102.371 514.8882 1101.489Q514.8882 1100.411 513.9572 1099.7985Q513.0262 1099.186 511.8747 1098.7695Q510.7232 1098.353 510.2822 1098.206Q507.5872 1097.226 505.7497 1095.4865Q503.9122 1093.747 503.9122 1090.464Q503.9122 1086.887 506.2642 1084.829Q508.6162 1082.771 512.5362 1082.771Q516.6032 1082.771 518.9797 1084.927Q521.3562 1087.083 521.3562 1090.758Q521.3562 1091.003 521.1847 1091.1745Q521.0132 1091.346 520.7682 1091.346H515.5252Q515.2802 1091.346 515.1087 1091.1745Q514.9372 1091.003 514.9372 1090.758V1090.366Q514.9372 1089.386 514.3247 1088.7735Q513.7122 1088.161 512.7322 1088.161Q511.7032 1088.161 511.1152 1088.8225Q510.5272 1089.484 510.5272 1090.366Q510.5272 1091.542 511.5317 1092.2035Q512.5362 1092.865 514.5942 1093.649Q516.7012 1094.433 518.1957 1095.2415Q519.6902 1096.05 520.7682 1097.5445Q521.8462 1099.039 521.8462 1101.293Q521.8462 1104.674 519.3717 1106.6585Q516.8972 1108.643 512.7812 1108.643Q508.6162 1108.643 506.1417 1106.6585Q503.6672 1104.674 503.6672 1101.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M524.2962 1104.625Q524.2962 1102.91 525.3742 1101.832Q526.4522 1100.754 528.1672 1100.754Q529.8822 1100.754 530.9602 1101.832Q532.0382 1102.91 532.0382 1104.625Q532.0382 1106.291 530.9357 1107.3935Q529.8332 1108.496 528.1672 1108.496Q526.5012 1108.496 525.3987 1107.3935Q524.2962 1106.291 524.2962 1104.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M565.1622 1074.588V1079.341Q565.1622 1079.586 564.9907 1079.7575Q564.8192 1079.929 564.5742 1079.929H558.4492Q558.2042 1079.929 558.2042 1080.174V1107.712Q558.2042 1107.957 558.0327 1108.1285Q557.8612 1108.3 557.6162 1108.3H551.8832Q551.6382 1108.3 551.4667 1108.1285Q551.2952 1107.957 551.2952 1107.712V1080.174Q551.2952 1079.929 551.0502 1079.929H545.1702Q544.9252 1079.929 544.7537 1079.7575Q544.5822 1079.586 544.5822 1079.341V1074.588Q544.5822 1074.343 544.7537 1074.1715Q544.9252 1074 545.1702 1074H564.5742Q564.8192 1074 564.9907 1074.1715Q565.1622 1074.343 565.1622 1074.588Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M586.5752 1091.101V1107.712Q586.5752 1107.957 586.4037 1108.1285Q586.2322 1108.3 585.9872 1108.3H580.2542Q580.0092 1108.3 579.8377 1108.1285Q579.6662 1107.957 579.6662 1107.712V1091.64Q579.6662 1090.219 579.1027 1089.435Q578.5392 1088.651 577.4612 1088.651Q576.3342 1088.651 575.7217 1089.4595Q575.1092 1090.268 575.1092 1091.738V1107.712Q575.1092 1107.957 574.9377 1108.1285Q574.7662 1108.3 574.5212 1108.3H568.7882Q568.5432 1108.3 568.3717 1108.1285Q568.2002 1107.957 568.2002 1107.712V1074.588Q568.2002 1074.343 568.3717 1074.1715Q568.5432 1074 568.7882 1074H574.5212Q574.7662 1074 574.9377 1074.1715Q575.1092 1074.343 575.1092 1074.588V1084.633Q575.1092 1084.78 575.2317 1084.78Q575.3542 1084.78 575.5502 1084.584Q577.1182 1082.722 579.9112 1082.722Q583.2432 1082.722 584.9092 1084.927Q586.5752 1087.132 586.5752 1091.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M589.7112 1076.401Q589.7112 1074.686 590.7892 1073.608Q591.8672 1072.53 593.5822 1072.53Q595.2972 1072.53 596.3507 1073.608Q597.4042 1074.686 597.4042 1076.401Q597.4042 1078.067 596.3262 1079.1695Q595.2482 1080.272 593.5822 1080.272Q591.9162 1080.272 590.8137 1079.1695Q589.7112 1078.067 589.7112 1076.401ZM590.2012 1107.712V1083.702Q590.2012 1083.457 590.3727 1083.2855Q590.5442 1083.114 590.7892 1083.114H596.5222Q596.7672 1083.114 596.9387 1083.2855Q597.1102 1083.457 597.1102 1083.702V1107.712Q597.1102 1107.957 596.9387 1108.1285Q596.7672 1108.3 596.5222 1108.3H590.7892Q590.5442 1108.3 590.3727 1108.1285Q590.2012 1107.957 590.2012 1107.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M600.1482 1101.342V1100.999Q600.1482 1100.754 600.3197 1100.5825Q600.4912 1100.411 600.7362 1100.411H606.1262Q606.3712 1100.411 606.5427 1100.5825Q606.7142 1100.754 606.7142 1100.999V1101.146Q606.7142 1102.175 607.4492 1102.8365Q608.1842 1103.498 609.2622 1103.498Q610.2422 1103.498 610.8057 1102.9345Q611.3692 1102.371 611.3692 1101.489Q611.3692 1100.411 610.4382 1099.7985Q609.5072 1099.186 608.3557 1098.7695Q607.2042 1098.353 606.7632 1098.206Q604.0682 1097.226 602.2307 1095.4865Q600.3932 1093.747 600.3932 1090.464Q600.3932 1086.887 602.7452 1084.829Q605.0972 1082.771 609.0172 1082.771Q613.0842 1082.771 615.4607 1084.927Q617.8372 1087.083 617.8372 1090.758Q617.8372 1091.003 617.6657 1091.1745Q617.4942 1091.346 617.2492 1091.346H612.0062Q611.7612 1091.346 611.5897 1091.1745Q611.4182 1091.003 611.4182 1090.758V1090.366Q611.4182 1089.386 610.8057 1088.7735Q610.1932 1088.161 609.2132 1088.161Q608.1842 1088.161 607.5962 1088.8225Q607.0082 1089.484 607.0082 1090.366Q607.0082 1091.542 608.0127 1092.2035Q609.0172 1092.865 611.0752 1093.649Q613.1822 1094.433 614.6767 1095.2415Q616.1712 1096.05 617.2492 1097.5445Q618.3272 1099.039 618.3272 1101.293Q618.3272 1104.674 615.8527 1106.6585Q613.3782 1108.643 609.2622 1108.643Q605.0972 1108.643 602.6227 1106.6585Q600.1482 1104.674 600.1482 1101.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M630.6262 1099.039V1083.163Q630.6262 1078.802 633.2967 1076.205Q635.9672 1073.608 640.3772 1073.608Q644.8362 1073.608 647.5067 1076.205Q650.1772 1078.802 650.1772 1083.163V1083.702Q650.1772 1083.947 650.0057 1084.1185Q649.8342 1084.29 649.5892 1084.29L643.8562 1084.535Q643.2682 1084.535 643.2682 1083.996V1082.722Q643.2682 1081.301 642.4842 1080.419Q641.7002 1079.537 640.3772 1079.537Q639.1032 1079.537 638.3192 1080.419Q637.5352 1081.301 637.5352 1082.722V1099.627Q637.5352 1101.048 638.3192 1101.9055Q639.1032 1102.763 640.3772 1102.763Q641.7002 1102.763 642.4842 1101.9055Q643.2682 1101.048 643.2682 1099.627V1098.304Q643.2682 1098.059 643.4397 1097.8875Q643.6112 1097.716 643.8562 1097.716L649.5892 1097.961Q649.8342 1097.961 650.0057 1098.1325Q650.1772 1098.304 650.1772 1098.549V1099.039Q650.1772 1103.449 647.4822 1106.0705Q644.7872 1108.692 640.3772 1108.692Q635.9672 1108.692 633.2967 1106.0705Q630.6262 1103.449 630.6262 1099.039Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M653.2152 1100.46V1090.954Q653.2152 1087.23 655.7142 1084.976Q658.2132 1082.722 662.5252 1082.722Q666.8862 1082.722 669.3852 1084.976Q671.8842 1087.23 671.8842 1090.954V1100.46Q671.8842 1104.282 669.4097 1106.487Q666.9352 1108.692 662.5252 1108.692Q658.1642 1108.692 655.6897 1106.487Q653.2152 1104.282 653.2152 1100.46ZM664.9752 1099.921V1091.444Q664.9752 1090.219 664.2892 1089.435Q663.6032 1088.651 662.5252 1088.651Q661.4472 1088.651 660.7857 1089.435Q660.1242 1090.219 660.1242 1091.444V1099.921Q660.1242 1101.146 660.7857 1101.93Q661.4472 1102.714 662.5252 1102.714Q663.6032 1102.714 664.2892 1101.93Q664.9752 1101.146 664.9752 1099.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M704.7632 1091.297V1107.712Q704.7632 1107.957 704.5917 1108.1285Q704.4202 1108.3 704.1752 1108.3H698.4422Q698.1972 1108.3 698.0257 1108.1285Q697.8542 1107.957 697.8542 1107.712V1091.738Q697.8542 1090.268 697.2662 1089.4595Q696.6782 1088.651 695.6982 1088.651Q694.6202 1088.651 694.0077 1089.4595Q693.3952 1090.268 693.3952 1091.738V1107.712Q693.3952 1107.957 693.2237 1108.1285Q693.0522 1108.3 692.8072 1108.3H687.1232Q686.8782 1108.3 686.7067 1108.1285Q686.5352 1107.957 686.5352 1107.712V1091.738Q686.5352 1090.268 685.9472 1089.4595Q685.3592 1088.651 684.3792 1088.651Q683.3012 1088.651 682.6887 1089.4595Q682.0762 1090.268 682.0762 1091.738V1107.712Q682.0762 1107.957 681.9047 1108.1285Q681.7332 1108.3 681.4882 1108.3H675.7552Q675.5102 1108.3 675.3387 1108.1285Q675.1672 1107.957 675.1672 1107.712V1083.702Q675.1672 1083.457 675.3387 1083.2855Q675.5102 1083.114 675.7552 1083.114H681.4882Q681.7332 1083.114 681.9047 1083.2855Q682.0762 1083.457 682.0762 1083.702V1084.339Q682.0762 1084.486 682.1742 1084.535Q682.2722 1084.584 682.3702 1084.486Q683.3502 1083.506 684.5262 1083.114Q685.7022 1082.722 686.7802 1082.722Q690.6022 1082.722 692.2682 1085.76L692.3662 1085.809Q692.5132 1085.809 692.7092 1085.515Q693.7382 1083.947 695.1837 1083.3345Q696.6292 1082.722 698.0992 1082.722Q701.4312 1082.722 703.0972 1084.976Q704.7632 1087.23 704.7632 1091.297Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M726.7152 1090.954V1100.46Q726.7152 1104.331 725.0002 1106.5115Q723.2852 1108.692 719.9042 1108.692Q717.1602 1108.692 715.4942 1106.83Q715.3962 1106.732 715.2982 1106.7565Q715.2002 1106.781 715.2002 1106.928V1107.712Q715.2002 1107.957 715.0287 1108.1285Q714.8572 1108.3 714.6122 1108.3H708.8792Q708.6342 1108.3 708.4627 1108.1285Q708.2912 1107.957 708.2912 1107.712V1074.588Q708.2912 1074.343 708.4627 1074.1715Q708.6342 1074 708.8792 1074H714.6122Q714.8572 1074 715.0287 1074.1715Q715.2002 1074.343 715.2002 1074.588V1084.535Q715.2002 1084.633 715.2982 1084.633Q715.4942 1084.633 715.6902 1084.388Q717.3562 1082.722 719.9042 1082.722Q723.2362 1082.722 724.9757 1084.8535Q726.7152 1086.985 726.7152 1090.954ZM717.5032 1088.651Q716.6212 1088.651 715.9842 1089.239Q715.3472 1089.827 715.2002 1090.807V1100.607Q715.3472 1101.587 715.9842 1102.175Q716.6212 1102.763 717.5032 1102.763Q718.5322 1102.763 719.1692 1101.979Q719.8062 1101.195 719.8062 1099.97V1091.444Q719.8062 1090.219 719.1692 1089.435Q718.5322 1088.651 717.5032 1088.651Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M748.5692 1090.905V1107.712Q748.5692 1107.957 748.3977 1108.1285Q748.2262 1108.3 747.9812 1108.3H742.2482Q742.0032 1108.3 741.8317 1108.1285Q741.6602 1107.957 741.6602 1107.712V1106.634Q741.6602 1106.487 741.5622 1106.438Q741.4642 1106.389 741.3662 1106.536Q739.7492 1108.594 736.3682 1108.692Q733.5262 1108.692 731.4437 1107.124Q729.3612 1105.556 729.3612 1101.146Q729.3612 1096.589 731.8847 1094.874Q734.4082 1093.159 739.1612 1093.159H741.4152Q741.6602 1093.159 741.6602 1092.914V1091.689Q741.6602 1090.366 740.9497 1089.5085Q740.2392 1088.651 739.1612 1088.651Q738.3282 1088.651 737.7647 1089.1655Q737.2012 1089.68 737.0542 1090.611Q737.0052 1091.199 736.4172 1091.199L730.5372 1091.15Q729.9492 1091.15 729.9492 1090.562Q730.1942 1086.985 732.7422 1084.8535Q735.2902 1082.722 739.2102 1082.722Q743.3752 1082.722 745.9722 1084.976Q748.5692 1087.23 748.5692 1090.905ZM741.6602 1100.558V1098.255Q741.6602 1098.01 741.4152 1098.01H739.4062Q738.0832 1098.01 737.2747 1098.7695Q736.4662 1099.529 736.4662 1100.852Q736.4662 1102.077 737.0787 1102.714Q737.6912 1103.351 738.7202 1103.351Q739.8472 1103.351 740.7537 1102.5915Q741.6602 1101.832 741.6602 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M762.8282 1087.965H760.0842Q759.8392 1087.965 759.8392 1088.21V1099.872Q759.8392 1101.293 760.3782 1101.832Q760.9172 1102.371 761.9952 1102.322H762.3382Q762.5832 1102.322 762.7547 1102.4935Q762.9262 1102.665 762.9262 1102.91V1107.712Q762.9262 1107.957 762.7547 1108.1285Q762.5832 1108.3 762.3382 1108.3H760.3782Q756.8012 1108.3 754.9882 1107.0995Q753.1752 1105.899 753.1752 1102.518V1088.21Q753.1752 1087.965 752.9302 1087.965H751.3132Q751.0682 1087.965 750.8967 1087.7935Q750.7252 1087.622 750.7252 1087.377V1083.702Q750.7252 1083.457 750.8967 1083.2855Q751.0682 1083.114 751.3132 1083.114H752.9302Q753.1752 1083.114 753.1752 1082.869V1077.43Q753.1752 1077.185 753.3467 1077.0135Q753.5182 1076.842 753.7632 1076.842H759.2512Q759.4962 1076.842 759.6677 1077.0135Q759.8392 1077.185 759.8392 1077.43V1082.869Q759.8392 1083.114 760.0842 1083.114H762.8282Q763.0732 1083.114 763.2447 1083.2855Q763.4162 1083.457 763.4162 1083.702V1087.377Q763.4162 1087.622 763.2447 1087.7935Q763.0732 1087.965 762.8282 1087.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M765.8172 1112.465 766.8952 1101.097Q766.9932 1100.558 767.4832 1100.558H772.4812Q773.1672 1100.558 773.0202 1101.195L770.4232 1112.563Q770.2762 1113.102 769.7862 1113.102H766.4052Q766.1112 1113.102 765.9397 1112.9305Q765.7682 1112.759 765.8172 1112.465Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M798.0592 1083.702V1087.377Q798.0592 1087.622 797.8877 1087.7935Q797.7162 1087.965 797.4712 1087.965H794.7762Q794.5312 1087.965 794.5312 1088.21V1107.712Q794.5312 1107.957 794.3597 1108.1285Q794.1882 1108.3 793.9432 1108.3H788.2592Q788.0142 1108.3 787.8427 1108.1285Q787.6712 1107.957 787.6712 1107.712V1088.21Q787.6712 1087.965 787.4262 1087.965H785.9562Q785.7112 1087.965 785.5397 1087.7935Q785.3682 1087.622 785.3682 1087.377V1083.702Q785.3682 1083.457 785.5397 1083.2855Q785.7112 1083.114 785.9562 1083.114H787.4262Q787.6712 1083.114 787.6712 1082.869V1081.546Q787.6712 1077.136 789.9007 1075.4455Q792.1302 1073.755 796.9812 1073.853H797.1772Q797.4222 1073.853 797.5937 1074.0245Q797.7652 1074.196 797.7652 1074.441L797.7162 1078.361Q797.7162 1078.606 797.5447 1078.7775Q797.3732 1078.949 797.1282 1078.949H797.0302Q794.5312 1078.998 794.5312 1081.987V1082.869Q794.5312 1083.114 794.7762 1083.114H797.4712Q797.7162 1083.114 797.8877 1083.2855Q798.0592 1083.457 798.0592 1083.702Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M800.6072 1100.46V1090.954Q800.6072 1087.23 803.1062 1084.976Q805.6052 1082.722 809.9172 1082.722Q814.2782 1082.722 816.7772 1084.976Q819.2762 1087.23 819.2762 1090.954V1100.46Q819.2762 1104.282 816.8017 1106.487Q814.3272 1108.692 809.9172 1108.692Q805.5562 1108.692 803.0817 1106.487Q800.6072 1104.282 800.6072 1100.46ZM812.3672 1099.921V1091.444Q812.3672 1090.219 811.6812 1089.435Q810.9952 1088.651 809.9172 1088.651Q808.8392 1088.651 808.1777 1089.435Q807.5162 1090.219 807.5162 1091.444V1099.921Q807.5162 1101.146 808.1777 1101.93Q808.8392 1102.714 809.9172 1102.714Q810.9952 1102.714 811.6812 1101.93Q812.3672 1101.146 812.3672 1099.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M835.9362 1083.31Q836.3282 1083.555 836.2302 1084.045L835.2992 1089.778Q835.2502 1090.317 834.6132 1090.17Q834.0742 1089.974 833.2902 1089.974Q832.5552 1089.974 832.0162 1090.17Q830.8892 1090.366 830.2032 1091.5175Q829.5172 1092.669 829.5172 1094.188V1107.663Q829.5172 1107.908 829.3457 1108.0795Q829.1742 1108.251 828.9292 1108.251H823.1962Q822.9512 1108.251 822.7797 1108.0795Q822.6082 1107.908 822.6082 1107.663V1083.702Q822.6082 1083.457 822.7797 1083.2855Q822.9512 1083.114 823.1962 1083.114H828.9292Q829.1742 1083.114 829.3457 1083.2855Q829.5172 1083.457 829.5172 1083.702V1085.613Q829.5172 1085.809 829.5907 1085.8335Q829.6642 1085.858 829.7622 1085.711Q831.0852 1082.82 833.8782 1082.82Q835.2012 1082.82 835.9362 1083.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M847.9902 1117.463V1112.955Q847.9902 1112.367 848.4312 1112.367Q850.9792 1112.318 852.0572 1111.5585Q853.1352 1110.799 853.2822 1108.447L853.2332 1108.153L847.0592 1083.702V1083.506Q847.0592 1083.065 847.5982 1083.065H853.7722Q854.3602 1083.065 854.4092 1083.604L856.6632 1098.157Q856.7122 1098.353 856.8102 1098.353Q856.9082 1098.353 856.9572 1098.157L859.1132 1083.604Q859.1622 1083.065 859.7502 1083.065L865.9242 1083.163Q866.6102 1083.163 866.4632 1083.8L859.9952 1109.231Q859.0152 1112.808 857.9127 1114.5965Q856.8102 1116.385 854.6787 1117.218Q852.5472 1118.051 848.5292 1118.051H848.2842Q848.1862 1118.051 848.0882 1117.8795Q847.9902 1117.708 847.9902 1117.463Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M868.6682 1100.46V1090.954Q868.6682 1087.23 871.1672 1084.976Q873.6662 1082.722 877.9782 1082.722Q882.3392 1082.722 884.8382 1084.976Q887.3372 1087.23 887.3372 1090.954V1100.46Q887.3372 1104.282 884.8627 1106.487Q882.3882 1108.692 877.9782 1108.692Q873.6172 1108.692 871.1427 1106.487Q868.6682 1104.282 868.6682 1100.46ZM880.4282 1099.921V1091.444Q880.4282 1090.219 879.7422 1089.435Q879.0562 1088.651 877.9782 1088.651Q876.9002 1088.651 876.2387 1089.435Q875.5772 1090.219 875.5772 1091.444V1099.921Q875.5772 1101.146 876.2387 1101.93Q876.9002 1102.714 877.9782 1102.714Q879.0562 1102.714 879.7422 1101.93Q880.4282 1101.146 880.4282 1099.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M902.5272 1083.114H908.2602Q908.5052 1083.114 908.6767 1083.2855Q908.8482 1083.457 908.8482 1083.702V1107.712Q908.8482 1107.957 908.6767 1108.1285Q908.5052 1108.3 908.2602 1108.3H902.5272Q902.2822 1108.3 902.1107 1108.1285Q901.9392 1107.957 901.9392 1107.712V1106.879Q901.9392 1106.732 901.8412 1106.683Q901.7432 1106.634 901.6452 1106.781Q900.9102 1107.81 899.8077 1108.2265Q898.7052 1108.643 897.2352 1108.643Q894.2952 1108.643 892.3842 1106.8545Q890.4732 1105.066 890.4732 1101.342V1083.702Q890.4732 1083.457 890.6447 1083.2855Q890.8162 1083.114 891.0612 1083.114H896.7942Q897.0392 1083.114 897.2107 1083.2855Q897.3822 1083.457 897.3822 1083.702V1099.823Q897.3822 1101.244 897.9457 1102.0035Q898.5092 1102.763 899.5872 1102.763Q900.6652 1102.763 901.3022 1101.93Q901.9392 1101.097 901.9392 1099.676V1083.702Q901.9392 1083.457 902.1107 1083.2855Q902.2822 1083.114 902.5272 1083.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M925.9002 1083.31Q926.2922 1083.555 926.1942 1084.045L925.2632 1089.778Q925.2142 1090.317 924.5772 1090.17Q924.0382 1089.974 923.2542 1089.974Q922.5192 1089.974 921.9802 1090.17Q920.8532 1090.366 920.1672 1091.5175Q919.4812 1092.669 919.4812 1094.188V1107.663Q919.4812 1107.908 919.3097 1108.0795Q919.1382 1108.251 918.8932 1108.251H913.1602Q912.9152 1108.251 912.7437 1108.0795Q912.5722 1107.908 912.5722 1107.663V1083.702Q912.5722 1083.457 912.7437 1083.2855Q912.9152 1083.114 913.1602 1083.114H918.8932Q919.1382 1083.114 919.3097 1083.2855Q919.4812 1083.457 919.4812 1083.702V1085.613Q919.4812 1085.809 919.5547 1085.8335Q919.6282 1085.858 919.7262 1085.711Q921.0492 1082.82 923.8422 1082.82Q925.1652 1082.82 925.9002 1083.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M144.36 1159.46V1149.954Q144.36 1146.23 146.8345 1143.976Q149.309 1141.722 153.621 1141.722Q157.933 1141.722 160.4075 1143.927Q162.882 1146.132 162.882 1149.66V1150.542Q162.882 1150.787 162.7105 1150.9585Q162.539 1151.13 162.294 1151.13L156.561 1151.375Q155.973 1151.375 155.973 1150.787V1150.199Q155.973 1149.121 155.3115 1148.386Q154.65 1147.651 153.621 1147.651Q152.543 1147.651 151.906 1148.435Q151.269 1149.219 151.269 1150.493V1158.921Q151.269 1160.195 151.906 1160.979Q152.543 1161.763 153.621 1161.763Q154.65 1161.763 155.3115 1161.0035Q155.973 1160.244 155.973 1159.215V1158.578Q155.973 1158.333 156.1445 1158.1615Q156.316 1157.99 156.561 1157.99L162.294 1158.039Q162.539 1158.039 162.7105 1158.2105Q162.882 1158.382 162.882 1158.627V1159.754Q162.882 1163.38 160.4075 1165.536Q157.933 1167.692 153.621 1167.692Q149.309 1167.692 146.8345 1165.487Q144.36 1163.282 144.36 1159.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M184.442 1149.905V1166.712Q184.442 1166.957 184.2705 1167.1285Q184.099 1167.3 183.854 1167.3H178.121Q177.876 1167.3 177.7045 1167.1285Q177.533 1166.957 177.533 1166.712V1165.634Q177.533 1165.487 177.435 1165.438Q177.337 1165.389 177.239 1165.536Q175.622 1167.594 172.241 1167.692Q169.399 1167.692 167.3165 1166.124Q165.234 1164.556 165.234 1160.146Q165.234 1155.589 167.7575 1153.874Q170.281 1152.159 175.034 1152.159H177.288Q177.533 1152.159 177.533 1151.914V1150.689Q177.533 1149.366 176.8225 1148.5085Q176.112 1147.651 175.034 1147.651Q174.201 1147.651 173.6375 1148.1655Q173.074 1148.68 172.927 1149.611Q172.878 1150.199 172.29 1150.199L166.41 1150.15Q165.822 1150.15 165.822 1149.562Q166.067 1145.985 168.615 1143.8535Q171.163 1141.722 175.083 1141.722Q179.248 1141.722 181.845 1143.976Q184.442 1146.23 184.442 1149.905ZM177.533 1159.558V1157.255Q177.533 1157.01 177.288 1157.01H175.279Q173.956 1157.01 173.1475 1157.7695Q172.339 1158.529 172.339 1159.852Q172.339 1161.077 172.9515 1161.714Q173.564 1162.351 174.593 1162.351Q175.72 1162.351 176.6265 1161.5915Q177.533 1160.832 177.533 1159.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M201.151 1142.31Q201.543 1142.555 201.445 1143.045L200.514 1148.778Q200.465 1149.317 199.828 1149.17Q199.289 1148.974 198.505 1148.974Q197.77 1148.974 197.231 1149.17Q196.104 1149.366 195.418 1150.5175Q194.732 1151.669 194.732 1153.188V1166.663Q194.732 1166.908 194.5605 1167.0795Q194.389 1167.251 194.144 1167.251H188.411Q188.166 1167.251 187.9945 1167.0795Q187.823 1166.908 187.823 1166.663V1142.702Q187.823 1142.457 187.9945 1142.2855Q188.166 1142.114 188.411 1142.114H194.144Q194.389 1142.114 194.5605 1142.2855Q194.732 1142.457 194.732 1142.702V1144.613Q194.732 1144.809 194.8055 1144.8335Q194.879 1144.858 194.977 1144.711Q196.3 1141.82 199.093 1141.82Q200.416 1141.82 201.151 1142.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M215.459 1133H221.192Q221.437 1133 221.6085 1133.1715Q221.78 1133.343 221.78 1133.588V1166.712Q221.78 1166.957 221.6085 1167.1285Q221.437 1167.3 221.192 1167.3H215.459Q215.214 1167.3 215.0425 1167.1285Q214.871 1166.957 214.871 1166.712V1165.928Q214.871 1165.781 214.773 1165.7565Q214.675 1165.732 214.577 1165.83Q212.911 1167.692 210.167 1167.692Q206.786 1167.692 205.071 1165.5115Q203.356 1163.331 203.356 1159.46V1149.954Q203.356 1145.985 205.0955 1143.8535Q206.835 1141.722 210.167 1141.722Q211.245 1141.722 212.421 1142.1385Q213.597 1142.555 214.577 1143.633Q214.675 1143.731 214.773 1143.7065Q214.871 1143.682 214.871 1143.535V1133.588Q214.871 1133.343 215.0425 1133.1715Q215.214 1133 215.459 1133ZM214.871 1159.607V1149.807Q214.724 1148.827 214.087 1148.239Q213.45 1147.651 212.568 1147.651Q211.539 1147.651 210.902 1148.435Q210.265 1149.219 210.265 1150.444V1158.97Q210.265 1160.195 210.902 1160.979Q211.539 1161.763 212.568 1161.763Q213.45 1161.763 214.087 1161.175Q214.724 1160.587 214.871 1159.607Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M252.895 1156.863H242.115Q241.87 1156.863 241.87 1157.108V1158.921Q241.87 1160.146 242.5315 1160.9545Q243.193 1161.763 244.222 1161.763Q245.153 1161.763 245.741 1161.1505Q246.329 1160.538 246.525 1159.607Q246.672 1159.117 247.162 1159.117L252.797 1159.411Q253.042 1159.411 253.2135 1159.5825Q253.385 1159.754 253.336 1160.048Q252.993 1163.821 250.7145 1165.7565Q248.436 1167.692 244.222 1167.692Q239.861 1167.692 237.411 1165.5115Q234.961 1163.331 234.961 1159.46V1149.954Q234.961 1146.23 237.4355 1143.976Q239.91 1141.722 244.222 1141.722Q248.534 1141.722 251.0085 1143.976Q253.483 1146.23 253.483 1149.954V1156.275Q253.483 1156.52 253.3115 1156.6915Q253.14 1156.863 252.895 1156.863ZM241.87 1150.444V1152.355Q241.87 1152.6 242.115 1152.6H246.329Q246.574 1152.6 246.574 1152.355V1150.444Q246.574 1149.219 245.9125 1148.435Q245.251 1147.651 244.222 1147.651Q243.193 1147.651 242.5315 1148.435Q241.87 1149.219 241.87 1150.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M268.379 1142.702V1146.377Q268.379 1146.622 268.2075 1146.7935Q268.036 1146.965 267.791 1146.965H265.096Q264.851 1146.965 264.851 1147.21V1166.712Q264.851 1166.957 264.6795 1167.1285Q264.508 1167.3 264.263 1167.3H258.579Q258.334 1167.3 258.1625 1167.1285Q257.991 1166.957 257.991 1166.712V1147.21Q257.991 1146.965 257.746 1146.965H256.276Q256.031 1146.965 255.8595 1146.7935Q255.688 1146.622 255.688 1146.377V1142.702Q255.688 1142.457 255.8595 1142.2855Q256.031 1142.114 256.276 1142.114H257.746Q257.991 1142.114 257.991 1141.869V1140.546Q257.991 1136.136 260.2205 1134.4455Q262.45 1132.755 267.301 1132.853H267.497Q267.742 1132.853 267.9135 1133.0245Q268.085 1133.196 268.085 1133.441L268.036 1137.361Q268.036 1137.606 267.8645 1137.7775Q267.693 1137.949 267.448 1137.949H267.35Q264.851 1137.998 264.851 1140.987V1141.869Q264.851 1142.114 265.096 1142.114H267.791Q268.036 1142.114 268.2075 1142.2855Q268.379 1142.457 268.379 1142.702Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M282.981 1142.702V1146.377Q282.981 1146.622 282.8095 1146.7935Q282.638 1146.965 282.393 1146.965H279.698Q279.453 1146.965 279.453 1147.21V1166.712Q279.453 1166.957 279.2815 1167.1285Q279.11 1167.3 278.865 1167.3H273.181Q272.936 1167.3 272.7645 1167.1285Q272.593 1166.957 272.593 1166.712V1147.21Q272.593 1146.965 272.348 1146.965H270.878Q270.633 1146.965 270.4615 1146.7935Q270.29 1146.622 270.29 1146.377V1142.702Q270.29 1142.457 270.4615 1142.2855Q270.633 1142.114 270.878 1142.114H272.348Q272.593 1142.114 272.593 1141.869V1140.546Q272.593 1136.136 274.8225 1134.4455Q277.052 1132.755 281.903 1132.853H282.099Q282.344 1132.853 282.5155 1133.0245Q282.687 1133.196 282.687 1133.441L282.638 1137.361Q282.638 1137.606 282.4665 1137.7775Q282.295 1137.949 282.05 1137.949H281.952Q279.453 1137.998 279.453 1140.987V1141.869Q279.453 1142.114 279.698 1142.114H282.393Q282.638 1142.114 282.8095 1142.2855Q282.981 1142.457 282.981 1142.702Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M303.463 1156.863H292.683Q292.438 1156.863 292.438 1157.108V1158.921Q292.438 1160.146 293.0995 1160.9545Q293.761 1161.763 294.79 1161.763Q295.721 1161.763 296.309 1161.1505Q296.897 1160.538 297.093 1159.607Q297.24 1159.117 297.73 1159.117L303.365 1159.411Q303.61 1159.411 303.7815 1159.5825Q303.953 1159.754 303.904 1160.048Q303.561 1163.821 301.2825 1165.7565Q299.004 1167.692 294.79 1167.692Q290.429 1167.692 287.979 1165.5115Q285.529 1163.331 285.529 1159.46V1149.954Q285.529 1146.23 288.0035 1143.976Q290.478 1141.722 294.79 1141.722Q299.102 1141.722 301.5765 1143.976Q304.051 1146.23 304.051 1149.954V1156.275Q304.051 1156.52 303.8795 1156.6915Q303.708 1156.863 303.463 1156.863ZM292.438 1150.444V1152.355Q292.438 1152.6 292.683 1152.6H296.897Q297.142 1152.6 297.142 1152.355V1150.444Q297.142 1149.219 296.4805 1148.435Q295.819 1147.651 294.79 1147.651Q293.761 1147.651 293.0995 1148.435Q292.438 1149.219 292.438 1150.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M306.893 1159.46V1149.954Q306.893 1146.23 309.3675 1143.976Q311.842 1141.722 316.154 1141.722Q320.466 1141.722 322.9405 1143.927Q325.415 1146.132 325.415 1149.66V1150.542Q325.415 1150.787 325.2435 1150.9585Q325.072 1151.13 324.827 1151.13L319.094 1151.375Q318.506 1151.375 318.506 1150.787V1150.199Q318.506 1149.121 317.8445 1148.386Q317.183 1147.651 316.154 1147.651Q315.076 1147.651 314.439 1148.435Q313.802 1149.219 313.802 1150.493V1158.921Q313.802 1160.195 314.439 1160.979Q315.076 1161.763 316.154 1161.763Q317.183 1161.763 317.8445 1161.0035Q318.506 1160.244 318.506 1159.215V1158.578Q318.506 1158.333 318.6775 1158.1615Q318.849 1157.99 319.094 1157.99L324.827 1158.039Q325.072 1158.039 325.2435 1158.2105Q325.415 1158.382 325.415 1158.627V1159.754Q325.415 1163.38 322.9405 1165.536Q320.466 1167.692 316.154 1167.692Q311.842 1167.692 309.3675 1165.487Q306.893 1163.282 306.893 1159.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M339.38 1146.965H336.636Q336.391 1146.965 336.391 1147.21V1158.872Q336.391 1160.293 336.93 1160.832Q337.469 1161.371 338.547 1161.322H338.89Q339.135 1161.322 339.3065 1161.4935Q339.478 1161.665 339.478 1161.91V1166.712Q339.478 1166.957 339.3065 1167.1285Q339.135 1167.3 338.89 1167.3H336.93Q333.353 1167.3 331.54 1166.0995Q329.727 1164.899 329.727 1161.518V1147.21Q329.727 1146.965 329.482 1146.965H327.865Q327.62 1146.965 327.4485 1146.7935Q327.277 1146.622 327.277 1146.377V1142.702Q327.277 1142.457 327.4485 1142.2855Q327.62 1142.114 327.865 1142.114H329.482Q329.727 1142.114 329.727 1141.869V1136.43Q329.727 1136.185 329.8985 1136.0135Q330.07 1135.842 330.315 1135.842H335.803Q336.048 1135.842 336.2195 1136.0135Q336.391 1136.185 336.391 1136.43V1141.869Q336.391 1142.114 336.636 1142.114H339.38Q339.625 1142.114 339.7965 1142.2855Q339.968 1142.457 339.968 1142.702V1146.377Q339.968 1146.622 339.7965 1146.7935Q339.625 1146.965 339.38 1146.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M342.075 1160.342V1159.999Q342.075 1159.754 342.2465 1159.5825Q342.418 1159.411 342.663 1159.411H348.053Q348.298 1159.411 348.4695 1159.5825Q348.641 1159.754 348.641 1159.999V1160.146Q348.641 1161.175 349.376 1161.8365Q350.111 1162.498 351.189 1162.498Q352.169 1162.498 352.7325 1161.9345Q353.296 1161.371 353.296 1160.489Q353.296 1159.411 352.365 1158.7985Q351.434 1158.186 350.2825 1157.7695Q349.131 1157.353 348.69 1157.206Q345.995 1156.226 344.1575 1154.4865Q342.32 1152.747 342.32 1149.464Q342.32 1145.887 344.672 1143.829Q347.024 1141.771 350.944 1141.771Q355.011 1141.771 357.3875 1143.927Q359.764 1146.083 359.764 1149.758Q359.764 1150.003 359.5925 1150.1745Q359.421 1150.346 359.176 1150.346H353.933Q353.688 1150.346 353.5165 1150.1745Q353.345 1150.003 353.345 1149.758V1149.366Q353.345 1148.386 352.7325 1147.7735Q352.12 1147.161 351.14 1147.161Q350.111 1147.161 349.523 1147.8225Q348.935 1148.484 348.935 1149.366Q348.935 1150.542 349.9395 1151.2035Q350.944 1151.865 353.002 1152.649Q355.109 1153.433 356.6035 1154.2415Q358.098 1155.05 359.176 1156.5445Q360.254 1158.039 360.254 1160.293Q360.254 1163.674 357.7795 1165.6585Q355.305 1167.643 351.189 1167.643Q347.024 1167.643 344.5495 1165.6585Q342.075 1163.674 342.075 1160.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M362.557 1171.465 363.635 1160.097Q363.733 1159.558 364.223 1159.558H369.221Q369.907 1159.558 369.76 1160.195L367.163 1171.563Q367.016 1172.102 366.526 1172.102H363.145Q362.851 1172.102 362.6795 1171.9305Q362.508 1171.759 362.557 1171.465Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M393.966 1146.965H391.222Q390.977 1146.965 390.977 1147.21V1158.872Q390.977 1160.293 391.516 1160.832Q392.055 1161.371 393.133 1161.322H393.476Q393.721 1161.322 393.8925 1161.4935Q394.064 1161.665 394.064 1161.91V1166.712Q394.064 1166.957 393.8925 1167.1285Q393.721 1167.3 393.476 1167.3H391.516Q387.939 1167.3 386.126 1166.0995Q384.313 1164.899 384.313 1161.518V1147.21Q384.313 1146.965 384.068 1146.965H382.451Q382.206 1146.965 382.0345 1146.7935Q381.863 1146.622 381.863 1146.377V1142.702Q381.863 1142.457 382.0345 1142.2855Q382.206 1142.114 382.451 1142.114H384.068Q384.313 1142.114 384.313 1141.869V1136.43Q384.313 1136.185 384.4845 1136.0135Q384.656 1135.842 384.901 1135.842H390.389Q390.634 1135.842 390.8055 1136.0135Q390.977 1136.185 390.977 1136.43V1141.869Q390.977 1142.114 391.222 1142.114H393.966Q394.211 1142.114 394.3825 1142.2855Q394.554 1142.457 394.554 1142.702V1146.377Q394.554 1146.622 394.3825 1146.7935Q394.211 1146.965 393.966 1146.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M410.675 1142.31Q411.067 1142.555 410.969 1143.045L410.038 1148.778Q409.989 1149.317 409.352 1149.17Q408.813 1148.974 408.029 1148.974Q407.294 1148.974 406.755 1149.17Q405.628 1149.366 404.942 1150.5175Q404.256 1151.669 404.256 1153.188V1166.663Q404.256 1166.908 404.0845 1167.0795Q403.913 1167.251 403.668 1167.251H397.935Q397.69 1167.251 397.5185 1167.0795Q397.347 1166.908 397.347 1166.663V1142.702Q397.347 1142.457 397.5185 1142.2855Q397.69 1142.114 397.935 1142.114H403.668Q403.913 1142.114 404.0845 1142.2855Q404.256 1142.457 404.256 1142.702V1144.613Q404.256 1144.809 404.3295 1144.8335Q404.403 1144.858 404.501 1144.711Q405.824 1141.82 408.617 1141.82Q409.94 1141.82 410.675 1142.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M430.814 1156.863H420.034Q419.789 1156.863 419.789 1157.108V1158.921Q419.789 1160.146 420.4505 1160.9545Q421.112 1161.763 422.141 1161.763Q423.072 1161.763 423.66 1161.1505Q424.248 1160.538 424.444 1159.607Q424.591 1159.117 425.081 1159.117L430.716 1159.411Q430.961 1159.411 431.1325 1159.5825Q431.304 1159.754 431.255 1160.048Q430.912 1163.821 428.6335 1165.7565Q426.355 1167.692 422.141 1167.692Q417.78 1167.692 415.33 1165.5115Q412.88 1163.331 412.88 1159.46V1149.954Q412.88 1146.23 415.3545 1143.976Q417.829 1141.722 422.141 1141.722Q426.453 1141.722 428.9275 1143.976Q431.402 1146.23 431.402 1149.954V1156.275Q431.402 1156.52 431.2305 1156.6915Q431.059 1156.863 430.814 1156.863ZM419.789 1150.444V1152.355Q419.789 1152.6 420.034 1152.6H424.248Q424.493 1152.6 424.493 1152.355V1150.444Q424.493 1149.219 423.8315 1148.435Q423.17 1147.651 422.141 1147.651Q421.112 1147.651 420.4505 1148.435Q419.789 1149.219 419.789 1150.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M453.06 1149.905V1166.712Q453.06 1166.957 452.8885 1167.1285Q452.717 1167.3 452.472 1167.3H446.739Q446.494 1167.3 446.3225 1167.1285Q446.151 1166.957 446.151 1166.712V1165.634Q446.151 1165.487 446.053 1165.438Q445.955 1165.389 445.857 1165.536Q444.24 1167.594 440.859 1167.692Q438.017 1167.692 435.9345 1166.124Q433.852 1164.556 433.852 1160.146Q433.852 1155.589 436.3755 1153.874Q438.899 1152.159 443.652 1152.159H445.906Q446.151 1152.159 446.151 1151.914V1150.689Q446.151 1149.366 445.4405 1148.5085Q444.73 1147.651 443.652 1147.651Q442.819 1147.651 442.2555 1148.1655Q441.692 1148.68 441.545 1149.611Q441.496 1150.199 440.908 1150.199L435.028 1150.15Q434.44 1150.15 434.44 1149.562Q434.685 1145.985 437.233 1143.8535Q439.781 1141.722 443.701 1141.722Q447.866 1141.722 450.463 1143.976Q453.06 1146.23 453.06 1149.905ZM446.151 1159.558V1157.255Q446.151 1157.01 445.906 1157.01H443.897Q442.574 1157.01 441.7655 1157.7695Q440.957 1158.529 440.957 1159.852Q440.957 1161.077 441.5695 1161.714Q442.182 1162.351 443.211 1162.351Q444.338 1162.351 445.2445 1161.5915Q446.151 1160.832 446.151 1159.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M467.319 1146.965H464.575Q464.33 1146.965 464.33 1147.21V1158.872Q464.33 1160.293 464.869 1160.832Q465.408 1161.371 466.486 1161.322H466.829Q467.074 1161.322 467.2455 1161.4935Q467.417 1161.665 467.417 1161.91V1166.712Q467.417 1166.957 467.2455 1167.1285Q467.074 1167.3 466.829 1167.3H464.869Q461.292 1167.3 459.479 1166.0995Q457.666 1164.899 457.666 1161.518V1147.21Q457.666 1146.965 457.421 1146.965H455.804Q455.559 1146.965 455.3875 1146.7935Q455.216 1146.622 455.216 1146.377V1142.702Q455.216 1142.457 455.3875 1142.2855Q455.559 1142.114 455.804 1142.114H457.421Q457.666 1142.114 457.666 1141.869V1136.43Q457.666 1136.185 457.8375 1136.0135Q458.009 1135.842 458.254 1135.842H463.742Q463.987 1135.842 464.1585 1136.0135Q464.33 1136.185 464.33 1136.43V1141.869Q464.33 1142.114 464.575 1142.114H467.319Q467.564 1142.114 467.7355 1142.2855Q467.907 1142.457 467.907 1142.702V1146.377Q467.907 1146.622 467.7355 1146.7935Q467.564 1146.965 467.319 1146.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M480.206 1176.463V1171.955Q480.206 1171.367 480.647 1171.367Q483.195 1171.318 484.273 1170.5585Q485.351 1169.799 485.498 1167.447L485.449 1167.153L479.275 1142.702V1142.506Q479.275 1142.065 479.814 1142.065H485.988Q486.576 1142.065 486.625 1142.604L488.879 1157.157Q488.928 1157.353 489.026 1157.353Q489.124 1157.353 489.173 1157.157L491.329 1142.604Q491.378 1142.065 491.966 1142.065L498.14 1142.163Q498.826 1142.163 498.679 1142.8L492.211 1168.231Q491.231 1171.808 490.1285 1173.5965Q489.026 1175.385 486.8945 1176.218Q484.763 1177.051 480.745 1177.051H480.5Q480.402 1177.051 480.304 1176.8795Q480.206 1176.708 480.206 1176.463Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M500.884 1159.46V1149.954Q500.884 1146.23 503.383 1143.976Q505.882 1141.722 510.194 1141.722Q514.555 1141.722 517.054 1143.976Q519.553 1146.23 519.553 1149.954V1159.46Q519.553 1163.282 517.0785 1165.487Q514.604 1167.692 510.194 1167.692Q505.833 1167.692 503.3585 1165.487Q500.884 1163.282 500.884 1159.46ZM512.644 1158.921V1150.444Q512.644 1149.219 511.958 1148.435Q511.272 1147.651 510.194 1147.651Q509.116 1147.651 508.4545 1148.435Q507.793 1149.219 507.793 1150.444V1158.921Q507.793 1160.146 508.4545 1160.93Q509.116 1161.714 510.194 1161.714Q511.272 1161.714 511.958 1160.93Q512.644 1160.146 512.644 1158.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M534.743 1142.114H540.476Q540.721 1142.114 540.8925 1142.2855Q541.064 1142.457 541.064 1142.702V1166.712Q541.064 1166.957 540.8925 1167.1285Q540.721 1167.3 540.476 1167.3H534.743Q534.498 1167.3 534.3265 1167.1285Q534.155 1166.957 534.155 1166.712V1165.879Q534.155 1165.732 534.057 1165.683Q533.959 1165.634 533.861 1165.781Q533.126 1166.81 532.0235 1167.2265Q530.921 1167.643 529.451 1167.643Q526.511 1167.643 524.6 1165.8545Q522.689 1164.066 522.689 1160.342V1142.702Q522.689 1142.457 522.8605 1142.2855Q523.032 1142.114 523.277 1142.114H529.01Q529.255 1142.114 529.4265 1142.2855Q529.598 1142.457 529.598 1142.702V1158.823Q529.598 1160.244 530.1615 1161.0035Q530.725 1161.763 531.803 1161.763Q532.881 1161.763 533.518 1160.93Q534.155 1160.097 534.155 1158.676V1142.702Q534.155 1142.457 534.3265 1142.2855Q534.498 1142.114 534.743 1142.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M558.116 1142.31Q558.508 1142.555 558.41 1143.045L557.479 1148.778Q557.43 1149.317 556.793 1149.17Q556.254 1148.974 555.47 1148.974Q554.735 1148.974 554.196 1149.17Q553.069 1149.366 552.383 1150.5175Q551.697 1151.669 551.697 1153.188V1166.663Q551.697 1166.908 551.5255 1167.0795Q551.354 1167.251 551.109 1167.251H545.376Q545.131 1167.251 544.9595 1167.0795Q544.788 1166.908 544.788 1166.663V1142.702Q544.788 1142.457 544.9595 1142.2855Q545.131 1142.114 545.376 1142.114H551.109Q551.354 1142.114 551.5255 1142.2855Q551.697 1142.457 551.697 1142.702V1144.613Q551.697 1144.809 551.7705 1144.8335Q551.844 1144.858 551.942 1144.711Q553.265 1141.82 556.058 1141.82Q557.381 1141.82 558.116 1142.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M570.121 1159.46V1149.954Q570.121 1146.23 572.62 1143.976Q575.119 1141.722 579.431 1141.722Q583.792 1141.722 586.291 1143.976Q588.79 1146.23 588.79 1149.954V1159.46Q588.79 1163.282 586.3155 1165.487Q583.841 1167.692 579.431 1167.692Q575.07 1167.692 572.5955 1165.487Q570.121 1163.282 570.121 1159.46ZM581.881 1158.921V1150.444Q581.881 1149.219 581.195 1148.435Q580.509 1147.651 579.431 1147.651Q578.353 1147.651 577.6915 1148.435Q577.03 1149.219 577.03 1150.444V1158.921Q577.03 1160.146 577.6915 1160.93Q578.353 1161.714 579.431 1161.714Q580.509 1161.714 581.195 1160.93Q581.881 1160.146 581.881 1158.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M610.742 1149.905V1159.46Q610.742 1163.429 608.978 1165.5605Q607.214 1167.692 603.882 1167.692Q602.804 1167.692 601.628 1167.2755Q600.452 1166.859 599.472 1165.781Q599.374 1165.634 599.276 1165.683Q599.178 1165.732 599.178 1165.879V1175.826Q599.178 1176.071 599.0065 1176.2425Q598.835 1176.414 598.59 1176.414H592.857Q592.612 1176.414 592.4405 1176.2425Q592.269 1176.071 592.269 1175.826V1142.702Q592.269 1142.457 592.4405 1142.2855Q592.612 1142.114 592.857 1142.114H598.59Q598.835 1142.114 599.0065 1142.2855Q599.178 1142.457 599.178 1142.702V1143.486Q599.178 1143.584 599.276 1143.584Q599.472 1143.584 599.668 1143.339Q601.334 1141.722 603.882 1141.722Q607.263 1141.722 609.0025 1143.9025Q610.742 1146.083 610.742 1149.905ZM601.481 1147.602Q600.452 1147.602 599.815 1148.386Q599.178 1149.17 599.178 1150.444V1158.921Q599.178 1160.195 599.815 1160.979Q600.452 1161.763 601.481 1161.763Q602.559 1161.763 603.196 1160.979Q603.833 1160.195 603.833 1158.921V1150.444Q603.833 1149.17 603.196 1148.386Q602.559 1147.602 601.481 1147.602Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M632.694 1149.905V1159.46Q632.694 1163.429 630.93 1165.5605Q629.166 1167.692 625.834 1167.692Q624.756 1167.692 623.58 1167.2755Q622.404 1166.859 621.424 1165.781Q621.326 1165.634 621.228 1165.683Q621.13 1165.732 621.13 1165.879V1175.826Q621.13 1176.071 620.9585 1176.2425Q620.787 1176.414 620.542 1176.414H614.809Q614.564 1176.414 614.3925 1176.2425Q614.221 1176.071 614.221 1175.826V1142.702Q614.221 1142.457 614.3925 1142.2855Q614.564 1142.114 614.809 1142.114H620.542Q620.787 1142.114 620.9585 1142.2855Q621.13 1142.457 621.13 1142.702V1143.486Q621.13 1143.584 621.228 1143.584Q621.424 1143.584 621.62 1143.339Q623.286 1141.722 625.834 1141.722Q629.215 1141.722 630.9545 1143.9025Q632.694 1146.083 632.694 1149.905ZM623.433 1147.602Q622.404 1147.602 621.767 1148.386Q621.13 1149.17 621.13 1150.444V1158.921Q621.13 1160.195 621.767 1160.979Q622.404 1161.763 623.433 1161.763Q624.511 1161.763 625.148 1160.979Q625.785 1160.195 625.785 1158.921V1150.444Q625.785 1149.17 625.148 1148.386Q624.511 1147.602 623.433 1147.602Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M635.683 1159.46V1149.954Q635.683 1146.23 638.182 1143.976Q640.681 1141.722 644.993 1141.722Q649.354 1141.722 651.853 1143.976Q654.352 1146.23 654.352 1149.954V1159.46Q654.352 1163.282 651.8775 1165.487Q649.403 1167.692 644.993 1167.692Q640.632 1167.692 638.1575 1165.487Q635.683 1163.282 635.683 1159.46ZM647.443 1158.921V1150.444Q647.443 1149.219 646.757 1148.435Q646.071 1147.651 644.993 1147.651Q643.915 1147.651 643.2535 1148.435Q642.592 1149.219 642.592 1150.444V1158.921Q642.592 1160.146 643.2535 1160.93Q643.915 1161.714 644.993 1161.714Q646.071 1161.714 646.757 1160.93Q647.443 1160.146 647.443 1158.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M676.059 1150.101V1166.712Q676.059 1166.957 675.8875 1167.1285Q675.716 1167.3 675.471 1167.3H669.738Q669.493 1167.3 669.3215 1167.1285Q669.15 1166.957 669.15 1166.712V1150.64Q669.15 1149.219 668.5865 1148.435Q668.023 1147.651 666.945 1147.651Q665.818 1147.651 665.2055 1148.4595Q664.593 1149.268 664.593 1150.738V1166.712Q664.593 1166.957 664.4215 1167.1285Q664.25 1167.3 664.005 1167.3H658.272Q658.027 1167.3 657.8555 1167.1285Q657.684 1166.957 657.684 1166.712V1142.702Q657.684 1142.457 657.8555 1142.2855Q658.027 1142.114 658.272 1142.114H664.005Q664.25 1142.114 664.4215 1142.2855Q664.593 1142.457 664.593 1142.702V1143.633Q664.593 1143.78 664.7155 1143.78Q664.838 1143.78 665.034 1143.584Q666.602 1141.722 669.395 1141.722Q672.727 1141.722 674.393 1143.927Q676.059 1146.132 676.059 1150.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M697.178 1156.863H686.398Q686.153 1156.863 686.153 1157.108V1158.921Q686.153 1160.146 686.8145 1160.9545Q687.476 1161.763 688.505 1161.763Q689.436 1161.763 690.024 1161.1505Q690.612 1160.538 690.808 1159.607Q690.955 1159.117 691.445 1159.117L697.08 1159.411Q697.325 1159.411 697.4965 1159.5825Q697.668 1159.754 697.619 1160.048Q697.276 1163.821 694.9975 1165.7565Q692.719 1167.692 688.505 1167.692Q684.144 1167.692 681.694 1165.5115Q679.244 1163.331 679.244 1159.46V1149.954Q679.244 1146.23 681.7185 1143.976Q684.193 1141.722 688.505 1141.722Q692.817 1141.722 695.2915 1143.976Q697.766 1146.23 697.766 1149.954V1156.275Q697.766 1156.52 697.5945 1156.6915Q697.423 1156.863 697.178 1156.863ZM686.153 1150.444V1152.355Q686.153 1152.6 686.398 1152.6H690.612Q690.857 1152.6 690.857 1152.355V1150.444Q690.857 1149.219 690.1955 1148.435Q689.534 1147.651 688.505 1147.651Q687.476 1147.651 686.8145 1148.435Q686.153 1149.219 686.153 1150.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M719.326 1150.101V1166.712Q719.326 1166.957 719.1545 1167.1285Q718.983 1167.3 718.738 1167.3H713.005Q712.76 1167.3 712.5885 1167.1285Q712.417 1166.957 712.417 1166.712V1150.64Q712.417 1149.219 711.8535 1148.435Q711.29 1147.651 710.212 1147.651Q709.085 1147.651 708.4725 1148.4595Q707.86 1149.268 707.86 1150.738V1166.712Q707.86 1166.957 707.6885 1167.1285Q707.517 1167.3 707.272 1167.3H701.539Q701.294 1167.3 701.1225 1167.1285Q700.951 1166.957 700.951 1166.712V1142.702Q700.951 1142.457 701.1225 1142.2855Q701.294 1142.114 701.539 1142.114H707.272Q707.517 1142.114 707.6885 1142.2855Q707.86 1142.457 707.86 1142.702V1143.633Q707.86 1143.78 707.9825 1143.78Q708.105 1143.78 708.301 1143.584Q709.869 1141.722 712.662 1141.722Q715.994 1141.722 717.66 1143.927Q719.326 1146.132 719.326 1150.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M733.732 1146.965H730.988Q730.743 1146.965 730.743 1147.21V1158.872Q730.743 1160.293 731.282 1160.832Q731.821 1161.371 732.899 1161.322H733.242Q733.487 1161.322 733.6585 1161.4935Q733.83 1161.665 733.83 1161.91V1166.712Q733.83 1166.957 733.6585 1167.1285Q733.487 1167.3 733.242 1167.3H731.282Q727.705 1167.3 725.892 1166.0995Q724.079 1164.899 724.079 1161.518V1147.21Q724.079 1146.965 723.834 1146.965H722.217Q721.972 1146.965 721.8005 1146.7935Q721.629 1146.622 721.629 1146.377V1142.702Q721.629 1142.457 721.8005 1142.2855Q721.972 1142.114 722.217 1142.114H723.834Q724.079 1142.114 724.079 1141.869V1136.43Q724.079 1136.185 724.2505 1136.0135Q724.422 1135.842 724.667 1135.842H730.155Q730.4 1135.842 730.5715 1136.0135Q730.743 1136.185 730.743 1136.43V1141.869Q730.743 1142.114 730.988 1142.114H733.732Q733.977 1142.114 734.1485 1142.2855Q734.32 1142.457 734.32 1142.702V1146.377Q734.32 1146.622 734.1485 1146.7935Q733.977 1146.965 733.732 1146.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M765.386 1149.905V1166.712Q765.386 1166.957 765.2145 1167.1285Q765.043 1167.3 764.798 1167.3H759.065Q758.82 1167.3 758.6485 1167.1285Q758.477 1166.957 758.477 1166.712V1165.634Q758.477 1165.487 758.379 1165.438Q758.281 1165.389 758.183 1165.536Q756.566 1167.594 753.185 1167.692Q750.343 1167.692 748.2605 1166.124Q746.178 1164.556 746.178 1160.146Q746.178 1155.589 748.7015 1153.874Q751.225 1152.159 755.978 1152.159H758.232Q758.477 1152.159 758.477 1151.914V1150.689Q758.477 1149.366 757.7665 1148.5085Q757.056 1147.651 755.978 1147.651Q755.145 1147.651 754.5815 1148.1655Q754.018 1148.68 753.871 1149.611Q753.822 1150.199 753.234 1150.199L747.354 1150.15Q746.766 1150.15 746.766 1149.562Q747.011 1145.985 749.559 1143.8535Q752.107 1141.722 756.027 1141.722Q760.192 1141.722 762.789 1143.976Q765.386 1146.23 765.386 1149.905ZM758.477 1159.558V1157.255Q758.477 1157.01 758.232 1157.01H756.223Q754.9 1157.01 754.0915 1157.7695Q753.283 1158.529 753.283 1159.852Q753.283 1161.077 753.8955 1161.714Q754.508 1162.351 755.537 1162.351Q756.664 1162.351 757.5705 1161.5915Q758.477 1160.832 758.477 1159.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M768.081 1160.342V1159.999Q768.081 1159.754 768.2525 1159.5825Q768.424 1159.411 768.669 1159.411H774.059Q774.304 1159.411 774.4755 1159.5825Q774.647 1159.754 774.647 1159.999V1160.146Q774.647 1161.175 775.382 1161.8365Q776.117 1162.498 777.195 1162.498Q778.175 1162.498 778.7385 1161.9345Q779.302 1161.371 779.302 1160.489Q779.302 1159.411 778.371 1158.7985Q777.44 1158.186 776.2885 1157.7695Q775.137 1157.353 774.696 1157.206Q772.001 1156.226 770.1635 1154.4865Q768.326 1152.747 768.326 1149.464Q768.326 1145.887 770.678 1143.829Q773.03 1141.771 776.95 1141.771Q781.017 1141.771 783.3935 1143.927Q785.77 1146.083 785.77 1149.758Q785.77 1150.003 785.5985 1150.1745Q785.427 1150.346 785.182 1150.346H779.939Q779.694 1150.346 779.5225 1150.1745Q779.351 1150.003 779.351 1149.758V1149.366Q779.351 1148.386 778.7385 1147.7735Q778.126 1147.161 777.146 1147.161Q776.117 1147.161 775.529 1147.8225Q774.941 1148.484 774.941 1149.366Q774.941 1150.542 775.9455 1151.2035Q776.95 1151.865 779.008 1152.649Q781.115 1153.433 782.6095 1154.2415Q784.104 1155.05 785.182 1156.5445Q786.26 1158.039 786.26 1160.293Q786.26 1163.674 783.7855 1165.6585Q781.311 1167.643 777.195 1167.643Q773.03 1167.643 770.5555 1165.6585Q768.081 1163.674 768.081 1160.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M817.13 1150.101V1166.712Q817.13 1166.957 816.9585 1167.1285Q816.787 1167.3 816.542 1167.3H810.809Q810.564 1167.3 810.3925 1167.1285Q810.221 1166.957 810.221 1166.712V1150.64Q810.221 1149.219 809.6575 1148.435Q809.094 1147.651 808.016 1147.651Q806.889 1147.651 806.2765 1148.4595Q805.664 1149.268 805.664 1150.738V1166.712Q805.664 1166.957 805.4925 1167.1285Q805.321 1167.3 805.076 1167.3H799.343Q799.098 1167.3 798.9265 1167.1285Q798.755 1166.957 798.755 1166.712V1133.588Q798.755 1133.343 798.9265 1133.1715Q799.098 1133 799.343 1133H805.076Q805.321 1133 805.4925 1133.1715Q805.664 1133.343 805.664 1133.588V1143.633Q805.664 1143.78 805.7865 1143.78Q805.909 1143.78 806.105 1143.584Q807.673 1141.722 810.466 1141.722Q813.798 1141.722 815.464 1143.927Q817.13 1146.132 817.13 1150.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M839.131 1149.905V1166.712Q839.131 1166.957 838.9595 1167.1285Q838.788 1167.3 838.543 1167.3H832.81Q832.565 1167.3 832.3935 1167.1285Q832.222 1166.957 832.222 1166.712V1165.634Q832.222 1165.487 832.124 1165.438Q832.026 1165.389 831.928 1165.536Q830.311 1167.594 826.93 1167.692Q824.088 1167.692 822.0055 1166.124Q819.923 1164.556 819.923 1160.146Q819.923 1155.589 822.4465 1153.874Q824.97 1152.159 829.723 1152.159H831.977Q832.222 1152.159 832.222 1151.914V1150.689Q832.222 1149.366 831.5115 1148.5085Q830.801 1147.651 829.723 1147.651Q828.89 1147.651 828.3265 1148.1655Q827.763 1148.68 827.616 1149.611Q827.567 1150.199 826.979 1150.199L821.099 1150.15Q820.511 1150.15 820.511 1149.562Q820.756 1145.985 823.304 1143.8535Q825.852 1141.722 829.772 1141.722Q833.937 1141.722 836.534 1143.976Q839.131 1146.23 839.131 1149.905ZM832.222 1159.558V1157.255Q832.222 1157.01 831.977 1157.01H829.968Q828.645 1157.01 827.8365 1157.7695Q827.028 1158.529 827.028 1159.852Q827.028 1161.077 827.6405 1161.714Q828.253 1162.351 829.282 1162.351Q830.409 1162.351 831.3155 1161.5915Q832.222 1160.832 832.222 1159.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M847.363 1166.81 841.434 1142.702V1142.506Q841.434 1142.065 841.973 1142.065H848.294Q848.882 1142.065 848.931 1142.604L851.185 1156.079Q851.234 1156.226 851.332 1156.226Q851.43 1156.226 851.479 1156.079L853.684 1142.604Q853.733 1142.065 854.321 1142.065L860.642 1142.163Q861.328 1142.163 861.181 1142.8L855.301 1166.81Q855.154 1167.3 854.615 1167.3H848.049Q847.51 1167.3 847.363 1166.81Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M863.484 1135.401Q863.484 1133.686 864.562 1132.608Q865.64 1131.53 867.355 1131.53Q869.07 1131.53 870.1235 1132.608Q871.177 1133.686 871.177 1135.401Q871.177 1137.067 870.099 1138.1695Q869.021 1139.272 867.355 1139.272Q865.689 1139.272 864.5865 1138.1695Q863.484 1137.067 863.484 1135.401ZM863.974 1166.712V1142.702Q863.974 1142.457 864.1455 1142.2855Q864.317 1142.114 864.562 1142.114H870.295Q870.54 1142.114 870.7115 1142.2855Q870.883 1142.457 870.883 1142.702V1166.712Q870.883 1166.957 870.7115 1167.1285Q870.54 1167.3 870.295 1167.3H864.562Q864.317 1167.3 864.1455 1167.1285Q863.974 1166.957 863.974 1166.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M892.982 1150.101V1166.712Q892.982 1166.957 892.8105 1167.1285Q892.639 1167.3 892.394 1167.3H886.661Q886.416 1167.3 886.2445 1167.1285Q886.073 1166.957 886.073 1166.712V1150.64Q886.073 1149.219 885.5095 1148.435Q884.946 1147.651 883.868 1147.651Q882.741 1147.651 882.1285 1148.4595Q881.516 1149.268 881.516 1150.738V1166.712Q881.516 1166.957 881.3445 1167.1285Q881.173 1167.3 880.928 1167.3H875.195Q874.95 1167.3 874.7785 1167.1285Q874.607 1166.957 874.607 1166.712V1142.702Q874.607 1142.457 874.7785 1142.2855Q874.95 1142.114 875.195 1142.114H880.928Q881.173 1142.114 881.3445 1142.2855Q881.516 1142.457 881.516 1142.702V1143.633Q881.516 1143.78 881.6385 1143.78Q881.761 1143.78 881.957 1143.584Q883.525 1141.722 886.318 1141.722Q889.65 1141.722 891.316 1143.927Q892.982 1146.132 892.982 1150.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M908.319 1142.114H914.052Q914.297 1142.114 914.4685 1142.2855Q914.64 1142.457 914.64 1142.702V1166.124Q914.64 1171.563 912.0675 1174.503Q909.495 1177.443 902.831 1177.443Q901.508 1177.443 900.773 1177.394Q900.185 1177.345 900.185 1176.757V1171.955Q900.185 1171.318 900.822 1171.416Q903.713 1171.514 905.2075 1170.8525Q906.702 1170.191 907.2165 1168.868Q907.731 1167.545 907.731 1165.389Q907.731 1165.242 907.633 1165.242Q907.535 1165.242 907.437 1165.389Q906.555 1166.565 905.3055 1167.0305Q904.056 1167.496 902.88 1167.496Q899.499 1167.496 897.833 1165.3155Q896.167 1163.135 896.167 1159.264V1149.954Q896.167 1145.985 897.8575 1143.8535Q899.548 1141.722 902.88 1141.722Q905.869 1141.722 907.437 1143.927Q907.535 1144.074 907.633 1144.025Q907.731 1143.976 907.731 1143.829V1142.702Q907.731 1142.457 907.9025 1142.2855Q908.074 1142.114 908.319 1142.114ZM907.731 1158.725V1150.444Q907.731 1149.219 907.0695 1148.435Q906.408 1147.651 905.379 1147.651Q904.35 1147.651 903.713 1148.435Q903.076 1149.219 903.076 1150.444V1158.725Q903.076 1159.95 903.713 1160.734Q904.35 1161.518 905.379 1161.518Q906.408 1161.518 907.0695 1160.734Q907.731 1159.95 907.731 1158.725Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M162.1715 1201.114H167.9045Q168.1495 1201.114 168.321 1201.2855Q168.4925 1201.457 168.4925 1201.702V1225.712Q168.4925 1225.957 168.321 1226.1285Q168.1495 1226.3 167.9045 1226.3H162.1715Q161.9265 1226.3 161.755 1226.1285Q161.5835 1225.957 161.5835 1225.712V1224.879Q161.5835 1224.732 161.4855 1224.683Q161.3875 1224.634 161.2895 1224.781Q160.5545 1225.81 159.452 1226.2265Q158.3495 1226.643 156.8795 1226.643Q153.9395 1226.643 152.0285 1224.8545Q150.1175 1223.066 150.1175 1219.342V1201.702Q150.1175 1201.457 150.289 1201.2855Q150.4605 1201.114 150.7055 1201.114H156.4385Q156.6835 1201.114 156.855 1201.2855Q157.0265 1201.457 157.0265 1201.702V1217.823Q157.0265 1219.244 157.59 1220.0035Q158.1535 1220.763 159.2315 1220.763Q160.3095 1220.763 160.9465 1219.93Q161.5835 1219.097 161.5835 1217.676V1201.702Q161.5835 1201.457 161.755 1201.2855Q161.9265 1201.114 162.1715 1201.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M171.5305 1219.342V1218.999Q171.5305 1218.754 171.702 1218.5825Q171.8735 1218.411 172.1185 1218.411H177.5085Q177.7535 1218.411 177.925 1218.5825Q178.0965 1218.754 178.0965 1218.999V1219.146Q178.0965 1220.175 178.8315 1220.8365Q179.5665 1221.498 180.6445 1221.498Q181.6245 1221.498 182.188 1220.9345Q182.7515 1220.371 182.7515 1219.489Q182.7515 1218.411 181.8205 1217.7985Q180.8895 1217.186 179.738 1216.7695Q178.5865 1216.353 178.1455 1216.206Q175.4505 1215.226 173.613 1213.4865Q171.7755 1211.747 171.7755 1208.464Q171.7755 1204.887 174.1275 1202.829Q176.4795 1200.771 180.3995 1200.771Q184.4665 1200.771 186.843 1202.927Q189.2195 1205.083 189.2195 1208.758Q189.2195 1209.003 189.048 1209.1745Q188.8765 1209.346 188.6315 1209.346H183.3885Q183.1435 1209.346 182.972 1209.1745Q182.8005 1209.003 182.8005 1208.758V1208.366Q182.8005 1207.386 182.188 1206.7735Q181.5755 1206.161 180.5955 1206.161Q179.5665 1206.161 178.9785 1206.8225Q178.3905 1207.484 178.3905 1208.366Q178.3905 1209.542 179.395 1210.2035Q180.3995 1210.865 182.4575 1211.649Q184.5645 1212.433 186.059 1213.2415Q187.5535 1214.05 188.6315 1215.5445Q189.7095 1217.039 189.7095 1219.293Q189.7095 1222.674 187.235 1224.6585Q184.7605 1226.643 180.6445 1226.643Q176.4795 1226.643 174.005 1224.6585Q171.5305 1222.674 171.5305 1219.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M209.9955 1215.863H199.2155Q198.9705 1215.863 198.9705 1216.108V1217.921Q198.9705 1219.146 199.632 1219.9545Q200.2935 1220.763 201.3225 1220.763Q202.2535 1220.763 202.8415 1220.1505Q203.4295 1219.538 203.6255 1218.607Q203.7725 1218.117 204.2625 1218.117L209.8975 1218.411Q210.1425 1218.411 210.314 1218.5825Q210.4855 1218.754 210.4365 1219.048Q210.0935 1222.821 207.815 1224.7565Q205.5365 1226.692 201.3225 1226.692Q196.9615 1226.692 194.5115 1224.5115Q192.0615 1222.331 192.0615 1218.46V1208.954Q192.0615 1205.23 194.536 1202.976Q197.0105 1200.722 201.3225 1200.722Q205.6345 1200.722 208.109 1202.976Q210.5835 1205.23 210.5835 1208.954V1215.275Q210.5835 1215.52 210.412 1215.6915Q210.2405 1215.863 209.9955 1215.863ZM198.9705 1209.444V1211.355Q198.9705 1211.6 199.2155 1211.6H203.4295Q203.6745 1211.6 203.6745 1211.355V1209.444Q203.6745 1208.219 203.013 1207.435Q202.3515 1206.651 201.3225 1206.651Q200.2935 1206.651 199.632 1207.435Q198.9705 1208.219 198.9705 1209.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M225.5285 1192H231.2615Q231.5065 1192 231.678 1192.1715Q231.8495 1192.343 231.8495 1192.588V1225.712Q231.8495 1225.957 231.678 1226.1285Q231.5065 1226.3 231.2615 1226.3H225.5285Q225.2835 1226.3 225.112 1226.1285Q224.9405 1225.957 224.9405 1225.712V1224.928Q224.9405 1224.781 224.8425 1224.7565Q224.7445 1224.732 224.6465 1224.83Q222.9805 1226.692 220.2365 1226.692Q216.8555 1226.692 215.1405 1224.5115Q213.4255 1222.331 213.4255 1218.46V1208.954Q213.4255 1204.985 215.165 1202.8535Q216.9045 1200.722 220.2365 1200.722Q221.3145 1200.722 222.4905 1201.1385Q223.6665 1201.555 224.6465 1202.633Q224.7445 1202.731 224.8425 1202.7065Q224.9405 1202.682 224.9405 1202.535V1192.588Q224.9405 1192.343 225.112 1192.1715Q225.2835 1192 225.5285 1192ZM224.9405 1218.607V1208.807Q224.7935 1207.827 224.1565 1207.239Q223.5195 1206.651 222.6375 1206.651Q221.6085 1206.651 220.9715 1207.435Q220.3345 1208.219 220.3345 1209.444V1217.97Q220.3345 1219.195 220.9715 1219.979Q221.6085 1220.763 222.6375 1220.763Q223.5195 1220.763 224.1565 1220.175Q224.7935 1219.587 224.9405 1218.607Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M263.7485 1209.101V1225.712Q263.7485 1225.957 263.577 1226.1285Q263.4055 1226.3 263.1605 1226.3H257.4275Q257.1825 1226.3 257.011 1226.1285Q256.8395 1225.957 256.8395 1225.712V1209.64Q256.8395 1208.219 256.276 1207.435Q255.7125 1206.651 254.6345 1206.651Q253.5075 1206.651 252.895 1207.4595Q252.2825 1208.268 252.2825 1209.738V1225.712Q252.2825 1225.957 252.111 1226.1285Q251.9395 1226.3 251.6945 1226.3H245.9615Q245.7165 1226.3 245.545 1226.1285Q245.3735 1225.957 245.3735 1225.712V1201.702Q245.3735 1201.457 245.545 1201.2855Q245.7165 1201.114 245.9615 1201.114H251.6945Q251.9395 1201.114 252.111 1201.2855Q252.2825 1201.457 252.2825 1201.702V1202.633Q252.2825 1202.78 252.405 1202.78Q252.5275 1202.78 252.7235 1202.584Q254.2915 1200.722 257.0845 1200.722Q260.4165 1200.722 262.0825 1202.927Q263.7485 1205.132 263.7485 1209.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M266.9335 1218.46V1208.954Q266.9335 1205.23 269.4325 1202.976Q271.9315 1200.722 276.2435 1200.722Q280.6045 1200.722 283.1035 1202.976Q285.6025 1205.23 285.6025 1208.954V1218.46Q285.6025 1222.282 283.128 1224.487Q280.6535 1226.692 276.2435 1226.692Q271.8825 1226.692 269.408 1224.487Q266.9335 1222.282 266.9335 1218.46ZM278.6935 1217.921V1209.444Q278.6935 1208.219 278.0075 1207.435Q277.3215 1206.651 276.2435 1206.651Q275.1655 1206.651 274.504 1207.435Q273.8425 1208.219 273.8425 1209.444V1217.921Q273.8425 1219.146 274.504 1219.93Q275.1655 1220.714 276.2435 1220.714Q277.3215 1220.714 278.0075 1219.93Q278.6935 1219.146 278.6935 1217.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M298.3915 1218.46V1208.954Q298.3915 1205.23 300.866 1202.976Q303.3405 1200.722 307.6525 1200.722Q311.9645 1200.722 314.439 1202.927Q316.9135 1205.132 316.9135 1208.66V1209.542Q316.9135 1209.787 316.742 1209.9585Q316.5705 1210.13 316.3255 1210.13L310.5925 1210.375Q310.0045 1210.375 310.0045 1209.787V1209.199Q310.0045 1208.121 309.343 1207.386Q308.6815 1206.651 307.6525 1206.651Q306.5745 1206.651 305.9375 1207.435Q305.3005 1208.219 305.3005 1209.493V1217.921Q305.3005 1219.195 305.9375 1219.979Q306.5745 1220.763 307.6525 1220.763Q308.6815 1220.763 309.343 1220.0035Q310.0045 1219.244 310.0045 1218.215V1217.578Q310.0045 1217.333 310.176 1217.1615Q310.3475 1216.99 310.5925 1216.99L316.3255 1217.039Q316.5705 1217.039 316.742 1217.2105Q316.9135 1217.382 316.9135 1217.627V1218.754Q316.9135 1222.38 314.439 1224.536Q311.9645 1226.692 307.6525 1226.692Q303.3405 1226.692 300.866 1224.487Q298.3915 1222.282 298.3915 1218.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M338.4735 1208.905V1225.712Q338.4735 1225.957 338.302 1226.1285Q338.1305 1226.3 337.8855 1226.3H332.1525Q331.9075 1226.3 331.736 1226.1285Q331.5645 1225.957 331.5645 1225.712V1224.634Q331.5645 1224.487 331.4665 1224.438Q331.3685 1224.389 331.2705 1224.536Q329.6535 1226.594 326.2725 1226.692Q323.4305 1226.692 321.348 1225.124Q319.2655 1223.556 319.2655 1219.146Q319.2655 1214.589 321.789 1212.874Q324.3125 1211.159 329.0655 1211.159H331.3195Q331.5645 1211.159 331.5645 1210.914V1209.689Q331.5645 1208.366 330.854 1207.5085Q330.1435 1206.651 329.0655 1206.651Q328.2325 1206.651 327.669 1207.1655Q327.1055 1207.68 326.9585 1208.611Q326.9095 1209.199 326.3215 1209.199L320.4415 1209.15Q319.8535 1209.15 319.8535 1208.562Q320.0985 1204.985 322.6465 1202.8535Q325.1945 1200.722 329.1145 1200.722Q333.2795 1200.722 335.8765 1202.976Q338.4735 1205.23 338.4735 1208.905ZM331.5645 1218.558V1216.255Q331.5645 1216.01 331.3195 1216.01H329.3105Q327.9875 1216.01 327.179 1216.7695Q326.3705 1217.529 326.3705 1218.852Q326.3705 1220.077 326.983 1220.714Q327.5955 1221.351 328.6245 1221.351Q329.7515 1221.351 330.658 1220.5915Q331.5645 1219.832 331.5645 1218.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M355.1825 1201.31Q355.5745 1201.555 355.4765 1202.045L354.5455 1207.778Q354.4965 1208.317 353.8595 1208.17Q353.3205 1207.974 352.5365 1207.974Q351.8015 1207.974 351.2625 1208.17Q350.1355 1208.366 349.4495 1209.5175Q348.7635 1210.669 348.7635 1212.188V1225.663Q348.7635 1225.908 348.592 1226.0795Q348.4205 1226.251 348.1755 1226.251H342.4425Q342.1975 1226.251 342.026 1226.0795Q341.8545 1225.908 341.8545 1225.663V1201.702Q341.8545 1201.457 342.026 1201.2855Q342.1975 1201.114 342.4425 1201.114H348.1755Q348.4205 1201.114 348.592 1201.2855Q348.7635 1201.457 348.7635 1201.702V1203.613Q348.7635 1203.809 348.837 1203.8335Q348.9105 1203.858 349.0085 1203.711Q350.3315 1200.82 353.1245 1200.82Q354.4475 1200.82 355.1825 1201.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M369.4905 1192H375.2235Q375.4685 1192 375.64 1192.1715Q375.8115 1192.343 375.8115 1192.588V1225.712Q375.8115 1225.957 375.64 1226.1285Q375.4685 1226.3 375.2235 1226.3H369.4905Q369.2455 1226.3 369.074 1226.1285Q368.9025 1225.957 368.9025 1225.712V1224.928Q368.9025 1224.781 368.8045 1224.7565Q368.7065 1224.732 368.6085 1224.83Q366.9425 1226.692 364.1985 1226.692Q360.8175 1226.692 359.1025 1224.5115Q357.3875 1222.331 357.3875 1218.46V1208.954Q357.3875 1204.985 359.127 1202.8535Q360.8665 1200.722 364.1985 1200.722Q365.2765 1200.722 366.4525 1201.1385Q367.6285 1201.555 368.6085 1202.633Q368.7065 1202.731 368.8045 1202.7065Q368.9025 1202.682 368.9025 1202.535V1192.588Q368.9025 1192.343 369.074 1192.1715Q369.2455 1192 369.4905 1192ZM368.9025 1218.607V1208.807Q368.7555 1207.827 368.1185 1207.239Q367.4815 1206.651 366.5995 1206.651Q365.5705 1206.651 364.9335 1207.435Q364.2965 1208.219 364.2965 1209.444V1217.97Q364.2965 1219.195 364.9335 1219.979Q365.5705 1220.763 366.5995 1220.763Q367.4815 1220.763 368.1185 1220.175Q368.7555 1219.587 368.9025 1218.607Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M388.9435 1194.401Q388.9435 1192.686 390.0215 1191.608Q391.0995 1190.53 392.8145 1190.53Q394.5295 1190.53 395.583 1191.608Q396.6365 1192.686 396.6365 1194.401Q396.6365 1196.067 395.5585 1197.1695Q394.4805 1198.272 392.8145 1198.272Q391.1485 1198.272 390.046 1197.1695Q388.9435 1196.067 388.9435 1194.401ZM389.4335 1225.712V1201.702Q389.4335 1201.457 389.605 1201.2855Q389.7765 1201.114 390.0215 1201.114H395.7545Q395.9995 1201.114 396.171 1201.2855Q396.3425 1201.457 396.3425 1201.702V1225.712Q396.3425 1225.957 396.171 1226.1285Q395.9995 1226.3 395.7545 1226.3H390.0215Q389.7765 1226.3 389.605 1226.1285Q389.4335 1225.957 389.4335 1225.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M418.4415 1209.101V1225.712Q418.4415 1225.957 418.27 1226.1285Q418.0985 1226.3 417.8535 1226.3H412.1205Q411.8755 1226.3 411.704 1226.1285Q411.5325 1225.957 411.5325 1225.712V1209.64Q411.5325 1208.219 410.969 1207.435Q410.4055 1206.651 409.3275 1206.651Q408.2005 1206.651 407.588 1207.4595Q406.9755 1208.268 406.9755 1209.738V1225.712Q406.9755 1225.957 406.804 1226.1285Q406.6325 1226.3 406.3875 1226.3H400.6545Q400.4095 1226.3 400.238 1226.1285Q400.0665 1225.957 400.0665 1225.712V1201.702Q400.0665 1201.457 400.238 1201.2855Q400.4095 1201.114 400.6545 1201.114H406.3875Q406.6325 1201.114 406.804 1201.2855Q406.9755 1201.457 406.9755 1201.702V1202.633Q406.9755 1202.78 407.098 1202.78Q407.2205 1202.78 407.4165 1202.584Q408.9845 1200.722 411.7775 1200.722Q415.1095 1200.722 416.7755 1202.927Q418.4415 1205.132 418.4415 1209.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M450.2425 1208.905V1225.712Q450.2425 1225.957 450.071 1226.1285Q449.8995 1226.3 449.6545 1226.3H443.9215Q443.6765 1226.3 443.505 1226.1285Q443.3335 1225.957 443.3335 1225.712V1224.634Q443.3335 1224.487 443.2355 1224.438Q443.1375 1224.389 443.0395 1224.536Q441.4225 1226.594 438.0415 1226.692Q435.1995 1226.692 433.117 1225.124Q431.0345 1223.556 431.0345 1219.146Q431.0345 1214.589 433.558 1212.874Q436.0815 1211.159 440.8345 1211.159H443.0885Q443.3335 1211.159 443.3335 1210.914V1209.689Q443.3335 1208.366 442.623 1207.5085Q441.9125 1206.651 440.8345 1206.651Q440.0015 1206.651 439.438 1207.1655Q438.8745 1207.68 438.7275 1208.611Q438.6785 1209.199 438.0905 1209.199L432.2105 1209.15Q431.6225 1209.15 431.6225 1208.562Q431.8675 1204.985 434.4155 1202.8535Q436.9635 1200.722 440.8835 1200.722Q445.0485 1200.722 447.6455 1202.976Q450.2425 1205.23 450.2425 1208.905ZM443.3335 1218.558V1216.255Q443.3335 1216.01 443.0885 1216.01H441.0795Q439.7565 1216.01 438.948 1216.7695Q438.1395 1217.529 438.1395 1218.852Q438.1395 1220.077 438.752 1220.714Q439.3645 1221.351 440.3935 1221.351Q441.5205 1221.351 442.427 1220.5915Q443.3335 1219.832 443.3335 1218.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M471.9985 1209.101V1225.712Q471.9985 1225.957 471.827 1226.1285Q471.6555 1226.3 471.4105 1226.3H465.6775Q465.4325 1226.3 465.261 1226.1285Q465.0895 1225.957 465.0895 1225.712V1209.64Q465.0895 1208.219 464.526 1207.435Q463.9625 1206.651 462.8845 1206.651Q461.7575 1206.651 461.145 1207.4595Q460.5325 1208.268 460.5325 1209.738V1225.712Q460.5325 1225.957 460.361 1226.1285Q460.1895 1226.3 459.9445 1226.3H454.2115Q453.9665 1226.3 453.795 1226.1285Q453.6235 1225.957 453.6235 1225.712V1201.702Q453.6235 1201.457 453.795 1201.2855Q453.9665 1201.114 454.2115 1201.114H459.9445Q460.1895 1201.114 460.361 1201.2855Q460.5325 1201.457 460.5325 1201.702V1202.633Q460.5325 1202.78 460.655 1202.78Q460.7775 1202.78 460.9735 1202.584Q462.5415 1200.722 465.3345 1200.722Q468.6665 1200.722 470.3325 1202.927Q471.9985 1205.132 471.9985 1209.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M475.2325 1235.463V1230.955Q475.2325 1230.367 475.6735 1230.367Q478.2215 1230.318 479.2995 1229.5585Q480.3775 1228.799 480.5245 1226.447L480.4755 1226.153L474.3015 1201.702V1201.506Q474.3015 1201.065 474.8405 1201.065H481.0145Q481.6025 1201.065 481.6515 1201.604L483.9055 1216.157Q483.9545 1216.353 484.0525 1216.353Q484.1505 1216.353 484.1995 1216.157L486.3555 1201.604Q486.4045 1201.065 486.9925 1201.065L493.1665 1201.163Q493.8525 1201.163 493.7055 1201.8L487.2375 1227.231Q486.2575 1230.808 485.155 1232.5965Q484.0525 1234.385 481.921 1235.218Q479.7895 1236.051 475.7715 1236.051H475.5265Q475.4285 1236.051 475.3305 1235.8795Q475.2325 1235.708 475.2325 1235.463Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M505.7105 1218.46V1208.954Q505.7105 1205.23 508.2095 1202.976Q510.7085 1200.722 515.0205 1200.722Q519.3815 1200.722 521.8805 1202.976Q524.3795 1205.23 524.3795 1208.954V1218.46Q524.3795 1222.282 521.905 1224.487Q519.4305 1226.692 515.0205 1226.692Q510.6595 1226.692 508.185 1224.487Q505.7105 1222.282 505.7105 1218.46ZM517.4705 1217.921V1209.444Q517.4705 1208.219 516.7845 1207.435Q516.0985 1206.651 515.0205 1206.651Q513.9425 1206.651 513.281 1207.435Q512.6195 1208.219 512.6195 1209.444V1217.921Q512.6195 1219.146 513.281 1219.93Q513.9425 1220.714 515.0205 1220.714Q516.0985 1220.714 516.7845 1219.93Q517.4705 1219.146 517.4705 1217.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M539.4225 1201.702V1205.377Q539.4225 1205.622 539.251 1205.7935Q539.0795 1205.965 538.8345 1205.965H536.1395Q535.8945 1205.965 535.8945 1206.21V1225.712Q535.8945 1225.957 535.723 1226.1285Q535.5515 1226.3 535.3065 1226.3H529.6225Q529.3775 1226.3 529.206 1226.1285Q529.0345 1225.957 529.0345 1225.712V1206.21Q529.0345 1205.965 528.7895 1205.965H527.3195Q527.0745 1205.965 526.903 1205.7935Q526.7315 1205.622 526.7315 1205.377V1201.702Q526.7315 1201.457 526.903 1201.2855Q527.0745 1201.114 527.3195 1201.114H528.7895Q529.0345 1201.114 529.0345 1200.869V1199.546Q529.0345 1195.136 531.264 1193.4455Q533.4935 1191.755 538.3445 1191.853H538.5405Q538.7855 1191.853 538.957 1192.0245Q539.1285 1192.196 539.1285 1192.441L539.0795 1196.361Q539.0795 1196.606 538.908 1196.7775Q538.7365 1196.949 538.4915 1196.949H538.3935Q535.8945 1196.998 535.8945 1199.987V1200.869Q535.8945 1201.114 536.1395 1201.114H538.8345Q539.0795 1201.114 539.251 1201.2855Q539.4225 1201.457 539.4225 1201.702Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M562.9915 1205.965H560.2475Q560.0025 1205.965 560.0025 1206.21V1217.872Q560.0025 1219.293 560.5415 1219.832Q561.0805 1220.371 562.1585 1220.322H562.5015Q562.7465 1220.322 562.918 1220.4935Q563.0895 1220.665 563.0895 1220.91V1225.712Q563.0895 1225.957 562.918 1226.1285Q562.7465 1226.3 562.5015 1226.3H560.5415Q556.9645 1226.3 555.1515 1225.0995Q553.3385 1223.899 553.3385 1220.518V1206.21Q553.3385 1205.965 553.0935 1205.965H551.4765Q551.2315 1205.965 551.06 1205.7935Q550.8885 1205.622 550.8885 1205.377V1201.702Q550.8885 1201.457 551.06 1201.2855Q551.2315 1201.114 551.4765 1201.114H553.0935Q553.3385 1201.114 553.3385 1200.869V1195.43Q553.3385 1195.185 553.51 1195.0135Q553.6815 1194.842 553.9265 1194.842H559.4145Q559.6595 1194.842 559.831 1195.0135Q560.0025 1195.185 560.0025 1195.43V1200.869Q560.0025 1201.114 560.2475 1201.114H562.9915Q563.2365 1201.114 563.408 1201.2855Q563.5795 1201.457 563.5795 1201.702V1205.377Q563.5795 1205.622 563.408 1205.7935Q563.2365 1205.965 562.9915 1205.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M584.7475 1209.101V1225.712Q584.7475 1225.957 584.576 1226.1285Q584.4045 1226.3 584.1595 1226.3H578.4265Q578.1815 1226.3 578.01 1226.1285Q577.8385 1225.957 577.8385 1225.712V1209.64Q577.8385 1208.219 577.275 1207.435Q576.7115 1206.651 575.6335 1206.651Q574.5065 1206.651 573.894 1207.4595Q573.2815 1208.268 573.2815 1209.738V1225.712Q573.2815 1225.957 573.11 1226.1285Q572.9385 1226.3 572.6935 1226.3H566.9605Q566.7155 1226.3 566.544 1226.1285Q566.3725 1225.957 566.3725 1225.712V1192.588Q566.3725 1192.343 566.544 1192.1715Q566.7155 1192 566.9605 1192H572.6935Q572.9385 1192 573.11 1192.1715Q573.2815 1192.343 573.2815 1192.588V1202.633Q573.2815 1202.78 573.404 1202.78Q573.5265 1202.78 573.7225 1202.584Q575.2905 1200.722 578.0835 1200.722Q581.4155 1200.722 583.0815 1202.927Q584.7475 1205.132 584.7475 1209.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M605.8665 1215.863H595.0865Q594.8415 1215.863 594.8415 1216.108V1217.921Q594.8415 1219.146 595.503 1219.9545Q596.1645 1220.763 597.1935 1220.763Q598.1245 1220.763 598.7125 1220.1505Q599.3005 1219.538 599.4965 1218.607Q599.6435 1218.117 600.1335 1218.117L605.7685 1218.411Q606.0135 1218.411 606.185 1218.5825Q606.3565 1218.754 606.3075 1219.048Q605.9645 1222.821 603.686 1224.7565Q601.4075 1226.692 597.1935 1226.692Q592.8325 1226.692 590.3825 1224.5115Q587.9325 1222.331 587.9325 1218.46V1208.954Q587.9325 1205.23 590.407 1202.976Q592.8815 1200.722 597.1935 1200.722Q601.5055 1200.722 603.98 1202.976Q606.4545 1205.23 606.4545 1208.954V1215.275Q606.4545 1215.52 606.283 1215.6915Q606.1115 1215.863 605.8665 1215.863ZM594.8415 1209.444V1211.355Q594.8415 1211.6 595.0865 1211.6H599.3005Q599.5455 1211.6 599.5455 1211.355V1209.444Q599.5455 1208.219 598.884 1207.435Q598.2225 1206.651 597.1935 1206.651Q596.1645 1206.651 595.503 1207.435Q594.8415 1208.219 594.8415 1209.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M609.2475 1194.401Q609.2475 1192.686 610.3255 1191.608Q611.4035 1190.53 613.1185 1190.53Q614.8335 1190.53 615.887 1191.608Q616.9405 1192.686 616.9405 1194.401Q616.9405 1196.067 615.8625 1197.1695Q614.7845 1198.272 613.1185 1198.272Q611.4525 1198.272 610.35 1197.1695Q609.2475 1196.067 609.2475 1194.401ZM609.7375 1225.712V1201.702Q609.7375 1201.457 609.909 1201.2855Q610.0805 1201.114 610.3255 1201.114H616.0585Q616.3035 1201.114 616.475 1201.2855Q616.6465 1201.457 616.6465 1201.702V1225.712Q616.6465 1225.957 616.475 1226.1285Q616.3035 1226.3 616.0585 1226.3H610.3255Q610.0805 1226.3 609.909 1226.1285Q609.7375 1225.957 609.7375 1225.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M633.6985 1201.31Q634.0905 1201.555 633.9925 1202.045L633.0615 1207.778Q633.0125 1208.317 632.3755 1208.17Q631.8365 1207.974 631.0525 1207.974Q630.3175 1207.974 629.7785 1208.17Q628.6515 1208.366 627.9655 1209.5175Q627.2795 1210.669 627.2795 1212.188V1225.663Q627.2795 1225.908 627.108 1226.0795Q626.9365 1226.251 626.6915 1226.251H620.9585Q620.7135 1226.251 620.542 1226.0795Q620.3705 1225.908 620.3705 1225.663V1201.702Q620.3705 1201.457 620.542 1201.2855Q620.7135 1201.114 620.9585 1201.114H626.6915Q626.9365 1201.114 627.108 1201.2855Q627.2795 1201.457 627.2795 1201.702V1203.613Q627.2795 1203.809 627.353 1203.8335Q627.4265 1203.858 627.5245 1203.711Q628.8475 1200.82 631.6405 1200.82Q632.9635 1200.82 633.6985 1201.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M660.1095 1225.761 659.3255 1221.057Q659.3255 1220.812 659.0315 1220.812H652.8085Q652.5145 1220.812 652.5145 1221.057L651.7305 1225.761Q651.6815 1226.3 651.0935 1226.3H645.3605Q644.7235 1226.3 644.8705 1225.663L652.0735 1192.539Q652.1715 1192 652.7105 1192H659.3255Q659.8645 1192 659.9625 1192.539L667.1165 1225.663L667.1655 1225.859Q667.1655 1226.3 666.6265 1226.3H660.7465Q660.1585 1226.3 660.1095 1225.761ZM653.6905 1215.471H658.1005Q658.3455 1215.471 658.2965 1215.226L655.9935 1201.849Q655.9445 1201.702 655.8465 1201.702Q655.7485 1201.702 655.6995 1201.849L653.4945 1215.226Q653.4945 1215.471 653.6905 1215.471Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M680.5425 1205.965H677.7985Q677.5535 1205.965 677.5535 1206.21V1217.872Q677.5535 1219.293 678.0925 1219.832Q678.6315 1220.371 679.7095 1220.322H680.0525Q680.2975 1220.322 680.469 1220.4935Q680.6405 1220.665 680.6405 1220.91V1225.712Q680.6405 1225.957 680.469 1226.1285Q680.2975 1226.3 680.0525 1226.3H678.0925Q674.5155 1226.3 672.7025 1225.0995Q670.8895 1223.899 670.8895 1220.518V1206.21Q670.8895 1205.965 670.6445 1205.965H669.0275Q668.7825 1205.965 668.611 1205.7935Q668.4395 1205.622 668.4395 1205.377V1201.702Q668.4395 1201.457 668.611 1201.2855Q668.7825 1201.114 669.0275 1201.114H670.6445Q670.8895 1201.114 670.8895 1200.869V1195.43Q670.8895 1195.185 671.061 1195.0135Q671.2325 1194.842 671.4775 1194.842H676.9655Q677.2105 1194.842 677.382 1195.0135Q677.5535 1195.185 677.5535 1195.43V1200.869Q677.5535 1201.114 677.7985 1201.114H680.5425Q680.7875 1201.114 680.959 1201.2855Q681.1305 1201.457 681.1305 1201.702V1205.377Q681.1305 1205.622 680.959 1205.7935Q680.7875 1205.965 680.5425 1205.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M694.8015 1205.965H692.0575Q691.8125 1205.965 691.8125 1206.21V1217.872Q691.8125 1219.293 692.3515 1219.832Q692.8905 1220.371 693.9685 1220.322H694.3115Q694.5565 1220.322 694.728 1220.4935Q694.8995 1220.665 694.8995 1220.91V1225.712Q694.8995 1225.957 694.728 1226.1285Q694.5565 1226.3 694.3115 1226.3H692.3515Q688.7745 1226.3 686.9615 1225.0995Q685.1485 1223.899 685.1485 1220.518V1206.21Q685.1485 1205.965 684.9035 1205.965H683.2865Q683.0415 1205.965 682.87 1205.7935Q682.6985 1205.622 682.6985 1205.377V1201.702Q682.6985 1201.457 682.87 1201.2855Q683.0415 1201.114 683.2865 1201.114H684.9035Q685.1485 1201.114 685.1485 1200.869V1195.43Q685.1485 1195.185 685.32 1195.0135Q685.4915 1194.842 685.7365 1194.842H691.2245Q691.4695 1194.842 691.641 1195.0135Q691.8125 1195.185 691.8125 1195.43V1200.869Q691.8125 1201.114 692.0575 1201.114H694.8015Q695.0465 1201.114 695.218 1201.2855Q695.3895 1201.457 695.3895 1201.702V1205.377Q695.3895 1205.622 695.218 1205.7935Q695.0465 1205.965 694.8015 1205.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M716.6555 1208.905V1225.712Q716.6555 1225.957 716.484 1226.1285Q716.3125 1226.3 716.0675 1226.3H710.3345Q710.0895 1226.3 709.918 1226.1285Q709.7465 1225.957 709.7465 1225.712V1224.634Q709.7465 1224.487 709.6485 1224.438Q709.5505 1224.389 709.4525 1224.536Q707.8355 1226.594 704.4545 1226.692Q701.6125 1226.692 699.53 1225.124Q697.4475 1223.556 697.4475 1219.146Q697.4475 1214.589 699.971 1212.874Q702.4945 1211.159 707.2475 1211.159H709.5015Q709.7465 1211.159 709.7465 1210.914V1209.689Q709.7465 1208.366 709.036 1207.5085Q708.3255 1206.651 707.2475 1206.651Q706.4145 1206.651 705.851 1207.1655Q705.2875 1207.68 705.1405 1208.611Q705.0915 1209.199 704.5035 1209.199L698.6235 1209.15Q698.0355 1209.15 698.0355 1208.562Q698.2805 1204.985 700.8285 1202.8535Q703.3765 1200.722 707.2965 1200.722Q711.4615 1200.722 714.0585 1202.976Q716.6555 1205.23 716.6555 1208.905ZM709.7465 1218.558V1216.255Q709.7465 1216.01 709.5015 1216.01H707.4925Q706.1695 1216.01 705.361 1216.7695Q704.5525 1217.529 704.5525 1218.852Q704.5525 1220.077 705.165 1220.714Q705.7775 1221.351 706.8065 1221.351Q707.9335 1221.351 708.84 1220.5915Q709.7465 1219.832 709.7465 1218.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M719.6935 1218.46V1208.954Q719.6935 1205.23 722.168 1202.976Q724.6425 1200.722 728.9545 1200.722Q733.2665 1200.722 735.741 1202.927Q738.2155 1205.132 738.2155 1208.66V1209.542Q738.2155 1209.787 738.044 1209.9585Q737.8725 1210.13 737.6275 1210.13L731.8945 1210.375Q731.3065 1210.375 731.3065 1209.787V1209.199Q731.3065 1208.121 730.645 1207.386Q729.9835 1206.651 728.9545 1206.651Q727.8765 1206.651 727.2395 1207.435Q726.6025 1208.219 726.6025 1209.493V1217.921Q726.6025 1219.195 727.2395 1219.979Q727.8765 1220.763 728.9545 1220.763Q729.9835 1220.763 730.645 1220.0035Q731.3065 1219.244 731.3065 1218.215V1217.578Q731.3065 1217.333 731.478 1217.1615Q731.6495 1216.99 731.8945 1216.99L737.6275 1217.039Q737.8725 1217.039 738.044 1217.2105Q738.2155 1217.382 738.2155 1217.627V1218.754Q738.2155 1222.38 735.741 1224.536Q733.2665 1226.692 728.9545 1226.692Q724.6425 1226.692 722.168 1224.487Q719.6935 1222.282 719.6935 1218.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M741.3025 1225.712V1192.588Q741.3025 1192.343 741.474 1192.1715Q741.6455 1192 741.8905 1192H747.6235Q747.8685 1192 748.04 1192.1715Q748.2115 1192.343 748.2115 1192.588V1208.807Q748.2115 1209.003 748.3095 1209.0275Q748.4075 1209.052 748.5055 1208.905L752.7685 1201.506Q752.9645 1201.114 753.5035 1201.114H759.3835Q759.7265 1201.114 759.849 1201.31Q759.9715 1201.506 759.7755 1201.8L754.4835 1210.032Q754.3855 1210.228 754.4345 1210.375L760.4125 1225.614Q760.4615 1225.712 760.4615 1225.859Q760.4615 1226.3 759.9225 1226.3H753.9935Q753.5035 1226.3 753.3565 1225.81L750.2205 1216.108Q750.1715 1215.961 750.0735 1215.9365Q749.9755 1215.912 749.9265 1216.059L748.3095 1218.607Q748.2115 1218.803 748.2115 1218.901V1225.712Q748.2115 1225.957 748.04 1226.1285Q747.8685 1226.3 747.6235 1226.3H741.8905Q741.6455 1226.3 741.474 1226.1285Q741.3025 1225.957 741.3025 1225.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M793.0465 1202.388Q793.0465 1206.945 790.5965 1209.689Q788.1465 1212.433 784.1775 1212.433H780.5025Q780.2575 1212.433 780.2575 1212.678V1225.712Q780.2575 1225.957 780.086 1226.1285Q779.9145 1226.3 779.6695 1226.3H773.9365Q773.6915 1226.3 773.52 1226.1285Q773.3485 1225.957 773.3485 1225.712V1192.539Q773.3485 1192.294 773.52 1192.1225Q773.6915 1191.951 773.9365 1191.951H783.8345Q786.5295 1191.951 788.6365 1193.274Q790.7435 1194.597 791.895 1196.9735Q793.0465 1199.35 793.0465 1202.388ZM786.1375 1202.535Q786.1375 1200.379 785.182 1199.154Q784.2265 1197.929 782.6585 1197.929H780.5025Q780.2575 1197.929 780.2575 1198.174V1206.798Q780.2575 1207.043 780.5025 1207.043H782.6585Q784.2265 1207.043 785.182 1205.8425Q786.1375 1204.642 786.1375 1202.535Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M814.2635 1209.101V1225.712Q814.2635 1225.957 814.092 1226.1285Q813.9205 1226.3 813.6755 1226.3H807.9425Q807.6975 1226.3 807.526 1226.1285Q807.3545 1225.957 807.3545 1225.712V1209.64Q807.3545 1208.219 806.791 1207.435Q806.2275 1206.651 805.1495 1206.651Q804.0225 1206.651 803.41 1207.4595Q802.7975 1208.268 802.7975 1209.738V1225.712Q802.7975 1225.957 802.626 1226.1285Q802.4545 1226.3 802.2095 1226.3H796.4765Q796.2315 1226.3 796.06 1226.1285Q795.8885 1225.957 795.8885 1225.712V1192.588Q795.8885 1192.343 796.06 1192.1715Q796.2315 1192 796.4765 1192H802.2095Q802.4545 1192 802.626 1192.1715Q802.7975 1192.343 802.7975 1192.588V1202.633Q802.7975 1202.78 802.92 1202.78Q803.0425 1202.78 803.2385 1202.584Q804.8065 1200.722 807.5995 1200.722Q810.9315 1200.722 812.5975 1202.927Q814.2635 1205.132 814.2635 1209.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M836.2645 1208.905V1225.712Q836.2645 1225.957 836.093 1226.1285Q835.9215 1226.3 835.6765 1226.3H829.9435Q829.6985 1226.3 829.527 1226.1285Q829.3555 1225.957 829.3555 1225.712V1224.634Q829.3555 1224.487 829.2575 1224.438Q829.1595 1224.389 829.0615 1224.536Q827.4445 1226.594 824.0635 1226.692Q821.2215 1226.692 819.139 1225.124Q817.0565 1223.556 817.0565 1219.146Q817.0565 1214.589 819.58 1212.874Q822.1035 1211.159 826.8565 1211.159H829.1105Q829.3555 1211.159 829.3555 1210.914V1209.689Q829.3555 1208.366 828.645 1207.5085Q827.9345 1206.651 826.8565 1206.651Q826.0235 1206.651 825.46 1207.1655Q824.8965 1207.68 824.7495 1208.611Q824.7005 1209.199 824.1125 1209.199L818.2325 1209.15Q817.6445 1209.15 817.6445 1208.562Q817.8895 1204.985 820.4375 1202.8535Q822.9855 1200.722 826.9055 1200.722Q831.0705 1200.722 833.6675 1202.976Q836.2645 1205.23 836.2645 1208.905ZM829.3555 1218.558V1216.255Q829.3555 1216.01 829.1105 1216.01H827.1015Q825.7785 1216.01 824.97 1216.7695Q824.1615 1217.529 824.1615 1218.852Q824.1615 1220.077 824.774 1220.714Q825.3865 1221.351 826.4155 1221.351Q827.5425 1221.351 828.449 1220.5915Q829.3555 1219.832 829.3555 1218.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M838.9595 1219.342V1218.999Q838.9595 1218.754 839.131 1218.5825Q839.3025 1218.411 839.5475 1218.411H844.9375Q845.1825 1218.411 845.354 1218.5825Q845.5255 1218.754 845.5255 1218.999V1219.146Q845.5255 1220.175 846.2605 1220.8365Q846.9955 1221.498 848.0735 1221.498Q849.0535 1221.498 849.617 1220.9345Q850.1805 1220.371 850.1805 1219.489Q850.1805 1218.411 849.2495 1217.7985Q848.3185 1217.186 847.167 1216.7695Q846.0155 1216.353 845.5745 1216.206Q842.8795 1215.226 841.042 1213.4865Q839.2045 1211.747 839.2045 1208.464Q839.2045 1204.887 841.5565 1202.829Q843.9085 1200.771 847.8285 1200.771Q851.8955 1200.771 854.272 1202.927Q856.6485 1205.083 856.6485 1208.758Q856.6485 1209.003 856.477 1209.1745Q856.3055 1209.346 856.0605 1209.346H850.8175Q850.5725 1209.346 850.401 1209.1745Q850.2295 1209.003 850.2295 1208.758V1208.366Q850.2295 1207.386 849.617 1206.7735Q849.0045 1206.161 848.0245 1206.161Q846.9955 1206.161 846.4075 1206.8225Q845.8195 1207.484 845.8195 1208.366Q845.8195 1209.542 846.824 1210.2035Q847.8285 1210.865 849.8865 1211.649Q851.9935 1212.433 853.488 1213.2415Q854.9825 1214.05 856.0605 1215.5445Q857.1385 1217.039 857.1385 1219.293Q857.1385 1222.674 854.664 1224.6585Q852.1895 1226.643 848.0735 1226.643Q843.9085 1226.643 841.434 1224.6585Q838.9595 1222.674 838.9595 1219.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M877.4245 1215.863H866.6445Q866.3995 1215.863 866.3995 1216.108V1217.921Q866.3995 1219.146 867.061 1219.9545Q867.7225 1220.763 868.7515 1220.763Q869.6825 1220.763 870.2705 1220.1505Q870.8585 1219.538 871.0545 1218.607Q871.2015 1218.117 871.6915 1218.117L877.3265 1218.411Q877.5715 1218.411 877.743 1218.5825Q877.9145 1218.754 877.8655 1219.048Q877.5225 1222.821 875.244 1224.7565Q872.9655 1226.692 868.7515 1226.692Q864.3905 1226.692 861.9405 1224.5115Q859.4905 1222.331 859.4905 1218.46V1208.954Q859.4905 1205.23 861.965 1202.976Q864.4395 1200.722 868.7515 1200.722Q873.0635 1200.722 875.538 1202.976Q878.0125 1205.23 878.0125 1208.954V1215.275Q878.0125 1215.52 877.841 1215.6915Q877.6695 1215.863 877.4245 1215.863ZM866.3995 1209.444V1211.355Q866.3995 1211.6 866.6445 1211.6H870.8585Q871.1035 1211.6 871.1035 1211.355V1209.444Q871.1035 1208.219 870.442 1207.435Q869.7805 1206.651 868.7515 1206.651Q867.7225 1206.651 867.061 1207.435Q866.3995 1208.219 866.3995 1209.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M880.5115 1219.342V1218.999Q880.5115 1218.754 880.683 1218.5825Q880.8545 1218.411 881.0995 1218.411H886.4895Q886.7345 1218.411 886.906 1218.5825Q887.0775 1218.754 887.0775 1218.999V1219.146Q887.0775 1220.175 887.8125 1220.8365Q888.5475 1221.498 889.6255 1221.498Q890.6055 1221.498 891.169 1220.9345Q891.7325 1220.371 891.7325 1219.489Q891.7325 1218.411 890.8015 1217.7985Q889.8705 1217.186 888.719 1216.7695Q887.5675 1216.353 887.1265 1216.206Q884.4315 1215.226 882.594 1213.4865Q880.7565 1211.747 880.7565 1208.464Q880.7565 1204.887 883.1085 1202.829Q885.4605 1200.771 889.3805 1200.771Q893.4475 1200.771 895.824 1202.927Q898.2005 1205.083 898.2005 1208.758Q898.2005 1209.003 898.029 1209.1745Q897.8575 1209.346 897.6125 1209.346H892.3695Q892.1245 1209.346 891.953 1209.1745Q891.7815 1209.003 891.7815 1208.758V1208.366Q891.7815 1207.386 891.169 1206.7735Q890.5565 1206.161 889.5765 1206.161Q888.5475 1206.161 887.9595 1206.8225Q887.3715 1207.484 887.3715 1208.366Q887.3715 1209.542 888.376 1210.2035Q889.3805 1210.865 891.4385 1211.649Q893.5455 1212.433 895.04 1213.2415Q896.5345 1214.05 897.6125 1215.5445Q898.6905 1217.039 898.6905 1219.293Q898.6905 1222.674 896.216 1224.6585Q893.7415 1226.643 889.6255 1226.643Q885.4605 1226.643 882.986 1224.6585Q880.5115 1222.674 880.5115 1219.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M901.1405 1222.625Q901.1405 1220.91 902.2185 1219.832Q903.2965 1218.754 905.0115 1218.754Q906.7265 1218.754 907.8045 1219.832Q908.8825 1220.91 908.8825 1222.625Q908.8825 1224.291 907.78 1225.3935Q906.6775 1226.496 905.0115 1226.496Q903.3455 1226.496 902.243 1225.3935Q901.1405 1224.291 901.1405 1222.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M557.302261 1020.49442C554.932302 1021.49061 552.766535 1018.98817 554.063738 1016.93401C555.437307 1014.4883 558.869689 1015.27728 559.22497 1018.35904L566.037864 1024.4934Q568.189467 1022.1038 566.796876 1018.64042L568.637949 1017.72039Q571.627118 1022.06897 569.871922 1025.55199L589.39544 1043.13104L591.412922 1049.2745L585.092234 1047.91024L565.568716 1030.33118Q562.288246 1032.44084 557.65104 1029.92259L558.373579 1027.99544Q561.963552 1029.01838 564.115155 1026.62878L557.302261 1020.49442Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M589.027977 1018.35904C588.284978 1015.89793 591.000091 1014.00561 592.907403 1015.51042C595.196137 1017.13211 594.052695 1020.46322 590.950686 1020.49442L584.137792 1026.62878Q586.289395 1029.01838 589.879368 1027.99544L590.601907 1029.92259Q585.964702 1032.44084 582.684231 1030.33118L563.160713 1047.91024L556.840025 1049.2745L558.857507 1043.13104L578.381025 1025.55199Q576.625829 1022.06897 579.614998 1017.72039L581.456071 1018.64042Q580.06348 1022.1038 582.215083 1024.4934L589.027977 1018.35904Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            }
+          ]
+        }
+      },
+      "restriction": "Saiyan Heritage only.",
+      "revision": "dbc8aa08657f256a"
+    }
+  },
+  {
+    "id": "lost-episodes-146-showdown",
+    "number": "146",
+    "name": "Showdown",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-146-showdown.webp?v=26409c12963c",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-146-showdown.webp?v=0d2e7a458fd4",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 0. Use when entering Combat. This Combat, neither player can use personality powers or Drills. Allies cannot control Combat, pay costs, or have damage redirected to them.",
+    "endurance": 0,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22369",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22369_carte.jpg",
+    "sourceNumber": "146",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    }
+  },
+  {
+    "id": "lost-episodes-147-trunks",
+    "number": "147",
+    "name": "Trunks",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-147-trunks.webp?v=10ae74f3ee97",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-147-trunks.webp?v=3fdc32d9b7e7",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Energy attack costing 3 stages. DAMAGE: 9 life cards. Focused. You may discard a Trunks Named card from your hand to use this power a second time this Combat.",
+    "endurance": null,
+    "printedCost": 3,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22370",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22370_carte.jpg",
+    "sourceNumber": "147",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "alignment": "Hero",
+    "level": 1,
+    "pur": 3,
+    "personalityName": "Trunks",
+    "powerStages": [
+      4500000,
+      4333333,
+      4166667,
+      4000000,
+      3833333,
+      3666667,
+      3500000,
+      3333333,
+      3166667,
+      3000000,
+      2833333,
+      2666667,
+      2500000,
+      2333333,
+      2166667,
+      2000000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      2000000,
+      2166667,
+      2333333,
+      2500000,
+      2666667,
+      2833333,
+      3000000,
+      3166667,
+      3333333,
+      3500000,
+      3666667,
+      3833333,
+      4000000,
+      4166667,
+      4333333,
+      4500000
+    ],
+    "attackPanel": {
+      "life_cards": 9,
+      "stages": null
+    }
+  },
+  {
+    "id": "lost-episodes-148-trunks-left-elbow-smash",
+    "number": "148",
+    "name": "Trunks' Left Elbow Smash",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Physical Combat",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-148-trunks-left-elbow-smash.webp?v=1587ded2874c",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-148-trunks-left-elbow-smash.webp?v=83425d854cca",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 1. Physical attack. DAMAGE: AT +5 stages. Remain 1. If your opponent is a Villain, this card gains +2 Remain.",
+    "endurance": 1,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22371",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22371_carte.jpg",
+    "sourceNumber": "148",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "remain": 1,
+    "attackPanel": {
+      "life_cards": null,
+      "stages": {
+        "base": "AT",
+        "modifier": 5
+      }
+    }
+  },
+  {
+    "id": "lost-episodes-149-trunks-thoughts",
+    "number": "149",
+    "name": "Trunks' Thoughts",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-149-trunks-thoughts.webp?v=a79493c17d1c",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-149-trunks-thoughts.webp?v=53ac6eef0c76",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Endurance 0. POWER: Train an Ability. If Trunks is your MP, Shift a Trunks card other than \"Trunks' Thoughts.\"",
+    "endurance": 0,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22372",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22372_carte.jpg",
+    "sourceNumber": "149",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "gtBacker": {
+      "verified": true,
+      "characters": [
+        "Trunks"
+      ],
+      "style": null,
+      "pur": 3,
+      "stages": [
+        3000000,
+        2999999,
+        2999998,
+        2999997,
+        2999996,
+        2999995
+      ],
+      "power": {
+        "rules": "POWER: Train an Ability. If Trunks is your MP, Shift a Trunks card other than \"Trunks' Thoughts.\""
+      },
+      "originalEndurance": 0,
+      "native": {
+        "pur": {
+          "text": "3",
+          "bounds": [
+            92.6625,
+            878.29,
+            34.67500000000001,
+            60.42000000000007
+          ],
+          "paths": [
+            {
+              "d": "M106.3425 890.64V897.765H92.6625V888.835Q92.6625 883.895 95.465 881.0925Q98.2675 878.29 104.7275 878.29H115.3675Q121.8275 878.29 124.5825 881.0925Q127.3375 883.895 127.3375 888.835V899.095Q127.3375 902.325 126.435 904.5575Q125.5325 906.79 123.0625 907.93Q125.5325 908.88 126.435 910.9225Q127.3375 912.965 127.3375 916.195V928.165Q127.3375 933.105 124.5825 935.9075Q121.8275 938.71 115.3675 938.71H104.7275Q98.2675 938.71 95.465 935.9075Q92.6625 933.105 92.6625 928.165V919.33H106.3425V926.36Q106.3425 927.595 106.9125 928.165Q107.4825 928.735 108.8125 928.735H111.3775Q112.8975 928.735 113.42 928.165Q113.9425 927.595 113.9425 926.36V915.15Q113.9425 913.82 113.42 913.2975Q112.8975 912.775 111.3775 912.775H103.9675V903.37H111.3775Q112.8975 903.37 113.42 902.8475Q113.9425 902.325 113.9425 901.09V890.64Q113.9425 889.31 113.42 888.7875Q112.8975 888.265 111.3775 888.265H108.8125Q107.4825 888.265 106.9125 888.7875Q106.3425 889.31 106.3425 890.64Z",
+              "fill": "#f4f4f2",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "text": "3,000,000",
+            "bounds": [
+              856.756,
+              160.008909,
+              174.24400000000003,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M863.812 166.378909V170.053909H856.756V165.447909Q856.756 162.899909 858.2015 161.454409Q859.647 160.008909 862.979 160.008909H868.467Q871.799 160.008909 873.22 161.454409Q874.641 162.899909 874.641 165.447909V170.739909Q874.641 172.405909 874.1755 173.557409Q873.71 174.708909 872.436 175.296909Q873.71 175.786909 874.1755 176.840409Q874.641 177.893909 874.641 179.559909V185.733909Q874.641 188.281909 873.22 189.727409Q871.799 191.172909 868.467 191.172909H862.979Q859.647 191.172909 858.2015 189.727409Q856.756 188.281909 856.756 185.733909V181.176909H863.812V184.802909Q863.812 185.439909 864.106 185.733909Q864.4 186.027909 865.086 186.027909H866.409Q867.193 186.027909 867.4625 185.733909Q867.732 185.439909 867.732 184.802909V179.020909Q867.732 178.334909 867.4625 178.065409Q867.193 177.795909 866.409 177.795909H862.587V172.944909H866.409Q867.193 172.944909 867.4625 172.675409Q867.732 172.405909 867.732 171.768909V166.378909Q867.732 165.692909 867.4625 165.423409Q867.193 165.153909 866.409 165.153909H865.086Q864.4 165.153909 864.106 165.423409Q863.812 165.692909 863.812 166.378909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M878.414 183.920909H885.519V187.840909L880.619 198.277909H878.414V183.920909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M907.814 165.447909V185.733909Q907.814 188.281909 906.393 189.727409Q904.972 191.172909 901.64 191.172909H895.564Q892.232 191.172909 890.7865 189.727409Q889.341 188.281909 889.341 185.733909V165.447909Q889.341 162.899909 890.7865 161.454409Q892.232 160.008909 895.564 160.008909H901.64Q904.972 160.008909 906.393 161.454409Q907.814 162.899909 907.814 165.447909ZM900.807 184.802909V166.378909Q900.807 165.692909 900.513 165.423409Q900.219 165.153909 899.484 165.153909H897.671Q896.936 165.153909 896.642 165.423409Q896.348 165.692909 896.348 166.378909V184.802909Q896.348 185.439909 896.642 185.733909Q896.936 186.027909 897.671 186.027909H899.484Q900.219 186.027909 900.513 185.733909Q900.807 185.439909 900.807 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M930.305 165.447909V185.733909Q930.305 188.281909 928.884 189.727409Q927.463 191.172909 924.131 191.172909H918.055Q914.723 191.172909 913.2775 189.727409Q911.832 188.281909 911.832 185.733909V165.447909Q911.832 162.899909 913.2775 161.454409Q914.723 160.008909 918.055 160.008909H924.131Q927.463 160.008909 928.884 161.454409Q930.305 162.899909 930.305 165.447909ZM923.298 184.802909V166.378909Q923.298 165.692909 923.004 165.423409Q922.71 165.153909 921.975 165.153909H920.162Q919.427 165.153909 919.133 165.423409Q918.839 165.692909 918.839 166.378909V184.802909Q918.839 185.439909 919.133 185.733909Q919.427 186.027909 920.162 186.027909H921.975Q922.71 186.027909 923.004 185.733909Q923.298 185.439909 923.298 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M952.796 165.447909V185.733909Q952.796 188.281909 951.375 189.727409Q949.954 191.172909 946.622 191.172909H940.546Q937.214 191.172909 935.7685 189.727409Q934.323 188.281909 934.323 185.733909V165.447909Q934.323 162.899909 935.7685 161.454409Q937.214 160.008909 940.546 160.008909H946.622Q949.954 160.008909 951.375 161.454409Q952.796 162.899909 952.796 165.447909ZM945.789 184.802909V166.378909Q945.789 165.692909 945.495 165.423409Q945.201 165.153909 944.466 165.153909H942.653Q941.918 165.153909 941.624 165.423409Q941.33 165.692909 941.33 166.378909V184.802909Q941.33 185.439909 941.624 185.733909Q941.918 186.027909 942.653 186.027909H944.466Q945.201 186.027909 945.495 185.733909Q945.789 185.439909 945.789 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M956.618 183.920909H963.723V187.840909L958.823 198.277909H956.618V183.920909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M986.018 165.447909V185.733909Q986.018 188.281909 984.597 189.727409Q983.176 191.172909 979.844 191.172909H973.768Q970.436 191.172909 968.9905 189.727409Q967.545 188.281909 967.545 185.733909V165.447909Q967.545 162.899909 968.9905 161.454409Q970.436 160.008909 973.768 160.008909H979.844Q983.176 160.008909 984.597 161.454409Q986.018 162.899909 986.018 165.447909ZM979.011 184.802909V166.378909Q979.011 165.692909 978.717 165.423409Q978.423 165.153909 977.688 165.153909H975.875Q975.14 165.153909 974.846 165.423409Q974.552 165.692909 974.552 166.378909V184.802909Q974.552 185.439909 974.846 185.733909Q975.14 186.027909 975.875 186.027909H977.688Q978.423 186.027909 978.717 185.733909Q979.011 185.439909 979.011 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1008.509 165.447909V185.733909Q1008.509 188.281909 1007.088 189.727409Q1005.667 191.172909 1002.335 191.172909H996.259Q992.927 191.172909 991.4815 189.727409Q990.036 188.281909 990.036 185.733909V165.447909Q990.036 162.899909 991.4815 161.454409Q992.927 160.008909 996.259 160.008909H1002.335Q1005.667 160.008909 1007.088 161.454409Q1008.509 162.899909 1008.509 165.447909ZM1001.502 184.802909V166.378909Q1001.502 165.692909 1001.208 165.423409Q1000.914 165.153909 1000.179 165.153909H998.366Q997.631 165.153909 997.337 165.423409Q997.043 165.692909 997.043 166.378909V184.802909Q997.043 185.439909 997.337 185.733909Q997.631 186.027909 998.366 186.027909H1000.179Q1000.914 186.027909 1001.208 185.733909Q1001.502 185.439909 1001.502 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1031 165.447909V185.733909Q1031 188.281909 1029.579 189.727409Q1028.158 191.172909 1024.826 191.172909H1018.75Q1015.418 191.172909 1013.9725 189.727409Q1012.527 188.281909 1012.527 185.733909V165.447909Q1012.527 162.899909 1013.9725 161.454409Q1015.418 160.008909 1018.75 160.008909H1024.826Q1028.158 160.008909 1029.579 161.454409Q1031 162.899909 1031 165.447909ZM1023.993 184.802909V166.378909Q1023.993 165.692909 1023.699 165.423409Q1023.405 165.153909 1022.67 165.153909H1020.857Q1020.122 165.153909 1019.828 165.423409Q1019.534 165.692909 1019.534 166.378909V184.802909Q1019.534 185.439909 1019.828 185.733909Q1020.122 186.027909 1020.857 186.027909H1022.67Q1023.405 186.027909 1023.699 185.733909Q1023.993 185.439909 1023.993 184.802909Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "2,999,999",
+            "bounds": [
+              860.088,
+              224.690727,
+              170.91200000000003,
+              38.26899999999998
+            ],
+            "paths": [
+              {
+                "d": "M867.095 231.060727V235.176727H860.088V230.129727Q860.088 227.581727 861.509 226.136227Q862.93 224.690727 866.262 224.690727H871.554Q874.886 224.690727 876.356 226.136227Q877.826 227.581727 877.826 230.129727V234.049727Q877.826 236.401727 877.14 238.067727Q876.454 239.733727 875.033 241.546727L868.761 250.709727H877.924V255.854727H860.235V251.101727L868.859 239.537727Q870.084 237.969727 870.5005 236.793727Q870.917 235.617727 870.917 234.000727V231.060727Q870.917 230.374727 870.623 230.105227Q870.329 229.835727 869.594 229.835727H868.369Q867.683 229.835727 867.389 230.105227Q867.095 230.374727 867.095 231.060727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M881.06 248.602727H888.165V252.522727L883.265 262.959727H881.06V248.602727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M898.455 231.060727V237.528727Q898.455 238.214727 898.749 238.484227Q899.043 238.753727 899.778 238.753727H905.021V243.555727H897.818Q894.486 243.555727 893.0405 242.110227Q891.595 240.664727 891.595 238.165727V230.129727Q891.595 227.581727 893.0405 226.136227Q894.486 224.690727 897.818 224.690727H901.052V229.835727H899.778Q899.043 229.835727 898.749 230.105227Q898.455 230.374727 898.455 231.060727ZM903.159 249.484727V231.060727Q903.159 230.374727 902.8895 230.105227Q902.62 229.835727 901.885 229.835727H900.611V224.690727H903.796Q907.177 224.690727 908.598 226.136227Q910.019 227.581727 910.019 230.129727V250.415727Q910.019 252.963727 908.598 254.409227Q907.177 255.854727 903.796 255.854727H900.611V250.709727H901.885Q902.62 250.709727 902.8895 250.415727Q903.159 250.121727 903.159 249.484727ZM898.7 246.446727V249.484727Q898.7 250.121727 898.994 250.415727Q899.288 250.709727 900.023 250.709727H901.297V255.854727H898.112Q894.78 255.854727 893.3345 254.409227Q891.889 252.963727 891.889 250.415727V246.446727H898.7Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M920.505 231.060727V237.528727Q920.505 238.214727 920.799 238.484227Q921.093 238.753727 921.828 238.753727H927.071V243.555727H919.868Q916.536 243.555727 915.0905 242.110227Q913.645 240.664727 913.645 238.165727V230.129727Q913.645 227.581727 915.0905 226.136227Q916.536 224.690727 919.868 224.690727H923.102V229.835727H921.828Q921.093 229.835727 920.799 230.105227Q920.505 230.374727 920.505 231.060727ZM925.209 249.484727V231.060727Q925.209 230.374727 924.9395 230.105227Q924.67 229.835727 923.935 229.835727H922.661V224.690727H925.846Q929.227 224.690727 930.648 226.136227Q932.069 227.581727 932.069 230.129727V250.415727Q932.069 252.963727 930.648 254.409227Q929.227 255.854727 925.846 255.854727H922.661V250.709727H923.935Q924.67 250.709727 924.9395 250.415727Q925.209 250.121727 925.209 249.484727ZM920.75 246.446727V249.484727Q920.75 250.121727 921.044 250.415727Q921.338 250.709727 922.073 250.709727H923.347V255.854727H920.162Q916.83 255.854727 915.3845 254.409227Q913.939 252.963727 913.939 250.415727V246.446727H920.75Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M942.555 231.060727V237.528727Q942.555 238.214727 942.849 238.484227Q943.143 238.753727 943.878 238.753727H949.121V243.555727H941.918Q938.586 243.555727 937.1405 242.110227Q935.695 240.664727 935.695 238.165727V230.129727Q935.695 227.581727 937.1405 226.136227Q938.586 224.690727 941.918 224.690727H945.152V229.835727H943.878Q943.143 229.835727 942.849 230.105227Q942.555 230.374727 942.555 231.060727ZM947.259 249.484727V231.060727Q947.259 230.374727 946.9895 230.105227Q946.72 229.835727 945.985 229.835727H944.711V224.690727H947.896Q951.277 224.690727 952.698 226.136227Q954.119 227.581727 954.119 230.129727V250.415727Q954.119 252.963727 952.698 254.409227Q951.277 255.854727 947.896 255.854727H944.711V250.709727H945.985Q946.72 250.709727 946.9895 250.415727Q947.259 250.121727 947.259 249.484727ZM942.8 246.446727V249.484727Q942.8 250.121727 943.094 250.415727Q943.388 250.709727 944.123 250.709727H945.397V255.854727H942.212Q938.88 255.854727 937.4345 254.409227Q935.989 252.963727 935.989 250.415727V246.446727H942.8Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M957.941 248.602727H965.046V252.522727L960.146 262.959727H957.941V248.602727Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M975.336 231.060727V237.528727Q975.336 238.214727 975.63 238.484227Q975.924 238.753727 976.659 238.753727H981.902V243.555727H974.699Q971.367 243.555727 969.9215 242.110227Q968.476 240.664727 968.476 238.165727V230.129727Q968.476 227.581727 969.9215 226.136227Q971.367 224.690727 974.699 224.690727H977.933V229.835727H976.659Q975.924 229.835727 975.63 230.105227Q975.336 230.374727 975.336 231.060727ZM980.04 249.484727V231.060727Q980.04 230.374727 979.7705 230.105227Q979.501 229.835727 978.766 229.835727H977.492V224.690727H980.677Q984.058 224.690727 985.479 226.136227Q986.9 227.581727 986.9 230.129727V250.415727Q986.9 252.963727 985.479 254.409227Q984.058 255.854727 980.677 255.854727H977.492V250.709727H978.766Q979.501 250.709727 979.7705 250.415727Q980.04 250.121727 980.04 249.484727ZM975.581 246.446727V249.484727Q975.581 250.121727 975.875 250.415727Q976.169 250.709727 976.904 250.709727H978.178V255.854727H974.993Q971.661 255.854727 970.2155 254.409227Q968.77 252.963727 968.77 250.415727V246.446727H975.581Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M997.386 231.060727V237.528727Q997.386 238.214727 997.68 238.484227Q997.974 238.753727 998.709 238.753727H1003.952V243.555727H996.749Q993.417 243.555727 991.9715 242.110227Q990.526 240.664727 990.526 238.165727V230.129727Q990.526 227.581727 991.9715 226.136227Q993.417 224.690727 996.749 224.690727H999.983V229.835727H998.709Q997.974 229.835727 997.68 230.105227Q997.386 230.374727 997.386 231.060727ZM1002.09 249.484727V231.060727Q1002.09 230.374727 1001.8205 230.105227Q1001.551 229.835727 1000.816 229.835727H999.542V224.690727H1002.727Q1006.108 224.690727 1007.529 226.136227Q1008.95 227.581727 1008.95 230.129727V250.415727Q1008.95 252.963727 1007.529 254.409227Q1006.108 255.854727 1002.727 255.854727H999.542V250.709727H1000.816Q1001.551 250.709727 1001.8205 250.415727Q1002.09 250.121727 1002.09 249.484727ZM997.631 246.446727V249.484727Q997.631 250.121727 997.925 250.415727Q998.219 250.709727 998.954 250.709727H1000.228V255.854727H997.043Q993.711 255.854727 992.2655 254.409227Q990.82 252.963727 990.82 250.415727V246.446727H997.631Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1019.436 231.060727V237.528727Q1019.436 238.214727 1019.73 238.484227Q1020.024 238.753727 1020.759 238.753727H1026.002V243.555727H1018.799Q1015.467 243.555727 1014.0215 242.110227Q1012.576 240.664727 1012.576 238.165727V230.129727Q1012.576 227.581727 1014.0215 226.136227Q1015.467 224.690727 1018.799 224.690727H1022.033V229.835727H1020.759Q1020.024 229.835727 1019.73 230.105227Q1019.436 230.374727 1019.436 231.060727ZM1024.14 249.484727V231.060727Q1024.14 230.374727 1023.8705 230.105227Q1023.601 229.835727 1022.866 229.835727H1021.592V224.690727H1024.777Q1028.158 224.690727 1029.579 226.136227Q1031 227.581727 1031 230.129727V250.415727Q1031 252.963727 1029.579 254.409227Q1028.158 255.854727 1024.777 255.854727H1021.592V250.709727H1022.866Q1023.601 250.709727 1023.8705 250.415727Q1024.14 250.121727 1024.14 249.484727ZM1019.681 246.446727V249.484727Q1019.681 250.121727 1019.975 250.415727Q1020.269 250.709727 1021.004 250.709727H1022.278V255.854727H1019.093Q1015.761 255.854727 1014.3155 254.409227Q1012.87 252.963727 1012.87 250.415727V246.446727H1019.681Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "2,999,998",
+            "bounds": [
+              859.696,
+              289.372545,
+              171.30399999999997,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M866.703 295.742545V299.858545H859.696V294.811545Q859.696 292.263545 861.117 290.818045Q862.538 289.372545 865.87 289.372545H871.162Q874.494 289.372545 875.964 290.818045Q877.434 292.263545 877.434 294.811545V298.731545Q877.434 301.083545 876.748 302.749545Q876.062 304.415545 874.641 306.228545L868.369 315.391545H877.532V320.536545H859.843V315.783545L868.467 304.219545Q869.692 302.651545 870.1085 301.475545Q870.525 300.299545 870.525 298.682545V295.742545Q870.525 295.056545 870.231 294.787045Q869.937 294.517545 869.202 294.517545H867.977Q867.291 294.517545 866.997 294.787045Q866.703 295.056545 866.703 295.742545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M880.668 313.284545H887.773V317.204545L882.873 327.641545H880.668V313.284545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M898.063 295.742545V302.210545Q898.063 302.896545 898.357 303.166045Q898.651 303.435545 899.386 303.435545H904.629V308.237545H897.426Q894.094 308.237545 892.6485 306.792045Q891.203 305.346545 891.203 302.847545V294.811545Q891.203 292.263545 892.6485 290.818045Q894.094 289.372545 897.426 289.372545H900.66V294.517545H899.386Q898.651 294.517545 898.357 294.787045Q898.063 295.056545 898.063 295.742545ZM902.767 314.166545V295.742545Q902.767 295.056545 902.4975 294.787045Q902.228 294.517545 901.493 294.517545H900.219V289.372545H903.404Q906.785 289.372545 908.206 290.818045Q909.627 292.263545 909.627 294.811545V315.097545Q909.627 317.645545 908.206 319.091045Q906.785 320.536545 903.404 320.536545H900.219V315.391545H901.493Q902.228 315.391545 902.4975 315.097545Q902.767 314.803545 902.767 314.166545ZM898.308 311.128545V314.166545Q898.308 314.803545 898.602 315.097545Q898.896 315.391545 899.631 315.391545H900.905V320.536545H897.72Q894.388 320.536545 892.9425 319.091045Q891.497 317.645545 891.497 315.097545V311.128545H898.308Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M920.113 295.742545V302.210545Q920.113 302.896545 920.407 303.166045Q920.701 303.435545 921.436 303.435545H926.679V308.237545H919.476Q916.144 308.237545 914.6985 306.792045Q913.253 305.346545 913.253 302.847545V294.811545Q913.253 292.263545 914.6985 290.818045Q916.144 289.372545 919.476 289.372545H922.71V294.517545H921.436Q920.701 294.517545 920.407 294.787045Q920.113 295.056545 920.113 295.742545ZM924.817 314.166545V295.742545Q924.817 295.056545 924.5475 294.787045Q924.278 294.517545 923.543 294.517545H922.269V289.372545H925.454Q928.835 289.372545 930.256 290.818045Q931.677 292.263545 931.677 294.811545V315.097545Q931.677 317.645545 930.256 319.091045Q928.835 320.536545 925.454 320.536545H922.269V315.391545H923.543Q924.278 315.391545 924.5475 315.097545Q924.817 314.803545 924.817 314.166545ZM920.358 311.128545V314.166545Q920.358 314.803545 920.652 315.097545Q920.946 315.391545 921.681 315.391545H922.955V320.536545H919.77Q916.438 320.536545 914.9925 319.091045Q913.547 317.645545 913.547 315.097545V311.128545H920.358Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M942.163 295.742545V302.210545Q942.163 302.896545 942.457 303.166045Q942.751 303.435545 943.486 303.435545H948.729V308.237545H941.526Q938.194 308.237545 936.7485 306.792045Q935.303 305.346545 935.303 302.847545V294.811545Q935.303 292.263545 936.7485 290.818045Q938.194 289.372545 941.526 289.372545H944.76V294.517545H943.486Q942.751 294.517545 942.457 294.787045Q942.163 295.056545 942.163 295.742545ZM946.867 314.166545V295.742545Q946.867 295.056545 946.5975 294.787045Q946.328 294.517545 945.593 294.517545H944.319V289.372545H947.504Q950.885 289.372545 952.306 290.818045Q953.727 292.263545 953.727 294.811545V315.097545Q953.727 317.645545 952.306 319.091045Q950.885 320.536545 947.504 320.536545H944.319V315.391545H945.593Q946.328 315.391545 946.5975 315.097545Q946.867 314.803545 946.867 314.166545ZM942.408 311.128545V314.166545Q942.408 314.803545 942.702 315.097545Q942.996 315.391545 943.731 315.391545H945.005V320.536545H941.82Q938.488 320.536545 937.0425 319.091045Q935.597 317.645545 935.597 315.097545V311.128545H942.408Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M957.549 313.284545H964.654V317.204545L959.754 327.641545H957.549V313.284545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M974.944 295.742545V302.210545Q974.944 302.896545 975.238 303.166045Q975.532 303.435545 976.267 303.435545H981.51V308.237545H974.307Q970.975 308.237545 969.5295 306.792045Q968.084 305.346545 968.084 302.847545V294.811545Q968.084 292.263545 969.5295 290.818045Q970.975 289.372545 974.307 289.372545H977.541V294.517545H976.267Q975.532 294.517545 975.238 294.787045Q974.944 295.056545 974.944 295.742545ZM979.648 314.166545V295.742545Q979.648 295.056545 979.3785 294.787045Q979.109 294.517545 978.374 294.517545H977.1V289.372545H980.285Q983.666 289.372545 985.087 290.818045Q986.508 292.263545 986.508 294.811545V315.097545Q986.508 317.645545 985.087 319.091045Q983.666 320.536545 980.285 320.536545H977.1V315.391545H978.374Q979.109 315.391545 979.3785 315.097545Q979.648 314.803545 979.648 314.166545ZM975.189 311.128545V314.166545Q975.189 314.803545 975.483 315.097545Q975.777 315.391545 976.512 315.391545H977.786V320.536545H974.601Q971.269 320.536545 969.8235 319.091045Q968.378 317.645545 968.378 315.097545V311.128545H975.189Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M996.994 295.742545V302.210545Q996.994 302.896545 997.288 303.166045Q997.582 303.435545 998.317 303.435545H1003.56V308.237545H996.357Q993.025 308.237545 991.5795 306.792045Q990.134 305.346545 990.134 302.847545V294.811545Q990.134 292.263545 991.5795 290.818045Q993.025 289.372545 996.357 289.372545H999.591V294.517545H998.317Q997.582 294.517545 997.288 294.787045Q996.994 295.056545 996.994 295.742545ZM1001.698 314.166545V295.742545Q1001.698 295.056545 1001.4285 294.787045Q1001.159 294.517545 1000.424 294.517545H999.15V289.372545H1002.335Q1005.716 289.372545 1007.137 290.818045Q1008.558 292.263545 1008.558 294.811545V315.097545Q1008.558 317.645545 1007.137 319.091045Q1005.716 320.536545 1002.335 320.536545H999.15V315.391545H1000.424Q1001.159 315.391545 1001.4285 315.097545Q1001.698 314.803545 1001.698 314.166545ZM997.239 311.128545V314.166545Q997.239 314.803545 997.533 315.097545Q997.827 315.391545 998.562 315.391545H999.836V320.536545H996.651Q993.319 320.536545 991.8735 319.091045Q990.428 317.645545 990.428 315.097545V311.128545H997.239Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1019.24 308.237545V314.215545Q1019.24 314.901545 1019.534 315.171045Q1019.828 315.440545 1020.563 315.440545H1022.082V320.536545H1018.701Q1015.369 320.536545 1013.9235 319.091045Q1012.478 317.645545 1012.478 315.097545V308.972545Q1012.478 307.355545 1012.968 306.277545Q1013.458 305.199545 1014.634 304.709545Q1013.458 304.170545 1012.968 302.994545Q1012.478 301.818545 1012.478 300.152545V294.811545Q1012.478 292.263545 1013.9235 290.818045Q1015.369 289.372545 1018.701 289.372545H1021.984V294.468545H1020.563Q1019.828 294.468545 1019.534 294.738045Q1019.24 295.007545 1019.24 295.693545V301.328545Q1019.24 301.965545 1019.534 302.235045Q1019.828 302.504545 1020.563 302.504545H1021.935V307.012545H1020.563Q1019.828 307.012545 1019.534 307.282045Q1019.24 307.551545 1019.24 308.237545ZM1024.287 301.328545V295.693545Q1024.287 295.007545 1023.993 294.738045Q1023.699 294.468545 1022.964 294.468545H1021.739V289.372545H1024.826Q1028.158 289.372545 1029.579 290.818045Q1031 292.263545 1031 294.811545V300.152545Q1031 301.818545 1030.5345 302.994545Q1030.069 304.170545 1028.844 304.709545Q1030.069 305.199545 1030.5345 306.277545Q1031 307.355545 1031 308.972545V315.097545Q1031 317.645545 1029.579 319.091045Q1028.158 320.536545 1024.826 320.536545H1021.739V315.440545H1022.964Q1023.699 315.440545 1023.993 315.171045Q1024.287 314.901545 1024.287 314.215545V308.237545Q1024.287 307.551545 1023.993 307.282045Q1023.699 307.012545 1022.964 307.012545H1021.543V302.504545H1022.964Q1023.699 302.504545 1023.993 302.235045Q1024.287 301.965545 1024.287 301.328545Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "2,999,997",
+            "bounds": [
+              862.146,
+              354.054364,
+              168.85400000000004,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M869.153 360.424364V364.540364H862.146V359.493364Q862.146 356.945364 863.567 355.499864Q864.988 354.054364 868.32 354.054364H873.612Q876.944 354.054364 878.414 355.499864Q879.884 356.945364 879.884 359.493364V363.413364Q879.884 365.765364 879.198 367.431364Q878.512 369.097364 877.091 370.910364L870.819 380.073364H879.982V385.218364H862.293V380.465364L870.917 368.901364Q872.142 367.333364 872.5585 366.157364Q872.975 364.981364 872.975 363.364364V360.424364Q872.975 359.738364 872.681 359.468864Q872.387 359.199364 871.652 359.199364H870.427Q869.741 359.199364 869.447 359.468864Q869.153 359.738364 869.153 360.424364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M883.118 377.966364H890.223V381.886364L885.323 392.323364H883.118V377.966364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M900.513 360.424364V366.892364Q900.513 367.578364 900.807 367.847864Q901.101 368.117364 901.836 368.117364H907.079V372.919364H899.876Q896.544 372.919364 895.0985 371.473864Q893.653 370.028364 893.653 367.529364V359.493364Q893.653 356.945364 895.0985 355.499864Q896.544 354.054364 899.876 354.054364H903.11V359.199364H901.836Q901.101 359.199364 900.807 359.468864Q900.513 359.738364 900.513 360.424364ZM905.217 378.848364V360.424364Q905.217 359.738364 904.9475 359.468864Q904.678 359.199364 903.943 359.199364H902.669V354.054364H905.854Q909.235 354.054364 910.656 355.499864Q912.077 356.945364 912.077 359.493364V379.779364Q912.077 382.327364 910.656 383.772864Q909.235 385.218364 905.854 385.218364H902.669V380.073364H903.943Q904.678 380.073364 904.9475 379.779364Q905.217 379.485364 905.217 378.848364ZM900.758 375.810364V378.848364Q900.758 379.485364 901.052 379.779364Q901.346 380.073364 902.081 380.073364H903.355V385.218364H900.17Q896.838 385.218364 895.3925 383.772864Q893.947 382.327364 893.947 379.779364V375.810364H900.758Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M922.563 360.424364V366.892364Q922.563 367.578364 922.857 367.847864Q923.151 368.117364 923.886 368.117364H929.129V372.919364H921.926Q918.594 372.919364 917.1485 371.473864Q915.703 370.028364 915.703 367.529364V359.493364Q915.703 356.945364 917.1485 355.499864Q918.594 354.054364 921.926 354.054364H925.16V359.199364H923.886Q923.151 359.199364 922.857 359.468864Q922.563 359.738364 922.563 360.424364ZM927.267 378.848364V360.424364Q927.267 359.738364 926.9975 359.468864Q926.728 359.199364 925.993 359.199364H924.719V354.054364H927.904Q931.285 354.054364 932.706 355.499864Q934.127 356.945364 934.127 359.493364V379.779364Q934.127 382.327364 932.706 383.772864Q931.285 385.218364 927.904 385.218364H924.719V380.073364H925.993Q926.728 380.073364 926.9975 379.779364Q927.267 379.485364 927.267 378.848364ZM922.808 375.810364V378.848364Q922.808 379.485364 923.102 379.779364Q923.396 380.073364 924.131 380.073364H925.405V385.218364H922.22Q918.888 385.218364 917.4425 383.772864Q915.997 382.327364 915.997 379.779364V375.810364H922.808Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M944.613 360.424364V366.892364Q944.613 367.578364 944.907 367.847864Q945.201 368.117364 945.936 368.117364H951.179V372.919364H943.976Q940.644 372.919364 939.1985 371.473864Q937.753 370.028364 937.753 367.529364V359.493364Q937.753 356.945364 939.1985 355.499864Q940.644 354.054364 943.976 354.054364H947.21V359.199364H945.936Q945.201 359.199364 944.907 359.468864Q944.613 359.738364 944.613 360.424364ZM949.317 378.848364V360.424364Q949.317 359.738364 949.0475 359.468864Q948.778 359.199364 948.043 359.199364H946.769V354.054364H949.954Q953.335 354.054364 954.756 355.499864Q956.177 356.945364 956.177 359.493364V379.779364Q956.177 382.327364 954.756 383.772864Q953.335 385.218364 949.954 385.218364H946.769V380.073364H948.043Q948.778 380.073364 949.0475 379.779364Q949.317 379.485364 949.317 378.848364ZM944.858 375.810364V378.848364Q944.858 379.485364 945.152 379.779364Q945.446 380.073364 946.181 380.073364H947.455V385.218364H944.27Q940.938 385.218364 939.4925 383.772864Q938.047 382.327364 938.047 379.779364V375.810364H944.858Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M959.999 377.966364H967.104V381.886364L962.204 392.323364H959.999V377.966364Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M977.394 360.424364V366.892364Q977.394 367.578364 977.688 367.847864Q977.982 368.117364 978.717 368.117364H983.96V372.919364H976.757Q973.425 372.919364 971.9795 371.473864Q970.534 370.028364 970.534 367.529364V359.493364Q970.534 356.945364 971.9795 355.499864Q973.425 354.054364 976.757 354.054364H979.991V359.199364H978.717Q977.982 359.199364 977.688 359.468864Q977.394 359.738364 977.394 360.424364ZM982.098 378.848364V360.424364Q982.098 359.738364 981.8285 359.468864Q981.559 359.199364 980.824 359.199364H979.55V354.054364H982.735Q986.116 354.054364 987.537 355.499864Q988.958 356.945364 988.958 359.493364V379.779364Q988.958 382.327364 987.537 383.772864Q986.116 385.218364 982.735 385.218364H979.55V380.073364H980.824Q981.559 380.073364 981.8285 379.779364Q982.098 379.485364 982.098 378.848364ZM977.639 375.810364V378.848364Q977.639 379.485364 977.933 379.779364Q978.227 380.073364 978.962 380.073364H980.236V385.218364H977.051Q973.719 385.218364 972.2735 383.772864Q970.828 382.327364 970.828 379.779364V375.810364H977.639Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M999.444 360.424364V366.892364Q999.444 367.578364 999.738 367.847864Q1000.032 368.117364 1000.767 368.117364H1006.01V372.919364H998.807Q995.475 372.919364 994.0295 371.473864Q992.584 370.028364 992.584 367.529364V359.493364Q992.584 356.945364 994.0295 355.499864Q995.475 354.054364 998.807 354.054364H1002.041V359.199364H1000.767Q1000.032 359.199364 999.738 359.468864Q999.444 359.738364 999.444 360.424364ZM1004.148 378.848364V360.424364Q1004.148 359.738364 1003.8785 359.468864Q1003.609 359.199364 1002.874 359.199364H1001.6V354.054364H1004.785Q1008.166 354.054364 1009.587 355.499864Q1011.008 356.945364 1011.008 359.493364V379.779364Q1011.008 382.327364 1009.587 383.772864Q1008.166 385.218364 1004.785 385.218364H1001.6V380.073364H1002.874Q1003.609 380.073364 1003.8785 379.779364Q1004.148 379.485364 1004.148 378.848364ZM999.689 375.810364V378.848364Q999.689 379.485364 999.983 379.779364Q1000.277 380.073364 1001.012 380.073364H1002.286V385.218364H999.101Q995.769 385.218364 994.3235 383.772864Q992.878 382.327364 992.878 379.779364V375.810364H999.689Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1029.334 354.054364V359.542364H1013.458V354.054364H1029.334ZM1031 354.054364V357.974364L1021.984 385.218364H1014.732L1025.463 354.054364H1031Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "2,999,996",
+            "bounds": [
+              859.696,
+              418.736182,
+              171.30399999999997,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M866.703 425.106182V429.222182H859.696V424.175182Q859.696 421.627182 861.117 420.181682Q862.538 418.736182 865.87 418.736182H871.162Q874.494 418.736182 875.964 420.181682Q877.434 421.627182 877.434 424.175182V428.095182Q877.434 430.447182 876.748 432.113182Q876.062 433.779182 874.641 435.592182L868.369 444.755182H877.532V449.900182H859.843V445.147182L868.467 433.583182Q869.692 432.015182 870.1085 430.839182Q870.525 429.663182 870.525 428.046182V425.106182Q870.525 424.420182 870.231 424.150682Q869.937 423.881182 869.202 423.881182H867.977Q867.291 423.881182 866.997 424.150682Q866.703 424.420182 866.703 425.106182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M880.668 442.648182H887.773V446.568182L882.873 457.005182H880.668V442.648182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M898.063 425.106182V431.574182Q898.063 432.260182 898.357 432.529682Q898.651 432.799182 899.386 432.799182H904.629V437.601182H897.426Q894.094 437.601182 892.6485 436.155682Q891.203 434.710182 891.203 432.211182V424.175182Q891.203 421.627182 892.6485 420.181682Q894.094 418.736182 897.426 418.736182H900.66V423.881182H899.386Q898.651 423.881182 898.357 424.150682Q898.063 424.420182 898.063 425.106182ZM902.767 443.530182V425.106182Q902.767 424.420182 902.4975 424.150682Q902.228 423.881182 901.493 423.881182H900.219V418.736182H903.404Q906.785 418.736182 908.206 420.181682Q909.627 421.627182 909.627 424.175182V444.461182Q909.627 447.009182 908.206 448.454682Q906.785 449.900182 903.404 449.900182H900.219V444.755182H901.493Q902.228 444.755182 902.4975 444.461182Q902.767 444.167182 902.767 443.530182ZM898.308 440.492182V443.530182Q898.308 444.167182 898.602 444.461182Q898.896 444.755182 899.631 444.755182H900.905V449.900182H897.72Q894.388 449.900182 892.9425 448.454682Q891.497 447.009182 891.497 444.461182V440.492182H898.308Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M920.113 425.106182V431.574182Q920.113 432.260182 920.407 432.529682Q920.701 432.799182 921.436 432.799182H926.679V437.601182H919.476Q916.144 437.601182 914.6985 436.155682Q913.253 434.710182 913.253 432.211182V424.175182Q913.253 421.627182 914.6985 420.181682Q916.144 418.736182 919.476 418.736182H922.71V423.881182H921.436Q920.701 423.881182 920.407 424.150682Q920.113 424.420182 920.113 425.106182ZM924.817 443.530182V425.106182Q924.817 424.420182 924.5475 424.150682Q924.278 423.881182 923.543 423.881182H922.269V418.736182H925.454Q928.835 418.736182 930.256 420.181682Q931.677 421.627182 931.677 424.175182V444.461182Q931.677 447.009182 930.256 448.454682Q928.835 449.900182 925.454 449.900182H922.269V444.755182H923.543Q924.278 444.755182 924.5475 444.461182Q924.817 444.167182 924.817 443.530182ZM920.358 440.492182V443.530182Q920.358 444.167182 920.652 444.461182Q920.946 444.755182 921.681 444.755182H922.955V449.900182H919.77Q916.438 449.900182 914.9925 448.454682Q913.547 447.009182 913.547 444.461182V440.492182H920.358Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M942.163 425.106182V431.574182Q942.163 432.260182 942.457 432.529682Q942.751 432.799182 943.486 432.799182H948.729V437.601182H941.526Q938.194 437.601182 936.7485 436.155682Q935.303 434.710182 935.303 432.211182V424.175182Q935.303 421.627182 936.7485 420.181682Q938.194 418.736182 941.526 418.736182H944.76V423.881182H943.486Q942.751 423.881182 942.457 424.150682Q942.163 424.420182 942.163 425.106182ZM946.867 443.530182V425.106182Q946.867 424.420182 946.5975 424.150682Q946.328 423.881182 945.593 423.881182H944.319V418.736182H947.504Q950.885 418.736182 952.306 420.181682Q953.727 421.627182 953.727 424.175182V444.461182Q953.727 447.009182 952.306 448.454682Q950.885 449.900182 947.504 449.900182H944.319V444.755182H945.593Q946.328 444.755182 946.5975 444.461182Q946.867 444.167182 946.867 443.530182ZM942.408 440.492182V443.530182Q942.408 444.167182 942.702 444.461182Q942.996 444.755182 943.731 444.755182H945.005V449.900182H941.82Q938.488 449.900182 937.0425 448.454682Q935.597 447.009182 935.597 444.461182V440.492182H942.408Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M957.549 442.648182H964.654V446.568182L959.754 457.005182H957.549V442.648182Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M974.944 425.106182V431.574182Q974.944 432.260182 975.238 432.529682Q975.532 432.799182 976.267 432.799182H981.51V437.601182H974.307Q970.975 437.601182 969.5295 436.155682Q968.084 434.710182 968.084 432.211182V424.175182Q968.084 421.627182 969.5295 420.181682Q970.975 418.736182 974.307 418.736182H977.541V423.881182H976.267Q975.532 423.881182 975.238 424.150682Q974.944 424.420182 974.944 425.106182ZM979.648 443.530182V425.106182Q979.648 424.420182 979.3785 424.150682Q979.109 423.881182 978.374 423.881182H977.1V418.736182H980.285Q983.666 418.736182 985.087 420.181682Q986.508 421.627182 986.508 424.175182V444.461182Q986.508 447.009182 985.087 448.454682Q983.666 449.900182 980.285 449.900182H977.1V444.755182H978.374Q979.109 444.755182 979.3785 444.461182Q979.648 444.167182 979.648 443.530182ZM975.189 440.492182V443.530182Q975.189 444.167182 975.483 444.461182Q975.777 444.755182 976.512 444.755182H977.786V449.900182H974.601Q971.269 449.900182 969.8235 448.454682Q968.378 447.009182 968.378 444.461182V440.492182H975.189Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M996.994 425.106182V431.574182Q996.994 432.260182 997.288 432.529682Q997.582 432.799182 998.317 432.799182H1003.56V437.601182H996.357Q993.025 437.601182 991.5795 436.155682Q990.134 434.710182 990.134 432.211182V424.175182Q990.134 421.627182 991.5795 420.181682Q993.025 418.736182 996.357 418.736182H999.591V423.881182H998.317Q997.582 423.881182 997.288 424.150682Q996.994 424.420182 996.994 425.106182ZM1001.698 443.530182V425.106182Q1001.698 424.420182 1001.4285 424.150682Q1001.159 423.881182 1000.424 423.881182H999.15V418.736182H1002.335Q1005.716 418.736182 1007.137 420.181682Q1008.558 421.627182 1008.558 424.175182V444.461182Q1008.558 447.009182 1007.137 448.454682Q1005.716 449.900182 1002.335 449.900182H999.15V444.755182H1000.424Q1001.159 444.755182 1001.4285 444.461182Q1001.698 444.167182 1001.698 443.530182ZM997.239 440.492182V443.530182Q997.239 444.167182 997.533 444.461182Q997.827 444.755182 998.562 444.755182H999.836V449.900182H996.651Q993.319 449.900182 991.8735 448.454682Q990.428 447.009182 990.428 444.461182V440.492182H997.239Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1024.14 443.530182V437.699182Q1024.14 437.013182 1023.8705 436.743682Q1023.601 436.474182 1022.817 436.474182H1017.574V431.525182H1024.777Q1028.109 431.525182 1029.5545 432.970682Q1031 434.416182 1031 436.915182V444.461182Q1031 447.009182 1029.5545 448.454682Q1028.109 449.900182 1024.777 449.900182H1021.543V444.755182H1022.817Q1023.601 444.755182 1023.8705 444.461182Q1024.14 444.167182 1024.14 443.530182ZM1019.436 425.106182V443.530182Q1019.436 444.167182 1019.73 444.461182Q1020.024 444.755182 1020.71 444.755182H1021.984V449.900182H1018.799Q1015.467 449.900182 1014.0215 448.454682Q1012.576 447.009182 1012.576 444.461182V424.175182Q1012.576 421.627182 1014.0215 420.181682Q1015.467 418.736182 1018.799 418.736182H1021.984V423.881182H1020.71Q1020.024 423.881182 1019.73 424.150682Q1019.436 424.420182 1019.436 425.106182ZM1023.797 428.340182V425.106182Q1023.797 424.420182 1023.5275 424.150682Q1023.258 423.881182 1022.474 423.881182H1021.298V418.736182H1024.434Q1027.766 418.736182 1029.2115 420.181682Q1030.657 421.627182 1030.657 424.175182V428.340182H1023.797Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          },
+          {
+            "text": "2,999,995",
+            "bounds": [
+              859.892,
+              483.418,
+              171.10799999999995,
+              38.269000000000005
+            ],
+            "paths": [
+              {
+                "d": "M866.899 489.788V493.904H859.892V488.857Q859.892 486.309 861.313 484.8635Q862.734 483.418 866.066 483.418H871.358Q874.69 483.418 876.16 484.8635Q877.63 486.309 877.63 488.857V492.777Q877.63 495.129 876.944 496.795Q876.258 498.461 874.837 500.274L868.565 509.437H877.728V514.582H860.039V509.829L868.663 498.265Q869.888 496.697 870.3045 495.521Q870.721 494.345 870.721 492.728V489.788Q870.721 489.102 870.427 488.8325Q870.133 488.563 869.398 488.563H868.173Q867.487 488.563 867.193 488.8325Q866.899 489.102 866.899 489.788Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M880.864 507.33H887.969V511.25L883.069 521.687H880.864V507.33Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M898.259 489.788V496.256Q898.259 496.942 898.553 497.2115Q898.847 497.481 899.582 497.481H904.825V502.283H897.622Q894.29 502.283 892.8445 500.8375Q891.399 499.392 891.399 496.893V488.857Q891.399 486.309 892.8445 484.8635Q894.29 483.418 897.622 483.418H900.856V488.563H899.582Q898.847 488.563 898.553 488.8325Q898.259 489.102 898.259 489.788ZM902.963 508.212V489.788Q902.963 489.102 902.6935 488.8325Q902.424 488.563 901.689 488.563H900.415V483.418H903.6Q906.981 483.418 908.402 484.8635Q909.823 486.309 909.823 488.857V509.143Q909.823 511.691 908.402 513.1365Q906.981 514.582 903.6 514.582H900.415V509.437H901.689Q902.424 509.437 902.6935 509.143Q902.963 508.849 902.963 508.212ZM898.504 505.174V508.212Q898.504 508.849 898.798 509.143Q899.092 509.437 899.827 509.437H901.101V514.582H897.916Q894.584 514.582 893.1385 513.1365Q891.693 511.691 891.693 509.143V505.174H898.504Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M920.309 489.788V496.256Q920.309 496.942 920.603 497.2115Q920.897 497.481 921.632 497.481H926.875V502.283H919.672Q916.34 502.283 914.8945 500.8375Q913.449 499.392 913.449 496.893V488.857Q913.449 486.309 914.8945 484.8635Q916.34 483.418 919.672 483.418H922.906V488.563H921.632Q920.897 488.563 920.603 488.8325Q920.309 489.102 920.309 489.788ZM925.013 508.212V489.788Q925.013 489.102 924.7435 488.8325Q924.474 488.563 923.739 488.563H922.465V483.418H925.65Q929.031 483.418 930.452 484.8635Q931.873 486.309 931.873 488.857V509.143Q931.873 511.691 930.452 513.1365Q929.031 514.582 925.65 514.582H922.465V509.437H923.739Q924.474 509.437 924.7435 509.143Q925.013 508.849 925.013 508.212ZM920.554 505.174V508.212Q920.554 508.849 920.848 509.143Q921.142 509.437 921.877 509.437H923.151V514.582H919.966Q916.634 514.582 915.1885 513.1365Q913.743 511.691 913.743 509.143V505.174H920.554Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M942.359 489.788V496.256Q942.359 496.942 942.653 497.2115Q942.947 497.481 943.682 497.481H948.925V502.283H941.722Q938.39 502.283 936.9445 500.8375Q935.499 499.392 935.499 496.893V488.857Q935.499 486.309 936.9445 484.8635Q938.39 483.418 941.722 483.418H944.956V488.563H943.682Q942.947 488.563 942.653 488.8325Q942.359 489.102 942.359 489.788ZM947.063 508.212V489.788Q947.063 489.102 946.7935 488.8325Q946.524 488.563 945.789 488.563H944.515V483.418H947.7Q951.081 483.418 952.502 484.8635Q953.923 486.309 953.923 488.857V509.143Q953.923 511.691 952.502 513.1365Q951.081 514.582 947.7 514.582H944.515V509.437H945.789Q946.524 509.437 946.7935 509.143Q947.063 508.849 947.063 508.212ZM942.604 505.174V508.212Q942.604 508.849 942.898 509.143Q943.192 509.437 943.927 509.437H945.201V514.582H942.016Q938.684 514.582 937.2385 513.1365Q935.793 511.691 935.793 509.143V505.174H942.604Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M957.745 507.33H964.85V511.25L959.95 521.687H957.745V507.33Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M975.14 489.788V496.256Q975.14 496.942 975.434 497.2115Q975.728 497.481 976.463 497.481H981.706V502.283H974.503Q971.171 502.283 969.7255 500.8375Q968.28 499.392 968.28 496.893V488.857Q968.28 486.309 969.7255 484.8635Q971.171 483.418 974.503 483.418H977.737V488.563H976.463Q975.728 488.563 975.434 488.8325Q975.14 489.102 975.14 489.788ZM979.844 508.212V489.788Q979.844 489.102 979.5745 488.8325Q979.305 488.563 978.57 488.563H977.296V483.418H980.481Q983.862 483.418 985.283 484.8635Q986.704 486.309 986.704 488.857V509.143Q986.704 511.691 985.283 513.1365Q983.862 514.582 980.481 514.582H977.296V509.437H978.57Q979.305 509.437 979.5745 509.143Q979.844 508.849 979.844 508.212ZM975.385 505.174V508.212Q975.385 508.849 975.679 509.143Q975.973 509.437 976.708 509.437H977.982V514.582H974.797Q971.465 514.582 970.0195 513.1365Q968.574 511.691 968.574 509.143V505.174H975.385Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M997.19 489.788V496.256Q997.19 496.942 997.484 497.2115Q997.778 497.481 998.513 497.481H1003.756V502.283H996.553Q993.221 502.283 991.7755 500.8375Q990.33 499.392 990.33 496.893V488.857Q990.33 486.309 991.7755 484.8635Q993.221 483.418 996.553 483.418H999.787V488.563H998.513Q997.778 488.563 997.484 488.8325Q997.19 489.102 997.19 489.788ZM1001.894 508.212V489.788Q1001.894 489.102 1001.6245 488.8325Q1001.355 488.563 1000.62 488.563H999.346V483.418H1002.531Q1005.912 483.418 1007.333 484.8635Q1008.754 486.309 1008.754 488.857V509.143Q1008.754 511.691 1007.333 513.1365Q1005.912 514.582 1002.531 514.582H999.346V509.437H1000.62Q1001.355 509.437 1001.6245 509.143Q1001.894 508.849 1001.894 508.212ZM997.435 505.174V508.212Q997.435 508.849 997.729 509.143Q998.023 509.437 998.758 509.437H1000.032V514.582H996.847Q993.515 514.582 992.0695 513.1365Q990.624 511.691 990.624 509.143V505.174H997.435Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              },
+              {
+                "d": "M1019.73 504.047V508.212Q1019.73 508.849 1020.024 509.143Q1020.318 509.437 1021.053 509.437H1022.768Q1023.503 509.437 1023.797 509.143Q1024.091 508.849 1024.091 508.212V500.813Q1024.091 500.127 1023.797 499.8575Q1023.503 499.588 1022.768 499.588H1017.182V494.443H1024.777Q1028.109 494.443 1029.5545 495.8885Q1031 497.334 1031 499.882V509.143Q1031 511.691 1029.5545 513.1365Q1028.109 514.582 1024.777 514.582H1018.946Q1015.614 514.582 1014.1685 513.1365Q1012.723 511.691 1012.723 509.143V504.047H1019.73ZM1019.926 499.588H1013.017V483.418H1030.657V488.563H1019.926V499.588Z",
+                "fill": "#ffffff",
+                "fillRule": "nonzero"
+              }
+            ]
+          }
+        ],
+        "power": {
+          "text": "POWER: Train an Ability. If Trunks is your MP, Shift a Trunks card other than \"Trunks' Thoughts.\"",
+          "bounds": [
+            85.511,
+            1013.53,
+            887.9780000000001,
+            104.91300000000001
+          ],
+          "paths": [
+            {
+              "d": "M105.209 1025.388Q105.209 1029.945 102.759 1032.689Q100.309 1035.433 96.34 1035.433H92.665Q92.42 1035.433 92.42 1035.678V1048.712Q92.42 1048.957 92.2485 1049.1285Q92.077 1049.3 91.832 1049.3H86.099Q85.854 1049.3 85.6825 1049.1285Q85.511 1048.957 85.511 1048.712V1015.539Q85.511 1015.294 85.6825 1015.1225Q85.854 1014.951 86.099 1014.951H95.997Q98.692 1014.951 100.799 1016.274Q102.906 1017.597 104.0575 1019.9735Q105.209 1022.35 105.209 1025.388ZM98.3 1025.535Q98.3 1023.379 97.3445 1022.154Q96.389 1020.929 94.821 1020.929H92.665Q92.42 1020.929 92.42 1021.174V1029.798Q92.42 1030.043 92.665 1030.043H94.821Q96.389 1030.043 97.3445 1028.8425Q98.3 1027.642 98.3 1025.535Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M107.855 1039.99V1024.31Q107.855 1019.9 110.55 1017.254Q113.245 1014.608 117.753 1014.608Q122.261 1014.608 124.9805 1017.254Q127.7 1019.9 127.7 1024.31V1039.99Q127.7 1044.4 124.9805 1047.046Q122.261 1049.692 117.753 1049.692Q113.245 1049.692 110.55 1047.046Q107.855 1044.4 107.855 1039.99ZM120.791 1040.284V1024.016Q120.791 1022.448 119.958 1021.4925Q119.125 1020.537 117.753 1020.537Q116.381 1020.537 115.5725 1021.4925Q114.764 1022.448 114.764 1024.016V1040.284Q114.764 1041.852 115.5725 1042.8075Q116.381 1043.763 117.753 1043.763Q119.125 1043.763 119.958 1042.8075Q120.791 1041.852 120.791 1040.284Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M137.01 1048.761 130.395 1015.637 130.346 1015.441Q130.346 1015 130.885 1015H136.863Q137.451 1015 137.5 1015.539L140.293 1033.179Q140.342 1033.375 140.44 1033.375Q140.538 1033.375 140.587 1033.179L143.233 1015.539Q143.282 1015 143.87 1015H148.819Q149.407 1015 149.456 1015.539L152.347 1033.179Q152.396 1033.375 152.494 1033.375Q152.592 1033.375 152.641 1033.179L155.14 1015.539Q155.189 1015 155.777 1015H161.559Q162.196 1015 162.098 1015.637L155.875 1048.761Q155.826 1049.3 155.238 1049.3H149.946Q149.358 1049.3 149.309 1048.761L146.418 1030.631Q146.369 1030.435 146.271 1030.435Q146.173 1030.435 146.124 1030.631L143.527 1048.761Q143.478 1049.3 142.89 1049.3H137.647Q137.108 1049.3 137.01 1048.761Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M182.678 1020.929H172.437Q172.192 1020.929 172.192 1021.174V1028.916Q172.192 1029.161 172.437 1029.161H178.317Q178.562 1029.161 178.7335 1029.3325Q178.905 1029.504 178.905 1029.749V1034.502Q178.905 1034.747 178.7335 1034.9185Q178.562 1035.09 178.317 1035.09H172.437Q172.192 1035.09 172.192 1035.335V1043.126Q172.192 1043.371 172.437 1043.371H182.678Q182.923 1043.371 183.0945 1043.5425Q183.266 1043.714 183.266 1043.959V1048.712Q183.266 1048.957 183.0945 1049.1285Q182.923 1049.3 182.678 1049.3H165.871Q165.626 1049.3 165.4545 1049.1285Q165.283 1048.957 165.283 1048.712V1015.588Q165.283 1015.343 165.4545 1015.1715Q165.626 1015 165.871 1015H182.678Q182.923 1015 183.0945 1015.1715Q183.266 1015.343 183.266 1015.588V1020.341Q183.266 1020.586 183.0945 1020.7575Q182.923 1020.929 182.678 1020.929Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M199.583 1048.81 195.81 1035.286Q195.712 1035.09 195.565 1035.09H193.899Q193.654 1035.09 193.654 1035.335V1048.712Q193.654 1048.957 193.4825 1049.1285Q193.311 1049.3 193.066 1049.3H187.333Q187.088 1049.3 186.9165 1049.1285Q186.745 1048.957 186.745 1048.712V1015.588Q186.745 1015.343 186.9165 1015.1715Q187.088 1015 187.333 1015H197.231Q199.926 1015 202.033 1016.2985Q204.14 1017.597 205.2915 1019.949Q206.443 1022.301 206.443 1025.339Q206.443 1028.23 205.3405 1030.435Q204.238 1032.64 202.278 1033.865Q202.18 1033.914 202.131 1033.9875Q202.082 1034.061 202.131 1034.159L206.639 1048.614L206.688 1048.81Q206.688 1049.3 206.149 1049.3H200.269Q199.73 1049.3 199.583 1048.81ZM193.654 1021.174V1029.553Q193.654 1029.798 193.899 1029.798H196.104Q197.623 1029.798 198.5785 1028.5975Q199.534 1027.397 199.534 1025.388Q199.534 1023.33 198.5785 1022.1295Q197.623 1020.929 196.104 1020.929H193.899Q193.654 1020.929 193.654 1021.174Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M210.608 1029.308Q210.608 1027.593 211.686 1026.515Q212.764 1025.437 214.479 1025.437Q216.194 1025.437 217.272 1026.515Q218.35 1027.593 218.35 1029.308Q218.35 1030.974 217.2475 1032.0765Q216.145 1033.179 214.479 1033.179Q212.813 1033.179 211.7105 1032.0765Q210.608 1030.974 210.608 1029.308ZM210.608 1045.38Q210.608 1043.665 211.686 1042.587Q212.764 1041.509 214.479 1041.509Q216.194 1041.509 217.272 1042.587Q218.35 1043.665 218.35 1045.38Q218.35 1047.046 217.2475 1048.1485Q216.145 1049.251 214.479 1049.251Q212.813 1049.251 211.7105 1048.1485Q210.608 1047.046 210.608 1045.38Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M252.699 1015.588V1020.341Q252.699 1020.586 252.5275 1020.7575Q252.356 1020.929 252.111 1020.929H245.986Q245.741 1020.929 245.741 1021.174V1048.712Q245.741 1048.957 245.5695 1049.1285Q245.398 1049.3 245.153 1049.3H239.42Q239.175 1049.3 239.0035 1049.1285Q238.832 1048.957 238.832 1048.712V1021.174Q238.832 1020.929 238.587 1020.929H232.707Q232.462 1020.929 232.2905 1020.7575Q232.119 1020.586 232.119 1020.341V1015.588Q232.119 1015.343 232.2905 1015.1715Q232.462 1015 232.707 1015H252.111Q252.356 1015 252.5275 1015.1715Q252.699 1015.343 252.699 1015.588Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M269.065 1024.31Q269.457 1024.555 269.359 1025.045L268.428 1030.778Q268.379 1031.317 267.742 1031.17Q267.203 1030.974 266.419 1030.974Q265.684 1030.974 265.145 1031.17Q264.018 1031.366 263.332 1032.5175Q262.646 1033.669 262.646 1035.188V1048.663Q262.646 1048.908 262.4745 1049.0795Q262.303 1049.251 262.058 1049.251H256.325Q256.08 1049.251 255.9085 1049.0795Q255.737 1048.908 255.737 1048.663V1024.702Q255.737 1024.457 255.9085 1024.2855Q256.08 1024.114 256.325 1024.114H262.058Q262.303 1024.114 262.4745 1024.2855Q262.646 1024.457 262.646 1024.702V1026.613Q262.646 1026.809 262.7195 1026.8335Q262.793 1026.858 262.891 1026.711Q264.214 1023.82 267.007 1023.82Q268.33 1023.82 269.065 1024.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M290.086 1031.905V1048.712Q290.086 1048.957 289.9145 1049.1285Q289.743 1049.3 289.498 1049.3H283.765Q283.52 1049.3 283.3485 1049.1285Q283.177 1048.957 283.177 1048.712V1047.634Q283.177 1047.487 283.079 1047.438Q282.981 1047.389 282.883 1047.536Q281.266 1049.594 277.885 1049.692Q275.043 1049.692 272.9605 1048.124Q270.878 1046.556 270.878 1042.146Q270.878 1037.589 273.4015 1035.874Q275.925 1034.159 280.678 1034.159H282.932Q283.177 1034.159 283.177 1033.914V1032.689Q283.177 1031.366 282.4665 1030.5085Q281.756 1029.651 280.678 1029.651Q279.845 1029.651 279.2815 1030.1655Q278.718 1030.68 278.571 1031.611Q278.522 1032.199 277.934 1032.199L272.054 1032.15Q271.466 1032.15 271.466 1031.562Q271.711 1027.985 274.259 1025.8535Q276.807 1023.722 280.727 1023.722Q284.892 1023.722 287.489 1025.976Q290.086 1028.23 290.086 1031.905ZM283.177 1041.558V1039.255Q283.177 1039.01 282.932 1039.01H280.923Q279.6 1039.01 278.7915 1039.7695Q277.983 1040.529 277.983 1041.852Q277.983 1043.077 278.5955 1043.714Q279.208 1044.351 280.237 1044.351Q281.364 1044.351 282.2705 1043.5915Q283.177 1042.832 283.177 1041.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M293.075 1017.401Q293.075 1015.686 294.153 1014.608Q295.231 1013.53 296.946 1013.53Q298.661 1013.53 299.7145 1014.608Q300.768 1015.686 300.768 1017.401Q300.768 1019.067 299.69 1020.1695Q298.612 1021.272 296.946 1021.272Q295.28 1021.272 294.1775 1020.1695Q293.075 1019.067 293.075 1017.401ZM293.565 1048.712V1024.702Q293.565 1024.457 293.7365 1024.2855Q293.908 1024.114 294.153 1024.114H299.886Q300.131 1024.114 300.3025 1024.2855Q300.474 1024.457 300.474 1024.702V1048.712Q300.474 1048.957 300.3025 1049.1285Q300.131 1049.3 299.886 1049.3H294.153Q293.908 1049.3 293.7365 1049.1285Q293.565 1048.957 293.565 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M322.573 1032.101V1048.712Q322.573 1048.957 322.4015 1049.1285Q322.23 1049.3 321.985 1049.3H316.252Q316.007 1049.3 315.8355 1049.1285Q315.664 1048.957 315.664 1048.712V1032.64Q315.664 1031.219 315.1005 1030.435Q314.537 1029.651 313.459 1029.651Q312.332 1029.651 311.7195 1030.4595Q311.107 1031.268 311.107 1032.738V1048.712Q311.107 1048.957 310.9355 1049.1285Q310.764 1049.3 310.519 1049.3H304.786Q304.541 1049.3 304.3695 1049.1285Q304.198 1048.957 304.198 1048.712V1024.702Q304.198 1024.457 304.3695 1024.2855Q304.541 1024.114 304.786 1024.114H310.519Q310.764 1024.114 310.9355 1024.2855Q311.107 1024.457 311.107 1024.702V1025.633Q311.107 1025.78 311.2295 1025.78Q311.352 1025.78 311.548 1025.584Q313.116 1023.722 315.909 1023.722Q319.241 1023.722 320.907 1025.927Q322.573 1028.132 322.573 1032.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M354.374 1031.905V1048.712Q354.374 1048.957 354.2025 1049.1285Q354.031 1049.3 353.786 1049.3H348.053Q347.808 1049.3 347.6365 1049.1285Q347.465 1048.957 347.465 1048.712V1047.634Q347.465 1047.487 347.367 1047.438Q347.269 1047.389 347.171 1047.536Q345.554 1049.594 342.173 1049.692Q339.331 1049.692 337.2485 1048.124Q335.166 1046.556 335.166 1042.146Q335.166 1037.589 337.6895 1035.874Q340.213 1034.159 344.966 1034.159H347.22Q347.465 1034.159 347.465 1033.914V1032.689Q347.465 1031.366 346.7545 1030.5085Q346.044 1029.651 344.966 1029.651Q344.133 1029.651 343.5695 1030.1655Q343.006 1030.68 342.859 1031.611Q342.81 1032.199 342.222 1032.199L336.342 1032.15Q335.754 1032.15 335.754 1031.562Q335.999 1027.985 338.547 1025.8535Q341.095 1023.722 345.015 1023.722Q349.18 1023.722 351.777 1025.976Q354.374 1028.23 354.374 1031.905ZM347.465 1041.558V1039.255Q347.465 1039.01 347.22 1039.01H345.211Q343.888 1039.01 343.0795 1039.7695Q342.271 1040.529 342.271 1041.852Q342.271 1043.077 342.8835 1043.714Q343.496 1044.351 344.525 1044.351Q345.652 1044.351 346.5585 1043.5915Q347.465 1042.832 347.465 1041.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M376.13 1032.101V1048.712Q376.13 1048.957 375.9585 1049.1285Q375.787 1049.3 375.542 1049.3H369.809Q369.564 1049.3 369.3925 1049.1285Q369.221 1048.957 369.221 1048.712V1032.64Q369.221 1031.219 368.6575 1030.435Q368.094 1029.651 367.016 1029.651Q365.889 1029.651 365.2765 1030.4595Q364.664 1031.268 364.664 1032.738V1048.712Q364.664 1048.957 364.4925 1049.1285Q364.321 1049.3 364.076 1049.3H358.343Q358.098 1049.3 357.9265 1049.1285Q357.755 1048.957 357.755 1048.712V1024.702Q357.755 1024.457 357.9265 1024.2855Q358.098 1024.114 358.343 1024.114H364.076Q364.321 1024.114 364.4925 1024.2855Q364.664 1024.457 364.664 1024.702V1025.633Q364.664 1025.78 364.7865 1025.78Q364.909 1025.78 365.105 1025.584Q366.673 1023.722 369.466 1023.722Q372.798 1023.722 374.464 1025.927Q376.13 1028.132 376.13 1032.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M403.521 1048.761 402.737 1044.057Q402.737 1043.812 402.443 1043.812H396.22Q395.926 1043.812 395.926 1044.057L395.142 1048.761Q395.093 1049.3 394.505 1049.3H388.772Q388.135 1049.3 388.282 1048.663L395.485 1015.539Q395.583 1015 396.122 1015H402.737Q403.276 1015 403.374 1015.539L410.528 1048.663L410.577 1048.859Q410.577 1049.3 410.038 1049.3H404.158Q403.57 1049.3 403.521 1048.761ZM397.102 1038.471H401.512Q401.757 1038.471 401.708 1038.226L399.405 1024.849Q399.356 1024.702 399.258 1024.702Q399.16 1024.702 399.111 1024.849L396.906 1038.226Q396.906 1038.471 397.102 1038.471Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M431.5 1031.954V1041.46Q431.5 1045.331 429.785 1047.5115Q428.07 1049.692 424.689 1049.692Q421.945 1049.692 420.279 1047.83Q420.181 1047.732 420.083 1047.7565Q419.985 1047.781 419.985 1047.928V1048.712Q419.985 1048.957 419.8135 1049.1285Q419.642 1049.3 419.397 1049.3H413.664Q413.419 1049.3 413.2475 1049.1285Q413.076 1048.957 413.076 1048.712V1015.588Q413.076 1015.343 413.2475 1015.1715Q413.419 1015 413.664 1015H419.397Q419.642 1015 419.8135 1015.1715Q419.985 1015.343 419.985 1015.588V1025.535Q419.985 1025.633 420.083 1025.633Q420.279 1025.633 420.475 1025.388Q422.141 1023.722 424.689 1023.722Q428.021 1023.722 429.7605 1025.8535Q431.5 1027.985 431.5 1031.954ZM422.288 1029.651Q421.406 1029.651 420.769 1030.239Q420.132 1030.827 419.985 1031.807V1041.607Q420.132 1042.587 420.769 1043.175Q421.406 1043.763 422.288 1043.763Q423.317 1043.763 423.954 1042.979Q424.591 1042.195 424.591 1040.97V1032.444Q424.591 1031.219 423.954 1030.435Q423.317 1029.651 422.288 1029.651Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M434.489 1017.401Q434.489 1015.686 435.567 1014.608Q436.645 1013.53 438.36 1013.53Q440.075 1013.53 441.1285 1014.608Q442.182 1015.686 442.182 1017.401Q442.182 1019.067 441.104 1020.1695Q440.026 1021.272 438.36 1021.272Q436.694 1021.272 435.5915 1020.1695Q434.489 1019.067 434.489 1017.401ZM434.979 1048.712V1024.702Q434.979 1024.457 435.1505 1024.2855Q435.322 1024.114 435.567 1024.114H441.3Q441.545 1024.114 441.7165 1024.2855Q441.888 1024.457 441.888 1024.702V1048.712Q441.888 1048.957 441.7165 1049.1285Q441.545 1049.3 441.3 1049.3H435.567Q435.322 1049.3 435.1505 1049.1285Q434.979 1048.957 434.979 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M445.416 1048.712V1015.588Q445.416 1015.343 445.5875 1015.1715Q445.759 1015 446.004 1015H451.737Q451.982 1015 452.1535 1015.1715Q452.325 1015.343 452.325 1015.588V1048.712Q452.325 1048.957 452.1535 1049.1285Q451.982 1049.3 451.737 1049.3H446.004Q445.759 1049.3 445.5875 1049.1285Q445.416 1048.957 445.416 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M455.461 1017.401Q455.461 1015.686 456.539 1014.608Q457.617 1013.53 459.332 1013.53Q461.047 1013.53 462.1005 1014.608Q463.154 1015.686 463.154 1017.401Q463.154 1019.067 462.076 1020.1695Q460.998 1021.272 459.332 1021.272Q457.666 1021.272 456.5635 1020.1695Q455.461 1019.067 455.461 1017.401ZM455.951 1048.712V1024.702Q455.951 1024.457 456.1225 1024.2855Q456.294 1024.114 456.539 1024.114H462.272Q462.517 1024.114 462.6885 1024.2855Q462.86 1024.457 462.86 1024.702V1048.712Q462.86 1048.957 462.6885 1049.1285Q462.517 1049.3 462.272 1049.3H456.539Q456.294 1049.3 456.1225 1049.1285Q455.951 1048.957 455.951 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M477.462 1028.965H474.718Q474.473 1028.965 474.473 1029.21V1040.872Q474.473 1042.293 475.012 1042.832Q475.551 1043.371 476.629 1043.322H476.972Q477.217 1043.322 477.3885 1043.4935Q477.56 1043.665 477.56 1043.91V1048.712Q477.56 1048.957 477.3885 1049.1285Q477.217 1049.3 476.972 1049.3H475.012Q471.435 1049.3 469.622 1048.0995Q467.809 1046.899 467.809 1043.518V1029.21Q467.809 1028.965 467.564 1028.965H465.947Q465.702 1028.965 465.5305 1028.7935Q465.359 1028.622 465.359 1028.377V1024.702Q465.359 1024.457 465.5305 1024.2855Q465.702 1024.114 465.947 1024.114H467.564Q467.809 1024.114 467.809 1023.869V1018.43Q467.809 1018.185 467.9805 1018.0135Q468.152 1017.842 468.397 1017.842H473.885Q474.13 1017.842 474.3015 1018.0135Q474.473 1018.185 474.473 1018.43V1023.869Q474.473 1024.114 474.718 1024.114H477.462Q477.707 1024.114 477.8785 1024.2855Q478.05 1024.457 478.05 1024.702V1028.377Q478.05 1028.622 477.8785 1028.7935Q477.707 1028.965 477.462 1028.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M480.549 1058.463V1053.955Q480.549 1053.367 480.99 1053.367Q483.538 1053.318 484.616 1052.5585Q485.694 1051.799 485.841 1049.447L485.792 1049.153L479.618 1024.702V1024.506Q479.618 1024.065 480.157 1024.065H486.331Q486.919 1024.065 486.968 1024.604L489.222 1039.157Q489.271 1039.353 489.369 1039.353Q489.467 1039.353 489.516 1039.157L491.672 1024.604Q491.721 1024.065 492.309 1024.065L498.483 1024.163Q499.169 1024.163 499.022 1024.8L492.554 1050.231Q491.574 1053.808 490.4715 1055.5965Q489.369 1057.385 487.2375 1058.218Q485.106 1059.051 481.088 1059.051H480.843Q480.745 1059.051 480.647 1058.8795Q480.549 1058.708 480.549 1058.463Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M501.325 1045.625Q501.325 1043.91 502.403 1042.832Q503.481 1041.754 505.196 1041.754Q506.911 1041.754 507.989 1042.832Q509.067 1043.91 509.067 1045.625Q509.067 1047.291 507.9645 1048.3935Q506.862 1049.496 505.196 1049.496Q503.53 1049.496 502.4275 1048.3935Q501.325 1047.291 501.325 1045.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M522.591 1048.712V1015.588Q522.591 1015.343 522.7625 1015.1715Q522.934 1015 523.179 1015H528.912Q529.157 1015 529.3285 1015.1715Q529.5 1015.343 529.5 1015.588V1048.712Q529.5 1048.957 529.3285 1049.1285Q529.157 1049.3 528.912 1049.3H523.179Q522.934 1049.3 522.7625 1049.1285Q522.591 1048.957 522.591 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M545.278 1024.702V1028.377Q545.278 1028.622 545.1065 1028.7935Q544.935 1028.965 544.69 1028.965H541.995Q541.75 1028.965 541.75 1029.21V1048.712Q541.75 1048.957 541.5785 1049.1285Q541.407 1049.3 541.162 1049.3H535.478Q535.233 1049.3 535.0615 1049.1285Q534.89 1048.957 534.89 1048.712V1029.21Q534.89 1028.965 534.645 1028.965H533.175Q532.93 1028.965 532.7585 1028.7935Q532.587 1028.622 532.587 1028.377V1024.702Q532.587 1024.457 532.7585 1024.2855Q532.93 1024.114 533.175 1024.114H534.645Q534.89 1024.114 534.89 1023.869V1022.546Q534.89 1018.136 537.1195 1016.4455Q539.349 1014.755 544.2 1014.853H544.396Q544.641 1014.853 544.8125 1015.0245Q544.984 1015.196 544.984 1015.441L544.935 1019.361Q544.935 1019.606 544.7635 1019.7775Q544.592 1019.949 544.347 1019.949H544.249Q541.75 1019.998 541.75 1022.987V1023.869Q541.75 1024.114 541.995 1024.114H544.69Q544.935 1024.114 545.1065 1024.2855Q545.278 1024.457 545.278 1024.702Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M577.863 1015.588V1020.341Q577.863 1020.586 577.6915 1020.7575Q577.52 1020.929 577.275 1020.929H571.15Q570.905 1020.929 570.905 1021.174V1048.712Q570.905 1048.957 570.7335 1049.1285Q570.562 1049.3 570.317 1049.3H564.584Q564.339 1049.3 564.1675 1049.1285Q563.996 1048.957 563.996 1048.712V1021.174Q563.996 1020.929 563.751 1020.929H557.871Q557.626 1020.929 557.4545 1020.7575Q557.283 1020.586 557.283 1020.341V1015.588Q557.283 1015.343 557.4545 1015.1715Q557.626 1015 557.871 1015H577.275Q577.52 1015 577.6915 1015.1715Q577.863 1015.343 577.863 1015.588Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M594.229 1024.31Q594.621 1024.555 594.523 1025.045L593.592 1030.778Q593.543 1031.317 592.906 1031.17Q592.367 1030.974 591.583 1030.974Q590.848 1030.974 590.309 1031.17Q589.182 1031.366 588.496 1032.5175Q587.81 1033.669 587.81 1035.188V1048.663Q587.81 1048.908 587.6385 1049.0795Q587.467 1049.251 587.222 1049.251H581.489Q581.244 1049.251 581.0725 1049.0795Q580.901 1048.908 580.901 1048.663V1024.702Q580.901 1024.457 581.0725 1024.2855Q581.244 1024.114 581.489 1024.114H587.222Q587.467 1024.114 587.6385 1024.2855Q587.81 1024.457 587.81 1024.702V1026.613Q587.81 1026.809 587.8835 1026.8335Q587.957 1026.858 588.055 1026.711Q589.378 1023.82 592.171 1023.82Q593.494 1023.82 594.229 1024.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M608.635 1024.114H614.368Q614.613 1024.114 614.7845 1024.2855Q614.956 1024.457 614.956 1024.702V1048.712Q614.956 1048.957 614.7845 1049.1285Q614.613 1049.3 614.368 1049.3H608.635Q608.39 1049.3 608.2185 1049.1285Q608.047 1048.957 608.047 1048.712V1047.879Q608.047 1047.732 607.949 1047.683Q607.851 1047.634 607.753 1047.781Q607.018 1048.81 605.9155 1049.2265Q604.813 1049.643 603.343 1049.643Q600.403 1049.643 598.492 1047.8545Q596.581 1046.066 596.581 1042.342V1024.702Q596.581 1024.457 596.7525 1024.2855Q596.924 1024.114 597.169 1024.114H602.902Q603.147 1024.114 603.3185 1024.2855Q603.49 1024.457 603.49 1024.702V1040.823Q603.49 1042.244 604.0535 1043.0035Q604.617 1043.763 605.695 1043.763Q606.773 1043.763 607.41 1042.93Q608.047 1042.097 608.047 1040.676V1024.702Q608.047 1024.457 608.2185 1024.2855Q608.39 1024.114 608.635 1024.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M637.055 1032.101V1048.712Q637.055 1048.957 636.8835 1049.1285Q636.712 1049.3 636.467 1049.3H630.734Q630.489 1049.3 630.3175 1049.1285Q630.146 1048.957 630.146 1048.712V1032.64Q630.146 1031.219 629.5825 1030.435Q629.019 1029.651 627.941 1029.651Q626.814 1029.651 626.2015 1030.4595Q625.589 1031.268 625.589 1032.738V1048.712Q625.589 1048.957 625.4175 1049.1285Q625.246 1049.3 625.001 1049.3H619.268Q619.023 1049.3 618.8515 1049.1285Q618.68 1048.957 618.68 1048.712V1024.702Q618.68 1024.457 618.8515 1024.2855Q619.023 1024.114 619.268 1024.114H625.001Q625.246 1024.114 625.4175 1024.2855Q625.589 1024.457 625.589 1024.702V1025.633Q625.589 1025.78 625.7115 1025.78Q625.834 1025.78 626.03 1025.584Q627.598 1023.722 630.391 1023.722Q633.723 1023.722 635.389 1025.927Q637.055 1028.132 637.055 1032.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M640.583 1048.712V1015.588Q640.583 1015.343 640.7545 1015.1715Q640.926 1015 641.171 1015H646.904Q647.149 1015 647.3205 1015.1715Q647.492 1015.343 647.492 1015.588V1031.807Q647.492 1032.003 647.59 1032.0275Q647.688 1032.052 647.786 1031.905L652.049 1024.506Q652.245 1024.114 652.784 1024.114H658.664Q659.007 1024.114 659.1295 1024.31Q659.252 1024.506 659.056 1024.8L653.764 1033.032Q653.666 1033.228 653.715 1033.375L659.693 1048.614Q659.742 1048.712 659.742 1048.859Q659.742 1049.3 659.203 1049.3H653.274Q652.784 1049.3 652.637 1048.81L649.501 1039.108Q649.452 1038.961 649.354 1038.9365Q649.256 1038.912 649.207 1039.059L647.59 1041.607Q647.492 1041.803 647.492 1041.901V1048.712Q647.492 1048.957 647.3205 1049.1285Q647.149 1049.3 646.904 1049.3H641.171Q640.926 1049.3 640.7545 1049.1285Q640.583 1048.957 640.583 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M661.898 1042.342V1041.999Q661.898 1041.754 662.0695 1041.5825Q662.241 1041.411 662.486 1041.411H667.876Q668.121 1041.411 668.2925 1041.5825Q668.464 1041.754 668.464 1041.999V1042.146Q668.464 1043.175 669.199 1043.8365Q669.934 1044.498 671.012 1044.498Q671.992 1044.498 672.5555 1043.9345Q673.119 1043.371 673.119 1042.489Q673.119 1041.411 672.188 1040.7985Q671.257 1040.186 670.1055 1039.7695Q668.954 1039.353 668.513 1039.206Q665.818 1038.226 663.9805 1036.4865Q662.143 1034.747 662.143 1031.464Q662.143 1027.887 664.495 1025.829Q666.847 1023.771 670.767 1023.771Q674.834 1023.771 677.2105 1025.927Q679.587 1028.083 679.587 1031.758Q679.587 1032.003 679.4155 1032.1745Q679.244 1032.346 678.999 1032.346H673.756Q673.511 1032.346 673.3395 1032.1745Q673.168 1032.003 673.168 1031.758V1031.366Q673.168 1030.386 672.5555 1029.7735Q671.943 1029.161 670.963 1029.161Q669.934 1029.161 669.346 1029.8225Q668.758 1030.484 668.758 1031.366Q668.758 1032.542 669.7625 1033.2035Q670.767 1033.865 672.825 1034.649Q674.932 1035.433 676.4265 1036.2415Q677.921 1037.05 678.999 1038.5445Q680.077 1040.039 680.077 1042.293Q680.077 1045.674 677.6025 1047.6585Q675.128 1049.643 671.012 1049.643Q666.847 1049.643 664.3725 1047.6585Q661.898 1045.674 661.898 1042.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M692.18 1017.401Q692.18 1015.686 693.258 1014.608Q694.336 1013.53 696.051 1013.53Q697.766 1013.53 698.8195 1014.608Q699.873 1015.686 699.873 1017.401Q699.873 1019.067 698.795 1020.1695Q697.717 1021.272 696.051 1021.272Q694.385 1021.272 693.2825 1020.1695Q692.18 1019.067 692.18 1017.401ZM692.67 1048.712V1024.702Q692.67 1024.457 692.8415 1024.2855Q693.013 1024.114 693.258 1024.114H698.991Q699.236 1024.114 699.4075 1024.2855Q699.579 1024.457 699.579 1024.702V1048.712Q699.579 1048.957 699.4075 1049.1285Q699.236 1049.3 698.991 1049.3H693.258Q693.013 1049.3 692.8415 1049.1285Q692.67 1048.957 692.67 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M702.617 1042.342V1041.999Q702.617 1041.754 702.7885 1041.5825Q702.96 1041.411 703.205 1041.411H708.595Q708.84 1041.411 709.0115 1041.5825Q709.183 1041.754 709.183 1041.999V1042.146Q709.183 1043.175 709.918 1043.8365Q710.653 1044.498 711.731 1044.498Q712.711 1044.498 713.2745 1043.9345Q713.838 1043.371 713.838 1042.489Q713.838 1041.411 712.907 1040.7985Q711.976 1040.186 710.8245 1039.7695Q709.673 1039.353 709.232 1039.206Q706.537 1038.226 704.6995 1036.4865Q702.862 1034.747 702.862 1031.464Q702.862 1027.887 705.214 1025.829Q707.566 1023.771 711.486 1023.771Q715.553 1023.771 717.9295 1025.927Q720.306 1028.083 720.306 1031.758Q720.306 1032.003 720.1345 1032.1745Q719.963 1032.346 719.718 1032.346H714.475Q714.23 1032.346 714.0585 1032.1745Q713.887 1032.003 713.887 1031.758V1031.366Q713.887 1030.386 713.2745 1029.7735Q712.662 1029.161 711.682 1029.161Q710.653 1029.161 710.065 1029.8225Q709.477 1030.484 709.477 1031.366Q709.477 1032.542 710.4815 1033.2035Q711.486 1033.865 713.544 1034.649Q715.651 1035.433 717.1455 1036.2415Q718.64 1037.05 719.718 1038.5445Q720.796 1040.039 720.796 1042.293Q720.796 1045.674 718.3215 1047.6585Q715.847 1049.643 711.731 1049.643Q707.566 1049.643 705.0915 1047.6585Q702.617 1045.674 702.617 1042.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M732.997 1058.463V1053.955Q732.997 1053.367 733.438 1053.367Q735.986 1053.318 737.064 1052.5585Q738.142 1051.799 738.289 1049.447L738.24 1049.153L732.066 1024.702V1024.506Q732.066 1024.065 732.605 1024.065H738.779Q739.367 1024.065 739.416 1024.604L741.67 1039.157Q741.719 1039.353 741.817 1039.353Q741.915 1039.353 741.964 1039.157L744.12 1024.604Q744.169 1024.065 744.757 1024.065L750.931 1024.163Q751.617 1024.163 751.47 1024.8L745.002 1050.231Q744.022 1053.808 742.9195 1055.5965Q741.817 1057.385 739.6855 1058.218Q737.554 1059.051 733.536 1059.051H733.291Q733.193 1059.051 733.095 1058.8795Q732.997 1058.708 732.997 1058.463Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M753.675 1041.46V1031.954Q753.675 1028.23 756.174 1025.976Q758.673 1023.722 762.985 1023.722Q767.346 1023.722 769.845 1025.976Q772.344 1028.23 772.344 1031.954V1041.46Q772.344 1045.282 769.8695 1047.487Q767.395 1049.692 762.985 1049.692Q758.624 1049.692 756.1495 1047.487Q753.675 1045.282 753.675 1041.46ZM765.435 1040.921V1032.444Q765.435 1031.219 764.749 1030.435Q764.063 1029.651 762.985 1029.651Q761.907 1029.651 761.2455 1030.435Q760.584 1031.219 760.584 1032.444V1040.921Q760.584 1042.146 761.2455 1042.93Q761.907 1043.714 762.985 1043.714Q764.063 1043.714 764.749 1042.93Q765.435 1042.146 765.435 1040.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M787.534 1024.114H793.267Q793.512 1024.114 793.6835 1024.2855Q793.855 1024.457 793.855 1024.702V1048.712Q793.855 1048.957 793.6835 1049.1285Q793.512 1049.3 793.267 1049.3H787.534Q787.289 1049.3 787.1175 1049.1285Q786.946 1048.957 786.946 1048.712V1047.879Q786.946 1047.732 786.848 1047.683Q786.75 1047.634 786.652 1047.781Q785.917 1048.81 784.8145 1049.2265Q783.712 1049.643 782.242 1049.643Q779.302 1049.643 777.391 1047.8545Q775.48 1046.066 775.48 1042.342V1024.702Q775.48 1024.457 775.6515 1024.2855Q775.823 1024.114 776.068 1024.114H781.801Q782.046 1024.114 782.2175 1024.2855Q782.389 1024.457 782.389 1024.702V1040.823Q782.389 1042.244 782.9525 1043.0035Q783.516 1043.763 784.594 1043.763Q785.672 1043.763 786.309 1042.93Q786.946 1042.097 786.946 1040.676V1024.702Q786.946 1024.457 787.1175 1024.2855Q787.289 1024.114 787.534 1024.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M810.907 1024.31Q811.299 1024.555 811.201 1025.045L810.27 1030.778Q810.221 1031.317 809.584 1031.17Q809.045 1030.974 808.261 1030.974Q807.526 1030.974 806.987 1031.17Q805.86 1031.366 805.174 1032.5175Q804.488 1033.669 804.488 1035.188V1048.663Q804.488 1048.908 804.3165 1049.0795Q804.145 1049.251 803.9 1049.251H798.167Q797.922 1049.251 797.7505 1049.0795Q797.579 1048.908 797.579 1048.663V1024.702Q797.579 1024.457 797.7505 1024.2855Q797.922 1024.114 798.167 1024.114H803.9Q804.145 1024.114 804.3165 1024.2855Q804.488 1024.457 804.488 1024.702V1026.613Q804.488 1026.809 804.5615 1026.8335Q804.635 1026.858 804.733 1026.711Q806.056 1023.82 808.849 1023.82Q810.172 1023.82 810.907 1024.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M839.964 1015H845.648Q845.893 1015 846.0645 1015.1715Q846.236 1015.343 846.236 1015.588V1048.712Q846.236 1048.957 846.0645 1049.1285Q845.893 1049.3 845.648 1049.3H839.915Q839.67 1049.3 839.4985 1049.1285Q839.327 1048.957 839.327 1048.712V1026.711Q839.327 1026.515 839.229 1026.515Q839.131 1026.515 839.033 1026.662L835.211 1033.424Q834.966 1033.816 834.819 1033.816Q834.672 1033.816 834.427 1033.424L830.605 1026.662Q830.507 1026.515 830.409 1026.515Q830.311 1026.515 830.311 1026.711V1048.712Q830.311 1048.957 830.1395 1049.1285Q829.968 1049.3 829.723 1049.3H823.99Q823.745 1049.3 823.5735 1049.1285Q823.402 1048.957 823.402 1048.712V1015.588Q823.402 1015.343 823.5735 1015.1715Q823.745 1015 823.99 1015H829.625Q830.115 1015 830.36 1015.392L834.721 1023.183Q834.868 1023.379 835.015 1023.183L839.229 1015.392Q839.425 1015 839.964 1015Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M870.05 1025.388Q870.05 1029.945 867.6 1032.689Q865.15 1035.433 861.181 1035.433H857.506Q857.261 1035.433 857.261 1035.678V1048.712Q857.261 1048.957 857.0895 1049.1285Q856.918 1049.3 856.673 1049.3H850.94Q850.695 1049.3 850.5235 1049.1285Q850.352 1048.957 850.352 1048.712V1015.539Q850.352 1015.294 850.5235 1015.1225Q850.695 1014.951 850.94 1014.951H860.838Q863.533 1014.951 865.64 1016.274Q867.747 1017.597 868.8985 1019.9735Q870.05 1022.35 870.05 1025.388ZM863.141 1025.535Q863.141 1023.379 862.1855 1022.154Q861.23 1020.929 859.662 1020.929H857.506Q857.261 1020.929 857.261 1021.174V1029.798Q857.261 1030.043 857.506 1030.043H859.662Q861.23 1030.043 862.1855 1028.8425Q863.141 1027.642 863.141 1025.535Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M872.5 1053.465 873.578 1042.097Q873.676 1041.558 874.166 1041.558H879.164Q879.85 1041.558 879.703 1042.195L877.106 1053.563Q876.959 1054.102 876.469 1054.102H873.088Q872.794 1054.102 872.6225 1053.9305Q872.451 1053.759 872.5 1053.465Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M892.639 1040.725V1039.304Q892.639 1039.059 892.8105 1038.8875Q892.982 1038.716 893.227 1038.716H898.862Q899.107 1038.716 899.2785 1038.8875Q899.45 1039.059 899.45 1039.304V1040.382Q899.45 1041.901 900.234 1042.832Q901.018 1043.763 902.194 1043.763Q903.37 1043.763 904.154 1042.881Q904.938 1041.999 904.938 1040.578Q904.938 1039.108 903.958 1038.0545Q902.978 1037.001 900.136 1034.943Q897.686 1033.179 896.167 1031.807Q894.648 1030.435 893.57 1028.426Q892.492 1026.417 892.492 1023.771Q892.492 1019.606 895.089 1017.107Q897.686 1014.608 901.949 1014.608Q906.261 1014.608 908.8825 1017.205Q911.504 1019.802 911.504 1024.016V1025.192Q911.504 1025.437 911.3325 1025.6085Q911.161 1025.78 910.916 1025.78H905.281Q905.036 1025.78 904.8645 1025.6085Q904.693 1025.437 904.693 1025.192V1023.869Q904.693 1022.35 903.9335 1021.4435Q903.174 1020.537 901.949 1020.537Q900.773 1020.537 900.038 1021.3945Q899.303 1022.252 899.303 1023.771Q899.303 1025.241 900.234 1026.368Q901.165 1027.495 903.909 1029.504Q906.947 1031.758 908.4905 1033.1545Q910.034 1034.551 910.8915 1036.2415Q911.749 1037.932 911.749 1040.284Q911.749 1044.596 909.103 1047.144Q906.457 1049.692 902.145 1049.692Q899.303 1049.692 897.147 1048.565Q894.991 1047.438 893.815 1045.4045Q892.639 1043.371 892.639 1040.725Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M933.162 1032.101V1048.712Q933.162 1048.957 932.9905 1049.1285Q932.819 1049.3 932.574 1049.3H926.841Q926.596 1049.3 926.4245 1049.1285Q926.253 1048.957 926.253 1048.712V1032.64Q926.253 1031.219 925.6895 1030.435Q925.126 1029.651 924.048 1029.651Q922.921 1029.651 922.3085 1030.4595Q921.696 1031.268 921.696 1032.738V1048.712Q921.696 1048.957 921.5245 1049.1285Q921.353 1049.3 921.108 1049.3H915.375Q915.13 1049.3 914.9585 1049.1285Q914.787 1048.957 914.787 1048.712V1015.588Q914.787 1015.343 914.9585 1015.1715Q915.13 1015 915.375 1015H921.108Q921.353 1015 921.5245 1015.1715Q921.696 1015.343 921.696 1015.588V1025.633Q921.696 1025.78 921.8185 1025.78Q921.941 1025.78 922.137 1025.584Q923.705 1023.722 926.498 1023.722Q929.83 1023.722 931.496 1025.927Q933.162 1028.132 933.162 1032.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M936.298 1017.401Q936.298 1015.686 937.376 1014.608Q938.454 1013.53 940.169 1013.53Q941.884 1013.53 942.9375 1014.608Q943.991 1015.686 943.991 1017.401Q943.991 1019.067 942.913 1020.1695Q941.835 1021.272 940.169 1021.272Q938.503 1021.272 937.4005 1020.1695Q936.298 1019.067 936.298 1017.401ZM936.788 1048.712V1024.702Q936.788 1024.457 936.9595 1024.2855Q937.131 1024.114 937.376 1024.114H943.109Q943.354 1024.114 943.5255 1024.2855Q943.697 1024.457 943.697 1024.702V1048.712Q943.697 1048.957 943.5255 1049.1285Q943.354 1049.3 943.109 1049.3H937.376Q937.131 1049.3 936.9595 1049.1285Q936.788 1048.957 936.788 1048.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M959.132 1024.702V1028.377Q959.132 1028.622 958.9605 1028.7935Q958.789 1028.965 958.544 1028.965H955.849Q955.604 1028.965 955.604 1029.21V1048.712Q955.604 1048.957 955.4325 1049.1285Q955.261 1049.3 955.016 1049.3H949.332Q949.087 1049.3 948.9155 1049.1285Q948.744 1048.957 948.744 1048.712V1029.21Q948.744 1028.965 948.499 1028.965H947.029Q946.784 1028.965 946.6125 1028.7935Q946.441 1028.622 946.441 1028.377V1024.702Q946.441 1024.457 946.6125 1024.2855Q946.784 1024.114 947.029 1024.114H948.499Q948.744 1024.114 948.744 1023.869V1022.546Q948.744 1018.136 950.9735 1016.4455Q953.203 1014.755 958.054 1014.853H958.25Q958.495 1014.853 958.6665 1015.0245Q958.838 1015.196 958.838 1015.441L958.789 1019.361Q958.789 1019.606 958.6175 1019.7775Q958.446 1019.949 958.201 1019.949H958.103Q955.604 1019.998 955.604 1022.987V1023.869Q955.604 1024.114 955.849 1024.114H958.544Q958.789 1024.114 958.9605 1024.2855Q959.132 1024.457 959.132 1024.702Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M972.901 1028.965H970.157Q969.912 1028.965 969.912 1029.21V1040.872Q969.912 1042.293 970.451 1042.832Q970.99 1043.371 972.068 1043.322H972.411Q972.656 1043.322 972.8275 1043.4935Q972.999 1043.665 972.999 1043.91V1048.712Q972.999 1048.957 972.8275 1049.1285Q972.656 1049.3 972.411 1049.3H970.451Q966.874 1049.3 965.061 1048.0995Q963.248 1046.899 963.248 1043.518V1029.21Q963.248 1028.965 963.003 1028.965H961.386Q961.141 1028.965 960.9695 1028.7935Q960.798 1028.622 960.798 1028.377V1024.702Q960.798 1024.457 960.9695 1024.2855Q961.141 1024.114 961.386 1024.114H963.003Q963.248 1024.114 963.248 1023.869V1018.43Q963.248 1018.185 963.4195 1018.0135Q963.591 1017.842 963.836 1017.842H969.324Q969.569 1017.842 969.7405 1018.0135Q969.912 1018.185 969.912 1018.43V1023.869Q969.912 1024.114 970.157 1024.114H972.901Q973.146 1024.114 973.3175 1024.2855Q973.489 1024.457 973.489 1024.702V1028.377Q973.489 1028.622 973.3175 1028.7935Q973.146 1028.965 972.901 1028.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M146.876967 1090.905V1107.712Q146.876967 1107.957 146.705467 1108.1285Q146.533967 1108.3 146.288967 1108.3H140.555967Q140.310967 1108.3 140.139467 1108.1285Q139.967967 1107.957 139.967967 1107.712V1106.634Q139.967967 1106.487 139.869967 1106.438Q139.771967 1106.389 139.673967 1106.536Q138.056967 1108.594 134.675967 1108.692Q131.833967 1108.692 129.751467 1107.124Q127.668967 1105.556 127.668967 1101.146Q127.668967 1096.589 130.192467 1094.874Q132.715967 1093.159 137.468967 1093.159H139.722967Q139.967967 1093.159 139.967967 1092.914V1091.689Q139.967967 1090.366 139.257467 1089.5085Q138.546967 1088.651 137.468967 1088.651Q136.635967 1088.651 136.072467 1089.1655Q135.508967 1089.68 135.361967 1090.611Q135.312967 1091.199 134.724967 1091.199L128.844967 1091.15Q128.256967 1091.15 128.256967 1090.562Q128.501967 1086.985 131.049967 1084.8535Q133.597967 1082.722 137.517967 1082.722Q141.682967 1082.722 144.279967 1084.976Q146.876967 1087.23 146.876967 1090.905ZM139.967967 1100.558V1098.255Q139.967967 1098.01 139.722967 1098.01H137.713967Q136.390967 1098.01 135.582467 1098.7695Q134.773967 1099.529 134.773967 1100.852Q134.773967 1102.077 135.386467 1102.714Q135.998967 1103.351 137.027967 1103.351Q138.154967 1103.351 139.061467 1102.5915Q139.967967 1101.832 139.967967 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M179.951967 1074.588V1079.341Q179.951967 1079.586 179.780467 1079.7575Q179.608967 1079.929 179.363967 1079.929H173.238967Q172.993967 1079.929 172.993967 1080.174V1107.712Q172.993967 1107.957 172.822467 1108.1285Q172.650967 1108.3 172.405967 1108.3H166.672967Q166.427967 1108.3 166.256467 1108.1285Q166.084967 1107.957 166.084967 1107.712V1080.174Q166.084967 1079.929 165.839967 1079.929H159.959967Q159.714967 1079.929 159.543467 1079.7575Q159.371967 1079.586 159.371967 1079.341V1074.588Q159.371967 1074.343 159.543467 1074.1715Q159.714967 1074 159.959967 1074H179.363967Q179.608967 1074 179.780467 1074.1715Q179.951967 1074.343 179.951967 1074.588Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M196.317967 1083.31Q196.709967 1083.555 196.611967 1084.045L195.680967 1089.778Q195.631967 1090.317 194.994967 1090.17Q194.455967 1089.974 193.671967 1089.974Q192.936967 1089.974 192.397967 1090.17Q191.270967 1090.366 190.584967 1091.5175Q189.898967 1092.669 189.898967 1094.188V1107.663Q189.898967 1107.908 189.727467 1108.0795Q189.555967 1108.251 189.310967 1108.251H183.577967Q183.332967 1108.251 183.161467 1108.0795Q182.989967 1107.908 182.989967 1107.663V1083.702Q182.989967 1083.457 183.161467 1083.2855Q183.332967 1083.114 183.577967 1083.114H189.310967Q189.555967 1083.114 189.727467 1083.2855Q189.898967 1083.457 189.898967 1083.702V1085.613Q189.898967 1085.809 189.972467 1085.8335Q190.045967 1085.858 190.143967 1085.711Q191.466967 1082.82 194.259967 1082.82Q195.582967 1082.82 196.317967 1083.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M210.723967 1083.114H216.456967Q216.701967 1083.114 216.873467 1083.2855Q217.044967 1083.457 217.044967 1083.702V1107.712Q217.044967 1107.957 216.873467 1108.1285Q216.701967 1108.3 216.456967 1108.3H210.723967Q210.478967 1108.3 210.307467 1108.1285Q210.135967 1107.957 210.135967 1107.712V1106.879Q210.135967 1106.732 210.037967 1106.683Q209.939967 1106.634 209.841967 1106.781Q209.106967 1107.81 208.004467 1108.2265Q206.901967 1108.643 205.431967 1108.643Q202.491967 1108.643 200.580967 1106.8545Q198.669967 1105.066 198.669967 1101.342V1083.702Q198.669967 1083.457 198.841467 1083.2855Q199.012967 1083.114 199.257967 1083.114H204.990967Q205.235967 1083.114 205.407467 1083.2855Q205.578967 1083.457 205.578967 1083.702V1099.823Q205.578967 1101.244 206.142467 1102.0035Q206.705967 1102.763 207.783967 1102.763Q208.861967 1102.763 209.498967 1101.93Q210.135967 1101.097 210.135967 1099.676V1083.702Q210.135967 1083.457 210.307467 1083.2855Q210.478967 1083.114 210.723967 1083.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M239.143967 1091.101V1107.712Q239.143967 1107.957 238.972467 1108.1285Q238.800967 1108.3 238.555967 1108.3H232.822967Q232.577967 1108.3 232.406467 1108.1285Q232.234967 1107.957 232.234967 1107.712V1091.64Q232.234967 1090.219 231.671467 1089.435Q231.107967 1088.651 230.029967 1088.651Q228.902967 1088.651 228.290467 1089.4595Q227.677967 1090.268 227.677967 1091.738V1107.712Q227.677967 1107.957 227.506467 1108.1285Q227.334967 1108.3 227.089967 1108.3H221.356967Q221.111967 1108.3 220.940467 1108.1285Q220.768967 1107.957 220.768967 1107.712V1083.702Q220.768967 1083.457 220.940467 1083.2855Q221.111967 1083.114 221.356967 1083.114H227.089967Q227.334967 1083.114 227.506467 1083.2855Q227.677967 1083.457 227.677967 1083.702V1084.633Q227.677967 1084.78 227.800467 1084.78Q227.922967 1084.78 228.118967 1084.584Q229.686967 1082.722 232.479967 1082.722Q235.811967 1082.722 237.477967 1084.927Q239.143967 1087.132 239.143967 1091.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M242.671967 1107.712V1074.588Q242.671967 1074.343 242.843467 1074.1715Q243.014967 1074 243.259967 1074H248.992967Q249.237967 1074 249.409467 1074.1715Q249.580967 1074.343 249.580967 1074.588V1090.807Q249.580967 1091.003 249.678967 1091.0275Q249.776967 1091.052 249.874967 1090.905L254.137967 1083.506Q254.333967 1083.114 254.872967 1083.114H260.752967Q261.095967 1083.114 261.218467 1083.31Q261.340967 1083.506 261.144967 1083.8L255.852967 1092.032Q255.754967 1092.228 255.803967 1092.375L261.781967 1107.614Q261.830967 1107.712 261.830967 1107.859Q261.830967 1108.3 261.291967 1108.3H255.362967Q254.872967 1108.3 254.725967 1107.81L251.589967 1098.108Q251.540967 1097.961 251.442967 1097.9365Q251.344967 1097.912 251.295967 1098.059L249.678967 1100.607Q249.580967 1100.803 249.580967 1100.901V1107.712Q249.580967 1107.957 249.409467 1108.1285Q249.237967 1108.3 248.992967 1108.3H243.259967Q243.014967 1108.3 242.843467 1108.1285Q242.671967 1107.957 242.671967 1107.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M263.986967 1101.342V1100.999Q263.986967 1100.754 264.158467 1100.5825Q264.329967 1100.411 264.574967 1100.411H269.964967Q270.209967 1100.411 270.381467 1100.5825Q270.552967 1100.754 270.552967 1100.999V1101.146Q270.552967 1102.175 271.287967 1102.8365Q272.022967 1103.498 273.100967 1103.498Q274.080967 1103.498 274.644467 1102.9345Q275.207967 1102.371 275.207967 1101.489Q275.207967 1100.411 274.276967 1099.7985Q273.345967 1099.186 272.194467 1098.7695Q271.042967 1098.353 270.601967 1098.206Q267.906967 1097.226 266.069467 1095.4865Q264.231967 1093.747 264.231967 1090.464Q264.231967 1086.887 266.583967 1084.829Q268.935967 1082.771 272.855967 1082.771Q276.922967 1082.771 279.299467 1084.927Q281.675967 1087.083 281.675967 1090.758Q281.675967 1091.003 281.504467 1091.1745Q281.332967 1091.346 281.087967 1091.346H275.844967Q275.599967 1091.346 275.428467 1091.1745Q275.256967 1091.003 275.256967 1090.758V1090.366Q275.256967 1089.386 274.644467 1088.7735Q274.031967 1088.161 273.051967 1088.161Q272.022967 1088.161 271.434967 1088.8225Q270.846967 1089.484 270.846967 1090.366Q270.846967 1091.542 271.851467 1092.2035Q272.855967 1092.865 274.913967 1093.649Q277.020967 1094.433 278.515467 1095.2415Q280.009967 1096.05 281.087967 1097.5445Q282.165967 1099.039 282.165967 1101.293Q282.165967 1104.674 279.691467 1106.6585Q277.216967 1108.643 273.100967 1108.643Q268.935967 1108.643 266.461467 1106.6585Q263.986967 1104.674 263.986967 1101.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M294.317967 1100.46V1090.954Q294.317967 1087.23 296.792467 1084.976Q299.266967 1082.722 303.578967 1082.722Q307.890967 1082.722 310.365467 1084.927Q312.839967 1087.132 312.839967 1090.66V1091.542Q312.839967 1091.787 312.668467 1091.9585Q312.496967 1092.13 312.251967 1092.13L306.518967 1092.375Q305.930967 1092.375 305.930967 1091.787V1091.199Q305.930967 1090.121 305.269467 1089.386Q304.607967 1088.651 303.578967 1088.651Q302.500967 1088.651 301.863967 1089.435Q301.226967 1090.219 301.226967 1091.493V1099.921Q301.226967 1101.195 301.863967 1101.979Q302.500967 1102.763 303.578967 1102.763Q304.607967 1102.763 305.269467 1102.0035Q305.930967 1101.244 305.930967 1100.215V1099.578Q305.930967 1099.333 306.102467 1099.1615Q306.273967 1098.99 306.518967 1098.99L312.251967 1099.039Q312.496967 1099.039 312.668467 1099.2105Q312.839967 1099.382 312.839967 1099.627V1100.754Q312.839967 1104.38 310.365467 1106.536Q307.890967 1108.692 303.578967 1108.692Q299.266967 1108.692 296.792467 1106.487Q294.317967 1104.282 294.317967 1100.46Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M334.399967 1090.905V1107.712Q334.399967 1107.957 334.228467 1108.1285Q334.056967 1108.3 333.811967 1108.3H328.078967Q327.833967 1108.3 327.662467 1108.1285Q327.490967 1107.957 327.490967 1107.712V1106.634Q327.490967 1106.487 327.392967 1106.438Q327.294967 1106.389 327.196967 1106.536Q325.579967 1108.594 322.198967 1108.692Q319.356967 1108.692 317.274467 1107.124Q315.191967 1105.556 315.191967 1101.146Q315.191967 1096.589 317.715467 1094.874Q320.238967 1093.159 324.991967 1093.159H327.245967Q327.490967 1093.159 327.490967 1092.914V1091.689Q327.490967 1090.366 326.780467 1089.5085Q326.069967 1088.651 324.991967 1088.651Q324.158967 1088.651 323.595467 1089.1655Q323.031967 1089.68 322.884967 1090.611Q322.835967 1091.199 322.247967 1091.199L316.367967 1091.15Q315.779967 1091.15 315.779967 1090.562Q316.024967 1086.985 318.572967 1084.8535Q321.120967 1082.722 325.040967 1082.722Q329.205967 1082.722 331.802967 1084.976Q334.399967 1087.23 334.399967 1090.905ZM327.490967 1100.558V1098.255Q327.490967 1098.01 327.245967 1098.01H325.236967Q323.913967 1098.01 323.105467 1098.7695Q322.296967 1099.529 322.296967 1100.852Q322.296967 1102.077 322.909467 1102.714Q323.521967 1103.351 324.550967 1103.351Q325.677967 1103.351 326.584467 1102.5915Q327.490967 1101.832 327.490967 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M351.108967 1083.31Q351.500967 1083.555 351.402967 1084.045L350.471967 1089.778Q350.422967 1090.317 349.785967 1090.17Q349.246967 1089.974 348.462967 1089.974Q347.727967 1089.974 347.188967 1090.17Q346.061967 1090.366 345.375967 1091.5175Q344.689967 1092.669 344.689967 1094.188V1107.663Q344.689967 1107.908 344.518467 1108.0795Q344.346967 1108.251 344.101967 1108.251H338.368967Q338.123967 1108.251 337.952467 1108.0795Q337.780967 1107.908 337.780967 1107.663V1083.702Q337.780967 1083.457 337.952467 1083.2855Q338.123967 1083.114 338.368967 1083.114H344.101967Q344.346967 1083.114 344.518467 1083.2855Q344.689967 1083.457 344.689967 1083.702V1085.613Q344.689967 1085.809 344.763467 1085.8335Q344.836967 1085.858 344.934967 1085.711Q346.257967 1082.82 349.050967 1082.82Q350.373967 1082.82 351.108967 1083.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M365.416967 1074H371.149967Q371.394967 1074 371.566467 1074.1715Q371.737967 1074.343 371.737967 1074.588V1107.712Q371.737967 1107.957 371.566467 1108.1285Q371.394967 1108.3 371.149967 1108.3H365.416967Q365.171967 1108.3 365.000467 1108.1285Q364.828967 1107.957 364.828967 1107.712V1106.928Q364.828967 1106.781 364.730967 1106.7565Q364.632967 1106.732 364.534967 1106.83Q362.868967 1108.692 360.124967 1108.692Q356.743967 1108.692 355.028967 1106.5115Q353.313967 1104.331 353.313967 1100.46V1090.954Q353.313967 1086.985 355.053467 1084.8535Q356.792967 1082.722 360.124967 1082.722Q361.202967 1082.722 362.378967 1083.1385Q363.554967 1083.555 364.534967 1084.633Q364.632967 1084.731 364.730967 1084.7065Q364.828967 1084.682 364.828967 1084.535V1074.588Q364.828967 1074.343 365.000467 1074.1715Q365.171967 1074 365.416967 1074ZM364.828967 1100.607V1090.807Q364.681967 1089.827 364.044967 1089.239Q363.407967 1088.651 362.525967 1088.651Q361.496967 1088.651 360.859967 1089.435Q360.222967 1090.219 360.222967 1091.444V1099.97Q360.222967 1101.195 360.859967 1101.979Q361.496967 1102.763 362.525967 1102.763Q363.407967 1102.763 364.044967 1102.175Q364.681967 1101.587 364.828967 1100.607Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M384.918967 1100.46V1090.954Q384.918967 1087.23 387.417967 1084.976Q389.916967 1082.722 394.228967 1082.722Q398.589967 1082.722 401.088967 1084.976Q403.587967 1087.23 403.587967 1090.954V1100.46Q403.587967 1104.282 401.113467 1106.487Q398.638967 1108.692 394.228967 1108.692Q389.867967 1108.692 387.393467 1106.487Q384.918967 1104.282 384.918967 1100.46ZM396.678967 1099.921V1091.444Q396.678967 1090.219 395.992967 1089.435Q395.306967 1088.651 394.228967 1088.651Q393.150967 1088.651 392.489467 1089.435Q391.827967 1090.219 391.827967 1091.444V1099.921Q391.827967 1101.146 392.489467 1101.93Q393.150967 1102.714 394.228967 1102.714Q395.306967 1102.714 395.992967 1101.93Q396.678967 1101.146 396.678967 1099.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M417.797967 1087.965H415.053967Q414.808967 1087.965 414.808967 1088.21V1099.872Q414.808967 1101.293 415.347967 1101.832Q415.886967 1102.371 416.964967 1102.322H417.307967Q417.552967 1102.322 417.724467 1102.4935Q417.895967 1102.665 417.895967 1102.91V1107.712Q417.895967 1107.957 417.724467 1108.1285Q417.552967 1108.3 417.307967 1108.3H415.347967Q411.770967 1108.3 409.957967 1107.0995Q408.144967 1105.899 408.144967 1102.518V1088.21Q408.144967 1087.965 407.899967 1087.965H406.282967Q406.037967 1087.965 405.866467 1087.7935Q405.694967 1087.622 405.694967 1087.377V1083.702Q405.694967 1083.457 405.866467 1083.2855Q406.037967 1083.114 406.282967 1083.114H407.899967Q408.144967 1083.114 408.144967 1082.869V1077.43Q408.144967 1077.185 408.316467 1077.0135Q408.487967 1076.842 408.732967 1076.842H414.220967Q414.465967 1076.842 414.637467 1077.0135Q414.808967 1077.185 414.808967 1077.43V1082.869Q414.808967 1083.114 415.053967 1083.114H417.797967Q418.042967 1083.114 418.214467 1083.2855Q418.385967 1083.457 418.385967 1083.702V1087.377Q418.385967 1087.622 418.214467 1087.7935Q418.042967 1087.965 417.797967 1087.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M439.553967 1091.101V1107.712Q439.553967 1107.957 439.382467 1108.1285Q439.210967 1108.3 438.965967 1108.3H433.232967Q432.987967 1108.3 432.816467 1108.1285Q432.644967 1107.957 432.644967 1107.712V1091.64Q432.644967 1090.219 432.081467 1089.435Q431.517967 1088.651 430.439967 1088.651Q429.312967 1088.651 428.700467 1089.4595Q428.087967 1090.268 428.087967 1091.738V1107.712Q428.087967 1107.957 427.916467 1108.1285Q427.744967 1108.3 427.499967 1108.3H421.766967Q421.521967 1108.3 421.350467 1108.1285Q421.178967 1107.957 421.178967 1107.712V1074.588Q421.178967 1074.343 421.350467 1074.1715Q421.521967 1074 421.766967 1074H427.499967Q427.744967 1074 427.916467 1074.1715Q428.087967 1074.343 428.087967 1074.588V1084.633Q428.087967 1084.78 428.210467 1084.78Q428.332967 1084.78 428.528967 1084.584Q430.096967 1082.722 432.889967 1082.722Q436.221967 1082.722 437.887967 1084.927Q439.553967 1087.132 439.553967 1091.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M460.672967 1097.863H449.892967Q449.647967 1097.863 449.647967 1098.108V1099.921Q449.647967 1101.146 450.309467 1101.9545Q450.970967 1102.763 451.999967 1102.763Q452.930967 1102.763 453.518967 1102.1505Q454.106967 1101.538 454.302967 1100.607Q454.449967 1100.117 454.939967 1100.117L460.574967 1100.411Q460.819967 1100.411 460.991467 1100.5825Q461.162967 1100.754 461.113967 1101.048Q460.770967 1104.821 458.492467 1106.7565Q456.213967 1108.692 451.999967 1108.692Q447.638967 1108.692 445.188967 1106.5115Q442.738967 1104.331 442.738967 1100.46V1090.954Q442.738967 1087.23 445.213467 1084.976Q447.687967 1082.722 451.999967 1082.722Q456.311967 1082.722 458.786467 1084.976Q461.260967 1087.23 461.260967 1090.954V1097.275Q461.260967 1097.52 461.089467 1097.6915Q460.917967 1097.863 460.672967 1097.863ZM449.647967 1091.444V1093.355Q449.647967 1093.6 449.892967 1093.6H454.106967Q454.351967 1093.6 454.351967 1093.355V1091.444Q454.351967 1090.219 453.690467 1089.435Q453.028967 1088.651 451.999967 1088.651Q450.970967 1088.651 450.309467 1089.435Q449.647967 1090.219 449.647967 1091.444Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M477.773967 1083.31Q478.165967 1083.555 478.067967 1084.045L477.136967 1089.778Q477.087967 1090.317 476.450967 1090.17Q475.911967 1089.974 475.127967 1089.974Q474.392967 1089.974 473.853967 1090.17Q472.726967 1090.366 472.040967 1091.5175Q471.354967 1092.669 471.354967 1094.188V1107.663Q471.354967 1107.908 471.183467 1108.0795Q471.011967 1108.251 470.766967 1108.251H465.033967Q464.788967 1108.251 464.617467 1108.0795Q464.445967 1107.908 464.445967 1107.663V1083.702Q464.445967 1083.457 464.617467 1083.2855Q464.788967 1083.114 465.033967 1083.114H470.766967Q471.011967 1083.114 471.183467 1083.2855Q471.354967 1083.457 471.354967 1083.702V1085.613Q471.354967 1085.809 471.428467 1085.8335Q471.501967 1085.858 471.599967 1085.711Q472.922967 1082.82 475.715967 1082.82Q477.038967 1082.82 477.773967 1083.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M500.999967 1087.965H498.255967Q498.010967 1087.965 498.010967 1088.21V1099.872Q498.010967 1101.293 498.549967 1101.832Q499.088967 1102.371 500.166967 1102.322H500.509967Q500.754967 1102.322 500.926467 1102.4935Q501.097967 1102.665 501.097967 1102.91V1107.712Q501.097967 1107.957 500.926467 1108.1285Q500.754967 1108.3 500.509967 1108.3H498.549967Q494.972967 1108.3 493.159967 1107.0995Q491.346967 1105.899 491.346967 1102.518V1088.21Q491.346967 1087.965 491.101967 1087.965H489.484967Q489.239967 1087.965 489.068467 1087.7935Q488.896967 1087.622 488.896967 1087.377V1083.702Q488.896967 1083.457 489.068467 1083.2855Q489.239967 1083.114 489.484967 1083.114H491.101967Q491.346967 1083.114 491.346967 1082.869V1077.43Q491.346967 1077.185 491.518467 1077.0135Q491.689967 1076.842 491.934967 1076.842H497.422967Q497.667967 1076.842 497.839467 1077.0135Q498.010967 1077.185 498.010967 1077.43V1082.869Q498.010967 1083.114 498.255967 1083.114H500.999967Q501.244967 1083.114 501.416467 1083.2855Q501.587967 1083.457 501.587967 1083.702V1087.377Q501.587967 1087.622 501.416467 1087.7935Q501.244967 1087.965 500.999967 1087.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M522.755967 1091.101V1107.712Q522.755967 1107.957 522.584467 1108.1285Q522.412967 1108.3 522.167967 1108.3H516.434967Q516.189967 1108.3 516.018467 1108.1285Q515.846967 1107.957 515.846967 1107.712V1091.64Q515.846967 1090.219 515.283467 1089.435Q514.719967 1088.651 513.641967 1088.651Q512.514967 1088.651 511.902467 1089.4595Q511.289967 1090.268 511.289967 1091.738V1107.712Q511.289967 1107.957 511.118467 1108.1285Q510.946967 1108.3 510.701967 1108.3H504.968967Q504.723967 1108.3 504.552467 1108.1285Q504.380967 1107.957 504.380967 1107.712V1074.588Q504.380967 1074.343 504.552467 1074.1715Q504.723967 1074 504.968967 1074H510.701967Q510.946967 1074 511.118467 1074.1715Q511.289967 1074.343 511.289967 1074.588V1084.633Q511.289967 1084.78 511.412467 1084.78Q511.534967 1084.78 511.730967 1084.584Q513.298967 1082.722 516.091967 1082.722Q519.423967 1082.722 521.089967 1084.927Q522.755967 1087.132 522.755967 1091.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M544.756967 1090.905V1107.712Q544.756967 1107.957 544.585467 1108.1285Q544.413967 1108.3 544.168967 1108.3H538.435967Q538.190967 1108.3 538.019467 1108.1285Q537.847967 1107.957 537.847967 1107.712V1106.634Q537.847967 1106.487 537.749967 1106.438Q537.651967 1106.389 537.553967 1106.536Q535.936967 1108.594 532.555967 1108.692Q529.713967 1108.692 527.631467 1107.124Q525.548967 1105.556 525.548967 1101.146Q525.548967 1096.589 528.072467 1094.874Q530.595967 1093.159 535.348967 1093.159H537.602967Q537.847967 1093.159 537.847967 1092.914V1091.689Q537.847967 1090.366 537.137467 1089.5085Q536.426967 1088.651 535.348967 1088.651Q534.515967 1088.651 533.952467 1089.1655Q533.388967 1089.68 533.241967 1090.611Q533.192967 1091.199 532.604967 1091.199L526.724967 1091.15Q526.136967 1091.15 526.136967 1090.562Q526.381967 1086.985 528.929967 1084.8535Q531.477967 1082.722 535.397967 1082.722Q539.562967 1082.722 542.159967 1084.976Q544.756967 1087.23 544.756967 1090.905ZM537.847967 1100.558V1098.255Q537.847967 1098.01 537.602967 1098.01H535.593967Q534.270967 1098.01 533.462467 1098.7695Q532.653967 1099.529 532.653967 1100.852Q532.653967 1102.077 533.266467 1102.714Q533.878967 1103.351 534.907967 1103.351Q536.034967 1103.351 536.941467 1102.5915Q537.847967 1101.832 537.847967 1100.558Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M566.512967 1091.101V1107.712Q566.512967 1107.957 566.341467 1108.1285Q566.169967 1108.3 565.924967 1108.3H560.191967Q559.946967 1108.3 559.775467 1108.1285Q559.603967 1107.957 559.603967 1107.712V1091.64Q559.603967 1090.219 559.040467 1089.435Q558.476967 1088.651 557.398967 1088.651Q556.271967 1088.651 555.659467 1089.4595Q555.046967 1090.268 555.046967 1091.738V1107.712Q555.046967 1107.957 554.875467 1108.1285Q554.703967 1108.3 554.458967 1108.3H548.725967Q548.480967 1108.3 548.309467 1108.1285Q548.137967 1107.957 548.137967 1107.712V1083.702Q548.137967 1083.457 548.309467 1083.2855Q548.480967 1083.114 548.725967 1083.114H554.458967Q554.703967 1083.114 554.875467 1083.2855Q555.046967 1083.457 555.046967 1083.702V1084.633Q555.046967 1084.78 555.169467 1084.78Q555.291967 1084.78 555.487967 1084.584Q557.055967 1082.722 559.848967 1082.722Q563.180967 1082.722 564.846967 1084.927Q566.512967 1087.132 566.512967 1091.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M579.350967 1084.633 578.713967 1074.686Q578.713967 1074.098 579.252967 1074.098H584.642967Q585.279967 1074.098 585.181967 1074.686L584.544967 1084.633Q584.544967 1084.927 584.373467 1085.074Q584.201967 1085.221 583.907967 1085.221H579.987967Q579.742967 1085.221 579.546967 1085.0495Q579.350967 1084.878 579.350967 1084.633ZM588.317967 1084.633 587.680967 1074.686Q587.680967 1074.098 588.219967 1074.098H593.609967Q594.246967 1074.098 594.148967 1074.686L593.511967 1084.633Q593.511967 1084.927 593.340467 1085.074Q593.168967 1085.221 592.874967 1085.221H588.954967Q588.709967 1085.221 588.513967 1085.0495Q588.317967 1084.878 588.317967 1084.633Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M616.688967 1074.588V1079.341Q616.688967 1079.586 616.517467 1079.7575Q616.345967 1079.929 616.100967 1079.929H609.975967Q609.730967 1079.929 609.730967 1080.174V1107.712Q609.730967 1107.957 609.559467 1108.1285Q609.387967 1108.3 609.142967 1108.3H603.409967Q603.164967 1108.3 602.993467 1108.1285Q602.821967 1107.957 602.821967 1107.712V1080.174Q602.821967 1079.929 602.576967 1079.929H596.696967Q596.451967 1079.929 596.280467 1079.7575Q596.108967 1079.586 596.108967 1079.341V1074.588Q596.108967 1074.343 596.280467 1074.1715Q596.451967 1074 596.696967 1074H616.100967Q616.345967 1074 616.517467 1074.1715Q616.688967 1074.343 616.688967 1074.588Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M633.054967 1083.31Q633.446967 1083.555 633.348967 1084.045L632.417967 1089.778Q632.368967 1090.317 631.731967 1090.17Q631.192967 1089.974 630.408967 1089.974Q629.673967 1089.974 629.134967 1090.17Q628.007967 1090.366 627.321967 1091.5175Q626.635967 1092.669 626.635967 1094.188V1107.663Q626.635967 1107.908 626.464467 1108.0795Q626.292967 1108.251 626.047967 1108.251H620.314967Q620.069967 1108.251 619.898467 1108.0795Q619.726967 1107.908 619.726967 1107.663V1083.702Q619.726967 1083.457 619.898467 1083.2855Q620.069967 1083.114 620.314967 1083.114H626.047967Q626.292967 1083.114 626.464467 1083.2855Q626.635967 1083.457 626.635967 1083.702V1085.613Q626.635967 1085.809 626.709467 1085.8335Q626.782967 1085.858 626.880967 1085.711Q628.203967 1082.82 630.996967 1082.82Q632.319967 1082.82 633.054967 1083.31Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M647.460967 1083.114H653.193967Q653.438967 1083.114 653.610467 1083.2855Q653.781967 1083.457 653.781967 1083.702V1107.712Q653.781967 1107.957 653.610467 1108.1285Q653.438967 1108.3 653.193967 1108.3H647.460967Q647.215967 1108.3 647.044467 1108.1285Q646.872967 1107.957 646.872967 1107.712V1106.879Q646.872967 1106.732 646.774967 1106.683Q646.676967 1106.634 646.578967 1106.781Q645.843967 1107.81 644.741467 1108.2265Q643.638967 1108.643 642.168967 1108.643Q639.228967 1108.643 637.317967 1106.8545Q635.406967 1105.066 635.406967 1101.342V1083.702Q635.406967 1083.457 635.578467 1083.2855Q635.749967 1083.114 635.994967 1083.114H641.727967Q641.972967 1083.114 642.144467 1083.2855Q642.315967 1083.457 642.315967 1083.702V1099.823Q642.315967 1101.244 642.879467 1102.0035Q643.442967 1102.763 644.520967 1102.763Q645.598967 1102.763 646.235967 1101.93Q646.872967 1101.097 646.872967 1099.676V1083.702Q646.872967 1083.457 647.044467 1083.2855Q647.215967 1083.114 647.460967 1083.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M675.880967 1091.101V1107.712Q675.880967 1107.957 675.709467 1108.1285Q675.537967 1108.3 675.292967 1108.3H669.559967Q669.314967 1108.3 669.143467 1108.1285Q668.971967 1107.957 668.971967 1107.712V1091.64Q668.971967 1090.219 668.408467 1089.435Q667.844967 1088.651 666.766967 1088.651Q665.639967 1088.651 665.027467 1089.4595Q664.414967 1090.268 664.414967 1091.738V1107.712Q664.414967 1107.957 664.243467 1108.1285Q664.071967 1108.3 663.826967 1108.3H658.093967Q657.848967 1108.3 657.677467 1108.1285Q657.505967 1107.957 657.505967 1107.712V1083.702Q657.505967 1083.457 657.677467 1083.2855Q657.848967 1083.114 658.093967 1083.114H663.826967Q664.071967 1083.114 664.243467 1083.2855Q664.414967 1083.457 664.414967 1083.702V1084.633Q664.414967 1084.78 664.537467 1084.78Q664.659967 1084.78 664.855967 1084.584Q666.423967 1082.722 669.216967 1082.722Q672.548967 1082.722 674.214967 1084.927Q675.880967 1087.132 675.880967 1091.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M679.408967 1107.712V1074.588Q679.408967 1074.343 679.580467 1074.1715Q679.751967 1074 679.996967 1074H685.729967Q685.974967 1074 686.146467 1074.1715Q686.317967 1074.343 686.317967 1074.588V1090.807Q686.317967 1091.003 686.415967 1091.0275Q686.513967 1091.052 686.611967 1090.905L690.874967 1083.506Q691.070967 1083.114 691.609967 1083.114H697.489967Q697.832967 1083.114 697.955467 1083.31Q698.077967 1083.506 697.881967 1083.8L692.589967 1092.032Q692.491967 1092.228 692.540967 1092.375L698.518967 1107.614Q698.567967 1107.712 698.567967 1107.859Q698.567967 1108.3 698.028967 1108.3H692.099967Q691.609967 1108.3 691.462967 1107.81L688.326967 1098.108Q688.277967 1097.961 688.179967 1097.9365Q688.081967 1097.912 688.032967 1098.059L686.415967 1100.607Q686.317967 1100.803 686.317967 1100.901V1107.712Q686.317967 1107.957 686.146467 1108.1285Q685.974967 1108.3 685.729967 1108.3H679.996967Q679.751967 1108.3 679.580467 1108.1285Q679.408967 1107.957 679.408967 1107.712Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M700.723967 1101.342V1100.999Q700.723967 1100.754 700.895467 1100.5825Q701.066967 1100.411 701.311967 1100.411H706.701967Q706.946967 1100.411 707.118467 1100.5825Q707.289967 1100.754 707.289967 1100.999V1101.146Q707.289967 1102.175 708.024967 1102.8365Q708.759967 1103.498 709.837967 1103.498Q710.817967 1103.498 711.381467 1102.9345Q711.944967 1102.371 711.944967 1101.489Q711.944967 1100.411 711.013967 1099.7985Q710.082967 1099.186 708.931467 1098.7695Q707.779967 1098.353 707.338967 1098.206Q704.643967 1097.226 702.806467 1095.4865Q700.968967 1093.747 700.968967 1090.464Q700.968967 1086.887 703.320967 1084.829Q705.672967 1082.771 709.592967 1082.771Q713.659967 1082.771 716.036467 1084.927Q718.412967 1087.083 718.412967 1090.758Q718.412967 1091.003 718.241467 1091.1745Q718.069967 1091.346 717.824967 1091.346H712.581967Q712.336967 1091.346 712.165467 1091.1745Q711.993967 1091.003 711.993967 1090.758V1090.366Q711.993967 1089.386 711.381467 1088.7735Q710.768967 1088.161 709.788967 1088.161Q708.759967 1088.161 708.171967 1088.8225Q707.583967 1089.484 707.583967 1090.366Q707.583967 1091.542 708.588467 1092.2035Q709.592967 1092.865 711.650967 1093.649Q713.757967 1094.433 715.252467 1095.2415Q716.746967 1096.05 717.824967 1097.5445Q718.902967 1099.039 718.902967 1101.293Q718.902967 1104.674 716.428467 1106.6585Q713.953967 1108.643 709.837967 1108.643Q705.672967 1108.643 703.198467 1106.6585Q700.723967 1104.674 700.723967 1101.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M721.058967 1084.535 720.470967 1074.637Q720.470967 1074.049 721.009967 1074.049H726.791967Q727.428967 1074.049 727.330967 1074.637L726.644967 1084.535Q726.595967 1084.78 726.424467 1084.9515Q726.252967 1085.123 726.007967 1085.123H721.695967Q721.450967 1085.123 721.254967 1084.9515Q721.058967 1084.78 721.058967 1084.535Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M759.621967 1074.588V1079.341Q759.621967 1079.586 759.450467 1079.7575Q759.278967 1079.929 759.033967 1079.929H752.908967Q752.663967 1079.929 752.663967 1080.174V1107.712Q752.663967 1107.957 752.492467 1108.1285Q752.320967 1108.3 752.075967 1108.3H746.342967Q746.097967 1108.3 745.926467 1108.1285Q745.754967 1107.957 745.754967 1107.712V1080.174Q745.754967 1079.929 745.509967 1079.929H739.629967Q739.384967 1079.929 739.213467 1079.7575Q739.041967 1079.586 739.041967 1079.341V1074.588Q739.041967 1074.343 739.213467 1074.1715Q739.384967 1074 739.629967 1074H759.033967Q759.278967 1074 759.450467 1074.1715Q759.621967 1074.343 759.621967 1074.588Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M781.034967 1091.101V1107.712Q781.034967 1107.957 780.863467 1108.1285Q780.691967 1108.3 780.446967 1108.3H774.713967Q774.468967 1108.3 774.297467 1108.1285Q774.125967 1107.957 774.125967 1107.712V1091.64Q774.125967 1090.219 773.562467 1089.435Q772.998967 1088.651 771.920967 1088.651Q770.793967 1088.651 770.181467 1089.4595Q769.568967 1090.268 769.568967 1091.738V1107.712Q769.568967 1107.957 769.397467 1108.1285Q769.225967 1108.3 768.980967 1108.3H763.247967Q763.002967 1108.3 762.831467 1108.1285Q762.659967 1107.957 762.659967 1107.712V1074.588Q762.659967 1074.343 762.831467 1074.1715Q763.002967 1074 763.247967 1074H768.980967Q769.225967 1074 769.397467 1074.1715Q769.568967 1074.343 769.568967 1074.588V1084.633Q769.568967 1084.78 769.691467 1084.78Q769.813967 1084.78 770.009967 1084.584Q771.577967 1082.722 774.370967 1082.722Q777.702967 1082.722 779.368967 1084.927Q781.034967 1087.132 781.034967 1091.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M784.219967 1100.46V1090.954Q784.219967 1087.23 786.718967 1084.976Q789.217967 1082.722 793.529967 1082.722Q797.890967 1082.722 800.389967 1084.976Q802.888967 1087.23 802.888967 1090.954V1100.46Q802.888967 1104.282 800.414467 1106.487Q797.939967 1108.692 793.529967 1108.692Q789.168967 1108.692 786.694467 1106.487Q784.219967 1104.282 784.219967 1100.46ZM795.979967 1099.921V1091.444Q795.979967 1090.219 795.293967 1089.435Q794.607967 1088.651 793.529967 1088.651Q792.451967 1088.651 791.790467 1089.435Q791.128967 1090.219 791.128967 1091.444V1099.921Q791.128967 1101.146 791.790467 1101.93Q792.451967 1102.714 793.529967 1102.714Q794.607967 1102.714 795.293967 1101.93Q795.979967 1101.146 795.979967 1099.921Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M818.078967 1083.114H823.811967Q824.056967 1083.114 824.228467 1083.2855Q824.399967 1083.457 824.399967 1083.702V1107.712Q824.399967 1107.957 824.228467 1108.1285Q824.056967 1108.3 823.811967 1108.3H818.078967Q817.833967 1108.3 817.662467 1108.1285Q817.490967 1107.957 817.490967 1107.712V1106.879Q817.490967 1106.732 817.392967 1106.683Q817.294967 1106.634 817.196967 1106.781Q816.461967 1107.81 815.359467 1108.2265Q814.256967 1108.643 812.786967 1108.643Q809.846967 1108.643 807.935967 1106.8545Q806.024967 1105.066 806.024967 1101.342V1083.702Q806.024967 1083.457 806.196467 1083.2855Q806.367967 1083.114 806.612967 1083.114H812.345967Q812.590967 1083.114 812.762467 1083.2855Q812.933967 1083.457 812.933967 1083.702V1099.823Q812.933967 1101.244 813.497467 1102.0035Q814.060967 1102.763 815.138967 1102.763Q816.216967 1102.763 816.853967 1101.93Q817.490967 1101.097 817.490967 1099.676V1083.702Q817.490967 1083.457 817.662467 1083.2855Q817.833967 1083.114 818.078967 1083.114Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M839.932967 1083.114H845.665967Q845.910967 1083.114 846.082467 1083.2855Q846.253967 1083.457 846.253967 1083.702V1107.124Q846.253967 1112.563 843.681467 1115.503Q841.108967 1118.443 834.444967 1118.443Q833.121967 1118.443 832.386967 1118.394Q831.798967 1118.345 831.798967 1117.757V1112.955Q831.798967 1112.318 832.435967 1112.416Q835.326967 1112.514 836.821467 1111.8525Q838.315967 1111.191 838.830467 1109.868Q839.344967 1108.545 839.344967 1106.389Q839.344967 1106.242 839.246967 1106.242Q839.148967 1106.242 839.050967 1106.389Q838.168967 1107.565 836.919467 1108.0305Q835.669967 1108.496 834.493967 1108.496Q831.112967 1108.496 829.446967 1106.3155Q827.780967 1104.135 827.780967 1100.264V1090.954Q827.780967 1086.985 829.471467 1084.8535Q831.161967 1082.722 834.493967 1082.722Q837.482967 1082.722 839.050967 1084.927Q839.148967 1085.074 839.246967 1085.025Q839.344967 1084.976 839.344967 1084.829V1083.702Q839.344967 1083.457 839.516467 1083.2855Q839.687967 1083.114 839.932967 1083.114ZM839.344967 1099.725V1091.444Q839.344967 1090.219 838.683467 1089.435Q838.021967 1088.651 836.992967 1088.651Q835.963967 1088.651 835.326967 1089.435Q834.689967 1090.219 834.689967 1091.444V1099.725Q834.689967 1100.95 835.326967 1101.734Q835.963967 1102.518 836.992967 1102.518Q838.021967 1102.518 838.683467 1101.734Q839.344967 1100.95 839.344967 1099.725Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M868.107967 1091.101V1107.712Q868.107967 1107.957 867.936467 1108.1285Q867.764967 1108.3 867.519967 1108.3H861.786967Q861.541967 1108.3 861.370467 1108.1285Q861.198967 1107.957 861.198967 1107.712V1091.64Q861.198967 1090.219 860.635467 1089.435Q860.071967 1088.651 858.993967 1088.651Q857.866967 1088.651 857.254467 1089.4595Q856.641967 1090.268 856.641967 1091.738V1107.712Q856.641967 1107.957 856.470467 1108.1285Q856.298967 1108.3 856.053967 1108.3H850.320967Q850.075967 1108.3 849.904467 1108.1285Q849.732967 1107.957 849.732967 1107.712V1074.588Q849.732967 1074.343 849.904467 1074.1715Q850.075967 1074 850.320967 1074H856.053967Q856.298967 1074 856.470467 1074.1715Q856.641967 1074.343 856.641967 1074.588V1084.633Q856.641967 1084.78 856.764467 1084.78Q856.886967 1084.78 857.082967 1084.584Q858.650967 1082.722 861.443967 1082.722Q864.775967 1082.722 866.441967 1084.927Q868.107967 1087.132 868.107967 1091.101Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M882.513967 1087.965H879.769967Q879.524967 1087.965 879.524967 1088.21V1099.872Q879.524967 1101.293 880.063967 1101.832Q880.602967 1102.371 881.680967 1102.322H882.023967Q882.268967 1102.322 882.440467 1102.4935Q882.611967 1102.665 882.611967 1102.91V1107.712Q882.611967 1107.957 882.440467 1108.1285Q882.268967 1108.3 882.023967 1108.3H880.063967Q876.486967 1108.3 874.673967 1107.0995Q872.860967 1105.899 872.860967 1102.518V1088.21Q872.860967 1087.965 872.615967 1087.965H870.998967Q870.753967 1087.965 870.582467 1087.7935Q870.410967 1087.622 870.410967 1087.377V1083.702Q870.410967 1083.457 870.582467 1083.2855Q870.753967 1083.114 870.998967 1083.114H872.615967Q872.860967 1083.114 872.860967 1082.869V1077.43Q872.860967 1077.185 873.032467 1077.0135Q873.203967 1076.842 873.448967 1076.842H878.936967Q879.181967 1076.842 879.353467 1077.0135Q879.524967 1077.185 879.524967 1077.43V1082.869Q879.524967 1083.114 879.769967 1083.114H882.513967Q882.758967 1083.114 882.930467 1083.2855Q883.101967 1083.457 883.101967 1083.702V1087.377Q883.101967 1087.622 882.930467 1087.7935Q882.758967 1087.965 882.513967 1087.965Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M885.208967 1101.342V1100.999Q885.208967 1100.754 885.380467 1100.5825Q885.551967 1100.411 885.796967 1100.411H891.186967Q891.431967 1100.411 891.603467 1100.5825Q891.774967 1100.754 891.774967 1100.999V1101.146Q891.774967 1102.175 892.509967 1102.8365Q893.244967 1103.498 894.322967 1103.498Q895.302967 1103.498 895.866467 1102.9345Q896.429967 1102.371 896.429967 1101.489Q896.429967 1100.411 895.498967 1099.7985Q894.567967 1099.186 893.416467 1098.7695Q892.264967 1098.353 891.823967 1098.206Q889.128967 1097.226 887.291467 1095.4865Q885.453967 1093.747 885.453967 1090.464Q885.453967 1086.887 887.805967 1084.829Q890.157967 1082.771 894.077967 1082.771Q898.144967 1082.771 900.521467 1084.927Q902.897967 1087.083 902.897967 1090.758Q902.897967 1091.003 902.726467 1091.1745Q902.554967 1091.346 902.309967 1091.346H897.066967Q896.821967 1091.346 896.650467 1091.1745Q896.478967 1091.003 896.478967 1090.758V1090.366Q896.478967 1089.386 895.866467 1088.7735Q895.253967 1088.161 894.273967 1088.161Q893.244967 1088.161 892.656967 1088.8225Q892.068967 1089.484 892.068967 1090.366Q892.068967 1091.542 893.073467 1092.2035Q894.077967 1092.865 896.135967 1093.649Q898.242967 1094.433 899.737467 1095.2415Q901.231967 1096.05 902.309967 1097.5445Q903.387967 1099.039 903.387967 1101.293Q903.387967 1104.674 900.913467 1106.6585Q898.438967 1108.643 894.322967 1108.643Q890.157967 1108.643 887.683467 1106.6585Q885.208967 1104.674 885.208967 1101.342Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M905.837967 1104.625Q905.837967 1102.91 906.915967 1101.832Q907.993967 1100.754 909.708967 1100.754Q911.423967 1100.754 912.501967 1101.832Q913.579967 1102.91 913.579967 1104.625Q913.579967 1106.291 912.477467 1107.3935Q911.374967 1108.496 909.708967 1108.496Q908.042967 1108.496 906.940467 1107.3935Q905.837967 1106.291 905.837967 1104.625Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            },
+            {
+              "d": "M916.519967 1084.633 915.882967 1074.686Q915.882967 1074.098 916.421967 1074.098H921.811967Q922.448967 1074.098 922.350967 1074.686L921.713967 1084.633Q921.713967 1084.927 921.542467 1085.074Q921.370967 1085.221 921.076967 1085.221H917.156967Q916.911967 1085.221 916.715967 1085.0495Q916.519967 1084.878 916.519967 1084.633ZM925.486967 1084.633 924.849967 1074.686Q924.849967 1074.098 925.388967 1074.098H930.778967Q931.415967 1074.098 931.317967 1074.686L930.680967 1084.633Q930.680967 1084.927 930.509467 1085.074Q930.337967 1085.221 930.043967 1085.221H926.123967Q925.878967 1085.221 925.682967 1085.0495Q925.486967 1084.878 925.486967 1084.633Z",
+              "fill": "#060606",
+              "fillRule": "nonzero"
+            }
+          ]
+        }
+      },
+      "revision": "f3211b5684d9b6f0"
+    }
+  },
+  {
+    "id": "lost-episodes-150-zoonama-discombobulated",
+    "number": "150",
+    "name": "Zoonama, Discombobulated",
+    "set": "Lost Episodes Saga",
+    "game": "Dragon Ball GT",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Rare",
+    "rarityStars": 5,
+    "status": "Ready",
+    "image": "/assets/cards/lost-episodes-150-zoonama-discombobulated.webp?v=f2dbb2fceed8",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-150-zoonama-discombobulated.webp?v=94b6cc46dd84",
+    "width": 1060,
+    "height": 1484,
+    "templateVersion": 3,
+    "rules": "Your Freestyle physical attacks deal +5 stages and +5 life cards. Once per Combat, you may make one of your Freestyle attacks Masked.",
+    "endurance": null,
+    "printedCost": 0,
+    "source": "https://www.dbzcollection.fr/catalogue/serie.php?id=364#c22373",
+    "sourceScan": "https://www.dbzcollection.fr/cartes/92/364/h3000_22373_carte.jpg",
+    "sourceNumber": "150",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "alignment": "Villain",
+    "level": 3,
+    "pur": 6,
+    "personalityName": "Zoonama",
+    "powerStages": [
+      5700000,
+      5640000,
+      5580000,
+      5520000,
+      5460000,
+      5400000,
+      5340000,
+      5280000,
+      5220000,
+      5160000,
+      5100000,
+      5040000,
+      4980000,
+      4920000,
+      4860000,
+      4800000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      4800000,
+      4860000,
+      4920000,
+      4980000,
+      5040000,
+      5100000,
+      5160000,
+      5220000,
+      5280000,
+      5340000,
+      5400000,
+      5460000,
+      5520000,
+      5580000,
+      5640000,
+      5700000
+    ]
   }
 ];

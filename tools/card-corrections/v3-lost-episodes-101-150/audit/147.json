@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-147-trunks",
+  "number": "147",
+  "svg_sha256": "cad724bf8daccbbff8fbc874fe1b2d6945f956c6c184e0f0dc5aaa47dec833c9",
+  "art_sha256": "c00dbb9a0bb538c62a6842c3c83ae04eec4061e9cbe64fa439255d1114fe0578",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 613.4401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 life cards. Focused. You may",
+      "baseline": 1108.3,
+      "width": 706.384,
+      "icon_inline": false
+    },
+    {
+      "text": "discard a Trunks Named card from your hand",
+      "baseline": 1167.3,
+      "width": 805.707,
+      "icon_inline": false
+    },
+    {
+      "text": "to use this power a second time this Combat.",
+      "baseline": 1226.3,
+      "width": 798.602,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.159,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.564,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0bcae5798d3f0115d3b4737c6f15e1a6dbd7e96ff386c13a6012641f5407268b",
+      "sha256": "10ae74f3ee972c9ac368c7cab00b8bb9929313e306add3e306a42e7d8dd24547",
+      "bytes": 1500586,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.236
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "562511aa79f3f8d447bd1928f31dfbdd3d18ee8184c3acd7bfa8f73ac86435cc",
+      "sha256": "3fdc32d9b7e7ec7b0f770b67e4a4bbefff2c2c7b7bc32ad4668bf2e7499ebf05",
+      "bytes": 4381382,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-114-blue-moment-of-peace",
+  "number": "114",
+  "svg_sha256": "e950caeca0a468afc35b3ba2d4c6cf306597960959ad714b05933700887d1565",
+  "art_sha256": "93d0b1d5b6310c208e21706abd0695c55adda8b1a7225c47c00e5c6c2f18ae4b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Stops all attacks for the rest of",
+      "baseline": 1049.3,
+      "width": 847.8679473684209,
+      "icon_inline": true
+    },
+    {
+      "text": "Combat. Neither player may play or capture Dragon",
+      "baseline": 1108.3,
+      "width": 910.273,
+      "icon_inline": false
+    },
+    {
+      "text": "Balls for the rest of Combat. Banish after use.",
+      "baseline": 1167.3,
+      "width": 809.8230000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      349.263,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      399.954,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      349.263,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "389b374722bbbd4b787e1b6abd1e8f760e7d85a94353e3ba3a54f6b46ef74a96",
+      "sha256": "928b4394220cabeb3b0f42ac30beb6b2a2350f9d78fdc97d21694411b21512a5",
+      "bytes": 1489534,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.273
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3f472a171f9a598c7b32434648eb1aabfbb9e82c6a5ee1338e0417488d355352",
+      "sha256": "a549cacfd7235edf1d3ceb1aad5fb9068c0b5c6f6de2da88cb90e982199e8b13",
+      "bytes": 4229608,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

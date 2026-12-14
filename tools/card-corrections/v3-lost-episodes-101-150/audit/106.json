@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-106-black-blinding-beams",
+  "number": "106",
+  "svg_sha256": "a23f96e8ea83e25b1a96c34e1fd3b2c1a23b422d80a06fcf50ed89c8a117ca9a",
+  "art_sha256": "e167dceb5d1539309fd16da7101607b97d12b6a54c6ae39aada50704e6eec5d4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 849.4191555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 life cards. Masked. If stopped, discard",
+      "baseline": 1108.3,
+      "width": 878.4229999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "a Non-Combat card your opponent controls.",
+      "baseline": 1167.3,
+      "width": 776.7970000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      395.071,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0f73a1eb32ae243bee344c5850b6514b6702a19435a54033b5184f17c27542f0",
+      "sha256": "f3f464e1a30393cee06cb4c50158c0af367c0e3990f7657973020aa8a0816138",
+      "bytes": 1350934,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.236
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5e2386658c60acb94f42ca9523c8add2a61d029d03cca3b432751dd36a4a3a07",
+      "sha256": "20d2e7c81ecc95ff8a7e3b7ff2b11c99b806269976de8e41eaf867c42ebf4616",
+      "bytes": 3861378,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

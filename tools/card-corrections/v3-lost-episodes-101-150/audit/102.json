@@ -1,0 +1,50 @@
+{
+  "id": "lost-episodes-102-wanted-poster-pan",
+  "number": "102",
+  "svg_sha256": "b094331ed9ebdd362cc27aaa567dbab3ecc358e41b09c088a7108c559dcf8ece",
+  "art_sha256": "62726eebc52e69eeb66a5915b0444635b4725051af51b71f44e322ee3d1d725c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Discard an Event from",
+      "baseline": 1049.3,
+      "width": 775.082,
+      "icon_inline": false
+    },
+    {
+      "text": "your hand to attach this card to your Pan.",
+      "baseline": 1108.3,
+      "width": 738.7729999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4b6cd6acb7ba2d5860f8f72c887c2d5c99bcd708b44a1341ce085aa54b3871da",
+      "sha256": "4bcd0ed461cee0a00607c55b7e956565bcf94b56db21943b1fa02213bc9c77d3",
+      "bytes": 1456336,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.283
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "169c1da6742167d560ccfb778c7ea2f55d39ac08c537a918f2a418918a915cb2",
+      "sha256": "9a48a03d88bb0e527c490cdd22fc4a90bec4d459437980b5595359386e689e6a",
+      "bytes": 4325182,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

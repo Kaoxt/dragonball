@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-112-blue-energy-deflection",
+  "number": "112",
+  "svg_sha256": "7923fff4928bc3859ea9efbfd93a1f6c2c71d8a3612ead7d19cb500cdd20739a",
+  "art_sha256": "4cf160e9845f5571696e69424651b45ad2ca903fc1bfedd0f7548dff0d7c2b6d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Prevent 12 life cards",
+      "baseline": 1049.3,
+      "width": 792.183,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage from an energy attack. You may",
+      "baseline": 1108.3,
+      "width": 767.095,
+      "icon_inline": false
+    },
+    {
+      "text": "discard a Setup you control to search your",
+      "baseline": 1167.3,
+      "width": 754.894,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck for a Setup and play it. Banish after use.",
+      "baseline": 1226.3,
+      "width": 886.9490000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "95caf2ca55d78c059ef7531a114957fbe1d871745aff218a2937d7acb0f6ef3c",
+      "sha256": "141059fd95a46421ad8b4bceb414b992e8703ce3bbf1f597676abf46a2744ece",
+      "bytes": 1305352,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.266
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9bdbd26f07a426297e1a0b7d14dd425542aafe75e828ca25206e07cd1f96f492",
+      "sha256": "d401d2d361009f263ab3a70c846fc67583de03b49402758706c4874e968092bb",
+      "bytes": 3675058,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

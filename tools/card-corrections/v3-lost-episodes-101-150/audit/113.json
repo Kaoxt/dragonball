@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-113-blue-hostage-drill",
+  "number": "113",
+  "svg_sha256": "eff75e48a3682dbf6d6151adc8144cf1885fa7e74eed655dd5f36f5b2b7080e3",
+  "art_sha256": "d84b46e68f6801a9f789b8db4bd49907509830f483bc20b5c54c701055147cc5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Immediately after an opposing",
+      "baseline": 1049.3,
+      "width": 852.38175,
+      "icon_inline": true
+    },
+    {
+      "text": "attack deals damage (if any), you may choose a",
+      "baseline": 1108.3,
+      "width": 851.375,
+      "icon_inline": false
+    },
+    {
+      "text": "personality in play to lose 5 stages, to a minimum",
+      "baseline": 1167.3,
+      "width": 879.3050000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of 0. If you choose an Ally, discard it instead.",
+      "baseline": 1226.3,
+      "width": 796.25,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      347.3,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      415.049,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      347.3,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "65d9d63c2a25ca507cc94cf57e47e7a76349c483cb9b355371c45f10c65298ac",
+      "sha256": "430ab4cbe52c5ceeaaa0832a5359e964282839b15aa0ffcb59443d20a5fc46ba",
+      "bytes": 1471188,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.266
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3fd403885eb1342465b8ab6c37022671090fad646a5ccfbea2e681f8327811bf",
+      "sha256": "49d015371bff2b9e9e1ff80939ad04f4829be70181abd1c8e49362d17bc1e803",
+      "bytes": 4214666,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

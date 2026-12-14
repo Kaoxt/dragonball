@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-146-showdown",
+  "number": "146",
+  "svg_sha256": "45af7a8a0e7a3a2d8e1b7e66e24b8afb626d8ffcf5f500e7ac992bcf250ef9c1",
+  "art_sha256": "31a7588cec875b8597ec89842f4aef938a8746c12c37e2bbf41dfbbc2c89cd39",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Use when entering Combat.",
+      "baseline": 1049.3,
+      "width": 727.013,
+      "icon_inline": false
+    },
+    {
+      "text": "This Combat, neither player can use personality",
+      "baseline": 1108.3,
+      "width": 848.9250000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "powers or Drills. Allies cannot control Combat,",
+      "baseline": 1167.3,
+      "width": 820.75,
+      "icon_inline": false
+    },
+    {
+      "text": "pay costs, or have damage redirected to them.",
+      "baseline": 1226.3,
+      "width": 829.766,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f80a9ed01fae61c259157d5851e1c57710c77fd95361388a0eb596db02541cb0",
+      "sha256": "26409c12963ccd2201e4d52bf5d18aabe1a474ffc89a82bc6d10dd7c75f8a538",
+      "bytes": 1449752,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.3
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "92ef6d3c1ae902390672586825d48dc2952f5ccd2aedd3309d2c1a775b597293",
+      "sha256": "0d2e7a458fd4d5f258b12eea1350253850f31a438d11908ded90f6ae41b2b3d1",
+      "bytes": 4226888,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

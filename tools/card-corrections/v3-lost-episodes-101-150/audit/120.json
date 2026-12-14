@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-120-emperor-pilaf-the-appalled",
+  "number": "120",
+  "svg_sha256": "d96fb8a3a13a8b7657cf00090719cddc0fc554026d7cd705dfe49e92886b997c",
+  "art_sha256": "ea0c29c764a758e76b78bedf2c17825c6465455c8ed5c161164c64d28c394581",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your attacks deal +X life cards. X is the",
+      "baseline": 1049.3,
+      "width": 762.91275,
+      "icon_inline": true
+    },
+    {
+      "text": "number of Dragon Balls in play. Once per Combat",
+      "baseline": 1108.3,
+      "width": 862.988,
+      "icon_inline": false
+    },
+    {
+      "text": "during your Attack Phase, you may search your",
+      "baseline": 1167.3,
+      "width": 840.8399999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck for an Ally and play it at 5 stages above 0.",
+      "baseline": 1226.3,
+      "width": 917.4269999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      148.705,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      215.475,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      148.705,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "10b18453de58124c6f7aeed4630d446609771ef0b51058fee1f86f43a40907f5",
+      "sha256": "36c42fed1410af746170fc102df6d091dcece8d86a0f008e44ade38879b25ac8",
+      "bytes": 1451968,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.251
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "44615d55a6a5fd3601a6f26dbce5f08064d9ebef90d14fe495dbb6d322a47cd7",
+      "sha256": "bd8ecbef5faf6dc0f11f40a42ea0fcc36ad729ff8a3930d5fb277cbde4ad8d7a",
+      "bytes": 4327946,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

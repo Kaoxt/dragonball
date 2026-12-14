@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-109-black-reflection",
+  "number": "109",
+  "svg_sha256": "d85fc778432cb65b65b841a84e820471866636c0be8c2ec15c7ccc7a2ce9973c",
+  "art_sha256": "ea2fd193b8a282b55ffb3ac8302683f271ccd2edaf69f775bba47f8b043d16a1",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 792.4489473684212,
+      "icon_inline": true
+    },
+    {
+      "text": "Discard the top X cards of your opponent's",
+      "baseline": 1108.3,
+      "width": 754.8940000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck. X is your MP's PUR. Banish after use.",
+      "baseline": 1167.3,
+      "width": 829.374,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      616.436,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      565.745,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d43c6d096845385ed7e3e6074bf49390c69eeeca77344935d37c844b769c225f",
+      "sha256": "ff1c69f9bf4dba619ae993e6e91977218adb740b8a4e48ecadc6045167e577cb",
+      "bytes": 1374938,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.231
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "824240d6f8dc70d863a1e5fa9ac03bd9d59401b207e8815d1ca850f1d5e94538",
+      "sha256": "86dc070856094cabcde114d8148a9e39c4857fd794513bed85e7eab63294c06f",
+      "bytes": 3995848,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

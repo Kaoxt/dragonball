@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-144-saiyan-goodbye",
+  "number": "144",
+  "svg_sha256": "c195fc6217ad923f16b84857b8d0c3172b115692d68ed04b221c622f741e354d",
+  "art_sha256": "29b7d79baff2fb2bf7354ba0115a7740a4425056cc7a6bccbedd919163a4a365",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Discard up to 3",
+      "baseline": 1049.3,
+      "width": 654.4440000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Allies in play. If you played a \"Saiyan",
+      "baseline": 1108.3,
+      "width": 649.054,
+      "icon_inline": false
+    },
+    {
+      "text": "Heritage only.\" card earlier this Combat,",
+      "baseline": 1167.3,
+      "width": 712.901,
+      "icon_inline": false
+    },
+    {
+      "text": "discard up to 3 Non-Combat cards in play.",
+      "baseline": 1226.3,
+      "width": 742.938,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "354d4e13ed07512e5d451e11185bfc87357341947b6fa71f9cda1f031b8332d3",
+      "sha256": "2e4ebc91b7260223ed4f126a608bc787e77491f21d51f916064b39ed33f5e8f0",
+      "bytes": 1507462,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.29
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7642021d0e27d6c269c032b28a63ebd02cc0a39e8b031c19df8a7e6180b2169e",
+      "sha256": "a64914f11218f6272f429ba0edfd9d188e7ca0d506758911db19db9a03a1cf9f",
+      "bytes": 4308630,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

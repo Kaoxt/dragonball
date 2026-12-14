@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-117-bon-para-para-the-joyous",
+  "number": "117",
+  "svg_sha256": "3307d5b11a07d3c55c81d14fb397e5bc443a7f9939dcdc201f36a3590a65d96f",
+  "art_sha256": "9950ea8f64310f1f245b985736aeeb80fc2c78f66338b399dbc4739acf6d96e8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "If Bon Para Para is your MP, your \"Para",
+      "baseline": 1049.3,
+      "width": 686.1469999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Para\" Allies may control Combat even when",
+      "baseline": 1108.3,
+      "width": 773.612,
+      "icon_inline": false
+    },
+    {
+      "text": "he is 2 or more stages above 0. Your",
+      "baseline": 1167.3,
+      "width": 714.6427500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "\"Para Para\" attacks from hand are Masked.",
+      "baseline": 1226.3,
+      "width": 769.888,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-3",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 24,
+    "previous_visible_bounds": [
+      737.82,
+      1140.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      804.59,
+      1133.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      737.82,
+      1140.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "50c5d9534c34454b9acfa70c8c04bb71df1023dd59352f211d7e9b7d1590e95b",
+      "sha256": "4ab8fb4a48ccd9fb63aa54f25909a1f75e36c453e195e4e5b28a3cba95559e96",
+      "bytes": 1477914,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.29
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "10676529baaf04c7f85df448483fa7a913aecd2f13a2c946200a623ea52600b6",
+      "sha256": "97e033acd6be9d82b6e54fe4e70394240f0a6339eb1566a16d2428b923c352a9",
+      "bytes": 4534042,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

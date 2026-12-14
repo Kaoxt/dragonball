@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-126-impressive-entrance",
+  "number": "126",
+  "svg_sha256": "09935e5e9e63f55f64cfa6d15267e1efb7432e4a3d2231f97b4c599ab660d8ca",
+  "art_sha256": "1b04aff04a23e8f4192ccafc23c2c1334f22c3238a662a64f56abe202abbd829",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: If you declared a",
+      "baseline": 1049.3,
+      "width": 685.8530000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Tokui-Waza, you may ignore the cost of",
+      "baseline": 1108.3,
+      "width": 704.571,
+      "icon_inline": false
+    },
+    {
+      "text": "your next attack this Combat. That attack",
+      "baseline": 1167.3,
+      "width": 743.33,
+      "icon_inline": false
+    },
+    {
+      "text": "deals +4 life cards. Banish after use.",
+      "baseline": 1226.3,
+      "width": 650.23,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bc4d39ab7c2458d73c99062c5a9073038ed83da0185828e4653ea57b39b03b61",
+      "sha256": "c6bed8787b574b95f31750ee52479b00f2743cdfe01c20851b9acc6dd39cd928",
+      "bytes": 1487782,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.267
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d27e4ac0d4429429d9ce5d17c67be81bf698daab977ba437aef4eec0ee0f76b9",
+      "sha256": "7c21761c99f0ba9a3924f4e0d07234a7ee4fbcafc3b01cc65fb2ab44ac54781b",
+      "bytes": 4398476,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

@@ -1,4 +1,4 @@
-import {finishCardUse} from '../public/card-effects.js';
+import {finishCardUse, runCardEffectJob} from '../public/card-effects.js';
 import {finishFirstPlayer} from './arena-setup-fixture.js';
 import {attackDamage} from '../public/attack-damage.js';
 import {readFileSync} from 'node:fs';
@@ -134,10 +134,59 @@ function attack(g, id = red, seat = 0) {
 const styledAttack = (style, type, damage) => catalog.find(c => c.style === style && attackPower(c, 'hand')
   ?.type === type && attackPower(c, 'hand').damage === damage).id;
 
-test('all 55 published Mastery/Sensei identities are explicitly audited', () => {
+test('all 56 published Mastery/Sensei identities are explicitly audited', () => {
   assert.deepEqual(Object.keys(tablePowerRegistry).sort(), catalog.filter(c => ['Mastery', 'Sensei']
     .includes(c.type)).map(c => c.id).sort());
-  assert.equal(Object.keys(tablePowerRegistry).length, 55);
+  assert.equal(Object.keys(tablePowerRegistry).length, 56);
+});
+test('King Kai Sensei reduces opposing discards and banishments before either player chooses targets', () => {
+  for (const seat of [0,1]) {
+    const g = game(), other = 1-seat, zones = g.players[seat].zones;
+    sensei(g,'lost-episodes-127-king-kai-sensei',seat);
+    assert.equal(view(g,seat).players[seat].senseiPower.actions.length,0);
+    zones.discard = Array.from({length:12}, () => card(red));
+    g.combatActor = other;
+    sensei(g,'shadow-dragon-175-black-smoke-dragon-sensei',other);
+    use(g,other,'sensei:black-smoke-dragon');
+    assert.equal(g.pendingPower.max,8);
+    choose(g,g.pendingPower.options.slice(0,8).map(o => o.value));
+    assert.equal(zones.discard.length,4);
+    assert.equal(zones.removed.length,8);
+  }
+});
+test('King Kai Sensei protects only the top of the Life Deck from opposing non-damage effects', () => {
+  const g = game(), zones = g.players[1].zones;
+  sensei(g,'lost-episodes-127-king-kai-sensei',1);
+  const move = (owner,op) => runCardEffectJob(g,{owner,source:card(red),context:{},done:{},
+    ops:[{op:'move',target:'opponent',from:'deck',edge:'top',to:'discard',amount:4,...op}]});
+  move(0,{});
+  assert.equal(zones.deck.length,38);
+  move(0,{amount:1,to:'removed'});
+  assert.equal(zones.deck.length,37);
+  move(0,{edge:'bottom'});
+  assert.equal(zones.deck.length,33);
+  move(1,{target:'self',cost:true});
+  assert.equal(zones.deck.length,29);
+  g.players[0].zones.dragonballs.push(card('kid-buu-093-alternate-namek-dragon-ball-6'));
+  move(0,{});
+  assert.equal(zones.deck.length,25);
+});
+test('King Kai Sensei reduces World Games Red to one discard and leaves damage unchanged', () => {
+  const g = game(), block = card(blue);
+  mastery(g,'world-games-147-red-style-mastery');
+  sensei(g,'lost-episodes-127-king-kai-sensei',1);
+  g.players[1].zones.hand = [block];
+  attack(g,energy);
+  reply(g,'card',{from:'hand',uid:block.uid});
+  assert.equal(g.players[1].zones.deck.length,39);
+  const hit = game(), control = game();
+  sensei(hit,'lost-episodes-127-king-kai-sensei',1);
+  for (const state of [hit,control]) {
+    attack(state,energy);
+    reply(state);
+  }
+  assert.ok(control.players[1].zones.deck.length < 40);
+  assert.equal(hit.players[1].zones.deck.length,control.players[1].zones.deck.length);
 });
 test('constant-only and blank cards have no fake activation', () => {
   const g = game();

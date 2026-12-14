@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-108-black-maniacal-laughter",
+  "number": "108",
+  "svg_sha256": "03b1917a54f7f4b0e4617d778a91e39eb79127505c469d3dac7d52ac3d8e3adc",
+  "art_sha256": "9c6cb0b84ff131f75523d01f5f0aef2a55e44df7a769bb24c949a4e938214877",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Discard the top X cards of",
+      "baseline": 1049.3,
+      "width": 841.281,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent's Life Deck. X is the number of",
+      "baseline": 1108.3,
+      "width": 804.09,
+      "icon_inline": false
+    },
+    {
+      "text": "cards in your hand. If you control Black Science",
+      "baseline": 1167.3,
+      "width": 845.642,
+      "icon_inline": false
+    },
+    {
+      "text": "Mastery, count the cards in both hands instead.",
+      "baseline": 1226.3,
+      "width": 842.5060000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ecd4340dad2c454b1a1852d36f78847f504efece83a36e3d39e6c1219b5ae3fe",
+      "sha256": "e145b8ec0ec495851b4f8cf5d0e5266f6327f29e49c9520da5a3f0ec05e5e314",
+      "bytes": 1372860,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.255
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b72336ff39ee3a34b4a0c583e3bcf91adeed1aebe04379f804ebaa186fcd703e",
+      "sha256": "63bd9ab0a0a57d05e7605df1b50be458ace6644e4a16f8266bfe478931775fd4",
+      "bytes": 4021590,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

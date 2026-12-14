@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-148-trunks-left-elbow-smash",
+  "number": "148",
+  "svg_sha256": "c77a2c79622eb0d6ee457bcb6fa4c27057f89507e9925146882c1307367bc627",
+  "art_sha256": "f9c7357dcd4fbce0d3df30171436fe717a523b30d15620848eda1786bdaba72d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. Remain 1. If your",
+      "baseline": 1108.3,
+      "width": 706.6289999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent is a Villain, this card gains +2 Remain.",
+      "baseline": 1167.3,
+      "width": 847.7979999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "406212853bea81fe6865eb5720983c9cb9bf6f9f4c1de72afaa3680d15b8d6d3",
+      "sha256": "1587ded2874c92c234639aacee8851ac8c7cb584e143ca256737d2b5a8240bf9",
+      "bytes": 1410144,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.289
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "93709123b95fcc679a606fc035ff59449416d395bbadd5319d48ac9fc7680a81",
+      "sha256": "83425d854cca1a3a2c8a0f6c8a79d51d6df77f6028bdf3451538255e3645f0b6",
+      "bytes": 4229082,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

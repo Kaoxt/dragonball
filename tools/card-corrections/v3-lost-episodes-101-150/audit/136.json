@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-136-red-angered-search",
+  "number": "136",
+  "svg_sha256": "e0ed8f85f0e9363dbae140c8e93f288f5cbffee228ac484d6c2583ec664a3e62",
+  "art_sha256": "506337d7d944a543af1ee236be07db2ee219959bc9086edbafe46d505c710e41",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Ability. Search your opponent's",
+      "baseline": 1049.3,
+      "width": 793.849,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck for a Dragon Ball and play it under their",
+      "baseline": 1108.3,
+      "width": 871.4159999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "control. No one can use its effects this turn.",
+      "baseline": 1167.3,
+      "width": 781.2070000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Your next Red attack this Combat is Focused.",
+      "baseline": 1226.3,
+      "width": 805.168,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cf402ac266075dc9974dd7bef55f841e97c9124b3648d416fd400871eb0ea9c3",
+      "sha256": "33f74fdbe4411f0ff5a681d252090e042dbec52c23c22c1c47784c949ce39689",
+      "bytes": 1427660,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.299
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9ee1968c8e26a2b33de87fa52ad8c21712d8495a7d2070582873d9dee50a43cf",
+      "sha256": "cf943f336fef864352d0bac9ea23c36a25bd3553cc4c7b2ba4c36d86949ada2f",
+      "bytes": 4056022,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

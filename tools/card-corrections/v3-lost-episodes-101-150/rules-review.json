@@ -1,0 +1,22 @@
+{
+  "document": "Expanded CRD.odt.txt",
+  "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+  "card_specific_updates": [
+    {
+      "number": 108,
+      "name": "Black Maniacal Laughter",
+      "change": "Use Black Science Mastery for the two-hand calculation. Otherwise, count only your hand."
+    },
+    {
+      "number": 129,
+      "name": "Mai, the Bold",
+      "change": "Stop any attack. Your opponent may not perform more than 2 Styled attacks this Combat."
+    }
+  ],
+  "printed_faces": "print-references/101.jpg through 150.jpg",
+  "notes": {
+    "121": "Printed physical attack inflicts both 5 stages and 5 life cards.",
+    "134-135": "Distinct Level 1 Pan prints. #134 has PUR 4. #135 has PUR 5 and a different power.",
+    "128,140": "The French archive substitutes a missing-image notice. The English zbindr prints are used for both records."
+  }
+}

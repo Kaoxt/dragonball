@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-116-blue-trunks-energy-discharge",
+  "number": "116",
+  "svg_sha256": "b36df2aaf254c840c771aebc5a07b4a338eca138407293b9dae6b6878c5e62ab",
+  "art_sha256": "4d430fe4ca3acc1d62f31b0ed907f7cd1b4d1644f5e5678dab7801fd03bb7171",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 857.8471555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 17 life cards. The next time this Combat",
+      "baseline": 1108.3,
+      "width": 863.4779999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "you Augment one or more Setups into play,",
+      "baseline": 1167.3,
+      "width": 760.137,
+      "icon_inline": false
+    },
+    {
+      "text": "you may put an Energy Combat card from your",
+      "baseline": 1226.3,
+      "width": 824.7189999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile into your hand. Banish after use.",
+      "baseline": 1285.3,
+      "width": 795.4659999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      344.542,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      399.138,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      344.542,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7cf8b07c9c6f5cf96da0c4a7834e7c16642500a801e9138e940ef410d58c7aba",
+      "sha256": "77cbfa3c5f60929cf6c462cad36ffccaa67cde38ee9066ff22583d5f0d133f5a",
+      "bytes": 1350034,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.239
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d720342fa771c0343edea92fb82df86ff417a00e0e15b552f0af7d95670896c7",
+      "sha256": "861b2e35f0c7b2ef1af9f26751d452dc07792e9c73e824a32b40aebc992b04ec",
+      "bytes": 3879754,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

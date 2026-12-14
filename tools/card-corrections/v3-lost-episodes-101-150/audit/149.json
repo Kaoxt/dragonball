@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-149-trunks-thoughts",
+  "number": "149",
+  "svg_sha256": "80f23510f3adc7dcf2c358fc3c6966551146c04186a4a78a32fbb904f086d42f",
+  "art_sha256": "ff76b96107d3a25ab1da942b8719a1b566f498a8b3068d720681e3b1b999360e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Train an Ability.",
+      "baseline": 1049.3,
+      "width": 669.2909999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "If Trunks is your MP, Shift a Trunks",
+      "baseline": 1108.3,
+      "width": 620.2420000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "card other than \"Trunks' Thoughts.\"",
+      "baseline": 1167.3,
+      "width": 639.3030000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "dcf870f3204549d0fe5adb8ec351d34a0cb876191349619b762d81e7d88e024f",
+      "sha256": "a79493c17d1cc479eeb1a4e67d12d9a94c9e0f57a5f22839a048cf7181913a02",
+      "bytes": 1334288,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.281
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5486638bbf1153c4b564c22daab4f464d975aaec8357bbdd3b8aaab46fb60834",
+      "sha256": "53ac6eef0c7628257a91843bfb1807e1512121927d3d928a6435a553aef4657e",
+      "bytes": 4068928,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

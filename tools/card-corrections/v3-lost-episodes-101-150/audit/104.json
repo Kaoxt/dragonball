@@ -1,0 +1,78 @@
+{
+  "id": "lost-episodes-104-zoonama-the-autocrat",
+  "number": "104",
+  "svg_sha256": "048a7e2014e7ccf43a11810f959ba795bfea5404dfaf9f408359e7f46ce755d8",
+  "art_sha256": "98d95bfc6b65cb65c0b9597057f9d6b267f29dc909831c4edca50502cac05ec7",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your Freestyle physical attacks",
+      "baseline": 1049.3,
+      "width": 628.21175,
+      "icon_inline": true
+    },
+    {
+      "text": "deal +4 stages and +4 life cards.",
+      "baseline": 1108.3,
+      "width": 578.2980000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      215.811,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      282.58,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      215.811,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "eb671e200e7a4b61e704dc0d842ade6e51d4da235c32b83237d0b8dfe323318e",
+      "sha256": "eb826e5d6744ce628b66445bac55d6ac7fa9a6fb7d10b183ed80ee8cfe5cf8cc",
+      "bytes": 1532294,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.251
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ee273abd2e6e4c74b3389b952475089f27c7c19d0e8032519ac96c4b5a7ad02b",
+      "sha256": "c484a39ccb152ea601a583e2e214a17f787fb4bfaf60661eceb97c30913551da",
+      "bytes": 4576266,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

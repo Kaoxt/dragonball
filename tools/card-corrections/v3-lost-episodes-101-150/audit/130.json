@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-130-orange-burst",
+  "number": "130",
+  "svg_sha256": "1c5f516f7957fe4c28e84cff8f9d40c43d314ff2cc3902b008ee72c9c8b44359",
+  "art_sha256": "b7bb9bc9e4843dd61abab3a3a8b9e52f79b3bb1477ad9909900400afad838828",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack",
+      "baseline": 1049.3,
+      "width": 544.9331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 3 stages. DAMAGE: 10 life cards.",
+      "baseline": 1108.3,
+      "width": 702.366,
+      "icon_inline": false
+    },
+    {
+      "text": "Focused. Empower 6. Remain 1.",
+      "baseline": 1167.3,
+      "width": 553.7,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      500.705,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      555.301,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      500.705,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "63cd57a406a41e379a6eb8e43c6a4535985fc00104358c8859be043c6cd4bb55",
+      "sha256": "09b64c371692ae21030e11159f940280c8975b5df18c30951d5eb368fb377db7",
+      "bytes": 1231524,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.236
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "424f43acc71554a03b7064146fdc1769e3ba75890524c626c0269ff126c7d00d",
+      "sha256": "16f125540a14348e595eae29c6d8e3096880502d1b3a58a503dcef77b7d57352",
+      "bytes": 3452150,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

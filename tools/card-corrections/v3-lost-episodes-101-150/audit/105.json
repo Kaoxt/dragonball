@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-105-the-power-of-the-dragon",
+  "number": "105",
+  "svg_sha256": "abc1b93bde78ea7761f943b1d0bf5395f2db2f16f5d2085ea376d7e52474de99",
+  "art_sha256": "a55e45586807c315156cb971339e9f7d931d5c21253deeb338bc898cf8d354c6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 0. POWER: Play an",
+      "baseline": 1049.3,
+      "width": 818.1039999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Ally from your Life Deck or discard pile at 3",
+      "baseline": 1108.3,
+      "width": 766.752,
+      "icon_inline": false
+    },
+    {
+      "text": "stages above 0. Shuffle all Dragon Balls in play",
+      "baseline": 1167.3,
+      "width": 826.924,
+      "icon_inline": false
+    },
+    {
+      "text": "that your opponent owns into their Life Deck.",
+      "baseline": 1226.3,
+      "width": 800.6110000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7e07da7a57c4c53e645b4438ed260f6596624a9296c6f52e1785a68d488f2a31",
+      "sha256": "f9d7a28edf234c92c6a0fd43aa392d164c7ba08f4d00d980ea9def198aafa89d",
+      "bytes": 1508592,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.292
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "508e7fffd66fdf9a6108e911dbcb3d603132df77484715652e781eae81c6ef8b",
+      "sha256": "d6cfd11e2ba0f051a262d56e7a4bc3d2d05264b551ade96af9da7c07171f2377",
+      "bytes": 4489184,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

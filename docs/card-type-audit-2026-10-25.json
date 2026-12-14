@@ -3975,6 +3975,76 @@
         4317
       ],
       "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "lost-episodes-106-black-blinding-beams",
+      "rules": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 11 life cards. Masked. If stopped, discard a Non-Combat card your opponent controls.",
+      "reason": "If the attack is stopped, discard a Setup or Drill controlled by the opponent.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-101-150/editable/print-references/106.jpg",
+      "source_sha256": "c968783fb1b9fb575a562a40db9dc865c20661ca780bfd05754e97d0e5edb01d",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-101-150/audit/106.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "lost-episodes-107-black-ground-hugging-drill",
+      "rules": "Endurance 1. When you use a Non-Combat card to discard one or more cards from your opponent's hand, put a Masked attack on top of your Life Deck.",
+      "reason": "The effect triggers when you use a Setup or Drill to discard at least one card from the opponent’s hand.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-101-150/editable/print-references/107.jpg",
+      "source_sha256": "e3dd693eb4c5ab2d93e1ee0f315b4a66c6c9035f642650b6ef6ae9321ff3eabf",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-101-150/audit/107.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "lost-episodes-133-orange-volcano",
+      "rules": "Endurance 1. Energy attack costing 3 stages. DAMAGE: 9 life cards. Discard a Non-Combat card in play. Empower 4. Put a Dragon Ball your opponent controls on the bottom of its owner's Life Deck.",
+      "reason": "Orange Volcano can discard a Setup or Drill controlled by either player. The Dragon Ball effect separately requires an opposing Dragon Ball.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-101-150/editable/print-references/133.jpg",
+      "source_sha256": "75fb6de7998c7487b5f0091ba9525b03866f205378672b8fd50f812d3e131b92",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-101-150/audit/133.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "lost-episodes-137-red-debt",
+      "rules": "Endurance 3. POWER: Until the end of your next turn, your opponent's Combat cards without Starburst cost +3 stages to use.",
+      "reason": "Through the end of your next turn the extra three stages apply to opposing Physical Combat, Energy Combat and Event cards without Starburst.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-101-150/editable/print-references/137.jpg",
+      "source_sha256": "530afa9eae4c561726f52922ed7b80f5893a7e2362f15171def85ab68665f88d",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-101-150/audit/137.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        4219,
+        4220
+      ],
+      "status": "resolved-broad-combat-family"
+    },
+    {
+      "id": "lost-episodes-144-saiyan-goodbye",
+      "rules": "Endurance 2. POWER: Discard up to 3 Allies in play. If you played a \"Saiyan Heritage only.\" card earlier this Combat, discard up to 3 Non-Combat cards in play.",
+      "reason": "Playing a Saiyan Heritage only card earlier this Combat allows up to three Setups or Drills in play to be discarded, in addition to the separate Ally discard.",
+      "source_scan": "tools/card-templates/v3/lost-episodes-101-150/editable/print-references/144.jpg",
+      "source_sha256": "e2af530b96afcd3bcaefa1a82493c46afe85a7768e83751d6b120a18b9d5b295",
+      "native_rules_audit": "tools/card-corrections/v3-lost-episodes-101-150/audit/144.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
     }
   ]
 }

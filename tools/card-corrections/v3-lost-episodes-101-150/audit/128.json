@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-128-ledgic",
+  "number": "128",
+  "svg_sha256": "6317d6014e77f32830663f3eed1445c1735143340cdc466f2054bd756d5ba913",
+  "art_sha256": "2df654b508d00d41c181bab4d42750bde5167e3b87b4c5774d8da8afbe0f39fa",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When your opponent stops one of",
+      "baseline": 1049.3,
+      "width": 659.76775,
+      "icon_inline": true
+    },
+    {
+      "text": "your Styled Masked attacks, you may",
+      "baseline": 1108.3,
+      "width": 659.344,
+      "icon_inline": false
+    },
+    {
+      "text": "discard a Masked attack from your hand",
+      "baseline": 1167.3,
+      "width": 716.576,
+      "icon_inline": false
+    },
+    {
+      "text": "to use the stopped attack's HIT effects.",
+      "baseline": 1226.3,
+      "width": 699.181,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      200.131,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      266.704,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      200.131,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ff7b57d18f8887c663401bbbcf69b800b462e0bb2158bf34672e362bcbe0c9e9",
+      "sha256": "8d3cb8bec1530b9c3a78c81069fd69f2219a88d6695c204f104b776343098498",
+      "bytes": 1414452,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.233
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f5ee43fadae8b33dafbfb9d2f399136341a09fefd95482f4254f5f040ad9ef7f",
+      "sha256": "a80fff9472fe41f4be3c690bfda1a8622908a948bdf79cd16e47d31a35c76be4",
+      "bytes": 4161692,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

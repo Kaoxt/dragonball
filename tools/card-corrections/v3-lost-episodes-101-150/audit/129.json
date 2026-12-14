@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-129-mai-the-bold",
+  "number": "129",
+  "svg_sha256": "dbce46d2b4ac51d83904a19547d321e258a1775eb6745a7517f160e363556a30",
+  "art_sha256": "621adece8760aea0b004b9eebd00700f77c8c15f85fae9c0d558dbc2667d9bd3",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Starburst. Stops any attack.",
+      "baseline": 1049.3,
+      "width": 550.3889473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "Your opponent may perform no more",
+      "baseline": 1108.3,
+      "width": 653.905,
+      "icon_inline": false
+    },
+    {
+      "text": "than 2 Styled attacks this Combat.",
+      "baseline": 1167.3,
+      "width": 609.609,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 10,
+    "previous_visible_bounds": [
+      445.131,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      495.823,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      445.131,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "edb1240d0b063088751a83ab7ee42012ee217accd4808623b89b1f6e50c847e8",
+      "sha256": "dc3316f15c9b20aeccd18d3e0e5e4b5bb654ed5aa1fe3c7fbb9dd706a0d6dd2d",
+      "bytes": 1442884,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.275
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "11285c4c27e80e3e96c2390c8015d52411613493e5c3b5a59c5eeef3b88321ff",
+      "sha256": "7f40bfa7fa4460ce41a8474dfe84b2c0b655b93afef450689b067dd7f9777384",
+      "bytes": 4337316,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

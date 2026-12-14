@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-110-black-sparring-block",
+  "number": "110",
+  "svg_sha256": "40dd383c1cc3448d936f3536eda181745299d8f6adfdbed793ce0c71943f4158",
+  "art_sha256": "61abbe68623eb67b2ec844ee057ac0182f76ab778bdcd35ba3c473da5fc1aa3e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Starburst. Stops a physical attack.",
+      "baseline": 1049.3,
+      "width": 908.4809473684211,
+      "icon_inline": true
+    },
+    {
+      "text": "Reveal the top 3 cards of your Life Deck.",
+      "baseline": 1108.3,
+      "width": 718.2909999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "You may put any Masked attacks revealed",
+      "baseline": 1167.3,
+      "width": 748.818,
+      "icon_inline": false
+    },
+    {
+      "text": "into your hand. Put the rest on the bottom of",
+      "baseline": 1226.3,
+      "width": 787.5279999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck in any order. Banish after use.",
+      "baseline": 1285.3,
+      "width": 800.6600000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      507.729,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      558.42,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      507.729,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "80802d49501c5d8e011c845f3912d0b96123ae128193dd98c6fcd6c24ae8c30d",
+      "sha256": "053b1a7d881f8ef3a8754d1c4b4ffa8d640fbd5466980970c2495caad1af85da",
+      "bytes": 1500312,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.278
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "15b002864a323d21d8b7d5457764832273c868cf3b593b7c8e6762ec3780ce71",
+      "sha256": "b9ee119830e8fef8015cd35bda062d644bdcf336e4e3a1e4ca3b9ee98e878a8d",
+      "bytes": 4434780,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

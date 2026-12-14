@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-123-giru-the-fearful",
+  "number": "123",
+  "svg_sha256": "a1d900f2b39f0987eebbdfe15c23a3a3224fd4fb0a714beea83261b567c95413",
+  "art_sha256": "cc4ee638bb42dc4330bbf4946b4805807e81cf36c99de38d0faf40b0e0f79aa4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Dragon Balls you control cannot be banished.",
+      "baseline": 1049.3,
+      "width": 865.81275,
+      "icon_inline": true
+    },
+    {
+      "text": "Once per Combat during your Attack Phase,",
+      "baseline": 1108.3,
+      "width": 770.77,
+      "icon_inline": false
+    },
+    {
+      "text": "you may shuffle a Dragon Ball you control",
+      "baseline": 1167.3,
+      "width": 737.94,
+      "icon_inline": false
+    },
+    {
+      "text": "into its owner's Life Deck to capture",
+      "baseline": 1226.3,
+      "width": 641.8020000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a Dragon Ball your opponent controls.",
+      "baseline": 1285.3,
+      "width": 667.2330000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "D",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      97.3776,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      165.127,
+      1015.0,
+      19.306,
+      34.3
+    ],
+    "new_visible_bounds": [
+      97.3776,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3e81732a78821057ff011305847622e7e6237e4c7a0a3522c23ad8c7ebba385b",
+      "sha256": "d770e2d8de3d3fe5c292719cf1ddcb2578652def0459936896d5c9c74cb83ac5",
+      "bytes": 1473582,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.267
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d99707cce6a9960426f4d09bce3684d250a63294f859c81bae2d8996c64c7335",
+      "sha256": "c731f356ec9b9ebedd78b4cde9af88ed0e4f4ffe910da5864486e695b0ec772f",
+      "bytes": 4340274,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

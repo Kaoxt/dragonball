@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-103-wanted-poster-trunks",
+  "number": "103",
+  "svg_sha256": "5d274766dda959b5a64b53c92a7c7bbcfa72a17605b2448fb7a0b2249c731c9c",
+  "art_sha256": "c7802f327c981b00e1e709ba4139b4dd78b24f3bfcbbfce5d16030cbaa87efc1",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Discard a Physical Combat",
+      "baseline": 1049.3,
+      "width": 852.6979999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "or Energy Combat card from your hand",
+      "baseline": 1108.3,
+      "width": 688.303,
+      "icon_inline": false
+    },
+    {
+      "text": "to attach this card to your Trunks.",
+      "baseline": 1167.3,
+      "width": 609.8050000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cca0984c010090fd4fe9d6d0c1f865ee2959f06f3cdb06fd9976d18b740fe416",
+      "sha256": "19bb0717f2e75ed970685ccac933582fadf205f5b01614568f79c8798ce7c213",
+      "bytes": 1512246,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.292
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6c70ce4fa2818caaada444ba96b50fdef6f73fa2f4a6d8a848eb440a9b6eb780",
+      "sha256": "5ca5a13f9a8cc6bdb13862a6992009b213f27ae0fb7a216430d5d97e98f8fa46",
+      "bytes": 4559646,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

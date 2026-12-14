@@ -1,0 +1,78 @@
+{
+  "id": "lost-episodes-134-pan",
+  "number": "134",
+  "svg_sha256": "39a887462b0563f3877ffa89d4f32e88335a7aa0f272b4cab0827548587fe6e5",
+  "art_sha256": "946fbff963269d91584c966f2264145b253b57d566679d59951b585bfc529565",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your attacks with \"Train\"",
+      "baseline": 1049.3,
+      "width": 517.47175,
+      "icon_inline": true
+    },
+    {
+      "text": "in their power deal +3 stages.",
+      "baseline": 1108.3,
+      "width": 525.133,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      271.15,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      337.919,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      271.15,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "772b9a2a5e109882b5fa59bea7fa438fb75815f00e208d05da1d351ec170b2db",
+      "sha256": "d2d86c6717826326b7c3ee18a8909c2c181c4ad6a958c3d3b445aa5c51960f51",
+      "bytes": 1430826,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.257
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5401fc6fa0791cb878bdd337bc0a8878f331b87855a49295c0b0d8f373f6946e",
+      "sha256": "9ff58fe3b56fe74243e88edd8d97f56bdbe88b3c458739a46c4b65663ca26290",
+      "bytes": 4309850,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-111-blue-ball-fascination",
+  "number": "111",
+  "svg_sha256": "b8aad9682028d44b5813095f892ac25fce3534dc89fe20f2e814eb1deda44fbb",
+  "art_sha256": "0a9e57bd8b8f9bac3e258b9d3c2ddf5fa81765c67126b4f2a2976f11a84af354",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Use when entering Combat.",
+      "baseline": 1049.3,
+      "width": 718.732,
+      "icon_inline": false
+    },
+    {
+      "text": "You may shuffle 3 cards from your",
+      "baseline": 1108.3,
+      "width": 613.774,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile into your Life Deck.",
+      "baseline": 1167.3,
+      "width": 561.981,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f3701c7527314519ab7376aa287cfb998d247929bd7cacf7e74332e89d4e879d",
+      "sha256": "b3ccbfa1487f4513926f488d1e0e5f8b7a8672201fdfb23185479859f66dda22",
+      "bytes": 1381012,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.236
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f89744fd91cdb640c7682a84c00b5d33d597c3b218f378488e17ee33144a3bba",
+      "sha256": "df9a6c674fe052766dce13f94d50d9998910518b5f47a4c37806d71f7386b11e",
+      "bytes": 3939898,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-139-red-tooth-removal",
+  "number": "139",
+  "svg_sha256": "b21c9f7c950393714c28fe0c3ceab84f061cdfad99174c053497c67747bf20fd",
+  "art_sha256": "2450a1fc139affdf9b2eb60a794fcf013db09b7e5eb928cf35e3d794c0a1543e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 11 stages. Banish 5 cards from your",
+      "baseline": 1108.3,
+      "width": 789.5369999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Sensei Deck to make the HIT effects of your",
+      "baseline": 1167.3,
+      "width": 777.189,
+      "icon_inline": false
+    },
+    {
+      "text": "next Red attack secondary effects instead.",
+      "baseline": 1226.3,
+      "width": 767.095,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3603f79dc10a8b0e70156aa17b6786fb1b7c679549aeba5f3999d44a8ce51859",
+      "sha256": "99582b6e2c7e50fc542d5368d01e3d0085b64484d808ca9cf485716c31eaaf92",
+      "bytes": 1428028,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.261
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "403d81b200dc23b3e4b9dc2e7e49808401ae126a0869ddc765c3348e765d621b",
+      "sha256": "6b87e461d466a4351407b9f67d8e2e7f8f1fac2b10bd298c4b305f95b1fe867e",
+      "bytes": 4033378,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

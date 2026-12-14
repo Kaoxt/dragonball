@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-140-red-unsuspecting-trip",
+  "number": "140",
+  "svg_sha256": "9f8b29e1885a00db07d42e7496849751131e35e6e308cd9f2ef01b71340dc928",
+  "art_sha256": "de31f3378b59a0e9a426457ec278a53fd6808d00b0407d452f89c809d33dbac4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack. DAMAGE: 4 stages.",
+      "baseline": 1049.3,
+      "width": 920.6161555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "For the rest of Combat, you may use any HIT",
+      "baseline": 1108.3,
+      "width": 783.167,
+      "icon_inline": false
+    },
+    {
+      "text": "effects on your Red cards a second time.",
+      "baseline": 1167.3,
+      "width": 727.6010000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      312.423,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      366.969,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      312.423,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d8852cbcab2f370dd6ff8911d43ff4f53d0fef4a6d42d075ec49c81730680f06",
+      "sha256": "2b6ff301dd35d98bd219b4b9981f32011c9d35d8f8c564d53106471d5de12718",
+      "bytes": 1427774,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.247
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d50f17f9a547dcca2e017e23ca07a82acbafb5e805d714025515028745907ec6",
+      "sha256": "aeb378443503498e66f61d32a5e73b7f7c11a6d43263607ca3fd3b23635737a8",
+      "bytes": 4008156,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

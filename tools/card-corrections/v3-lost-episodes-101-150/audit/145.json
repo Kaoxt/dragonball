@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-145-saiyan-lunge",
+  "number": "145",
+  "svg_sha256": "0665b33affe3a87ec031449c7ae1837c6e7c74764976857ea00dc10551318d66",
+  "art_sha256": "27a898ca39cfddd378a4bc28514699e8e92ec8f6c6c005cf429e7de95224482a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Saiyan Heritage only. Endurance 0.",
+      "baseline": 1049.3,
+      "width": 616.518,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical attack. DAMAGE: AT +7 stages. This",
+      "baseline": 1108.3,
+      "width": 836.6841555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "Combat, for your card effects, treat your opponent",
+      "baseline": 1167.3,
+      "width": 899.8359999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "as having used no card in any of their Attack Phases.",
+      "baseline": 1226.3,
+      "width": 943.0050000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      111.574,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      166.121,
+      1073.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      111.574,
+      1073.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "db1dd6573db1cc27a00ae966c95862ff4195c0884853b29265949fdaa2bf748c",
+      "sha256": "bb58b465cd8bfe986fe91a486f09d8d48d7e445e4e01bec35a1766232253546c",
+      "bytes": 1413056,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.282
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d3b91469f9c46dbc3808c303e6365e8690b89e72f0f06da5de146c5acdd245b0",
+      "sha256": "5ed6164c24e6bf6e330678b4f7107bbf72c6d0cd9a0736442983597fa8e7c70b",
+      "bytes": 4154664,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

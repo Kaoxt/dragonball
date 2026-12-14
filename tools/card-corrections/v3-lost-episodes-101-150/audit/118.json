@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-118-don-para-para",
+  "number": "118",
+  "svg_sha256": "80ac083dcb27b17a2c70700e713c8dd747294ca2c9d0fd8e4ac078ffc0c7957e",
+  "art_sha256": "8378f92107b66c17da7c24e1e147f647d93ef7412a8db7d6ca241cdeabe50a5a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: 12 stages.",
+      "baseline": 1049.3,
+      "width": 688.7531555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: Capture a Dragon Ball. If you control 2 other",
+      "baseline": 1108.3,
+      "width": 857.255,
+      "icon_inline": false
+    },
+    {
+      "text": "\"Para Para\" personalities, this attack is Focused.",
+      "baseline": 1167.3,
+      "width": 873.327,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      185.907,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      240.454,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      185.907,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1f42c3c9ac8fcb8cd7445ca03647c76a734bea70165424a2b11688564fa4c855",
+      "sha256": "433d321bfdb8c0fd27ba7c294e03980dacbf5e4528cc1cd68784468bc6661081",
+      "bytes": 1447294,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.281
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b9a0a1eee78295328735ecf3502738cfe199a59b0a33cec7a406368321ec5121",
+      "sha256": "e85bd4e8df2ce4e56d90882393cdb5b77a583cafa59c028363e5f09c7ab1212f",
+      "bytes": 4394260,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

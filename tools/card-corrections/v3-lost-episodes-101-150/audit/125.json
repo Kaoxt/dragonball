@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-125-gust-of-wind",
+  "number": "125",
+  "svg_sha256": "0a08543ea04ed788e71d31c97a83b76d366694fcb7a557606255c595e03243be",
+  "art_sha256": "8a73f7522a81e0de610c1a881b7e72bea84b2a63d3e046fd21bf96435a818d09",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 0.",
+      "baseline": 1049.3,
+      "width": 531.601,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: You may advance or lower your",
+      "baseline": 1108.3,
+      "width": 707.2660000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's MP to any level. Banish after use.",
+      "baseline": 1167.3,
+      "width": 791.252,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f27e0650cf1973ba5604feaa348828a30610c9f9e0b30229a0198dd48667d2b8",
+      "sha256": "7cafc345d2ee19405cf41bd5d64e5bb7fd033d41991741edf87b6038c8581c0a",
+      "bytes": 1325408,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.27
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "51c927747f0519af4a4910fe6d7c9a77dd74ee5b7fd265fbad2f5198304f3b42",
+      "sha256": "ba498fa10bdc520d428f151e096f967e8b958b9051a99772a60002547722282a",
+      "bytes": 3873992,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

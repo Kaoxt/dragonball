@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-133-orange-volcano",
+  "number": "133",
+  "svg_sha256": "0974901e432271710b502c53eb2b971add2d087449c6d2edd8af9206908d84bd",
+  "art_sha256": "2767a5a06a57c9dec9cc4448ea436ee2912854a50fc7e371bfbceecdcc5167dc",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 849.4191555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 life cards. Discard a Non-Combat card in",
+      "baseline": 1108.3,
+      "width": 914.487,
+      "icon_inline": false
+    },
+    {
+      "text": "play. Empower 4. Put a Dragon Ball your opponent",
+      "baseline": 1167.3,
+      "width": 883.372,
+      "icon_inline": false
+    },
+    {
+      "text": "controls on the bottom of its owner's Life Deck.",
+      "baseline": 1226.3,
+      "width": 840.4970000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      395.071,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 6,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "101edd7b44e57f70fe62ef1dcfdf7ca5948fdfbdff1d6745b5001fa5e9511710",
+      "sha256": "6fcf2b0f364ef61740214da540f4b4339c2321718a60c751b530fda22f530bc9",
+      "bytes": 1468078,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.295
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fb9e823f9fd930acbcf1430c972fcbed51438950b8cb353c8d46541bc6173d18",
+      "sha256": "3b6d07b7cfb1bb63d2ecab756d6e7ffaf03fddf439580e1db5634873e3606a90",
+      "bytes": 4300558,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-135-pan",
+  "number": "135",
+  "svg_sha256": "290bf01bd273000d97c9a095eba45a9294f7c201af466c7d20287c41bb4aac8c",
+  "art_sha256": "dd3a5b0d3fd87a9aa88bfecb7096841ec2a8bad9eed9755fafa576d54a40d6ba",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "If this card is part of your MP, you may play Allies",
+      "baseline": 1049.3,
+      "width": 873.9149999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "of the same personality as your opponent's MP.",
+      "baseline": 1108.3,
+      "width": 837.557,
+      "icon_inline": false
+    },
+    {
+      "text": "When an attached card you control",
+      "baseline": 1167.3,
+      "width": 687.7957500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "is discarded or banished, you may put it",
+      "baseline": 1226.3,
+      "width": 708.6869999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "on the bottom of your Life Deck instead.",
+      "baseline": 1285.3,
+      "width": 711.3820000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-3",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      186.435,
+      1140.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      253.009,
+      1133.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      186.435,
+      1140.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0259cf3644efd080af007828c6195c42385c343d32a088f2f72de8a690893dc6",
+      "sha256": "ae4074cf81c797328ba4b4b0e37c655091cbffc7ab2d5a32691cd8a47f89241b",
+      "bytes": 1500458,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.26
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "67f5ba6e7c14e63b637d0b4768336888d8e5495d469c15c12e89847df8271a71",
+      "sha256": "aa450c7f99f696702d471514d37fd51e7e27a15fa60321b803efc74cca98bc61",
+      "bytes": 4429836,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

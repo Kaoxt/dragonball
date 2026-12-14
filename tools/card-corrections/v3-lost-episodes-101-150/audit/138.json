@@ -1,0 +1,62 @@
+{
+  "id": "lost-episodes-138-red-losing-battle",
+  "number": "138",
+  "svg_sha256": "f33e7f14277d5533738b2febf0a220989b156b44e561117313d3750a074fe77a",
+  "art_sha256": "a3fdd4430ce84d9c7f0b06ca4984d034930c8ba67891412389f136578d2583af",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Use when you Train a card.",
+      "baseline": 1049.3,
+      "width": 714.175,
+      "icon_inline": false
+    },
+    {
+      "text": "You may banish a card from your hand to",
+      "baseline": 1108.3,
+      "width": 730.639,
+      "icon_inline": false
+    },
+    {
+      "text": "put the Trained card into your hand instead",
+      "baseline": 1167.3,
+      "width": 769.7900000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of under your Mastery. Banish after use.",
+      "baseline": 1226.3,
+      "width": 712.068,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6b8013304dd8595ea57abedb6ecc61bb945b80dcf9f98ed6d3596fcf73f08970",
+      "sha256": "f87d8f544a13f1cc6edc5cef89a60eb33485198d73e64008d65dede9ec4ecd34",
+      "bytes": 1471238,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.268
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c38d32684961f851c287527b729c3978be6442bd4c9efe929c7d57cfb5f27ccb",
+      "sha256": "39cb26abbb587196b3330af7796e938e611e1d57cb1d8a50d7977ed55861b0be",
+      "bytes": 4237136,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

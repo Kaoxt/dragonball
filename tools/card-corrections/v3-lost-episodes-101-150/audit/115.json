@@ -1,0 +1,50 @@
+{
+  "id": "lost-episodes-115-blue-present",
+  "number": "115",
+  "svg_sha256": "437a98e635363b7786a373d39a2d168974dab783ff5722b2a12a8ef6f76555fe",
+  "art_sha256": "563974e80d87f8793d7b2857e40a19470efec3ebd6c50681ae4e4d58956482ed",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Augment a Blue card with",
+      "baseline": 1049.3,
+      "width": 834.3719999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "printed Endurance 0. Gain 3 stages. Banish after use.",
+      "baseline": 1108.3,
+      "width": 939.8199999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2e6cbad9bda07a1429c0b338ab2a0a8b4a4f81b4acfd74d53af8ab420f538406",
+      "sha256": "21368ddfea549306212d8e4f3bfe2ab716463d5aa808eee8aee8bbb34571461b",
+      "bytes": 1446090,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.23
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "beb5a515ade2c47b4f865fb43f680b1a527eff26d18a6ba292fccb9962928227",
+      "sha256": "32996efc97ca2e55b8a479e6c7272189e2c6fbc4c6e33eadfcd750d1d798ceb4",
+      "bytes": 4156300,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

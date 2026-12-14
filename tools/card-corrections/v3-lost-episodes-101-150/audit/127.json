@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-127-king-kai-sensei",
+  "number": "127",
+  "svg_sha256": "e6c14ab304e757d69773ca1790d2c67adafe38b33da8adad5c60b8d0b17573d1",
+  "art_sha256": "3b8462197935a9415e745d751b9bb8204619df8aac719df78a82622accc57dd5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Opposing non-damage",
+      "baseline": 1049.3,
+      "width": 461.80775000000006,
+      "icon_inline": true
+    },
+    {
+      "text": "card effects discard or",
+      "baseline": 1108.3,
+      "width": 408.90500000000003,
+      "icon_inline": false
+    },
+    {
+      "text": "banish 2 fewer cards from",
+      "baseline": 1167.3,
+      "width": 468.4890000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile or the top of",
+      "baseline": 1226.3,
+      "width": 525.9660000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck (minimum 1).",
+      "baseline": 1285.3,
+      "width": 494.70400000000006,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "O",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      74.0,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      141.26,
+      1014.61,
+      19.845,
+      35.084
+    ],
+    "new_visible_bounds": [
+      74.0,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e2673133a7332858d22daa829032228c886fbf910ac2ebd3ed5a327b2ab48a2a",
+      "sha256": "800506741c8ff354dccf71f0ebe3f786b3eb7082e86f666073bbf197d2920cf7",
+      "bytes": 1374166,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.685
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "dc4b1c7bff65c047b54a0c3f47359500b6f714a5cc78942e4d44c756761603b1",
+      "sha256": "7fc18fff2aca269d0a3c62171f0c5401d1c93c235b340c5b91ce4df2af6f2a00",
+      "bytes": 3922886,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.695
+    }
+  }
+}

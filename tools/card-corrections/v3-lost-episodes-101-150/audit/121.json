@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-121-foreshadowing",
+  "number": "121",
+  "svg_sha256": "7f1ee8ee0bea5d1adb1d866d4864edd81c180b42855e61b247849e654d08cc31",
+  "art_sha256": "9b861eae1a23432285efbec356abd24bf1134cbf9ee3166570984b0ad805b33d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 5 stages and 5 life cards. Your",
+      "baseline": 1108.3,
+      "width": 703.3950000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent must stop this attack twice to stop it.",
+      "baseline": 1167.3,
+      "width": 842.653,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e976d75fba8f26ecd375203b37482db9e51843c8681479740548a8c3ae606074",
+      "sha256": "4c075bfa7f76d8ae7d326a1a431d8af1963e0629adeb64b351e2615b49c35642",
+      "bytes": 1337770,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.282
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1428a4546dfa472466c7a7d1e5b2ceb2eea4dcd83e2b662259afa4c9719d7af8",
+      "sha256": "b397d48a98b5c5e1869ffda03970d766a8e89f385e5133612e302211a10d7fb5",
+      "bytes": 3899370,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

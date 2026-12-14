@@ -1,0 +1,84 @@
+{
+  "id": "lost-episodes-124-goku-the-determined",
+  "number": "124",
+  "svg_sha256": "4cc23862b154c9638d12edaa8774c92963cc99343e6bfc5ee6697d6dd3c238fe",
+  "art_sha256": "0a8ade20b941035a77828b219bf1fd2750ec70d07ada529e9fdc4501ecab303d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your Saiyan attacks without \"Banish after",
+      "baseline": 1049.3,
+      "width": 811.0307499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "use\" deal +3 life cards. Put those attacks",
+      "baseline": 1108.3,
+      "width": 729.9530000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "on the bottom of your Life Deck after use.",
+      "baseline": 1167.3,
+      "width": 740.488,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      124.171,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      190.941,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      124.171,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b5e4d4fa7a3f5c011ee101f66b52da250bfba4c4871639fd5b263220d871b745",
+      "sha256": "2e416367c098d4f1e0a9fee2b558ac5a750e1fa9aefd15554358b3afa9268ae2",
+      "bytes": 1406304,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.238
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b09dbe9f9a296c26379e1666a4065d72c47bb25b7233afd213f142e29bddac93",
+      "sha256": "4b92064faebc7333f22a9e0ce14f8555d5a549de246c8d3b15760680eb8588c5",
+      "bytes": 4013966,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

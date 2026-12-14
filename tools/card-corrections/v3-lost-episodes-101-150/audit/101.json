@@ -1,0 +1,50 @@
+{
+  "id": "lost-episodes-101-wanted-poster-goku",
+  "number": "101",
+  "svg_sha256": "b675fd6d61b3dd2f8cdf0aac994f194691db3eb1864e5feae1c6755c870753bf",
+  "art_sha256": "fccf1ee03a0ad30d26751d99f48a5d0acb0ef1a2ef67f85af9a868b879728e09",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Discard a Setup from",
+      "baseline": 1049.3,
+      "width": 754.061,
+      "icon_inline": false
+    },
+    {
+      "text": "your hand to attach this card to your Goku.",
+      "baseline": 1108.3,
+      "width": 760.6759999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1a5452aa4bab45bce701946d1737133a3ccfb01e07481b20b4f2d42511b8721c",
+      "sha256": "3338b457fec47df231dcf9401094b50312a970f15e554efab5ab51c73bedfd84",
+      "bytes": 1418998,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.253
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "48b5a1e32efd8c0214605756a97d259edc73c895d12787ba8c2c5c9bc191188d",
+      "sha256": "790709e6f7871a3a6a83cdc01acf0c1d9da425bc3c3770516e8e7a76b9d3c273",
+      "bytes": 4166672,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

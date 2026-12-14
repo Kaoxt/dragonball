@@ -1,0 +1,96 @@
+{
+  "id": "lost-episodes-131-orange-gokus-energy-volley",
+  "number": "131",
+  "svg_sha256": "0e7147f2922fd639669e1b178bc8ce902d7337b63bfac2b7c9038bb218f1f4be",
+  "art_sha256": "98fdc7237fe4b6f255710ede7afb1faffe67cb8908159268317f3c827b2be5ea",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 13 life cards. Focused.",
+      "baseline": 1108.3,
+      "width": 558.306,
+      "icon_inline": false
+    },
+    {
+      "text": "This Combat, your other Focused attacks",
+      "baseline": 1167.3,
+      "width": 730.1980000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +3 life cards. Banish life cards",
+      "baseline": 1226.3,
+      "width": 623.2800000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "taken as damage from those attacks.",
+      "baseline": 1285.3,
+      "width": 665.1750000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b755ee9e1f39e6cc5bd9b2e32cb9cff916ad2146cf2d8d7e28400cd2064a7b7f",
+      "sha256": "81740846161286e6ad0bcea2e55d255ddea4db465b29d6bc0c1e38c500f58169",
+      "bytes": 1463640,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.28
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "522de36cb9de34a1c704aaf0490703927687aa63f2011728063d372533737dfe",
+      "sha256": "f0217545fde83dbf7b7fa82ce1d22dadf4f1c2f04311b6313094a1a571659ad9",
+      "bytes": 4230000,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

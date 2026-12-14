@@ -1,0 +1,78 @@
+{
+  "id": "lost-episodes-141-saiyan-catch",
+  "number": "141",
+  "svg_sha256": "fde94ccba790f86bd5a9b6efccab51c0f96e1f7e3f24b86a5d6108d634f40bef",
+  "art_sha256": "89d0866db2c8b7bdbfe45e7d39a98529a6b408cbb89842989bb051e906ccc510",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 10. Starburst.",
+      "baseline": 1049.3,
+      "width": 434.67900000000003,
+      "icon_inline": false
+    },
+    {
+      "text": "Stops a physical attack.",
+      "baseline": 1108.3,
+      "width": 475.7179473684211,
+      "icon_inline": true
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      292.425,
+      1074.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      343.117,
+      1073.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      292.425,
+      1074.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999997253326,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cf1630294030266e4c7a65315f29e0906457703b2c844ca406b245dc8a2afc61",
+      "sha256": "b2acce3788d367365cfb71ad2834cc2356914ee717bd3ef4c24c86094c2afac7",
+      "bytes": 1288540,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.203
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8dc733a579ab458353b0648f7f827653d89866fac58a0bb22a6d8f846a007bce",
+      "sha256": "8cfccc511afa60acb49001aa6980703f7e09200e5c7d139327c56ea22803a603",
+      "bytes": 3764088,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

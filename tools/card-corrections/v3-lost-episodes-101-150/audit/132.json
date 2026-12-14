@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-132-orange-left-ki-blast",
+  "number": "132",
+  "svg_sha256": "c72ab6d4935bae524e577be3a54fe005cd68a4dc8ad98b305bcd13c3fd181676",
+  "art_sha256": "8f72ca37b8ca7b1a347cbf9bf0538bf02761ca182a209a32c868d380590a7420",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 860.0521555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 13 life cards. Focused. For the rest",
+      "baseline": 1108.3,
+      "width": 775.082,
+      "icon_inline": false
+    },
+    {
+      "text": "of Combat, you may ignore all costs of your",
+      "baseline": 1167.3,
+      "width": 769.7899999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "other Focused attacks. Banish after use.",
+      "baseline": 1226.3,
+      "width": 721.4269999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      398.035,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fcb097bbbde0e75db38954f1f4a4e721f0f52aba749ab162f60e1df9cd153b0c",
+      "sha256": "c51b3a64a4832c0179fd43bc38e6b3143ae28f5ff38da9394be48c447e8df70d",
+      "bytes": 1280078,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.277
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5446f65ad2bfa158178b4ca4488f161d74d06fe5f1f0f4a050e71804b1b7a9e2",
+      "sha256": "f7c5985809a184e9037698eaa99bfffd2e04a054406a071058eb097aa1a46543",
+      "bytes": 3608540,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "lost-episodes-119-dragon-ball-everlasting",
+  "number": "119",
+  "svg_sha256": "bab436c8f04dc11ca1b42bf48585a31ddf63ff2c9184e473c4ff0d45c27a5679",
+  "art_sha256": "6e7cb75f14f5068fe7bab9b681706596cd620e47493e226a26c6c4a9d3b10727",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 1. POWER: Shuffle",
+      "baseline": 1049.3,
+      "width": 807.03,
+      "icon_inline": false
+    },
+    {
+      "text": "a Dragon Ball from your Banished Zone",
+      "baseline": 1108.3,
+      "width": 685.5100000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "into your Life Deck. Banish after use.",
+      "baseline": 1167.3,
+      "width": 655.914,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7060ceba468bbfe245667c2d6ab94c340a27d2c62ac77c16136a29f1662d099b",
+      "sha256": "dfb079469eb85e42bc5954f43256056e98a81e2d677951dd9b5cbcca7f4a488d",
+      "bytes": 1256236,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.264
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1ca59ae53b0f8978c4f4bde52b7364ef47e29de1f48b56ff00903ef268e614fc",
+      "sha256": "5b90fbfe82d5ef3c7348917012157e78f6eb5b3deb1291d6a103f0922bb37cdc",
+      "bytes": 3678614,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}
