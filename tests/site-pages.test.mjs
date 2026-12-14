@@ -5,14 +5,18 @@ import {catalog} from '../public/cards/catalog.js';
 import {cardPath, catalogSets} from '../public/cards/card-links.js';
 import {cardPage} from '../src/card-pages.js';
 
-test('every shared viewer and Hi-Tech mask loads the corrected revision', () => {
-  const css = readFileSync(new URL('../public/card-surface.css', import.meta.url), 'utf8');
-  for (const name of ['hi-tech-mask', 'hi-tech-background', 'vegeta-background']) {
-    assert.ok(css.includes(`/card-effects/${name}.svg?v=20261115-middle-contour`), name);
-  }
+test('every card viewer loads the same silver surface and lighting code', () => {
+  const read = path => readFileSync(new URL('../public/' + path, import.meta.url), 'utf8');
+  const revision = '20261214-silver-foil';
+  assert.match(read('card-surface.css'), /\.card-silver-foil/);
+  assert.match(read('card-surface.js'), /import \{createLiveFoil\} from '\.\/live-card-foil\.js'/);
+  assert.match(read('live-card-foil.js'), /from '\.\/silver-foil\.js'/);
   for (const page of ['cards', 'decks', 'arena', 'foil-test']) {
-    const html = readFileSync(new URL(`../public/${page}/index.html`, import.meta.url), 'utf8');
-    assert.ok(html.includes('/card-surface.css?v=20261115-middle-contour'), page);
+    const html = read(page + '/index.html');
+    assert.ok(html.includes('/card-surface.css?v=' + revision), page);
+    const controller = page === 'foil-test' ? 'foil-test/foil.js' : 'card-motion.js';
+    assert.ok(html.includes('/' + controller + '?v=' + revision), page);
+    assert.ok(read(controller).includes('card-surface.js?v=' + revision), page);
   }
 });
 
