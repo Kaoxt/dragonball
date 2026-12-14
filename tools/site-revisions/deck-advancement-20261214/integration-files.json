@@ -1,0 +1,14 @@
+[
+  {
+    "path": "public/decks/store.js",
+    "before_file": "tools/site-revisions/deck-advancement-20261214/store.js.gz",
+    "before_sha256": "7e5e762a0b0a81086601c591c5fc0287e994f4a38326f7aad20f7f0449df0946",
+    "after_sha256": "956af18bb34bf0b7e666e88da73457f2de26443d1fb27a48b4399c7fce33555d"
+  },
+  {
+    "path": "public/game.js",
+    "before_file": "tools/site-revisions/deck-advancement-20261214/game.js.gz",
+    "before_sha256": "97141ef855bc73ab5863f54e0a771767f58f83874178b23c433dafb303032136",
+    "after_sha256": "fd35ef787dac24950b2f9dfcf9b8f4bdc9e96d11fab21ee5093ae61869647850"
+  }
+]

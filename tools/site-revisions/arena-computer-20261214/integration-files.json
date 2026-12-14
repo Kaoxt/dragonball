@@ -1,0 +1,20 @@
+[
+  {
+    "path": "public/game.js",
+    "before_file": "tools/site-revisions/arena-computer-20261214/game.js.gz",
+    "before_sha256": "fd35ef787dac24950b2f9dfcf9b8f4bdc9e96d11fab21ee5093ae61869647850",
+    "after_sha256": "a0a9e6adeaf1271782e140692bd0cd845d05623d82ef3fdf64b53eac23bbc5e3"
+  },
+  {
+    "path": "public/card-effects.js",
+    "before_file": "tools/site-revisions/arena-computer-20261214/card-effects.js.gz",
+    "before_sha256": "85720ca9d0360341e0969c6917c68b0294b844681b95fba931618e88d3597bd1",
+    "after_sha256": "348783df959f6b19ff1c0075f96b5af467ae1e00949d6f060dfa7315cdff6899"
+  },
+  {
+    "path": "public/table-powers.js",
+    "before_file": "tools/site-revisions/arena-computer-20261214/table-powers.js.gz",
+    "before_sha256": "3588f61ed79b8dcc413f98c7344d18800d56b82e7209664e37afff7354fe901d",
+    "after_sha256": "e2eb679745af9827da34c5a7d7e6e588eae0d3b63a75c99d23500b44e442bcf0"
+  }
+]
