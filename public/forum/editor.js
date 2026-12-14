@@ -8,6 +8,8 @@
     Underline: '<path d="M6 3v7a6 6 0 0 0 12 0V3M4 21h16"/>',
     Link: '<path d="m10 13 4-4m-7 5-2 2a4 4 0 0 0 6 6l4-4a4 4 0 0 0 0-6M9 12a4 4 0 0 1 0-6l4-4a4 4 0 0 1 6 6l-2 2" transform="translate(0 -1)"/>',
     Image: '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8" cy="8" r="1.5"/><path d="m21 15-5-5L5 21"/>',
+    Attachment: '<path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l9.2-9.19a4 4 0 0 1 5.65 5.66l-9.2 9.19a2 2 0 0 1-2.82-2.83l8.49-8.48"/>',
+    Folder: '<path d="M3 18V5h6l2 2h9v3M3 19l3-9h16l-3 9z"/>',
     Quote: '<rect x="3" y="4" width="7" height="7" rx="1"/><rect x="14" y="4" width="7" height="7" rx="1"/><path d="M10 10v4a5 5 0 0 1-5 5m16-9v4a5 5 0 0 1-5 5"/>',
     'Bulleted list': '<path d="M9 6h12M9 12h12M9 18h12"/><circle cx="3" cy="6" r=".7"/><circle cx="3" cy="12" r=".7"/><circle cx="3" cy="18" r=".7"/>',
     'Numbered list': '<path d="M10 6h11M10 12h11M10 18h11M3 3h1v6M2 9h4M2 14a2 2 0 0 1 4 0c0 2-4 3-4 6h4"/>',
@@ -69,41 +71,88 @@
     const status = document.createElement('p');
     status.className = 'forum-editor-upload-status';
     status.setAttribute('role', 'status'); status.setAttribute('aria-live', 'polite');
+    const reply = input.form?.id === 'reply-form';
+    let drop, pending = false, appendFiles = false;
+    if (reply) {
+      picker.multiple = true;
+      picker.setAttribute('aria-label', 'Choose images');
+      drop = document.createElement('button');
+      drop.type = 'button';
+      drop.className = 'forum-reply-attach';
+      drop.title = 'Attach JPG, PNG, or WebP images';
+      drop.innerHTML = icon('Attachment') + '<span>Drag images here to attach, or <u>choose files…</u></span>' + icon('Folder');
+      drop.onclick = () => { appendFiles = true; picker.click(); };
+      editor.append(drop);
+      editor.addEventListener('dragover', event => {
+        if (!event.dataTransfer.types.includes('Files')) return;
+        event.preventDefault();
+        event.dataTransfer.dropEffect = pending || input.form.dataset.busy ? 'none' : 'copy';
+        drop.classList.toggle('is-dragging', event.dataTransfer.dropEffect === 'copy');
+      });
+      editor.addEventListener('dragleave', event => {
+        if (!editor.contains(event.relatedTarget)) drop.classList.remove('is-dragging');
+      });
+      editor.addEventListener('drop', event => {
+        if (!event.dataTransfer.files.length) return;
+        event.preventDefault();
+        drop.classList.remove('is-dragging');
+        upload(Array.from(event.dataTransfer.files), true);
+      });
+    }
     editor.append(picker, status);
-    let pending = false;
-    button.onclick = () => picker.click();
+    button.onclick = () => { appendFiles = false; picker.click(); };
     input.form?.addEventListener('submit', event => {
       if (pending) { event.preventDefault(); event.stopImmediatePropagation(); status.textContent = 'Please wait for your image to finish uploading.'; }
     }, true);
-    picker.addEventListener('change', async () => {
-      const file = picker.files[0]; picker.value = '';
-      if (!file || pending || input.form?.dataset.busy) return;
-      const start = input.selectionStart, end = input.selectionEnd;
-      const label = file.name.replace(/\.[^.]+$/, '').replace(/[\[\]\\\r\n]/g, ' ').trim().slice(0, 80) || 'Image';
-      const template = '\n![' + label + '](/api/forum/images/' + '0'.repeat(36) + ')\n';
-      if (!fits(input, start, end, template)) { status.textContent = 'There is not enough room for an image. Shorten your message first.'; return; }
-      pending = true; editor.setAttribute('aria-busy', 'true'); status.textContent = 'Uploading image…';
-      const readOnly = input.readOnly, buttons = [...bar.querySelectorAll('button')].map(control => [control, control.disabled]);
-      input.readOnly = true; buttons.forEach(([control]) => { control.disabled = true; });
+    picker.addEventListener('change', () => {
+      const files = Array.from(picker.files);
+      picker.value = '';
+      upload(files, appendFiles);
+    });
+    async function upload(files, append) {
+      if (!files.length || pending || input.readOnly || input.disabled || input.form?.dataset.busy) return;
+      // Attachments belong after the draft. The toolbar inserts at the selected text.
+      let start = append ? input.value.length : input.selectionStart;
+      let end = append ? start : input.selectionEnd;
+      pending = true;
+      editor.setAttribute('aria-busy', 'true');
+      input.readOnly = true;
+      const buttons = Array.from(bar.querySelectorAll('button'));
+      if (drop) buttons.push(drop);
+      const enabled = buttons.filter(control => !control.disabled);
+      enabled.forEach(control => { control.disabled = true; });
+      if (reply) input.dispatchEvent(new Event('input', { bubbles: true }));
       try {
-        const encoded = await window.DragonIssueMedia.compress(file);
-        const bytes = Uint8Array.from(atob(encoded.split(',')[1]), c => c.charCodeAt(0));
-        const response = await fetch('/api/forum/images', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'image/jpeg' }, body: bytes, signal: AbortSignal.timeout(60000) });
-        const result = await response.json();
-        if (!response.ok) throw new Error(result.error || 'Unable to upload this image. Please try again.');
-        if (!new RegExp('^' + IMAGE_PATH + '$').test(result.url || '')) throw new Error('The image could not be inserted. Please try again.');
-        if (!input.isConnected) return;
-        input.setRangeText('\n![' + label + '](' + result.url + ')\n', start, end, 'end');
-        input.dispatchEvent(new Event('input', { bubbles: true }));
-        status.textContent = 'Image added. Use Preview to see it before posting.';
+        for (const file of files) {
+          if (!input.isConnected) return;
+          const label = file.name.replace(/\.[^.]+$/, '').replace(/[\[\]\\\r\n]/g, ' ').trim().slice(0, 80) || 'Image';
+          const template = '\n![' + label + '](/api/forum/images/' + '0'.repeat(36) + ')\n';
+          if (!fits(input, start, end, template)) throw new Error('There is not enough room for an image. Shorten your message first.');
+          status.textContent = 'Uploading image…';
+          const encoded = await window.DragonIssueMedia.compress(file);
+          const bytes = Uint8Array.from(atob(encoded.split(',')[1]), c => c.charCodeAt(0));
+          const response = await fetch('/api/forum/images', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'image/jpeg' }, body: bytes, signal: AbortSignal.timeout(60000) });
+          const result = await response.json();
+          if (!response.ok) throw new Error(result.error || 'Unable to upload this image. Please try again.');
+          if (!new RegExp('^' + IMAGE_PATH + '$').test(result.url || '')) throw new Error('The image could not be inserted. Please try again.');
+          if (!input.isConnected) return;
+          input.setRangeText('\n![' + label + '](' + result.url + ')\n', start, end, 'end');
+          start = end = input.selectionEnd;
+          input.dispatchEvent(new Event('input', { bubbles: true }));
+        }
+        status.textContent = files.length === 1 ? 'Image added. Use Preview to see it before posting.' : 'Images added. Use Preview to see them before posting.';
       } catch (error) {
         status.textContent = ['AbortError', 'TimeoutError'].includes(error.name) ? 'The upload timed out. Please try again.' : error.message;
       } finally {
-        pending = false; editor.removeAttribute('aria-busy'); input.readOnly = readOnly;
-        buttons.forEach(([control, disabled]) => { control.disabled = disabled; });
+        pending = false;
+        editor.removeAttribute('aria-busy');
+        input.readOnly = false;
+        enabled.forEach(control => { control.disabled = false; });
+        if (reply) input.dispatchEvent(new Event('input', { bubbles: true }));
         if (input.isConnected) input.focus();
       }
-    });
+    }
+    input.form?.addEventListener('reset', () => { status.textContent = ''; });
   }
 
   function attachMentions(input, editor, bar) {
