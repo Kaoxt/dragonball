@@ -13,7 +13,7 @@ import { attackPower, cardPlayPlan, defensePower } from './card-play.js?v=202612
 import { setupCombatResponse } from './arena-combat.js?v=20261210-rules';
 import { catalog } from './cards/catalog.js';
 import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261214-battle';
-import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261214-combat-entry';
+import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261214-battle';
 import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261214-battle';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
