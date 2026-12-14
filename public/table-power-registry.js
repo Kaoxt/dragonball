@@ -90,7 +90,9 @@ const rows = [
     'At game start choose up to five differently titled Red Style cards from the Sensei Deck to discard. Count cards under the Mastery at the table for the Red Style attack bonus.'],
   ['shadow-dragon-231-saiyan-tactical-mastery', [],
     'Resolve Shifting at the table. You may substitute one of your Saiyan Style Setups or Drills in play for the discard from hand. Your other Saiyan attacks gain 3 stages for the rest of Combat after each Shift.'],
-  ['shadow-dragon-234-vegeta-sensei', []]
+  ['shadow-dragon-234-vegeta-sensei', []],
+  ['lost-episodes-127-king-kai-sensei', [],
+    'Opposing non-damage effects discard or banish two fewer cards from your discard pile or the top of your Life Deck, to a minimum of one. Apply this reduction to manual effects too.']
 ];
 export const tablePowerRegistry = Object.freeze(Object.fromEntries(rows.map(([id, actions, note]) => [id, Object
   .freeze({

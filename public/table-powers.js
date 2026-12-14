@@ -30,6 +30,11 @@ export const activeMastery = (g, seat) => g.players[seat]?.masteryDisabledTurn =
   .players[seat]?.mastery?.id || '';
 const has = (g, seat, id) => activeMastery(g, seat) === id;
 export const activeSensei = (g, seat) => ballEffect(g,1-seat,'disableSensei')?'':g.players[seat]?.sensei?.id || '';
+// Only for opposing card effects, before choosing cards. Damage and costs resolve separately.
+export function opposingDiscardCount(g, target, amount) {
+  return amount > 1 && activeSensei(g, target) === 'lost-episodes-127-king-kai-sensei'
+    ? Math.max(1, amount - 2) : amount;
+}
 const used = (p, key) => p.tablePowers?.uses?.[key];
 const currentActor = g => g.combatActor ?? g.turn;
 const source = (g, seat, zone = 'mastery') => ({
@@ -1192,9 +1197,9 @@ export function afterAttackPowers(g, attack, blocked) {
     };
   if (blocked) {
     if (id === 'world-games-147-red-style-mastery' && s === 'Red' && attack.type === 'energy') {
-      for (let i = 0; i < 2 && q.zones.deck.length; i++) moveForPower(g, job, other, 'deck', 'discard', q
-        .zones.deck[0]);
-      note(g, job, 'The stopped Red energy attack discarded two Life Deck cards.');
+      const count = Math.min(q.zones.deck.length, opposingDiscardCount(g, other, 2));
+      for (let i = 0; i < count; i++) moveForPower(g, job, other, 'deck', 'discard', q.zones.deck[0]);
+      note(g, job, 'The stopped Red energy attack discarded ' + count + ' Life Deck ' + (count === 1 ? 'card.' : 'cards.'));
     }
   } else {
     if (id === 'trunks-149-blue-style-mastery' && s === 'Blue') changeAnger(g, job, other, -1);

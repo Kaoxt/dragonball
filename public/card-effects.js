@@ -2,7 +2,7 @@ import { cardData, cardRules, cardName, compileCard } from './card-rules.js';
 import { cardPlayPlan } from './card-play.js?v=20261206-card-effects';
 import { personalityMetadata, personalityCharacter } from './cards/personality-identity.js';
 import {dragonBallEffects, dragonBallKey} from './dragon-ball-effects.js';
-import { activeMastery, activeSensei, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261209-availability';
+import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261209-availability';
 const require=(ok,message)=>{if(!ok)throw new Error(message);};
 const mp=p=>p.personalities[p.level-1];
 const state=p=>p.cardEffects||(p.cardEffects={uses:{},modifiers:[]});
@@ -190,6 +190,10 @@ function targetsForMove(g,job,op) {
   });
 }
 function performMove(g,job,op,key) {
+  if (op.target === 'opponent' && !op.cost && (op.to === 'discard' || op.to === 'removed') &&
+      (op.from === 'discard' || (op.from === 'deck' && op.edge === 'top'))) {
+    op = {...op, amount:opposingDiscardCount(g,1-job.owner,op.amount)};
+  }
   let candidates=targetsForMove(g,job,op),selected;if(op.amount===0)return true;
   if(op.cost)require(candidates.length>=op.amount,'Not enough cards to pay this cost.');
   if(op.random){const pool=[...candidates];selected=[];while(pool.length&&selected.length<op.amount)selected.push(pool.splice(Math.floor(Math.random()*pool.length),1)[0]);}

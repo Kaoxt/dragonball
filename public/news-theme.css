@@ -16,6 +16,7 @@
     --news-cut: polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);
   }
   html[data-site-variant=v3] body .site-header {
+    --nav-wordmark-height:19px;
     width:100%; max-width:none; margin:0 auto; border-radius:0;
     background:#070709;
     border-bottom:1px solid transparent;
@@ -25,10 +26,24 @@
   }
   html[data-site-variant=v3] .site-header-brush {display:none}
   html[data-site-variant=v3] body .site-header .brand-logo {width:125px;height:44px}
+  html[data-site-variant=v3] body .site-header nav>a:where(:has(> .nav-wordmark)) {
+    display:grid;grid-template-columns:max-content;
+  }
   html[data-site-variant=v3] body .site-header #site-navigation>a:has(.nav-wordmark) {position:relative;border-radius:0;box-shadow:none;background:transparent}
-  html[data-site-variant=v3] body .site-header #site-navigation>a .nav-wordmark {height:19px;width:auto;filter:none;transform:none}
-  html[data-site-variant=v3] body .site-header #site-navigation>a[aria-current=page]:has(.nav-wordmark)::after {content:"";position:absolute;bottom:0;left:9px;right:9px;height:4px;background:var(--news-red)}
+  html[data-site-variant=v3] body .site-header #site-navigation>a .nav-wordmark {height:var(--nav-wordmark-height);width:auto;filter:none;transform:none}
+  /* Side bearings from the 87-unit SVG viewBoxes. The line follows the lettering at every menu width. */
+  .site-header #site-navigation>a[aria-label="Arena"] {--ink-start:5;--ink-end:30}
+  .site-header #site-navigation>a:is([aria-label="Cards"],[aria-label="Circuit"]) {--ink-start:20}
+  .site-header #site-navigation>a[aria-label="Circuit"] {--ink-end:8}
+  html[data-site-variant=v3] body .site-header #site-navigation>a[aria-current=page]:has(.nav-wordmark)::after {
+    content:"";position:absolute;grid-column:1 / 2;bottom:0;height:4px;background:var(--news-red);
+    inset-inline-start:calc(var(--nav-wordmark-height) * var(--ink-start, 10) / 87 - 1px);
+    inset-inline-end:calc(var(--nav-wordmark-height) * var(--ink-end, 14) / 87);
+    pointer-events:none;
+  }
   html[data-site-variant=v3] body .site-header #site-navigation>a:focus-visible {outline:2px solid #fff;outline-offset:2px}
+  html[data-site-variant=v3] .site-header :is(.account-trigger-name,.account-loading-preview>span) {font-size:17px}
+  html[data-site-variant=v3] .site-header :is(.account-dropdown>summary,.account-loading-preview)>svg {width:22px;height:22px}
   /* Tint the shared portrait and landscape brushwork with the News charcoal. */
   html:root[data-site-variant=v3] body::before {
     background-color:#1c1e22;
@@ -231,14 +246,25 @@
     transform:perspective(90rem) rotateY(-6deg) rotateZ(1deg) skewX(-6deg) scale(.96,.84);
   }
   html[data-site-variant=v3] .home-page .news-action-link:any-link {
-    --news-action-edge:#fdb01c;
-    display:inline-flex;justify-content:center;align-items:center;
-    box-sizing:border-box;width:fit-content;max-width:100%;min-height:52px;padding:10px 18px;
-    border:2px solid var(--news-action-edge);border-radius:var(--action-radius);box-shadow:none;
-    background:#000;color:#fff;text-decoration:none;text-shadow:none;text-transform:none;
+    --news-action-offset:4px;--news-action-edge:#fdb01c;
+    --news-cut:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px);
+    position:relative;isolation:isolate;display:inline-flex;justify-content:center;align-items:center;
+    box-sizing:border-box;width:fit-content;max-width:100%;min-height:52px;
+    /* Keep 18px on both sides of the label inside the black face. */
+    padding:9px calc(18px + var(--news-action-offset)) 13px 18px;
+    background:transparent;color:#fff;text-decoration:none;text-shadow:none;text-transform:none;
     font:800 1.05rem/1.2 var(--font-ui),sans-serif;
   }
   html[data-site-variant=v3] .home-page .latest-all-news:any-link {--news-action-edge:var(--news-red)}
+  .news-action-link::before,.news-action-link::after {
+    content:'';position:absolute;clip-path:var(--news-cut);
+  }
+  .news-action-link::before {
+    inset:0 var(--news-action-offset) var(--news-action-offset) 0;z-index:-1;background:#000;
+  }
+  .news-action-link::after {
+    inset:var(--news-action-offset) 0 0 var(--news-action-offset);z-index:-2;background:var(--news-action-edge);
+  }
   html[data-site-variant=v3] .home-page .news-action-link:any-link:focus-visible {outline:2px solid var(--news-action-edge);outline-offset:3px}
   /* Anchor the readouts to opposite corners of the playing surface, above the two hands. */
   @media (min-width:1001px) {
@@ -475,13 +501,19 @@
   .home-page .latest-status {margin:12px 0}
   html[data-site-variant=v3] .home-page .latest-carousel [hidden],.latest-more[hidden] {display:none}
   @media(min-width:900px) and (orientation:landscape),(min-width:1201px) {
-    html[data-site-variant=v3] body .site-header {height:64px;justify-content:flex-start;padding-inline:clamp(12px,calc(15vw - 135px),96px);gap:clamp(8px,1.4vw,22px)}
+    html[data-site-variant=v3] body .site-header {--nav-wordmark-height:clamp(17px,1.6vw,25px);height:64px;justify-content:flex-start;padding-inline:clamp(12px,calc(15vw - 135px),96px);gap:clamp(8px,1.4vw,22px)}
     html[data-site-variant=v3] body .site-header .brand-logo {width:clamp(108px,12vw,152px);height:52px}
     html[data-site-variant=v3] body .site-header #site-navigation {flex:1;justify-content:flex-start;gap:clamp(3px,.65vw,11px)}
-    html[data-site-variant=v3] body .site-header .account-nav-actions {margin-inline-start:auto}
-    html[data-site-variant=v3] body .site-header .brand {padding-right:clamp(8px,1.3vw,20px);border-right:1px solid #686a6e}
+    html[data-site-variant=v3] body .site-header .brand,
+    html[data-site-variant=v3] body .site-header #site-navigation>.account-nav-actions,
+    html[data-site-variant=v3] body .site-header #site-navigation:not(:has(> .account-nav-actions))::after {
+      border-color:transparent;
+      background:linear-gradient(#58585b,#58585b) left center / 1px 34px no-repeat;
+    }
+    html[data-site-variant=v3] body .site-header #site-navigation>.account-nav-actions,
+    html[data-site-variant=v3] body .site-header #site-navigation:not(:has(> .account-nav-actions))::after {margin-inline-start:auto}
+    html[data-site-variant=v3] body .site-header .brand {padding-right:clamp(8px,1.3vw,20px);border-right:1px solid transparent;background-position:right center}
     html[data-site-variant=v3] body .site-header #site-navigation>a:has(.nav-wordmark) {min-height:48px;padding-inline:clamp(3px,.5vw,8px)}
-    html[data-site-variant=v3] body .site-header #site-navigation>a .nav-wordmark {height:clamp(17px,1.6vw,25px)}
   }
   @media(max-width:800px) {
     .latest-arena {
@@ -492,7 +524,7 @@
     .latest-arena-copy p {margin-bottom:clamp(8px,2vw,16px);font-size:clamp(14px,2.3vw,18px);line-height:1.35}
     .latest-arena-board {transform:perspective(90rem) rotateY(-4deg) skewX(-3deg) scale(.97,.86)}
     html[data-site-variant=v3] .home-page .latest-arena-action:any-link {
-      min-height:44px;padding-block:9px;font-size:clamp(.8rem,2.2vw,1.05rem);text-align:center;
+      min-height:44px;padding-block:7px 11px;font-size:clamp(.8rem,2.2vw,1.05rem);text-align:center;
     }
   }
   @media(max-width:620px) {
@@ -512,6 +544,7 @@
   -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
  }
  @media(max-width:899px),(max-width:1200px) and (orientation:portrait){
+  html[data-site-variant=v3] .site-header .account-menu-profile strong {font-size:17px}
   html:root[data-site-variant=v3] body .site-header #site-navigation {
    background:var(--account-menu-surface);border:1px solid #393a40;border-radius:0;
    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
