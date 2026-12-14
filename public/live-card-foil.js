@@ -1,5 +1,11 @@
 import {prepareSilver, drawSilver} from './silver-foil.js';
 
+function reflectionStrength(x = 0, y = 0) {
+  // The 30-degree viewer reaches its full silver finish at 2.1 degrees.
+  const t = Math.min(1, Math.hypot(x, y) / 0.07);
+  return 0.22 + 0.78 * t * t * (3 - 2 * t);
+}
+
 export function createLiveFoil(image, effects) {
   const doc = image.ownerDocument;
   const canvas = doc.createElement('canvas');
@@ -21,6 +27,7 @@ export function createLiveFoil(image, effects) {
     if (!plate || effects.hidden || doc.hidden) return;
     if (currentX === drawnX && currentY === drawnY) return;
     drawSilver(plate, frame.data, currentX, currentY, true);
+    canvas.style.opacity = reflectionStrength(currentX, currentY);
     context.putImageData(frame,0,0);
     drawnX=currentX; drawnY=currentY; lastPaint=performance.now(); canvas.hidden=false;
   }
@@ -90,6 +97,8 @@ export async function silverDownload(card, x, y) {
   const compressed = new Response(compression.readable).arrayBuffer();
   const writer = compression.writable.getWriter();
   const stride = width*4;
+  const strength = reflectionStrength(x, y);
+  const reflected = strength < 1 ? new Uint8ClampedArray(stride * canvas.height) : null;
   let plate;
   try {
     for (let row=0; row<height; row+=canvas.height) {
@@ -98,7 +107,13 @@ export async function silverDownload(card, x, y) {
       context.drawImage(source,0,row,width,rows,0,0,width,rows);
       const strip = context.getImageData(0,0,width,rows);
       plate = prepareSilver(card,strip.data,width,height,row,plate);
-      drawSilver(plate,strip.data,x,y);
+      drawSilver(plate,reflected ?? strip.data,x,y);
+      if (reflected) {
+        // Composite over the original print just as the viewer does with canvas opacity.
+        for (let i = 0; i < strip.data.length; i++) {
+          strip.data[i] += strength * (reflected[i] - strip.data[i]);
+        }
+      }
       const scanlines = new Uint8Array((stride+1)*rows);
       for (let line=0;line<rows;line++) {
         const start = line*stride, target = line*(stride+1);
