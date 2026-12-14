@@ -97,6 +97,7 @@ for (const owner of [0,1]) test('combat entry names seat ' + owner + ' before ei
    const cue=page.locator('#arena-combat-declaration');
    await expect(cue).toBeVisible();await expect(cue).toHaveText(name+' is entering combat');
    await expect(cue).toHaveAttribute('data-side',owner===seat?'self':'opponent');
+   expect(await cue.evaluate(el=>getComputedStyle(el).outlineStyle)).toBe('none');
    expect(await cue.locator('div').evaluate(el=>getComputedStyle(el,'::before').maskImage)).toContain('matchup-sweep.svg');
    if (owner===1) expect(await cue.locator('div').evaluate(el=>getComputedStyle(el).animationName)).toBe('none');
   }));
