@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 0 1040 320" preserveAspectRatio="none">
+  <!-- One loaded brush, climbing into a rounded shoulder and breaking into bristles on the return. -->
+  <defs>
+    <filter id="dry-edge" x="-2%" y="-3%" width="104%" height="106%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".15 .38" numOctaves="2" seed="12" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g fill="white" filter="url(#dry-edge)">
+    <path d="M-24 211C154 114 452 36 706 15C823 5 912 11 968 39C992 51 1001 70 1002 91C1005 128 980 157 941 179L952 169C934 179 909 194 876 204L884 198C841 215 803 221 770 224L783 218C668 230 552 227 411 242C293 255 155 278 57 309L95 292L19 314L85 285L43 297L122 269L67 286C124 261 205 239 275 218C174 241 76 267 5 293L37 277L-12 293L68 259L12 276L132 226L66 245L154 212C81 229 33 244-14 262L43 233L-20 255L87 209L19 228L137 181C70 200 24 216-18 235L24 214L-20 230L95 180Z"/>
+    <path d="M-12 205C102 147 263 90 411 59C258 97 120 147 29 188L64 171Z"/>
+    <path d="M116 148C279 78 538 17 724 10C560 21 365 63 220 112Z"/>
+    <path d="M806 10C857 10 920 20 946 35L927 29Q871 13 806 10Z"/>
+    <path d="M-10 280C61 249 151 219 209 207C135 230 55 258-10 285Z"/>
+    <path d="M-8 306C68 276 126 258 210 237C131 260 61 287-8 309Z"/>
+    <path d="M15 318C67 296 116 279 168 266L96 291L109 285Z"/>
+    <path d="M12 252Q76 220 143 199Q64 229 12 254ZM9 279Q47 262 86 250L21 276ZM73 300Q119 282 150 275L82 299Z"/>
+    <path d="M281 92Q383 58 477 43L434 49Q359 67 281 92ZM861 17Q922 20 961 45Q912 21 861 19Z"/>
+    <path d="M134 294C197 271 264 255 329 246C259 259 201 276 134 294Z"/>
+  </g>
+</svg>

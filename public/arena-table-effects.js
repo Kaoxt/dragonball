@@ -8,6 +8,11 @@ const ownHandCard = (owner, uid) => document.querySelector(`#hand [data-card="${
 const arrivalDuration = 255, flipDuration = 240, landingDuration = 280;
 const normalHold = 800, artworkWait = 4000;
 const draws = new Set();
+const afterDraws = [];
+export function afterTableDraws(run) {
+  if (draws.size) afterDraws.push(run);
+  else run();
+}
 let lastVersion = -1, viewingSeat = -1, centerJob, noticeTimer;
 let viewportFrame = 0;
 
@@ -61,6 +66,7 @@ function clearDraw(state) {
     const layer = byId('arena-draw-layer');
     layer.hidePopover?.();
     layer.hidden = true;
+    for (const run of afterDraws.splice(0)) queueMicrotask(run);
   }
 }
 function clearEffects() {

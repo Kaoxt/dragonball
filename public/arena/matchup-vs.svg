@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 250 154" role="img" aria-label="VS">
+  <defs>
+    <linearGradient id="metal" x1=".23" y1="0" x2=".68" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fffde5"/><stop offset=".16" stop-color="#ffdb66"/><stop offset=".33" stop-color="#fff3ab"/>
+      <stop offset=".50" stop-color="#ffcf28"/><stop offset=".69" stop-color="#ffb006"/><stop offset=".78" stop-color="#ff8505"/><stop offset="1" stop-color="#dc380a"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".31" y2="1">
+      <stop stop-color="#fffad9"/><stop offset=".29" stop-color="#bcb4a4"/><stop offset=".48" stop-color="#fff6cd"/>
+      <stop offset=".71" stop-color="#856849"/><stop offset="1" stop-color="#e7cc89"/>
+    </linearGradient>
+    <linearGradient id="ring" x2=".85" y2="1">
+      <stop stop-color="#fff8bd"/><stop offset=".23" stop-color="#edaa28"/><stop offset=".4" stop-color="#765023"/>
+      <stop offset=".61" stop-color="#fff7bc"/><stop offset=".82" stop-color="#e59c12"/><stop offset="1" stop-color="#614523"/>
+    </linearGradient>
+    <g id="letters">
+      <!-- The V has a short hooked entry and a long, rising exit. -->
+      <path d="M47 53Q59 42 71 45Q79 47 78 55L73 61Q71 76 74 91Q96 53 119 30Q127 22 138 23L135 30L141 27Q113 56 93 91L80 113L83 114L73 122Q67 128 61 122Q54 113 55 92L56 62Q53 56 47 58Z"/>
+      <path d="M205 36Q193 26 169 32Q145 37 127 55Q115 68 119 78Q122 85 140 85L159 85Q146 99 119 110L122 105Q107 110 103 118Q102 125 109 127Q130 131 158 115Q180 103 188 89Q194 76 182 69Q175 66 158 68L143 70Q157 55 179 48Q192 44 193 50L188 59Q198 57 205 47Q209 41 205 36Z"/>
+    </g>
+  </defs>
+  <!-- Broken ink and metallic arcs form the halo behind the lettering. -->
+  <path fill="#151216" d="M24 94L7 99L27 86L12 88L31 78Q42 42 81 29L65 28L98 21Q144 7 182 24Q210 32 221 61L232 53L224 69L238 66L225 80L246 78L226 89L238 92L215 100Q194 124 159 132L175 133L139 137Q94 147 55 129L59 137L44 125L32 126L38 118L13 119L29 109L5 109Z"/>
+  <path fill="url(#ring)" d="M25 88Q34 42 96 23Q152 7 189 28Q141 11 93 31Q51 48 32 77L36 73ZM30 97Q40 119 76 131Q36 125 21 108L27 109L18 96ZM184 27Q222 41 224 68Q225 96 197 112Q219 90 216 69Q213 45 184 27ZM211 106Q179 134 123 137Q175 131 198 112Z"/>
+  <path fill="#fff4c6" d="M54 44Q89 18 133 18Q93 20 54 44ZM207 49Q216 60 216 70L212 62ZM31 111L49 123L33 116Z"/>
+  <g fill="#b88a44"><path d="M16 78L25 72L21 78ZM18 122L29 117L25 122ZM218 111L233 103L224 110ZM230 57L239 49L234 56ZM78 24L86 19L94 18Z"/></g>
+  <g fill="#d3c7b1">
+    <path d="M18 86l8-6-3 5-6 3ZM8 104l11-5-4 4ZM21 115l7-4-3 4ZM232 78l8-6-4 5ZM223 103l8-5-4 4Z"/>
+  </g>
+  <g stroke-linejoin="round" paint-order="stroke fill">
+    <use xlink:href="#letters" fill="#191319" stroke="#20191b" stroke-width="13" transform="translate(0 3)"/>
+    <use xlink:href="#letters" fill="#21191a" stroke="url(#rim)" stroke-width="9"/>
+    <use xlink:href="#letters" fill="url(#metal)" stroke="#211819" stroke-width="5.5"/>
+  </g>
+  <path fill="#fff7c4" d="M51 53Q66 42 74 49Q64 46 56 54ZM82 89Q99 57 120 34L130 29Q109 48 82 89ZM132 56Q151 36 177 34Q155 39 132 56Z"/>
+  <path fill="#ffd73d" d="M109 120Q128 122 154 107Q132 124 112 124ZM63 114L68 120L73 118L68 124Z"/>
+</svg>
