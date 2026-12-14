@@ -6,6 +6,8 @@ const framedCovers = new Map([
   'super-17-saga', 'shadow-dragon-saga', 'lost-episodes-saga'
 ].map(slug => [`/assets/sets/${slug}-cover.webp`, `/assets/sets/framed/${slug}-cover.webp`]));
 
+const earlyCoverLabels = new Set(['saiyan-saga', 'frieza-saga', 'trunks-saga', 'androids-saga', 'cell-saga']);
+
 function setTileHTML(set, eager) {
   const framed = set.cover && framedCovers.get(set.cover.split('?')[0]);
   const image = framed || set.cover || set.image;
@@ -14,8 +16,11 @@ function setTileHTML(set, eager) {
   const sizes = '(max-width:650px) 46vw, (max-width:1050px) 23vw, 260px';
   const responsive = set.cover ? ` srcset="${escapeHTML(image)} 424w, ${escapeHTML(image.replace('-cover.webp','-cover-large.webp'))} 848w" sizes="${sizes}"` : '';
   const artwork = image ? `<img src="${escapeHTML(image)}"${responsive} alt="" width="${set.cover?424:2277}" height="${height}" loading="${eager?'eager':'lazy'}" decoding="async">` : `<span class="set-tile-label">${escapeHTML(set.name)}</span>`;
+  const label = set.cover && earlyCoverLabels.has(set.slug)
+    ? `<img class="set-cover-label" src="/assets/sets/early-cover-labels.svg#${set.slug}" alt="" width="848" height="160" decoding="async">`
+    : '';
   const count = set.comingSoon ? 'Coming soon' : `${set.count} cards`;
-  return `<a class="set-tile" href="${escapeHTML(set.path)}" aria-label="${escapeHTML(set.name)}, ${count}"><span class="set-tile-art${cover}">${artwork}</span><h3>${escapeHTML(set.name)}</h3><p>${count}</p></a>`;
+  return `<a class="set-tile" href="${escapeHTML(set.path)}" aria-label="${escapeHTML(set.name)}, ${count}"><span class="set-tile-art${cover}">${artwork}${label}</span><h3>${escapeHTML(set.name)}</h3><p>${count}</p></a>`;
 }
 
 export function setDirectoryHTML(sets) {

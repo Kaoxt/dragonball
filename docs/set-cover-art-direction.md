@@ -1,6 +1,6 @@
 # Set cover art direction
 
-Updated December 10, 2026 for the OCG set covers.
+Updated December 14, 2026 for the OCG set covers.
 
 These rules apply to the illustrated set-selection covers on the Cards page. They do not change the typography or artwork of individual playable cards.
 
@@ -8,7 +8,9 @@ These rules apply to the illustrated set-selection covers on the Cards page. The
 
 Use each original Score booster or box as the reference for its set-name wordmark: wording, case, glyph shapes, slant, tracking, outlines, colors, line breaks, relative word sizes and prominence. The earlier equal-size, single-line title treatment is superseded. Do not force every set into the same font, cap height, width or rounded title pill.
 
-Early-set titles can remain compact on slim black bars. Later sets retain their larger illustrated wordmarks and stacked layouts. In particular, Cell Games must be noticeably larger and more elaborate than Saiyan Saga. Preserve smaller "saga" lettering where that is part of the original logo. The consistency comes from the cover proportions and presentation; it must not erase a set's identity.
+Saiyan Saga through Cell Saga share one centered, rounded black bar in the gallery. The five outlined booster titles share a 33-unit capital height and baseline in the 848-unit cover width. The bar is 802 units wide and 75 units high, with its outer edge 41 units above the bottom. Edit the five named views in `public/assets/sets/early-cover-labels.svg` together when adjusting these dimensions. Each view retains its own wording, glyphs and border color. Later sets retain their larger illustrated wordmarks and stacked layouts. In particular, Cell Games must be noticeably larger and more elaborate than Saiyan Saga. Preserve smaller "saga" lettering where that is part of the original logo. The consistency comes from the cover proportions and presentation; it must not erase a set's identity.
+
+The original responsive WebPs supply the cover artwork. The shared SVG contains the editable border, original outlined lettering and two masked artwork patches for the exposed edges on Saiyan and Cell. Rendered comparisons at 424 and 848 pixels wide found zero changed pixels outside the old and new label regions on all five covers.
 
 | Cover | Booster lettering to preserve |
 | --- | --- |
