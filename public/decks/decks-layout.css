@@ -317,7 +317,7 @@ body.deck-builder #deck-workspace .builder-toolbar .deck-action { padding: 10px 
   }
   .deck-builder #deck-workspace .mobile-tabs :is(#cards-tab,#deck-tab)[aria-pressed=true] { color: white; }
   .deck-builder #deck-workspace .mobile-tabs [aria-pressed=true]::after {
-    content: ""; position: absolute; bottom: 5px; width: 72px; height: 3px;
+    content: ""; position: absolute; inset: -1px 0 auto; height: 3px;
     background: var(--site-nav-outline,#b50d1b);
   }
   .deck-builder #deck-workspace .mobile-tabs button:focus-visible { outline-offset: -3px; }

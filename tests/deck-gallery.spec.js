@@ -56,18 +56,20 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
  await expect.poll(()=>page.locator('#builder-cover img').evaluate(img=>img.complete&&img.naturalWidth>0)).toBe(true);
  await page.screenshot({path:`test-results/decks-builder-${width}.png`,fullPage:true});
  if(width<=1000){
-  const underline=id=>page.locator(id).evaluate(el=>{
+  const indicator=id=>page.locator(id).evaluate(el=>{
    const line=getComputedStyle(el,'::after');
-   return [getComputedStyle(el).backgroundColor,line.height,line.backgroundColor];
+   const tab=el.getBoundingClientRect(),bar=el.parentElement.getBoundingClientRect();
+   return {color:line.backgroundColor,height:line.height,width:parseFloat(line.width),
+    top:tab.top+parseFloat(line.top)-bar.top,left:tab.left+parseFloat(line.left)-bar.left};
   });
-  const selected=['rgba(0, 0, 0, 0)','3px','rgb(181, 13, 27)'];
-  expect(await underline('#deck-tab')).toEqual(selected);
-  expect(await underline('#cards-tab')).not.toEqual(selected);
+  const selected={color:'rgb(181, 13, 27)',height:'3px',width:width/2,top:0};
+  expect(await indicator('#deck-tab')).toEqual({...selected,left:0});
+  expect((await indicator('#cards-tab')).color).not.toBe(selected.color);
   await page.locator('#cards-tab').click();
   await expect(page.locator('#browse-panel')).toBeVisible();
   await expect(page.locator('#deck-panel')).toBeHidden();
-  expect(await underline('#cards-tab')).toEqual(selected);
-  expect(await underline('#deck-tab')).not.toEqual(selected);
+  expect(await indicator('#cards-tab')).toEqual({...selected,left:width/2});
+  expect((await indicator('#deck-tab')).color).not.toBe(selected.color);
  }
  await page.locator('#destination').selectOption('mastery');
  await expect(page.locator('#type')).toHaveValue('Mastery');
