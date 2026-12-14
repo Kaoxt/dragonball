@@ -37,8 +37,8 @@
   .site-header #site-navigation>a[aria-label="Circuit"] {--ink-end:8}
   html[data-site-variant=v3] body .site-header #site-navigation>a[aria-current=page]:has(.nav-wordmark)::after {
     content:"";position:absolute;grid-column:1 / 2;bottom:0;height:4px;background:var(--news-red);
-    inset-inline-start:calc(var(--nav-wordmark-height) * var(--ink-start, 10) / 87 - 1px);
-    inset-inline-end:calc(var(--nav-wordmark-height) * var(--ink-end, 14) / 87);
+    inset-inline-start:calc(var(--nav-wordmark-height) * var(--ink-start, 10) / 87 + .25px);
+    inset-inline-end:calc(var(--nav-wordmark-height) * var(--ink-end, 14) / 87 + .25px);
     pointer-events:none;
   }
   html[data-site-variant=v3] body .site-header #site-navigation>a:focus-visible {outline:2px solid #fff;outline-offset:2px}
@@ -166,7 +166,6 @@
   .home-page .forum-post-image[href="/api/forum/images/58cafd4e-c156-48fc-a53d-96b3ce890d89"]::after,
   .news-mockup::after {content:"";position:absolute;inset:0;pointer-events:none;background:var(--stock-edges) center/cover no-repeat}
   .mockup-feature {--stock-edges:url('/assets/news/alternate/feature-edges.svg')}
-  .mockup-cards {--stock-edges:url('/assets/news/alternate/cards-edges.svg')}
   .mockup-decks {--stock-edges:url('/assets/news/alternate/decks-edges.svg')}
   .latest-panel {
     --news-dots:url('/assets/news/alternate/news-halftone.svg?v=soft-corners-6') right top / clamp(455px,60%,850px) auto no-repeat;
@@ -219,7 +218,7 @@
       min-height:0;
     }
   }
-  .latest-story h3,.latest-tiles strong,.latest-discord strong,.latest-arena h2,.latest-hub h2,.latest-archive-heading h2 {font-family:var(--font-ui),sans-serif;font-weight:800;font-style:italic;color:#fff;letter-spacing:-.035em;line-height:1.12}
+  .latest-story h3,.latest-tiles strong,.latest-discord strong,.latest-arena h2,.latest-archive-heading h2 {font-family:var(--font-ui),sans-serif;font-weight:800;font-style:italic;color:#fff;letter-spacing:-.035em;line-height:1.12}
   .latest-story h3 {font-size:clamp(18px,2.1vw,30px);margin:16px 12px}
   .latest-track .latest-story h3 {
     margin:clamp(8px,1vw,13px) clamp(10px,1.5vw,18px) 5px;
@@ -489,9 +488,7 @@
     html[data-site-variant=v3] #arena-matchup .matchup-banner>span {grid-area:3/1;margin:0}
     html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .matchup-banner {padding-block:16px}
   }
-  .latest-hub h2 {display:flex;align-items:center;justify-content:center;gap:16px;margin:30px 0 20px;font-size:clamp(26px,3vw,44px);text-align:center}
-  .latest-hub h2::before,.latest-hub h2::after {content:'';height:2px;flex:1;background:linear-gradient(90deg,transparent,var(--news-red))}
-  .latest-hub h2::after {transform:scaleX(-1)}
+  .latest-hub .latest-heading {margin:30px 0 20px;line-height:0;text-align:left}
   .latest-tiles,.latest-archive-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
   .latest-tiles>a {padding:1px 1px 16px}
   .latest-tiles .news-forums-art {display:block}
@@ -508,10 +505,6 @@
   .latest-discord-art {
     position:relative;display:grid;place-items:center;
     background:url('/assets/news/alternate/discord-brush.svg') center/100% 100% no-repeat;
-  }
-  .latest-discord-art::after {
-    content:"";position:absolute;right:4%;top:10%;bottom:10%;width:1px;
-    background:#807f90;transform:skewX(-16deg);
   }
   .latest-discord-art img {display:block;width:44%;max-width:7.5rem;height:auto}
   .latest-discord-copy {
