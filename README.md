@@ -38,6 +38,8 @@ The existing `dragonball` Worker serves [dragonballocg.com](https://dragonballoc
 
 ### Publish a site update
 
+For routine website UI changes requested by the site owner, deploy and verify the change as part of the request unless the owner asks for a preview or a hold. Run the relevant tests first, then follow the release steps below without waiting for a separate deployment request.
+
 1. Commit the reviewed source changes to `main`.
 2. Wait for **Security checks**. Routine UI changes reuse the verified artwork audit when every protected input matches. Application tests, the dependency audit, Wrangler checks and CodeQL still run. Artwork, card data, core rules, dependencies, tests and unknown paths require a full audit, as does a missing cache.
 3. **Publish Cloudflare package** creates the small production commit after the checks pass. It rejects superseded source commits; never edit the generated branch directly or merge `main` into it.

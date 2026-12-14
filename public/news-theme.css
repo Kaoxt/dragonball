@@ -231,14 +231,25 @@
     transform:perspective(90rem) rotateY(-6deg) rotateZ(1deg) skewX(-6deg) scale(.96,.84);
   }
   html[data-site-variant=v3] .home-page .news-action-link:any-link {
-    --news-action-edge:#fdb01c;
-    display:inline-flex;justify-content:center;align-items:center;
-    box-sizing:border-box;width:fit-content;max-width:100%;min-height:52px;padding:10px 18px;
-    border:2px solid var(--news-action-edge);border-radius:var(--action-radius);box-shadow:none;
-    background:#000;color:#fff;text-decoration:none;text-shadow:none;text-transform:none;
+    --news-action-offset:4px;--news-action-edge:#fdb01c;
+    --news-cut:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px);
+    position:relative;isolation:isolate;display:inline-flex;justify-content:center;align-items:center;
+    box-sizing:border-box;width:fit-content;max-width:100%;min-height:52px;
+    /* Keep 18px on both sides of the label inside the black face. */
+    padding:9px calc(18px + var(--news-action-offset)) 13px 18px;
+    background:transparent;color:#fff;text-decoration:none;text-shadow:none;text-transform:none;
     font:800 1.05rem/1.2 var(--font-ui),sans-serif;
   }
   html[data-site-variant=v3] .home-page .latest-all-news:any-link {--news-action-edge:var(--news-red)}
+  .news-action-link::before,.news-action-link::after {
+    content:'';position:absolute;clip-path:var(--news-cut);
+  }
+  .news-action-link::before {
+    inset:0 var(--news-action-offset) var(--news-action-offset) 0;z-index:-1;background:#000;
+  }
+  .news-action-link::after {
+    inset:var(--news-action-offset) 0 0 var(--news-action-offset);z-index:-2;background:var(--news-action-edge);
+  }
   html[data-site-variant=v3] .home-page .news-action-link:any-link:focus-visible {outline:2px solid var(--news-action-edge);outline-offset:3px}
   /* Anchor the readouts to opposite corners of the playing surface, above the two hands. */
   @media (min-width:1001px) {
@@ -492,7 +503,7 @@
     .latest-arena-copy p {margin-bottom:clamp(8px,2vw,16px);font-size:clamp(14px,2.3vw,18px);line-height:1.35}
     .latest-arena-board {transform:perspective(90rem) rotateY(-4deg) skewX(-3deg) scale(.97,.86)}
     html[data-site-variant=v3] .home-page .latest-arena-action:any-link {
-      min-height:44px;padding-block:9px;font-size:clamp(.8rem,2.2vw,1.05rem);text-align:center;
+      min-height:44px;padding-block:7px 11px;font-size:clamp(.8rem,2.2vw,1.05rem);text-align:center;
     }
   }
   @media(max-width:620px) {
