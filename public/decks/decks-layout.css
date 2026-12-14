@@ -315,7 +315,8 @@ body.deck-builder #deck-workspace .builder-toolbar .deck-action { padding: 10px 
     min-height: 56px; padding: 0; position: relative; background: transparent;
     border: 0; border-radius: 0; color: #bfc6cb; font-size: 16px; font-weight: 600;
   }
-  .deck-builder #deck-workspace .mobile-tabs :is(#cards-tab,#deck-tab)[aria-pressed=true] { color: white; }
+  .deck-builder #deck-workspace .mobile-tabs :is(#cards-tab,#deck-tab)[aria-pressed=true] { background: #111519; color: white; }
+  body.deck-builder:has(#deck-workspace:not([hidden]) #builder-view:not([hidden])) > .site-footer { display: none; }
   .deck-builder #deck-workspace .mobile-tabs [aria-pressed=true]::after {
     content: ""; position: absolute; inset: -1px 0 auto; height: 3px;
     background: var(--site-nav-outline,#b50d1b);

@@ -17,7 +17,7 @@ export function setupArenaFullscreen(layoutTable) {
     root.classList.toggle('arena-expanded', open);
     const exitLabel = nativeElement() === root ? 'Exit Full Screen' : 'Exit Expanded View';
     for (const button of buttons) {
-      const label = open ? exitLabel : nativeRequest() ? 'Full Screen' : 'Expand Arena';
+      const label = open ? exitLabel : 'Full Screen';
       button.querySelector('.fullscreen-label').textContent = label;
       button.setAttribute('aria-label', label); button.setAttribute('aria-pressed', String(open)); button.title = label;
     }

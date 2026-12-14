@@ -43,7 +43,11 @@ function combatText(card, zone) {
   return cardRules(card);
 }
 export function attackPower(card, zone) {
-  const rules = combatText(card, zone);
+  let rules = combatText(card, zone);
+  // CA7 prints a quoted HIT before a separately identified attack.
+  if (rules && card.id === 'cosmic-anthology-ca7-zarbon') {
+    rules = byId.get(card.id).powers.find(power => power.type === 'Attack').text;
+  }
   // A reference to a later attack, HIT effect or damage modifier isn't an attack declaration.
   const match = rules.match(/(?:^|[.!?:)]\s*)(?:(focused|unstoppable) )?(physical|energy) attack\b/i)
     || rules.match(/\b(?:you may |may also |to )perform an? (?:(focused|unstoppable) )?(physical|energy) attack\b(?=[^.]*\.\s*DAMAGE:)/i);

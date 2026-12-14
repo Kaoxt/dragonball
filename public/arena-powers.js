@@ -5,7 +5,7 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
   panel.className = 'arena-power-response';
   panel.hidden = true;
   panel.setAttribute('aria-live', 'polite');
-  $('turn-bar').after(panel);
+  document.querySelector('.shared-playmat').before(panel);
   let currentId = null,
     selected = new Set(),
     query = '',

@@ -161,10 +161,48 @@ body .account-page .account-card .avatar-crop-zoom{display:grid;grid-template-co
 body .account-page .account-card .avatar-crop-zoom input{grid-column:1/-1;min-height:32px;padding:0;accent-color:#c14954;cursor:pointer}
 @media(max-width:420px){body .account-page .account-avatar-form{grid-template-columns:1fr}.avatar-crop-frame{max-width:none}}
 
-body .account-page .card-view-choices{display:flex;flex-wrap:wrap;gap:10px;border:0;padding:0;margin:0}
-body .account-page .card-view-choices label{display:flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;cursor:pointer;background:var(--panel,#231d20);border:1px solid #786b70;border-radius:6px}
-body .account-page .card-view-choices label:has(input:checked){border:2px solid #e1525a;padding:7px 15px 7px 9px}
-body .account-page .card-view-choices input[type=radio]{width:18px;height:18px;min-height:18px;accent-color:#c3303a}
-.card-view-choices img{border-radius:3px;object-fit:contain}
-#card-view-help{margin:-4px 0 14px}
-#card-view .account-status:empty{display:none}
+body .account-page .settings-heading { margin:0 0 20px; }
+body .account-page .settings-heading h1 { font-size:clamp(26px,4vw,36px); }
+.settings-layout {
+ display:grid; grid-template-columns:minmax(160px,27%) minmax(0,1fr);
+ border:1px solid #393e44; border-radius:10px; overflow:clip; background:#191d21;
+}
+.settings-nav { display:flex; flex-direction:column; gap:3px; padding:10px; background:#202429; border-right:1px solid #393e44; }
+body .account-page .settings-nav a {
+ display:flex; align-items:center; min-height:44px; padding:8px 14px;
+ border-radius:6px; color:#c3c9ce; font-weight:600; font-size:14px; text-decoration:none;
+}
+body .account-page .settings-nav a:hover { background:#2a3036; color:#fff; }
+body .account-page .settings-nav a[aria-current=page] { color:white; background:#333940; box-shadow:inset 3px 0 var(--action-red,#b50d1b); }
+.settings-content { min-width:0; }
+#account-content .settings-content > .account-card {
+ margin:0; padding:clamp(16px,3vw,30px); border:0; border-radius:0; box-shadow:none; background:transparent;
+}
+.settings-content > [hidden] { display:none; }
+.settings-content h2 { padding-bottom:16px; border-bottom:1px solid #393e44; }
+.settings-identity { display:flex; align-items:center; gap:12px; overflow-wrap:anywhere; }
+.settings-identity img { width:48px; height:48px; border-radius:50%; object-fit:cover; }
+body .account-page .settings-identity p { margin:2px 0 0; color:#bcc4ca; }
+body .account-page .settings-content .account-links { margin:20px 0 0; }
+body .account-page .settings-content .account-links a { color:#e0e4e7; text-decoration:underline; text-underline-offset:3px; }
+body .account-page #card-view .settings-toggle {
+ display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:44px; cursor:pointer;
+}
+body .account-page #classic-artwork {
+ appearance:none; position:relative; box-sizing:border-box; flex:none; width:46px; height:26px; min-height:26px;
+ margin:0; padding:2px; border:1px solid #788088; border-radius:20px; background:#363c42; cursor:pointer;
+}
+body .account-page #classic-artwork::before {
+ content:""; display:block; width:20px; height:20px; border-radius:50%; background:#fff; box-shadow:0 1px 3px #0006;
+}
+body .account-page #classic-artwork:checked { background:var(--action-red,#b50d1b); border-color:#c44d55; }
+body .account-page #classic-artwork:checked::before { transform:translateX(20px); }
+body .account-page #classic-artwork:focus-visible, .settings-nav a:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+body .account-page #classic-artwork:disabled { cursor:wait; opacity:.7; }
+body .account-page #card-view-help { font-size:14px; color:#bbc3cb; line-height:1.5; margin:4px 0 0; }
+#card-view .account-status:empty { display:none; }
+@media(max-width:600px){
+ .settings-layout { grid-template-columns:minmax(0,1fr); }
+ .settings-nav { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2px; border-right:0; border-bottom:1px solid #393e44; }
+ body .account-page .settings-nav a { padding:8px 6px; justify-content:center; font-size:13px; }
+}

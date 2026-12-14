@@ -265,47 +265,59 @@ body.arena-table-page .shared-playmat :is(
  .arena-table-page .lobby-deck-actions #lobby-import{min-height:36px;padding:7px 10px;margin:0;font-size:12px}
  .arena-table-page .lobby-deck-actions a{font-size:12px;color:#eee;text-decoration:underline;text-underline-offset:3px}
  .arena-table-page .lobby-deck-picker #lobby-deck-status{font-size:12px;line-height:1.4;margin:8px 0 0}
- html:root[data-site-variant=v3] body.arena-table-page .turn-bar{
-  display:flex!important;align-items:center;justify-content:space-between;flex-wrap:nowrap;
-  gap:8px;margin:0 0 6px;padding:7px 10px;border-radius:0;
+ /* Anchor commands at the seam between the fields, even when cards change their height. */
+ .mat-controls {position:relative;height:0;z-index:4;pointer-events:none}
+ .mat-controls :is(button,select,label) {pointer-events:auto}
+ .arena-table-page .mat-controls :is(#turn-bar,#setup-bar) {
+   position:absolute;inset-inline:0;top:0;transform:translateY(-50%);
+   display:flex;align-items:center;justify-content:space-between;gap:6px;
+   padding:0;margin:0;border:0;background:none;box-shadow:none;
  }
- html:root[data-site-variant=v3] body.arena-table-page .turn-bar>#setup-bar{
-  display:flex;flex:1;flex-wrap:wrap;align-items:center;gap:6px 10px;
-  border:0;padding:0;margin:0;background:transparent;box-shadow:none;min-width:0;
+ .arena-table-page .mat-controls :is(#turn-bar,#setup-bar)[hidden] {display:none}
+ .mat-controls #setup-bar>:last-child {margin-inline-start:auto}
+ .mat-controls .turn-status,.mat-controls #setup-bar :is(span,label) {
+   max-width:32%;padding:4px 8px;border-radius:6px;
+   background:#121317e8;color:#fff;font:600 12px/1.25 var(--font-ui,sans-serif);
  }
- html:root[data-site-variant=v3] body.arena-table-page .turn-bar>#setup-bar[hidden],
- html:root[data-site-variant=v3] body.arena-table-page .turn-bar>#turn-bar[hidden]{display:none!important}
- html:root[data-site-variant=v3] body.arena-table-page .turn-bar>#turn-bar{
-  display:flex;flex:1;flex-wrap:wrap;gap:6px;min-width:0
+ .mat-controls #setup-bar select {width:100%;margin:3px 0 0;min-height:32px;padding:3px}
+ .mat-controls .turn-status h2,.mat-controls .turn-status p {margin:0;font:inherit}
+ .mat-controls .turn-status h2 {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .mat-controls .turn-status p {font-size:11px;color:#dfdfe4}
+ .mat-controls .turn-commands {display:flex;align-items:center;justify-content:flex-end;gap:6px;max-width:38%;margin:0}
+ html[data-site-design=v2] body.arena-table-page main .mat-controls :is(#setup-bar,#turn-bar) button.arena-command {
+   position:relative;overflow:visible;min-width:75px;min-height:40px;padding:7px 12px;border-radius:999px;
  }
- html:root[data-site-variant=v3] body.arena-table-page .turn-bar #setup-bar button{min-height:34px;padding:6px 11px;font-size:12px}
- html:root[data-site-variant=v3] body.arena-table-page #setup-bar select{min-height:34px;padding:5px 22px 5px 8px;font-size:12px}
- /* Fullscreen is a separate News-style cut-corner control, never a paper button.
-    Clip the whole face and put the icon above the decorative layer. */
- html:root[data-site-variant=v3] body.arena-table-page :is(#lobby,#table) .arena-fullscreen-toggle,
- html:root[data-site-variant=v3] body.arena-table-page :is(#lobby,#table) .arena-fullscreen-toggle:hover:not(:disabled) {
-   --screen-edge:var(--news-red,#ca1033);
-   --screen-cut:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px);
-   position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;
-   background:var(--screen-edge);background-image:none;border:0;box-shadow:none;border-radius:0;
-   clip-path:var(--screen-cut);color:#fff;min-height:38px;padding:7px 11px 10px 8px;filter:none;
-   text-shadow:none;transform:none;gap:6px;
+ .mat-controls .arena-command:enabled:first-of-type::after {
+   content:"";position:absolute;inset:-3px;border:1.5px solid #ffb5bf;border-radius:inherit;
+   box-shadow:0 0 6px #ff344f;pointer-events:none;animation:arena-action-ring 1.65s ease-out infinite;
  }
- html:root[data-site-variant=v3] body.arena-table-page #table .turn-bar>.arena-fullscreen-toggle,
- html:root[data-site-variant=v3] body.arena-table-page #table .turn-bar>.arena-fullscreen-toggle:hover:not(:disabled){
-   width:40px;height:40px;min-width:40px;min-height:40px;padding:0;gap:0;
+ @keyframes arena-action-ring {
+   0%,12% {transform:scale(1);opacity:.95}
+   85%,100% {transform:scale(1.11,1.22);opacity:0}
  }
- html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle::before{
-   content:"";position:absolute;inset:0 3px 3px 0;z-index:-1;background:#08090a;
-   -webkit-mask:none;mask:none;clip-path:var(--screen-cut);width:auto;height:auto;pointer-events:none;
+ @media(prefers-reduced-motion:reduce) {
+   .mat-controls .arena-command:enabled:first-of-type::after {animation:none;opacity:.72}
  }
- html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle::after{content:none}
- html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle .fullscreen-icon{
-   position:relative;z-index:1;color:#fff;stroke:#fff;stroke-width:1.8;flex:none;
+ html:root[data-site-variant=v3] body.arena-table-page :is(#lobby,#table) .arena-fullscreen-toggle {
+   --action-radius:9px;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+   width:auto;min-height:40px;padding:7px 12px;white-space:nowrap;font-size:13px;
  }
- html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle .fullscreen-label{color:#fff}
- html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle:hover::before{background:#292a30}
- html:root[data-site-variant=v3] body.arena-table-page .arena-fullscreen-toggle:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+ .arena-fullscreen-toggle .fullscreen-icon {width:19px;height:19px;stroke:currentColor}
+ .mat-fullscreen {position:absolute;top:calc(var(--rim,8px) + 6px);left:calc(var(--rim,8px) + 6px);z-index:3}
+ @media (max-width:720px) {
+   .arena-table-page .shared-playmat {margin-bottom:58px}
+   .mat-fullscreen {inset:calc(100% + 8px) 0 auto auto}
+ }
+ @container (max-width:570px) {
+   .mat-controls .turn-commands {flex-direction:column;align-items:flex-end;gap:3px}
+   html[data-site-design=v2] body.arena-table-page main .mat-controls :is(#setup-bar,#turn-bar) button.arena-command {
+     min-height:36px;padding:5px 10px;font-size:12px;
+   }
+   html[data-site-variant=v3] .arena-table-page #board .player-field.opponent {padding-bottom:max(25px,calc(var(--emblem-height) * .47))}
+   html[data-site-variant=v3] .arena-table-page #board .player-field:not(.opponent) {padding-top:max(25px,calc(var(--emblem-height) * .47))}
+   html[data-site-variant=v3] #board:has(.turn-commands button:nth-child(2)) .player-field.opponent {padding-bottom:45px}
+   html[data-site-variant=v3] #board:has(.turn-commands button:nth-child(2)) .player-field:not(.opponent) {padding-top:45px}
+ }
  html[data-site-variant=v3] .arena-table-page #battle-log-toggle{
    --log-toggle-surface:var(--site-header-texture,#131417);--log-toggle-radius:0;
    min-height:44px;font-weight:750

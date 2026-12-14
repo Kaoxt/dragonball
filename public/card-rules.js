@@ -17,6 +17,12 @@ const manual = text => ({op:'manual', text});
 export function compileClause(input) {
   let text = normalize(input).replace(/[.]$/,'').trim().replace(/that opponent's/gi,"your opponent's"), m;
   if (!text) return [];
+  if (/^Banish all cards in all discard piles$/i.test(text)) return [{op:'move',target:'either',from:'discard',to:'removed',amount:Number.MAX_SAFE_INTEGER}];
+  if (/^(?:Then )?take the (?:top or bottom|bottom or top) card of your discard pile into your hand$/i.test(text)) {
+    return [{op:'branch',text,options:['top','bottom'].map(edge=>({label:'Take the '+edge+' card',ops:[
+      {op:'move',target:'self',from:'discard',to:'hand',amount:1,edge}
+    ]}))}];
+  }
   text=text.replace(/^(Raise|Lower) (your|your opponent's|an opponent's) anger by /i,'$1 $2 anger ')
     .replace(/^(Raise|Lower) your opponent's (?:Main Personality|MP)'s anger /i,"$1 your opponent's anger ")
     .replace(/^Lower (?:their|all opponents') anger /i,"Lower your opponent's anger ")
@@ -153,6 +159,37 @@ export function compileCard(card) {
     const replacement=sentences[index+1]?.match(/^If (.+?), (.+) instead$/i);
     if(replacement){result[scope].push({op:'conditional',condition:replacement[1],yes:compileClause(replacement[2]),no:compileClause(text),text:text+'. '+sentences[index+1],index,...trigger});index++;}
     else result[scope].push(...compileClause(text).map(op=>({...op,index,...trigger}))); 
+  }
+  // These personalities grant a HIT to all attacks. The quotation is separate
+  // from Zarbon's attack on level 1 and his entry/level-loss triggers on 2–3.
+  if (d.set === 'Cosmic Anthology' && ['CA7','CA8','CA9'].includes(d.number)) {
+    result.constants = [];
+    result.entry = [];
+    result.afterHit = d.level === 3 ? [
+      {op:'stages', target:'performer', amount:4},
+      {op:'move', target:'opponent', from:'discard', edge:'bottom', to:'removed', amount:2}
+    ] : [{op:'anger', target:'self', amount:1}, {op:'stages', target:'performer', amount:d.level+1}];
+    if (d.level > 1) {
+      result.entry = [{op:'move',target:'self',from:'discard',to:'hand',amount:1,
+        ...(d.level === 2 ? {edge:'bottom'} : {choose:true,bottomChoices:3})}];
+      result.afterDamaged = [{op:'levelDown',target:'self',atZero:true}];
+    }
+  }
+  // Caterpy abbreviates the standard physical damage clause on all three levels.
+  if (d.set === 'Cosmic Anthology' && d.celestialFighter && /^Caterpy(?:,|$)/.test(d.name)) {
+    for (const clause of result.constants) {
+      if (/^Your physical attacks deal \+\d+ stages?$/.test(clause.text)) clause.text+=' of damage';
+    }
+  }
+  if (d.id === 'cosmic-anthology-ca13-caterpy') result.immediate = [
+    {op:'move',target:'self',from:'hand',to:'discard',random:true,cost:true,amount:1},
+    {op:'draw',target:'self',amount:1},{op:'anger',target:'self',amount:1}
+  ];
+  // Keep the search and delayed placement part of the optional payment.
+  if (d.id === 'cosmic-anthology-ca14-caterpy-the-grappler') {
+    const [payment,...followUp] = result.entry;
+    payment.ops.push(...followUp);
+    result.entry = [payment];
   }
   if(!rules)result.immediate=[manual('This card has no recorded gameplay text. Check its printed power.')];
   const warnings=ops=>ops.flatMap(x=>x.op==='manual'?[x.text]:x.condition&&!supportedCondition(x.condition)?[x.text||x.condition]:x.ops?warnings(x.ops):x.yes?[...warnings(x.yes),...warnings(x.no)]:[]);

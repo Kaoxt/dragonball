@@ -11,13 +11,13 @@ const sharedPortraits = new Map([
 const available = new Set(`
 android-13 android-14 android-15 android-16 android-17 android-18 android-19 android-20 arqua
 baby baby-gohan baby-goten baby-vegeta bee bido bojack bon-para-para broly bujin bulla bulma captain-ginyu
-cardinal-mutchy-mutchy cell cell-jr chapuchai chi-chi chiaotzu cooler den-goku dende dodoria dolltaki don-para-para dr-myuu dr-willow
+cardinal-mutchy-mutchy caterpy cell cell-jr chapuchai chi-chi chiaotzu cooler den-goku dende dodoria dolltaki don-para-para dr-myuu dr-willow
 eis-shenron elder-kai emperor-pilaf frieza froug garlic-jr general-rilldo giru gogeta gohan goku goten gotenks
 grand-kai guldo haze-shenron hercule hercule-goku icarus jeice jewel kabito-kai king-cold king-kai kogu
 korin krillin ledgic luud mai majin-babidi majin-bibidi majin-buu majin-buus-kamikaze-ghost majin-dabura
 majin-pui-pui majin-spopovich majin-yakon maraikoh maron master-roshi mutant-robot mutchy nail nappa naturon-shenron nouva-shenron
 oceanus-shenron olibu omega-shenron oolong pan paragus piccolo pikkon raditz rage-shenron saibaimen shu shusugoro sigma-force son-para-para spice sugoro
-supreme-kai tapkar tien torbie trunks turles uub valese vegeta vegito videl vinegar yajirobe
+supreme-kai supreme-west-kai tapkar tien torbie trunks turles uub valese vegeta vegito videl vinegar yajirobe
 yamcha zangya zarbon zoonama
 `.trim().split(/\s+/));
 

@@ -187,7 +187,7 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
  }
  /* News and forum actions share the Arena command face, border and interaction states. */
  .arena-table-page :is(
-  #create,#join-form button,#start-draw-test,[data-action="start"],[data-action="flipFirst"],
+  #create,#join-form button,.arena-fullscreen-toggle,#start-practice-match,[data-action="start"],[data-action="flipFirst"],
   [data-action="ready"],[data-action="turnAction"]:not([data-combat="false"]),[data-action="ascend"],
   #search-panel [data-action="shuffle"],#deck-form [type="submit"],[data-confirm-sensei],
   [data-confirm-turn],#inspect .primary,#power-response [type="submit"],#use-endurance,#take-hit,
@@ -201,12 +201,12 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
   --command-shadow:none;
  }
  html:root[data-site-design=v2] body.arena-table-page :is(
-  #lobby button,#arena-resume button,#table #turn-bar .arena-command,
+  #lobby button,#arena-resume button,#table .arena-fullscreen-toggle,#table #turn-bar .arena-command,
   #setup-bar .arena-command,#search-panel [data-action="shuffle"],.table-management button,
   #deck-form .toolbar button,.sensei-setup-actions button,.turn-confirm-actions button,
   #inspect button,#power-response button,#combat-response button,#defense-picker button,
   #close-attack-picker,.matchup-skip,#arena-results button,[data-edit-power]
- ):not(.arena-fullscreen-toggle),
+ ),
  html:root[data-site-design=v2] body.community-page main .forum-shell :is(#new-topic,.forum-reply-shortcut):not([hidden]),
  html:root[data-site-design=v2] body.home-page main .forum-shell .story-comments {
   color:var(--command-ink);background-color:var(--command-paper);
@@ -399,11 +399,11 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
  html[data-site-design=v2] body.database-page :is(#no-results,#card-link-error) {border-color:#465058}
  html[data-site-design=v2] body.database-page .collection-progress {background:#1e2428;border-color:#39434b;border-left-color:#7c8992}
  html[data-site-design=v2] body.database-page .progress-mark {background:#c2c8cd}
- html[data-site-design=v2] body.arena-table-page main :is(#create,#join-form button,#start-draw-test,#turn-bar button,#setup-bar [data-action],#controls [data-action="draw3"]),
+ html[data-site-design=v2] body.arena-table-page main :is(#create,#join-form button,#start-practice-match,#turn-bar button,#setup-bar [data-action],#controls [data-action="draw3"]),
  html[data-site-design=v2] body.arena-table-page dialog :is(#move-selected,#deck-form button[type=submit]) {
   background:var(--action-red);border:1px solid var(--action-red);color:#fff;box-shadow:none;
  }
- html[data-site-design=v2] body.arena-table-page main :is(#create,#join-form button,#start-draw-test,#turn-bar button,#setup-bar [data-action],#controls [data-action="draw3"]):hover:not(:disabled),
+ html[data-site-design=v2] body.arena-table-page main :is(#create,#join-form button,#start-practice-match,#turn-bar button,#setup-bar [data-action],#controls [data-action="draw3"]):hover:not(:disabled),
  html[data-site-design=v2] body.arena-table-page dialog :is(#move-selected,#deck-form button[type=submit]):hover:not(:disabled) {
   background:var(--action-red);border-color:var(--action-red);color:#fff;
  }
@@ -659,5 +659,16 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
  html[data-site-design=v2] body.database-page :is(#clear,#share-card,#download,.set-search-controls button),
  html[data-site-design=v2] body.rulebook-page .manual :is(.hero-links a,.chapter-top-link,#browse-chapters,#expand-rules,#print-rulebook) {
   border-radius:var(--action-radius);
+ }
+}
+
+@media screen {
+ html[data-site-design=v2] body :is(.deck-view-nav, .manual .card-type-tabs, #card-detail .card-finish-switcher) {
+  box-shadow: 0 5px 12px -4px #0009, 0 1px 2px #0006;
+ }
+ html[data-site-design=v2] body #deck-workspace .deck-view-nav a[aria-current=page],
+ html[data-site-design=v2] body.rulebook-page .manual .card-type-tabs a[aria-selected=true],
+ html:root[data-site-design=v2] body.database-page #card-detail .card-finish-switcher button[aria-pressed=true] {
+  box-shadow: 0 2px 5px #0008, inset 0 1px 0 #ffffff29;
  }
 }

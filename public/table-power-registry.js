@@ -14,6 +14,7 @@ const rows = [
     'combat')]],
   ['trunks-148-saiyan-style-mastery', [action('saiyan-trunks', 'entry', 'Draw and reveal', 'combat')]],
   ['trunks-149-blue-style-mastery', []],
+  ['cosmic-anthology-ca34-blue-style-mastery', []],
   ['cell-126-blue-style-mastery', [action('blue-cell', 'defense', 'Discard to defend', 'combat')]],
   ['cell-129-black-style-mastery', [action('black-cell', 'attack', 'Discard a card', 'combat')]],
   ['cell-130-saiyan-style-mastery', [action('saiyan-cell', 'entry', 'Discard the top Life Deck card',

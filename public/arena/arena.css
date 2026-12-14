@@ -230,13 +230,13 @@ body.arena-table-page :is(main, dialog) button:not(.card, .pile-open, .site-clos
 }
 
 /* Primary buttons reuse the News page's red fill and hover treatment. */
-body.arena-table-page main :is(#create, #join-form button, #start-draw-test, #turn-bar button, #setup-bar [data-action], #controls [data-action="draw3"]),
+body.arena-table-page main :is(#create, #join-form button, #start-practice-match, #turn-bar button, #setup-bar [data-action], #controls [data-action="draw3"]),
 body.arena-table-page dialog :is(#move-selected, #deck-form button[type="submit"]) {
   background: var(--arena-red); border: 1px solid var(--arena-red-border); color: #f5f5f5;
   box-shadow: none; font-weight: 600;
   transition: background-color .18s ease, border-color .18s ease;
 }
-body.arena-table-page main :is(#create, #join-form button, #start-draw-test, #turn-bar button, #setup-bar [data-action], #controls [data-action="draw3"]):hover:not(:disabled),
+body.arena-table-page main :is(#create, #join-form button, #start-practice-match, #turn-bar button, #setup-bar [data-action], #controls [data-action="draw3"]):hover:not(:disabled),
 body.arena-table-page dialog :is(#move-selected, #deck-form button[type="submit"]):hover:not(:disabled) {
   background: #a52c4b; border-color: #c14965; color: #f5f5f5;
 }

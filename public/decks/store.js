@@ -2,11 +2,11 @@ import {gatefoldPair, gatefoldLabel} from '../cards/gatefolds.js';
 import {gtBackers} from '../cards/gt-backers.js';
 import {isPersonality} from '../cards/card-types.js';
 import {personalityMetadata, currentPersonalityStack, samePersonalityCharacter, personalityStackError} from '../cards/personality-identity.js';
-import {deckAdditionError, requiresFusion} from './eligibility.js';
+import {deckAdditionError, startsInSenseiDeck} from './eligibility.js';
 
 export const STORAGE_KEY = 'score-builder-v1';
 export function createDeck() {
-  return {id: crypto.randomUUID(), name: 'Untitled deck', visibility: 'private', tokui: '', personalities: [null,null,null,null,null], mastery: null, sensei: null, backer: null, cards: [], senseiDeck: []};
+  return {id: crypto.randomUUID(), name: 'Untitled deck', visibility: 'private', advancement: 'anger', tokui: '', personalities: [null,null,null,null,null], mastery: null, sensei: null, backer: null, cards: [], senseiDeck: []};
 }
 export function readDecks() {
   const raw = localStorage.getItem(STORAGE_KEY);
@@ -27,7 +27,7 @@ export function snapshot(card) {
 export function count(cards) { return cards.reduce((n,c) => n + (c.qty || 1), 0); }
 export function exportDeck(deck) {
   const clean = c => {const current = {...c, ...personalityMetadata(c)};return {id:c.id, name:c.name, image:c.image, ...(current.pur !== undefined ? {pur:current.pur} : {}), ...(c.qty ? {qty:c.qty} : {})};};
-  return {name:deck.name, tokui:deck.tokui, ...(deck.backer ? {backer:clean(deck.backer)} : {}), personalities:currentPersonalityStack(deck.personalities).filter(Boolean).map(clean), mastery:deck.mastery ? clean(deck.mastery) : null, sensei:deck.sensei ? clean(deck.sensei) : null, cards:deck.cards.map(clean), senseiDeck:deck.senseiDeck.map(clean)};
+  return {name:deck.name, tokui:deck.tokui, advancement:deck.advancement ?? 'anger', ...(deck.backer ? {backer:clean(deck.backer)} : {}), personalities:currentPersonalityStack(deck.personalities).filter(Boolean).map(clean), mastery:deck.mastery ? clean(deck.mastery) : null, sensei:deck.sensei ? clean(deck.sensei) : null, cards:deck.cards.map(clean), senseiDeck:deck.senseiDeck.map(clean)};
 }
 export const deckLimit = deck => deck.tokui.toLowerCase() === 'namekian' ? 90 : 85;
 export const deckSize = deck => count(deck.cards) + deck.personalities.filter(Boolean).length + Number(!!deck.mastery) + Number(!!deck.sensei);
@@ -54,7 +54,7 @@ export function removePersonality(deck, index) {
 }
 
 export function addCard(deck, card, destination = 'auto') {
-  if (destination === 'auto' && requiresFusion(card)) destination = 'senseiDeck';
+  if (destination === 'auto' && startsInSenseiDeck(card)) destination = 'senseiDeck';
   if (destination === 'auto') destination = isPersonality(card) ? 'personalities' : card.type === 'Mastery' ? 'mastery' : card.type === 'Sensei' ? 'sensei' : 'cards';
   const error = deckAdditionError(card, destination, deck.tokui, deck);
   if (error) throw new Error(error);
