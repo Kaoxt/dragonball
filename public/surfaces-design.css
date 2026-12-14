@@ -204,7 +204,7 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
   #close-attack-picker,.matchup-skip,#arena-results button,[data-edit-power]
  ):not(.arena-fullscreen-toggle),
  html:root[data-site-design=v2] body.community-page main .forum-shell :is(#new-topic,.forum-reply-shortcut):not([hidden]),
- html:root[data-site-design=v2] body.home-page main .forum-shell .story-comments:any-link {
+ html:root[data-site-design=v2] body.home-page main .forum-shell .story-comments {
   color:var(--command-ink);background-color:var(--command-paper);
   background-image:
    linear-gradient(134deg,transparent 7%,var(--command-glint) 7% 13%,transparent 13% 82%,#0000000a 82% 88%,transparent 88%),
@@ -220,7 +220,7 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
   &:disabled {background:#52565c;color:#e1e3e5;box-shadow:none;opacity:1;filter:none;transform:none}
  }
  html:root[data-site-design=v2] body.community-page main .forum-shell :is(#new-topic,.forum-reply-shortcut):not([hidden]),
- html:root[data-site-design=v2] body.home-page main .forum-shell .story-comments:any-link {
+ html:root[data-site-design=v2] body.home-page main .forum-shell .story-comments {
   display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;
   min-height:44px;padding:8px 18px;
   font:700 15px/1.2 var(--font-ui),sans-serif;text-transform:none;text-decoration:none;
