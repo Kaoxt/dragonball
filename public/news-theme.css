@@ -130,26 +130,42 @@
   .story-body pre {overflow-x:auto}
   .story-actions {display:flex;align-items:center;flex-wrap:wrap;gap:18px;margin-top:26px;padding-top:18px;border-top:1px solid #ffffff26}
   .story-discussion {margin-top:clamp(22px,4vw,36px);min-width:0}
-  .story-discussion .discussion-heading {
-    display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;
-    border-bottom:1px solid #ffffff26;padding-bottom:12px;margin-bottom:16px;
-  }
   .story-discussion #discussion-heading {
-    display:flex;align-items:center;gap:10px;margin:0;font:700 clamp(21px,3vw,26px)/1.25 var(--font-ui),sans-serif;
+    display:flex;align-items:center;gap:10px;margin:0;padding-bottom:16px;border-bottom:1px solid #ffffff26;
+    font:700 clamp(21px,3vw,26px)/1.25 var(--font-ui),sans-serif;
     color:white;text-transform:none;letter-spacing:-.02em;scroll-margin-top:80px;
   }
-  .story-discussion .discussion-heading a:any-link {
-    display:inline-flex;align-items:center;gap:6px;min-height:40px;
-    font-size:14px;font-weight:600;color:#eee;text-decoration:none;
-  }
-  .story-discussion .discussion-heading a:hover,.story-discussion .issue-note a {text-decoration:underline}
+  .story-discussion .issue-note a {text-decoration:underline}
   .story-discussion .discussion-empty {margin:18px 0 8px;color:#c6c7cc}
-  .story-discussion .forum-post-main {min-height:0}
-  .story-discussion .forum-post-author {display:flex}
-  @media(max-width:700px) {
-    .story-discussion .forum-post-author {padding-block:10px}
-    .story-discussion .forum-post-main {padding:14px}
-    .story-discussion .forum-post-footer {margin-top:14px;padding-top:10px}
+  .news-comment {
+    display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:12px;
+    align-items:center;padding:12px 0 18px;scroll-margin-top:80px;overflow-wrap:anywhere;
+  }
+  .news-comment+.news-comment {border-top:1px solid #ffffff1c}
+  .news-comment>.issue-avatar {width:36px;height:36px}
+  .news-comment-info {display:flex;align-items:baseline;gap:2px 12px;flex-wrap:wrap}
+  .news-comment-info a:any-link {font-weight:700;color:#fff;text-decoration:none}
+  .news-comment-info a:hover {text-decoration:underline}
+  .news-comment-info time {color:var(--issue-muted);font-size:12px;line-height:1.5}
+  .news-comment-actions {display:flex;align-items:center;margin-right:-8px}
+  .news-comment-actions .forum-post-actions>summary {color:var(--issue-muted)}
+  .story-discussion .news-comment-actions .forum-like {
+    display:inline-flex;align-items:center;justify-content:center;gap:5px;
+    min-height:44px;min-width:44px;padding:0 6px;font-size:13px;
+    color:var(--issue-muted);border:0;background:none;box-shadow:none;
+  }
+  .news-comment-actions .forum-like [data-like-label] {
+    position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);
+  }
+  .story-discussion .news-comment-actions .forum-like:is(:hover,[aria-pressed=true]),
+  .news-comment-actions .forum-post-actions>summary:hover {color:#fff}
+  .news-comment-actions .forum-like[aria-pressed=true] svg {fill:currentColor}
+  .news-comment-body {grid-column:2/-1;min-width:0}
+  .news-comment-body .forum-edited-note {margin-top:6px}
+  @media(max-width:520px) {
+    .news-comment {column-gap:10px}
+    .news-comment-info {flex-direction:column}
+    .news-comment-body {margin-top:4px}
   }
   .story-discussion .forum-reply-form {margin-bottom:0}
   .story-discussion #more-replies:not([hidden]) {display:block;margin:16px auto;min-height:44px}

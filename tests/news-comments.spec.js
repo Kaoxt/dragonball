@@ -65,7 +65,14 @@ test('an article and its forum topic read and write the same replies',async({pag
   await expect(comments.locator('#forum-replies')).toContainText('Posted from News');
   await expect(follow).toBeChecked();
   await expect(comments.getByRole('button',{name:'Post Comment'})).toBeDisabled();
-  await comments.getByRole('link',{name:'View in Forums'}).click();
+  await expect(comments.getByRole('link',{name:'View in Forums'})).toHaveCount(0);
+  await expect(comments.locator('.news-comment-info time')).toHaveCSS('color','rgb(189, 189, 189)');
+  await expect(comments.locator('.forum-post-author,.forum-post-footer,.forum-author-stats')).toHaveCount(0);
+  await comments.locator('.news-comment summary').click();
+  await expect(comments.getByRole('button',{name:'Share',exact:true})).toBeVisible();
+  await page.goto('/forums/topic/4?comments=1');
+  await expect(page.locator('#forum-replies .forum-post-meta')).toHaveCSS('color','rgb(189, 189, 189)');
+  await expect(page.locator('#forum-replies .forum-post-author')).toBeVisible();
   await expect(page.locator('#forum-replies')).toContainText('Posted from News');
   await expect(page.locator('#follow-topic')).toHaveAttribute('aria-pressed','true');
   await follow.uncheck();
@@ -75,8 +82,8 @@ test('an article and its forum topic read and write the same replies',async({pag
   await expect(page.locator('#forum-replies')).toContainText('Posted from Forums');
 
   await page.goto('/news/4');
-  await expect(comments.locator('.forum-post')).toHaveCount(2);
-  await expect(comments.locator('.forum-post').last()).toContainText('Posted from Forums');
+  await expect(comments.locator('.news-comment')).toHaveCount(2);
+  await expect(comments.locator('.news-comment').last()).toContainText('Posted from Forums');
   await expect(comments.locator('#discussion-heading .issue-badge')).toHaveText('2');
   expect(replies).toHaveLength(2);
 });

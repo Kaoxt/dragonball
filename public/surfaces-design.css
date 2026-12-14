@@ -169,10 +169,14 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
  }
  /* Neutral secondary copy replaces the legacy pink tint in category descriptions,
     dates and post counts. Reading copy keeps its existing off-white contrast. */
- html[data-site-design=v2] body.community-page .forum-shell {
-  --issue-muted:#b8c0c6;
+ html[data-site-design=v2] body.community-page .forum-shell,
+ html[data-site-design=v2] body.home-page .story-discussion {
+  --issue-muted:#bdbdbd;
+  color:#f4f4f4;
  }
- html[data-site-design=v2] body.community-page .forum-shell .issue-note {color:#b8c0c6}
+ html[data-site-design=v2] .forum-shell :is(.issue-note,.forum-status-icon) {color:var(--issue-muted)}
+ html[data-site-design=v2] .forum-shell :is(.forum-like,#follow-topic)[aria-pressed=true],
+ html[data-site-design=v2] .story-discussion .issue-note a {color:#fff}
  /* Neutral forum actions match the charcoal navigation instead of the old plum palette. */
  html[data-site-design=v2] body.community-page main .forum-shell #forum-alerts a {
   background:#252c31;color:#f5f6fa;border-color:#ffffff26;box-shadow:none;
