@@ -27,7 +27,8 @@ from PIL import Image
 
 OUT = Path("card-text-review")
 OUT.mkdir(exist_ok=True)
-CACHE = Path(tempfile.mkdtemp(prefix="ocg-card-sources-"))
+CACHE = Path(os.environ.get("OCG_CARD_CACHE") or tempfile.mkdtemp(prefix="ocg-card-sources-"))
+CACHE.mkdir(exist_ok=True,parents=True)
 S = "{http://www.w3.org/2000/svg}"
 XLINK = "{http://www.w3.org/1999/xlink}href"
 PIN = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
@@ -81,6 +82,9 @@ def matrix(value):
             t = t.translate(*a)
         elif op == "scale":
             t = t.scale(*a)
+        elif op == "rotate":
+            pivot=a[1:] if len(a)>1 else [0,0]
+            t=t.translate(*pivot).rotate(math.radians(a[0])).translate(-pivot[0],-pivot[1])
         elif op == "matrix":
             t = t.transform(Transform(*a))
         else:
@@ -287,10 +291,18 @@ def edit_image(card,k,root,new,source,renders):
         a=np.asarray(original)
         assert np.array_equal(pixels[:box[1]],a[:box[1]]) and np.array_equal(pixels[box[3]:],a[box[3]:])
         assert np.array_equal(pixels[box[1]:box[3]][~delta],a[box[1]:box[3]][~delta])
+    changed=np.any(before!=newpixels,axis=2)
+    patch=np.zeros((*changed.shape,4),dtype=np.uint8)
+    patch[changed,:3]=newpixels[changed].astype(np.uint8)
+    patch[changed,3]=255
+    patchfile=OUT/"patches"/(path.removeprefix("public/assets/cards/")+".png")
+    patchfile.parent.mkdir(parents=True,exist_ok=True)
+    Image.fromarray(patch).save(patchfile,optimize=True)
+    decoded_sha=digest(result.tobytes())
     mask=OUT/"masks"/(path.removeprefix("public/assets/cards/")+".png")
     mask.parent.mkdir(parents=True,exist_ok=True)
     Image.fromarray(delta).save(mask)
-    return {"path":path,"before_sha256":digest(raw),"after_sha256":digest(target.read_bytes()),"size":target.stat().st_size,"dimensions":[w,h],"mask_origin":[0,box[1]],"mask":str(mask.relative_to(OUT)),"outside_mask_changed":0,"changed_pixels":int(np.any(before!=newpixels,axis=2).sum())}
+    return {"path":path,"patch":str(patchfile.relative_to(OUT)),"decoded_rgb_sha256":decoded_sha,"before_sha256":digest(raw),"after_sha256":digest(target.read_bytes()),"size":target.stat().st_size,"dimensions":[w,h],"mask_origin":[0,box[1]],"mask":str(mask.relative_to(OUT)),"outside_mask_changed":0,"changed_pixels":int(np.any(before!=newpixels,axis=2).sum())}
 
 def defense_marker(root):
     """Keep the printed defensive timing visible when the old word was its only indicator."""
@@ -307,7 +319,20 @@ def defense_marker(root):
     symbol=deepcopy(byid(donor,"power-icon"))
     symbol.set("id","power-icon-2" if icons(root) else "power-icon")
     symbol.set("transform",f"translate({box[0]} {box[1]}) scale({h/38})")
-    line.addnext(symbol)
+    if any(el.get("aria-label")=="Constant power" for el in icons(root)):
+        # Mai's original has a passive modifier and a separately usable once-per-Combat defense.
+        defense=next(l for l in lines(root) if l.get("aria-label","").startswith("Once per Combat, stop any attack."))
+        old_bounds=bounds(defense)
+        scale=matrix(defense.get("transform")).yy
+        symbol.set("transform",f"translate(0 {old_bounds[1]}) scale({34.3*scale/38})")
+        shield=bounds(symbol)
+        gap=12*scale
+        width=shield[2]-shield[0]
+        translate(defense,(width+gap)/2)
+        translate(symbol,old_bounds[0]-(width+gap)/2-shield[0])
+        defense.addnext(symbol)
+    else:
+        line.addnext(symbol)
 def direct_source(card):
     if card["id"]=="fusion-024-tien-s-surprise-technique":
         f=Path(__file__).with_name("fusion-024-native-rules.svg")
@@ -323,6 +348,14 @@ def process(card):
         root,source=direct_source(card)
         if root is None:
             raise ValueError("no archived native text matching the published wording")
+        backer=(card.get("gtBacker") or {}).get("native",{}).get("power",{})
+        revised_backer=None
+        if backer.get("text","").startswith("Starburst. "):
+            from backer_power import remove_marker
+            line=next(l for l in lines(root) if "Starburst." in l.get("aria-label",""))
+            pos=len("".join(line.get("aria-label").split("Starburst.",1)[0].split()))
+            glyphs=[bounds(el) for el in list(line)[pos:pos+len("Starburst.")]]
+            revised_backer=remove_marker(backer,glyphs)
         new=deepcopy(root)
         defense_marker(new)
         correct(new)
@@ -337,6 +370,8 @@ def process(card):
         d=OUT/"native"/(card["id"]+".svg")
         d.parent.mkdir(exist_ok=True)
         d.write_bytes(ET.tostring(overlay,encoding="utf-8",xml_declaration=True))
+        if revised_backer:
+            write_json(OUT/"backers"/(card["id"]+".json"),revised_backer)
         return {"status":"verified","source":source,"exports":existing}
     except Exception as e:
         for k in ("image","downloadImage","foilImage","foilDownloadImage"):
@@ -367,7 +402,20 @@ def main():
         for c,r in zip(affected,pool.map(process,affected)):
             record((c,r))
     audit["protected_references"]=[{"id":c["id"],"set":c["set"],"number":c["number"],"name":c["name"],"wording":clean(c["rules"])} for c in catalog if re.search(r"\bstar[ -]?bursts?\b|\bendurance\s+0\b",clean(c.get("rules","")),re.I)]
+    supplemental=json.loads(Path(__file__).with_name("supplemental-sources.json").read_text())
+    missing_rules={c["id"] for c in catalog if not c.get("rules")}
+    assert set(supplemental)==missing_rules
+    def inspect_source(kv):
+        key,path=kv
+        text=native_text(ET.fromstring(bytes_at(path)))
+        if LABEL.search(text):
+            raise ValueError("Unresolved rendered label on "+key+": "+path)
+        return key,path
+    with ThreadPoolExecutor(max_workers=5) as workers:
+        supplemental=dict(workers.map(inspect_source,supplemental.items()))
+    audit["additional_native_sources"]=supplemental
     write_json(OUT/"review.json",audit)
+    (OUT/"apply_review.py").write_bytes(Path(__file__).with_name("apply_review.py").read_bytes())
     with (OUT/"card-list.csv").open("w",newline="") as f:
         w=csv.writer(f)
         w.writerow(["Set","Number","Card","Removed display labels","Previous rules","Revised rules","Status","Verification notes"])
