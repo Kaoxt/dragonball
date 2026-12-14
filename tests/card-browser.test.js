@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
+import {promoDirectory,GT_PROMOTIONAL_SET} from '../public/cards/promo-collections.js';
 import {setDirectoryHTML} from '../public/cards/set-directory.js';
 import {renderGatefoldDetail} from '../public/cards/gatefold-detail.js';
 import {cardViewImage} from '../public/cards/card-view.js';
@@ -17,14 +18,14 @@ function browser(path='/cards/',navigatorOverrides={}) {
     constructor(tag='div'){this.tagName=tag;this.children=[];this.options=[];this.value='';this.open=false;this.events={};this.dataset={};}
     add(option){this.options.push(option);}
     append(...children){this.children.push(...children);}
-    replaceChildren(...children){this.children=children;}
+    replaceChildren(...children){this.children=children;if(this.tagName==='select')this.options=children;}
     setAttribute(name,value){this[name]=value;}
     addEventListener(name,fn){this.events[name]=fn;}
     showModal(){this.open=true;} close(){this.open=false;}
     focus(){this.focused=true;} select(){this.selected=true;} scrollIntoView(){}
   }
   const elements=Object.fromEntries([...html.matchAll(/id="([^"]+)"/g)].map(match=>[match[1],new Element()]));
-  for(const key of ['set','subset','type','style'])elements[key].options=[{value:''}];
+  for(const key of ['set','subset','type','style']){elements[key].tagName='select';elements[key].options=[{value:''}];}
   elements.sort.options=[{value:'number'},{value:'name'}];elements.sort.value='number';
   elements.filters.reset=()=>{for(const key of ['query','set','subset','type','style'])elements[key].value='';};
   const events={},location={origin:'https://dragonballocg.com',assign(value){this.assigned=value;}};
@@ -38,7 +39,7 @@ function browser(path='/cards/',navigatorOverrides={}) {
     replaceState(state,unused,path){entries[position]={path,state};setLocation(path);},
     back(){if(position){position--;move();}},forward(){if(position<entries.length-1){position++;move();}}};
   const document={getElementById:id=>elements[id],createElement:tag=>new Element(tag),title:''};
-  const context=vm.createContext({renderGatefoldDetail,cardViewImage,cardTypeLabel,catalog,cardPath,setPath,catalogRoute,catalogSets,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories,document,window,location,history,URL,URLSearchParams,setDirectoryHTML,
+  const context=vm.createContext({promoDirectory,renderGatefoldDetail,cardViewImage,cardTypeLabel,catalog,cardPath,setPath,catalogRoute,catalogSets,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories,document,window,location,history,URL,URLSearchParams,setDirectoryHTML,
     Option:class{constructor(text,value){this.text=text;this.value=value;}},
     localStorage:{removeItem(){removed++;}},navigator:{clipboard:{writeText:async value=>{copied=value;}},...navigatorOverrides}});
   vm.runInContext(source,context);
@@ -46,6 +47,7 @@ function browser(path='/cards/',navigatorOverrides={}) {
     click:element=>element.onclick({button:0,preventDefault(){}})};
 }
 
+const gtPromo=card=>card.game==='Dragon Ball GT'||card.subset==='GT Preview';
 const grid=b=>b.elements['card-grid'].children;
 const pageLink=(b,n)=>b.elements['pagination-top'].children.find(el=>el['aria-label']===`Page ${n}`);
 
@@ -85,7 +87,7 @@ test('Promotional Cards replaces the top promo panel and individual subset optio
 
 test('promos render in named categories across 52-card pages without duplicates or omissions',()=>{
  const links=[],headings=[];
- const promos=catalog.filter(card=>cardInSet(card,PROMOTIONAL_SET));
+ const promos=catalog.filter(card=>promoCategory(card)&&!gtPromo(card));
  for(let page=1;page<=Math.ceil(promos.length/52);page++){
   const b=browser(`/cards/promotional-cards/?sort=number&page=${page}`);
   assert.equal(b.elements.set.value,'Promotional Cards');
@@ -103,7 +105,7 @@ test('promos render in named categories across 52-card pages without duplicates 
  assert.equal(headings[0],'Movie 7');
  for(const category of ['Saiyan Saga Promos','Frieza Saga Promos','Trunks Saga Promos','Androids Saga Promos','Cell Saga Promos','Cell Games Saga Promos','World Games Saga Promos','Cell Games Saga Previews','World Games Saga Previews','Babidi Saga Previews','Fusion Saga Promos'])assert.ok(headings.includes(category));
  assert.deepEqual(links.slice(0,34),Array.from({length:34},(_,i)=>`/cards/movie-7-super-android-13/m${i+1}`));
- for(const card of catalog.filter(c=>/^P(?:R)?\d+$/.test(c.number)))assert.ok(links.includes(cardPath(card)));
+ for(const card of promos.filter(c=>/^P(?:R)?\d+$/.test(c.number)))assert.ok(links.includes(cardPath(card)));
  assert.ok(!links.includes('/cards/world-games-saga/201'));
 });
 
@@ -133,7 +135,7 @@ test('Subset chooser filters promotional categories and preserves selections thr
  const b=browser('/cards/promotional-cards/?page=3&sort=number');
  assert.equal(b.elements['subset-field'].hidden,false);
  assert.equal(b.elements.subset.disabled,false);
- assert.deepEqual(new Set(b.elements.subset.options.map(option=>option.value)),new Set(['',...catalog.map(promoCategory)]));
+ assert.deepEqual(new Set(b.elements.subset.options.map(option=>option.value)),new Set(['',...catalog.filter(c=>!gtPromo(c)).map(promoCategory)]));
  assert.equal(b.elements.subset.options[1].text,'Movie 7');
  b.elements.subset.value='Movie 7';b.elements.subset.onchange();
  assert.equal(b.elements['results-count'].textContent,'Showing 1–34 of 34 cards in Promotional Cards');
@@ -492,4 +494,27 @@ test('expanded Hi-Tech details group both printed levels and mark each separate 
   }
  }
  assert.equal(browser('/cards/majin-buu-saga/179').elements['detail-gatefold'].hidden,true);
+});
+
+test('GT Promotional Cards lists only GT releases across pages and preserves card and subset links',()=>{
+ const expected=catalog.filter(c=>promoCategory(c)&&gtPromo(c));
+ const links=[];
+ for(let page=1;page<=Math.ceil(expected.length/52);page++){
+  const b=browser('/cards/gt-promotional-cards/?page='+page);
+  assert.equal(b.elements.set.value,GT_PROMOTIONAL_SET);
+  assert.equal(b.elements['collection-logo-gt'].hidden,false);
+  assert.equal(b.elements['subset-field'].hidden,false);
+  assert.deepEqual(new Set(b.elements.subset.options.map(o=>o.value)),new Set(['',...expected.map(promoCategory)]));
+  links.push(...grid(b).filter(el=>el.className==='catalog-card').map(el=>el.href));
+ }
+ assert.equal(links.length,expected.length);
+ assert.deepEqual(new Set(links),new Set(expected.map(cardPath)));
+ const preview=browser('/cards/promotional-cards/?subset=GT+Previews');
+ assert.equal(preview.location.pathname,'/cards/gt-promotional-cards/');
+ assert.equal(preview.elements.subset.value,'GT Previews');
+ const card=grid(preview)[1];
+ assert.match(card.href,/^\/cards\/kid-buu-saga\/pre/);
+ preview.click(card);preview.elements['close-detail'].onclick();
+ assert.equal(preview.elements.set.value,GT_PROMOTIONAL_SET);
+ assert.equal(preview.elements.subset.value,'GT Previews');
 });

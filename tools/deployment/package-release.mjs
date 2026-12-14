@@ -13,15 +13,30 @@ const git = (root, args) => execFileSync('git', args, { cwd: root, encoding: 'ut
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 const blobHash = bytes => createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex');
 
-// Keep the audited module readable in Git. Only the deployed copy drops JSON
-// formatting. Require a data-only export so no executable code is discarded.
+// The audited source stays readable. In the deployed module, repeated SVG
+// outlines can share a string literal without changing any card or image.
 function compactCatalog(bytes) {
   const prefix = 'export const catalog = ';
   const source = bytes.toString('utf8').trimEnd();
   if (!source.startsWith(prefix) || !source.endsWith(';')) throw new Error('Unexpected catalog module format');
   const cards = JSON.parse(source.slice(prefix.length, -1));
   if (!Array.isArray(cards)) throw new Error('Expected a catalog array');
-  return Buffer.from(prefix + JSON.stringify(cards) + ';\n');
+  const outlineCounts = new Map();
+  const json = JSON.stringify(cards, (_key, value) => {
+    if (typeof value === 'string' && value.length >= 80 && /^M[-.\d]/.test(value)) {
+      outlineCounts.set(value, (outlineCounts.get(value) || 0) + 1);
+    }
+    return value;
+  });
+  const outlines = [...outlineCounts.keys()].filter(value => outlineCounts.get(value) > 1);
+  if (!outlines.length) return Buffer.from(prefix + json + ';\n');
+
+  const references = new Map(outlines.map((value, i) => [JSON.stringify(value), `outlines[${i}]`]));
+  // Match whole JSON strings so escaped quotes and literal-looking rules text
+  // stay intact. A matching property name must remain a quoted key.
+  const catalog = json.replace(/"(?:[^"\\]|\\.)*"/g, (literal, offset) =>
+    json[offset + literal.length] === ':' ? literal : references.get(literal) ?? literal);
+  return Buffer.from(`const outlines = ${JSON.stringify(outlines)};\n${prefix}${catalog};\n`);
 }
 
 export async function packageRelease(root, output, sourceCommit, { audit } = {}) {

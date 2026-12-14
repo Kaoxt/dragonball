@@ -11,7 +11,7 @@ const earlyCoverLabels = new Set(['saiyan-saga', 'frieza-saga', 'trunks-saga', '
 function setTileHTML(set, eager) {
   const framed = set.cover && framedCovers.get(set.cover.split('?')[0]);
   const image = framed || set.cover || set.image;
-  const height = set.cover ? (framed ? 445 : 594) : 724;
+  const height = set.coverHeight || (set.cover ? (framed ? 445 : 594) : 724);
   const cover = set.cover ? ' set-tile-cover' : ' set-tile-logo';
   const sizes = '(max-width:650px) 46vw, (max-width:1050px) 23vw, 260px';
   const responsive = set.cover ? ` srcset="${escapeHTML(image)} 424w, ${escapeHTML(image.replace('-cover.webp','-cover-large.webp'))} 848w" sizes="${sizes}"` : '';

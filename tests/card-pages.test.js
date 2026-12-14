@@ -5,6 +5,7 @@ import {createHash} from 'node:crypto';
 import vm from 'node:vm';
 import {catalog} from '../public/cards/catalog.js';
 import {cardPath, cardFromPath, catalogSets, catalogRoute, browserSets, promoCategory} from '../public/cards/card-links.js';
+import {promoDirectory} from '../public/cards/promo-collections.js';
 import {setDirectoryHTML} from '../public/cards/set-directory.js';
 import {cardPage} from '../src/card-pages.js';
 
@@ -122,13 +123,14 @@ const gtChecklist = (set, count) => Array.from({length:count}, (_, i) => ({
 test('completed GT sets get their own gallery while Kid Buu GT previews stay with their original set', () => {
   const preview = {set:'Kid Buu Saga', subset:'GT Preview', number:'PR1'};
   const releases = [...gtChecklist('Baby Saga',301), preview, ...gtChecklist('Super 17 Saga',154)];
-  const zOnly = setDirectoryHTML(browserSets([preview]));
+  const zOnly = setDirectoryHTML(promoDirectory([preview]).sets);
   assert.match(zOnly, /<h2 id="set-series-z"><img [^>]*alt="Dragon Ball Z"[^>]*><\/h2>/);
-  assert.doesNotMatch(zOnly, /id="set-series-gt"/);
-  const directory = setDirectoryHTML(browserSets(releases));
+  assert.doesNotMatch(zOnly, /href="\/cards\/baby-saga\/"/);
+  const directory = setDirectoryHTML(promoDirectory(releases).sets);
   const [z, gt] = directory.split('<section class="set-series" aria-labelledby="set-series-gt">');
   assert.match(z, /href="\/cards\/kid-buu-saga\/"/);
-  assert.match(z, /href="\/cards\/promotional-cards\/"/);
+  assert.match(gt, /href="\/cards\/gt-promotional-cards\/"/);
+  assert.doesNotMatch(z, /href="\/cards\/gt-promotional-cards\/"/);
   assert.doesNotMatch(z, /href="\/cards\/baby-saga\/"/);
   assert.match(gt, /<h2 id="set-series-gt"><img [^>]*src="\/assets\/sets\/dragon-ball-gt\.webp" alt="Dragon Ball GT"[^>]*><\/h2>/);
   assert.match(gt, /href="\/cards\/baby-saga\/" aria-label="Baby Saga, 301 cards"/);
@@ -311,7 +313,7 @@ test('Promotional Cards loads directly with the shared collection filter and can
  assert.ok(body.includes('<option value="Promotional Cards" selected>'));
  assert.ok(!body.includes('<option value="Movie 7: Super Android 13"'));
  assert.ok(!body.includes('id="promo-subsets-section"'));
- assert.ok(body.includes(`Browse ${catalog.filter(promoCategory).length} promotional cards by category`));
+ assert.ok(body.includes(`Browse ${catalog.filter(c=>promoCategory(c)&&c.game!=='Dragon Ball GT'&&c.subset!=='GT Preview').length} promotional cards by category`));
  assert.ok(body.includes('rel="canonical" href="https://dragonballocg.com/cards/promotional-cards/"'));
  const alias=await cardPage(new Request('https://dragonballocg.com/cards/Promotional-Cards?query=Movie+7'),assets);
  assert.equal(alias.status,308);
@@ -321,3 +323,24 @@ test('Promotional Cards loads directly with the shared collection filter and can
  assert.ok((await legacy.text()).includes('<option value="Promotional Cards" selected>'));
 });
 
+
+test('GT promotion has its own directory tile, header, card count and bookmark redirects',async()=>{
+ const origin='https://dragonballocg.com';
+ const page=async path=>cardPage(new Request(origin+path),assets);
+ const directory=await (await page('/cards/')).text();
+ const [z,gt]=directory.split('<section class="set-series" aria-labelledby="set-series-gt">');
+ assert.ok(!z.includes('href="/cards/gt-promotional-cards/"'));
+ assert.ok(!gt.includes('href="/cards/promotional-cards/"'));
+ const n=catalog.filter(c=>promoCategory(c)&&(c.game==='Dragon Ball GT'||c.subset==='GT Preview')).length;
+ assert.ok(gt.includes('href="/cards/gt-promotional-cards/" aria-label="GT Promotional Cards, '+n+' cards"'));
+ assert.ok(gt.indexOf('href="/cards/gt-promotional-cards/"')>gt.indexOf('href="/cards/lost-episodes-saga/"'));
+ for(const suffix of ['','-large']){
+  const path='/assets/sets/framed/gt-promotional-cards-cover'+suffix+'.webp';
+  assert.ok(gt.includes(path));assert.equal(readFileSync(new URL('../public'+path,import.meta.url)).toString('ascii',8,12),'WEBP');
+ }
+ const pageBody=await (await page('/cards/gt-promotional-cards/')).text();
+ assert.ok(pageBody.includes('value="GT Promotional Cards" selected'));
+ assert.ok(pageBody.includes('property="og:image" content="'+origin+'/assets/sets/gt-promotional-cards-logo.webp"'));
+ const moved=await page('/cards/promotional-cards/?subset=GT+Previews&sort=name');
+ assert.equal(moved.status,308);assert.equal(moved.headers.get('location'),origin+'/cards/gt-promotional-cards/?subset=GT+Previews&sort=name');
+});

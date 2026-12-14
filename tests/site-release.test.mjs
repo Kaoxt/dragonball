@@ -68,6 +68,24 @@ test('packaging compacts only the catalog JSON and preserves text, order and nes
   await assert.rejects(packageRelease(f.root, join(f.directory, 'invalid'), f.commit()), SyntaxError);
 });
 
+test('the production catalog shares repeated outlines and reconstructs every original value', async t => {
+  const f = await fixture(t);
+  const path = 'public/cards/catalog.js';
+  const outline = 'M0 0' + 'L1 2'.repeat(90);
+  const cards = [
+    { id: 'GT1', rules: `Keep "${outline}" and \\ exactly.`, native: { paths: [outline, outline] } },
+    { id: 'GT2', [outline]: null, native: { d: outline }, rules: 'outlines[0]' },
+  ];
+  const source = 'export const catalog = ' + JSON.stringify(cards) + ';\n';
+  await f.write(path, source);
+  const output = join(f.directory, 'outlines');
+  await packageRelease(f.root, output, f.commit());
+  const packed = await readFile(join(output, path), 'utf8');
+  assert.ok(packed.length < source.length);
+  const { catalog } = await import('data:text/javascript;base64,' + Buffer.from(packed).toString('base64'));
+  assert.deepEqual(catalog, cards);
+});
+
 test('a site update packages exact verified image hashes without reading image or native files', async t => {
   const f = await fixture(t);
   await f.write('public/decks/decks-layout.css', 'input { width: 220px; }');
