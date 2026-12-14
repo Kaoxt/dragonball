@@ -8,17 +8,17 @@ import {setupTablePowerChoices} from './arena-powers.js?v=20261214-mat-controls'
 import {cardViewImage} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck} from './decks/store.js';
-import { practiceDeck } from './practice-deck.js?v=20261208-first-player';
+import { practiceDeck, playtestDeck } from './practice-deck.js?v=20261214-computer';
 import { attackPower, cardPlayPlan, defensePower } from './card-play.js?v=20261206-card-effects';
 import { setupCombatResponse } from './arena-combat.js?v=20261210-rules';
 import { catalog } from './cards/catalog.js';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261209-character-hud';
-import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261214-deck-advancement';
+import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261214-computer';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261210-menu';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
-import { automaticDrawAction, setupTurnConfirmation } from './arena-turn-flow.js?v=20261209';
+import { automaticDrawAction, decisionSeat, setupTurnConfirmation } from './arena-turn-flow.js?v=20261214-computer';
 import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
 import { animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261210-safari';
 import { setupArenaHand } from './arena-hand.js?v=20261209-close-fan';
@@ -43,6 +43,12 @@ const renderPowers = setupTablePowerChoices(send, () => $('switch-seat').click()
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let room = '', seat = 0, game, practiceGame, socket, selected, openPile, connected = false, reconnectTimer, intentional = false;
 let lobbyDeck = null, pendingLobbyLoad = null, editingLobbyDeck = false;
+let computerTimer, computerPausedAt = null;
+const computerMatch = () => practiceGame?.computerSeat === 1;
+const computerPlaying = () => computerMatch() && seat === 0;
+function practiceStatus() {
+  status(computerMatch() ? (seat === 0 ? 'Playtest · vs. Computer' : 'Playtest · controlling Computer') : 'Solo practice · both seats');
+}
 let automaticDrawKey = '', automaticDrawFailed = '';
 let visiblePileCount = '', pileCountTimer;
 function hidePileCount() {
@@ -72,6 +78,7 @@ function rememberTable() {
   }
 }
 function disconnect() {
+  clearTimeout(computerTimer); computerPausedAt = null;
   hidePileCount();
   automaticDrawKey = automaticDrawFailed = ''; turnConfirmation.close(); senseiSetup.close();
   results.close(); matchup.close(true); resetPlayMotion(); resetDeckShuffle(); resetTableEffects(); arenaAudio.stopAll();
@@ -126,7 +133,7 @@ function restoreTable() {
   if (saved?.kind === 'practice') {
     try {
       practiceGame = saved.game; seat = saved.seat; game = view(practiceGame, seat);
-      intentional = true; status('Solo practice · both seats'); render();
+      intentional = true; practiceStatus(); render();
     } catch { returnToLobby(); toast('The saved practice game could not be restored.'); }
   }
 }
@@ -147,13 +154,45 @@ function send(action, owner = seat) {
 function requestAutomaticDraw(snapshot) {
   queueMicrotask(() => {
     if (game !== snapshot || (!practiceGame && !connected)) return;
-    const next = automaticDrawAction(game, seat, !!practiceGame);
+    const next = automaticDrawAction(game, seat, !!practiceGame && !computerMatch());
     const key = `${game.matchId}:${game.turnNumber}:${game.version}`;
     if (!next || automaticDrawKey === key) return;
     automaticDrawKey = key;
     if (!send(next.action, next.owner)) { automaticDrawFailed = key; render(); }
   });
 }
+function requestComputerMove(snapshot) {
+  clearTimeout(computerTimer);
+  if (document.hidden || !computerPlaying() || game !== snapshot || decisionSeat(snapshot) !== 1 || computerPausedAt === practiceGame) return;
+  const source = practiceGame;
+  computerTimer = setTimeout(async () => {
+    let computer;
+    try { computer = await import('./arena-computer.js?v=20261214-computer'); }
+    catch {
+      if (computerPlaying() && game === snapshot) {
+        computerPausedAt = source; render(); toast('Computer could not load. Resume it from the seat controls.');
+      }
+      return;
+    }
+    if (document.hidden || !computerPlaying() || practiceGame !== source || game !== snapshot) return;
+    const perspective = view(source, 1);
+    const next = structuredClone(source);
+    for (const action of computer.computerActions(perspective, 1)) {
+      try { act(next, 1, action); } catch { continue; }
+      practiceGame = next; game = view(next, seat); render(); return;
+    }
+    // A manual ruling cannot be acknowledged as though its effect happened.
+    computerPausedAt = source;
+    render();
+  }, 650);
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) clearTimeout(computerTimer);
+  else if (computerPlaying()) {
+    const snapshot = game;
+    matchup.after(() => { if (game === snapshot) requestComputerMove(snapshot); });
+  }
+});
 async function join(create) {
   let chosen;
   try { chosen = selectedLobbyDeck(); if(!chosen)throw Error('Choose your deck in the lobby first.'); } catch (e) { return toast(e.message); }
@@ -212,13 +251,14 @@ function practice() {
   // Validate before leaving the lobby; a bad saved deck must not create a broken table.
   const next = newGame();
   try {
-    const deck = selectedLobbyDeck() || demo();
+    const deck = $('lobby-deck').value === '@practice' ? playtestDeck() : selectedLobbyDeck() || playtestDeck();
+    next.computerSeat = 1;
     addPlayer(next, 'practice-a', arenaProfile?.displayName || arenaProfile?.username || $('name').value || 'You', arenaProfile?.avatarUrl);
-    addPlayer(next, 'practice-b', 'Practice opponent');
-    act(next, 0, {type:'load',deck}); act(next, 1, {type:'load',deck:practiceDeck(true)}); act(next, 0, {type:'start'});
+    addPlayer(next, 'practice-b', 'Computer');
+    act(next, 0, {type:'load',deck}); act(next, 1, {type:'load',deck:playtestDeck(true)}); act(next, 0, {type:'start'});
   } catch (e) { return toast(e.message); }
   resumeAttempt++; intentional = true; disconnect(); room = ''; location.hash = ''; seat = 0; pendingLobbyLoad = null;
-  practiceGame = next; game = view(practiceGame, seat); selected = null; status('Solo practice · both seats'); render();
+  practiceGame = next; game = view(practiceGame, seat); selected = null; practiceStatus(); render();
 }
 // Arena snapshots retain the catalog ID even when they omit the printed type.
 const landscapeCardIds = new Set(catalog
@@ -463,7 +503,9 @@ function render() {
   $('lobby').hidden = true; $('table').hidden = false;
   document.body.classList.add('at-table'); $('switch-seat').hidden = !practiceGame; $('copy-invite').hidden = !!practiceGame;
   const p=game.players[seat], opponent=game.players[1-seat], playing=game.status==='playing';
-  renderCombat(game, seat, !!practiceGame);renderPowers(game,seat,!!practiceGame);
+  const bothSeats = !!practiceGame && !computerMatch();
+  $('switch-seat').textContent = computerMatch() ? (seat === 0 ? 'Control Computer Seat' : 'Resume Computer') : 'Switch Practice Seat';
+  renderCombat(game, seat, bothSeats);renderPowers(game,seat,bothSeats);
   const preparing=['waiting','setup'].includes(game.status);
   $('setup-bar').hidden=!preparing;
 
@@ -478,6 +520,13 @@ function render() {
     else if (game.phase === 'Draw' && automaticDrawFailed !== `${game.matchId}:${game.turnNumber}:${game.version}`) actions = '<span class="turn-auto-status" role="status">Drawing cards…</span>';
     else actions = action(({Draw:'Draw',Planning:'Continue','Power Up':'Power Up',Discard:'End Turn',Rejuvenation:'End Turn'})[game.phase] || 'Continue');
     if(game.phase==='Power Up'&&p.advancement==='discard') actions += action('Advance','ascend');
+  }
+  if (computerPlaying() && decisionSeat(game) === 1) {
+    actions = computerPausedAt === practiceGame
+      ? '<span role="status">Computer needs a table ruling.</span><button class="arena-command" data-computer-seat>Resolve for Computer</button>'
+      : '<span role="status">Computer is thinking…</span>';
+  } else if (computerMatch() && seat === 1 && playing) {
+    actions += '<button class="arena-command" data-computer-seat>Resume Computer</button>';
   }
   if(game.status === 'finished') actions = '<button type="button" class="arena-command" data-show-results>Match Results</button>';
   $('turn-bar').hidden=preparing;
@@ -502,6 +551,7 @@ function render() {
     animateDeckShuffle(snapshot, arenaAudio.play);
     animateTableEffect(snapshot, viewingSeat, arenaAudio.play, cardImage);
     requestAutomaticDraw(snapshot);
+    if (game === snapshot) requestComputerMove(snapshot);
   });
 }
 function getSelected() {
@@ -604,6 +654,7 @@ function renderInspector() {
 
 document.addEventListener('click', e => {
   if(suppressClick && e.detail!==0){suppressClick=false;e.preventDefault();return;}
+  if (e.target.closest('[data-computer-seat]')) { $('switch-seat').click(); return; }
   const sensei = e.target.closest('[data-inspect-sensei]');
   if(sensei){const owner=Number(sensei.dataset.inspectSensei);openArenaCard(`${owner}:sensei:${game.players[owner].sensei.uid}`);return;}
   if(e.target.closest('[data-show-results]')){results.open(game,seat);return;}
@@ -853,7 +904,7 @@ $('room-form').onsubmit = e => { e.preventDefault(); join(true); };
 $('close-attack-picker').onclick=()=>$('attack-picker').close();
 $('join-form').onsubmit = e => { e.preventDefault(); join(false); };
 $('practice').onclick = practice;
-$('switch-seat').onclick = () => { hidePileCount(); battleLog.close(); seat = 1 - seat; selected = null; game = view(practiceGame, seat); render(); };
+$('switch-seat').onclick = () => { if (!practiceGame) return; clearTimeout(computerTimer); computerPausedAt = null; hidePileCount(); battleLog.close(); seat = 1 - seat; selected = null; game = view(practiceGame, seat); practiceStatus(); render(); };
 $('leave').onclick = returnToLobby;
 $('resume-retry').onclick = () => resumeTable(resumeRoomId);
 $('resume-lobby').onclick = returnToLobby;

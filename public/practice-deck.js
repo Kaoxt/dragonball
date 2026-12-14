@@ -30,3 +30,23 @@ export function practiceDeck(opponent = false) {
     cards:[...lifeCards.map(id=>({...lookup(id),qty:3})), ...singleCards.map(lookup)],
   };
 }
+
+// Both sides of the default computer match use fully automated card effects.
+const playtestCards = [
+  'saiyan-006-red-lunge-punch', 'saiyan-007-red-reverse-punch', 'saiyan-057-red-round-kick',
+  'trunks-011-red-implosion-lunge', 'frieza-085-straining-outburst-move',
+  'frieza-004-red-energy-suspension', 'frieza-005-red-energy-disk', 'frieza-006-red-energy-disk-blasting',
+  'android-031-red-energy-charge', 'frieza-061-vegetas-powering-up',
+  'saiyan-054-red-knee-strike', 'saiyan-056-red-side-kick', 'frieza-p9-red-blocking-hand',
+  'saiyan-100-vegetas-suprise-defense', 'cell-057-red-jump', 'frieza-065-red-energy-defense-drill'
+];
+export function playtestDeck(opponent = false) {
+  const stack = opponent ? [villainMP[0], villainMP[1], 'trunks-175-vegeta-in-training', 'frieza-089-vegeta-on-namek'] : heroMP;
+  return {
+    alignment: opponent ? 'villain' : 'hero', tokui: 'Red', advancement: 'anger',
+    personalities: stack.map((id, i) => ({...lookup(id), level: i + 1})),
+    mastery: lookup(mastery), sensei: lookup(senseis[opponent ? 1 : 0]),
+    cards: [...playtestCards.map(id => ({...lookup(id), qty: 3})),
+      lookup('trunks-025-namek-dragon-ball-1'), lookup('saiyan-128-red-knee-pick-drill')]
+  };
+}

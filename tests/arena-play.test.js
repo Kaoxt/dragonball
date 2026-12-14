@@ -2,9 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {catalog} from '../public/cards/catalog.js';
 import {cardPlayPlan} from '../public/card-play.js';
-import {practiceDeck, sampleCards} from '../public/practice-deck.js';
+import {practiceDeck, playtestDeck, sampleCards} from '../public/practice-deck.js';
 import {newGame, addPlayer, act, view} from '../public/game.js';
-import {automaticDrawAction} from '../public/arena-turn-flow.js';
+import {automaticDrawAction, decisionSeat} from '../public/arena-turn-flow.js';
+import {computerActions} from '../public/arena-computer.js';
 import {logKind} from '../public/arena-battle-log.js';
 const lookup = id => {const c=catalog.find(c=>c.id===id);assert.ok(c,id);return c;};
 test('automatic Draw uses the authoritative step once, resumes partial draws, and waits for choices',()=>{
@@ -280,3 +281,67 @@ test('table powers use the active card, keep repeat-use attacks, and apply focus
 });
 
 
+
+function computerTable() {
+  const game = newGame();
+  game.computerSeat = 1;
+  for (const seat of [0,1]) {
+    addPlayer(game, String(seat), seat ? 'Computer' : 'Player');
+    act(game,seat,{type:'load',deck:playtestDeck(!!seat)});
+  }
+  act(game,0,{type:'start'});
+  act(game,0,{type:'ready'});
+  act(game,1,{type:'ready'});
+  return game;
+}
+
+test('computer match draws for the defender once after entry choices, including across a save', () => {
+  const game = computerTable();
+  const turn = game.turn, defender = 1-turn, p = game.players[turn];
+  const drill = p.zones.deck.find(c => c.id === 'saiyan-128-red-knee-pick-drill');
+  p.zones.deck = p.zones.deck.filter(c => c !== drill);
+  p.zones.drills.push(drill);
+  game.phase = 'Declare';
+  act(game,turn,{type:'turnAction',expectedVersion:game.version,combat:true});
+  assert.equal(game.pendingPower.seat,turn);
+  assert.equal(game.players[defender].zones.hand.length,0);
+  const saved = JSON.parse(JSON.stringify(game));
+  act(saved,turn,{type:'powerChoice',id:saved.pendingPower.id,values:['no']});
+  assert.equal(saved.players[defender].zones.hand.length,3);
+  assert.deepEqual(view(saved,turn).players[defender].zones.hand,{count:3});
+  act(saved,turn,{type:'passAttack'});
+  assert.equal(saved.players[defender].zones.hand.length,3);
+});
+
+test('computer decisions respect private choices, distinct targets, Endurance and printed rulings', () => {
+  const game = computerTable(), v = view(game,1);
+  const power = {id:'effect',chooser:1,min:2,max:2,distinctNames:true,sourceName:'Test',prompt:'Choose cards.',
+    options:[{value:'a',label:'One'},{value:'b',label:'One'},{value:'c',label:'Two',disabled:true},{value:'d',label:'Three'}]};
+  assert.deepEqual(computerActions({...v,pendingPower:power},1)[0].values,['a','d']);
+  for (const patch of [{chooser:0}, {manual:true}, {ruling:true}])
+    assert.deepEqual(computerActions({...v,pendingPower:{...power,...patch}},1),[]);
+  const attack = {owner:0,version:17,endurance:{value:2},resolution:{remaining:2}};
+  assert.equal(computerActions({...v,pendingAttack:attack},1)[0].choice,'endurance');
+  assert.equal(decisionSeat({...v,pendingAttack:attack}),1);
+  assert.deepEqual(computerActions({...v,pendingAttack:{...attack,owner:1}},1),[]);
+  assert.deepEqual(computerActions({...v,pendingAttack:{owner:0,damageEstimate:{reason:'Uncharted power'}}},1),[]);
+});
+
+test('computer plays a complete match using seat views and reducer actions', () => {
+  const game = computerTable();
+  const seen = new Set();
+  while (game.status === 'playing' && game.version < 800) {
+    const owner = game.pendingPower?.seat ?? (game.pendingAttack ? 1-game.pendingAttack.owner
+      : game.phase === 'Combat' ? game.combatActor : game.turn);
+    const before = view(game,owner);
+    assert.equal(decisionSeat(before),owner);
+    assert.deepEqual(computerActions(view(game,1-owner),1-owner),[]);
+    const [action] = computerActions(before,owner);
+    assert.ok(action, before.pendingPower?.prompt || game.phase);
+    act(game,owner,action);
+    seen.add(action.type);
+  }
+  assert.equal(game.status,'finished');
+  assert.ok([0,1].includes(game.winner));
+  assert.ok(seen.has('attack') && seen.has('respond'));
+});

@@ -1,3 +1,10 @@
+export function decisionSeat(game) {
+  if (game?.status !== 'playing') return null;
+  if (game.pendingPower) return game.pendingPower.chooser;
+  if (game.pendingAttack) return 1 - game.pendingAttack.owner;
+  return game.phase === 'Combat' ? game.combatActor ?? game.turn : game.turn;
+}
+
 // The existing room reducer owns the draw and rejects stale versions. Clients
 // only request the mandatory step once its preceding choices have finished.
 export function automaticDrawAction(game, seat, practice = false) {

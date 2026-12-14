@@ -227,10 +227,10 @@ export function runCardEffectJob(g,job) {
           job.ops.splice(job.pc+1,0,...op.ops);
         }
       }
-    } else if(op.op==='conditional'){let yes=condition(g,job.owner,op.condition);if(yes===null){const r=choose(g,job,key,'Does this condition apply? '+op.condition,[{value:'yes',label:'Yes — apply effect'},{value:'no',label:'No'}]);if(r===null)return false;yes=r[0]==='yes';}job.ops.splice(job.pc+1,0,...structuredClone(yes?op.yes:op.no));
+    } else if(op.op==='conditional'){let yes=condition(g,job.owner,op.condition);if(yes===null){const r=choose(g,job,key,'Does this condition apply? '+op.condition,[{value:'yes',label:'Yes — apply effect'},{value:'no',label:'No'}],{ruling:true});if(r===null)return false;yes=r[0]==='yes';}job.ops.splice(job.pc+1,0,...structuredClone(yes?op.yes:op.no));
     } else if(op.op==='if'||op.op==='require') {
       let yes=condition(g,job.owner,op.condition);
-      if(yes===null){const r=choose(g,job,key,'Does this condition apply? '+op.condition,[{value:'yes',label:'Yes — apply effect'},{value:'no',label:'No'}]);if(r===null)return false;yes=r[0]==='yes';}
+      if(yes===null){const r=choose(g,job,key,'Does this condition apply? '+op.condition,[{value:'yes',label:'Yes — apply effect'},{value:'no',label:'No'}],{ruling:true});if(r===null)return false;yes=r[0]==='yes';}
       if(op.op==='require')require(yes,'This card requires: '+op.text);
       else if(yes)job.ops.splice(job.pc+1,0,...op.ops);
     } else if(op.op==='angerChoice'){const r=choose(g,job,key,'Choose the anger change from this card.',Array.from({length:op.amount+1},(_,i)=>({value:String(i),label:String(i)})));if(r===null)return false;changeAnger(g,job,seat,Number(r[0])*op.sign);}

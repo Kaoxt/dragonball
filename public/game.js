@@ -428,6 +428,18 @@ function applyAction(g, seat, a) {
   if(g.powerDefense&&!g.pendingPower){const d=g.powerDefense;answerAttack(g,d.owner,{choice:'power',attackVersion:d.attackVersion},text=>log(g,g.players[d.owner].name+' '+text));}
   if(g.resumePhase&&!g.pendingPower){delete g.resumePhase;g.turn=1-g.turn;g.turnNumber++;g.phase='Draw';g.combatDeclared=false;g.rejuvenated=false;log(g,`Turn ${g.turnNumber} · ${g.players[g.turn].name} · Draw Step.`);}
   if(g.phase!==previousPhase){cardPhaseTriggers(g,previousPhase);drainPowers(g);}
+  // A computer match has no table operator to draw for the defender. Wait for
+  // every entering-Combat choice before drawing, including after a saved resume.
+  if (g.computerSeat === 1 && previousPhase !== 'Combat' && g.phase === 'Combat') g.defenderDraw = 1-g.turn;
+  if (g.defenderDraw !== undefined && (g.phase !== 'Combat' || g.status !== 'playing')) delete g.defenderDraw;
+  if (g.defenderDraw !== undefined && !g.pendingPower) {
+    const owner = g.defenderDraw, defender = g.players[owner];
+    delete g.defenderDraw;
+    const count = Math.min(3, defender.zones.deck.length);
+    draw(defender, count);
+    g.lastTableEffect = {type:'draw', version:g.version+1, owner, count};
+    log(g, defender.name + ' drew ' + count + ' cards as the defender.');
+  }
   continueTurn(g);
   if(g.status==='playing'){const empty=g.players.findIndex(player=>!player.zones.deck.length);if(empty>=0){g.status='finished';g.winner=1-empty;delete g.pendingAttack;delete g.pendingPower;g.powerQueue=[];log(g,g.players[1-empty].name+' wins by survival.');}}
   g.version++; g.updated = Date.now();

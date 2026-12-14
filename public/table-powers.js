@@ -268,7 +268,8 @@ export function choose(g, job, key, prompt, options, {
   min = 1,
   max = 1,
   seat = job.owner,
-  distinctNames = false
+  distinctNames = false,
+  ruling = false
 } = {}) {
   job.answers ||= {};
   if (Object.hasOwn(job.answers, key)) return job.answers[key];
@@ -286,7 +287,8 @@ export function choose(g, job, key, prompt, options, {
     min: Math.min(min, options.length),
     max: Math.min(max, options.length),
     seat,
-    distinctNames
+    distinctNames,
+    ruling
   };
   return null;
 }
@@ -491,6 +493,7 @@ export function publicPowerChoice(g, seat) {
     sourceName: name(q.job.source),
     sourceType: q.job.source.zone,
     manual:!!q.manual,
+    ...(q.ruling ? {ruling:true} : {}),
     canDraw: !!q.job.confirm && q.job.key !== 'saiyan-cell' && q.seat === seat,
     ...(q.seat === seat ? {
       prompt: q.prompt,

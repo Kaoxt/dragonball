@@ -10,7 +10,7 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   await page.route('**/api/auth/session',r=>r.fulfill({json:{user:{displayName:'Kaoxt',avatarUrl:''}}}));
   await page.goto('/arena/');await page.locator('#practice').click();await page.locator('#start-practice-match').click();
   const intro=page.locator('#arena-matchup');await expect(intro).toBeVisible();
-  await expect(intro).toContainText('Kaoxt');await expect(intro).toContainText('Practice opponent');
+  await expect(intro).toContainText('Kaoxt');await expect(intro).toContainText('Computer');
   await expect(intro.locator('img')).toHaveCount(2);
   await expect(intro.locator('img').first()).toHaveAttribute('src','/arena/portraits/vegeta.webp');
   expect(await page.locator('.arena-play-reveal:popover-open').count()).toBe(0);
@@ -52,14 +52,16 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   await choices.nth(0).check();await choices.nth(1).check();
   await page.getByRole('button',{name:'Confirm Choice',exact:true}).click();
   await expect(page.locator('#power-response')).toBeHidden();
-  await expect(page.locator('#turn-bar')).toContainText('Turn 2');
   await expect(page.locator('.player-field:not(.opponent) [data-zone=deck] .zone-label')).toContainText('48');
   await expect(page.locator('#hand .card')).toHaveCount(1);
   await page.reload();await expect(page.locator('#table')).toBeVisible();await expect(intro).toBeHidden();
-  await expect(page.locator('#turn-bar')).toContainText('Turn 2');
-  await expect(page.locator('#turn-bar')).toContainText('Planning');
-  await expect(page.locator('.opponent .hand-size')).toContainText('3');
-  await expect(page.locator('.opponent [data-zone=deck] .zone-label')).toContainText('47');
+  // The computer finishes its own setup, draw and planning after a reload.
+  // Depending on its hand, it can challenge us or hand back the next turn.
+  await expect.poll(() => page.evaluate(() => {
+    const {game,seat} = JSON.parse(sessionStorage.getItem('score-arena-session-v1'));
+    return seat === 0 && game.players[1].zones.deck.length <= 47 &&
+      (game.turnNumber >= 3 || game.phase === 'Combat' || game.pendingPower?.seat === 0);
+  }), {timeout:15000}).toBe(true);
 });
 
 for(const {winner,width,reduced} of [{winner:0,width:390},{winner:1,width:320},{winner:1,width:844,reduced:true}])
