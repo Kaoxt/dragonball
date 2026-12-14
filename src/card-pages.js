@@ -1,13 +1,16 @@
 import {cardTypeLabel} from '../public/cards/card-types.js';
 import {catalog} from '../public/cards/catalog.js';
-import {catalogRoute, catalogSets, browserSets, PROMOTIONAL_SET} from '../public/cards/card-links.js';
+import {catalogSets, PROMOTIONAL_SET} from '../public/cards/card-links.js';
 import {setDirectoryHTML} from '../public/cards/set-directory.js';
 
+import {promoDirectory} from '../public/cards/promo-collections.js';
+
+const promos=promoDirectory(catalog);
 const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 
 export async function cardPage(request, assets) {
   const url = new URL(request.url);
-  const route = catalogRoute(url.pathname, catalog, url.search);
+  const route = promos.route(url.pathname, url.search);
   if (!route) return null;
   if (!['GET', 'HEAD'].includes(request.method)) return new Response('Method not allowed', {status:405, headers:{Allow:'GET, HEAD'}});
   if (route.path && url.pathname !== route.path) {
@@ -18,7 +21,7 @@ export async function cardPage(request, assets) {
   if (!response.ok) return response;
   let html = await response.text();
   const card = route.card;
-  const sets = browserSets(catalog);
+  const sets = promos.sets;
   if (route.kind === 'directory') {
     html = html.replace('<div id="set-grid"></div>', `<div id="set-grid">${setDirectoryHTML(sets)}</div>`);
   } else {
@@ -28,7 +31,7 @@ export async function cardPage(request, assets) {
     if (route.kind === 'all' && url.searchParams.has('query')) html = html.replace('id="search-options"', 'id="search-options" open');
   }
   const set = [...sets, ...catalogSets(catalog)].find(set => set.name === route.set);
-  const selectedSet = set?.group === 'promos-subsets' ? PROMOTIONAL_SET : route.set;
+  const selectedSet = set?.group === 'promos-subsets' ? promos.parentOf(set.name) : route.set;
   const title = card ? `${card.name} · ${card.set} #${card.number} | Dragon Ball OCG`
     : route.kind === 'missing' ? 'Cards not found | Dragon Ball OCG'
     : `${route.set || (route.kind === 'directory' ? 'Card sets' : 'All cards')} | Dragon Ball OCG`;
@@ -48,6 +51,7 @@ export async function cardPage(request, assets) {
     const canonical = new URL(route.path, url).href;
     const description = card ? `${card.name}, card #${card.number} from ${card.set}. ${cardTypeLabel(card.type)} · ${card.style}. View and download this Dragon Ball OCG card.`
       : set?.name === PROMOTIONAL_SET ? `Browse ${set.count} promotional cards by category, including Movie 7, in the Dragon Ball OCG card database.`
+      : set?.group === 'promotional' ? `Browse ${set.count} Dragon Ball GT promotional cards by category in the Dragon Ball OCG card database.`
       : set?.comingSoon ? `${set.name} cards are coming soon to the Dragon Ball OCG card database.`
       : set ? `Browse ${set.count} ${set.name} cards in the Dragon Ball OCG card database.` : 'Browse Dragon Ball OCG sets and cards, view artwork, and download cards.';
     const image = new URL(card?.image || set?.image || '/assets/dragon-ball-online-logo.webp', url).href;
