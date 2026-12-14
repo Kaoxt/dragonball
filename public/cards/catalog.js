@@ -34976,8 +34976,8 @@ export const catalog = [
       4740000,
       0
     ],
-    "image": "/assets/cards/majin-buu-116-goku-super-saiyan-ascended.webp?v=446d2f483d79",
-    "downloadImage": "/assets/cards/downloads/majin-buu-116-goku-super-saiyan-ascended.webp?v=3e970b27f163"
+    "image": "/assets/cards/majin-buu-116-goku-super-saiyan-ascended-cel-shading.webp?v=799ad002294e",
+    "downloadImage": "/assets/cards/downloads/majin-buu-116-goku-super-saiyan-ascended-cel-shading.webp?v=5ac92847e85b"
   },
   {
     "id": "majin-buu-032-saiyan-energy-deflection",

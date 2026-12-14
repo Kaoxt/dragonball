@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {existsSync,readFileSync} from 'node:fs';
-import {catalog} from '../public/cards/catalog.js';
+import {previousCatalog} from './helpers/pre-goku-116-cel-shading.js';
 import {cardPath,catalogRoute,promoCategory,cardInSet,PROMOTIONAL_SET} from '../public/cards/card-links.js';
 import {codeCardIds} from '../public/decks/code-card-ids.js';
 import {addCard,createDeck,exportDeck} from '../public/decks/store.js';
@@ -15,6 +15,7 @@ import {attackTable} from '../public/attack-damage.js';
 import {cardPlayPlan} from '../public/card-play.js';
 import {previousArray} from './helpers/pre-cosmic-anthology-completion.js';
 
+const catalog = previousCatalog();
 const dir = 'tools/card-corrections/v3-cosmic-anthology-completion/';
 const load = path => JSON.parse(readFileSync(path));
 const release = load(dir+'release.json');

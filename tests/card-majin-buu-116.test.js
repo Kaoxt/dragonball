@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {catalog, codeCardIds} from './helpers/pre-majin-buu-032.js';
+import {catalog as liveCatalog} from '../public/cards/catalog.js';
 import {cardPath, catalogRoute} from '../public/cards/card-links.js';
 import {cardPage} from '../src/card-pages.js';
 import {createDeck, snapshot} from '../public/decks/store.js';
@@ -55,7 +56,7 @@ test('Goku opens with sharing metadata and survives deck-code and Arena round tr
   assert.equal(response.status, 200);
   const body = await response.text();
   assert.ok(body.includes(card.name));
-  assert.ok(body.includes(card.image));
+  assert.ok(body.includes(liveCatalog.find(row => row.id === card.id).image));
   const deck = createDeck();
   deck.personalities[3] = snapshot(card);
   const decoded = await decodeDeck(await encodeDeck(deck), catalog);

@@ -1,0 +1,52 @@
+{
+  "card": "majin-buu-116-goku-super-saiyan-ascended",
+  "set": "Majin Buu Saga",
+  "number": 116,
+  "source_commit": "e7b7afe63b05acf5d45f6f65ccda99e5f6a4799b",
+  "source_package": "tools/card-templates/v3/majin-buu-116",
+  "reference": "Majin Buu Saga 198",
+  "artwork": {
+    "originalSha256": "1417728e9ff18757b608ef946fb8350fc0d1699dd7eaa72fa3891ccb899f1a38",
+    "revisedSha256": "23d8c96443af84a0cec3f333be4845a1246ff1c271c8584aed760c14f7846eb4",
+    "size": [
+      2118,
+      1412
+    ],
+    "maskSha256": "d3a5874a304e45dc6f65e455210e68ead5faeb1fa461ecc379daf5171cfb989e",
+    "changedOutsideCharacter": 0
+  },
+  "exports": [
+    {
+      "field": "image",
+      "before": "/assets/cards/majin-buu-116-goku-super-saiyan-ascended.webp?v=446d2f483d79",
+      "after": "/assets/cards/majin-buu-116-goku-super-saiyan-ascended-cel-shading.webp?v=799ad002294e",
+      "oldSha256": "446d2f483d797ff5bc694ea21f2191b1da3125b2ee4e8a0c067ece84cfff83e4",
+      "sha256": "799ad002294e7949f31a9b5604c178840cad2824cca10867bd765198d33bd2dc",
+      "size": [
+        1060,
+        1484
+      ],
+      "differenceMaskSha256": "b099f6d4175d2e2e36464b6d396cbc10317961dcf1a0c5d51ce3b14f67b5fa22",
+      "changedPixels": 363333,
+      "changedOutsideCharacter": 0
+    },
+    {
+      "field": "downloadImage",
+      "before": "/assets/cards/downloads/majin-buu-116-goku-super-saiyan-ascended.webp?v=3e970b27f163",
+      "after": "/assets/cards/downloads/majin-buu-116-goku-super-saiyan-ascended-cel-shading.webp?v=5ac92847e85b",
+      "oldSha256": "3e970b27f163645828e0911793468526791e807346a3c0d1120e922006536cd2",
+      "sha256": "5ac92847e85bc7a16858782d14c99634bc0b5e471c0f01bf605e8e3e25b87c12",
+      "size": [
+        2120,
+        2968
+      ],
+      "differenceMaskSha256": "aa3d051879ce4f7141561449c567375e975a2a4ed6e2d3b7751588a312901b68",
+      "changedPixels": 1434711,
+      "changedOutsideCharacter": 0
+    }
+  ],
+  "editableArchive": {
+    "filename": "Majin-Buu-116-Cel-Shading-20261214.zip",
+    "sha256": "88bef4993984164f37559dce27489709512bcb42dae11948c8a57ef819593109"
+  }
+}
