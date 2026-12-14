@@ -69,6 +69,7 @@ test('the batch audit verifies both sizes, all changed pixels and the editable l
   const output = execFileSync(process.env.ARTWORK_PYTHON || 'python3',
     [
       'tools/deployment/check-artwork-batch.py', '--image-patch', directory,
+      '--before', 'tools/card-corrections/v3-lost-episodes-trunks-153-p5/integration-files.json',
       '--before', 'tools/card-corrections/v3-lost-episodes-101-150/integration-files.json',
       '--before', 'tools/card-corrections/v3-lost-episodes-051-100/integration-files.json',
       '--before', 'tools/card-corrections/v3-lost-episodes-001-050/integration-files.json',

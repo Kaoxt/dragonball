@@ -1,0 +1,132 @@
+[
+  {
+    "original_art_sha256": "effc8e63fdabc9c801a4ce263a6a08349da4417bb6b9213c28650d932c434af7",
+    "crop_box": [
+      335,
+      0,
+      1738,
+      948
+    ],
+    "registration": [
+      0.999679,
+      0.0,
+      -0.104286,
+      0.0,
+      1.001685,
+      -0.425732
+    ],
+    "changed_art_pixels": 143136,
+    "changed_outside_mask": 0,
+    "number": "153",
+    "title": "Trunks, Super Saiyan",
+    "exports": {
+      "image": {
+        "changed": 44415,
+        "rect": [
+          76,
+          147,
+          861,
+          612
+        ],
+        "changed_outside_projected_mask": 0,
+        "sha256": "c4c6d2785f5b9e51e70b49580a274cd04b02f28545ab2ac4ba8e46093d98ab25",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "download": {
+        "changed": 143350,
+        "rect": [
+          153,
+          293,
+          1721,
+          1224
+        ],
+        "changed_outside_projected_mask": 0,
+        "sha256": "ca7782520e5d737fb41b66299fc2b540be0d1c0f9b6983a805aa7758614eed09",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    },
+    "foil": {
+      "image": {
+        "path": "display/foil/lost-episodes-153-trunks-super-saiyan-foil.webp",
+        "size": [
+          1060,
+          1484
+        ],
+        "sha256": "34598c073030f4ab71bb0dc322a7cd0656161de96d0fbf987747cabca5a6bfaf",
+        "decoded_rgb_sha256": "70b71b1e7f006cff736bc7340fab68c13711337f1062371252ca52579ff5cac2",
+        "protected_pixels_unchanged": 364641,
+        "changed_pixels": 1146214
+      },
+      "download": {
+        "path": "downloads/foil/lost-episodes-153-trunks-super-saiyan-foil.webp",
+        "size": [
+          2120,
+          2968
+        ],
+        "sha256": "6b7489d927621b2ac5f52935bb692ae56639ce4d8f9a29c98355570451ec16ad",
+        "decoded_rgb_sha256": "4c13cface52925eddeff4ae95b16cceffe387754241fbdc009926890c3c22645",
+        "protected_pixels_unchanged": 1458739,
+        "changed_pixels": 4565201
+      }
+    }
+  },
+  {
+    "original_art_sha256": "e1f9ef1c9557c156c45663465e9a0d75c7dea5a619bf91941163affc53265ffd",
+    "crop_box": [
+      300,
+      0,
+      1274,
+      862
+    ],
+    "registration": [
+      1.000868,
+      0.0,
+      -0.665774,
+      0.0,
+      1.000792,
+      -0.630801
+    ],
+    "changed_art_pixels": 133952,
+    "changed_outside_mask": 0,
+    "number": "P5",
+    "title": "Trunks' Machine Capture",
+    "exports": {
+      "image": {
+        "changed": 42495,
+        "rect": [
+          174,
+          146,
+          643,
+          570
+        ],
+        "changed_outside_projected_mask": 0,
+        "sha256": "541e1ed48dc671ae632b53ac5f9f256f329930da47940237c3b4e155d52885ad",
+        "dimensions": [
+          1060,
+          1484
+        ]
+      },
+      "download": {
+        "changed": 133952,
+        "rect": [
+          348,
+          292,
+          1285,
+          1141
+        ],
+        "changed_outside_projected_mask": 0,
+        "sha256": "6dd0eabc289000cd66caea8ae28ac8a4c3660eb1dc5c252bb49c5eb56d1634a1",
+        "dimensions": [
+          2120,
+          2968
+        ]
+      }
+    }
+  }
+]

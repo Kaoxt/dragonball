@@ -1,0 +1,90 @@
+{
+  "id": "lost-episodes-p5-trunks-machine-capture",
+  "number": "P5",
+  "svg_sha256": "feb696da0ac21a8d75ef71fd4eb1b780e4293e960f66accb1717858f8a15f2f4",
+  "art_sha256": "267784f9d8e6220083ebe0324fc59383ae9b448a067adc511fbf1ffac2e0b919",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack. DAMAGE: 10 stages.",
+      "baseline": 1049.3,
+      "width": 933.0131555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If the top 2 cards of your discard pile are Styled,",
+      "baseline": 1108.3,
+      "width": 855.5400000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "shuffle the bottom 5 Styled cards in your discard",
+      "baseline": 1167.3,
+      "width": 866.4179999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "pile into your Life Deck. Banish after use.",
+      "baseline": 1226.3,
+      "width": 730.002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      306.224,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      360.771,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      306.224,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "443f43fbd51fff64677b820ab653e73df3df03083b80dd8011f5c4649be9d4d8",
+      "sha256": "541e1ed48dc671ae632b53ac5f9f256f329930da47940237c3b4e155d52885ad",
+      "bytes": 1380714,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.277
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1258fec5a59f8c65b670b7c936af03a4ffeda7b9bdb1caeed3495ffd439fea41",
+      "sha256": "6dd0eabc289000cd66caea8ae28ac8a4c3660eb1dc5c252bb49c5eb56d1634a1",
+      "bytes": 4428152,
+      "native_png_pixel_match": true,
+      "source_art_mean_channel_error": 0.0
+    }
+  }
+}

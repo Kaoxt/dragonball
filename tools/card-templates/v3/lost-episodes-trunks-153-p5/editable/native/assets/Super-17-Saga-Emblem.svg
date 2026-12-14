@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Super 17 Saga gold RR shield">
+  <defs>
+    <linearGradient id="super17-metal-rim" x1="0" y1="0" x2=".94" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff4a8"/><stop offset=".2" stop-color="#e7a33b"/><stop offset=".38" stop-color="#83531c"/><stop offset=".55" stop-color="#f9d76c"/><stop offset=".78" stop-color="#b07624"/><stop offset="1" stop-color="#5c3812"/>
+    </linearGradient>
+    <linearGradient id="super17-shield-field" x1="0" x2=".85" y1="0" y2="1">
+      <stop stop-color="#a16b23"/><stop offset=".33" stop-color="#d6ab42"/><stop offset=".57" stop-color="#aa7a21"/><stop offset="1" stop-color="#69450f"/>
+    </linearGradient>
+    <linearGradient id="super17-cream" x1="0" x2=".25" y1="0" y2="1">
+      <stop stop-color="#fffbbc"/><stop offset=".6" stop-color="#ffe88c"/><stop offset="1" stop-color="#e8b446"/>
+    </linearGradient>
+  </defs>
+  <g id="super17-shield-design">
+    <path fill="#34200f" d="M8 7H120L123 11V79L64 121 5 79V11Z"/>
+    <path fill="url(#super17-metal-rim)" d="M9 9H119L121 12V77L64 118 7 77V12Z"/>
+    <path fill="#5c3714" d="M13 16H115V75L64 110 13 75Z"/>
+    <path fill="url(#super17-shield-field)" d="M16 18H112V73L64 106 16 73Z"/>
+    <path fill="#ffe991" fill-opacity=".52" d="M10 11H118L111 16H16L10 22Z"/>
+    <path fill="#fff1a4" fill-opacity=".46" d="M16 20H75L32 75 17 66Z"/>
+    <path fill="#69450f" fill-opacity=".32" d="M110 26V72L65 104 64 94Z"/>
+    <path fill="none" stroke="#dfaa44" stroke-width="1.5" d="M19 28V69L64 100 109 69V28"/>
+    <path fill="#593815" opacity=".8" d="M26 38H43Q53 38 53 47V51Q53 58 46 60L56 73H45L35 59V73H26ZM35 45V54H41Q45 54 45 50V48Q45 45 41 45ZM72 38H89Q99 38 99 47V51Q99 58 92 60L102 73H91L81 59V73H72ZM81 45V54H87Q91 54 91 50V48Q91 45 87 45Z"/>
+    <path fill="url(#super17-cream)" d="M25 35H42Q52 35 52 44V48Q52 55 45 57L55 70H44L34 56V70H25ZM34 42V51H40Q44 51 44 47V45Q44 42 40 42ZM71 35H88Q98 35 98 44V48Q98 55 91 57L101 70H90L80 56V70H71ZM80 42V51H86Q90 51 90 47V45Q90 42 86 42Z"/>
+    <path fill="none" stroke="#fff0a5" stroke-width="2.8" d="M53 39L68 64M69 39L54 64"/>
+    <path fill="#ebd271" d="M63 80l4 5-4 5-4-5z"/>
+  </g>
+</svg>

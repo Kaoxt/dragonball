@@ -1,0 +1,38 @@
+{
+  "material": "Dragon Ball OCG brushed Ultra Rare",
+  "lighting_position": [
+    0,
+    0
+  ],
+  "mask": "native/foil/generic-v3.svg",
+  "grain": "native/foil/brushed-foil.webp",
+  "cards": [
+    {
+      "number": "153",
+      "exports": {
+        "image": {
+          "path": "display/foil/lost-episodes-153-trunks-super-saiyan-foil.webp",
+          "size": [
+            1060,
+            1484
+          ],
+          "sha256": "34598c073030f4ab71bb0dc322a7cd0656161de96d0fbf987747cabca5a6bfaf",
+          "decoded_rgb_sha256": "70b71b1e7f006cff736bc7340fab68c13711337f1062371252ca52579ff5cac2",
+          "protected_pixels_unchanged": 364641,
+          "changed_pixels": 1146214
+        },
+        "download": {
+          "path": "downloads/foil/lost-episodes-153-trunks-super-saiyan-foil.webp",
+          "size": [
+            2120,
+            2968
+          ],
+          "sha256": "6b7489d927621b2ac5f52935bb692ae56639ce4d8f9a29c98355570451ec16ad",
+          "decoded_rgb_sha256": "4c13cface52925eddeff4ae95b16cceffe387754241fbdc009926890c3c22645",
+          "protected_pixels_unchanged": 1458739,
+          "changed_pixels": 4565201
+        }
+      }
+    }
+  ]
+}

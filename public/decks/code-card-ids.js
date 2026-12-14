@@ -2395,5 +2395,7 @@ export const codeCardIds = [
   "lost-episodes-147-trunks",
   "lost-episodes-148-trunks-left-elbow-smash",
   "lost-episodes-149-trunks-thoughts",
-  "lost-episodes-150-zoonama-discombobulated"
+  "lost-episodes-150-zoonama-discombobulated",
+  "lost-episodes-153-trunks-super-saiyan",
+  "lost-episodes-p5-trunks-machine-capture"
 ];

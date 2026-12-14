@@ -1,0 +1,26 @@
+{
+  "sources": [
+    {
+      "file": "generic-v3.svg",
+      "source_path": "public/card-effects/ultra-rare/generic-v3.svg",
+      "git_blob": "064b0a5239e716074db9b7c0f17cabd9b0b908bd",
+      "sha256": "c921f132449276584cc7bd87fba0bef488af770c5422ace2ac97fe5a6b7ab3a1"
+    },
+    {
+      "file": "brushed-foil.webp",
+      "source_path": "public/card-effects/ultra-rare/brushed-foil.webp",
+      "git_blob": "85e015ffaeded426e7a9c717eace01261adf50b1",
+      "sha256": "b2138264655e727916fc2ce4c75ee7a6c697820616b5d721240f1686e3878380"
+    },
+    {
+      "file": "ultra-rare-foil.js",
+      "role": "Retained website lighting implementation",
+      "sha256": "d243eb60f18ac6f90173c9b2dbd52434b601c31ab8d87646c15032b2fa1fa10c"
+    }
+  ],
+  "lighting_position": [
+    0,
+    0
+  ],
+  "rasterization": "Native-resolution RGB, with 530 \u00d7 742 aura sampling and a separately rendered V3 paper mask."
+}
