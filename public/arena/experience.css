@@ -303,11 +303,8 @@ body.arena-table-page .shared-playmat :is(
    width:auto;min-height:40px;padding:7px 12px;white-space:nowrap;font-size:13px;
  }
  .arena-fullscreen-toggle .fullscreen-icon {width:19px;height:19px;stroke:currentColor}
- .mat-fullscreen {position:absolute;top:calc(var(--rim,8px) + 6px);left:calc(var(--rim,8px) + 6px);z-index:3}
- @media (max-width:720px) {
-   .arena-table-page .shared-playmat {margin-bottom:58px}
-   .mat-fullscreen {inset:calc(100% + 8px) 0 auto auto}
- }
+ .arena-table-page .play-column > .shared-playmat {margin-bottom:8px}
+ .arena-table-tools {display:flex;justify-content:flex-end}
  @container (max-width:570px) {
    .mat-controls .turn-commands {flex-direction:column;align-items:flex-end;gap:3px}
    html[data-site-design=v2] body.arena-table-page main .mat-controls :is(#setup-bar,#turn-bar) button.arena-command {

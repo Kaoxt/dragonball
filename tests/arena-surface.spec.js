@@ -322,6 +322,9 @@ test('compact lobby commands, striped player panels and Arena controls at '+view
  const icon=await full.locator('svg').boundingBox(),label=await full.locator('span').boundingBox();
  expect(label.x).toBeGreaterThanOrEqual(icon.x+icon.width);
  const mat=await page.locator('.shared-playmat').boundingBox(),action=await start.boundingBox();
+ const fullBox=await full.boundingBox();
+ expect(fullBox.y).toBeGreaterThanOrEqual(mat.y+mat.height);
+ expect(Math.abs(fullBox.x+fullBox.width-mat.x-mat.width)).toBeLessThan(1);
  const farField=await page.locator('#board>.opponent').boundingBox();
  expect(action.x).toBeGreaterThan(mat.x+mat.width/2);
  expect(Math.abs(action.y+action.height/2-farField.y-farField.height)).toBeLessThan(2);
@@ -335,4 +338,6 @@ test('compact lobby commands, striped player panels and Arena controls at '+view
  await page.locator('#battle-log-toggle').click();const opened=await menuStyle();expect(opened.radius).toBe('50%');expect(opened.shadow).toBe(closed.shadow);expect(opened.mask).not.toBe(closed.mask);
  await page.locator('#battle-log-toggle').click();
  await page.screenshot({path:testInfo.outputPath('arena-polished-controls-'+viewport.width+'.png'),animations:'disabled'});
+ await full.click();await expect(full).toHaveAttribute('aria-pressed','true');
+ await full.click();await expect(full).toHaveAttribute('aria-pressed','false');
 });
