@@ -661,3 +661,14 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
   border-radius:var(--action-radius);
  }
 }
+
+@media screen {
+ html[data-site-design=v2] body :is(.deck-view-nav, .manual .card-type-tabs, #card-detail .card-finish-switcher) {
+  box-shadow: 0 5px 12px -4px #0009, 0 1px 2px #0006;
+ }
+ html[data-site-design=v2] body #deck-workspace .deck-view-nav a[aria-current=page],
+ html[data-site-design=v2] body.rulebook-page .manual .card-type-tabs a[aria-selected=true],
+ html:root[data-site-design=v2] body.database-page #card-detail .card-finish-switcher button[aria-pressed=true] {
+  box-shadow: 0 2px 5px #0008, inset 0 1px 0 #ffffff29;
+ }
+}

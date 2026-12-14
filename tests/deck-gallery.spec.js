@@ -56,6 +56,8 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
  await expect.poll(()=>page.locator('#builder-cover img').evaluate(img=>img.complete&&img.naturalWidth>0)).toBe(true);
  await page.screenshot({path:`test-results/decks-builder-${width}.png`,fullPage:true});
  if(width<=1000){
+  await expect(page.locator('.site-footer')).toBeHidden();
+  await expect(page.locator('#deck-tab')).toHaveCSS('background-color','rgb(17, 21, 25)');
   const indicator=id=>page.locator(id).evaluate(el=>{
    const line=getComputedStyle(el,'::after');
    const tab=el.getBoundingClientRect(),bar=el.parentElement.getBoundingClientRect();
@@ -68,6 +70,8 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
   await page.locator('#cards-tab').click();
   await expect(page.locator('#browse-panel')).toBeVisible();
   await expect(page.locator('#deck-panel')).toBeHidden();
+  await expect(page.locator('#cards-tab')).toHaveCSS('background-color','rgb(17, 21, 25)');
+  await expect(page.locator('#deck-tab')).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
   expect(await indicator('#cards-tab')).toEqual({...selected,left:width/2});
   expect((await indicator('#deck-tab')).color).not.toBe(selected.color);
  }
@@ -178,7 +182,19 @@ test('account keeps card view and profile without loading a second deck library'
  await page.route('**/api/auth/session',route=>route.fulfill({json:{user:{id:'member',displayName:'Reader',username:'reader'}}}));
  await page.route('**/api/forum?*',route=>route.fulfill({json:{notifications:[]}}));
  await page.goto('/account/');
- await expect(page.locator('#card-view')).toBeVisible();
+ await expect(page.locator('#overview')).toBeVisible();
+ const nav=page.getByRole('navigation',{name:'Account settings'});
+ await nav.getByRole('link',{name:'Card view'}).click();
+ const toggle=page.getByRole('switch',{name:'Classic Score artwork'});
+ await expect(toggle).not.toBeChecked();
+ await page.route('**/api/auth/card-view',route=>{
+  expect(route.request().postDataJSON()).toEqual({userId:'member',cardView:'classic'});
+  return route.fulfill({json:{userId:'member',cardView:'classic'}});
+ });
+ await toggle.check();
+ await expect(page.locator('#card-view [role=status]')).toHaveText('Card view saved.');
+ await expect(toggle).toBeChecked();
+ await nav.getByRole('link',{name:'Profile',exact:true}).click();
  await expect(page.locator('#community-profile')).toBeVisible();
  await expect(page.locator('#my-decks,#account-decks')).toHaveCount(0);
  expect(requested).toBe(false);
