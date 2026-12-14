@@ -1,0 +1,39 @@
+name: Review defense icons and zero Endurance
+on:
+  push:
+    branches: [card-text-starburst-endurance-review]
+    paths:
+      - '.github/workflows/review-card-text.yml'
+      - 'tools/card-corrections/defense-icon-text/**'
+permissions:
+  contents: read
+concurrency:
+  group: card-text-starburst-endurance-review
+  cancel-in-progress: true
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/card-corrections/defense-icon-text/
+            /public/cards/catalog.js
+          persist-credentials: false
+      - name: Install vector renderer and image verification libraries
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq inkscape python3-fonttools python3-lxml python3-pil python3-numpy
+      - name: Review published rules and render local text corrections
+        run: /usr/bin/python3 tools/card-corrections/defense-icon-text/review.py
+      - name: Save the reviewed card list and verified changes
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: z-gt-reviewed-card-text
+          path: card-text-review/
+          compression-level: 1
+          if-no-files-found: error
