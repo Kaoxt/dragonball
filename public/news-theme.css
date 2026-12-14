@@ -17,22 +17,11 @@
   }
   html[data-site-variant=v3] body .site-header {
     width:100%; max-width:none; margin:0 auto; border-radius:0;
-    background:var(--site-header-texture);
-    border-bottom:1px solid #33363b;
-  }
-  html[data-site-variant=v3] body .site-header::before,
-  html[data-site-variant=v3] body .site-header::after {
-    content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
-  }
-  html[data-site-variant=v3] body .site-header::before {
-    left:auto;width:min(64%,580px);
-    background:#191a1c url('/assets/legends-x-background.webp') left 49% / 165% auto no-repeat;
-    background-blend-mode:multiply;
-    mask-image:linear-gradient(to right,transparent,#000 52%);
-  }
-  /* Blend both brush layers into the charcoal behind the menu. */
-  html[data-site-variant=v3] body .site-header::after {
-    background:linear-gradient(to right,transparent 34%,rgb(17 17 19 / 80%) 62%);
+    background:#070709;
+    border-bottom:1px solid transparent;
+    /* Keep the bristles at both ends in view as the dark center changes width. */
+    border-image:url('/assets/news/navigation-brush.webp') 0 256 0 58 fill /
+      0 min(42%, 256px) 0 min(12%, 58px) stretch;
   }
   html[data-site-variant=v3] .site-header-brush {display:none}
   html[data-site-variant=v3] body .site-header .brand-logo {width:125px;height:44px}
