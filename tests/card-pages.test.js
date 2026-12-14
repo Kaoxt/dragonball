@@ -99,6 +99,8 @@ test('Cards defaults to server-rendered set banners and an all-set search form',
     assert.ok(tile?.includes(`${folder}/${coverSlug}-cover.webp`), slug);
     assert.ok(tile.includes(`${folder}/${coverSlug}-cover-large.webp`), slug);
   }
+  const labels = [...body.matchAll(/src="\/assets\/sets\/early-cover-labels\.svg#([^"]+)"/g)].map(match => match[1]);
+  assert.deepEqual(labels, illustratedSets.slice(0, 5));
   assert.equal(catalogRoute('/cards/',catalog).kind,'directory');
   const legacy=await cardPage(new Request('https://dragonballocg.com/cards/?query=goku&page=2'),assets);
   assert.equal(legacy.status,308);

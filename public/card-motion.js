@@ -1,4 +1,4 @@
-import {setupCardSurface} from './card-surface.js?v=20261210-reviewed-foil';
+import {setupCardSurface} from './card-surface.js?v=20261214-silver-foil';
 
 const controllers = new WeakMap();
 

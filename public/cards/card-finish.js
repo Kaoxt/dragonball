@@ -1,7 +1,7 @@
 // Match the page's module URLs so initialization reuses its motion controller.
-import {setupCardMotion} from '../card-motion.js?v=20261210-reviewed-foil';
-import {finishForImage} from '../card-surface.js?v=20261210-reviewed-foil';
-import {finishDownload} from './finish-download.js?v=20261205-baby-foil-exports';
+import {setupCardMotion} from '../card-motion.js?v=20261214-silver-foil';
+import {finishForImage} from '../card-surface.js?v=20261214-silver-foil';
+import {silverDownload} from '../live-card-foil.js';
 import {createFinishPreference} from './finish-preference.js?v=20261103';
 
 const controls = document.getElementById('card-finish-controls');
@@ -16,16 +16,31 @@ function syncCardFinish() {
   const source = image.getAttribute('src');
   const card = finishForImage(source, location.origin, {includePrinted: true});
   controls.hidden = !card;
-  if (!card?.foilDownloadImage) return;
-  if (card.foilImage && (source === card.image || source === card.foilImage) && !card.image.startsWith('/api/')) {
-    const front = selectedFinish === 'foil' ? card.foilImage : card.image;
-    if (source !== front) image.setAttribute('src', front);
-  }
-  const choice = finishDownload(card, selectedFinish);
-  const download = document.getElementById('download');
-  download.href = choice.href;
-  download.download = choice.filename;
 }
+const download = document.getElementById('download');
+let downloading = false;
+download.addEventListener('click', async event => {
+  if (selectedFinish !== 'foil') return;
+  const card = finishForImage(image.getAttribute('src'), location.origin, {includePrinted:true});
+  if (!card) return;
+  event.preventDefault();
+  if (downloading) return;
+  downloading = true;
+  download.setAttribute('aria-busy','true');
+  try {
+    const blob = await silverDownload(card,...motion.surface.angle());
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href=url; link.download=card.id+'-foil.png'; link.click();
+    setTimeout(()=>URL.revokeObjectURL(url),60000);
+  } catch {
+    status.textContent='Unable to download the foil image. Please try again.';
+    status.hidden=false;
+  } finally {
+    downloading=false;
+    download.removeAttribute('aria-busy');
+  }
+});
 try {storage = localStorage;} catch {}
 const preference = createFinishPreference({
   request: (...args) => fetch(...args), storage,
