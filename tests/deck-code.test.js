@@ -55,3 +55,14 @@ test('arena imports reject stripped Hi-Tech Ally snapshots and preserve regular 
  const parsed=parseDeck({...input,personalities:[{id:hiTech.id},...input.personalities.slice(1)],cards:[{id:regular.id}]});
  assert.equal(parsed.personalities[0].id,hiTech.id);assert.equal(parsed.cards[0].id,regular.id);
 });
+
+test('legacy deck codes use anger and GT advancement survives image and Arena export',async()=>{
+ const {exportDeck}=await import('../public/decks/store.js');
+ const deck=fixture();
+ delete deck.advancement;
+ assert.equal((await decodeDeckCode(deck)).advancement,'anger');
+ deck.advancement='discard';
+ const imported=await decodeDeckCode(deck);
+ assert.equal(imported.advancement,'discard');
+ assert.equal(exportDeck(imported).advancement,'discard');
+});

@@ -31,7 +31,7 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   await page.setViewportSize(viewport);
   await page.goto('/arena/');await page.locator('#practice').click();
   await page.clock.install({time:new Date('2026-12-09T12:00:00Z')});await page.clock.pauseAt(new Date('2026-12-09T12:00:00Z'));
-  await page.locator('#start-draw-test').click();await page.clock.runFor(700);
+  await page.locator('#start-practice-match').click();await page.clock.runFor(700);
   const intro=page.locator('#arena-matchup');await expect(intro).toBeVisible();
   for(const banner of await intro.locator('.matchup-banner').all()){
     expect(await banner.evaluate(el=>getComputedStyle(el,'::after').maskImage)).toContain('navigation-title-v2-mask.svg');
@@ -97,7 +97,7 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
 
 test('desktop hover, fine wheel, keyboard and large hands stay responsive without playing cards',async({page})=>{
   await page.setViewportSize({width:1440,height:900});await page.emulateMedia({reducedMotion:'reduce'});
-  await page.goto('/arena/');await page.locator('#practice').click();await page.locator('#start-draw-test').click();await page.locator('.matchup-skip').click();
+  await page.goto('/arena/');await page.locator('#practice').click();await page.locator('#start-practice-match').click();await page.locator('.matchup-skip').click();
   await expect(page.locator('#hand .card')).toHaveCount(3);
   await page.evaluate(async()=>{
     const {act}=await import('/game.js');const key='score-arena-session-v1',saved=JSON.parse(sessionStorage.getItem(key));
@@ -124,7 +124,7 @@ test('desktop hover, fine wheel, keyboard and large hands stay responsive withou
 for(const viewport of [{width:320,height:740},{width:390,height:844},{width:844,height:390},{width:1440,height:900}])
 test(`deliberate play target, compact log and controls at ${viewport.width}px`,async({page},testInfo)=>{
   await page.setViewportSize(viewport);await page.emulateMedia({reducedMotion:'reduce'});
-  await page.goto('/arena/');await page.locator('#practice').press('Enter');await page.locator('#start-draw-test').click();await page.locator('.matchup-skip').click();
+  await page.goto('/arena/');await page.locator('#practice').press('Enter');await page.locator('#start-practice-match').click();await page.locator('.matchup-skip').click();
   await expect(page.locator('#hand .card')).toHaveCount(3);
   await expect(page.locator('#turn-bar')).toContainText('Planning');
   await page.evaluate(async()=>{
@@ -190,7 +190,7 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
   await preview.screenshot({path:testInfo.outputPath(`mastery-clean-${viewport.width}.png`)});
   await page.locator('#close-card-zoom').click();
   const full=page.locator('#table .arena-fullscreen-toggle'),f=await full.boundingBox(),icon=await full.locator('svg').boundingBox();
-  expect(Math.abs(f.x+f.width/2-icon.x-icon.width/2)).toBeLessThan(1);
+  expect(icon.x + icon.width).toBeLessThan((await full.locator('.fullscreen-label').boundingBox()).x);
   expect(Math.abs(f.y+f.height/2-icon.y-icon.height/2)).toBeLessThan(1);
   await full.click();await expect(full).toHaveAttribute('aria-pressed','true');
   await full.click();await expect(full).toHaveAttribute('aria-pressed','false');
@@ -216,7 +216,7 @@ test('Sensei setup offers an explicit swap or skip and preserves Piccolo choices
     await page.reload();return result;
   };
   const before=await prepare(),dialog=page.locator('#sensei-setup');
-  await expect(page.locator('#start-draw-test')).toHaveCount(0);
+  await expect(page.locator('#start-practice-match')).toHaveCount(0);
   await page.getByRole('button',{name:'Choose Sensei Cards',exact:true}).click();
   await expect(dialog).toBeVisible();await expect(dialog.locator('[data-confirm-sensei]')).toBeDisabled();
   await expect(page.locator('#sensei-outgoing')).toBeHidden();
@@ -233,7 +233,7 @@ test('Sensei setup offers an explicit swap or skip and preserves Piccolo choices
 
   const skip=await prepare();
   await page.getByRole('button',{name:'Choose Sensei Cards',exact:true}).click();
-  await dialog.getByRole('button',{name:'Skip Swaps & Ready',exact:true}).click();
+  await dialog.getByRole('button',{name:'Skip Swaps & Start',exact:true}).click();
   const skipped=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players[0]);
   expect(skipped.ready).toBe(true);expect(skipped.zones.deck.map(c=>c.id)).toEqual(skip.before);
   expect(skipped.zones.senseiDeck.map(c=>c.id)).toEqual(skip.side);
@@ -264,9 +264,8 @@ test('lobby selects a saved deck before setup; menu contains settings instead of
   await expect(page.locator('#table')).toBeVisible();
   await expect(page.locator('.player-field:not(.opponent) [data-zone=mp] .card')).toHaveAttribute('aria-label',/Vegeta/);
   await expect(page.locator('#table-title,#open-deck')).toHaveCount(0);
-  await expect(page.locator('.turn-bar #setup-bar [data-action=ready]')).toBeVisible();
-  await expect(page.locator('.turn-bar #start-draw-test')).toBeVisible();
-  await expect(page.locator('.turn-bar')).not.toContainText('Ready to battle');
+  await expect(page.locator('.turn-bar,#advancement-choice')).toHaveCount(0);
+  await expect(page.locator('.shared-playmat #setup-bar button')).toHaveText('Start');
   await expect(page.locator('#arena-sound')).toBeHidden();
   await page.locator('#battle-log-toggle').click();
   await expect(page.locator('#arena-log-pane')).toBeVisible();
@@ -307,7 +306,7 @@ test('compact lobby commands, striped player panels and Arena controls at '+view
    expect(Math.round(bounds.height)).toBeGreaterThanOrEqual(44);
  }
  await page.locator('#practice').press('Enter');
- const start=page.locator('#start-draw-test');
+ const start=page.locator('#start-practice-match');
  await expect(start).toBeVisible();
  const red=await start.evaluate(el=>{
    const c=getComputedStyle(el);return {color:c.backgroundColor,shadow:c.boxShadow,border:c.borderTopColor};
@@ -316,14 +315,16 @@ test('compact lobby commands, striped player panels and Arena controls at '+view
  expect(red.shadow).not.toContain('inset');
  expect(red.border).toBe('rgb(19, 19, 21)');
  const full=page.locator('#table .arena-fullscreen-toggle');
- const face=await full.evaluate(el=>{
-   const c=getComputedStyle(el),icon=getComputedStyle(el.querySelector('.fullscreen-icon')),before=getComputedStyle(el,'::before');
-   const b=el.getBoundingClientRect(),i=el.querySelector('.fullscreen-icon').getBoundingClientRect();
-   return {background:c.backgroundColor,image:c.backgroundImage,clip:c.clipPath,shadow:c.boxShadow,stroke:icon.stroke,face:before.backgroundColor,x:Math.abs(b.x+b.width/2-i.x-i.width/2),y:Math.abs(b.y+b.height/2-i.y-i.height/2)};
- });
- expect(face.background).toBe('rgb(202, 16, 51)');expect(face.image).toBe('none');expect(face.clip).toContain('polygon(');
- expect(face.shadow).toBe('none');expect(face.stroke).toBe('rgb(255, 255, 255)');expect(face.face).toBe('rgb(8, 9, 10)');
- expect(face.x).toBeLessThan(1);expect(face.y).toBeLessThan(1);
+ await expect(full).toHaveAccessibleName('Full Screen');
+ await expect(full).toHaveCSS('background-color',red.color);
+ await expect(full).toHaveCSS('border-radius','9px');
+ expect(await full.evaluate(el=>getComputedStyle(el).backgroundImage)).toContain('radial-gradient');
+ const icon=await full.locator('svg').boundingBox(),label=await full.locator('span').boundingBox();
+ expect(label.x).toBeGreaterThanOrEqual(icon.x+icon.width);
+ const mat=await page.locator('.shared-playmat').boundingBox(),action=await start.boundingBox();
+ const farField=await page.locator('#board>.opponent').boundingBox();
+ expect(action.x).toBeGreaterThan(mat.x+mat.width/2);
+ expect(Math.abs(action.y+action.height/2-farField.y-farField.height)).toBeLessThan(2);
  for(const badge of await page.locator('.player-badge').all()){
    await expect(badge).toHaveCSS('background-image',stripes);
    await expect(badge).toHaveCSS('background-color',shade);

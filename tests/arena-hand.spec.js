@@ -9,7 +9,7 @@ test.beforeEach(async ({page}) => {
 test('a finger can preview every card in a visible hand without opening or playing one', async ({page,browserName}) => {
   await page.goto('/arena/');
   await page.locator('#practice').click();
-  await page.locator('#start-draw-test').click();
+  await page.locator('#start-practice-match').click();
   await page.locator('.matchup-skip').click();
   const hand = page.locator('#hand'), slots = hand.locator('.hand-slot');
   await expect(slots).toHaveCount(3);
@@ -56,7 +56,7 @@ test('the default board keeps raised cards clear of the portraits above its slim
   await page.goto('/arena/');
   await expect(page.locator('html')).toHaveAttribute('data-site-variant', 'v3');
   await page.locator('#practice').click();
-  await page.locator('#start-draw-test').click();
+  await page.locator('#start-practice-match').click();
   await page.locator('.matchup-skip').click();
   const mat = page.locator('.shared-playmat');
   const cards = mat.locator('#hand .hand-slot button');
@@ -111,7 +111,7 @@ test('the default board keeps raised cards clear of the portraits above its slim
 test('browsing the hand lifts a card without inspecting or playing it', async ({page,browserName}) => {
   await page.goto('/arena/');
   await page.locator('#practice').click();
-  await page.locator('#start-draw-test').click();
+  await page.locator('#start-practice-match').click();
   await page.locator('.matchup-skip').click();
   const hand = page.locator('#hand'), cards = hand.locator('button');
   const height = await hand.evaluate(el => el.clientHeight);

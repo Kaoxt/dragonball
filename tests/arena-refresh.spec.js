@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 test('practice refresh retains the current hand, deck count, counters and turn; Leave exits', async ({page}) => {
   await page.goto('/arena/');
   await page.getByRole('button', {name:'Playtest', exact:true}).click();
-  await page.getByRole('button', {name:'Start Practice', exact:true}).click();
+  await page.getByRole('button', {name:'Start', exact:true}).click();
   await page.locator('.matchup-skip').click();
   await page.getByRole('button', {name:'Continue', exact:true}).click();
   await page.locator('#turn-bar').getByRole('button', {name:'Power Up', exact:true}).click();

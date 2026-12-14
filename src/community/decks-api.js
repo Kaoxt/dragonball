@@ -31,6 +31,7 @@ export async function decksRequest(request,env,{backers=gtBackers}={}){
   const ids=new Set();
   for(const d of data.decks){
    if(!d||typeof d.id!=='string'||d.id.length>80||ids.has(d.id)||typeof d.name!=='string'||d.name.length>70||typeof d.tokui!=='string'||d.tokui.length>30||!Array.isArray(d.personalities)||![5,6].includes(d.personalities.length)||!Array.isArray(d.cards)||!Array.isArray(d.senseiDeck)||d.cards.length>200||d.senseiDeck.length>200)throw new IssueError('Invalid deck.');
+   if(d.advancement!==undefined&&!['anger','discard'].includes(d.advancement))throw new IssueError('Invalid advancement method.');
    if(d.visibility!==undefined&&!['private','public'].includes(d.visibility))throw new IssueError('Invalid deck visibility.');
    d.visibility=d.visibility||'private';
    try {

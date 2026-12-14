@@ -36,6 +36,8 @@ function expand(items, max = 90) { check(Array.isArray(items) && items.length <=
 export function parseDeck(input, {backers = gtBackers} = {}) {
   check(input && Array.isArray(input.personalities), 'Supply 3–5 Main Personality cards in level order.');
   check(input.personalities.length >= 3 && input.personalities.length <= (backers.supportsSixthLevel(input)?6:5), 'Use consecutive Main Personality levels: at least three, up to five (six for GT).');
+  const advancement = input.advancement ?? 'anger';
+  check(['anger','discard'].includes(advancement), 'Choose anger or discard advancement.');
   assertDeckEligible(input);
   assertPersonalityCharacters(input);
   const backing = backers.validateDeck(input,{required:true});
@@ -60,7 +62,7 @@ export function parseDeck(input, {backers = gtBackers} = {}) {
   if (total < 50 || total > max) warnings.push(`Deck size ${total}: Score generally uses 50–${max} including starting cards; verify your format.`);
   const counts = Object.create(null); for (const c of cards) counts[c.id] = (counts[c.id] || 0) + 1;
   for (const [id,n] of Object.entries(counts)) if (n > 3) warnings.push(`${id}: ${n} copies; check Named-card and card-text exceptions.`);
-  return { alignment:deckAlignment({personalities},input.alignment), personalities, cards, mastery, sensei, senseiDeck, tokui, warnings, backer:backing?{id:backing.id,name:backing.name,image:backing.image}:null };
+  return { advancement, alignment:deckAlignment({personalities},input.alignment), personalities, cards, mastery, sensei, senseiDeck, tokui, warnings, backer:backing?{id:backing.id,name:backing.name,image:backing.image}:null };
 }
 function powerUpStep(g, seat, say) {
   const p = g.players[seat], mp = p.personalities[p.level - 1];
@@ -291,7 +293,7 @@ function applyAction(g, seat, a) {
   const previousPhase=g.phase;
   check(a && typeof a === 'object' && !Array.isArray(a), 'Invalid action.'); const p = g.players[seat]; check(p, 'Not a player.'); const say = text => log(g, `${p.name} ${text}`);
   if (a.type === 'chat') { const text = clean(a.text, 300); check(text, 'Enter a message.'); say(`: ${text}`); }
-  else if (a.type === 'load') { check(g.status === 'waiting', 'Decks lock when setup begins.'); const d = parseDeck(a.deck); Object.assign(p, { personalities: d.personalities, mastery: d.mastery, sensei: d.sensei, backer: d.backer, tokui: d.tokui, warnings: d.warnings, alignment:d.alignment, loaded: true }); p.zones.deck = d.cards;for(const c of p.zones.deck)if(catalogById.get(c.id)?.type==='Dragon Ball')c.originalOwner=seat; p.zones.senseiDeck = d.senseiDeck; say(`loaded ${d.cards.length} Life Deck cards and ${d.personalities.length} MP levels.`); }
+  else if (a.type === 'load') { check(g.status === 'waiting', 'Decks lock when setup begins.'); const d = parseDeck(a.deck); Object.assign(p, { personalities: d.personalities, mastery: d.mastery, sensei: d.sensei, backer: d.backer, tokui: d.tokui, advancement: d.advancement, warnings: d.warnings, alignment:d.alignment, loaded: true }); p.zones.deck = d.cards;for(const c of p.zones.deck)if(catalogById.get(c.id)?.type==='Dragon Ball')c.originalOwner=seat; p.zones.senseiDeck = d.senseiDeck; say(`loaded ${d.cards.length} Life Deck cards and ${d.personalities.length} MP levels.`); }
   else if (a.type === 'start') {
     check(seat===0 && g.status==='waiting' && g.players.length===2 && g.players.every(x=>x.loaded),'Both players must load a deck; the host starts setup.');
     for(const x of g.players)prepareStartingPersonality(x);

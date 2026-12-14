@@ -232,6 +232,9 @@ function renderDeck(){
  renderBacker();
  renderSharing();
  $('deck-name').value=deck.name;$('tokui').value=deck.tokui;
+ const advancement=$('deck-advancement');
+ advancement.options[1].textContent=deck.sensei?.id==='shadow-dragon-234-vegeta-sensei'?'6 or 10 discards (GT)':'10 discards (GT)';
+ advancement.value=deck.advancement ?? 'anger';
  const total=deckSize(deck);
  $('deck-total').textContent=`${total} ${total===1?'card':'cards'}`;
  $('life-count').textContent=count(deck.cards);
@@ -274,6 +277,10 @@ const shareURL=()=>location.origin+'/decks/shared.html?id='+encodeURIComponent(s
 $('share-deck').onclick=async()=>{if($('share-deck').disabled)return;try{await navigator.clipboard.writeText(shareURL());message('Share link copied');}catch{window.prompt('Copy your public deck link',shareURL());}closeMenus();};
 $('native-share').onclick=async()=>{if($('native-share').disabled)return;try{await navigator.share({title:deck.name,url:shareURL()});}catch(e){if(e.name!=='AbortError')message('Unable to share. Use Copy share link instead.');}closeMenus();};
 $('export-deck').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(exportDeck(deck),null,2)],{type:'application/json'}));const link=node('a');link.href=url;link.download=(deck.name.replace(/[^a-z0-9_-]+/gi,'-')||'deck')+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);closeMenus();};
+$('deck-advancement').onchange=()=>{
+ deck.advancement=$('deck-advancement').value;
+ changed();
+};
 $('tokui').onchange=()=>{
  const next=$('tokui').value;
  try { assertTokuiRestrictions(deck,next); }

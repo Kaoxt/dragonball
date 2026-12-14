@@ -144,3 +144,10 @@ test('first-player rules do not restart an already-playing saved match',()=>{
   g.turn=1;g.players[0].stages=3;act(g,1,{type:'chat',text:'Reconnected'});
   assert.equal(g.turn,1);assert.equal(g.players[0].stages,3);assert.equal(view(g,1).firstPlayer,null);
 });
+
+test('each seat uses the advancement method from its loaded deck',()=>{
+  const a=practiceDeck(), b=practiceDeck(true);
+  const g=setup([{...a,advancement:'discard'},b]);
+  for(const seat of [0,1]) assert.deepEqual(view(g,seat).players.map(p=>p.advancement),['discard','anger']);
+  assert.throws(()=>parseDeck({...a,advancement:'invalid'}),/advancement/);
+});

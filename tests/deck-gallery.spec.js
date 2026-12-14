@@ -199,3 +199,26 @@ test('account keeps card view and profile without loading a second deck library'
  await expect(page.locator('#my-decks,#account-decks')).toHaveCount(0);
  expect(requested).toBe(false);
 });
+
+test('deck advancement saves per deck and travels from Deck Builder into an Arena table',async({page})=>{
+ const {practiceDeck}=await import('../public/practice-deck.js');
+ const data=sample(), first=data.decks[0];
+ const cards=practiceDeck();
+ Object.assign(first,cards,{name:'Goku Test',personalities:[...cards.personalities,null].map(c=>c?snapshot(byId.get(c.id)):null)});
+ await page.route('**/assets/cards/**',route=>route.fulfill({status:204}));
+ const state=await account(page,data);
+ await page.goto('/decks/?deck='+first.id);
+ const advancement=page.getByLabel('Advance with');
+ await expect(advancement).toHaveValue('anger');
+ await advancement.selectOption('discard');
+ await expect.poll(()=>state.data.decks[0].advancement).toBe('discard');
+ expect(state.data.decks[1].advancement).toBe('anger');
+ await page.reload();
+ await expect(advancement).toHaveValue('discard');
+ await page.goto('/arena/');
+ await page.locator('#lobby-deck').selectOption(first.id);
+ await page.locator('#practice').click();
+ await expect(page.locator('#setup-bar button')).toHaveText('Start');
+ const players=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players);
+ expect(players.map(player=>player.advancement)).toEqual(['discard','anger']);
+});

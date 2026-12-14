@@ -8,7 +8,7 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   // verifies the scouter's attachment and geometry rather than a broken image.
   await page.route('**/assets/cards/**',r=>r.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="1484" viewBox="0 0 1060 1484"><rect width="1060" height="1484" fill="#20242a"/></svg>'}));
   await page.route('**/api/auth/session',r=>r.fulfill({json:{user:{displayName:'Kaoxt',avatarUrl:''}}}));
-  await page.goto('/arena/');await page.locator('#practice').click();await page.locator('#start-draw-test').click();
+  await page.goto('/arena/');await page.locator('#practice').click();await page.locator('#start-practice-match').click();
   const intro=page.locator('#arena-matchup');await expect(intro).toBeVisible();
   await expect(intro).toContainText('Kaoxt');await expect(intro).toContainText('Practice opponent');
   await expect(intro.locator('img')).toHaveCount(2);
@@ -85,7 +85,7 @@ test(`shared coin ${winner?'tails':'heads'} at ${width}px${reduced?' with reduce
           finally {crypto.getRandomValues=original;}
         });socket.send(JSON.stringify({type:'state',seat,game:view(g,seat)}));
       });
-      await page.goto('/arena/#'+room);await page.getByRole('button',{name:'Ready',exact:true}).click();
+      await page.goto('/arena/#'+room);await page.getByRole('button',{name:'Start',exact:true}).click();
     }
     const face=winner?'tails':'heads',name=g.players[winner].name,result={...g.firstPlayer};
     expect(g.status).toBe('playing');expect(g.turn).toBe(winner);

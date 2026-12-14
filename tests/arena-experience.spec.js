@@ -32,7 +32,7 @@ test.beforeEach(async({page})=>{
  await page.route('**/api/auth/session',r=>r.fulfill({json:{user:{displayName:'Kaoxt',avatarUrl:''}}}));
 });
 async function start(page,testInfo) {
- await page.goto('/arena/');await expect(page.locator('#arena-results')).toBeHidden();await page.locator('#practice').click();await page.locator('#start-draw-test').click();
+ await page.goto('/arena/');await expect(page.locator('#arena-results')).toBeHidden();await page.locator('#practice').click();await page.locator('#start-practice-match').click();
  if(testInfo){
   const bounds=await page.locator('#arena-matchup').evaluate(el=>{const d=el.getBoundingClientRect(),b=el.querySelector('.matchup-skip').getBoundingClientRect();return {top:b.top,bottom:b.bottom,left:b.left,right:b.right,dialogTop:d.top,dialogBottom:d.bottom,width:innerWidth,height:innerHeight};});
   expect(bounds.top).toBeGreaterThanOrEqual(Math.max(0,bounds.dialogTop));expect(bounds.bottom).toBeLessThanOrEqual(Math.min(bounds.height,bounds.dialogBottom));expect(bounds.left).toBeGreaterThanOrEqual(0);expect(bounds.right).toBeLessThanOrEqual(bounds.width);
