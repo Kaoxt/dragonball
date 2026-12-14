@@ -216,14 +216,14 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
 .character-power i {display:block;width:100%;height:3px;background:#243323}
 .character-power i::before {content:'';display:block;width:var(--stage-fill);height:100%;background:#44ef33}
 @font-face {
- font-family:'Arena Battle Numerals';src:url('/arena/battle-numerals.ttf') format('truetype');
- font-style:normal;font-weight:400;font-display:swap;unicode-range:U+002C,U+0030-0039;
+ font-family:'Arena Battle Numerals';src:url('/arena/battle-numerals.ttf?v=2') format('truetype');
+ font-style:italic;font-weight:900;font-display:swap;unicode-range:U+002C,U+0030-0039;
 }
 body.arena-table-page .shared-playmat :is(
  .arena-dock .pile-count-badge,.player-meta .power-readout strong,.character-power strong,
  .player-badge .hand-size b,.player-badge .anger-readout strong,.ally-stage-counter b
 ) {
- font-family:'Arena Battle Numerals','Arena Display',sans-serif;font-weight:400;font-style:normal;
+ font-family:'Arena Battle Numerals','Arena Display',sans-serif;font-weight:900;font-style:italic;
  letter-spacing:0;font-synthesis:none;color:#fff;
  -webkit-text-stroke:.10em #0b0b0e;paint-order:stroke fill;text-shadow:0 1px 1px #060609;
 }
