@@ -41,10 +41,9 @@ export function finishForImage(source, origin = 'https://dragonballocg.com', {in
     const url = new URL(source, origin);
     if (url.origin !== new URL(origin).origin) return null;
     if (url.pathname === '/api/cards/gt-composite') {
-      const resolved=gtBackers.resolve(url.searchParams.get('hiTech'),url.searchParams.get('backer'),url.searchParams.get('tokui') || '');
-      const display=url.pathname+url.search;
-      url.searchParams.set('size','download');
-      return {...resolved.card,image:display,downloadImage:url.pathname+url.search};
+      const tokui = url.searchParams.get('tokui') || '';
+      const {card, backer} = gtBackers.resolve(url.searchParams.get('hiTech'),url.searchParams.get('backer'),tokui);
+      return {...card, image:url.pathname+url.search, downloadImage:gtBackers.imageURL(card,backer,tokui,true)};
     }
     const path = url.pathname.replace(/\.jpg$/, '.webp');
     if (!includePrinted && printedFoils.has(path)) return null;

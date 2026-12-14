@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {catalog} from '../public/cards/catalog.js';
+import {gtBackers} from '../public/cards/gt-backers.js';
+import {finishForImage} from '../public/card-surface.js';
 import {prepareSilver,drawSilver} from '../public/silver-foil.js';
 import {setupCardMotion} from '../public/card-motion.js';
 
@@ -190,6 +193,20 @@ test('Z, GT and saved printed fronts share the live finish on Chromium and Firef
       assert.deepEqual(p.controller.surface.angle(),[1,-1]);
       p.stage.fire('pointerup');assert.deepEqual(p.controller.surface.angle(),[0,0]);
     }
+  }
+});
+
+test('GT composites keep the chosen backer on the display and full-resolution foil', () => {
+  const backers = catalog.filter(card => card.gtBacker);
+  for (const card of catalog.filter(card => card.gtHiTech)) {
+    const backer = backers.find(b => gtBackers.eligible(card,b,b.gtBacker.style || ''));
+    if (!backer) continue;
+    const style = backer.gtBacker.style || '';
+    const front = gtBackers.imageURL(card,backer,style);
+    const resolved = finishForImage(front);
+    assert.equal(resolved.id,card.id);
+    assert.equal(resolved.image,front);
+    assert.equal(resolved.downloadImage,gtBackers.imageURL(card,backer,style,true));
   }
 });
 
