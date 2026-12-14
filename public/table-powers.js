@@ -379,6 +379,8 @@ export function powerPlan(g, seat, zone = 'mastery') {
       reason = 'Use this power during Combat in your Attack Phase.';
     else if (a.when === 'defense' && (!g.pendingAttack || g.pendingAttack.owner === seat || g
         .pendingAttack.resolution)) reason = 'Use this power when defending against an attack.';
+    else if (a.key === 'grand-kai' && g.pendingAttack.focused) reason =
+      'Focused attacks bypass this prevention.';
     else if (a.when === 'entry' && (g.phase !== 'Combat' || g.combatStarted)) reason =
       'Use this power when entering Combat, before attacks begin.';
     else if (a.when === 'planning' && (!['Planning', 'Non-Combat'].includes(g.phase) || g.turn !== seat))
@@ -636,6 +638,20 @@ function runPower(g, job) {
         shuffle(g, seat);
         if (styled) drawCards(g, job, seat, 1);
       }
+      break;
+    }
+    case 'grand-kai': {
+      const attack = g.pendingAttack;
+      require(attack && attack.owner === other && attack.version === ctx.attackVersion && !attack.resolution,
+        'This attack has already been answered.');
+      markUse(g, job);
+      g.powerDefense = {
+        owner: seat,
+        attackVersion: attack.version,
+        outcome: 'reduced',
+        label: name(job.source),
+        reduction: {mode: 'by', unit: 'stages', value: 2}
+      };
       break;
     }
     case 'blue-cell':
