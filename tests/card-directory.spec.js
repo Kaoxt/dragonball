@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
 import {catalog} from '../public/cards/catalog.js';
-import {browserSets} from '../public/cards/card-links.js';
+import {promoDirectory} from '../public/cards/promo-collections.js';
 
 for(const width of [320,390,768,1280])test(`set banners and global search at ${width}px`,async({page})=>{
  await page.setViewportSize({width,height:900});
@@ -9,7 +9,7 @@ for(const width of [320,390,768,1280])test(`set banners and global search at ${w
  await expect(page.locator('#set-directory')).toBeVisible();
  await expect(page.locator('#card-browser')).toBeHidden();
  await expect(page.locator('.catalog-card')).toHaveCount(0);
- await expect(page.locator('.set-tile')).toHaveCount(browserSets(catalog).length);
+ await expect(page.locator('.set-tile')).toHaveCount(promoDirectory(catalog).sets.length);
  for(const slug of ['saiyan-saga','frieza-saga','trunks-saga']){
   const tile=page.locator(`.set-tile[href="/cards/${slug}/"]`);
   await expect(tile).toBeVisible();
@@ -53,7 +53,7 @@ test('set links and global search remain available before JavaScript loads',asyn
  const context=await browser.newContext({javaScriptEnabled:false});
  const page=await context.newPage();
  await page.goto('/cards/');
- await expect(page.locator('.set-tile')).toHaveCount(browserSets(catalog).length);
+ await expect(page.locator('.set-tile')).toHaveCount(promoDirectory(catalog).sets.length);
  await page.getByRole('searchbox',{name:'Search cards',exact:true}).fill('Vegeta');
  await page.getByRole('button',{name:'Search cards',exact:true}).click();
  await expect(page).toHaveURL(/\/cards\/all\/\?query=Vegeta$/);
