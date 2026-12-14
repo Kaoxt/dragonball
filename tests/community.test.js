@@ -230,7 +230,13 @@ test('avatar uploads enforce size, ownership and origin and appear in profiles',
  const image=await avatarRequest(new Request('https://dragonball.test'+avatarUrl),f.env);
  assert.equal(image.headers.get('Content-Type'),'image/png');assert.deepEqual(Buffer.from(await image.arrayBuffer()),png);
  assert.equal((await f.auth('alice','session')).data.user.avatarUrl,avatarUrl);
- const id=(await f.forum('alice',topic)).data.id;assert.equal((await f.forum(null,null,{view:'topic',id})).data.topic.avatar_url,avatarUrl);
+ const id=(await f.forum('alice',topic)).data.id;
+ const guest=(await f.forum(null,null,{view:'topic',id})).data;
+ assert.equal(guest.topic.avatar_url,avatarUrl);
+ assert.equal(guest.replyAuthor,null);
+ assert.equal((await f.forum('alice',null,{view:'topic',id})).data.replyAuthor.avatar_url,avatarUrl);
+ const bob=(await f.auth('bob','session')).data.user;
+ assert.deepEqual((await f.forum('bob',null,{view:'topic',id})).data.replyAuthor,{author:bob.displayName,avatar_url:bob.avatarUrl});
  await f.auth('alice','profile',{displayName:'Alice',about:'Hello',avatarUrl:''});
  assert.equal((await f.auth('alice','session')).data.user.avatarUrl,avatarUrl);
  const remove=who=>avatarRequest(new Request('https://dragonball.test/api/auth/avatar-remove',{method:'POST',headers:{Origin:'https://dragonball.test',Cookie:f.cookies[who]}}),f.env);

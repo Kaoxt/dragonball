@@ -4,16 +4,24 @@ import {test, expect} from '@playwright/test';
 test('an article and its forum topic read and write the same replies',async({page})=>{
   const author={author:'Reader',member_id:'reader',created_at:'2026-10-08T12:00:00Z'};
   const topic={...author,id:4,title:'Saiyan Saga',body:'A new look.',category_id:4,category_name:'Announcements'};
+  const imagePath='/api/forum/images/7bb505ce-46ce-4aae-a031-31e7e7767310';
+  const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAFElEQVR4nGNUUNFigAEmBiSAmwMAFnYAdlMKo1IAAAAASUVORK5CYII=','base64');
   const replies=[];
-  let signedIn=false;
+  let signedIn=false,following=false;
   await page.route('**/news/4',route=>route.fulfill({path:'public/index.html'}));
   await page.route('**/forums/topic/4*',route=>route.fulfill({path:'public/forums/index.html'}));
   await page.route('**/api/auth/session',route=>route.fulfill({json:{user:null}}));
   await page.route('**/api/forum**',route=>{
     const request=route.request();
-    const query=new URL(request.url()).searchParams;
+    const url=new URL(request.url()),query=url.searchParams;
+    if(url.pathname==='/api/forum/images'&&request.method()==='POST')return route.fulfill({status:201,json:{url:imagePath}});
+    if(url.pathname===imagePath)return route.fulfill({contentType:'image/png',body:png});
     if(request.method()==='POST'){
       const post=request.postDataJSON();
+      if(post.action==='follow'){
+        following=post.following;
+        return route.fulfill({json:{following,follower_count:Number(following)}});
+      }
       expect(post).toMatchObject({action:'reply',id:topic.id});
       const id=replies.length+1;
       replies.push({...author,id,body:post.body});
@@ -25,7 +33,8 @@ test('an article and its forum topic read and write the same replies',async({pag
     expect(query.get('id')).toBe(String(topic.id));
     return route.fulfill({json:{
       authenticated:signedIn,canPost:signedIn,postingOpen:true,sections:[],categories:[],
-      topic:{...topic,reply_count:replies.length},hasMore:false,
+      replyAuthor:signedIn?author:null,
+      topic:{...topic,reply_count:replies.length,following,follower_count:Number(following)},hasMore:false,
       replies:replies.filter(r=>r.id>Number(query.get('after')))
     }});
   });
@@ -39,11 +48,28 @@ test('an article and its forum topic read and write the same replies',async({pag
   signedIn=true;
   await page.goto('/');
   await page.locator('a.latest-story[href="/news/4"]').click();
-  await comments.getByLabel('Add a comment').fill('Posted from News');
+  const follow=page.getByRole('switch',{name:'Follow topic'});
+  await expect(comments.getByRole('button',{name:'Bold',exact:true})).toBeVisible();
+  await expect(comments.getByRole('button',{name:/choose files/i})).toBeVisible();
+  await expect(comments.getByRole('button',{name:'Post Comment'})).toBeDisabled();
+  await follow.check();
+  await expect(follow).toBeEnabled();
+  const body=comments.getByLabel('Add a comment');
+  await body.fill('Posted from News');
+  await body.evaluate(input=>input.select());
+  const choosing=page.waitForEvent('filechooser');
+  await comments.getByRole('button',{name:/choose files/i}).click();
+  await (await choosing).setFiles({name:'card.png',mimeType:'image/png',buffer:png});
+  await expect(body).toHaveValue('Posted from News\n![card]('+imagePath+')\n');
   await comments.getByRole('button',{name:'Post Comment'}).click();
   await expect(comments.locator('#forum-replies')).toContainText('Posted from News');
+  await expect(follow).toBeChecked();
+  await expect(comments.getByRole('button',{name:'Post Comment'})).toBeDisabled();
   await comments.getByRole('link',{name:'View in Forums'}).click();
   await expect(page.locator('#forum-replies')).toContainText('Posted from News');
+  await expect(page.locator('#follow-topic')).toHaveAttribute('aria-pressed','true');
+  await follow.uncheck();
+  await expect(page.locator('#follow-topic')).toHaveAttribute('aria-pressed','false');
   await page.locator('#reply-form textarea').fill('Posted from Forums');
   await page.locator('#reply-form button[type=submit]').click();
   await expect(page.locator('#forum-replies')).toContainText('Posted from Forums');

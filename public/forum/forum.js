@@ -207,7 +207,17 @@
   const status='<p data-status class="issue-error" role="alert" tabindex="-1"></p>';
   const canWrite=d=>d.canPost&&(d.postingOpen||d.isAdmin);
   const note=d=>!d.authenticated?`<a href="/account/?next=${encodeURIComponent(location.pathname+location.search+location.hash)}">Sign in</a> to join the conversation.`:!d.canPost?'Posting is disabled for your account.':!d.postingOpen?'The forum is temporarily read-only.':'';
-  function bindPost(form,data,success){form?.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;submit(form,async()=>{const result=await api({},data(Object.fromEntries(new FormData(form))));await success(result);});});}
+  function bindPost(form,data,success,settled){
+    form?.addEventListener('submit',async event=>{
+      event.preventDefault();
+      if(!form.reportValidity()||form.dataset.busy)return;
+      await submit(form,async()=>{
+        const result=await api({},data(Object.fromEntries(new FormData(form))));
+        await success(result);
+      });
+      settled?.();
+    });
+  }
   function newTopic(d){
     if($('new-topic-form'))return;
     const categoryId=newsPage?d.announcementsCategoryId:d.selectedCategory;
@@ -240,9 +250,15 @@
     const empty=newsPage?'No comments yet.':'No replies yet.';
     let composer='';
     if(canReply(d)){
-      composer=`<form id="reply-form" class="issue-form forum-reply-form">
-        <div class="issue-card issue-form"><label>${newsPage?'Add a comment':'Add a reply'}<textarea name="body" minlength="2" maxlength="10000" rows="4" required></textarea></label>${status}</div>
-        <div class="forum-topic-reply-row"><button type="submit" class="forum-reply-shortcut${newsPage?' story-comments':''}">${newsPage?'Post Comment':'Reply to this Topic'}</button></div>
+      const label=newsPage?'Add a comment':'Add a reply';
+      composer=`<form id="reply-form" class="issue-form forum-reply-form" aria-label="${newsPage?'Comment editor':'Reply editor'}">
+        <div class="forum-reply-avatar" aria-hidden="true">${window.DragonIssueMedia.avatar(d.replyAuthor?.author,d.replyAuthor?.avatar_url)}</div>
+        <div class="forum-reply-field"><textarea id="reply-body" aria-label="${label}" name="body" minlength="2" maxlength="10000" rows="8" required></textarea></div>
+        ${status}
+        <div class="forum-reply-actions">
+          <label class="forum-reply-follow"><input type="checkbox" role="switch" id="reply-follow" ${t.following?'checked':''}>Follow topic</label>
+          <button type="submit" class="forum-reply-submit" disabled>${newsPage?'Post Comment':'Submit Reply'}</button>
+        </div>
       </form>`;
     }else if(t.hidden||t.locked||d.authenticated||newsPage||params.has('comments')){
       composer=`<p class="issue-note">${t.hidden?'This discussion is hidden.':t.locked?'This discussion is locked.':note(d)}</p>`;
@@ -261,17 +277,53 @@
         ${canReply(d)?`<button type="button" class="forum-reply-shortcut" id="jump-to-reply">${replyLabel}</button>`:''}</div>
       ${postHtml(t,d,'topic')}${discussionHtml(d,params)}`;
     if(!newsPage)bindForumSearch(d,t.category_id);
-    $('follow-topic').onclick=async()=>{const b=$('follow-topic');b.disabled=true;try{const r=await api({},{action:'follow',id:t.id,following:!t.following});Object.assign(t,r);b.setAttribute('aria-pressed',String(r.following));b.querySelector('[data-follow-label]').textContent=r.following?'Following':'Follow';b.querySelector('.forum-follow-count').textContent=r.follower_count;}catch(e){$('forum-error').textContent=e.message;}finally{b.disabled=false;}};
     if($('manage-topic-toggle'))$('manage-topic-toggle').onclick=()=>{const panel=$('topic-management');panel.hidden=!panel.hidden;$('manage-topic-toggle').setAttribute('aria-expanded',String(!panel.hidden));};
     if($('jump-to-reply'))$('jump-to-reply').onclick=e=>{e.preventDefault();$('reply-form').scrollIntoView({block:'center',behavior:'smooth'});$('reply-form').querySelector('textarea').focus();};
     bindPost($('moderate-topic'),f=>({action:'topicModerate',id:t.id,categoryId:f.categoryId,pinned:f.pinned==='on',locked:f.locked==='on',hidden:f.hidden==='on'}),load);
     bindDiscussion(d,params);
+  }
+  function bindTopicFollow(topic){
+    const top=$('follow-topic'),toggle=$('reply-follow');
+    async function setFollowing(following){
+      if(top)top.disabled=true;
+      if(toggle)toggle.disabled=true;
+      try{
+        const result=await api({},{action:'follow',id:topic.id,following});
+        Object.assign(topic,result);
+        if(top){
+          top.setAttribute('aria-pressed',String(result.following));
+          top.querySelector('[data-follow-label]').textContent=result.following?'Following':'Follow';
+          top.querySelector('.forum-follow-count').textContent=result.follower_count;
+        }
+      }catch(error){
+        if(top?.isConnected||toggle?.isConnected)$('forum-error').textContent=error.message;
+      }finally{
+        if(top)top.disabled=false;
+        if(toggle){
+          toggle.defaultChecked=toggle.checked=!!topic.following;
+          toggle.disabled=false;
+        }
+      }
+    }
+    if(top)top.onclick=()=>setFollowing(!topic.following);
+    if(toggle)toggle.onchange=()=>setFollowing(toggle.checked);
   }
   function bindDiscussion(d,params){
     const t=d.topic,route=version;
     const form=$('reply-form');
     const more=$('more-replies');
     const replies=$('forum-replies');
+    bindTopicFollow(t);
+    const body=form?.elements.body;
+    const send=form?.querySelector('[type="submit"]');
+    const updateSubmit=()=>{
+      if(send)send.disabled=body.readOnly||!!form.dataset.busy||body.value.trim().length<body.minLength;
+    };
+    if(form){
+      form.addEventListener('input',updateSubmit);
+      updateSubmit();
+      openEditor(form);
+    }
     function bindActions(){
       bindModeration();bindDeletes(d);bindEdits(d);bindSocial(d);
     }
@@ -338,7 +390,7 @@
       message.id='comment-confirmation';
       form.before(message);
       (posted||message).scrollIntoView({block:'center'});
-    });
+    },updateSubmit);
     const target=params.get('reply');
     if(target)$('reply-'+target)?.scrollIntoView({block:'center'});
     else if(params.has('comments')){

@@ -146,10 +146,6 @@
   .story-discussion .discussion-empty {margin:18px 0 8px;color:#c6c7cc}
   .story-discussion .forum-post-main {min-height:0}
   .story-discussion .forum-post-author {display:flex}
-  .story-discussion .forum-reply-form .forum-editor textarea {min-height:140px}
-  .story-discussion .forum-reply-form>.issue-card {padding:clamp(14px,2vw,22px);gap:10px}
-  .story-discussion .forum-reply-form label {margin:0}
-  .story-discussion .forum-reply-form [data-status]:empty {display:none}
   @media(max-width:700px) {
     .story-discussion .forum-post-author {padding-block:10px}
     .story-discussion .forum-post-main {padding:14px}
