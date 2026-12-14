@@ -7,12 +7,14 @@ import { database } from './database.js';
 import { authSchema, authRequest } from './auth.js';
 import { forumDb } from './forum.js';
 import { publicTopic } from './topic-page.js';
-import { migrateKurtUsername, migrateKaoxtIdentity, grantKaoxtAdministrator } from './account-migrations.js';
+import { migrateKurtUsername, migrateKaoxtIdentity, grantKaoxtAdministrator, grantJarrettAdministrator } from './account-migrations.js';
 import { onRequestGet, onRequestPost } from './forum-api.js';
 import { forumImageRequest } from './forum-images.js';
 import { API_SECURITY_HEADERS } from './security.js';
 export class Community extends DurableObject{
- constructor(ctx,env){super(ctx,env);this.db=database(ctx.storage);this.communityEnv={...env,DB:this.db};ctx.blockConcurrencyWhile(async()=>{authSchema(this.db);uploadSchema(this.db);await forumDb(this.communityEnv);if(migrateKurtUsername(this.db)==='conflict')console.warn('Requested account rename could not run: username already in use.');if(migrateKaoxtIdentity(this.db)==='conflict')console.warn('Requested Kaoxt identity restore could not run: username already in use.');grantKaoxtAdministrator(this.db);mailSchema(this.db);});}
+ constructor(ctx,env){super(ctx,env);this.db=database(ctx.storage);this.communityEnv={...env,DB:this.db};ctx.blockConcurrencyWhile(async()=>{authSchema(this.db);uploadSchema(this.db);await forumDb(this.communityEnv);if(migrateKurtUsername(this.db)==='conflict')console.warn('Requested account rename could not run: username already in use.');if(migrateKaoxtIdentity(this.db)==='conflict')console.warn('Requested Kaoxt identity restore could not run: username already in use.');grantKaoxtAdministrator(this.db);
+  if (grantJarrettAdministrator(this.db) === 'applied') console.info('Applied the requested Jarrett administrator grant.');
+  mailSchema(this.db);});}
  getPublicTopic(id, news){return publicTopic(this.db,id,news);}
  async fetch(request){
   const u=new URL(request.url);

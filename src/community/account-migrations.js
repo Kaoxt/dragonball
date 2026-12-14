@@ -51,3 +51,19 @@ export function grantKaoxtAdministrator(db) {
   return account.role==='admin'?'already-admin':'granted';
  });
 }
+
+// One-time grant for the existing Jarrett login and its verified forum profile.
+export function grantJarrettAdministrator(db) {
+ const key = '2026-12-14-jarrett-admin-access';
+ return db.transaction(() => {
+  if (db.prepare('SELECT value FROM auth_settings WHERE key=?').bind(key).first()) return 'completed';
+  const account = db.prepare(`SELECT a.id FROM auth_accounts a
+   JOIN forum_members m ON m.user_id=a.id
+   WHERE m.id=? AND a.username=? COLLATE NOCASE`)
+   .bind('60196cdb-d734-40df-9ddc-43925fcf11c1', 'Jarrett').first();
+  if (!account) return 'not-applicable';
+  db.prepare("UPDATE auth_accounts SET role='admin' WHERE id=?").bind(account.id).run();
+  db.prepare('INSERT INTO auth_settings(key,value) VALUES(?,?)').bind(key, account.id).run();
+  return 'applied';
+ });
+}

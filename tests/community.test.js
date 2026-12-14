@@ -9,7 +9,7 @@ import { forumDb } from '../src/community/forum.js';
 import { onRequestGet,onRequestPost } from '../src/community/forum-api.js';
 import { database } from '../src/community/database.js';
 import { hash } from '../src/community/session.js';
-import { migrateKurtUsername, migrateKaoxtIdentity, grantKaoxtAdministrator } from '../src/community/account-migrations.js';
+import { migrateKurtUsername, migrateKaoxtIdentity, grantKaoxtAdministrator, grantJarrettAdministrator } from '../src/community/account-migrations.js';
 import { recordTopicView } from '../src/community/topic-views.js';
 function storage(){const db=new DatabaseSync(':memory:');return {sql:{exec(query,...args){const p=db.prepare(query);let values;try{values=p.all(...args);}catch(e){throw e;}return {toArray:()=>values};}},transactionSync(fn){db.exec('SAVEPOINT tx');try{const r=fn();db.exec('RELEASE tx');return r;}catch(e){db.exec('ROLLBACK TO tx; RELEASE tx');throw e;}}};}
 async function fixture(){const env={DB:database(storage()),OWNER_SETUP_HASH:hash('test-owner-code')};authSchema(env.DB);await forumDb(env);const cookies={};return {env,cookies,async auth(who,action,data,origin='https://dragonball.test'){const request=new Request('https://dragonball.test/api/auth/'+action,{method:data?'POST':'GET',headers:{Origin:origin,'Content-Type':'application/json','CF-Connecting-IP':who,Cookie:cookies[who]||''},...(data?{body:JSON.stringify(data)}:{})});const r=await authRequest(request,env);const cookie=r.headers.get('set-cookie');if(cookie)cookies[who]=cookie.split(';')[0];return {status:r.status,data:await r.json(),cookie};},async forum(who,data,params={},origin='https://dragonball.test'){const request=new Request('https://dragonball.test/api/forum?'+new URLSearchParams(params),{method:data?'POST':'GET',headers:{Origin:origin,'Content-Type':'application/json',Cookie:cookies[who]||''},...(data?{body:JSON.stringify(data)}:{})});const r=await(data?onRequestPost:onRequestGet)({env,request});return {status:r.status,data:await r.json()};},async register(who){const r=await this.auth(who,'register',{username:who,password:'My private password 123!'});assert.equal(r.status,201,JSON.stringify(r));return r;}};}
@@ -428,6 +428,30 @@ test('Kaoxt admin grant rejects a matching username without the established memb
  assert.equal(f.env.DB.prepare('SELECT role FROM auth_accounts WHERE id=?').bind(user.id).first().role,'member');
 });
 
+
+test('Jarrett admin grant requires both identifiers and respects a subsequent demotion', async () => {
+ const f = await fixture();
+ await f.register('jarrett');
+ await f.register('other');
+ const db = f.env.DB;
+ const user = (await f.auth('jarrett', 'session')).data.user;
+ const other = (await f.auth('other', 'session')).data.user;
+ const assignMemberId = (memberId, userId) => db.prepare('UPDATE forum_members SET id=? WHERE user_id=?').bind(memberId, userId).run();
+ const verifiedMember = '60196cdb-d734-40df-9ddc-43925fcf11c1';
+ assignMemberId(verifiedMember, other.id);
+ assert.equal(grantJarrettAdministrator(db), 'not-applicable');
+ assert.equal((await f.auth('other', 'session')).data.user.isAdmin, false);
+ assert.equal((await f.auth('jarrett', 'session')).data.user.isAdmin, false);
+ assignMemberId(other.memberId, other.id);
+ assignMemberId(verifiedMember, user.id);
+ assert.equal(grantJarrettAdministrator(db), 'applied');
+ assert.equal((await f.auth('jarrett', 'session')).data.user.isAdmin, true);
+ assert.equal((await f.forum('jarrett', null, {view:'admin'})).status, 200);
+ assert.equal((await f.auth('other', 'session')).data.user.isAdmin, false);
+ db.prepare("UPDATE auth_accounts SET role='member' WHERE id=?").bind(user.id).run();
+ assert.equal(grantJarrettAdministrator(db), 'completed');
+ assert.equal((await f.auth('jarrett', 'session')).data.user.isAdmin, false);
+});
 
 async function imageFixture() {
  const f=await fixture(),objects=new Map();
