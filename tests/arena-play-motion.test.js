@@ -11,7 +11,14 @@ function harness({reduced=false,hidden=false,offscreen=false,missing=false,loade
   let now=0, nextTimer=0, scrolls=0;
   const rect={left:20,top:40,right:90,bottom:138,width:70,height:98};
   const node=()=>({hidden:false,style:{},classList:{values:new Set(),add(c){this.values.add(c);},remove(c){this.values.delete(c);}},
-    setAttribute(){},removeAttribute(){},append(){},showPopover(){this.open=true;},hidePopover(){this.open=false;},
+    attributes:new Map(),
+    setAttribute(name,value){this.attributes.set(name,String(value));},
+    removeAttribute(name){this.attributes.delete(name);},
+    toggleAttribute(name,force=!this.attributes.has(name)){
+      if(force)this.setAttribute(name,'');else this.removeAttribute(name);
+      return force;
+    },
+    append(){},showPopover(){this.open=true;},hidePopover(){this.open=false;},
     remove(){this.removed=true;},getBoundingClientRect:()=>({left:60,top:150,right:330,bottom:528,width:270,height:378}),
     animate(frames,options){const a={frames,options,cancel(){this.oncancel?.();}};animations.push(a);return a;}});
   const ids=['arena-play-reveal','arena-play-reveal-panel','arena-play-reveal-image','arena-play-reveal-player','arena-play-reveal-name','arena-play-reveal-destination'];
@@ -60,13 +67,14 @@ test('both seats see the public card centered before its flight, once per confir
 });
 
 test('banishment and every persistent area are announced, including Setup use',()=>{
-  for(const [id,destination] of [['saiyan-043-senzu-bean','Banished pile'],['frieza-013-empowerment','Setups'],['frieza-065-red-energy-defense-drill','Drills'],['trunks-025-namek-dragon-ball-1','Dragon Balls'],['android-008-gravity-chamber','Battleground / Location'],['trunks-154-krillin','Allies']]){
+  for(const [id,label] of [['saiyan-043-senzu-bean','Banished'],['frieza-013-empowerment','Next: Setups'],['frieza-065-red-energy-defense-drill','Next: Drills'],['trunks-025-namek-dragon-ball-1','Next: Dragon Balls'],['android-008-gravity-chamber','Next: Battleground / Location'],['trunks-154-krillin','Next: Allies']]){
     const g=table([id]),h=harness();h.present(view(g,1),1);
     const uid=g.players[0].zones.hand[0].uid;act(g,0,{type:'play',uid});h.present(view(g,1),1);
-    assert.equal(text(h,'destination'),'Next: '+destination);
-    if(destination==='Setups'){
+    assert.equal(text(h,'destination'),label);
+    assert.equal(reveal(h).attributes.has('data-pile'),label==='Banished');
+    if(label==='Next: Setups'){
       h.advance(2750);g.phase='Combat';act(g,0,{type:'resolve',from:'noncombat',uid});h.present(view(g,1),1);
-      assert.equal(text(h,'player'),'Alice used');assert.equal(text(h,'destination'),'Next: Banished pile');
+      assert.equal(text(h,'player'),'Alice used');assert.equal(text(h,'destination'),'Banished');
     }
   }
 });
