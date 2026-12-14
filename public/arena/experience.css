@@ -114,7 +114,7 @@ body.arena-table-page :is(.shared-playmat,#arena-matchup,#arena-results) :is(.ch
 #arena-matchup .character-avatar{width:clamp(90px,23vw,165px);height:clamp(90px,23vw,165px)}
 #arena-matchup .matchup-banner>strong{font:700 italic clamp(20px,4vw,36px)/1.25 'Arena Display',sans-serif;max-width:60%;margin:0;white-space:normal;overflow-wrap:anywhere;overflow:visible;text-shadow:2px 3px #0b0b10}
 #arena-matchup .matchup-banner>span{width:55%;margin-left:calc(32% + 24px);margin-top:-20px;font:700 11px/1.3 'Arena Display',sans-serif;letter-spacing:1.2px;text-align:left;color:#ffced5}
-.matchup-vs{font:700 italic clamp(70px,15vw,110px)/1 'Arena Display',sans-serif;-webkit-text-stroke:2px #0d0c12;paint-order:stroke fill;text-shadow:4px 5px #a81e36;transform:rotate(-6deg)}
+.matchup-vs img{display:block;width:clamp(100px,22vw,180px);height:auto;max-height:23dvh;object-fit:contain}
 .matchup-coin-phase .matchup-banner{padding:5px 7%;flex-wrap:nowrap;gap:12px}
 .matchup-coin-phase .matchup-portrait{width:auto;height:auto}
 #arena-matchup.matchup-coin-phase .character-avatar{width:48px;height:48px}

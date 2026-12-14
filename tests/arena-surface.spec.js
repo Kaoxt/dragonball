@@ -34,16 +34,17 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   await page.locator('#start-practice-match').click();await page.clock.runFor(700);
   const intro=page.locator('#arena-matchup');await expect(intro).toBeVisible();
   for(const banner of await intro.locator('.matchup-banner').all()){
-    expect(await banner.evaluate(el=>getComputedStyle(el,'::after').maskImage)).toContain('navigation-title-v2-mask.svg');
+    expect(await banner.evaluate(el=>getComputedStyle(el,'::after').maskImage)).toContain('matchup-sweep.svg');
+    expect(await banner.evaluate(el=>getComputedStyle(el,'::before').content)).toBe('none');
     const avatar=banner.locator('.character-avatar');
     expect(await avatar.evaluate(el=>getComputedStyle(el,'::before').maskImage)).toContain('portrait-paint.svg');
-    expect(await avatar.evaluate(el=>getComputedStyle(el,'::after').backgroundImage)).toContain('portrait-dots.svg');
+    expect(await avatar.evaluate(el=>getComputedStyle(el,'::after').content)).toBe('none');
   }
   await intro.screenshot({path:testInfo.outputPath(`matchup-brush-${viewport.width}.png`),animations:'disabled'});
   for(const name of await intro.locator('.matchup-banner strong').all()){
     expect(await name.evaluate(el=>el.clientHeight>=parseFloat(getComputedStyle(el).fontSize))).toBe(true);
   }
-  await page.locator('.matchup-skip').click();await page.clock.resume();
+  await page.clock.runFor(2500);await expect(intro).toBeHidden();await page.clock.resume();
   await expect(page.locator('#arena-draw-layer')).toBeHidden();
   const mat=page.locator('.shared-playmat'),hand=page.locator('#hand');
   await expect(mat.locator('#hand .card')).toHaveCount(3);
@@ -97,7 +98,7 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
 
 test('desktop hover, fine wheel, keyboard and large hands stay responsive without playing cards',async({page})=>{
   await page.setViewportSize({width:1440,height:900});await page.emulateMedia({reducedMotion:'reduce'});
-  await page.goto('/arena/');await page.locator('#practice').click();await page.locator('#start-practice-match').click();await page.locator('.matchup-skip').click();
+  await page.goto('/arena/');await page.locator('#practice').click();await page.locator('#start-practice-match').click();await expect(page.locator('#arena-matchup')).toBeHidden();
   await expect(page.locator('#hand .card')).toHaveCount(3);
   await page.evaluate(async()=>{
     const {act}=await import('/game.js');const key='score-arena-session-v1',saved=JSON.parse(sessionStorage.getItem(key));
@@ -124,7 +125,7 @@ test('desktop hover, fine wheel, keyboard and large hands stay responsive withou
 for(const viewport of [{width:320,height:740},{width:390,height:844},{width:844,height:390},{width:1440,height:900}])
 test(`deliberate play target, compact log and controls at ${viewport.width}px`,async({page},testInfo)=>{
   await page.setViewportSize(viewport);await page.emulateMedia({reducedMotion:'reduce'});
-  await page.goto('/arena/');await page.locator('#practice').press('Enter');await page.locator('#start-practice-match').click();await page.locator('.matchup-skip').click();
+  await page.goto('/arena/');await page.locator('#practice').press('Enter');await page.locator('#start-practice-match').click();await expect(page.locator('#arena-matchup')).toBeHidden();
   await expect(page.locator('#hand .card')).toHaveCount(3);
   await expect(page.locator('#turn-bar')).toContainText('Planning');
   await page.evaluate(async()=>{
