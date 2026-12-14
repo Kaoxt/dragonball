@@ -60,7 +60,9 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   // Depending on its hand, it can challenge us or hand back the next turn.
   await expect.poll(() => page.evaluate(() => {
     const {game,seat} = JSON.parse(sessionStorage.getItem('score-arena-session-v1'));
-    return seat === 0 && game.players[1].zones.deck.length <= 47 &&
+    // Rejuvenation can return a card to the computer’s deck after the draw.
+    const drew = game.log.some(entry => entry.text === game.players[1].name + ' drew 3 cards.');
+    return seat === 0 && drew &&
       (game.turnNumber >= 3 || game.phase === 'Combat' || game.pendingPower?.seat === 0);
   }), {timeout:15000}).toBe(true);
 });

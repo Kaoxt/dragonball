@@ -432,3 +432,31 @@ body.arena-table-page .shared-playmat :is(
  0%{opacity:0;transform:translate(-50%,-50%) scale(.65)}18%{opacity:1;transform:translate(-50%,-50%) scale(1.14)}
  32%,80%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-65%) scale(.98)}
 }
+
+#arena-combat-declaration {
+ position:fixed;inset:0;margin:auto;padding:0;border:0;overflow:visible;
+ width:min(850px,100vw);max-width:100vw;background:transparent;color:#fff;
+}
+#arena-combat-declaration::backdrop{background:rgba(7,9,14,.68)}
+.combat-declaration-splash {
+ --paint-light:#62c7f2;--paint-dark:#21588b;
+ position:relative;isolation:isolate;display:grid;place-items:center;text-align:center;
+ box-sizing:border-box;min-height:clamp(120px,25dvh,210px);padding:1.6em 7%;
+}
+#arena-combat-declaration[data-side="opponent"] .combat-declaration-splash{--paint-light:#ff8961;--paint-dark:#a22b37}
+.combat-declaration-splash::before {
+ content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(150deg,var(--paint-light),var(--paint-dark) 90%);
+ -webkit-mask:url('/arena/matchup-sweep.svg') center/100% 100% no-repeat;
+ mask:url('/arena/matchup-sweep.svg') center/100% 100% no-repeat;
+}
+#combat-declaration-name {
+ max-width:100%;overflow-wrap:anywhere;color:white;font:italic 900 clamp(1.35rem,4.9vw,3rem)/1.1 var(--font-ui);
+ transform:rotate(-4deg);text-shadow:0 2px 0 #18151a,1px 0 0 #18151a,-1px 0 0 #18151a,0 3px 4px #15131ac4
+}
+@media(prefers-reduced-motion:no-preference) {
+ #arena-combat-declaration[open] .combat-declaration-splash {animation:combat-declaration-in 2700ms both}
+}
+@keyframes combat-declaration-in {
+ 0%{opacity:0;transform:translateX(-10%)}12%,88%{opacity:1;transform:translateX(0)}
+ 100%{opacity:0;transform:translateX(6%)}
+}

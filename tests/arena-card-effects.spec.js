@@ -82,3 +82,47 @@ test('discard and banishment fly to their own piles for both seats',async({brows
   expect(run.errors).toEqual([]);
  } finally {await run.close();}
 });
+
+for (const owner of [0,1]) test('combat entry names seat ' + owner + ' before either client shows the attack',async({browser,baseURL})=>{
+ const attacking = card('frieza-005-red-energy-disk');
+ const run = await clients(browser,baseURL,g=>{
+  g.phase='Declare';g.turn=owner;g.combatDeclared=false;
+  g.players[owner].zones.hand=[attacking];g.players[owner].stages=10;
+ });
+ const name=run.game.players[owner].name;
+ try {
+  if (owner===1) await Promise.all(run.pages.map(page=>page.emulateMedia({reducedMotion:'reduce'})));
+  await run.pages[owner].getByRole('button',{name:'Enter Combat',exact:true}).click();
+  await Promise.all(run.pages.map(async(page,seat)=>{
+   const cue=page.locator('#arena-combat-declaration');
+   await expect(cue).toBeVisible();await expect(cue).toHaveText(name+' is entering combat');
+   await expect(cue).toHaveAttribute('data-side',owner===seat?'self':'opponent');
+   expect(await cue.locator('div').evaluate(el=>getComputedStyle(el,'::before').maskImage)).toContain('matchup-sweep.svg');
+   if (owner===1) expect(await cue.locator('div').evaluate(el=>getComputedStyle(el).animationName)).toBe('none');
+  }));
+  // Another client can send the first attack even while this browser is reading the declaration.
+  act(run.game,owner,{type:'attack',uid:attacking.uid,from:'hand'});run.broadcast();
+  await Promise.all(run.pages.map(async page=>{
+   await expect(page.locator('#arena-play-reveal')).toBeHidden();
+   await expect(page.locator('#arena-combat-declaration')).toBeHidden();
+   await expect(page.locator('#arena-play-reveal-name')).toHaveText('Red Energy Disk');
+  }));
+  await run.pages[1-owner].reload();
+  await expect(run.pages[1-owner].locator('#combat-response')).toBeVisible();
+  await expect(run.pages[1-owner].locator('#arena-combat-declaration')).toBeHidden();
+  expect(run.errors).toEqual([]);
+ } finally {await run.close();}
+});
+
+test('undo cancels a combat splash and passing skips it',async({browser,baseURL})=>{
+ const run=await clients(browser,baseURL,g=>{g.phase='Declare';g.turn=0;g.combatDeclared=false;});
+ try {
+  await run.pages[0].getByRole('button',{name:'Enter Combat',exact:true}).click();
+  await expect(run.pages[1].locator('#arena-combat-declaration')).toBeVisible();
+  act(run.game,0,{type:'undo'});run.broadcast();
+  await Promise.all(run.pages.map(page=>expect(page.locator('#arena-combat-declaration')).toBeHidden()));
+  act(run.game,0,{type:'turnAction',expectedVersion:run.game.version,combat:false});run.broadcast();
+  await Promise.all(run.pages.map(page=>expect(page.locator('#arena-combat-declaration')).toBeHidden()));
+  expect(run.errors).toEqual([]);
+ } finally {await run.close();}
+});

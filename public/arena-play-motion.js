@@ -125,14 +125,15 @@ function showNext() {
   const state = active = {motion, sounds:[]};
   const overlay = $('arena-play-reveal'), panel = $('arena-play-reveal-panel'), image = $('arena-play-reveal-image');
   const cue = motion.play.cue, who = motion.mine ? 'You' : motion.player;
-  overlay.toggleAttribute('data-pile', !cue && ['discard','removed'].includes(motion.play.to));
+  if (!cue && ['discard','removed'].includes(motion.play.to)) overlay.setAttribute('data-pile', '');
+  else overlay.removeAttribute('data-pile');
   if (cue) overlay.setAttribute('data-combat', cue.kind);
   else overlay.removeAttribute('data-combat');
   $('arena-play-reveal-player').textContent = cue ? `${who} · ${cue.label}` : `${who} ${motion.play.from === 'hand' ? 'played' : 'used'}`;
   $('arena-play-reveal-name').textContent = motion.name;
   $('arena-play-reveal-destination').textContent = cue
     ? (cue.kind === 'attack' && cue.detail ? 'Damage · ' : '') + cue.detail
-    : motion.play.to === 'discard' ? 'Discarded' : motion.play.to === 'removed' ? 'Banished' : `Next: ${areas[motion.play.to]}`;
+    : `Next: ${areas[motion.play.to]}`;
   image.hidden = !motion.image;
   const hold = () => {
     if (active !== state || state.holding) return;
