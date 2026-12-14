@@ -12,3 +12,19 @@ body.arena-page .site-footer p{margin:8px 0;color:#ffffff80;font:inherit;letter-
 @media(max-width:767px){body.arena-page .site-footer{font-size:12px;line-height:16px}}
 @media(max-width:650px){body.arena-page .site-footer{margin-top:28px;padding:24px 6% 26px}}
 @media print{body.arena-page .site-footer{display:none!important}}
+
+/* Fill short screens while keeping the footer in normal document flow. */
+@media screen {
+ body:has(> .site-footer){
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
+  min-height:100dvh;
+ }
+ body:has(> .site-footer) > main{flex:1 0 auto}
+ body:has(> .site-footer) > main:not(.admin-main),
+ body.deck-builder > #deck-access{
+  width:100%;
+ }
+ body:has(> main[hidden]) > .site-footer{margin-top:auto}
+}

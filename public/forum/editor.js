@@ -1,10 +1,7 @@
 (() => {
   'use strict';
 
-  const { esc } = window.DragonForum;
-  const MEMBER_ID = '[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}';
-  const memberIdPattern = new RegExp('^' + MEMBER_ID + '$', 'i');
-  const IMAGE_PATH = '/api/forum/images/[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}';
+  const { render, memberIdPattern, IMAGE_PATH, MENTION, escapedAt } = window.DragonForumFormat;
   const icons = {
     Bold: '<path d="M6 4h7a4 4 0 0 1 0 8H6zm0 8h8a4 4 0 0 1 0 8H6z"/>',
     Italic: '<path d="M10 4h10M4 20h10M15 4 9 20"/>',
@@ -18,120 +15,6 @@
     Preview: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>',
   };
   const icon = name => '<svg class="forum-editor-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + icons[name] + '</svg>';
-  // A selected display name may contain brackets or backslashes. Its member ID,
-  // rather than the editable display label, identifies the tagged account.
-  const MENTION = '@\\[((?:\\\\[^\\r\\n]|[^\\]\\\\\\r\\n]){1,160})\\]\\(member:(' + MEMBER_ID + ')\\)';
-  const mentionLabel = label => label.replace(/\\([^\r\n])/g, '$1');
-  const escapedAt = (value, index) => {
-    let slashes = 0;
-    while (index > 0 && value[--index] === '\\') slashes++;
-    return slashes % 2 === 1;
-  };
-  const plainMentions = value => String(value ?? '').replace(new RegExp(MENTION, 'gi'), (token, label, id, index, text) => escapedAt(text, index) || label.length > 160 ? token : '@' + mentionLabel(label));
-
-  // Protect whole code spans, selected mentions and links before formatting.
-  // The scan can cross lines and requires matching backtick-run lengths.
-  function tokenizeInline(value) {
-    const original = String(value).replace(/\u0000/g, '');
-    const tokens = [];
-    const keep = html => '\u0000' + (tokens.push(html) - 1) + '\u0000';
-    const pattern = new RegExp('(`+)|!\\[([^\\]\\n]{0,160})\\]\\((' + IMAGE_PATH + ')\\)|' + MENTION + '|\\[([^\\]\\n]+)\\]\\((https?:\\/\\/[^\\s<>]+)\\)', 'gi');
-    let text = '', cursor = 0, match;
-    while ((match = pattern.exec(original))) {
-      text += original.slice(cursor, match.index);
-      const [token, ticks, imageLabel, imageUrl, label, memberId, linkLabel, url] = match;
-      let replacement = token;
-      if (ticks && !escapedAt(original, match.index)) {
-        const runs = /`+/g;
-        runs.lastIndex = pattern.lastIndex;
-        let closing;
-        while ((closing = runs.exec(original)) && closing[0].length !== ticks.length) {}
-        if (closing) {
-          replacement = keep('<code>' + esc(original.slice(pattern.lastIndex, closing.index)) + '</code>');
-          pattern.lastIndex = closing.index + closing[0].length;
-        }
-      } else if (imageUrl) {
-        replacement = escapedAt(original, match.index) ? keep(esc(token))
-          : keep('<a class="forum-post-image" href="' + esc(imageUrl) + '" target="_blank" rel="noopener"><img src="' + esc(imageUrl) + '" alt="' + esc(imageLabel || 'Post image') + '" loading="lazy" decoding="async"></a>');
-      } else if (memberId) {
-        replacement = label.length <= 160 && !escapedAt(original, match.index)
-          ? keep('<a class="forum-mention" href="/forums/#member/' + memberId.toLowerCase() + '">@' + esc(mentionLabel(label)) + '</a>')
-          : keep(esc(token));
-      } else if (url) {
-        try {
-          const parsed = new URL(url);
-          replacement = keep('<a href="' + esc(parsed.href) + '" target="_blank" rel="noopener noreferrer nofollow">' + esc(linkLabel) + '</a>');
-        } catch { replacement = linkLabel; }
-      }
-      text += replacement;
-      cursor = pattern.lastIndex;
-    }
-    return { text: text + original.slice(cursor), tokens };
-  }
-
-  const formatInline = (text, tokens) => esc(text)
-    .replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>')
-    .replace(/\*([^*\n]+)\*/g, '<em>$1</em>')
-    .replace(/\+\+([^+\n]+)\+\+/g, '<u>$1</u>')
-    .replace(/\u0000(\d+)\u0000/g, (_, n) => tokens[Number(n)] || '');
-
-  function renderText(lines) {
-    let html = '', group = [], quote = false;
-    const flush = () => {
-      if (!group.length) return;
-      const { text, tokens } = tokenizeInline(group.join('\n'));
-      // Consecutive quoted lines form one quotation, including its attribution.
-      if (quote) {
-        html += '<blockquote>' + text.split('\n').map(line => formatInline(line, tokens)).join('<br>') + '</blockquote>';
-        group = [];
-        return;
-      }
-      let list = '';
-      const close = () => { if (list) { html += '</' + list + '>'; list = ''; } };
-      for (const line of text.split('\n')) {
-        const bullet = line.match(/^\s*[-*] (.*)$/), number = line.match(/^\s*\d+\. (.*)$/), kind = bullet ? 'ul' : number ? 'ol' : '';
-        if (kind) {
-          if (list !== kind) { close(); list = kind; html += '<' + kind + '>'; }
-          html += '<li>' + formatInline((bullet || number)[1], tokens) + '</li>';
-        } else {
-          close();
-          html += line ? '<div>' + formatInline(line, tokens) + '</div>' : '<br>';
-        }
-      }
-      close();
-      group = [];
-    };
-    for (const line of lines) {
-      const quoted = /^\s*>/.test(line);
-      if (quoted !== quote) { flush(); quote = quoted; }
-      group.push(quoted ? line.replace(/^\s*> ?/, '') : line);
-    }
-    flush();
-    return html;
-  }
-
-  function render(value) {
-    const lines = String(value ?? '').replace(/\r\n?/g, '\n').split('\n');
-    let html = '', pending = [], code = null, fence = '', fenceLength = 0;
-    for (const line of lines) {
-      const marker = line.match(/^\s*(`{3,}|~{3,})(.*)$/);
-      if (code !== null) {
-        if (marker && marker[1][0] === fence && marker[1].length >= fenceLength && !marker[2].trim()) {
-          html += '<pre><code>' + esc(code.join('\n')) + '</code></pre>';
-          code = null;
-        } else code.push(line);
-      } else if (marker) {
-        html += renderText(pending);
-        pending = [];
-        code = [];
-        fence = marker[1][0];
-        fenceLength = marker[1].length;
-      } else pending.push(line);
-    }
-    if (code !== null) html += '<pre><code>' + esc(code.join('\n')) + '</code></pre>';
-    return html + renderText(pending);
-  }
-
   function canMentionAt(value, caret) {
     // Ignore backticks inside an already selected display name.
     const before = value.slice(0, caret).replace(new RegExp(MENTION, 'gi'), token => ' '.repeat(token.length));
@@ -426,6 +309,8 @@
   function attach(scope) {
     scope.querySelectorAll('textarea[name="body"]').forEach(input => {
       if (input.dataset.editor) return;
+      const focused = document.activeElement === input;
+      const selection = focused && [input.selectionStart, input.selectionEnd, input.selectionDirection];
       input.dataset.editor = '1';
       input.id ||= 'message-' + Math.random().toString(36).slice(2);
       // Keep the real textarea for native validation, mobile selection and FormData.
@@ -497,10 +382,14 @@
       hint.className = 'issue-note forum-editor-hint';
       hint.textContent = 'Select text to format it. Type @ and choose a member to tag them (up to 10 per post). Preview shows how your post will look.';
       editor.append(hint);
+      if (focused) {
+        input.focus({ preventScroll: true });
+        input.setSelectionRange(...selection);
+      }
       input.setAttribute('aria-describedby', [input.getAttribute('aria-describedby'), hint.id].filter(Boolean).join(' '));
     });
   }
 
-  window.DragonForumEditor = { render, attach, plainMentions };
+  window.DragonForumEditor = { attach };
 })();
 

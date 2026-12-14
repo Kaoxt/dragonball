@@ -4,6 +4,7 @@ import { DurableObject } from 'cloudflare:workers';
 import { newGame, addPlayer, act, view } from '../public/game.js';
 import {gtCompositeRequest} from './gt-composite.js';
 import { cardPage } from './card-pages.js';
+import { topicPage } from './community/topic-page.js';
 import { cardAsset } from './card-assets.js';
 import cardAssets from './card-assets-manifest.json';
 const json = (data, status = 200, headers = {}) => Response.json(data, { status, headers: { ...API_SECURITY_HEADERS, 'Cache-Control': 'no-store', ...headers } });
@@ -13,6 +14,10 @@ function cookie(req) { return /(?:^|;\s*)score_session=([a-f0-9]{64})(?:;|$)/.ex
 export default {
   async fetch(req, env, ctx) {
     const u = new URL(req.url);
+    if (u.pathname.startsWith('/forums/topic/') || (u.pathname.startsWith('/news/') && u.pathname!=='/news/')) {
+      if (env.COMMUNITY_LIMITER && !(await env.COMMUNITY_LIMITER.limit({key:req.headers.get('CF-Connecting-IP')||'local'})).success) return json({error:'Too many requests. Please try again shortly.'},429,{'Retry-After':'60'});
+      return topicPage(req,env.ASSETS,(id,news)=>env.COMMUNITY.getByName('dragonball-community-v1').getPublicTopic(id,news));
+    }
     if (u.pathname === '/api/cards/gt-composite') {
       return gtCompositeRequest(req,{context:ctx,cache:globalThis.caches?.default,loadAsset:assetRequest =>
         env.CARD_ASSETS ? cardAsset(assetRequest,env.CARD_ASSETS,cardAssets,ctx,globalThis.caches?.default) : env.ASSETS.fetch(assetRequest)});

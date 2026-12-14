@@ -96,7 +96,7 @@ export async function notifications(db, member, cursor) {
     .bind(member.id, ...(cursor ? [cursor] : [])).all()).results;
   const page = rows.slice(0, 20);
   return {
-    notifications: page.map(row => ({ id: row.id, actor: { member_id: row.member_id, author: row.author, avatar_url: row.avatar_url, avatar_color: row.avatar_color }, topicId: row.topic_id, replyId: row.reply_id, topicTitle: row.topic_title, createdAt: row.created_at, readAt: row.read_at, url: `/forums/#topic/${row.topic_id}${row.reply_id ? '?reply=' + row.reply_id : ''}` })),
+    notifications: page.map(row => ({ id: row.id, actor: { member_id: row.member_id, author: row.author, avatar_url: row.avatar_url, avatar_color: row.avatar_color }, topicId: row.topic_id, replyId: row.reply_id, topicTitle: row.topic_title, createdAt: row.created_at, readAt: row.read_at, url: `/forums/topic/${row.topic_id}${row.reply_id ? '?reply=' + row.reply_id : ''}` })),
     unreadCount, hasMore: rows.length > 20, nextCursor: rows.length > 20 ? page.at(-1).id : null,
   };
 }
@@ -105,7 +105,7 @@ export async function notifications(db, member, cursor) {
 // Quote headers carry a link to a real visible post; recipients come from the database.
 export async function postRecipients(db, body, enforceLimit=true) {
  const recipients=new Set(mentionedMembers(body,enforceLimit));
- const refs=[...String(body).matchAll(/^> \[[^\r\n]*? wrote:\]\(\/forums\/#topic\/([1-9]\d{0,14})(?:\?reply=([1-9]\d{0,14}))?\)$/gm)];
+ const refs=[...String(body).matchAll(/^> \[[^\r\n]*? wrote:\]\(\/forums\/#?topic\/([1-9]\d{0,14})(?:\?reply=([1-9]\d{0,14}))?\)$/gm)];
  if(enforceLimit && refs.length>10)throw new IssueError('Quote up to 10 posts in one message.');
  for(const ref of refs.slice(0,10)){
   const row=await db.prepare(ref[2]?'SELECT r.member_id FROM forum_replies r JOIN forum_topics t ON t.id=r.topic_id WHERE r.id=? AND t.id=? AND r.hidden=0 AND t.hidden=0':'SELECT member_id FROM forum_topics WHERE id=? AND hidden=0').bind(...(ref[2]?[Number(ref[2]),Number(ref[1])]:[Number(ref[1])])).first();

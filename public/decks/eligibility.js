@@ -86,11 +86,26 @@ export function assertTokuiRestrictions(deck, tokui = deck.tokui) {
   }
 }
 
-const discovery = 'shadow-dragon-158-saiyan-discovery';
+// A reprint and the original share the printed limit across both deck zones.
+const printedLimits = new Map(catalog.filter(card => Number.isInteger(card.limitPerDeck))
+  .map(card => [card.name, card.limitPerDeck]));
+printedLimits.set('Saiyan Discovery', 1);
 export const requiresFusion = card => card?.id === 'shadow-dragon-192-gogeta-super-saiyan-4';
-function discoveryCopies(deck) {
-  return [...(deck.cards || []), ...(deck.senseiDeck || [])].reduce((n, card) =>
-    n + (card?.id === discovery ? Number(card.qty ?? 1) : 0), 0);
+function printedLimitError(deck, addition) {
+  const adding = byId.get(addition?.id)?.name;
+  if (addition && !printedLimits.has(adding)) return '';
+  const counts = new Map();
+  for (const zone of allyZones) {
+    for (const card of deck[zone] || []) {
+      const name = byId.get(card?.id)?.name;
+      if (!printedLimits.has(name) || (addition && adding !== name)) continue;
+      const count = (counts.get(name) ?? (addition ? 1 : 0)) + Number(card.qty ?? 1);
+      const limit = printedLimits.get(name);
+      if (count > limit) return name + ' is limited to ' + (limit === 1 ? 'one' : limit) + ' per deck.';
+      counts.set(name, count);
+    }
+  }
+  return '';
 }
 
 export function deckAdditionError(card, destination, tokui, deck) {
@@ -99,7 +114,10 @@ export function deckAdditionError(card, destination, tokui, deck) {
     const limit = tokuiCopyLimit(deck, tokui, card);
     if (limit) return limit;
   }
-  if (deck && card?.id === discovery && discoveryCopies(deck) >= 1) return 'Saiyan Discovery is limited to one per deck.';
+  if (deck && ['auto','cards','senseiDeck'].includes(destination)) {
+    const limit = printedLimitError(deck, card);
+    if (limit) return limit;
+  }
   const banned=banReason(card);
   if(banned)return banned;
   if(destination==='personalities'&&!isPersonality(card))return 'Only Personality cards can go in the starting stack.';
@@ -121,7 +139,8 @@ export function assertDeckEligible(deck) {
   const gatefoldError = gatefoldStackError(deck.personalities);
   if (gatefoldError) throw new Error(gatefoldError);
   if ([...(deck.personalities || []), ...(deck.cards || [])].some(requiresFusion)) throw new Error('Gogeta, Super Saiyan 4 must start in the Sensei Deck.');
-  if (discoveryCopies(deck) > 1) throw new Error('Saiyan Discovery is limited to one per deck.');
+  const limit = printedLimitError(deck);
+  if (limit) throw new Error(limit);
   assertNoBannedCards(deck);
   assertNoHiTechAllies(deck);
   assertTokuiRestrictions(deck);
