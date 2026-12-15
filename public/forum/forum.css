@@ -257,6 +257,29 @@ html[data-theme=light] .forum-action-menu{color:#20212b}
 .forum-shell .forum-management-save:hover:not(:disabled){background:#e2e3e7}
 @media(max-width:700px){.forum-post-author{border-bottom-left-radius:0}.forum-post-main{border-bottom-left-radius:var(--forum-post-inner-radius)}.forum-post-bar .forum-post-meta{flex-wrap:nowrap}.forum-shell .forum-management-save{min-height:44px}}
 
+.forum-role-badge {
+  display: block;
+  width: auto;
+  height: 18px;
+  max-width: 100%;
+  object-fit: contain;
+}
+.forum-profile-head .forum-role-badge {
+  height: 21px;
+  margin-top: 4px;
+  object-position: left center;
+}
+@media (max-width: 700px) {
+  .forum-post-author {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: "avatar badge stats";
+  }
+  .forum-post-author > .forum-author { grid-area: avatar; }
+  .forum-post-author > .forum-role-badge { grid-area: badge; justify-self: start; object-position: left center; }
+  .forum-post-author > .forum-author-stats { grid-area: stats; margin-top: 0; }
+}
+
 .forum-edited-note{margin:16px 0 0;color:var(--issue-muted);font-size:12px;line-height:1.5}
 .forum-shell .forum-hide-edit{display:flex;flex-direction:row;align-items:center;gap:8px;font-size:13px;color:var(--issue-muted)}
 .forum-status-icon{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:24px;height:24px;border-radius:50%;background:var(--issue-field);color:var(--issue-muted);vertical-align:middle}
