@@ -89,7 +89,9 @@ for(const width of [320,390,1440])test(`character HUD, card proportions and neut
    const fan=hand.getBoundingClientRect();
    return [...hand.querySelectorAll('.card')].map(card=>{
      const r=card.getBoundingClientRect();
-     return r.left>=fan.left-1 && r.right<=fan.right+1 && r.top>=fan.top-1 && r.bottom<=fan.bottom+1;
+     const visibleHeight=Math.min(r.bottom,fan.bottom)-Math.max(r.top,fan.top);
+     return r.left>=fan.left-1 && r.right<=fan.right+1 && visibleHeight>=fan.height*.65 &&
+       r.bottom>fan.bottom && card.offsetHeight<card.offsetWidth*1.4;
    });
  });
  expect(bounds).toEqual([true,true,true]);
