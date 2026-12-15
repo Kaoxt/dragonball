@@ -1,0 +1,1397 @@
+[
+  {
+    "id": "baby-op14-goten-s-side-block",
+    "set": "Baby Saga",
+    "number": "OP14",
+    "name": "Goten's Side Block",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops an attack. Your opponent banishes the bottom 3 cards of their discard pile. Banish after use.",
+    "afterRules": "Endurance 0. Stops an attack. Your opponent banishes the bottom 3 cards of their discard pile. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/baby-op14-goten-s-side-block.webp?v=bbf1af7dcc4f",
+        "/assets/cards/baby-op14-goten-s-side-block.webp?v=39a51d77d544"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/baby-op14-goten-s-side-block.webp?v=04daa998e325",
+        "/assets/cards/downloads/baby-op14-goten-s-side-block.webp?v=d6399cb03f86"
+      ],
+      "foilImage": [
+        "/assets/cards/foil/baby-op14-goten-s-side-block-foil.webp?v=201ce6efc2c3",
+        "/assets/cards/foil/baby-op14-goten-s-side-block-foil.webp?v=d191dc8a65fb"
+      ],
+      "foilDownloadImage": [
+        "/assets/cards/downloads/foil/baby-op14-goten-s-side-block-foil.webp?v=2beeedfcf553",
+        "/assets/cards/downloads/foil/baby-op14-goten-s-side-block-foil.webp?v=29f89a86053a"
+      ]
+    }
+  },
+  {
+    "id": "super-17-011-black-guard",
+    "set": "Super 17 Saga",
+    "number": "11",
+    "name": "Black Guard",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops a physical attack. For the rest of Combat, whenever you discard or banish cards from your opponent's Life Deck or hand, stop their next physical attack this Combat. Banish after use.",
+    "afterRules": "Endurance 0. Stops a physical attack. For the rest of Combat, whenever you discard or banish cards from your opponent's Life Deck or hand, stop their next physical attack this Combat. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/super-17-011-black-guard.webp?v=d2f052d371b8",
+        "/assets/cards/super-17-011-black-guard.webp?v=964091275e00"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/super-17-011-black-guard.webp?v=765f4f6e272b",
+        "/assets/cards/downloads/super-17-011-black-guard.webp?v=31ea707dc6f7"
+      ]
+    }
+  },
+  {
+    "id": "super-17-047-saiyan-flying-reflection",
+    "set": "Super 17 Saga",
+    "number": "47",
+    "name": "Saiyan Flying Reflection",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. Stops an energy attack. For the rest of Combat, whenever your opponent skips an Attack Phase, they discard the top 2 cards of their Life Deck.",
+    "afterRules": "Endurance 1. Stops an energy attack. For the rest of Combat, whenever your opponent skips an Attack Phase, they discard the top 2 cards of their Life Deck.",
+    "assets": {
+      "image": [
+        "/assets/cards/super-17-047-saiyan-flying-reflection-print-review.webp?v=ec3f76ffa1b8",
+        "/assets/cards/super-17-047-saiyan-flying-reflection-print-review.webp?v=cbc1ca5e0fe6"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/super-17-047-saiyan-flying-reflection-print-review.webp?v=a819f6dd4b24",
+        "/assets/cards/downloads/super-17-047-saiyan-flying-reflection-print-review.webp?v=79814332db9f"
+      ]
+    }
+  },
+  {
+    "id": "super-17-048-saiyan-leverage",
+    "set": "Super 17 Saga",
+    "number": "48",
+    "name": "Saiyan Leverage",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. Stops a physical attack. If you performed a successful Saiyan Heritage only attack during your previous Attack Phase, search your Life Deck for Saiyan Gut Hammer and put it in your hand.",
+    "afterRules": "Endurance 1. Stops a physical attack. If you performed a successful Saiyan Heritage only attack during your previous Attack Phase, search your Life Deck for Saiyan Gut Hammer and put it in your hand.",
+    "assets": {
+      "image": [
+        "/assets/cards/super-17-048-saiyan-leverage-print-review.webp?v=9807abc271d2",
+        "/assets/cards/super-17-048-saiyan-leverage-print-review.webp?v=d70ef04c6c2b"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/super-17-048-saiyan-leverage-print-review.webp?v=b209af4a0426",
+        "/assets/cards/downloads/super-17-048-saiyan-leverage-print-review.webp?v=63f165bf33c8"
+      ]
+    }
+  },
+  {
+    "id": "super-17-053-aerial-elusion",
+    "set": "Super 17 Saga",
+    "number": "53",
+    "name": "Aerial Elusion",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. Stops any attack. For the rest of Combat, your opponent’s attacks deal their life card damage as stages until the Personality taking damage reaches 0 stages.",
+    "afterRules": "Endurance 1. Stops any attack. For the rest of Combat, your opponent’s attacks deal their life card damage as stages until the Personality taking damage reaches 0 stages.",
+    "assets": {
+      "image": [
+        "/assets/cards/super-17-053-aerial-elusion-print-review.webp?v=6338ab9a1096",
+        "/assets/cards/super-17-053-aerial-elusion-print-review.webp?v=e6c64951dff1"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/super-17-053-aerial-elusion-print-review.webp?v=9e23b9671b93",
+        "/assets/cards/downloads/super-17-053-aerial-elusion-print-review.webp?v=86de516ec66d"
+      ]
+    }
+  },
+  {
+    "id": "super-17-061-blue-agile-evasion",
+    "set": "Super 17 Saga",
+    "number": "61",
+    "name": "Blue Agile Evasion",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Prevent 9 life cards of damage from an energy attack. If you control at least 3 Dragon Balls, search the top 5 cards of your Life Deck for a Starburst card and put it in your hand. Shuffle your Life Deck.",
+    "afterRules": "Endurance 0. Prevent 9 life cards of damage from an energy attack. If you control at least 3 Dragon Balls, search the top 5 cards of your Life Deck for a Starburst card and put it in your hand. Shuffle your Life Deck.",
+    "assets": {
+      "image": [
+        "/assets/cards/super-17-061-blue-agile-evasion-print-review.webp?v=23e90078d26e",
+        "/assets/cards/super-17-061-blue-agile-evasion-print-review.webp?v=15bdbd4d41c5"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/super-17-061-blue-agile-evasion-print-review.webp?v=63735f9cb585",
+        "/assets/cards/downloads/super-17-061-blue-agile-evasion-print-review.webp?v=2d5d7c3b6ba9"
+      ]
+    }
+  },
+  {
+    "id": "super-17-064-blue-forearm-stoppage",
+    "set": "Super 17 Saga",
+    "number": "64",
+    "name": "Blue Forearm Stoppage",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. Prevent all stage damage from a physical attack. For the rest of Combat, your energy attacks deal +4 life cards.",
+    "afterRules": "Endurance 1. Prevent all stage damage from a physical attack. For the rest of Combat, your energy attacks deal +4 life cards.",
+    "assets": {
+      "image": [
+        "/assets/cards/super-17-064-blue-forearm-stoppage-print-review.webp?v=b3d9439267b2",
+        "/assets/cards/super-17-064-blue-forearm-stoppage-print-review.webp?v=0087c809b157"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/super-17-064-blue-forearm-stoppage-print-review.webp?v=c877ff08d053",
+        "/assets/cards/downloads/super-17-064-blue-forearm-stoppage-print-review.webp?v=fd2f7dc0c710"
+      ]
+    }
+  },
+  {
+    "id": "super-17-106-black-fallback",
+    "set": "Super 17 Saga",
+    "number": "106",
+    "name": "Black Fallback",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. Banish the top 4 cards of your opponent’s discard pile. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. Banish the top 4 cards of your opponent’s discard pile. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/super-17-106-black-fallback-print-review.webp?v=69401e7bedc3",
+        "/assets/cards/super-17-106-black-fallback-print-review.webp?v=bf19f1164a5e"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/super-17-106-black-fallback-print-review.webp?v=173cdc51aecc",
+        "/assets/cards/downloads/super-17-106-black-fallback-print-review.webp?v=3f44d3174862"
+      ]
+    }
+  },
+  {
+    "id": "super-17-115-blue-safeguard",
+    "set": "Super 17 Saga",
+    "number": "115",
+    "name": "Blue Safeguard",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Prevent 8 stages or 8 life cards of damage from an attack. Remain 1.",
+    "afterRules": "Endurance 0. Prevent 8 stages or 8 life cards of damage from an attack. Remain 1.",
+    "assets": {
+      "image": [
+        "/assets/cards/super-17-115-blue-safeguard-print-review.webp?v=ec1965e23ab1",
+        "/assets/cards/super-17-115-blue-safeguard-print-review.webp?v=28f5aa3baa0c"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/super-17-115-blue-safeguard-print-review.webp?v=70afc1532499",
+        "/assets/cards/downloads/super-17-115-blue-safeguard-print-review.webp?v=6f7bba92090e"
+      ]
+    }
+  },
+  {
+    "id": "super-17-130-orange-juke",
+    "set": "Super 17 Saga",
+    "number": "130",
+    "name": "Orange Juke",
+    "starburst": true,
+    "beforeRules": "Endurance 3. Starburst. Stops any attack. Remain 3. For the rest of Combat, a Personality that has used this card may use it again only if you have 4 Orange Drills in play.",
+    "afterRules": "Endurance 3. Stops any attack. Remain 3. For the rest of Combat, a Personality that has used this card may use it again only if you have 4 Orange Drills in play.",
+    "assets": {
+      "image": [
+        "/assets/cards/super-17-130-orange-juke-print-review.webp?v=4b52a742ffd0",
+        "/assets/cards/super-17-130-orange-juke-print-review.webp?v=203c7e8b704f"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/super-17-130-orange-juke-print-review.webp?v=8d4e962e1993",
+        "/assets/cards/downloads/super-17-130-orange-juke-print-review.webp?v=79824243eaf2"
+      ]
+    }
+  },
+  {
+    "id": "super-17-136-red-illusion",
+    "set": "Super 17 Saga",
+    "number": "136",
+    "name": "Red Illusion",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. If every card in your discard pile is Red, this card gains Remain 1 and you may banish any number of cards from your discard pile.",
+    "afterRules": "Endurance 0. Stops any attack. If every card in your discard pile is Red, this card gains Remain 1 and you may banish any number of cards from your discard pile.",
+    "assets": {
+      "image": [
+        "/assets/cards/super-17-136-red-illusion-print-review.webp?v=47d47944542d",
+        "/assets/cards/super-17-136-red-illusion-print-review.webp?v=a6a565cea55f"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/super-17-136-red-illusion-print-review.webp?v=753e87f4d6e3",
+        "/assets/cards/downloads/super-17-136-red-illusion-print-review.webp?v=a771808a712b"
+      ]
+    }
+  },
+  {
+    "id": "super-17-147-super-android-17s-absorption",
+    "set": "Super 17 Saga",
+    "number": "147",
+    "name": "Super Android 17's Absorption",
+    "starburst": true,
+    "beforeRules": "Limit 1 per deck unless Super Android 17 is your MP. Endurance 0. Starburst. Stops an energy attack. Remain 100. While this card is in play, double the base damage of attacks performed against you.",
+    "afterRules": "Limit 1 per deck unless Super Android 17 is your MP. Endurance 0. Stops an energy attack. Remain 100. While this card is in play, double the base damage of attacks performed against you.",
+    "assets": {
+      "image": [
+        "/assets/cards/super-17-147-super-android-17s-absorption-print-review.webp?v=a51777b71100",
+        "/assets/cards/super-17-147-super-android-17s-absorption-print-review.webp?v=1f8ec38d6238"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/super-17-147-super-android-17s-absorption-print-review.webp?v=425bb8419ba4",
+        "/assets/cards/downloads/super-17-147-super-android-17s-absorption-print-review.webp?v=2f8a92d5a894"
+      ]
+    }
+  },
+  {
+    "id": "super-17-148-super-android-17s-aerial-defense",
+    "set": "Super 17 Saga",
+    "number": "148",
+    "name": "Super Android 17's Aerial Defense",
+    "starburst": true,
+    "beforeRules": "Endurance 2. Starburst. Stops an energy attack. Your next attack this Combat deals +6 life cards. Gain 3 stages.",
+    "afterRules": "Endurance 2. Stops an energy attack. Your next attack this Combat deals +6 life cards. Gain 3 stages.",
+    "assets": {
+      "image": [
+        "/assets/cards/super-17-148-super-android-17s-aerial-defense-print-review.webp?v=9cc8aa35e87a",
+        "/assets/cards/super-17-148-super-android-17s-aerial-defense-print-review.webp?v=25327b5e0ef1"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/super-17-148-super-android-17s-aerial-defense-print-review.webp?v=f47dcbd1a2f8",
+        "/assets/cards/downloads/super-17-148-super-android-17s-aerial-defense-print-review.webp?v=0fc339dc6d2b"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-002-black-accelerated-escape",
+    "set": "Shadow Dragon Saga",
+    "number": "2",
+    "name": "Black Accelerated Escape",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. For the rest of Combat, your Masked attacks deal +3 life cards. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. For the rest of Combat, your Masked attacks deal +3 life cards. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-002-black-accelerated-escape.webp?v=89f59f629283",
+        "/assets/cards/shadow-dragon-002-black-accelerated-escape.webp?v=0ab792b7b012"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-002-black-accelerated-escape.webp?v=d4622adb5e2e",
+        "/assets/cards/downloads/shadow-dragon-002-black-accelerated-escape.webp?v=6a763695ce6d"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-004-black-burdened-block",
+    "set": "Shadow Dragon Saga",
+    "number": "4",
+    "name": "Black Burdened Block",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. Stops an energy attack. The next non-Focused attack you perform this Combat is Masked and deals +4 life cards.",
+    "afterRules": "Endurance 1. Stops an energy attack. The next non-Focused attack you perform this Combat is Masked and deals +4 life cards.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-004-black-burdened-block.webp?v=6dc6ab38571a",
+        "/assets/cards/shadow-dragon-004-black-burdened-block.webp?v=b499a58757c0"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-004-black-burdened-block.webp?v=cc52cde52cc8",
+        "/assets/cards/downloads/shadow-dragon-004-black-burdened-block.webp?v=4074832c5af4"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-006-black-cyclone-wall",
+    "set": "Shadow Dragon Saga",
+    "number": "6",
+    "name": "Black Cyclone Wall",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. Stops a physical attack. Discard up to 2 of your opponent's Setups in play.",
+    "afterRules": "Endurance 1. Stops a physical attack. Discard up to 2 of your opponent's Setups in play.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-006-black-cyclone-wall.webp?v=974d1ef85e18",
+        "/assets/cards/shadow-dragon-006-black-cyclone-wall.webp?v=871dcf0c779f"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-006-black-cyclone-wall.webp?v=0e58592462fc",
+        "/assets/cards/downloads/shadow-dragon-006-black-cyclone-wall.webp?v=85f52673afd8"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-007-black-debris-tactics",
+    "set": "Shadow Dragon Saga",
+    "number": "7",
+    "name": "Black Debris Tactics",
+    "starburst": true,
+    "beforeRules": "Endurance 2. Starburst. Stops a physical attack. For the rest of Combat, when a Masked attack of yours makes your opponent discard cards from their hand or banish cards from their discard pile, double that amount.",
+    "afterRules": "Endurance 2. Stops a physical attack. For the rest of Combat, when a Masked attack of yours makes your opponent discard cards from their hand or banish cards from their discard pile, double that amount.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-007-black-debris-tactics.webp?v=df08ca2a1376",
+        "/assets/cards/shadow-dragon-007-black-debris-tactics.webp?v=0feb02496a0f"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-007-black-debris-tactics.webp?v=5c2845445ef8",
+        "/assets/cards/downloads/shadow-dragon-007-black-debris-tactics.webp?v=5712d7385ee9"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-010-black-faultless-defense",
+    "set": "Shadow Dragon Saga",
+    "number": "10",
+    "name": "Black Faultless Defense",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. Until the end of your next turn, your opponent must banish 5 additional cards from their discard pile to Ascend. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. Until the end of your next turn, your opponent must banish 5 additional cards from their discard pile to Ascend. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-010-black-faultless-defense.webp?v=05b19138a283",
+        "/assets/cards/shadow-dragon-010-black-faultless-defense.webp?v=90eb42b741f4"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-010-black-faultless-defense.webp?v=ac4c2fe78d8d",
+        "/assets/cards/downloads/shadow-dragon-010-black-faultless-defense.webp?v=0b195ebadcf3"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-016-black-whirlwind",
+    "set": "Shadow Dragon Saga",
+    "number": "16",
+    "name": "Black Whirlwind",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. If you did not use this card as a backer, banish it after use.",
+    "afterRules": "Endurance 0. Stops any attack. If you did not use this card as a backer, banish it after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-016-black-whirlwind.webp?v=63df7e5c1f55",
+        "/assets/cards/shadow-dragon-016-black-whirlwind.webp?v=d5f093d21157"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-016-black-whirlwind.webp?v=1615ef99a60c",
+        "/assets/cards/downloads/shadow-dragon-016-black-whirlwind.webp?v=98fd399135b3"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-018-blue-bear-block",
+    "set": "Shadow Dragon Saga",
+    "number": "18",
+    "name": "Blue Bear Block",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. POWER: Prevent 9 stages of damage from a physical attack. You may banish up to 2 of your opponent's Setups in play.",
+    "afterRules": "Endurance 1. POWER: Prevent 9 stages of damage from a physical attack. You may banish up to 2 of your opponent's Setups in play.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-018-blue-bear-block.webp?v=9692da6f3f1a",
+        "/assets/cards/shadow-dragon-018-blue-bear-block.webp?v=2990172e2ea9"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-018-blue-bear-block.webp?v=51140875d512",
+        "/assets/cards/downloads/shadow-dragon-018-blue-bear-block.webp?v=d38d8b7abcf9"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-023-blue-nifty-slide",
+    "set": "Shadow Dragon Saga",
+    "number": "23",
+    "name": "Blue Nifty Slide",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. POWER: Prevent 10 life cards of damage from an energy attack. You may banish up to 2 of your opponent's Drills in play.",
+    "afterRules": "Endurance 1. POWER: Prevent 10 life cards of damage from an energy attack. You may banish up to 2 of your opponent's Drills in play.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-023-blue-nifty-slide.webp?v=9d108219da62",
+        "/assets/cards/shadow-dragon-023-blue-nifty-slide.webp?v=866d3bf55bac"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-023-blue-nifty-slide.webp?v=b2076aae254e",
+        "/assets/cards/downloads/shadow-dragon-023-blue-nifty-slide.webp?v=875a2ca57ac7"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-025-blue-rabbit-jump",
+    "set": "Shadow Dragon Saga",
+    "number": "25",
+    "name": "Blue Rabbit Jump",
+    "starburst": true,
+    "beforeRules": "Endurance 2. Starburst. POWER: Prevent 11 life cards of damage from an energy attack. Look at the top 7 cards of your Life Deck and rearrange them.",
+    "afterRules": "Endurance 2. POWER: Prevent 11 life cards of damage from an energy attack. Look at the top 7 cards of your Life Deck and rearrange them.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-025-blue-rabbit-jump.webp?v=05ec8efa999c",
+        "/assets/cards/shadow-dragon-025-blue-rabbit-jump.webp?v=0ffbe68e89ea"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-025-blue-rabbit-jump.webp?v=d6c26f918a35",
+        "/assets/cards/downloads/shadow-dragon-025-blue-rabbit-jump.webp?v=f4dc9075662e"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-029-blue-wrist-reflection",
+    "set": "Shadow Dragon Saga",
+    "number": "29",
+    "name": "Blue Wrist Reflection",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. POWER: Prevent 8 life cards of damage from an energy attack. You may search your discard pile for a card that Augments and put it on top of your Life Deck.",
+    "afterRules": "Endurance 1. POWER: Prevent 8 life cards of damage from an energy attack. You may search your discard pile for a card that Augments and put it on top of your Life Deck.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-029-blue-wrist-reflection.webp?v=9c56a751aac8",
+        "/assets/cards/shadow-dragon-029-blue-wrist-reflection.webp?v=532bb06727f1"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-029-blue-wrist-reflection.webp?v=e6fd3bef5e8c",
+        "/assets/cards/downloads/shadow-dragon-029-blue-wrist-reflection.webp?v=b4e3f452266c"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-043-oceanus-shenrons-wind-wall",
+    "set": "Shadow Dragon Saga",
+    "number": "43",
+    "name": "Oceanus Shenron's Wind Wall",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. You may put up to 3 Masked attacks from your discard pile on the bottom of your Life Deck. If you did not use this card as a backer, banish it after use.",
+    "afterRules": "Endurance 0. Stops any attack. You may put up to 3 Masked attacks from your discard pile on the bottom of your Life Deck. If you did not use this card as a backer, banish it after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-043-oceanus-shenrons-wind-wall.webp?v=3e61f6cf7e71",
+        "/assets/cards/shadow-dragon-043-oceanus-shenrons-wind-wall.webp?v=a808f58e88e7"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-043-oceanus-shenrons-wind-wall.webp?v=a13ccfa1b4b5",
+        "/assets/cards/downloads/shadow-dragon-043-oceanus-shenrons-wind-wall.webp?v=876ab8e78373"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-050-orange-eagle-dodge",
+    "set": "Shadow Dragon Saga",
+    "number": "50",
+    "name": "Orange Eagle Dodge",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. You may Shift a Toss card. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. You may Shift a Toss card. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-050-orange-eagle-dodge.webp?v=e888ee9e7707",
+        "/assets/cards/shadow-dragon-050-orange-eagle-dodge.webp?v=399d7a47a502"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-050-orange-eagle-dodge.webp?v=2fae60162584",
+        "/assets/cards/downloads/shadow-dragon-050-orange-eagle-dodge.webp?v=172d9a098f55"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-052-orange-firm-stance",
+    "set": "Shadow Dragon Saga",
+    "number": "52",
+    "name": "Orange Firm Stance",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. You may Shift a Blurred card. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. You may Shift a Blurred card. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-052-orange-firm-stance.webp?v=79d76f8fec42",
+        "/assets/cards/shadow-dragon-052-orange-firm-stance.webp?v=e9f25d9b5957"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-052-orange-firm-stance.webp?v=e3c4064ce7f0",
+        "/assets/cards/downloads/shadow-dragon-052-orange-firm-stance.webp?v=91f3a19def42"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-061-orange-superior-dash",
+    "set": "Shadow Dragon Saga",
+    "number": "61",
+    "name": "Orange Superior Dash",
+    "starburst": true,
+    "beforeRules": "Endurance 2. Starburst. Stops an energy attack. For the rest of Combat, your Focused attacks deal +4 life cards.",
+    "afterRules": "Endurance 2. Stops an energy attack. For the rest of Combat, your Focused attacks deal +4 life cards.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-061-orange-superior-dash.webp?v=06accc1ccf01",
+        "/assets/cards/shadow-dragon-061-orange-superior-dash.webp?v=b2a9782fb4f0"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-061-orange-superior-dash.webp?v=94d0c42d3d5f",
+        "/assets/cards/downloads/shadow-dragon-061-orange-superior-dash.webp?v=beec4c87e26f"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-068-red-positive-energy-clash",
+    "set": "Shadow Dragon Saga",
+    "number": "68",
+    "name": "Red Positive Energy Clash",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. Ability. For the rest of Combat, double the Empower on each attack you perform. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. Ability. For the rest of Combat, double the Empower on each attack you perform. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-068-red-positive-energy-clash.webp?v=76a92fb73fd8",
+        "/assets/cards/shadow-dragon-068-red-positive-energy-clash.webp?v=8c10b1f6ebd5"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-068-red-positive-energy-clash.webp?v=7b8b27387bd1",
+        "/assets/cards/downloads/shadow-dragon-068-red-positive-energy-clash.webp?v=3845a87b91ba"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-070-red-shirk",
+    "set": "Shadow Dragon Saga",
+    "number": "70",
+    "name": "Red Shirk",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops a physical attack. Remain 1.",
+    "afterRules": "Endurance 0. Stops a physical attack. Remain 1.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-070-red-shirk.webp?v=355fc20692a5",
+        "/assets/cards/shadow-dragon-070-red-shirk.webp?v=78ad28a32183"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-070-red-shirk.webp?v=1c1a6eaabfe1",
+        "/assets/cards/downloads/shadow-dragon-070-red-shirk.webp?v=92d4cf1e4cef"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-074-saiyan-aerial-slide",
+    "set": "Shadow Dragon Saga",
+    "number": "74",
+    "name": "Saiyan Aerial Slide",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. Stops an energy attack. You may banish any number of cards from your Sensei Deck. For every 2 cards banished this way, your opponent discards the top card of their Life Deck.",
+    "afterRules": "Endurance 1. Stops an energy attack. You may banish any number of cards from your Sensei Deck. For every 2 cards banished this way, your opponent discards the top card of their Life Deck.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=3a02276e1bbb",
+        "/assets/cards/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=cfa0bde86def"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=342c2c3050c5",
+        "/assets/cards/downloads/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=53dc4e1e84c3"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-076-saiyan-cocky-deflection",
+    "set": "Shadow Dragon Saga",
+    "number": "76",
+    "name": "Saiyan Cocky Deflection",
+    "starburst": true,
+    "beforeRules": "Endurance 2. Starburst. Stops a physical attack. You may Shift a Snag card. Put the bottom 2 cards of your discard pile on the bottom of your Life Deck.",
+    "afterRules": "Endurance 2. Stops a physical attack. You may Shift a Snag card. Put the bottom 2 cards of your discard pile on the bottom of your Life Deck.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-076-saiyan-cocky-deflection.webp?v=4c2b160c8049",
+        "/assets/cards/shadow-dragon-076-saiyan-cocky-deflection.webp?v=61e14c3413af"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-076-saiyan-cocky-deflection.webp?v=69b2fb5e1661",
+        "/assets/cards/downloads/shadow-dragon-076-saiyan-cocky-deflection.webp?v=29e24cff89fe"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-077-saiyan-fallback",
+    "set": "Shadow Dragon Saga",
+    "number": "77",
+    "name": "Saiyan Fallback",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops a physical attack. You may banish up to 6 cards from your Sensei Deck. Your opponent's MP loses 1 stage for each card banished this way, to a minimum of 0 stages.",
+    "afterRules": "Endurance 0. Stops a physical attack. You may banish up to 6 cards from your Sensei Deck. Your opponent's MP loses 1 stage for each card banished this way, to a minimum of 0 stages.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-077-saiyan-fallback.webp?v=08b03c4079d6",
+        "/assets/cards/shadow-dragon-077-saiyan-fallback.webp?v=30add7ac187f"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-077-saiyan-fallback.webp?v=d9a6cfeb3581",
+        "/assets/cards/downloads/shadow-dragon-077-saiyan-fallback.webp?v=8dd0f5930457"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-083-saiyan-overwhelming-defense",
+    "set": "Shadow Dragon Saga",
+    "number": "83",
+    "name": "Saiyan Overwhelming Defense",
+    "starburst": true,
+    "beforeRules": "Endurance 2. Starburst. Stops an energy attack. You may Shift a Distress card. Train an Ability.",
+    "afterRules": "Endurance 2. Stops an energy attack. You may Shift a Distress card. Train an Ability.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-083-saiyan-overwhelming-defense.webp?v=4f35a44a8591",
+        "/assets/cards/shadow-dragon-083-saiyan-overwhelming-defense.webp?v=ded00db6c1c6"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-083-saiyan-overwhelming-defense.webp?v=f17a0f04b57b",
+        "/assets/cards/downloads/shadow-dragon-083-saiyan-overwhelming-defense.webp?v=362fb20097e3"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-086-saiyan-sparring-snag",
+    "set": "Shadow Dragon Saga",
+    "number": "86",
+    "name": "Saiyan Sparring Snag",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. Stops a physical attack. Your Saiyan attacks deal +2 life cards for the rest of Combat. You may Shift a Fallback card.",
+    "afterRules": "Endurance 1. Stops a physical attack. Your Saiyan attacks deal +2 life cards for the rest of Combat. You may Shift a Fallback card.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-086-saiyan-sparring-snag.webp?v=8c4511980e34",
+        "/assets/cards/shadow-dragon-086-saiyan-sparring-snag.webp?v=d57618dc29c5"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-086-saiyan-sparring-snag.webp?v=003a58ed43b0",
+        "/assets/cards/downloads/shadow-dragon-086-saiyan-sparring-snag.webp?v=2aba9027015e"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-094-black-brace",
+    "set": "Shadow Dragon Saga",
+    "number": "94",
+    "name": "Black Brace",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. For the rest of Combat, your attacks with \"discard\" or \"remove\" in their original text box deal +4 stages. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. For the rest of Combat, your attacks with \"discard\" or \"remove\" in their original text box deal +4 stages. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-094-black-brace.webp?v=e324102536c3",
+        "/assets/cards/shadow-dragon-094-black-brace.webp?v=6a2d71e0fb2d"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-094-black-brace.webp?v=5a50b2e8fd1b",
+        "/assets/cards/downloads/shadow-dragon-094-black-brace.webp?v=5bd17ded9fc5"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-103-blue-goku-ss4s-forearm-stop",
+    "set": "Shadow Dragon Saga",
+    "number": "103",
+    "name": "Blue Goku SS4's Forearm Stop",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Prevent 10 stages of damage from a physical attack. Remain 1.",
+    "afterRules": "Endurance 0. Prevent 10 stages of damage from a physical attack. Remain 1.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-103-blue-goku-ss4s-forearm-stop.webp?v=b2b470df3933",
+        "/assets/cards/shadow-dragon-103-blue-goku-ss4s-forearm-stop.webp?v=4b302ac542da"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-103-blue-goku-ss4s-forearm-stop.webp?v=f08a4c75e71c",
+        "/assets/cards/downloads/shadow-dragon-103-blue-goku-ss4s-forearm-stop.webp?v=c1e882a245e1"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-105-blue-lurch",
+    "set": "Shadow Dragon Saga",
+    "number": "105",
+    "name": "Blue Lurch",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Prevent 7 stages and 7 life cards of damage from an attack. Banish 2 of your opponent's Allies in play. Banish after use.",
+    "afterRules": "Endurance 0. Prevent 7 stages and 7 life cards of damage from an attack. Banish 2 of your opponent's Allies in play. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-105-blue-lurch.webp?v=c079ae9f34aa",
+        "/assets/cards/shadow-dragon-105-blue-lurch.webp?v=1417363005ad"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-105-blue-lurch.webp?v=0563509e16cb",
+        "/assets/cards/downloads/shadow-dragon-105-blue-lurch.webp?v=0473cffc56b6"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-124-kabito-kai-young-guardian",
+    "set": "Shadow Dragon Saga",
+    "number": "124",
+    "name": "Kabito Kai, Young Guardian",
+    "starburst": true,
+    "beforeRules": "Starburst. Stops any attack. Your opponent discards a card from their hand.",
+    "afterRules": "Stops any attack. Your opponent discards a card from their hand.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-124-kabito-kai-young-guardian.webp?v=e3cedc85f5a7",
+        "/assets/cards/shadow-dragon-124-kabito-kai-young-guardian.webp?v=ef7b96d0f742"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-124-kabito-kai-young-guardian.webp?v=458a8566f839",
+        "/assets/cards/downloads/shadow-dragon-124-kabito-kai-young-guardian.webp?v=0591bfc88ed3"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-132-orange-diving-protection",
+    "set": "Shadow Dragon Saga",
+    "number": "132",
+    "name": "Orange Diving Protection",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-132-orange-diving-protection.webp?v=1d7dd736bca5",
+        "/assets/cards/shadow-dragon-132-orange-diving-protection.webp?v=1d02f517c913"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-132-orange-diving-protection.webp?v=6d9d21e8d4da",
+        "/assets/cards/downloads/shadow-dragon-132-orange-diving-protection.webp?v=f10526e7aa4c"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-133-orange-fist-catch",
+    "set": "Shadow Dragon Saga",
+    "number": "133",
+    "name": "Orange Fist Catch",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops a physical attack. Remain 1.",
+    "afterRules": "Endurance 0. Stops a physical attack. Remain 1.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-133-orange-fist-catch.webp?v=fd24c3702d67",
+        "/assets/cards/shadow-dragon-133-orange-fist-catch.webp?v=4169e915da25"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-133-orange-fist-catch.webp?v=0bc9ce182a65",
+        "/assets/cards/downloads/shadow-dragon-133-orange-fist-catch.webp?v=eb4c1df40de5"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-143-red-claw-clasp",
+    "set": "Shadow Dragon Saga",
+    "number": "143",
+    "name": "Red Claw Clasp",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. Stops a physical attack. Search your opponent's Life Deck for all copies of the attack you stopped and banish them.",
+    "afterRules": "Endurance 1. Stops a physical attack. Search your opponent's Life Deck for all copies of the attack you stopped and banish them.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-143-red-claw-clasp.webp?v=7fe27a4680d2",
+        "/assets/cards/shadow-dragon-143-red-claw-clasp.webp?v=2f59e0c3aac8"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-143-red-claw-clasp.webp?v=a8e5c1d70aa8",
+        "/assets/cards/downloads/shadow-dragon-143-red-claw-clasp.webp?v=4a0ae62d4a70"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-146-red-hasty-reaction",
+    "set": "Shadow Dragon Saga",
+    "number": "146",
+    "name": "Red Hasty Reaction",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. Stops an energy attack. Gain 3 stages. Train an Ability.",
+    "afterRules": "Endurance 1. Stops an energy attack. Gain 3 stages. Train an Ability.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-146-red-hasty-reaction.webp?v=e4094edd5c3f",
+        "/assets/cards/shadow-dragon-146-red-hasty-reaction.webp?v=56d49684d0ce"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-146-red-hasty-reaction.webp?v=117dcb954fda",
+        "/assets/cards/downloads/shadow-dragon-146-red-hasty-reaction.webp?v=5cd980f2664f"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-152-red-torso-protection",
+    "set": "Shadow Dragon Saga",
+    "number": "152",
+    "name": "Red Torso Protection",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. Put the top card of your discard pile on top of your Life Deck. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. Put the top card of your discard pile on top of your Life Deck. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-152-red-torso-protection.webp?v=bff16ba95ae4",
+        "/assets/cards/shadow-dragon-152-red-torso-protection.webp?v=5d6633e4fb79"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-152-red-torso-protection.webp?v=f3ed1a050da1",
+        "/assets/cards/downloads/shadow-dragon-152-red-torso-protection.webp?v=7351afb2d933"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-156-saiyan-aegis",
+    "set": "Shadow Dragon Saga",
+    "number": "156",
+    "name": "Saiyan Aegis",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. For the rest of Combat, you may use a card's Endurance without banishing it. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. For the rest of Combat, you may use a card's Endurance without banishing it. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-156-saiyan-aegis.webp?v=09736278aaff",
+        "/assets/cards/shadow-dragon-156-saiyan-aegis.webp?v=397995a85a17"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-156-saiyan-aegis.webp?v=9eeb500a6b4b",
+        "/assets/cards/downloads/shadow-dragon-156-saiyan-aegis.webp?v=4f5d5ad9f40d"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-162-saiyan-overhead-cover",
+    "set": "Shadow Dragon Saga",
+    "number": "162",
+    "name": "Saiyan Overhead Cover",
+    "starburst": true,
+    "beforeRules": "Saiyan Heritage only. Endurance 0. Starburst. Stops any attack. Your next attack this Combat deals +1 stage for each stage your MP is above 0. Banish after use.",
+    "afterRules": "Saiyan Heritage only. Endurance 0. Stops any attack. Your next attack this Combat deals +1 stage for each stage your MP is above 0. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-162-saiyan-overhead-cover.webp?v=c75b1c1a6afb",
+        "/assets/cards/shadow-dragon-162-saiyan-overhead-cover.webp?v=b82b1a3d8efb"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-162-saiyan-overhead-cover.webp?v=d029d83ed1b5",
+        "/assets/cards/downloads/shadow-dragon-162-saiyan-overhead-cover.webp?v=7750172d54e2"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-204-orange-attack-steal",
+    "set": "Shadow Dragon Saga",
+    "number": "204",
+    "name": "Orange Attack Steal",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops an energy attack. During one of your Attack Phases this Combat, you may perform that exact energy attack without using your opponent's card.",
+    "afterRules": "Endurance 0. Stops an energy attack. During one of your Attack Phases this Combat, you may perform that exact energy attack without using your opponent's card.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-204-orange-attack-steal.webp?v=5298d85224eb",
+        "/assets/cards/shadow-dragon-204-orange-attack-steal.webp?v=aa2cbd419db2"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-204-orange-attack-steal.webp?v=f387c97769e8",
+        "/assets/cards/downloads/shadow-dragon-204-orange-attack-steal.webp?v=18081bc9adac"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-206-orange-defensive-drill",
+    "set": "Shadow Dragon Saga",
+    "number": "206",
+    "name": "Orange Defensive Drill",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Once per Combat, stops one of your opponent's attacks.",
+    "afterRules": "Endurance 0. Once per Combat, stops one of your opponent's attacks.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-206-orange-defensive-drill.webp?v=30ae74cb3b07",
+        "/assets/cards/shadow-dragon-206-orange-defensive-drill.webp?v=e1cc9b5480ac"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-206-orange-defensive-drill.webp?v=912ccb4be909",
+        "/assets/cards/downloads/shadow-dragon-206-orange-defensive-drill.webp?v=df1e71d220a0"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-220-red-redirect",
+    "set": "Shadow Dragon Saga",
+    "number": "220",
+    "name": "Red Redirect",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Use as a defense against a stoppable energy attack. Your opponent performs that attack against themselves. They may defend against it during the current Attack Phase.",
+    "afterRules": "Endurance 0. Use as a defense against a stoppable energy attack. Your opponent performs that attack against themselves. They may defend against it during the current Attack Phase.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-220-red-redirect.webp?v=67361310d50b",
+        "/assets/cards/shadow-dragon-220-red-redirect.webp?v=31aa6bb48e26"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-220-red-redirect.webp?v=9d826cb850e2",
+        "/assets/cards/downloads/shadow-dragon-220-red-redirect.webp?v=00f292b0e1e6"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-003-black-bear-hug",
+    "set": "Lost Episodes Saga",
+    "number": "3",
+    "name": "Black Bear Hug",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Discard a Non-Combat card in play to stop any attack. Your opponent may pay 10 stages to search their Life Deck for a Non-Combat card and play it. If they do, your MP gains 5 stages.",
+    "afterRules": "Endurance 0. Discard a Non-Combat card in play to stop any attack. Your opponent may pay 10 stages to search their Life Deck for a Non-Combat card and play it. If they do, your MP gains 5 stages.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-003-black-bear-hug.webp?v=79f005dcd352",
+        "/assets/cards/lost-episodes-003-black-bear-hug.webp?v=4075780c285e"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-003-black-bear-hug.webp?v=94cf07ed71ec",
+        "/assets/cards/downloads/lost-episodes-003-black-bear-hug.webp?v=f938da5ea99a"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-011-blue-cower",
+    "set": "Lost Episodes Saga",
+    "number": "11",
+    "name": "Blue Cower",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. POWER: Prevent all damage from an attack. For the rest of Combat, after a card effect discards any of your Blue Setups, put the bottom 2 cards of your discard pile on the bottom of your Life Deck.",
+    "afterRules": "Endurance 0. POWER: Prevent all damage from an attack. For the rest of Combat, after a card effect discards any of your Blue Setups, put the bottom 2 cards of your discard pile on the bottom of your Life Deck.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-011-blue-cower.webp?v=6cbadaa7ac91",
+        "/assets/cards/lost-episodes-011-blue-cower.webp?v=6cf3dee366f6"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-011-blue-cower.webp?v=fbf9ace9d9e7",
+        "/assets/cards/downloads/lost-episodes-011-blue-cower.webp?v=18609cb21afd"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-014-blue-overhead-block",
+    "set": "Lost Episodes Saga",
+    "number": "14",
+    "name": "Blue Overhead Block",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. POWER: Prevent 13 stages of damage from a physical attack. Remain 1. For the rest of Combat, your opponent can only capture a Dragon Ball with a HIT effect that can capture it.",
+    "afterRules": "Endurance 0. POWER: Prevent 13 stages of damage from a physical attack. Remain 1. For the rest of Combat, your opponent can only capture a Dragon Ball with a HIT effect that can capture it.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-014-blue-overhead-block.webp?v=3a1cc3544a13",
+        "/assets/cards/lost-episodes-014-blue-overhead-block.webp?v=222944e159e8"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-014-blue-overhead-block.webp?v=d637ab5d39d5",
+        "/assets/cards/downloads/lost-episodes-014-blue-overhead-block.webp?v=a3f5bf23984f"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-023-gokus-left-evade",
+    "set": "Lost Episodes Saga",
+    "number": "23",
+    "name": "Goku's Left Evade",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops a physical attack. You may Shift an Evade card from your discard pile. Banish after use.",
+    "afterRules": "Endurance 0. Stops a physical attack. You may Shift an Evade card from your discard pile. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-023-gokus-left-evade.webp?v=1069044296a0",
+        "/assets/cards/lost-episodes-023-gokus-left-evade.webp?v=1b521c0d1511"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-023-gokus-left-evade.webp?v=2e22a1d75db2",
+        "/assets/cards/downloads/lost-episodes-023-gokus-left-evade.webp?v=e1992a18363d"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-030-orange-expectant-dodge",
+    "set": "Lost Episodes Saga",
+    "number": "30",
+    "name": "Orange Expectant Dodge",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops a physical attack. Gain 7 stages. You may overlay any number of Allies from your discard pile.",
+    "afterRules": "Endurance 0. Stops a physical attack. Gain 7 stages. You may overlay any number of Allies from your discard pile.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-030-orange-expectant-dodge.webp?v=2061ab81a221",
+        "/assets/cards/lost-episodes-030-orange-expectant-dodge.webp?v=6d27a4229096"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-030-orange-expectant-dodge.webp?v=1088d8aaff79",
+        "/assets/cards/downloads/lost-episodes-030-orange-expectant-dodge.webp?v=2ec7bf045056"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-039-red-discovered-crouch",
+    "set": "Lost Episodes Saga",
+    "number": "39",
+    "name": "Red Discovered Crouch",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. If every card in your discard pile is a Red Style card, discard 2 of your opponent's Non-Combat cards in play. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. If every card in your discard pile is a Red Style card, discard 2 of your opponent's Non-Combat cards in play. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-039-red-discovered-crouch.webp?v=7c2d4469e755",
+        "/assets/cards/lost-episodes-039-red-discovered-crouch.webp?v=45a9b2cc1c90"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-039-red-discovered-crouch.webp?v=8274b4dc0347",
+        "/assets/cards/downloads/lost-episodes-039-red-discovered-crouch.webp?v=e62dd008b1b9"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-040-red-elusive-drill",
+    "set": "Lost Episodes Saga",
+    "number": "40",
+    "name": "Red Elusive Drill",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. As a defense, discard 2 cards from your hand to stop any attack and Augment a Battle card.",
+    "afterRules": "Endurance 0. As a defense, discard 2 cards from your hand to stop any attack and Augment a Battle card.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-040-red-elusive-drill.webp?v=adddd0f780ed",
+        "/assets/cards/lost-episodes-040-red-elusive-drill.webp?v=71f4050a9bb8"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-040-red-elusive-drill.webp?v=b470fef43dec",
+        "/assets/cards/downloads/lost-episodes-040-red-elusive-drill.webp?v=cb0942fb24ef"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-041-red-energy-dismissal",
+    "set": "Lost Episodes Saga",
+    "number": "41",
+    "name": "Red Energy Dismissal",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. Stops an energy attack. You may banish 5 Red Style cards from your discard pile to have your opponent discard a card from their hand.",
+    "afterRules": "Endurance 1. Stops an energy attack. You may banish 5 Red Style cards from your discard pile to have your opponent discard a card from their hand.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-041-red-energy-dismissal.webp?v=7687af641152",
+        "/assets/cards/lost-episodes-041-red-energy-dismissal.webp?v=b5efc94b1b14"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-041-red-energy-dismissal.webp?v=8a3571989aa7",
+        "/assets/cards/downloads/lost-episodes-041-red-energy-dismissal.webp?v=1f47417f572a"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-044-red-swift-dodge",
+    "set": "Lost Episodes Saga",
+    "number": "44",
+    "name": "Red Swift Dodge",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. Stops a physical attack. You may discard a card from your hand to train an Ability. For the rest of Combat, your attacks deal +2 stages for each card in your opponent's hand when you perform the attack.",
+    "afterRules": "Endurance 1. Stops a physical attack. You may discard a card from your hand to train an Ability. For the rest of Combat, your attacks deal +2 stages for each card in your opponent's hand when you perform the attack.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-044-red-swift-dodge.webp?v=3507b882abd2",
+        "/assets/cards/lost-episodes-044-red-swift-dodge.webp?v=4c085875cb81"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-044-red-swift-dodge.webp?v=7e92e6501589",
+        "/assets/cards/downloads/lost-episodes-044-red-swift-dodge.webp?v=1b72bf14c81f"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-073-gokus-elbow-guard",
+    "set": "Lost Episodes Saga",
+    "number": "73",
+    "name": "Goku's Elbow Guard",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. Stops a physical attack. Raise your MP to its highest stage. Put the bottom card of your discard pile on the bottom of your Life Deck.",
+    "afterRules": "Endurance 1. Stops a physical attack. Raise your MP to its highest stage. Put the bottom card of your discard pile on the bottom of your Life Deck.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-073-gokus-elbow-guard.webp?v=8eef987e4f85",
+        "/assets/cards/lost-episodes-073-gokus-elbow-guard.webp?v=1f0a6fd9b2be"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-073-gokus-elbow-guard.webp?v=30da3956c6af",
+        "/assets/cards/downloads/lost-episodes-073-gokus-elbow-guard.webp?v=ebd99031919b"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-075-gokus-sword-catch",
+    "set": "Lost Episodes Saga",
+    "number": "75",
+    "name": "Goku's Sword Catch",
+    "starburst": true,
+    "beforeRules": "Endurance 2. Starburst. Stops a physical attack. You may discard the top 3 cards of your Life Deck. Your next attack deals +X life cards. X is the total Endurance of those cards, to a maximum of 15.",
+    "afterRules": "Endurance 2. Stops a physical attack. You may discard the top 3 cards of your Life Deck. Your next attack deals +X life cards. X is the total Endurance of those cards, to a maximum of 15.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-075-gokus-sword-catch.webp?v=dcbd255a2716",
+        "/assets/cards/lost-episodes-075-gokus-sword-catch.webp?v=984ca1e9e20f"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-075-gokus-sword-catch.webp?v=3adec6dbefa3",
+        "/assets/cards/downloads/lost-episodes-075-gokus-sword-catch.webp?v=1463936f82ff"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-081-mai-the-startled",
+    "set": "Lost Episodes Saga",
+    "number": "81",
+    "name": "Mai, the Startled",
+    "starburst": true,
+    "beforeRules": "Starburst. Your cards that can stop any attack can also stop Focused attacks. Once per Combat, stop any attack.",
+    "afterRules": "Your cards that can stop any attack can also stop Focused attacks. Once per Combat, stop any attack.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-081-mai-the-startled.webp?v=b893cd932ffc",
+        "/assets/cards/lost-episodes-081-mai-the-startled.webp?v=dbc0c6a419fa"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-081-mai-the-startled.webp?v=727705019807",
+        "/assets/cards/downloads/lost-episodes-081-mai-the-startled.webp?v=def7ee79da7d"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-087-orange-prepared-brace",
+    "set": "Lost Episodes Saga",
+    "number": "87",
+    "name": "Orange Prepared Brace",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. Double all damage modifiers from your Drills until the end of your next turn. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. Double all damage modifiers from your Drills until the end of your next turn. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-087-orange-prepared-brace.webp?v=00df7d11ded0",
+        "/assets/cards/lost-episodes-087-orange-prepared-brace.webp?v=9714d9feebef"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-087-orange-prepared-brace.webp?v=4cea032aff76",
+        "/assets/cards/downloads/lost-episodes-087-orange-prepared-brace.webp?v=b9ff2eb55968"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-088-preparing-for-impact",
+    "set": "Lost Episodes Saga",
+    "number": "88",
+    "name": "Preparing for Impact",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops an energy attack. This Combat, reduce the life cards of damage from your opponent's energy attacks to 3. Banish after use.",
+    "afterRules": "Endurance 0. Stops an energy attack. This Combat, reduce the life cards of damage from your opponent's energy attacks to 3. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-088-preparing-for-impact.webp?v=914ef81781cb",
+        "/assets/cards/lost-episodes-088-preparing-for-impact.webp?v=f5ee36aef8ba"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-088-preparing-for-impact.webp?v=b73a6c140480",
+        "/assets/cards/downloads/lost-episodes-088-preparing-for-impact.webp?v=d77438ea7648"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-091-red-evasive-maneuver",
+    "set": "Lost Episodes Saga",
+    "number": "91",
+    "name": "Red Evasive Maneuver",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. If you declared a Tokui-Waza, you may put up to 3 Red Non-Combat cards from your discard pile on top of your Life Deck. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. If you declared a Tokui-Waza, you may put up to 3 Red Non-Combat cards from your discard pile on top of your Life Deck. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-091-red-evasive-maneuver.webp?v=2bd34876e66f",
+        "/assets/cards/lost-episodes-091-red-evasive-maneuver.webp?v=dbcb69ec824a"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-091-red-evasive-maneuver.webp?v=9766014a2bb3",
+        "/assets/cards/downloads/lost-episodes-091-red-evasive-maneuver.webp?v=b2e3f424bee2"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-094-saiyan-restraint",
+    "set": "Lost Episodes Saga",
+    "number": "94",
+    "name": "Saiyan Restraint",
+    "starburst": true,
+    "beforeRules": "Endurance 1. Starburst. Ability. Use when your opponent attacks, instead of defending. Your opponent cannot attack in their next Attack Phase. You may discard a random card from your hand to draw a card. Remain 1.",
+    "afterRules": "Endurance 1. Ability. Use when your opponent attacks, instead of defending. Your opponent cannot attack in their next Attack Phase. You may discard a random card from your hand to draw a card. Remain 1.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-094-saiyan-restraint.webp?v=1fbb46af2087",
+        "/assets/cards/lost-episodes-094-saiyan-restraint.webp?v=1e53d4f958e5"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-094-saiyan-restraint.webp?v=580468287f6c",
+        "/assets/cards/downloads/lost-episodes-094-saiyan-restraint.webp?v=d2fb13993328"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-095-saiyan-right-block",
+    "set": "Lost Episodes Saga",
+    "number": "95",
+    "name": "Saiyan Right Block",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. If your MP is a higher level than your opponent's MP, prevent all damage from your opponent's next attack this Combat. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. If your MP is a higher level than your opponent's MP, prevent all damage from your opponent's next attack this Combat. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-095-saiyan-right-block.webp?v=82c769924fe5",
+        "/assets/cards/lost-episodes-095-saiyan-right-block.webp?v=f055bc48f020"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-095-saiyan-right-block.webp?v=4315ae00503b",
+        "/assets/cards/downloads/lost-episodes-095-saiyan-right-block.webp?v=bef74a3df5c0"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-109-black-reflection",
+    "set": "Lost Episodes Saga",
+    "number": "109",
+    "name": "Black Reflection",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. Discard the top X cards of your opponent's Life Deck. X is your MP's PUR. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. Discard the top X cards of your opponent's Life Deck. X is your MP's PUR. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-109-black-reflection.webp?v=ff1c69f9bf4d",
+        "/assets/cards/lost-episodes-109-black-reflection.webp?v=a9d11a0fda49"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-109-black-reflection.webp?v=86dc07085609",
+        "/assets/cards/downloads/lost-episodes-109-black-reflection.webp?v=575821ee7d41"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-110-black-sparring-block",
+    "set": "Lost Episodes Saga",
+    "number": "110",
+    "name": "Black Sparring Block",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops a physical attack. Reveal the top 3 cards of your Life Deck. You may put any Masked attacks revealed into your hand. Put the rest on the bottom of your Life Deck in any order. Banish after use.",
+    "afterRules": "Endurance 0. Stops a physical attack. Reveal the top 3 cards of your Life Deck. You may put any Masked attacks revealed into your hand. Put the rest on the bottom of your Life Deck in any order. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-110-black-sparring-block.webp?v=053b1a7d881f",
+        "/assets/cards/lost-episodes-110-black-sparring-block.webp?v=7a28c0d950a0"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-110-black-sparring-block.webp?v=b9ee119830e8",
+        "/assets/cards/downloads/lost-episodes-110-black-sparring-block.webp?v=df15474652ce"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-112-blue-energy-deflection",
+    "set": "Lost Episodes Saga",
+    "number": "112",
+    "name": "Blue Energy Deflection",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Prevent 12 life cards of damage from an energy attack. You may discard a Setup you control to search your Life Deck for a Setup and play it. Banish after use.",
+    "afterRules": "Endurance 0. Prevent 12 life cards of damage from an energy attack. You may discard a Setup you control to search your Life Deck for a Setup and play it. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-112-blue-energy-deflection.webp?v=141059fd95a4",
+        "/assets/cards/lost-episodes-112-blue-energy-deflection.webp?v=bd3b5f975e07"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-112-blue-energy-deflection.webp?v=d401d2d36100",
+        "/assets/cards/downloads/lost-episodes-112-blue-energy-deflection.webp?v=71214082fd1f"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-129-mai-the-bold",
+    "set": "Lost Episodes Saga",
+    "number": "129",
+    "name": "Mai, the Bold",
+    "starburst": true,
+    "beforeRules": "Starburst. Stops any attack. Your opponent may perform no more than 2 Styled attacks this Combat.",
+    "afterRules": "Stops any attack. Your opponent may perform no more than 2 Styled attacks this Combat.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-129-mai-the-bold.webp?v=dc3316f15c9b",
+        "/assets/cards/lost-episodes-129-mai-the-bold.webp?v=8e053f242559"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-129-mai-the-bold.webp?v=7f40bfa7fa44",
+        "/assets/cards/downloads/lost-episodes-129-mai-the-bold.webp?v=6dc2703af241"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-141-saiyan-catch",
+    "set": "Lost Episodes Saga",
+    "number": "141",
+    "name": "Saiyan Catch",
+    "starburst": true,
+    "beforeRules": "Endurance 10. Starburst. Stops a physical attack.",
+    "afterRules": "Endurance 10. Stops a physical attack.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-141-saiyan-catch.webp?v=b2acce3788d3",
+        "/assets/cards/lost-episodes-141-saiyan-catch.webp?v=4365331960e4"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-141-saiyan-catch.webp?v=8cfccc511afa",
+        "/assets/cards/downloads/lost-episodes-141-saiyan-catch.webp?v=07b66c263c1c"
+      ]
+    }
+  },
+  {
+    "id": "lost-episodes-preview-6-blue-hercules-intervention",
+    "set": "Lost Episodes Saga",
+    "number": "PR6",
+    "name": "Blue Hercule's Intervention",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Ability. If you declared a Tokui-Waza, prevent all damage from an attack. Your opponent cannot use any HIT effects of that attack. Banish after use.",
+    "afterRules": "Endurance 0. Ability. If you declared a Tokui-Waza, prevent all damage from an attack. Your opponent cannot use any HIT effects of that attack. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/lost-episodes-preview-6-blue-hercules-intervention.webp?v=7757db39aa54",
+        "/assets/cards/lost-episodes-preview-6-blue-hercules-intervention.webp?v=8f0a24020de3"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/lost-episodes-preview-6-blue-hercules-intervention.webp?v=73c7e3864cdc",
+        "/assets/cards/downloads/lost-episodes-preview-6-blue-hercules-intervention.webp?v=b6a434ecb2a3"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-pre4-shifty-dodge",
+    "set": "Shadow Dragon Saga",
+    "number": "Pre4",
+    "name": "Shifty Dodge",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops any attack. Your MP gains 3 stages. Banish after use.",
+    "afterRules": "Endurance 0. Stops any attack. Your MP gains 3 stages. Banish after use.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-pre4-shifty-dodge.webp?v=13a49b4dd612",
+        "/assets/cards/shadow-dragon-pre4-shifty-dodge.webp?v=ecf1ab00dcda"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-pre4-shifty-dodge.webp?v=6ee7cfb41787",
+        "/assets/cards/downloads/shadow-dragon-pre4-shifty-dodge.webp?v=c5e5450ed5e1"
+      ]
+    }
+  },
+  {
+    "id": "shadow-dragon-l0-3-heroic-stand",
+    "set": "Shadow Dragon Saga",
+    "number": "L0-3",
+    "name": "Heroic Stand",
+    "starburst": true,
+    "beforeRules": "Endurance 0. Starburst. Stops a physical attack. If used by a Hero, put the bottom 5 cards of your discard pile on the bottom of your Life Deck.",
+    "afterRules": "Endurance 0. Stops a physical attack. If used by a Hero, put the bottom 5 cards of your discard pile on the bottom of your Life Deck.",
+    "assets": {
+      "image": [
+        "/assets/cards/shadow-dragon-l0-3-heroic-stand.webp?v=4ad67f83cde5",
+        "/assets/cards/shadow-dragon-l0-3-heroic-stand.webp?v=8b9ed1920e37"
+      ],
+      "downloadImage": [
+        "/assets/cards/downloads/shadow-dragon-l0-3-heroic-stand.webp?v=e14e17508597",
+        "/assets/cards/downloads/shadow-dragon-l0-3-heroic-stand.webp?v=1dc9e3c158e2"
+      ]
+    }
+  }
+]

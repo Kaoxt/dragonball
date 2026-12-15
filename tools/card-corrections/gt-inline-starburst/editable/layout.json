@@ -1,0 +1,3113 @@
+{
+  "baby-op14-goten-s-side-block": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        145,
+        914
+      ],
+      "remove_label": [
+        386,
+        563
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 214
+        },
+        {
+          "item": "ink",
+          "src": [
+            145,
+            375
+          ],
+          "dst": 266
+        },
+        {
+          "item": "ink",
+          "src": [
+            576,
+            914
+          ],
+          "dst": 508
+        }
+      ]
+    }
+  ],
+  "super-17-011-black-guard": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        224,
+        835
+      ],
+      "remove_label": [
+        465,
+        642
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 293
+        },
+        {
+          "item": "ink",
+          "src": [
+            224,
+            454
+          ],
+          "dst": 345
+        },
+        {
+          "item": "ink",
+          "src": [
+            655,
+            835
+          ],
+          "dst": 587
+        }
+      ]
+    }
+  ],
+  "super-17-047-saiyan-flying-reflection": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        217,
+        842
+      ],
+      "remove_label": [
+        450,
+        627
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 286
+        },
+        {
+          "item": "ink",
+          "src": [
+            217,
+            439
+          ],
+          "dst": 338
+        },
+        {
+          "item": "ink",
+          "src": [
+            640,
+            842
+          ],
+          "dst": 572
+        }
+      ]
+    }
+  ],
+  "super-17-048-saiyan-leverage": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        228,
+        831
+      ],
+      "remove_label": [
+        461,
+        638
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 298
+        },
+        {
+          "item": "ink",
+          "src": [
+            228,
+            449
+          ],
+          "dst": 350
+        },
+        {
+          "item": "ink",
+          "src": [
+            651,
+            831
+          ],
+          "dst": 583
+        }
+      ]
+    }
+  ],
+  "super-17-053-aerial-elusion": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        139,
+        920
+      ],
+      "remove_label": [
+        372,
+        549
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 208
+        },
+        {
+          "item": "ink",
+          "src": [
+            139,
+            360
+          ],
+          "dst": 260
+        },
+        {
+          "item": "ink",
+          "src": [
+            561,
+            920
+          ],
+          "dst": 493
+        }
+      ]
+    }
+  ],
+  "super-17-061-blue-agile-evasion": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        116,
+        943
+      ],
+      "remove_label": [
+        357,
+        534
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 185
+        },
+        {
+          "item": "ink",
+          "src": [
+            116,
+            345
+          ],
+          "dst": 237
+        },
+        {
+          "item": "ink",
+          "src": [
+            546,
+            943
+          ],
+          "dst": 478
+        }
+      ]
+    }
+  ],
+  "super-17-064-blue-forearm-stoppage": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        144,
+        915
+      ],
+      "remove_label": [
+        377,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 213
+        },
+        {
+          "item": "ink",
+          "src": [
+            144,
+            365
+          ],
+          "dst": 265
+        },
+        {
+          "item": "ink",
+          "src": [
+            566,
+            915
+          ],
+          "dst": 498
+        }
+      ]
+    }
+  ],
+  "super-17-106-black-fallback": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        202,
+        857
+      ],
+      "remove_label": [
+        444,
+        620
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 271
+        },
+        {
+          "item": "ink",
+          "src": [
+            202,
+            432
+          ],
+          "dst": 323
+        },
+        {
+          "item": "ink",
+          "src": [
+            633,
+            857
+          ],
+          "dst": 565
+        }
+      ]
+    }
+  ],
+  "super-17-115-blue-safeguard": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        116,
+        943
+      ],
+      "remove_label": [
+        357,
+        534
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 185
+        },
+        {
+          "item": "ink",
+          "src": [
+            116,
+            345
+          ],
+          "dst": 237
+        },
+        {
+          "item": "ink",
+          "src": [
+            546,
+            943
+          ],
+          "dst": 478
+        }
+      ]
+    }
+  ],
+  "super-17-130-orange-juke": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        375,
+        552
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "super-17-136-red-illusion": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        376,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "super-17-147-super-android-17s-absorption": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        199,
+        860
+      ],
+      "remove_label": null,
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 174
+        },
+        {
+          "item": "ink",
+          "src": [
+            199,
+            860
+          ],
+          "dst": 226
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "y": [
+        1066,
+        1123
+      ],
+      "old_extent": [
+        197,
+        862
+      ],
+      "remove_label": [
+        685,
+        862
+      ],
+      "runs": [
+        {
+          "item": "ink",
+          "src": [
+            197,
+            673
+          ],
+          "dst": 292
+        }
+      ]
+    }
+  ],
+  "super-17-148-super-android-17s-aerial-defense": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        214,
+        845
+      ],
+      "remove_label": [
+        454,
+        631
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 283
+        },
+        {
+          "item": "ink",
+          "src": [
+            214,
+            442
+          ],
+          "dst": 335
+        },
+        {
+          "item": "ink",
+          "src": [
+            643,
+            845
+          ],
+          "dst": 575
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-002-black-accelerated-escape": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        376,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-004-black-burdened-block": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        217,
+        842
+      ],
+      "remove_label": [
+        450,
+        627
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 286
+        },
+        {
+          "item": "ink",
+          "src": [
+            217,
+            439
+          ],
+          "dst": 338
+        },
+        {
+          "item": "ink",
+          "src": [
+            640,
+            842
+          ],
+          "dst": 572
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-006-black-cyclone-wall": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        244,
+        815
+      ],
+      "remove_label": [
+        477,
+        653
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 313
+        },
+        {
+          "item": "ink",
+          "src": [
+            244,
+            465
+          ],
+          "dst": 365
+        },
+        {
+          "item": "ink",
+          "src": [
+            666,
+            815
+          ],
+          "dst": 598
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-007-black-debris-tactics": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        224,
+        835
+      ],
+      "remove_label": [
+        465,
+        642
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 293
+        },
+        {
+          "item": "ink",
+          "src": [
+            224,
+            453
+          ],
+          "dst": 345
+        },
+        {
+          "item": "ink",
+          "src": [
+            654,
+            835
+          ],
+          "dst": 586
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-010-black-faultless-defense": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        376,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-016-black-whirlwind": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        240,
+        819
+      ],
+      "remove_label": [
+        481,
+        658
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 309
+        },
+        {
+          "item": "ink",
+          "src": [
+            240,
+            469
+          ],
+          "dst": 361
+        },
+        {
+          "item": "ink",
+          "src": [
+            670,
+            819
+          ],
+          "dst": 602
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-018-blue-bear-block": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        96,
+        963
+      ],
+      "remove_label": [
+        329,
+        506
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 165
+        },
+        {
+          "item": "ink",
+          "src": [
+            96,
+            317
+          ],
+          "dst": 217
+        },
+        {
+          "item": "ink",
+          "src": [
+            518,
+            963
+          ],
+          "dst": 450
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-023-blue-nifty-slide": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        176,
+        883
+      ],
+      "remove_label": [
+        409,
+        586
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 245
+        },
+        {
+          "item": "ink",
+          "src": [
+            176,
+            397
+          ],
+          "dst": 297
+        },
+        {
+          "item": "ink",
+          "src": [
+            598,
+            883
+          ],
+          "dst": 530
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-025-blue-rabbit-jump": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        172,
+        887
+      ],
+      "remove_label": [
+        413,
+        590
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 241
+        },
+        {
+          "item": "ink",
+          "src": [
+            172,
+            401
+          ],
+          "dst": 293
+        },
+        {
+          "item": "ink",
+          "src": [
+            602,
+            887
+          ],
+          "dst": 534
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-029-blue-wrist-reflection": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        176,
+        883
+      ],
+      "remove_label": [
+        409,
+        586
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 245
+        },
+        {
+          "item": "ink",
+          "src": [
+            176,
+            397
+          ],
+          "dst": 297
+        },
+        {
+          "item": "ink",
+          "src": [
+            598,
+            883
+          ],
+          "dst": 530
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-043-oceanus-shenrons-wind-wall": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        376,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-050-orange-eagle-dodge": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        376,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-052-orange-firm-stance": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        376,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-061-orange-superior-dash": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        214,
+        845
+      ],
+      "remove_label": [
+        454,
+        631
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 283
+        },
+        {
+          "item": "ink",
+          "src": [
+            214,
+            442
+          ],
+          "dst": 335
+        },
+        {
+          "item": "ink",
+          "src": [
+            643,
+            845
+          ],
+          "dst": 575
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-068-red-positive-energy-clash": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        240,
+        819
+      ],
+      "remove_label": [
+        481,
+        658
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 309
+        },
+        {
+          "item": "ink",
+          "src": [
+            240,
+            469
+          ],
+          "dst": 361
+        },
+        {
+          "item": "ink",
+          "src": [
+            670,
+            819
+          ],
+          "dst": 602
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-070-red-shirk": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        320,
+        739
+      ],
+      "remove_label": [
+        562,
+        739
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 389
+        },
+        {
+          "item": "ink",
+          "src": [
+            320,
+            550
+          ],
+          "dst": 441
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-074-saiyan-aerial-slide": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        217,
+        842
+      ],
+      "remove_label": [
+        450,
+        627
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 286
+        },
+        {
+          "item": "ink",
+          "src": [
+            217,
+            439
+          ],
+          "dst": 338
+        },
+        {
+          "item": "ink",
+          "src": [
+            640,
+            842
+          ],
+          "dst": 572
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-076-saiyan-cocky-deflection": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        224,
+        835
+      ],
+      "remove_label": [
+        465,
+        642
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 293
+        },
+        {
+          "item": "ink",
+          "src": [
+            224,
+            453
+          ],
+          "dst": 345
+        },
+        {
+          "item": "ink",
+          "src": [
+            654,
+            835
+          ],
+          "dst": 586
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-077-saiyan-fallback": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        224,
+        835
+      ],
+      "remove_label": [
+        465,
+        642
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 293
+        },
+        {
+          "item": "ink",
+          "src": [
+            224,
+            454
+          ],
+          "dst": 345
+        },
+        {
+          "item": "ink",
+          "src": [
+            655,
+            835
+          ],
+          "dst": 587
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-083-saiyan-overwhelming-defense": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        240,
+        819
+      ],
+      "remove_label": [
+        480,
+        657
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 309
+        },
+        {
+          "item": "ink",
+          "src": [
+            240,
+            469
+          ],
+          "dst": 361
+        },
+        {
+          "item": "ink",
+          "src": [
+            670,
+            819
+          ],
+          "dst": 602
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-086-saiyan-sparring-snag": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        228,
+        831
+      ],
+      "remove_label": [
+        461,
+        638
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 298
+        },
+        {
+          "item": "ink",
+          "src": [
+            228,
+            449
+          ],
+          "dst": 350
+        },
+        {
+          "item": "ink",
+          "src": [
+            651,
+            831
+          ],
+          "dst": 583
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-094-black-brace": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        376,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-103-blue-goku-ss4s-forearm-stop": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        132,
+        927
+      ],
+      "remove_label": [
+        374,
+        550
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 201
+        },
+        {
+          "item": "ink",
+          "src": [
+            132,
+            362
+          ],
+          "dst": 253
+        },
+        {
+          "item": "ink",
+          "src": [
+            563,
+            927
+          ],
+          "dst": 495
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-105-blue-lurch": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        103,
+        956
+      ],
+      "remove_label": [
+        345,
+        521
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 172
+        },
+        {
+          "item": "ink",
+          "src": [
+            103,
+            333
+          ],
+          "dst": 224
+        },
+        {
+          "item": "ink",
+          "src": [
+            534,
+            956
+          ],
+          "dst": 466
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-124-kabito-kai-young-guardian": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        208,
+        851
+      ],
+      "remove_label": [
+        208,
+        385
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 278
+        },
+        {
+          "item": "ink",
+          "src": [
+            398,
+            851
+          ],
+          "dst": 330
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-132-orange-diving-protection": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        320,
+        739
+      ],
+      "remove_label": [
+        562,
+        739
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 389
+        },
+        {
+          "item": "ink",
+          "src": [
+            320,
+            550
+          ],
+          "dst": 441
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-133-orange-fist-catch": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        320,
+        739
+      ],
+      "remove_label": [
+        562,
+        739
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 389
+        },
+        {
+          "item": "ink",
+          "src": [
+            320,
+            550
+          ],
+          "dst": 441
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-143-red-claw-clasp": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        228,
+        831
+      ],
+      "remove_label": [
+        461,
+        638
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 298
+        },
+        {
+          "item": "ink",
+          "src": [
+            228,
+            449
+          ],
+          "dst": 350
+        },
+        {
+          "item": "ink",
+          "src": [
+            651,
+            831
+          ],
+          "dst": 583
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-146-red-hasty-reaction": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        217,
+        842
+      ],
+      "remove_label": [
+        450,
+        627
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 286
+        },
+        {
+          "item": "ink",
+          "src": [
+            217,
+            439
+          ],
+          "dst": 338
+        },
+        {
+          "item": "ink",
+          "src": [
+            640,
+            842
+          ],
+          "dst": 572
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-152-red-torso-protection": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        376,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-156-saiyan-aegis": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        376,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-162-saiyan-overhead-cover": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        222,
+        837
+      ],
+      "remove_label": null,
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 196
+        },
+        {
+          "item": "ink",
+          "src": [
+            222,
+            837
+          ],
+          "dst": 248
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "y": [
+        1066,
+        1123
+      ],
+      "old_extent": [
+        164,
+        895
+      ],
+      "remove_label": [
+        164,
+        341
+      ],
+      "runs": [
+        {
+          "item": "ink",
+          "src": [
+            354,
+            895
+          ],
+          "dst": 260
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-204-orange-attack-steal": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        213,
+        846
+      ],
+      "remove_label": [
+        454,
+        631
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 282
+        },
+        {
+          "item": "ink",
+          "src": [
+            213,
+            443
+          ],
+          "dst": 334
+        },
+        {
+          "item": "ink",
+          "src": [
+            644,
+            846
+          ],
+          "dst": 576
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-206-orange-defensive-drill": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        134,
+        925
+      ],
+      "remove_label": [
+        375,
+        552
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 203
+        },
+        {
+          "item": "ink",
+          "src": [
+            134,
+            363
+          ],
+          "dst": 255
+        },
+        {
+          "item": "ink",
+          "src": [
+            564,
+            925
+          ],
+          "dst": 496
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-220-red-redirect": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        216,
+        843
+      ],
+      "remove_label": [
+        457,
+        634
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 285
+        },
+        {
+          "item": "ink",
+          "src": [
+            216,
+            445
+          ],
+          "dst": 337
+        },
+        {
+          "item": "ink",
+          "src": [
+            646,
+            843
+          ],
+          "dst": 578
+        }
+      ]
+    }
+  ],
+  "lost-episodes-003-black-bear-hug": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        206,
+        853
+      ],
+      "remove_label": [
+        448,
+        624
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 275
+        },
+        {
+          "item": "ink",
+          "src": [
+            206,
+            436
+          ],
+          "dst": 327
+        },
+        {
+          "item": "ink",
+          "src": [
+            637,
+            853
+          ],
+          "dst": 569
+        }
+      ]
+    }
+  ],
+  "lost-episodes-011-blue-cower": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        146,
+        913
+      ],
+      "remove_label": [
+        388,
+        564
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 215
+        },
+        {
+          "item": "ink",
+          "src": [
+            146,
+            376
+          ],
+          "dst": 267
+        },
+        {
+          "item": "ink",
+          "src": [
+            577,
+            913
+          ],
+          "dst": 509
+        }
+      ]
+    }
+  ],
+  "lost-episodes-014-blue-overhead-block": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        150,
+        909
+      ],
+      "remove_label": [
+        391,
+        568
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 219
+        },
+        {
+          "item": "ink",
+          "src": [
+            150,
+            379
+          ],
+          "dst": 271
+        },
+        {
+          "item": "ink",
+          "src": [
+            580,
+            909
+          ],
+          "dst": 512
+        }
+      ]
+    }
+  ],
+  "lost-episodes-023-gokus-left-evade": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        224,
+        835
+      ],
+      "remove_label": [
+        465,
+        642
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 293
+        },
+        {
+          "item": "ink",
+          "src": [
+            224,
+            454
+          ],
+          "dst": 345
+        },
+        {
+          "item": "ink",
+          "src": [
+            655,
+            835
+          ],
+          "dst": 587
+        }
+      ]
+    }
+  ],
+  "lost-episodes-030-orange-expectant-dodge": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        224,
+        835
+      ],
+      "remove_label": [
+        465,
+        642
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 293
+        },
+        {
+          "item": "ink",
+          "src": [
+            224,
+            454
+          ],
+          "dst": 345
+        },
+        {
+          "item": "ink",
+          "src": [
+            655,
+            835
+          ],
+          "dst": 587
+        }
+      ]
+    }
+  ],
+  "lost-episodes-039-red-discovered-crouch": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        376,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "lost-episodes-040-red-elusive-drill": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        171,
+        888
+      ],
+      "remove_label": [
+        412,
+        589
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 240
+        },
+        {
+          "item": "ink",
+          "src": [
+            171,
+            400
+          ],
+          "dst": 292
+        },
+        {
+          "item": "ink",
+          "src": [
+            601,
+            888
+          ],
+          "dst": 533
+        }
+      ]
+    }
+  ],
+  "lost-episodes-041-red-energy-dismissal": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        217,
+        842
+      ],
+      "remove_label": [
+        450,
+        627
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 286
+        },
+        {
+          "item": "ink",
+          "src": [
+            217,
+            439
+          ],
+          "dst": 338
+        },
+        {
+          "item": "ink",
+          "src": [
+            640,
+            842
+          ],
+          "dst": 572
+        }
+      ]
+    }
+  ],
+  "lost-episodes-044-red-swift-dodge": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        81,
+        978
+      ],
+      "remove_label": [
+        314,
+        491
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 150
+        },
+        {
+          "item": "ink",
+          "src": [
+            81,
+            302
+          ],
+          "dst": 202
+        },
+        {
+          "item": "ink",
+          "src": [
+            503,
+            978
+          ],
+          "dst": 435
+        }
+      ]
+    }
+  ],
+  "lost-episodes-073-gokus-elbow-guard": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        81,
+        978
+      ],
+      "remove_label": [
+        314,
+        491
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 150
+        },
+        {
+          "item": "ink",
+          "src": [
+            81,
+            302
+          ],
+          "dst": 202
+        },
+        {
+          "item": "ink",
+          "src": [
+            503,
+            978
+          ],
+          "dst": 435
+        }
+      ]
+    }
+  ],
+  "lost-episodes-075-gokus-sword-catch": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        77,
+        982
+      ],
+      "remove_label": [
+        317,
+        494
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 146
+        },
+        {
+          "item": "ink",
+          "src": [
+            77,
+            306
+          ],
+          "dst": 198
+        },
+        {
+          "item": "ink",
+          "src": [
+            507,
+            982
+          ],
+          "dst": 439
+        }
+      ]
+    }
+  ],
+  "lost-episodes-081-mai-the-startled": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        183,
+        876
+      ],
+      "remove_label": [
+        183,
+        360
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 252
+        },
+        {
+          "item": "ink",
+          "src": [
+            373,
+            876
+          ],
+          "dst": 304
+        }
+      ]
+    }
+  ],
+  "lost-episodes-087-orange-prepared-brace": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        376,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "lost-episodes-088-preparing-for-impact": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        213,
+        846
+      ],
+      "remove_label": [
+        454,
+        631
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 282
+        },
+        {
+          "item": "ink",
+          "src": [
+            213,
+            443
+          ],
+          "dst": 334
+        },
+        {
+          "item": "ink",
+          "src": [
+            644,
+            846
+          ],
+          "dst": 576
+        }
+      ]
+    }
+  ],
+  "lost-episodes-091-red-evasive-maneuver": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        376,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "lost-episodes-094-saiyan-restraint": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        168,
+        891
+      ],
+      "remove_label": [
+        401,
+        578
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 236
+        },
+        {
+          "item": "ink",
+          "src": [
+            168,
+            390
+          ],
+          "dst": 288
+        },
+        {
+          "item": "ink",
+          "src": [
+            589,
+            891
+          ],
+          "dst": 522
+        }
+      ]
+    }
+  ],
+  "lost-episodes-095-saiyan-right-block": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        376,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "lost-episodes-109-black-reflection": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        376,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "lost-episodes-110-black-sparring-block": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        77,
+        982
+      ],
+      "remove_label": [
+        318,
+        495
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 146
+        },
+        {
+          "item": "ink",
+          "src": [
+            77,
+            306
+          ],
+          "dst": 198
+        },
+        {
+          "item": "ink",
+          "src": [
+            507,
+            982
+          ],
+          "dst": 439
+        }
+      ]
+    }
+  ],
+  "lost-episodes-112-blue-energy-deflection": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        134,
+        925
+      ],
+      "remove_label": [
+        376,
+        552
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 203
+        },
+        {
+          "item": "ink",
+          "src": [
+            134,
+            364
+          ],
+          "dst": 255
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            925
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "lost-episodes-129-mai-the-bold": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        255,
+        804
+      ],
+      "remove_label": [
+        255,
+        432
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 324
+        },
+        {
+          "item": "ink",
+          "src": [
+            445,
+            804
+          ],
+          "dst": 376
+        }
+      ]
+    }
+  ],
+  "lost-episodes-141-saiyan-catch": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        314,
+        745
+      ],
+      "remove_label": [
+        569,
+        745
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 382
+        },
+        {
+          "item": "ink",
+          "src": [
+            314,
+            557
+          ],
+          "dst": 434
+        }
+      ]
+    }
+  ],
+  "lost-episodes-preview-6-blue-hercules-intervention": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        117,
+        942
+      ],
+      "remove_label": [
+        358,
+        535
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 186
+        },
+        {
+          "item": "ink",
+          "src": [
+            117,
+            346
+          ],
+          "dst": 238
+        },
+        {
+          "item": "ink",
+          "src": [
+            546,
+            942
+          ],
+          "dst": 479
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-pre4-shifty-dodge": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        135,
+        924
+      ],
+      "remove_label": [
+        376,
+        553
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 204
+        },
+        {
+          "item": "ink",
+          "src": [
+            135,
+            364
+          ],
+          "dst": 256
+        },
+        {
+          "item": "ink",
+          "src": [
+            565,
+            924
+          ],
+          "dst": 497
+        }
+      ]
+    }
+  ],
+  "shadow-dragon-l0-3-heroic-stand": [
+    {
+      "row": 1,
+      "y": [
+        1007,
+        1064
+      ],
+      "old_extent": [
+        224,
+        835
+      ],
+      "remove_label": [
+        465,
+        642
+      ],
+      "runs": [
+        {
+          "item": "starburst",
+          "src": [
+            0,
+            40
+          ],
+          "dst": 293
+        },
+        {
+          "item": "ink",
+          "src": [
+            224,
+            454
+          ],
+          "dst": 345
+        },
+        {
+          "item": "ink",
+          "src": [
+            655,
+            835
+          ],
+          "dst": 587
+        }
+      ]
+    }
+  ]
+}
