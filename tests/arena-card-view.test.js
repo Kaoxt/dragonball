@@ -28,12 +28,13 @@ function arena() {
     showModal() {this.open = true;}, close() {this.open = false; this.handlers.close?.();},
     getBoundingClientRect:()=>({left:100,top:100,right:300,bottom:300,width:200,height:200}),
     classList:{toggle(name,value){this[name]=value;},add(){},remove(){}}, setAttribute(){}, removeAttribute(){}, remove(){}, cloneNode:() => node()});
-  const ids = ['hand','card-zoom','card-zoom-image','card-zoom-art','card-zoom-placeholder','arena-gatefold','inspect','pile-dialog','pile-title','pile-cards','pile-help','destination','arena-play-target','play-target-damage'];
+  const ids = ['hand','card-zoom','card-zoom-image','card-zoom-art','card-zoom-placeholder','arena-gatefold','inspect','pile-dialog','pile-title','pile-cards','pile-help','destination','arena-play-target','play-target-damage','power-response'];
   const elements = Object.fromEntries(ids.map(id => [id, node()]));
   elements['arena-play-target'].hidden=true;
   elements['pile-dialog'].querySelector = () => elements['pile-help'];
   const document = {createElement:node,addEventListener:(type, handler) => {events[type] = handler;},querySelectorAll:() => [],body:{append(){}},elementFromPoint:() => null};
   const context = vm.createContext({renderGatefoldDetail,selected:null, openPile:null, seat:0, game:view(game,0), labels, scouterHTML, cardImage, cardPlayPlan, attackPower, defensePower, needsSenseiChoice,
+    ResizeObserver: class {observe() {}}, powerChoices:{discardId:()=>null},
     $:id => elements[id], esc:value => String(value ?? '').replaceAll('<','&lt;'), document,
     innerWidth:900, innerHeight:900, setTimeout:fn => timers.push(fn), requestAnimationFrame(){}, window:{scrollBy(){},addEventListener:(type,handler)=>{events['window:'+type]=handler;}},
     send(action) {act(game, context.seat, action);context.game = view(game,context.seat);vm.runInContext('renderInspector()',context);}
