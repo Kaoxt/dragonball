@@ -1,0 +1,30 @@
+name: Assemble reviewed GT catalog
+on:
+  push:
+    branches: [prepare-gt-starburst-5cd86236]
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /public/cards/catalog.js
+            /gt-starburst-catalog.patch
+          persist-credentials: false
+      - name: Apply the reviewed patch and store the verified Git blob
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git apply --check gt-starburst-catalog.patch
+          git apply gt-starburst-catalog.patch
+          expected=5cd8623669459fe4a3eaa4057c504513a1594301
+          test "$(git hash-object public/cards/catalog.js)" = "$expected"
+          python3 -c 'import base64,json; print(json.dumps({"encoding":"base64","content":base64.b64encode(open("public/cards/catalog.js","rb").read()).decode()}))' |
+            gh api --method POST "repos/$GITHUB_REPOSITORY/git/blobs" --input - --jq .sha > "$RUNNER_TEMP/catalog-blob"
+          test "$(cat "$RUNNER_TEMP/catalog-blob")" = "$expected"
