@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      330.2,
+      45.9196,
+      398.6,
+      66.1608
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.99,
+      1373.02,
+      75.52,
+      72.96
+    ],
+    "footer-rarity": [
+      777.945,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.744,
+      1392.65,
+      78.811,
+      33.708
+    ],
+    "rules-line-1": [
+      150.987,
+      1014.46,
+      757.027,
+      44.982
+    ],
+    "rules-line-2": [
+      192.698,
+      1072.53,
+      673.603,
+      44.884
+    ],
+    "rules-line-3": [
+      153.033,
+      1131.53,
+      752.934,
+      45.521
+    ],
+    "rules-line-4": [
+      190.028,
+      1190.53,
+      678.944,
+      36.162
+    ],
+    "rules-line-5": [
+      172.595,
+      1249.53,
+      713.811,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Choose Dragon Balls,",
+      "baseline": 1049.3,
+      "width": 760.823,
+      "icon_inline": false
+    },
+    {
+      "text": "Setups, Drills, or Allies. Your opponent",
+      "baseline": 1108.3,
+      "width": 675.8570000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "shuffles X cards in play of the chosen type",
+      "baseline": 1167.3,
+      "width": 755.4330000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "into their Life Deck. X is the number of",
+      "baseline": 1226.3,
+      "width": 681.443,
+      "icon_inline": false
+    },
+    {
+      "text": "Allies you have in play. Banish after use.",
+      "baseline": 1285.3,
+      "width": 716.037,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2-5",
+  "id": "gt-league-l2-5-memory-lane",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l2-5-memory-lane.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "d97a394608d72d0701ff9382f59f0d58288730253cb3cbfadb51a9918a755550",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l2-5-memory-lane.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "b9f9797186c580fa6fde71c49ee989e19604504a2d6cb53b16c5cea94a3f4408",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "3baad26d68bcd841d4eb1b647484da147c62bc5721f972509093c9462670cdc2",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l2-5.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "pan"
+}

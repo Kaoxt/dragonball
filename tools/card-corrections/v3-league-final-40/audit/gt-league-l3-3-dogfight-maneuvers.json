@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      228.808,
+      44.5,
+      601.384,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.157,
+      1371.0,
+      77.1867,
+      77.0
+    ],
+    "footer-rarity": [
+      778.104,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.903,
+      1392.65,
+      78.493,
+      33.708
+    ],
+    "rules-line-1": [
+      102.463,
+      1013.53,
+      854.074,
+      45.913
+    ],
+    "rules-line-2": [
+      191.008,
+      1072.53,
+      676.984,
+      36.162
+    ],
+    "rules-line-3": [
+      154.38,
+      1131.53,
+      750.239,
+      45.521
+    ],
+    "rules-line-4": [
+      122.531,
+      1190.53,
+      813.939,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 857.7981555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 life cards. At the end of the",
+      "baseline": 1108.3,
+      "width": 680.4630000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "turn, search your Life Deck for a card with",
+      "baseline": 1167.3,
+      "width": 752.5420000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "\"Dogfight\" in its title and put it into your hand.",
+      "baseline": 1226.3,
+      "width": 816.242,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3-3",
+  "id": "gt-league-l3-3-dogfight-maneuvers",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l3-3-dogfight-maneuvers.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "6d2b96a3d4c0182f6fb9322bacece47831323aa0f9f2da4e2fa0c65d844c3b16",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l3-3-dogfight-maneuvers.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "a33071aad88cdd7c5ee3d86f75add4368d7eadab20e1de99f09ab4b0fd13d217",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "3d866552ba2d737382b451315bac1c40c07ae495a171641b4aed178c4392aa1a",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l3-3.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-goku.png"
+  ],
+  "approved_emblem": "goku"
+}

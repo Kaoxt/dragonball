@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      211.042,
+      44.5,
+      636.916,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      167.75,
+      1374.79,
+      88.0,
+      69.4248
+    ],
+    "footer-rarity": [
+      785.709,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      845.509,
+      1392.65,
+      63.282,
+      33.708
+    ],
+    "rules-line-1": [
+      172.437,
+      1014.61,
+      714.126,
+      44.835
+    ],
+    "rules-line-2": [
+      176.112,
+      1072.53,
+      706.776,
+      45.521
+    ],
+    "rules-line-3": [
+      168.1,
+      1133.0,
+      722.799,
+      44.443
+    ],
+    "rules-line-4": [
+      197.819,
+      1190.53,
+      663.362,
+      45.913
+    ],
+    "rules-line-5": [
+      210.755,
+      1249.53,
+      637.49,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 2. Shuffle together all Dragon",
+      "baseline": 1049.3,
+      "width": 717.9480000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Balls in play and randomly deal an equal",
+      "baseline": 1108.3,
+      "width": 710.5979999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "number to each player. You get the extra",
+      "baseline": 1167.3,
+      "width": 726.1800000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Ball if there is an odd number.",
+      "baseline": 1226.3,
+      "width": 667.086,
+      "icon_inline": false
+    },
+    {
+      "text": "This does not capture a Dragon Ball.",
+      "baseline": 1285.3,
+      "width": 640.234,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1-1",
+  "id": "gt-league-l1-1-sucking-dragon-balls",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l1-1-sucking-dragon-balls.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "e17c92fa5d7c6ab3a9d2abc5e3b129bfb48ed0e297fd2b4af199b3d7ba8672e5",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l1-1-sucking-dragon-balls.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "320a51db4a3d211140f9cdd3163c0bdab87ae340e436ebd7e3fc25fed05c7f84",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "fd18f2b638b3bbf730d8a57891bd60fdaa3a1f4c15a874b719dd0e4f657b7ccb",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l1-1.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-shenron.png"
+  ],
+  "approved_emblem": "shenron"
+}

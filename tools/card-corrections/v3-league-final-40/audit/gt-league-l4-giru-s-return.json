@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      336.954,
+      50.2213,
+      385.092,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.636,
+      1371.0,
+      76.2274,
+      77.0
+    ],
+    "footer-rarity": [
+      796.68,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      856.48,
+      1392.65,
+      41.34,
+      33.708
+    ],
+    "rules-line-1": [
+      150.926,
+      1014.61,
+      757.148,
+      44.443
+    ],
+    "rules-line-2": [
+      154.65,
+      1072.53,
+      749.7,
+      45.521
+    ],
+    "rules-line-3": [
+      110.011,
+      1131.53,
+      838.978,
+      44.884
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: If any player controls",
+      "baseline": 1049.3,
+      "width": 760.137,
+      "icon_inline": false
+    },
+    {
+      "text": "multiple copies of any card, they return all",
+      "baseline": 1108.3,
+      "width": 753.1790000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "copies of each such card to their owner's hand.",
+      "baseline": 1167.3,
+      "width": 842.0649999999998,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L4",
+  "id": "gt-league-l4-giru-s-return",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l4-giru-s-return.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "5b2fa55ac313c06f31834b4bc3ec37d2451748ed88a5946e0b58a19494d11c50",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l4-giru-s-return.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "eead1c1dac16422f4e35092e6c33a2da8347c935900b60d7a35cc849b3e4c033",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "c791919552c4ab9c95b81f6e591a5f057cbfed0ace96226ad4ea1abe3d3add68",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l4.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-giru.png"
+  ],
+  "approved_emblem": "giru"
+}

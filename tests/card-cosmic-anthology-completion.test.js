@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import {existsSync,readFileSync} from 'node:fs';
 import {previousCatalog} from './helpers/pre-goku-116-cel-shading.js';
 import {cardPath,catalogRoute,promoCategory,cardInSet,PROMOTIONAL_SET} from '../public/cards/card-links.js';
-import {codeCardIds} from '../public/decks/code-card-ids.js';
+import {previousArray as throughCosmic} from './helpers/pre-league-final-40.js';
 import {addCard,createDeck,exportDeck} from '../public/decks/store.js';
 import {assertDeckEligible,assertTokuiRestrictions} from '../public/decks/eligibility.js';
 import {decodeDeck,encodeDeck} from '../public/decks/deck-code.js';
@@ -16,6 +16,7 @@ import {cardPlayPlan} from '../public/card-play.js';
 import {previousArray} from './helpers/pre-cosmic-anthology-completion.js';
 
 const catalog = previousCatalog();
+const codeCardIds = throughCosmic('public/decks/code-card-ids.js');
 const dir = 'tools/card-corrections/v3-cosmic-anthology-completion/';
 const load = path => JSON.parse(readFileSync(path));
 const release = load(dir+'release.json');

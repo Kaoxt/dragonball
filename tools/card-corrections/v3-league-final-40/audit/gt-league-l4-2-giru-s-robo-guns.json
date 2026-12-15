@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      278.45,
+      50.2213,
+      502.1,
+      57.5574
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.636,
+      1371.0,
+      76.2274,
+      77.0
+    ],
+    "footer-rarity": [
+      777.6,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.4,
+      1392.65,
+      79.5,
+      33.708
+    ],
+    "rules-line-1": [
+      262.742,
+      1015.0,
+      533.516,
+      44.443
+    ],
+    "rules-line-2": [
+      184.883,
+      1072.53,
+      689.234,
+      45.913
+    ],
+    "rules-line-3": [
+      157.516,
+      1131.53,
+      743.967,
+      45.913
+    ],
+    "rules-line-4": [
+      228.101,
+      1190.53,
+      602.798,
+      36.162
+    ],
+    "rules-line-5": [
+      201.861,
+      1249.53,
+      655.277,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 536.6521555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 4 stages. DAMAGE: 4 life cards.",
+      "baseline": 1108.3,
+      "width": 692.3210000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "This attack deals +X life cards of damage.",
+      "baseline": 1167.3,
+      "width": 746.711,
+      "icon_inline": false
+    },
+    {
+      "text": "X is the sum of the numbers in the",
+      "baseline": 1226.3,
+      "width": 605.346,
+      "icon_inline": false
+    },
+    {
+      "text": "titles of the Dragon Balls you control.",
+      "baseline": 1285.3,
+      "width": 657.4820000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L4-2",
+  "id": "gt-league-l4-2-giru-s-robo-guns",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l4-2-giru-s-robo-guns.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "ebd47b9314fbb2fc2034337c34ac462f2fdf19cee15871d124dac5a6ce142fbb",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l4-2-giru-s-robo-guns.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "d37cf8ae44ab03c16171086d9f9885d8267a4180a4eb07e6db84870bcb0b632a",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "9f59af69ffd8f1616d97f7e63abd5342dc35d93501064897a2122010035c07da",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l4-2.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-giru.png"
+  ],
+  "approved_emblem": "giru"
+}

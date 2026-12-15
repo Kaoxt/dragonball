@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      326.716,
+      50.2213,
+      405.569,
+      57.5574
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      173.636,
+      1371.0,
+      76.2274,
+      77.0
+    ],
+    "footer-rarity": [
+      777.521,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.32,
+      1392.65,
+      79.659,
+      33.708
+    ],
+    "rules-line-1": [
+      180.95,
+      1013.53,
+      697.101,
+      45.913
+    ],
+    "rules-line-2": [
+      160.726,
+      1072.53,
+      737.548,
+      45.913
+    ],
+    "rules-line-3": [
+      150.656,
+      1132.95,
+      757.687,
+      44.1
+    ],
+    "rules-line-4": [
+      141.787,
+      1190.53,
+      775.425,
+      45.521
+    ],
+    "rules-line-5": [
+      207.472,
+      1249.53,
+      644.056,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 0. Your MP gains +2 PUR.",
+      "baseline": 1049.3,
+      "width": 700.82475,
+      "icon_inline": true
+    },
+    {
+      "text": "If Giru is your MP, once per Combat during",
+      "baseline": 1108.3,
+      "width": 741.321,
+      "icon_inline": false
+    },
+    {
+      "text": "your Attack Phase, you may play and use a",
+      "baseline": 1167.3,
+      "width": 759.8430000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Setup from your hand as if it were an Event.",
+      "baseline": 1226.3,
+      "width": 778.316,
+      "icon_inline": false
+    },
+    {
+      "text": "You can control only 1 Deserted Drill.",
+      "baseline": 1285.3,
+      "width": 646.8000000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L4-3",
+  "id": "gt-league-l4-3-deserted-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l4-3-deserted-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "342c29b032a0affbdc0fa1df37f4e1f7e227274cefc63b9103da6279fe7cffd9",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l4-3-deserted-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "a0e21b0480e05782de9651ee941d4e69107554578eabde99cd9bbe77e4344963",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "fa2e37cecf200951d97296092ecb2dbcc6c08b2f7f4e02740ebf15f12f12cd1f",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l4-3.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-giru.png"
+  ],
+  "approved_emblem": "giru"
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "path": "docs/arena-card-effects-audit.md",
+    "before_file": "tools/card-corrections/v3-league-final-40/before/docs/arena-card-effects-audit.md.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "b79e0621c679230b876a40e7c300052badcb76704260adf942a7d236e4e87bdd",
+    "after_sha256": "10d6e1122eb26dfd0c420ad5a810b2f3dc5c155d955db8beb16c9a6764acb19b"
+  },
+  {
+    "path": "docs/card-type-audit-2026-10-25.json",
+    "before_file": "tools/card-corrections/v3-league-final-40/before/docs/card-type-audit-2026-10-25.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "01dbc558fd3785f38f9c0825423a837260fbbda6933ad89a26f1e17e7d45be56",
+    "after_sha256": "f1c6f7a64ecc86066f3ae5df33d4b2f65ff0182257194698281c6d3020518d46"
+  },
+  {
+    "path": "package.json",
+    "before_file": "tools/card-corrections/v3-league-final-40/before/package.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "de4f5ef5674418bbd43862c792403cc5814d7497b9fe67b3bc83cd37ce0598f1",
+    "after_sha256": "3a52189ead7b10296364b7878fa38be2fe68e78881ae047a0ab3cd329a3a4690"
+  },
+  {
+    "path": "public/cards/card-links.js",
+    "before_file": "tools/card-corrections/v3-league-final-40/before/public/cards/card-links.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "ffd443f5ddce482833b3ad8a39388117a61367caff958f10a54566f4506f0955",
+    "after_sha256": "dd008d15d5e4d48d23b99e4f30cdcedce53ec9cb47b5dd7dcda0cf1f88176867"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/v3-league-final-40/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "be4bb43fb667b559b59ee1d7bcbd2ba4a4badbbdaa570283ae9b8653a9853f3d",
+    "after_sha256": "792c166e8c520a9c874ca17b1aabc8b1ef9d2fdb3f4307a8e61ec7b6afdbc1b1"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_file": "tools/card-corrections/v3-league-final-40/before/public/decks/code-card-ids.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "1922e61e9d6c59e8d30c5ec07c49a6142e81871e1045376e20f4a6ffc19c5cb6",
+    "after_sha256": "102ceb83dd14a3e94ee0b001ec16cf13629412187adafc78d11cad0fad91e5e0"
+  },
+  {
+    "path": "tests/card-cosmic-anthology-completion.test.js",
+    "before_file": "tools/card-corrections/v3-league-final-40/before/tests/card-cosmic-anthology-completion.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "c9de268ff304c889f6f1b042ad8f3cf651ffcaccc1550b6402cd6e072ba7ebf1",
+    "after_sha256": "d046337edd4e4469455d046655dbefdb6fd36a3d955ebb556f57f628249a1c37"
+  },
+  {
+    "path": "tests/gt-artwork-review-49.test.js",
+    "before_file": "tools/card-corrections/v3-league-final-40/before/tests/gt-artwork-review-49.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "93e543360c2fe93fb5187a8189b91a7ce7074fd541b7847b87965d66afb87b92",
+    "after_sha256": "f5fd2001fcc38f540eb0bec8f849760f3761c534b8e17567f11cddd5d7984976"
+  },
+  {
+    "path": "tests/helpers/pre-goku-116-cel-shading.js",
+    "before_file": "tools/card-corrections/v3-league-final-40/before/tests/helpers/pre-goku-116-cel-shading.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "3d2b75ff33aa16652126a5dbb246bc5aaf398302444c6f6a2adb97c49767f824",
+    "after_sha256": "8ad203078835d1cd3c898be6bee1d67fdc3a41df7be2d89e5ce0e988f3ddbab9"
+  },
+  {
+    "path": "tools/card-corrections/majin-buu-116-cel-shading/integration-files.json",
+    "before_file": "tools/card-corrections/v3-league-final-40/before/tools/card-corrections/majin-buu-116-cel-shading/integration-files.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "77f3d7283a15cef32ae28885d8b8b4ccbb5b54bcadfe56d43964bbe41c4ab126",
+    "after_sha256": "7590030d1d29ef77b7666cffa248da715bcd0ed8efd2834227e7f3ba43b73dc8"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_file": "tools/card-corrections/v3-league-final-40/before/tools/deployment/artwork-tests.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "951ce5c23fdc49a7cf4204f62b7f2a46ead395d45ecf194bfa2e2ab015bd5f71",
+    "after_sha256": "55576ac5c3661f4995bdece41a2ecf5650a8f949cf77bbafa961dd793a9da30a"
+  },
+  {
+    "path": "tools/deployment/batch-test-sources.json",
+    "before_file": "tools/card-corrections/v3-league-final-40/before/tools/deployment/batch-test-sources.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "5bf9a1cb95faef1dc0286f668bed4a217d57b779a86bac9676329cb3f88c00df",
+    "after_sha256": "23cff130c93156a76012e34da35fff69b3329a06d3c307fc22c72f9e813abefb"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/v3-league-final-40/before/tools/test_card_type_references.py.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "81d65ea89cb1eea736bb1b412ab1f4d8694c5157ee3e3755b09e8b4e503760e7",
+    "after_sha256": "76716c74c4f7e730a8e92472e3b79739a886c7bd14118f1bcd8d88c8d6be52e7"
+  }
+]

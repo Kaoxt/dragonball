@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      338.158,
+      44.5,
+      382.683,
+      69.0
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      173.99,
+      1373.02,
+      75.52,
+      72.96
+    ],
+    "footer-rarity": [
+      776.885,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.685,
+      1392.65,
+      80.931,
+      33.708
+    ],
+    "rules-line-1": [
+      150.312,
+      1013.53,
+      758.377,
+      45.913
+    ],
+    "rules-line-2": [
+      116.406,
+      1072.53,
+      826.189,
+      45.913
+    ],
+    "rules-line-3": [
+      146.884,
+      1131.53,
+      765.233,
+      45.521
+    ],
+    "rules-line-4": [
+      141.925,
+      1190.53,
+      775.151,
+      45.913
+    ],
+    "rules-line-5": [
+      152.641,
+      1249.53,
+      753.718,
+      44.884
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. During your Attack Phase,",
+      "baseline": 1049.3,
+      "width": 762.17275,
+      "icon_inline": true
+    },
+    {
+      "text": "you may discard a card from your hand to give",
+      "baseline": 1108.3,
+      "width": 828.149,
+      "icon_inline": false
+    },
+    {
+      "text": "control of this Drill to your opponent. At the",
+      "baseline": 1167.3,
+      "width": 768.075,
+      "icon_inline": false
+    },
+    {
+      "text": "beginning of their turn, this Drill's controller",
+      "baseline": 1226.3,
+      "width": 777.3850000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "discards the top 2 cards of their Life Deck.",
+      "baseline": 1285.3,
+      "width": 756.8050000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2-4",
+  "id": "gt-league-l2-4-hugging-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l2-4-hugging-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "1bd13407a7641e9df452f6f2d22e2a508fc98ef6ce81a4950c1636911d69e92b",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l2-4-hugging-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "83af1f9f504c00e7f865cd24e86ec073a9e52afe00ee06c683b9c6aa2db2b031",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "42ffcc8a4623cd4b8a8e923df16f736a22a45b48527db8907912023b83508a0d",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l2-4.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "pan"
+}

@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      267.137,
+      44.5,
+      524.727,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.99,
+      1373.02,
+      75.52,
+      72.96
+    ],
+    "footer-rarity": [
+      779.164,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      838.964,
+      1392.65,
+      76.373,
+      33.708
+    ],
+    "rules-line-1": [
+      130.918,
+      1015.68,
+      797.164,
+      43.1582
+    ],
+    "rules-line-2": [
+      94.1409,
+      1074.68,
+      870.718,
+      43.1582
+    ],
+    "rules-line-3": [
+      106.821,
+      1133.68,
+      845.358,
+      42.7897
+    ],
+    "rules-line-4": [
+      102.146,
+      1192.68,
+      854.708,
+      42.7897
+    ],
+    "rules-line-5": [
+      106.163,
+      1251.68,
+      846.675,
+      43.1582
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 life cards and 4 stages. This attack deals",
+      "baseline": 1108.3,
+      "width": 929.2850000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "additional life cards equal to your MP's PUR. If your",
+      "baseline": 1167.3,
+      "width": 900.8159999999997,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's MP has at least 3 times your MP's power",
+      "baseline": 1226.3,
+      "width": 911.1549999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "rating, stop their next physical attack this Combat.",
+      "baseline": 1285.3,
+      "width": 904.1479999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2-7",
+  "id": "gt-league-l2-7-sturdy-spirit-shot",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l2-7-sturdy-spirit-shot.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "49e700b4c37d755bddee6bdf1dd50611fc4fa757fbc607994b48242d1c6de085",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l2-7-sturdy-spirit-shot.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "164645be929b5b80f1670f6c36125b8f16dc977585a640450a579e5d30bd01d6",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "73b743153614a19447ec33df15998d9c396ba924d97b3f644b4ffdaf97460a72",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l2-7.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "pan"
+}

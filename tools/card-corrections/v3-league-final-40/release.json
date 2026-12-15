@@ -1,0 +1,16 @@
+{
+  "sets": {
+    "League Promos": 4,
+    "GT League Promos": 36
+  },
+  "templateVersion": 3,
+  "cardCount": 40,
+  "exports": 80,
+  "sourceArchive": "Dragon-Ball-League-Final-40.zip",
+  "archiveSha256": "db73cd319f097df10016ae49d4214b64804d7ea6e7b91c37b8b59dd597a812ea",
+  "editableRoot": "tools/card-templates/v3/league-final-40/editable",
+  "assetManifest": "site/asset-files.json",
+  "catalogAdditions": "catalog-import.json",
+  "codeAdditions": "site/deck-code-additions.json",
+  "review": "audit/batch-verification.json"
+}

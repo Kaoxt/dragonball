@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      186.35,
+      44.5,
+      686.3,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      167.75,
+      1374.79,
+      88.0,
+      69.4248
+    ],
+    "footer-rarity": [
+      781.151,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      840.951,
+      1392.65,
+      72.398,
+      33.708
+    ],
+    "rules-line-1": [
+      136.458,
+      1014.61,
+      786.084,
+      39.494
+    ],
+    "rules-line-2": [
+      176.7,
+      1073.61,
+      705.6,
+      39.494
+    ],
+    "rules-line-3": [
+      125.323,
+      1131.53,
+      808.353,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: For the rest of Combat,",
+      "baseline": 1049.3,
+      "width": 789.88,
+      "icon_inline": false
+    },
+    {
+      "text": "card effects cannot end Combat, and all",
+      "baseline": 1108.3,
+      "width": 708.785,
+      "icon_inline": false
+    },
+    {
+      "text": "players' attacks deal +4 life cards of damage.",
+      "baseline": 1167.3,
+      "width": 811.9300000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1-6",
+  "id": "gt-league-l1-6-flaming-cage-of-agony",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l1-6-flaming-cage-of-agony.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "3a887c6cae0e357d52005e9f36bb207d59cbe3e867a55667a7c1d6cabad9abc3",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l1-6-flaming-cage-of-agony.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "e48af99aa71da5f8a0af491077bc1b28022cfaba945cf09aad87de9c5cdb6ea1",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "86cafdf0f18e3e847b38d5b8ecdd2b929690d8091363ca1febd08bd09364c308",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l1-6.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-shenron.png"
+  ],
+  "approved_emblem": "shenron"
+}

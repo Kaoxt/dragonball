@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      159.077,
+      44.5,
+      740.847,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.99,
+      1373.02,
+      75.52,
+      72.96
+    ],
+    "footer-rarity": [
+      798.403,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      858.203,
+      1392.65,
+      37.895,
+      33.708
+    ],
+    "rules-line-1": [
+      244.195,
+      1013.53,
+      570.609,
+      45.521
+    ],
+    "rules-line-2": [
+      120.105,
+      1073.46,
+      818.79,
+      44.982
+    ],
+    "rules-line-3": [
+      145.205,
+      1131.53,
+      768.591,
+      45.521
+    ],
+    "rules-line-4": [
+      174.128,
+      1191.85,
+      710.745,
+      44.2034
+    ],
+    "rules-line-5": [
+      141.151,
+      1249.53,
+      776.699,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 stages. You may exchange control",
+      "baseline": 1108.3,
+      "width": 822.612,
+      "icon_inline": false
+    },
+    {
+      "text": "of up to 3 of your Non-Combat cards in play",
+      "baseline": 1167.3,
+      "width": 770.77,
+      "icon_inline": false
+    },
+    {
+      "text": "for the same number of your opponent's",
+      "baseline": 1226.3,
+      "width": 712.46,
+      "icon_inline": false
+    },
+    {
+      "text": "Non-Combat cards in play. Banish after use.",
+      "baseline": 1285.3,
+      "width": 780.423,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2",
+  "id": "gt-league-l2-pan-s-stalwart-face-slap",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l2-pan-s-stalwart-face-slap.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "7c40aa9d45eb14b0c4d7ca4da58e00c1dedada96bd05a1525fffc3ec523b8afb",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l2-pan-s-stalwart-face-slap.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "ce7a0b327aebc087bdd02f3df36a8fb1699287b56fea46fa196ace2d494a534f",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "293216a9026ac8967df6636c8aabb7b1aba624adb2041559c2f6143fb65e4bc5",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l2.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "pan"
+}

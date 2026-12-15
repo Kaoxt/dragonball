@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      326.415,
+      44.5,
+      406.171,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.157,
+      1371.0,
+      77.1867,
+      77.0
+    ],
+    "footer-rarity": [
+      781.973,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      841.772,
+      1392.65,
+      70.755,
+      33.708
+    ],
+    "rules-line-1": [
+      244.195,
+      1013.53,
+      570.609,
+      45.521
+    ],
+    "rules-line-2": [
+      176.553,
+      1072.53,
+      705.894,
+      45.913
+    ],
+    "rules-line-3": [
+      199.279,
+      1131.53,
+      660.442,
+      45.913
+    ],
+    "rules-line-4": [
+      157.516,
+      1190.53,
+      743.967,
+      44.884
+    ],
+    "rules-line-5": [
+      135.246,
+      1249.53,
+      788.508,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. You may discard",
+      "baseline": 1108.3,
+      "width": 709.912,
+      "icon_inline": false
+    },
+    {
+      "text": "2 copies of \"Aerial Charge\" from your",
+      "baseline": 1167.3,
+      "width": 661.99,
+      "icon_inline": false
+    },
+    {
+      "text": "hand to make this attack unstoppable and",
+      "baseline": 1226.3,
+      "width": 747.691,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +10 stages of damage. Banish after use.",
+      "baseline": 1285.3,
+      "width": 791.595,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3-1",
+  "id": "gt-league-l3-1-aerial-charge",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l3-1-aerial-charge.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "28fdea6dc063478b1d8d9b6a7db95cb128f7003532072a0d236040fca83a465b",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l3-1-aerial-charge.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "c7197040befc137bc333f5b6ca5a318a9f208016378d7720ec97dab0bbbd3458",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "567c9d2a684a8a699b65b12b572fce17e3371b7c534a30d241268d00efae33f0",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l3-1.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-goku.png"
+  ],
+  "approved_emblem": "goku"
+}

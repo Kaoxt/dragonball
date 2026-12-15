@@ -1,0 +1,105 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      52.0205,
+      760.0,
+      53.9589
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.99,
+      1373.02,
+      75.52,
+      72.96
+    ],
+    "footer-rarity": [
+      777.839,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.638,
+      1392.65,
+      79.023,
+      33.708
+    ],
+    "rules-line-1": [
+      249.269,
+      1012.11,
+      560.462,
+      46.305
+    ],
+    "rules-line-2": [
+      160.285,
+      1073.61,
+      738.43,
+      44.443
+    ],
+    "rules-line-3": [
+      206.026,
+      1131.53,
+      646.947,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "(Limit 1 per deck.) Endurance 0.",
+      "baseline": 1049.3,
+      "width": 562.079,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: Both players draw 1 card for each",
+      "baseline": 1108.3,
+      "width": 742.203,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Ball in play. Banish after use.",
+      "baseline": 1167.3,
+      "width": 650.671,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2-6",
+  "id": "gt-league-l2-6-to-the-dragon-balls-and-beyond",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l2-6-to-the-dragon-balls-and-beyond.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "f65fe3dc76d0fac2fa89659523a5354b19b388aa834a54cd58f63208de9b0d39",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l2-6-to-the-dragon-balls-and-beyond.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "1797bd40fac530248f1ba26afc00b036ad3feaac411e357980b299e6d69160b0",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "5ea6b64b50a85a427f677d51233236d90e6c672470fc3e27328e1cfed064a191",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l2-6.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "pan"
+}

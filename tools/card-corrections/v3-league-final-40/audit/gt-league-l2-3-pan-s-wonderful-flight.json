@@ -1,0 +1,93 @@
+{
+  "bounds": {
+    "card-title": [
+      186.866,
+      44.5,
+      685.268,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      173.99,
+      1373.02,
+      75.52,
+      72.96
+    ],
+    "footer-rarity": [
+      778.528,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      838.328,
+      1392.65,
+      77.645,
+      33.708
+    ],
+    "rules-line-1": [
+      286.239,
+      1013.53,
+      486.521,
+      45.913
+    ],
+    "rules-line-2": [
+      196.569,
+      1072.53,
+      665.861,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 2. Gain 6 stages.",
+      "baseline": 1049.3,
+      "width": 490.24500000000006,
+      "icon_inline": false
+    },
+    {
+      "text": "Put this card on top of your Life Deck.",
+      "baseline": 1108.3,
+      "width": 669.5360000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2-3",
+  "id": "gt-league-l2-3-pan-s-wonderful-flight",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l2-3-pan-s-wonderful-flight.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "74d91bf8db965487a3198a1fcec8ef717dd48357bfcf69bcf8e619940ff78dd4",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l2-3-pan-s-wonderful-flight.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "60a6571e3dd8271a7cccfd2b896a56b89fac3f6601a80919db1845046ea10658",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "6675a0be47dd74779ecfa2dbddeaabb32884203bd0baffda9f4b9f10ea6ff2b0",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l2-3.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "pan"
+}

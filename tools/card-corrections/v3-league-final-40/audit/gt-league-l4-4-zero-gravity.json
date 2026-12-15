@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      347.192,
+      44.5,
+      364.616,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      173.636,
+      1371.0,
+      76.2274,
+      77.0
+    ],
+    "footer-rarity": [
+      775.878,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      835.677,
+      1392.65,
+      82.945,
+      33.708
+    ],
+    "rules-line-1": [
+      198.652,
+      1013.53,
+      661.696,
+      44.884
+    ],
+    "rules-line-2": [
+      207.692,
+      1072.53,
+      643.615,
+      44.884
+    ],
+    "rules-line-3": [
+      183.29,
+      1131.53,
+      692.419,
+      44.884
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 0. Your opponent discards",
+      "baseline": 1049.3,
+      "width": 664.6850000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "cards from the top of their Life Deck",
+      "baseline": 1108.3,
+      "width": 646.114,
+      "icon_inline": false
+    },
+    {
+      "text": "equal to the AT value. Banish after use.",
+      "baseline": 1167.3,
+      "width": 695.5060000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L4-4",
+  "id": "gt-league-l4-4-zero-gravity",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l4-4-zero-gravity.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "2682d21f2175b129930316eb5522ca775a5c9761e977bf8af42c72513d5c5fbb",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l4-4-zero-gravity.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "32e2c77ce24b40f1443b553efcf10509af36bc1b9eb4304f71a513f4c26b2572",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "3facfa5bbd09b91664584343b3ebb6a056837f4d23a836b81e8016f09bd7c4c8",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l4-4.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-giru.png"
+  ],
+  "approved_emblem": "giru"
+}
