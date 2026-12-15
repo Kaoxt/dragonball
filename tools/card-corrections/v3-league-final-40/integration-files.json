@@ -56,6 +56,13 @@
     "after_sha256": "f5fd2001fcc38f540eb0bec8f849760f3761c534b8e17567f11cddd5d7984976"
   },
   {
+    "path": "tests/helpers/pre-cosmic-anthology-completion.js",
+    "before_file": "tools/card-corrections/v3-league-final-40/before/tests/helpers/pre-cosmic-anthology-completion.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "9158f6f08bc482f8411cd9048d29a0f79aa7b9e3cc8bb09ab9a1d567a4a627e6",
+    "after_sha256": "8a84356f50fe7f0898057f46dc50f911402d0a6b8f04f9b9bc1e21ead90ec132"
+  },
+  {
     "path": "tests/helpers/pre-goku-116-cel-shading.js",
     "before_file": "tools/card-corrections/v3-league-final-40/before/tests/helpers/pre-goku-116-cel-shading.js.gz",
     "before_encoding": "gzip",
@@ -81,7 +88,7 @@
     "before_file": "tools/card-corrections/v3-league-final-40/before/tools/deployment/batch-test-sources.json.gz",
     "before_encoding": "gzip",
     "before_sha256": "5bf9a1cb95faef1dc0286f668bed4a217d57b779a86bac9676329cb3f88c00df",
-    "after_sha256": "23cff130c93156a76012e34da35fff69b3329a06d3c307fc22c72f9e813abefb"
+    "after_sha256": "44a184530964ee7227db5f623700e477342dda2b558fdab136fbcb4ef85aae29"
   },
   {
     "path": "tools/test_card_type_references.py",
