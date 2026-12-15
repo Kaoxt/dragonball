@@ -5,13 +5,40 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
   panel.className = 'arena-power-response';
   panel.hidden = true;
   panel.setAttribute('aria-live', 'polite');
-  document.querySelector('.shared-playmat').before(panel);
+  const mat = document.querySelector('.shared-playmat');
+  mat.before(panel);
+  let discard = null;
+  function markHand() {
+    for (const card of document.querySelectorAll('#hand [data-card]')) {
+      if (discard) card.setAttribute('aria-pressed', String(selected.has(card.dataset.card)));
+      else card.removeAttribute('aria-pressed');
+    }
+  }
+  function selectDiscard(value, fromDrop = false) {
+    if (!discard?.eligible.has(value)) return;
+    if (selected.has(value)) {
+      if (!fromDrop) selected.delete(value);
+    } else if (discard.max === 1) {
+      selected.clear();
+      selected.add(value);
+    } else if (selected.size < discard.max) selected.add(value);
+    discard.status.textContent = selected.size + ' of ' + discard.max + ' selected';
+    discard.confirm.disabled = selected.size !== discard.max;
+    markHand();
+  }
   let currentId = null,
     selected = new Set(),
     query = '',
     lastView = '';
-  return function render(game, seat, practice) {
+  function render(game, seat, practice) {
     const power = game?.pendingPower;
+    const ownDiscard = power?.sourceName === 'Discard Step' && power.sourceType === 'hand' && power.chooser === seat;
+    if (ownDiscard && panel.parentElement !== mat) mat.append(panel);
+    if (!ownDiscard && panel.parentElement === mat) mat.before(panel);
+    panel.classList.toggle('arena-power-response', !ownDiscard);
+    panel.classList.toggle('arena-play-target', Boolean(ownDiscard));
+    panel.classList.toggle('discard-target', Boolean(ownDiscard));
+    if (!ownDiscard && discard) { discard = null; markHand(); }
     panel.hidden = !power;
     if (!power) {
       panel.replaceChildren();
@@ -50,6 +77,22 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
         id,
         values
       });
+    if (ownDiscard) {
+      const icon = $('arena-play-target').querySelector('svg').cloneNode(true);
+      const label = document.createElement('strong');
+      label.textContent = 'Discard Here';
+      description.textContent = 'Drag or select ' + power.max + (power.max === 1 ? ' card' : ' cards') + ' from your hand.';
+      const status = document.createElement('small');
+      status.textContent = selected.size + ' of ' + power.max + ' selected';
+      const confirm = document.createElement('button');
+      confirm.type = 'submit'; confirm.textContent = 'Confirm Discard';
+      confirm.disabled = selected.size !== power.max;
+      confirm.onclick = () => { if (!confirm.disabled) answer([...selected]); };
+      discard = {id, max: power.max, eligible: new Set(options.filter(o => !o.disabled).map(o => o.value)), status, confirm};
+      panel.replaceChildren(icon, label, description, status, confirm);
+      markHand();
+      return;
+    }
     if (options.length <= 3 && options.every(o => !o.card) && power.min === 1 && power.max === 1) {
       const row = document.createElement('div');
       row.className = 'toolbar';
@@ -135,5 +178,6 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
     panel.append(form);
     paint();
     update();
-  };
+  }
+  return {render, markHand, selectDiscard, discardId: () => discard?.id};
 }

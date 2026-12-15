@@ -33,11 +33,13 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   await page.clock.install({time:new Date('2026-12-09T12:00:00Z')});await page.clock.pauseAt(new Date('2026-12-09T12:00:00Z'));
   await page.locator('#start-practice-match').click();await page.clock.runFor(700);
   const intro=page.locator('#arena-matchup');await expect(intro).toBeVisible();
+  const introBounds = await intro.boundingBox(), matBounds = await page.locator('.shared-playmat').boundingBox();
+  for (const key of ['x','y','width','height']) expect(Math.abs(introBounds[key]-matBounds[key])).toBeLessThan(2);
   for(const banner of await intro.locator('.matchup-banner').all()){
-    expect(await banner.evaluate(el=>getComputedStyle(el,'::after').maskImage)).toContain('matchup-sweep.svg');
+    expect(await banner.evaluate(el=>getComputedStyle(el,'::after').backgroundImage)).toContain('matchup-purple.webp');
     expect(await banner.evaluate(el=>getComputedStyle(el,'::before').content)).toBe('none');
     const avatar=banner.locator('.character-avatar');
-    expect(await avatar.evaluate(el=>getComputedStyle(el,'::before').maskImage)).toContain('portrait-paint.svg');
+    expect(await avatar.evaluate(el=>getComputedStyle(el,'::before').content)).toBe('none');
     expect(await avatar.evaluate(el=>getComputedStyle(el,'::after').content)).toBe('none');
   }
   await intro.screenshot({path:testInfo.outputPath(`matchup-brush-${viewport.width}.png`),animations:'disabled'});
