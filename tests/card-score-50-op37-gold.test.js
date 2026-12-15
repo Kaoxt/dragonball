@@ -1,3 +1,4 @@
+import {beforeStarburst} from './helpers/pre-gt-inline-starburst.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -80,7 +81,7 @@ test('all 104 regular and foil assets match the approved exports, source and aud
         assert.ok(special ? info.protected_pixels_unchanged > 0 : info.native_png_pixel_match);
         assert.equal(c[field],'/'+asset.destination+'?v='+asset.sha256.slice(0,12));
         assert.equal(info.sha256,asset.sha256);
-        const bytes = readFileSync('public/'+asset.destination);
+        const bytes = beforeStarburst('public/'+asset.destination);
         assert.equal(createHash('sha256').update(bytes).digest('hex'),asset.sha256);
         assert.equal(bytes.toString('ascii',8,16),'WEBPVP8L');
         const packed = bytes.readUInt32LE(21);

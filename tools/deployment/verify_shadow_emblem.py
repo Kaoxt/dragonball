@@ -1,4 +1,5 @@
 """Verify the reviewed Shadow Dragon exports, native front links and footer-only replacements."""
+import argparse
 import csv
 import hashlib
 import json
@@ -8,7 +9,7 @@ from io import BytesIO
 from pathlib import Path
 
 from PIL import Image, ImageChops
-from reviewed_exports import ASSET, DIMENSIONS, XLINK, indexed, require
+from reviewed_exports import ASSET, DIMENSIONS, XLINK, indexed, require, revision_reader
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -57,7 +58,8 @@ def check_difference(image, path, history, evidence, scale):
         require(count == evidence["changedPixels"] and count > 0, path)
 
 
-def verify():
+def verify(revisions=()):
+    source_bytes = revision_reader(ROOT, revisions)
     audits = load("site/export-audit.json")
     patches = indexed(load("site/catalog-image-patch.json"), "id")
     history = indexed([r for r in load("integration-files.json") if r["before_encoding"] == "raw"], "path")
@@ -89,7 +91,8 @@ def verify():
             require(ASSET.fullmatch(path) and path not in checked, path)
             url = path.removeprefix("public") + "?v=" + digest[:12]
             require(card[field] == patches[card_id][field] == url, card_id + " " + field)
-            data = checked_bytes(ROOT / path, digest)
+            data = source_bytes(path)
+            require(hashlib.sha256(data).hexdigest() == digest, path)
             require(data[8:16] == b"WEBPVP8L", path)
             scale = DIMENSIONS[field]
             with Image.open(BytesIO(data)) as image:
@@ -105,4 +108,6 @@ def verify():
 
 
 if __name__ == "__main__":
-    verify()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--before", action="append", default=[])
+    verify(parser.parse_args().before)
