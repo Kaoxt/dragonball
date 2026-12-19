@@ -70,9 +70,9 @@
   html[data-site-design=v2] body .site-header nav>a[aria-current=page]{padding:6px 3px}
  }
  @media(max-width:899px),(max-width:1200px) and (orientation:portrait){
-  html[data-site-design=v2] body .site-header{gap:10px}
+  html[data-site-design=v2] body .site-header{gap:10px;padding-right:max(12px,env(safe-area-inset-right))}
   html[data-site-design=v2] body .site-header .brand-logo{width:112px;height:39.2px}
-  html[data-site-design=v2] body .site-header #nav-toggle{display:grid;place-items:center;width:44px;height:44px;padding:8px;margin-right:24px;flex-shrink:0;color:#d8dee2}
+  html[data-site-design=v2] body .site-header #nav-toggle{display:grid;place-items:center;width:44px;height:44px;padding:8px;flex-shrink:0;color:#d8dee2}
   /* Two brush-cut strokes and a matching X. Native SVG masks have no filters,
      animation or image requests; the original SVG remains the Version 1 fallback. */
   html[data-site-design=v2] body .site-header #nav-toggle svg{display:none}
