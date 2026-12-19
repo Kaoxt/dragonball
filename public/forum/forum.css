@@ -267,6 +267,8 @@ html[data-theme=light] .forum-action-menu{color:#20212b}
 .forum-profile-head .forum-role-badge {
   height: 21px;
   margin-top: 4px;
+  /* Align the visible lettering past the transparent edge of the badge. */
+  margin-inline-start: -4.5px;
   object-position: left center;
 }
 @media (max-width: 700px) {
