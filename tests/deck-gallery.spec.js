@@ -57,23 +57,17 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
  await page.screenshot({path:`test-results/decks-builder-${width}.png`,fullPage:true});
  if(width<=1000){
   await expect(page.locator('.site-footer')).toBeHidden();
-  await expect(page.locator('#deck-tab')).toHaveCSS('background-color','rgb(17, 21, 25)');
-  const indicator=id=>page.locator(id).evaluate(el=>{
-   const line=getComputedStyle(el,'::after');
-   const tab=el.getBoundingClientRect(),bar=el.parentElement.getBoundingClientRect();
-   return {color:line.backgroundColor,height:line.height,width:parseFloat(line.width),
-    top:tab.top+parseFloat(line.top)-bar.top,left:tab.left+parseFloat(line.left)-bar.left};
-  });
-  const selected={color:'rgb(181, 13, 27)',height:'3px',width:width/2,top:0};
-  expect(await indicator('#deck-tab')).toEqual({...selected,left:0});
-  expect((await indicator('#cards-tab')).color).not.toBe(selected.color);
+  const selectedFill='rgb(216, 222, 226)',selectedInk='rgb(21, 26, 30)';
+  await expect(page.locator('#deck-tab')).toHaveCSS('background-color',selectedFill);
+  await expect(page.locator('#deck-tab')).toHaveCSS('color',selectedInk);
+  await expect(page.locator('#cards-tab')).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
+  for(const tab of ['#deck-tab','#cards-tab'])await expect(page.locator(tab)).toHaveCSS('width',width/2+'px');
   await page.locator('#cards-tab').click();
   await expect(page.locator('#browse-panel')).toBeVisible();
   await expect(page.locator('#deck-panel')).toBeHidden();
-  await expect(page.locator('#cards-tab')).toHaveCSS('background-color','rgb(17, 21, 25)');
+  await expect(page.locator('#cards-tab')).toHaveCSS('background-color',selectedFill);
+  await expect(page.locator('#cards-tab')).toHaveCSS('color',selectedInk);
   await expect(page.locator('#deck-tab')).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
-  expect(await indicator('#cards-tab')).toEqual({...selected,left:width/2});
-  expect((await indicator('#deck-tab')).color).not.toBe(selected.color);
  }
  await page.locator('#destination').selectOption('mastery');
  await expect(page.locator('#type')).toHaveValue('Mastery');

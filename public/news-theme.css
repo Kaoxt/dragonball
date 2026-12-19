@@ -674,7 +674,7 @@
   background:var(--button-fill,var(--news-red));color:var(--button-ink,#fff);
   font:750 12px/1.2 var(--font-ui),sans-serif;text-transform:none;
  }
- html:root[data-site-variant=v3] body .site-header #site-navigation #nav-logout {
+ html:root[data-site-variant=v3] body .site-header #site-navigation :is(#nav-logout,a.account-nav-link) {
   --button-fill:var(--action-neutral-fill);--button-ink:var(--action-neutral-ink);
  }
 }
