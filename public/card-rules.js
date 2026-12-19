@@ -53,7 +53,7 @@ export function compileClause(input) {
   if ((m=text.match(/^Your opponent discards (\d+) random cards? from their hand$/i))) return [{op:'move',target:'opponent',from:'hand',to:'discard',random:true,amount:Number(m[1])}];
   if (/^(?:\(?Limit [\s\S]+?\)?|Endurance:? (?:\d+|X)|Sensei Deck(?: only)?|Starburst|Banish after use|This attack (?:is focused|is unstoppable|cannot be stopped(?: or prevented)?))$/i.test(text)) return [];
   if (/^(?:Focused |Unstoppable )?(?:Physical|Energy) attack(?: costing \d+ (?:power )?stages?)?$/i.test(text) || /^DAMAGE: /i.test(text)) return [];
-  if (/^Stops? (?:a|an|any|one|all) (?:(?:physical|energy|or|and|focused|non-focused) )*attacks?$/i.test(text)) return [];
+  if (/^(?:Or )?Stops? (?:a|an|any|one|all) (?:(?:physical|energy|or|and|focused|non-focused) )*attacks?$/i.test(text)) return [];
   if(/^(?:This )?Damage(?: from this attack)? cannot be (?:reduced or )?prevented$/i.test(text)||/^X (?:=|is) /i.test(text))return [];
   if(/^Remain:? \d+$|^Remains in play to be used \d+ more times this Combat$/i.test(text))return [];
   if(/^Stops? an? (?:physical|energy) attack, even if (?:it|the attack) cannot be stopped$/i.test(text))return [];

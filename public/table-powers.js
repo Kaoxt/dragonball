@@ -1415,13 +1415,21 @@ export function afterRejuvenation(g, seat, c) {
     gainStages(g, job, seat, 4);
   }
 }
+function discardAdvanceCost(g,seat) {
+  return activeSensei(g,seat) === 'shadow-dragon-234-vegeta-sensei' ? 6 : 10;
+}
+export function canAdvanceWithDiscard(g,seat) {
+  const p=g.players[seat];
+  return g.turn===seat && g.phase==='Power Up' && p.advancement==='discard' &&
+    p.level<p.personalities.length && p.zones.discard.length>=discardAdvanceCost(g,seat) &&
+    readState(p).ascendedTurn!==g.turnNumber;
+}
 export function advanceWithDiscard(g, seat) {
   const p = g.players[seat];
   require(g.turn === seat && g.phase === 'Power Up' && p.advancement === 'discard',
     'Use discard advancement in your Power Up Step.');
-  const cost = activeSensei(g, seat) === 'shadow-dragon-234-vegeta-sensei' ? 6 : 10;
-  require(p.level < p.personalities.length && p.zones.discard.length >= cost && readState(p).ascendedTurn !== g
-    .turnNumber, 'You need ' + cost + ' discards, an available MP level, and an unused advancement this turn.');
+  const cost = discardAdvanceCost(g,seat);
+  require(canAdvanceWithDiscard(g,seat), 'You need ' + cost + ' discards, an available MP level, and an unused advancement this turn.');
   enqueuePower(g, {
     key: 'gt-advance',
     owner: seat,

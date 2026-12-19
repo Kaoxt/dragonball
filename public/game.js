@@ -3,7 +3,7 @@ import {alignmentOptions, deckAlignment, prepareStartingPersonality, firstPlayer
 import {arenaAvatar} from './arena-identity.js';
 import {cardRules,compileCard} from './card-rules.js';
 import {attackPhasePlacement,canPlaceInAttackPhase,useAttackPhasePlacement,cardPowerPlan,activateCardPower,validateCardUse,validateCardPlacement,markCardUse,queueCardEffects,dragonBallPlayed,cardPhaseTriggers,cardEndTurnPowers, cardHandLimit,queuePassiveTriggers,revealedHand} from './card-effects.js?v=20261209-availability';
-import {personalityPur, activateTablePower, powerPlan, resolvePowerChoice, publicPowerChoice, drainPowers, activeMastery, activeSensei, discardDestination, protectedDrills, beginGamePowers, phasePowerTriggers, endTurnPowers, prepareAttackPowers, afterAttackPowers, afterDefensePowers, recordBanishedDamage, blackFocusedDefense, controlledPersonality, tableAttackRestrictions, advanceAttackPhase, afterRejuvenation, advanceWithDiscard, validateTablePlay, moveEffectOptions, afterManualMovement, enqueuePower, moveForPower, note} from './table-powers.js?v=20261209-availability';
+import {personalityPur, activateTablePower, powerPlan, resolvePowerChoice, publicPowerChoice, drainPowers, activeMastery, activeSensei, discardDestination, protectedDrills, beginGamePowers, phasePowerTriggers, endTurnPowers, prepareAttackPowers, afterAttackPowers, afterDefensePowers, recordBanishedDamage, blackFocusedDefense, controlledPersonality, tableAttackRestrictions, advanceAttackPhase, afterRejuvenation, advanceWithDiscard, canAdvanceWithDiscard, validateTablePlay, moveEffectOptions, afterManualMovement, enqueuePower, moveForPower, note} from './table-powers.js?v=20261209-availability';
 import { attackPower, cardPlayPlan, combatCardName, combatCardsIn, defensePower } from './card-play.js?v=20261206-card-effects';
 import { mainPowerRating, attackDamage, damageLabel, damageTraits, enduranceValue, retainsEnduranceCard, isDragonBall, sameDragonBall } from './attack-damage.js?v=20261210-rules';
 import {gtBackers} from './cards/gt-backers.js';
@@ -74,13 +74,14 @@ function powerUpStep(g, seat, say) {
     g.powerUpTurn = g.turnNumber;
   }
   p.power = null;
+  const beforeMP = p.stages;
   const pur = personalityPur(g, seat, mp);
   p.stages = Math.min(mp.maxStages, Math.max(0, p.stages + (pur ?? 0) + (p.tokui ? 1 : 0)));
   const printed = catalogById.get(mp.id);
   const gohanBonus = printed?.set === 'World Games Saga' && Number(printed.number) === 167 &&
     !mp.faceDown && mp.blankTurn !== g.turnNumber &&
     p.zones.allies.some(c => !c.faceDown && personalityCharacter(c) === 'videl') ? 1 : 0;
-  const gains = [];
+  const gains = [], allies = [];
   for (const ally of p.zones.allies) {
     const before = ally.stages, rating = personalityPur(g, seat, ally);
     if (rating == null) {
@@ -88,8 +89,10 @@ function powerUpStep(g, seat, say) {
       continue;
     }
     ally.stages = Math.min(ally.maxStages, Math.max(0, before + rating + gohanBonus));
+    allies.push({uid:ally.uid, gain:ally.stages-before});
     gains.push(combatCardName(ally) + ': +' + (ally.stages - before) + ' stages (' + ally.stages + '/' + ally.maxStages + ')');
   }
+  if (g.phase==='Power Up') g.lastTableEffect = {type:'powerUp', version:g.version+1, owner:seat, mpUid:mp.uid, gain:p.stages-beforeMP, allies};
   say('powered up: ' + mpStatus(g, seat) + '.' +
     (gains.length ? ' Allies: ' + gains.join('; ') + '.' : '') +
     (gohanBonus ? ' Gohan, the Protector: +1 extra stage per Ally.' : '') +
@@ -549,7 +552,7 @@ export function view(g, seat) {
     const detail = g.pendingPower ? 'After card effects' : damageEstimate.reason ? (pending.damage || 'Resolve on the table') : damageLabel(damageEstimate);
     lastPlay = {...lastPlay, cue:{...lastPlay.cue, detail}};
   }
-  return { attackPreviews:attackPreviews(g,seat,available), matchId:g.matchId, firstPlayer:publicFirstPlayer(g,seat), turnResolving:!!g.autoTurn, pendingPower:publicPowerChoice(g,seat),combatActor:g.combatActor,moveEffectSources:moveEffectOptions(g), lastDamage:g.lastDamage || null, pendingAttack:g.pendingAttack ? {...g.pendingAttack, damageEstimate} : null, undonePlayVersion:g.undonePlayVersion, lastTableEffect:g.lastTableEffect || null, lastPlay, lastPileMoves:g.lastPileMoves || null, lastShuffle:g.lastShuffle || null, canUndo: g.undo?.seat===seat && (['setup','playing'].includes(g.status) || g.status==='finished' && !!g.undo), ruleset: g.ruleset, status: g.status, turn: g.turn, turnNumber: g.turnNumber, phase: g.phase === 'Non-Combat' ? 'Planning' : g.phase, combatDeclared: g.combatDeclared, winner: g.winner, log: g.log, version: g.version, players: g.players.map((p,i) => ({ name:p.name, alignment:p.alignment||deckAlignment(p,null), alignmentOptions:alignmentOptions(p), avatarUrl:arenaAvatar(p.avatarUrl), availableCards:i===seat?available:[], personalities:p.personalities, level:p.level, anger:p.anger, stages:p.stages, power:mainPowerRating(g,i), mastery:p.mastery, masteryPower:i===seat?masteryPower(g,i):null, senseiPower:i===seat?powerPlan(g,i,'sensei'):null, cardPowers:i===seat?Object.fromEntries([['mp',p.personalities.slice(p.level-1,p.level)],...['allies','noncombat','drills','dragonballs'].map(z=>[z,p.zones[z]])].flatMap(([z,cards])=>cards.map(c=>[c.uid,cardPowerPlan(g,i,c,z)]))):{},sensei:p.sensei, advancement:p.advancement||'anger', blackFocused:activeMastery(g,i)==='majin-buu-126-black-style-mastery', controlledAlly:controlledPersonality(g,i)?.uid===p.personalities[p.level-1]?.uid?null:controlledPersonality(g,i)?.uid, piccoloSwapCards:i===seat&&g.status==='setup'&&activeSensei(g,i)==='kid-buu-125-piccolo-sensei'?[...p.zones.deck].sort((a,b)=>a.id.localeCompare(b.id)):null, backer:p.backer || null, tokui:p.tokui, loaded:p.loaded, ready:p.ready, senseiSwapped:!!p.senseiSwapped, warnings: i===seat?p.warnings:[], searchCards: i===seat&&p.searching?[...p.zones.deck].sort((a,b)=>a.id.localeCompare(b.id)):null, zones:Object.fromEntries(ZONES.map(z=>[z,z==='deck'||((z==='senseiDeck'||z==='hand'&&!revealedHand(g,i))&&i!==seat)?{count:p.zones[z].length}:p.zones[z].map(c=>c.faceDown&&i!==seat?{uid:c.uid,faceDown:true,rested:c.rested,...(c.position?{position:c.position}:{})}:c)])) })) }; }
+  return { canAdvanceWithDiscard:canAdvanceWithDiscard(g,g.turn), attackPreviews:attackPreviews(g,seat,available), matchId:g.matchId, firstPlayer:publicFirstPlayer(g,seat), turnResolving:!!g.autoTurn, pendingPower:publicPowerChoice(g,seat),combatActor:g.combatActor,moveEffectSources:moveEffectOptions(g), lastDamage:g.lastDamage || null, pendingAttack:g.pendingAttack ? {...g.pendingAttack, damageEstimate} : null, undonePlayVersion:g.undonePlayVersion, lastTableEffect:g.lastTableEffect || null, lastPlay, lastPileMoves:g.lastPileMoves || null, lastShuffle:g.lastShuffle || null, canUndo: g.undo?.seat===seat && (['setup','playing'].includes(g.status) || g.status==='finished' && !!g.undo), ruleset: g.ruleset, status: g.status, turn: g.turn, turnNumber: g.turnNumber, phase: g.phase === 'Non-Combat' ? 'Planning' : g.phase, combatDeclared: g.combatDeclared, winner: g.winner, log: g.log, version: g.version, players: g.players.map((p,i) => ({ name:p.name, alignment:p.alignment||deckAlignment(p,null), alignmentOptions:alignmentOptions(p), avatarUrl:arenaAvatar(p.avatarUrl), availableCards:i===seat?available:[], personalities:p.personalities, level:p.level, anger:p.anger, stages:p.stages, power:mainPowerRating(g,i), mastery:p.mastery, masteryPower:i===seat?masteryPower(g,i):null, senseiPower:i===seat?powerPlan(g,i,'sensei'):null, cardPowers:i===seat?Object.fromEntries([['mp',p.personalities.slice(p.level-1,p.level)],...['allies','noncombat','drills','dragonballs'].map(z=>[z,p.zones[z]])].flatMap(([z,cards])=>cards.map(c=>[c.uid,cardPowerPlan(g,i,c,z)]))):{},sensei:p.sensei, advancement:p.advancement||'anger', blackFocused:activeMastery(g,i)==='majin-buu-126-black-style-mastery', controlledAlly:controlledPersonality(g,i)?.uid===p.personalities[p.level-1]?.uid?null:controlledPersonality(g,i)?.uid, piccoloSwapCards:i===seat&&g.status==='setup'&&activeSensei(g,i)==='kid-buu-125-piccolo-sensei'?[...p.zones.deck].sort((a,b)=>a.id.localeCompare(b.id)):null, backer:p.backer || null, tokui:p.tokui, loaded:p.loaded, ready:p.ready, senseiSwapped:!!p.senseiSwapped, warnings: i===seat?p.warnings:[], searchCards: i===seat&&p.searching?[...p.zones.deck].sort((a,b)=>a.id.localeCompare(b.id)):null, zones:Object.fromEntries(ZONES.map(z=>[z,z==='deck'||((z==='senseiDeck'||z==='hand'&&!revealedHand(g,i))&&i!==seat)?{count:p.zones[z].length}:p.zones[z].map(c=>c.faceDown&&i!==seat?{uid:c.uid,faceDown:true,rested:c.rested,...(c.position?{position:c.position}:{})}:c)])) })) }; }
 
 
 
