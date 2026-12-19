@@ -364,10 +364,12 @@
   html[data-site-variant=v3] .shared-playmat .free-table:not(.manual-drop):not(:has([data-card])) {min-height:2px}
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock :is(.card,.pile-cover,.pile,.pile-open) {max-width:100%}
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock [data-zone=mp] :is(.card,.pile-cover) {max-width:100%}
-  /* The hand peeks over the near rim. Browsing opens the fan inward without resizing the table. */
+  /* The slots stay anchored to the near rim while one card rises into the preview space. */
   html[data-site-variant=v3] .shared-playmat {
-    --hand-width:clamp(76px,18cqw,132px);
-    --hand-peek:clamp(52px,10cqw,78px);
+    --fan-card-width:clamp(76px,22cqw,156px);
+    --hand-peek:clamp(44px,7.4cqw,56px);
+    --hand-rise:clamp(14px,3.2cqw,24px);
+    --hand-headroom:calc(var(--hand-rise) + 8px);
   }
   @media(max-width:600px) and (orientation:portrait) {
     html[data-site-variant=v3] .arena-table-page .shared-playmat .free-table:not(.manual-drop):not(:has([data-card])) {
@@ -379,34 +381,33 @@
   }
   html[data-site-variant=v3] .shared-playmat>.player-hand:has([data-hand-preview]) {z-index:5}
   html[data-site-variant=v3] .arena-table-page #hand:has(.hand-slot) {
-    --hand-width:clamp(76px,18cqw,132px);position:absolute;inset:auto 0 0;
+    --hand-width:var(--fan-card-width);position:absolute;inset:auto 0 0;
     align-items:flex-start;height:var(--hand-peek);min-height:0;padding:4px 0 0;pointer-events:auto;
   }
   html[data-site-variant=v3] .arena-table-page #hand[data-hand-preview]:has(.hand-slot) {
-    height:calc(var(--hand-width) * 1.59);padding-top:calc(var(--hand-width) * .12);
+    height:calc(var(--hand-peek) + var(--hand-headroom));padding-top:calc(4px + var(--hand-headroom));
   }
   html[data-site-variant=v3] #hand .hand-slot {height:var(--hand-peek)}
-  html[data-site-variant=v3] #hand .hand-slot+.hand-slot {margin-inline-start:calc(var(--hand-width)*-.39)}
+  html[data-site-variant=v3] #hand .hand-slot+.hand-slot {margin-inline-start:calc(var(--hand-width)*-.19)}
   html[data-site-variant=v3] #hand .hand-slot>.card {
-    height:calc(var(--hand-width) * 1.4);transform-origin:50% 40%;pointer-events:auto;
+    height:calc(var(--hand-peek) + var(--hand-rise));transform-origin:50% 40%;pointer-events:auto;overflow:hidden;
   }
-  html[data-site-variant=v3] #hand:not([data-hand-preview]) .hand-slot>.card {
-    height:var(--hand-peek);overflow:hidden;
-  }
-  html[data-site-variant=v3] #hand:not([data-hand-preview]) .card.has-image:not([data-orientation])>img {
+  html[data-site-variant=v3] #hand .card.has-image:not([data-orientation])>img {
     position:absolute;inset:0 0 auto;width:100%;height:auto;aspect-ratio:5/7;object-fit:cover;
   }
-  html[data-site-variant=v3] #hand:not([data-hand-preview]) .card[data-orientation=sideways]>img {
+  html[data-site-variant=v3] #hand .card[data-orientation=sideways]>img {
     top:calc(var(--hand-width) * .7);width:140%;height:var(--hand-width);
   }
   html[data-site-variant=v3] #hand .card[aria-pressed=true] {outline:3px solid #a9ffcd;outline-offset:-3px;filter:brightness(1.13)}
   #hand-preview {
-    position:absolute;inset:3% 4% calc(var(--hand-width)*1.52 + var(--rim)) 4%;z-index:4;
-    display:grid;place-items:center;pointer-events:none;
+    position:absolute;inset-inline:4%;z-index:4;
+    top:calc(var(--rim) + var(--preview-clip-top,0px));
+    bottom:calc(var(--rim) + max(var(--hand-peek) + var(--hand-headroom) + 8px,var(--preview-clip-bottom,0px)));
+    display:grid;grid-template:minmax(0,1fr) / minmax(0,1fr);place-items:center;pointer-events:none;
   }
   #hand-preview[hidden],#hand-preview [hidden] {display:none}
   #hand-preview img {
-    width:100%;height:100%;min-height:0;min-width:0;object-fit:contain;
+    width:min(100%,78cqw);height:100%;min-height:0;min-width:0;object-fit:contain;
     filter:drop-shadow(0 5px 10px #000b);
   }
   #hand-preview strong {background:#17191e;color:white;padding:16px;border-radius:8px;text-align:center}
