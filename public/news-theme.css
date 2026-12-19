@@ -361,20 +361,29 @@
   }
   html[data-site-variant=v3] .shared-playmat .arena-mat:not(:has(.free-table [data-card])) {row-gap:0;padding-block:1px}
   html[data-site-variant=v3] .shared-playmat .arena-mat:has(.free-table [data-card]) {row-gap:18px}
-  html[data-site-variant=v3] .shared-playmat .free-table:not(.manual-drop):not(:has([data-card])) {min-height:2px}
+  html[data-site-variant=v3] .shared-playmat .free-table:not(.manual-drop):not(:has([data-card])) {min-height:var(--arena-field-min-height,2px)}
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock :is(.card,.pile-cover,.pile,.pile-open) {max-width:100%}
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock [data-zone=mp] :is(.card,.pile-cover) {max-width:100%}
   /* The slots stay anchored to the near rim while one card rises into the preview space. */
   html[data-site-variant=v3] .shared-playmat {
     --fan-card-width:clamp(76px,22cqw,156px);
-    --hand-peek:clamp(44px,7.4cqw,56px);
-    --hand-rise:clamp(14px,3.2cqw,24px);
-    --hand-headroom:calc(var(--hand-rise) + 8px);
+    --hand-peek:calc(var(--fan-card-width) * 1.06);
+    --hand-rise:calc(var(--fan-card-width) * .38);
+    --hand-headroom:calc(var(--hand-rise) + var(--fan-card-width) * .10);
   }
-  @media(max-width:600px) and (orientation:portrait) {
-    html[data-site-variant=v3] .arena-table-page .shared-playmat .free-table:not(.manual-drop):not(:has([data-card])) {
-      min-height:clamp(34px,min(23cqw,12svh),94px);
+  @media(orientation:portrait) {
+    /* Keep space above the fan for the upright reader, including after cards are played. */
+    html[data-site-variant=v3] .shared-playmat {
+      --arena-field-min-height:clamp(34px,min(25cqw,calc(45svh - 160px)),240px);
     }
+    html[data-site-variant=v3] .shared-playmat .free-table:not(.manual-drop) {min-height:var(--arena-field-min-height)}
+    html[data-site-variant=v3] .shared-playmat .arena-mat .free-table.manual-drop {min-height:max(112px,var(--arena-field-min-height))}
+  }
+  @media(orientation:landscape) and (max-height:500px) {
+    html[data-site-variant=v3] .shared-playmat {
+      --fan-card-width:clamp(76px,25svh,120px);
+    }
+    html[data-site-variant=v3] .arena-table-page #hand {scroll-margin-block-end:max(6px,env(safe-area-inset-bottom,0px))}
   }
   html[data-site-variant=v3] .shared-playmat>.player-hand {
     position:relative;height:max(var(--hand-peek),var(--self-panel-height,0px));z-index:3;pointer-events:none;
@@ -390,7 +399,7 @@
   html[data-site-variant=v3] #hand .hand-slot {height:var(--hand-peek)}
   html[data-site-variant=v3] #hand .hand-slot+.hand-slot {margin-inline-start:calc(var(--hand-width)*-.19)}
   html[data-site-variant=v3] #hand .hand-slot>.card {
-    height:calc(var(--hand-peek) + var(--hand-rise));transform-origin:50% 40%;pointer-events:auto;overflow:hidden;
+    height:calc(var(--hand-width) * 1.37);transform-origin:50% 40%;pointer-events:auto;overflow:hidden;
   }
   html[data-site-variant=v3] #hand .card.has-image:not([data-orientation])>img {
     position:absolute;inset:0 0 auto;width:100%;height:auto;aspect-ratio:5/7;object-fit:cover;
