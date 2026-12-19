@@ -142,6 +142,9 @@ class CardTypeReferences(unittest.TestCase):
         super17_final_index = ROOT / 'tools/card-corrections/v3-super17-130-150-print-review/integration-files.json'
         super17_final_history = {row['path']: row for row in json.loads(super17_final_index.read_text())}
 
+        starburst_batch = ROOT / 'tools/card-corrections/gt-inline-starburst'
+        starburst_history = {row['path']: row for row in json.loads((starburst_batch / 'integration-files.json').read_text())}
+        starburst_edits = {row['id']: row for row in json.loads((starburst_batch / 'catalog-edits.json').read_text())}
         league_batch = ROOT / 'tools/card-corrections/v3-league-final-40/integration-files.json'
         league_history = {row['path']: row for row in json.loads(league_batch.read_text())}
         shading_batch = ROOT / 'tools/card-corrections/majin-buu-116-cel-shading/integration-files.json'
@@ -199,7 +202,7 @@ class CardTypeReferences(unittest.TestCase):
 
         def before_portrait(name):
             current = (ROOT / name).read_bytes()
-            for revision in (league_history, shading_history, cosmic_history, score_history, completion_history, trunks_history, third_history, second_history, lost_history, *buu_revisions, gatefold_history, emblem_history, hi_tech_history, shadow_fifth_history, shadow_fourth_history, gt_art_history, shadow_dragon_third_history, shadow_dragon_second_history, shadow_dragon_history, super17_final_history, super17_next_history, super17_history, gt_history, dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
+            for revision in (starburst_history, league_history, shading_history, cosmic_history, score_history, completion_history, trunks_history, third_history, second_history, lost_history, *buu_revisions, gatefold_history, emblem_history, hi_tech_history, shadow_fifth_history, shadow_fourth_history, gt_art_history, shadow_dragon_third_history, shadow_dragon_second_history, shadow_dragon_history, super17_final_history, super17_next_history, super17_history, gt_history, dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
                 history = revision.get(name)
                 if history is None:
                     continue
@@ -486,9 +489,18 @@ class CardTypeReferences(unittest.TestCase):
                     self.assertEqual(reviewed_image, image_reviews.get(card['id']),
                         'Add current rules to the catalog or record an image wording review.')
                 findings = inspect_json(card)
-                if findings:
+                edit = starburst_edits.get(card['id'])
+                if findings or (edit and card['id'] in exceptions):
                     self.assertIn(card['id'], exceptions, 'Resolve new legacy references before publishing.')
-                    self.assertEqual(card['rules'], exceptions[card['id']]['rules'],
+                    reviewed_rules = exceptions[card['id']]['rules']
+                    if edit:
+                        # Only the printed Starburst marker moved from the reviewed text to the symbol.
+                        self.assertIs(card.get('starburst'), True)
+                        self.assertEqual(edit['beforeRules'], reviewed_rules)
+                        self.assertEqual(reviewed_rules.count('Starburst. '), 1)
+                        self.assertEqual(edit['afterRules'], reviewed_rules.replace('Starburst. ', '', 1))
+                        reviewed_rules = edit['afterRules']
+                    self.assertEqual(card['rules'], reviewed_rules,
                         'Changed reviewed powers require a fresh semantic review.')
         self.assertTrue(set(exceptions).issubset({c['id'] for c in cards}))
 
