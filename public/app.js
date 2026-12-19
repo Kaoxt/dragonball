@@ -9,7 +9,7 @@ import {cardViewImage} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck} from './decks/store.js';
 import { practiceDeck, playtestDeck } from './practice-deck.js?v=20261214-computer';
-import { attackPower, cardPlayPlan, defensePower } from './card-play.js?v=20261206-card-effects';
+import { attackPower, cardPlayPlan, defensePower, handAttackRestriction } from './card-play.js?v=20261206-card-effects';
 import { setupCombatResponse } from './arena-combat.js?v=20261210-rules';
 import { catalog } from './cards/catalog.js';
 import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261214-battle';
@@ -19,7 +19,7 @@ import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261210-menu';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
-import { automaticDrawAction, decisionSeat, setupCombatDeclaration, setupTurnConfirmation } from './arena-turn-flow.js?v=20261214-combat-entry';
+import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupCombatDeclaration, setupTurnConfirmation } from './arena-turn-flow.js?v=20261214-combat-entry';
 import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
 import { afterTableDraws, animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261215-playmat';
 import { setupArenaHand } from './arena-hand.js?v=20261215-playmat';
@@ -55,7 +55,7 @@ const computerPlaying = () => computerMatch() && seat === 0;
 function practiceStatus() {
   status(computerMatch() ? (seat === 0 ? 'Playtest · vs. Computer' : 'Playtest · controlling Computer') : 'Solo practice · both seats');
 }
-let automaticDrawKey = '', automaticDrawFailed = '';
+let automaticStepKey = '', automaticStepFailed = '';
 let visiblePileCount = '', pileCountTimer;
 function hidePileCount() {
   clearTimeout(pileCountTimer);
@@ -87,7 +87,7 @@ function rememberTable() {
 function disconnect() {
   clearTimeout(computerTimer); computerPausedAt = null;
   hidePileCount();
-  automaticDrawKey = automaticDrawFailed = ''; turnConfirmation.close(); senseiSetup.close();
+  automaticStepKey = automaticStepFailed = ''; turnConfirmation.close(); senseiSetup.close();
   results.close(); matchup.close(true); combatDeclaration.reset(); resetPlayMotion(); resetBattleEffects(); resetDeckShuffle(); resetTableEffects(); arenaAudio.stopAll();
   clearTimeout(reconnectTimer);
   if (socket) { socket.onclose = socket.onmessage = socket.onerror = null; socket.close(); socket = null; }
@@ -158,15 +158,19 @@ function send(action, owner = seat) {
   else { toast('Not connected. Wait for reconnection before making a move.'); return false; }
   return true;
 }
-function requestAutomaticDraw(snapshot) {
-  queueMicrotask(() => {
+function requestAutomaticStep(snapshot) {
+  const practice = !!practiceGame && !computerMatch();
+  const next = automaticDrawAction(snapshot,seat,practice) || automaticPowerUpAction(snapshot,seat,practice);
+  if (!next) return;
+  const run = () => {
     if (game !== snapshot || (!practiceGame && !connected)) return;
-    const next = automaticDrawAction(game, seat, !!practiceGame && !computerMatch());
     const key = `${game.matchId}:${game.turnNumber}:${game.version}`;
-    if (!next || automaticDrawKey === key) return;
-    automaticDrawKey = key;
-    if (!send(next.action, next.owner)) { automaticDrawFailed = key; render(); }
-  });
+    if (automaticStepKey === key) return;
+    automaticStepKey = key;
+    if (!send(next.action, next.owner)) { automaticStepFailed = key; render(); }
+  };
+  if (snapshot.phase === 'Power Up') setTimeout(run, 950);
+  else queueMicrotask(run);
 }
 function requestComputerMove(snapshot) {
   clearTimeout(computerTimer);
@@ -229,7 +233,7 @@ function connect() {
     const data = JSON.parse(event.data);
     if (data.type === 'error') {
       if (pendingLobbyLoad?.sent) { pendingLobbyLoad = null; if(game)render(); }
-      if (game?.phase === 'Draw' && automaticDrawKey) { automaticDrawFailed = automaticDrawKey; render(); }
+      if (['Draw','Power Up'].includes(game?.phase) && automaticStepKey) { automaticStepFailed = automaticStepKey; render(); }
       return toast(data.error);
     }
     if (data.type === 'state') {
@@ -247,7 +251,7 @@ function connect() {
     if (event.target === socket) combatDeclaration.reset();
     connected = false;
     if (pendingLobbyLoad?.room === room) pendingLobbyLoad.sent = false;
-    automaticDrawKey = automaticDrawFailed = '';
+    automaticStepKey = automaticStepFailed = '';
     if (intentional) return;
     if (event.code === 4001 || event.code === 4000) {
       status('Disconnected'); toast(event.reason);
@@ -527,15 +531,17 @@ function render() {
   const turnOwner = playing ? (game.phase === 'Combat' ? game.combatActor ?? game.turn : game.turn) : null;
   const active = turnOwner === seat;
   const blocked = !active || game.pendingAttack || game.pendingPower || game.turnResolving;
-  const turnHeading = game.status==='finished' ? `${esc(game.players[game.winner].name)} wins` : playing ? `${esc(game.players[turnOwner].name)}’s turn` : '';
+  const turnName = playing ? game.players[turnOwner].name : '';
+  const turnHeading = game.status==='finished' ? `${esc(game.players[game.winner].name)} wins` : turnName==='You' ? 'Your turn' : playing ? `${esc(turnName)}’s turn` : '';
   const action = (label,type='turnAction',extra='') => `<button class="arena-command" data-action="${type}" ${extra} ${blocked?'disabled':''}>${label}</button>`;
   let actions = '';
   if (playing) {
     if (game.phase === 'Declare') actions = action('Enter Combat','turnAction','data-combat="true"') + action('Pass','turnAction','data-combat="false"');
     else if (game.phase === 'Combat') actions = action('Pass','passAttack');
-    else if (game.phase === 'Draw' && automaticDrawFailed !== `${game.matchId}:${game.turnNumber}:${game.version}`) actions = '<span class="turn-auto-status" role="status">Drawing cards…</span>';
-    else actions = action(({Draw:'Draw',Planning:'Continue','Power Up':'Power Up',Discard:'End Turn',Rejuvenation:'End Turn'})[game.phase] || 'Continue');
-    if(game.phase==='Power Up'&&p.advancement==='discard') actions += action('Advance','ascend');
+    else if (game.phase === 'Draw' && automaticStepFailed !== `${game.matchId}:${game.turnNumber}:${game.version}`) actions = '<span class="turn-auto-status" role="status">Drawing cards…</span>';
+    else if (game.phase==='Power Up' && !game.canAdvanceWithDiscard && automaticStepFailed !== `${game.matchId}:${game.turnNumber}:${game.version}`) actions = '<span class="turn-auto-status" role="status">Powering up…</span>';
+    else actions = action(({Draw:'Draw',Planning:'Continue','Power Up':'Continue',Discard:'End Turn',Rejuvenation:'End Turn'})[game.phase] || 'Continue');
+    if(game.phase==='Power Up'&&game.canAdvanceWithDiscard) actions += action('Advance','ascend');
   }
   if (computerPlaying() && decisionSeat(game) === 1) {
     actions = computerPausedAt === practiceGame
@@ -546,7 +552,7 @@ function render() {
   }
   if(game.status === 'finished') actions = '<button type="button" class="arena-command" data-show-results>Match Results</button>';
   $('turn-bar').hidden=preparing;
-  $('turn-bar').innerHTML = preparing?'':`<div class="turn-status"><h2>${turnHeading}</h2>${playing?`<p>Turn ${esc(game.turnNumber)} · ${esc(game.phase)}</p>`:''}</div><div class="toolbar turn-commands">${actions}</div>`;
+  $('turn-bar').innerHTML = preparing?'':`<div class="turn-status"><h2>${turnHeading}</h2>${playing?`<p><span class="phase-turn">Turn ${esc(game.turnNumber)}</span> <strong class="phase-name">${esc(game.phase === 'Combat' ? (game.pendingAttack ? 'Defense' : 'Attack') : game.phase)}</strong></p>`:''}</div><div class="toolbar turn-commands">${actions}</div>`;
   $('setup-bar').innerHTML = setupHTML(p);
   $('recover-lobby-deck')?.addEventListener('click',()=>{const code=room;returnToLobby();$('room-code').value=code;});
   const board = $('board');
@@ -581,7 +587,7 @@ function render() {
     };
     if (snapshot.phase === 'Combat') afterTableDraws(present);
     else present();
-    requestAutomaticDraw(snapshot);
+    requestAutomaticStep(snapshot);
   }));
 }
 function getSelected() {
@@ -615,7 +621,7 @@ function combatAction(card, zone) {
     const label = defense.outcome === 'blocked' ? 'Block with this card' : defense.outcome === 'effect' ? 'Use for secondary effects' : 'Use defensive power';
     return {label, action:{type:'respond', choice:'card', attackVersion:attack.version, from:zone, uid:card.uid}};
   }
-  if(game.phase!=='Combat'||game.pendingPower)return null;
+  if(game.phase!=='Combat'||game.pendingPower||zone==='hand'&&handAttackRestriction(game,card))return null;
   const power = attackPower(card, zone);
   return power ? {label:'Use ' + power.label.toLowerCase(),preview:game.attackPreviews?.[card.uid],reason:game.players[seat].cardPowers?.[card.uid]?.attackReason||'', action:{type:'attack', from:zone, uid:card.uid, previousUse:card.lastCombatUse || 0}} : null;
 }
@@ -667,7 +673,8 @@ function renderInspector() {
   }
   const plan = mine && game.status === 'playing' ? cardPlayPlan(c) : null;
   const combat = mine && isCurrent && combatAction(c, zone);
-  const quick = !game.pendingAttack && plan && (zone === 'hand' || plan.resolve && ['noncombat','combat'].includes(zone));
+  const handRestriction = zone === 'hand' ? handAttackRestriction(game,c) : '';
+  const quick = !handRestriction && !game.pendingAttack && plan && (zone === 'hand' || plan.resolve && ['noncombat','combat'].includes(zone));
   const target = zone === 'hand' ? plan?.to : plan?.afterUse;
   const mastery = mine && isCurrent && !combat ? game.players[owner].cardPowers?.[c.uid] : null;
   const level = zone === 'mp' ? game.players[owner].personalities.findIndex(card => card.uid === c.uid) + 1 : 0;
@@ -677,6 +684,7 @@ function renderInspector() {
     ${mastery ? `<div class="inspect-actions">${mastery.actions.map(power=>`<button type="button" class="primary wide" data-card-action="usePower" data-power-key="${esc(power.key)}" data-previous-use="${c.lastPowerVersion||0}" ${power.reason?`disabled title="${esc(power.reason)}"`:''}>${esc(power.label)}</button>${power.reason?`<p class="fine">${esc(power.reason)}</p>`:''}`).join('')}<p id="mastery-power-note" class="fine">${esc(mastery.reason||mastery.note)}</p>${mastery.exceptions?.length?`<details class="fine"><summary>Printed effects to resolve on the table</summary>${mastery.exceptions.map(text=>`<p>${esc(text)}</p>`).join('')}</details>`:''}</div>` : ''}
     ${zone === 'mp' ? '<button type="button" id="view-mp-levels">View All Levels</button>' : ''}
     ${mine && zone === 'senseiDeck' && game.status === 'setup' ? '<p class="fine">Close this view to choose your Sensei swap cards below the table.</p>' : ''}
+    ${mine && handRestriction ? `<p class="inspect-meta">${esc(handRestriction)}</p>` : ''}
     ${mine && game.status === 'playing' && !fixed ? `<div class="inspect-actions">${quick && !mastery?.actions?.some(a=>a.key==='card') && (!combat || zone === 'combat') ? `<button type="button" class="primary wide arena-play-card" data-card-action="${zone === 'hand' ? 'play' : 'resolve'}">${zone === 'hand' ? plan.label : zone === 'noncombat' ? 'Use Setup' : 'Finish Card'} <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button><p class="arena-play-destination">Moves to ${esc(labels[target])}</p>${plan.note ? `<p class="fine">${esc(plan.note)}</p>` : ''}` : ''}<label for="destination">Move to</label><select id="destination">${Object.entries(labels).filter(([z]) => z !== zone && !['mp','mastery','sensei'].includes(z)).map(([z,l]) => `<option value="${z}">${l}${z === 'deck' ? ' (top)' : ''}</option>`).join('')}${zone !== 'deck' ? '<option value="deck-bottom">Life Deck (bottom)</option>' : ''}</select><label for="move-effect-source">Card causing this move<select id="move-effect-source"><option value="">Manual adjustment</option>${(game.moveEffectSources||[]).map(x=>`<option value="${esc(x.uid)}">${esc(game.players[x.owner].name)} · ${esc(x.name)}</option>`).join('')}</select></label><button type="button" class="primary wide" id="move-selected">Move Card <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
       ${!['hand','deck','senseiDeck'].includes(zone) ? `<div class="toolbar"><button type="button" data-card-action="rest">${c.rested ? 'Mark Unused' : 'Mark Used'}</button><button type="button" data-card-action="flip">Flip</button></div>${zone === 'allies' ? '<div class="toolbar"><button type="button" data-card-action="stages" data-delta="-1">−1 stage</button><button type="button" data-card-action="stages" data-delta="1">+1 stage</button></div>' : ''}${zone === 'dragonballs' ? '<button type="button" class="wide" data-card-action="giveDragonBall">Transfer to Opponent</button>' : ''}` : ''}</div>` : ''}`;
 }
@@ -846,12 +854,13 @@ document.addEventListener('pointerdown',e=>{
  const [owner,from,uid]=c.dataset.card.split(':');if(+owner!==seat||['mp','mastery','sensei'].includes(from))return;
  const handCard=from==='hand' && game.players[seat].zones.hand.find(card=>card.uid===uid);
  const discardId = handCard && powerChoices.discardId();
- const play=handCard && game.status==='playing' ? discardId || cardPlayPlan(handCard) : null;
+ const blockedHandPlay = handCard && !discardId && handAttackRestriction(game,handCard);
+ const play=!blockedHandPlay && handCard && game.status==='playing' ? discardId || cardPlayPlan(handCard) : null;
  const combat=handCard && combatAction(handCard, from);
 
  dragging={key:c.dataset.card,startX:e.clientX,startY:e.clientY,startTime:e.timeStamp,card:c,pointer:e.pointerId,play,combat,discardId,
   viewportWidth:innerWidth,landscape:innerWidth>innerHeight,
-  hand,canMove:canMove && !(hand && game.pendingPower && !discardId),touchHand,scrub:touchHand && hand.hasAttribute('data-hand-fits'),startScroll:hand?.scrollLeft};
+  hand,canMove:canMove && !blockedHandPlay && !(hand && game.pendingPower && !discardId),touchHand,scrub:touchHand && hand.hasAttribute('data-hand-fits'),startScroll:hand?.scrollLeft};
 });
 document.addEventListener('pointermove',e=>{
  const d=dragging;if(!d||e.pointerId!==d.pointer)return;

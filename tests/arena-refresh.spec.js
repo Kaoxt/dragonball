@@ -6,7 +6,7 @@ test('practice refresh retains the current hand, deck count, counters and turn; 
   await page.getByRole('button', {name:'Start', exact:true}).click();
   await expect(page.locator('#arena-matchup')).toBeHidden();
   await page.getByRole('button', {name:'Continue', exact:true}).click();
-  await page.locator('#turn-bar').getByRole('button', {name:'Power Up', exact:true}).click();
+  await expect(page.locator('#turn-bar .phase-name')).toHaveText('Declare');
   const cards = await page.locator('#hand [data-card]').evaluateAll(els => els.map(el => el.dataset.card));
   const counters = await page.locator('.player-field:not(.opponent) .mp-readout').textContent();
   await page.reload();
@@ -44,7 +44,7 @@ test('Playtest computer blocks, responds with an attack and waits for the player
   await page.locator('#start-practice-match').click();
   await expect(page.locator('#arena-matchup')).toBeHidden();
   await page.locator('#turn-bar').getByRole('button',{name:'Continue',exact:true}).click();
-  await page.locator('#turn-bar').getByRole('button',{name:'Power Up',exact:true}).click();
+  await expect(page.locator('#turn-bar .phase-name')).toHaveText('Declare');
   await page.locator('#turn-bar').getByRole('button',{name:'Enter Combat',exact:true}).click();
   await expect(page.locator('.opponent .hand-size')).toHaveText('3');
   await page.locator('.player-field:not(.opponent) [data-zone=mp] .card').click();

@@ -13,6 +13,13 @@ export function automaticDrawAction(game, seat, practice = false) {
   return {owner: game.turn, action: {type: 'turnAction', expectedVersion: game.version}};
 }
 
+export function automaticPowerUpAction(game, seat, practice = false) {
+  if (game?.status !== 'playing' || game.phase !== 'Power Up' || game.pendingPower ||
+      game.pendingAttack || game.turnResolving || game.canAdvanceWithDiscard ||
+      (!practice && game.turn !== seat)) return null;
+  return {owner:game.turn, action:{type:'turnAction',expectedVersion:game.version}};
+}
+
 export function setupTurnConfirmation(send, current) {
   const dialog = document.getElementById('arena-turn-confirm');
   let pending;

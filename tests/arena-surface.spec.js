@@ -36,8 +36,9 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   const introBounds = await intro.boundingBox(), matBounds = await page.locator('.shared-playmat').boundingBox();
   for (const key of ['x','y','width','height']) expect(Math.abs(introBounds[key]-matBounds[key])).toBeLessThan(2);
   for(const banner of await intro.locator('.matchup-banner').all()){
-    expect(await banner.evaluate(el=>getComputedStyle(el,'::after').backgroundImage)).toContain('matchup-purple.webp');
+    expect(await banner.evaluate(el=>getComputedStyle(el,'::after').maskImage)).toContain('matchup-purple.webp');
     expect(await banner.evaluate(el=>getComputedStyle(el,'::before').content)).toBe('none');
+    expect(await banner.evaluate(el=>getComputedStyle(el,'::after').backgroundImage)).toContain(await banner.evaluate(el=>el.classList.contains('matchup-self')?'rgb(22, 89, 201)':'rgb(197, 27, 50)'));
     const avatar=banner.locator('.character-avatar');
     expect(await avatar.evaluate(el=>getComputedStyle(el,'::before').content)).toBe('none');
     expect(await avatar.evaluate(el=>getComputedStyle(el,'::after').content)).toBe('none');
@@ -336,6 +337,11 @@ test('compact lobby commands, striped player panels and Arena controls at '+view
    await expect(badge).toHaveCSS('background-color',shade);
  }
  const menu=page.locator('#battle-log-toggle .battle-log-menu');
+ if(viewport.width<=1000){
+   const mat=await page.locator('.shared-playmat').boundingBox(),disc=await menu.boundingBox();
+   expect(disc.y-mat.y-mat.height).toBeGreaterThanOrEqual(14);
+   expect(disc.y-mat.y-mat.height).toBeLessThanOrEqual(24);
+ }
  const menuStyle=()=>menu.evaluate(el=>({radius:getComputedStyle(el).borderTopLeftRadius,shadow:getComputedStyle(el).boxShadow,mask:getComputedStyle(el,'::before').maskImage,width:el.offsetWidth,height:el.offsetHeight}));
  const closed=await menuStyle();expect(closed.radius).toBe('50%');expect(closed.shadow).not.toBe('none');expect(closed.mask).toContain('data:image/svg+xml');expect(closed.width).toBe(closed.height);
  await page.locator('#battle-log-toggle').click();const opened=await menuStyle();expect(opened.radius).toBe('50%');expect(opened.shadow).toBe(closed.shadow);expect(opened.mask).not.toBe(closed.mask);

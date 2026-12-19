@@ -63,6 +63,30 @@ export function attackPower(card, zone) {
     restricted:!unstoppable && /\b(?:cannot|can't|may not) (?:stop|be stopped|use [^.!?]*to stop)|\bif\b[^.!?]*\b(?:focused|unstoppable)\b/i.test(rules)};
 }
 
+// A block with secondary effects is still a defense. Some cards print a separate
+// attack, and two defer that attack until after the card has actually blocked.
+export function handAttackRestriction(game, card) {
+  if (game.phase !== 'Combat' || game.pendingAttack || !card) return '';
+  if (['trunks-070-orange-resistance', 'world-games-081-orange-close-call'].includes(card.id))
+    return 'Block first to unlock the follow-up attack.';
+  if (attackPower(card, 'hand')) {
+    if (card.id === 'frieza-106-goku-s-super-saiyan-blast' &&
+        !game.players.some(p => p.zones.drills.some(d => !d.faceDown &&
+          ['saiyan-231-gokus-mixing-drill','baby-208-goku-s-mixing-drill'].includes(d.id))))
+      return "Goku’s Mixing Drill must be in play for this attack.";
+    return '';
+  }
+  const rules = combatText(card, 'hand');
+  if (!rules) return '';
+  const hasDefense = ['physical','energy'].some(type =>
+    defensePower(card, 'hand', {type}) || defensePower(card, 'hand', {type, focused:true}));
+  // Includes restricted blocks whose printed target is narrower than the
+  // automated response resolver supports, e.g. a focused Majin attack.
+  const defenseTiming = /\b(?:use (?:this (?:card )?)?as (?:a |your )?defen[cs]e|use when you stop (?:a|an) (?:energy|physical) attack)\b/i.test(rules);
+  const printedBlock = /(?:^|[.!?:)]\s*|\bto )(?:(?:also|or) )?stops? (?:a|an|any|one|all|that|the) (?:[\w’'-]+ ){0,7}attacks?\b/i.test(rules);
+  return hasDefense || defenseTiming || printedBlock ? 'Play this block when defending an attack.' : '';
+}
+
 export function defensePower(card, zone, attack, {ignoreFocused=false} = {}) {
   if(zone==='mastery')return null;
   const rules = combatText(card, zone);

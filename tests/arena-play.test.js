@@ -4,7 +4,7 @@ import {catalog} from '../public/cards/catalog.js';
 import {cardPlayPlan} from '../public/card-play.js';
 import {practiceDeck, playtestDeck, sampleCards} from '../public/practice-deck.js';
 import {newGame, addPlayer, act, view} from '../public/game.js';
-import {automaticDrawAction, decisionSeat} from '../public/arena-turn-flow.js';
+import {automaticDrawAction, automaticPowerUpAction, decisionSeat} from '../public/arena-turn-flow.js';
 import {computerActions} from '../public/arena-computer.js';
 import {logKind} from '../public/arena-battle-log.js';
 const lookup = id => {const c=catalog.find(c=>c.id===id);assert.ok(c,id);return c;};
@@ -344,4 +344,41 @@ test('computer plays a complete match using seat views and reducer actions', () 
   assert.equal(game.status,'finished');
   assert.ok([0,1].includes(game.winner));
   assert.ok(seen.has('attack') && seen.has('respond'));
+});
+
+test('attack seats cannot spend a hand block for its secondary effect, but can use a printed attack option',()=>{
+ for(const seat of [0,1]) {
+  const g=table('saiyan-006-red-lunge-punch');g.phase='Combat';g.combatActor=seat;
+  for(const id of ['kid-buu-029-saiyan-stop','trunks-022-red-blazing-aura','world-games-093-pikkon-s-truce','cell-games-051-caught-in-the-act']) {
+   const block=give(g,seat,id),before=structuredClone(g);
+   assert.ok(!view(g,seat).players[seat].availableCards.includes('hand:'+block.uid));
+   assert.throws(()=>act(g,seat,{type:'play',uid:block.uid}),/defend/i);
+   assert.deepEqual(g,before);
+  }
+  const dual=give(g,seat,'saiyan-013-blue-round-throw');
+  assert.ok(view(g,seat).players[seat].availableCards.includes('hand:'+dual.uid));
+  act(g,seat,{type:'play',uid:dual.uid});
+  assert.equal(g.pendingAttack.uid,dual.uid);
+  const defense=give(g,1-seat,'kid-buu-029-saiyan-stop');
+  act(g,1-seat,reply(g,'card',{from:'hand',uid:defense.uid}));
+  assert.equal(g.pendingAttack,undefined);
+ }
+});
+test('Power Up automatically uses PUR for the active MP and Allies once and preserves discard advancement',()=>{
+ for (const seat of [0,1]) {
+  const g=table('saiyan-006-red-lunge-punch'),p=g.players[seat];
+  g.turn=seat;g.phase='Power Up';p.stages=0;
+  const ally={...p.personalities[0],uid:crypto.randomUUID(),stages:0};p.zones.allies.push(ally);
+  const state=view(g,seat);assert.equal(automaticPowerUpAction(state,1-seat),null);
+  for(const patch of [{pendingPower:{}},{pendingAttack:{}},{turnResolving:true},{canAdvanceWithDiscard:true}])assert.equal(automaticPowerUpAction({...state,...patch},seat),null);
+  const action=automaticPowerUpAction(state,seat).action;
+  act(g,seat,action);assert.equal(g.phase,'Declare');assert.ok(p.stages>0&&ally.stages>0);
+  assert.equal(g.lastTableEffect.gain,p.stages);assert.equal(g.lastTableEffect.allies[0].gain,ally.stages);
+  assert.throws(()=>act(g,seat,action),/turn changed/);
+  g.phase='Power Up';p.advancement='discard';
+  assert.equal(view(g,seat).canAdvanceWithDiscard,false);
+  for(let i=0;i<10;i++)give(g,seat,'saiyan-006-red-lunge-punch','discard');
+  assert.equal(view(g,seat).canAdvanceWithDiscard,true);
+  assert.equal(automaticPowerUpAction(view(g,seat),seat),null);
+ }
 });

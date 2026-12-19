@@ -251,6 +251,14 @@ body.arena-table-page .shared-playmat :is(
  letter-spacing:0;font-synthesis:none;color:#fff;
  -webkit-text-stroke:.10em #0b0b0e;paint-order:stroke fill;text-shadow:0 1px 1px #060609;
 }
+@font-face {
+ font-family:'Arena Battle Numerals Condensed';src:url('/arena/count-numerals.ttf') format('truetype');
+ font-weight:900;font-style:italic;font-display:swap;unicode-range:U+002C,U+0030-0039;
+}
+body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-badge .hand-size b,.player-badge .anger-readout strong) {
+ font-family:'Arena Battle Numerals Condensed','Arena Display',sans-serif;font-variant-numeric:tabular-nums;
+ -webkit-text-stroke:.055em #0b0b0e;
+}
 .shared-playmat .character-power {transform:rotate(-2deg)}
 .shared-playmat .character-power strong {font-size:clamp(11px,1.4cqw,12px)}
 .attack-damage-preview {margin:0;color:#fff;font:700 14px/1.3 'Arena Display',sans-serif;text-align:center}
@@ -307,6 +315,25 @@ body.arena-table-page .shared-playmat :is(
  .mat-controls .turn-status h2,.mat-controls .turn-status p {margin:0;font:inherit}
  .mat-controls .turn-status h2 {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
  .mat-controls .turn-status p {font-size:11px;color:#dfdfe4}
+ .mat-controls .turn-status:has(.phase-name) {
+   display:grid;gap:2px;max-width:min(48%,240px);padding:0;background:transparent;
+ }
+ .mat-controls .turn-status:has(.phase-name) h2 {
+   width:fit-content;max-width:100%;padding:2px 6px;background:#101116df;font-size:11px;
+ }
+ .mat-controls .turn-status p:has(.phase-name) {
+   display:flex;align-items:center;isolation:isolate;width:fit-content;max-width:100%;padding:3px 10px 3px 7px;
+   clip-path:polygon(5px 0,100% 0,calc(100% - 5px) 100%,0 100%);background:#dadde0;color:#101116;
+   font:900 italic clamp(10px,1.7cqw,15px)/1.1 var(--font-ui,sans-serif);text-transform:uppercase;
+ }
+ .phase-turn {margin-inline-end:5px;font-size:.78em;white-space:nowrap}
+ .phase-name {
+   position:relative;padding:2px 6px;letter-spacing:.045em;font-weight:900;white-space:nowrap;
+ }
+ .phase-name::before {
+   content:"";position:absolute;inset:-3px -4px;z-index:-1;background:#22b5a5;
+   clip-path:polygon(12% 12%,34% 6%,32% 0,89% 0,83% 12%,100% 8%,92% 36%,100% 36%,85% 76%,92% 74%,78% 100%,15% 95%,4% 100%,9% 77%,0 81%,9% 41%,2% 46%);
+ }
  .mat-controls .turn-commands {display:flex;align-items:center;justify-content:flex-end;gap:6px;max-width:38%;margin:0}
  html[data-site-design=v2] body.arena-table-page main .mat-controls :is(#setup-bar,#turn-bar) button.arena-command {
    position:relative;overflow:visible;min-width:75px;min-height:40px;padding:7px 12px;border-radius:999px;
@@ -390,6 +417,13 @@ body.arena-table-page .shared-playmat :is(
    color:#fff;background:var(--news-red,#ca1033);border:1px solid #eb4864;border-radius:3px;min-height:40px;min-width:40px;box-shadow:none
  }
  @media(max-width:1000px){
+   .arena-table-page .workspace {row-gap:0}
+   .arena-table-page .workspace > .play-column {display:contents}
+   .arena-table-page .play-column > .shared-playmat {grid-area:1/1;margin-bottom:16px}
+   .arena-table-page .workspace > aside,.arena-table-page .arena-table-tools {grid-area:2/1;align-self:start}
+   .arena-table-page .workspace > aside {justify-self:start;width:max-content;z-index:35}
+   .arena-table-page .arena-table-tools {min-height:54px;align-items:center;justify-self:end}
+   .arena-table-page.at-table #battle-log {position:relative;inset:auto}
    html[data-site-variant=v3] .arena-table-page #battle-log-toggle{--log-toggle-surface:transparent;--log-toggle-padding:0;--log-toggle-radius:50%}
    html[data-site-variant=v3] .arena-table-page #battle-log{--log-disc-size:54px}
    html[data-site-variant=v3] .arena-table-page #battle-log #log{max-height:min(38dvh,300px)}
