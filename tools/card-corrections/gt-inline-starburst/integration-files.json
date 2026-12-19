@@ -1041,5 +1041,12 @@
     "before_encoding": "raw",
     "before_sha256": "e14e17508597455f3d1abcec069f51b7a06662e4e52ffa6e8327be8fd3c6ecc5",
     "after_sha256": "1dc9e3c158e2a8b2ec8d0be7aaa305bfe8c8d1ba0099e4e32093865e9af8dad7"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/gt-inline-starburst/before/tools/test_card_type_references.py",
+    "before_encoding": "raw",
+    "before_sha256": "76716c74c4f7e730a8e92472e3b79739a886c7bd14118f1bcd8d88c8d6be52e7",
+    "after_sha256": "57891cf3f065eb8bea7fd4f3732d3312ef5b1b112cd70dd320942cbd303521e2"
   }
 ]
