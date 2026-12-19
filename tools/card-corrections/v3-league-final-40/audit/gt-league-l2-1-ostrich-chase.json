@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      324.006,
+      50.2213,
+      410.989,
+      57.5574
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      173.99,
+      1373.02,
+      75.52,
+      72.96
+    ],
+    "footer-rarity": [
+      782.397,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.196,
+      1392.65,
+      69.907,
+      33.708
+    ],
+    "rules-line-1": [
+      249.269,
+      1012.11,
+      560.462,
+      46.305
+    ],
+    "rules-line-2": [
+      200.637,
+      1073.61,
+      657.727,
+      35.084
+    ],
+    "rules-line-3": [
+      195.405,
+      1131.53,
+      668.19,
+      45.521
+    ],
+    "rules-line-4": [
+      191.327,
+      1190.53,
+      676.347,
+      44.884
+    ],
+    "rules-line-5": [
+      197.084,
+      1249.53,
+      664.832,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "(Limit 1 per deck.) Endurance 0.",
+      "baseline": 1049.3,
+      "width": 562.079,
+      "icon_inline": false
+    },
+    {
+      "text": "Name a Non-Combat card. Reveal the",
+      "baseline": 1108.3,
+      "width": 661.2060000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "top 7 cards of your Life Deck and play",
+      "baseline": 1167.3,
+      "width": 669.4870000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "all revealed copies of the named card.",
+      "baseline": 1226.3,
+      "width": 679.0419999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Banish the rest of the revealed cards.",
+      "baseline": 1285.3,
+      "width": 668.556,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2-1",
+  "id": "gt-league-l2-1-ostrich-chase",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l2-1-ostrich-chase.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "b9a64003a92c92018f98a2c30b5a48f4c5c7d56d7665d36aa452a0f9098ae738",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l2-1-ostrich-chase.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "abef90a62c4d5deb6510613eb259f7270bee32098fc640e3ed25e91a6edf4de4",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "9a3be1cb7a0c9e564d9caf5f1a7647ddb87d33649a66852a8e255b0280a401d4",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l2-1.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "pan"
+}

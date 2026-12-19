@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      226.786,
+      44.5,
+      605.428,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      167.75,
+      1374.79,
+      88.0,
+      69.4248
+    ],
+    "footer-rarity": [
+      802.192,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      861.992,
+      1392.65,
+      30.316,
+      33.708
+    ],
+    "rules-line-1": [
+      99.2779,
+      1013.53,
+      860.444,
+      45.913
+    ],
+    "rules-line-2": [
+      156.365,
+      1072.53,
+      746.27,
+      36.162
+    ],
+    "rules-line-3": [
+      150.534,
+      1131.53,
+      757.932,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 10 stages.",
+      "baseline": 1049.3,
+      "width": 864.1681555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 25 life cards. Banish life cards of",
+      "baseline": 1108.3,
+      "width": 749.4549999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "damage from this attack. Banish after use.",
+      "baseline": 1167.3,
+      "width": 761.019,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1",
+  "id": "gt-league-l1-negative-karma-ball",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l1-negative-karma-ball.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "66a15e80801567318d78be627549a0ba55d574ada0d1e4ce05a66885ec538790",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l1-negative-karma-ball.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "b7516c8f37c0236bba9cdd680f11749def30d734954c2135624de192b7482368",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "28b74c118e072174857c2b0ae308a14de9b43983b0eb02bdb85f5ee2e243819e",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l1.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-shenron.png"
+  ],
+  "approved_emblem": "shenron"
+}

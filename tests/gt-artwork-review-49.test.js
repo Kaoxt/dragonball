@@ -69,6 +69,9 @@ test('the batch audit verifies both sizes, all changed pixels and the editable l
   const output = execFileSync(process.env.ARTWORK_PYTHON || 'python3',
     [
       'tools/deployment/check-artwork-batch.py', '--image-patch', directory,
+      '--before', 'tools/card-corrections/gt-inline-starburst/integration-files.json',
+      '--before', 'tools/card-corrections/v3-league-final-40/integration-files.json',
+      '--before', 'tools/card-corrections/majin-buu-116-cel-shading/integration-files.json',
       '--before', 'tools/card-corrections/v3-cosmic-anthology-completion/integration-files.json',
       '--before', 'tools/card-corrections/v3-score-50-op37-gold/integration-files.json',
       '--before', 'tools/card-corrections/v3-lost-episodes-completion/integration-files.json',

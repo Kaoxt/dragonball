@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      313.38,
+      45.9196,
+      432.239,
+      66.1608
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      167.75,
+      1374.79,
+      88.0,
+      69.4248
+    ],
+    "footer-rarity": [
+      780.197,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      839.997,
+      1392.65,
+      74.306,
+      33.708
+    ],
+    "rules-line-1": [
+      137.157,
+      1013.53,
+      784.686,
+      45.521
+    ],
+    "rules-line-2": [
+      118.267,
+      1072.53,
+      822.465,
+      45.521
+    ],
+    "rules-line-3": [
+      177.558,
+      1131.53,
+      703.885,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 0. Play and use when you discard",
+      "baseline": 1049.3,
+      "width": 788.7040000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "or banish one of your opponent's Allies in play.",
+      "baseline": 1108.3,
+      "width": 825.5520000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Draw the bottom card of your Life Deck.",
+      "baseline": 1167.3,
+      "width": 707.6089999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1-4",
+  "id": "gt-league-l1-4-gasp-nooooo",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l1-4-gasp-nooooo.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "c0d4e01ef628fe0ed93d67cac9342308b0bd54054c84e9f472234f9884284e88",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l1-4-gasp-nooooo.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "4e49e5261567129e3c3f5e5c039b8ae46924aa414da12c4c34bb77b03947b123",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "6dcbfbb8c0e58677d163fde6e92aadb520999e5ab2c2ae2982c75dec28863774",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l1-4.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-shenron.png"
+  ],
+  "approved_emblem": "shenron"
+}

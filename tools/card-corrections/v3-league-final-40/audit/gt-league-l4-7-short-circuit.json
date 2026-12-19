@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      342.718,
+      50.2213,
+      373.564,
+      57.5574
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.636,
+      1371.0,
+      76.2274,
+      77.0
+    ],
+    "footer-rarity": [
+      778.157,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.956,
+      1392.65,
+      78.387,
+      33.708
+    ],
+    "rules-line-1": [
+      229.301,
+      1013.53,
+      600.397,
+      36.309
+    ],
+    "rules-line-2": [
+      163.702,
+      1072.53,
+      731.596,
+      45.521
+    ],
+    "rules-line-3": [
+      231.555,
+      1133.0,
+      595.889,
+      43.414
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 0. Attach this card to a",
+      "baseline": 1049.3,
+      "width": 604.0720000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Non-Combat card in play. While attached,",
+      "baseline": 1108.3,
+      "width": 735.392,
+      "icon_inline": false
+    },
+    {
+      "text": "that card has a blank card power.",
+      "baseline": 1167.3,
+      "width": 598.094,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L4-7",
+  "id": "gt-league-l4-7-short-circuit",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l4-7-short-circuit.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "fbce8542c6f737090dadac896be7eb038ad954a341664c18085b0a8fc5640c81",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l4-7-short-circuit.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "4a2e833648cf808ded00d7f30cfafedabd06b423e01796340fe2b4444d2c69c5",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "155282324955cb09601a56eec10800b428e5686d0392eccc74ebe3d9f1640d23",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l4-7.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-giru.png"
+  ],
+  "approved_emblem": "giru"
+}

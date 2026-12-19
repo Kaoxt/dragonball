@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      244.251,
+      44.5,
+      570.498,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      173.157,
+      1371.0,
+      77.1867,
+      77.0
+    ],
+    "footer-rarity": [
+      777.521,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.32,
+      1392.65,
+      79.659,
+      33.708
+    ],
+    "rules-line-1": [
+      136.471,
+      1012.11,
+      786.058,
+      46.305
+    ],
+    "rules-line-2": [
+      115.891,
+      1072.53,
+      827.218,
+      45.521
+    ],
+    "rules-line-3": [
+      116.773,
+      1131.53,
+      825.454,
+      45.521
+    ],
+    "rules-line-4": [
+      131.326,
+      1190.53,
+      796.348,
+      45.521
+    ],
+    "rules-line-5": [
+      142.582,
+      1249.53,
+      773.836,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "(Limit 1 per deck.) Endurance 0. This is not a",
+      "baseline": 1049.3,
+      "width": 787.6259999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Named card. Shuffle 3 cards from your discard",
+      "baseline": 1108.3,
+      "width": 831.236,
+      "icon_inline": false
+    },
+    {
+      "text": "pile into your Life Deck. If your opponent is the",
+      "baseline": 1167.3,
+      "width": 828.7860000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attacker for this turn and you have at least 4",
+      "baseline": 1226.3,
+      "width": 798.161,
+      "icon_inline": false
+    },
+    {
+      "text": "Allies in play, end Combat. Banish after use.",
+      "baseline": 1285.3,
+      "width": 776.0619999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3-5",
+  "id": "gt-league-l3-5-gravity-s-reminder",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l3-5-gravity-s-reminder.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "1402c65b4ea3500f676572a9432b430f015350732fc9da19ef871cbb1c499f97",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l3-5-gravity-s-reminder.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "4075306255f3a87389aee23fa672e963920b2c09f80454dd5bc658af6492f05d",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "49a7eec03fbcb869591a53f9f9ef334716b72240d7e5dd831506fc4f6509e9d2",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l3-5.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-goku.png"
+  ],
+  "approved_emblem": "goku"
+}

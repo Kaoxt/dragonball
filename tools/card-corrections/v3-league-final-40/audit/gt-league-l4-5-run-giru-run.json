@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      311.143,
+      50.2213,
+      436.713,
+      70.0324
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      173.636,
+      1371.0,
+      76.2274,
+      77.0
+    ],
+    "footer-rarity": [
+      776.938,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.738,
+      1392.65,
+      80.825,
+      33.708
+    ],
+    "rules-line-1": [
+      148.561,
+      1015.68,
+      761.878,
+      42.7897
+    ],
+    "rules-line-2": [
+      120.487,
+      1074.68,
+      818.026,
+      38.1377
+    ],
+    "rules-line-3": [
+      103.307,
+      1133.68,
+      852.386,
+      42.7897
+    ],
+    "rules-line-4": [
+      108.281,
+      1192.68,
+      842.437,
+      42.7897
+    ],
+    "rules-line-5": [
+      88.867,
+      1251.68,
+      881.266,
+      43.1582
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 0. If this card is in your opponent's",
+      "baseline": 1049.3,
+      "width": 813.498,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck when it is shuffled, search for this card",
+      "baseline": 1108.3,
+      "width": 874.2579999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "and banish it. Put this card sideways on the bottom",
+      "baseline": 1167.3,
+      "width": 909.587,
+      "icon_inline": false
+    },
+    {
+      "text": "of your opponent's Life Deck. Afterward, when this",
+      "baseline": 1226.3,
+      "width": 898.562,
+      "icon_inline": false
+    },
+    {
+      "text": "card enters your opponent's hand, you win the game.",
+      "baseline": 1285.3,
+      "width": 940.6039999999998,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L4-5",
+  "id": "gt-league-l4-5-run-giru-run",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l4-5-run-giru-run.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "17ffc196bd2bb2ec1f6dcb83bccec91b0ce1354dc66ae43e66126f60446fe983",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l4-5-run-giru-run.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "c60d611aee1ebb55e28903b4d232c6c83cdad7b7a6d0d38f4d940a54c17b52e9",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "8147120c3747cff77cd19d1af01a02d0379a36c72ed80f0f091bc07b9be552e1",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l4-5.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-giru.png"
+  ],
+  "approved_emblem": "giru"
+}

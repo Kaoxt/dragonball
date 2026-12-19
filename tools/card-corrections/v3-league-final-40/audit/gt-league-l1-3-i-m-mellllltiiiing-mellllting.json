@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      45.6272,
+      760.0,
+      66.7455
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      167.75,
+      1374.79,
+      88.0,
+      69.4248
+    ],
+    "footer-rarity": [
+      781.84,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      841.64,
+      1392.65,
+      71.02,
+      33.708
+    ],
+    "rules-line-1": [
+      182.35,
+      1014.61,
+      694.301,
+      44.835
+    ],
+    "rules-line-2": [
+      135.785,
+      1072.53,
+      787.43,
+      45.521
+    ],
+    "rules-line-3": [
+      132.943,
+      1131.53,
+      793.114,
+      36.162
+    ],
+    "rules-line-4": [
+      140.391,
+      1190.53,
+      778.218,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 2. For each Dragon Ball your",
+      "baseline": 1049.3,
+      "width": 696.829,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent controls, they discard the top card",
+      "baseline": 1108.3,
+      "width": 790.8110000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of their Life Deck. Each of their Personalities",
+      "baseline": 1167.3,
+      "width": 795.4660000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "loses 1 stage for each Ally they have in play.",
+      "baseline": 1226.3,
+      "width": 781.452,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1-3",
+  "id": "gt-league-l1-3-i-m-mellllltiiiing-mellllting",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l1-3-i-m-mellllltiiiing-mellllting.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "f61af0a9817ca930886e882c8b67fbdab1a0007dece8b287497ba4369e3b9abb",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l1-3-i-m-mellllltiiiing-mellllting.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "25375c188363f230b844b877e996cbd08f6f6216dc8d42f3ce8307c0fc7e7873",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "5999ab80b2bf268d74c1edc26f6e462d9ddb66e32dff03839bfa3cedf4102ac7",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l1-3.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-shenron.png"
+  ],
+  "approved_emblem": "shenron"
+}

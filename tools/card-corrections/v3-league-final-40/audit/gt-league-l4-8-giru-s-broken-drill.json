@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      259.824,
+      50.2213,
+      539.353,
+      57.5574
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      173.636,
+      1371.0,
+      76.2274,
+      77.0
+    ],
+    "footer-rarity": [
+      776.832,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.632,
+      1392.65,
+      81.037,
+      33.708
+    ],
+    "rules-line-1": [
+      177.802,
+      1012.11,
+      703.395,
+      46.942
+    ],
+    "rules-line-2": [
+      141.725,
+      1073.46,
+      775.55,
+      44.59
+    ],
+    "rules-line-3": [
+      162.722,
+      1131.53,
+      733.556,
+      45.521
+    ],
+    "rules-line-4": [
+      134.879,
+      1190.53,
+      789.243,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "(Limit 1 per deck.) Focused format only.",
+      "baseline": 1049.3,
+      "width": 705.0120000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Endurance 0. Once per turn, after any of",
+      "baseline": 1108.3,
+      "width": 778.73475,
+      "icon_inline": true
+    },
+    {
+      "text": "your Setups or Freestyle Drills leave play,",
+      "baseline": 1167.3,
+      "width": 735.8330000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "you may Augment a card with the same title.",
+      "baseline": 1226.3,
+      "width": 791.4479999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L4-8",
+  "id": "gt-league-l4-8-giru-s-broken-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l4-8-giru-s-broken-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "06da2b184891ff4105ffa544587fe54572d3985951f428a3b6e91eaad8f32163",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l4-8-giru-s-broken-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "8c54d8e5d9299abd6c24c0e8eac4db7a244f3a5f9612496b4a86fc2af9186c1a",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "3f4dfe6da7ef3b99000b8509f7365c047867f9eecfd2f9216326ab545bda9767",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l4-8.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-giru.png"
+  ],
+  "approved_emblem": "giru"
+}

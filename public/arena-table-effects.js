@@ -228,6 +228,11 @@ export function animateTableEffect(game, seat, sound, cardImage) {
   const fresh = event && event.version > lastVersion;
   lastVersion = Math.max(lastVersion, game.version);
   if (document.hidden || game.status !== 'playing' || !event) { clearEffects(); return; }
+  // A discard-down choice needs the actual hand immediately, even mid-deal.
+  if (game.pendingPower?.sourceName === 'Discard Step' && game.pendingPower.chooser === seat) {
+    for (const draw of draws) clearDraw(draw);
+    if (event.type === 'draw') return;
+  }
   syncHand();
   syncMasteryEffect(game);
   if (!fresh) return;

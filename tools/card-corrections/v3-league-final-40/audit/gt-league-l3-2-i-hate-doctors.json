@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      308.261,
+      51.6409,
+      442.478,
+      54.7182
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.157,
+      1371.0,
+      77.1867,
+      77.0
+    ],
+    "footer-rarity": [
+      778.183,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.983,
+      1392.65,
+      78.334,
+      33.708
+    ],
+    "rules-line-1": [
+      207.497,
+      1013.53,
+      644.007,
+      44.884
+    ],
+    "rules-line-2": [
+      167.352,
+      1072.53,
+      724.297,
+      45.521
+    ],
+    "rules-line-3": [
+      200.734,
+      1133.0,
+      657.531,
+      39.102
+    ],
+    "rules-line-4": [
+      148.917,
+      1190.53,
+      761.166,
+      45.521
+    ],
+    "rules-line-5": [
+      119.762,
+      1249.53,
+      819.476,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Discard up to 2",
+      "baseline": 1049.3,
+      "width": 646.996,
+      "icon_inline": false
+    },
+    {
+      "text": "Allies in play. If you discarded 2 and both",
+      "baseline": 1108.3,
+      "width": 726.621,
+      "icon_inline": false
+    },
+    {
+      "text": "have odd card numbers, draw a card.",
+      "baseline": 1167.3,
+      "width": 660.961,
+      "icon_inline": false
+    },
+    {
+      "text": "If you discarded 2 and both have even card",
+      "baseline": 1226.3,
+      "width": 765.184,
+      "icon_inline": false
+    },
+    {
+      "text": "numbers, shuffle this card into your Life Deck.",
+      "baseline": 1285.3,
+      "width": 822.906,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3-2",
+  "id": "gt-league-l3-2-i-hate-doctors",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l3-2-i-hate-doctors.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "c6990ddc7e0c78ce3cd0569e74fc438831a6b449860983a254863dc270175bbb",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l3-2-i-hate-doctors.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "df8343dfaf9057821b44adb3762789d9c4ed5564bd4f64685442d3fda11e6407",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "42a629b4eeaddd89cdbd9e034fe0426e5b1c2bf4925937988a6238b08c20fd19",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l3-2.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-goku.png"
+  ],
+  "approved_emblem": "goku"
+}

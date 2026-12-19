@@ -1,3 +1,4 @@
+import {beforeStarburst} from './helpers/pre-gt-inline-starburst.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -84,10 +85,10 @@ test('every new Lost Episodes card uses both approved lossless exports and the v
       const version = assets.find(f => f.source === src[key]);
       const proof = audit.exports[key];
       assert.equal(c[field],'/'+version.destination+'?v='+version.sha256.slice(0,12));
-      assert.equal(hash('public/'+version.destination),proof.sha256);
       assert.equal(proof.sha256,version.sha256);
       assert.ok(proof.native_png_pixel_match);
-      const bytes = readFileSync('public/'+version.destination);
+      const bytes = beforeStarburst('public/'+version.destination);
+      assert.equal(createHash('sha256').update(bytes).digest('hex'),proof.sha256);
       assert.equal(bytes.toString('ascii',8,16),'WEBPVP8L');
       const packed = bytes.readUInt32LE(21);
       assert.deepEqual([(packed & 16383)+1,((packed >>> 14)&16383)+1],[1060*scale,1484*scale]);

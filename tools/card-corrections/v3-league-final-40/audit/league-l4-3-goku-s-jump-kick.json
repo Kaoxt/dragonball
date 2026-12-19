@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      263.695,
+      44.5,
+      531.61,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      777.521,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.32,
+      1392.65,
+      79.659,
+      33.708
+    ],
+    "rules-line-1": [
+      122.453,
+      1013.22,
+      814.094,
+      45.914
+    ],
+    "rules-line-2": [
+      117.603,
+      1073.6,
+      823.794,
+      44.5356
+    ],
+    "rules-line-3": [
+      88.9112,
+      1132.6,
+      881.178,
+      44.5356
+    ],
+    "rules-line-4": [
+      97.9276,
+      1191.6,
+      863.145,
+      44.5356
+    ],
+    "rules-line-5": [
+      101.255,
+      1250.6,
+      856.491,
+      44.1554
+    ]
+  },
+  "rules": [
+    {
+      "text": "(Limit 1 per deck.) League, Tuff Enuff, and Goku",
+      "baseline": 1049.3,
+      "width": 841.183,
+      "icon_inline": false
+    },
+    {
+      "text": "only. Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1108.3,
+      "width": 852.3591555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If you used \"Goku's Farewell\" this game, lower your",
+      "baseline": 1167.3,
+      "width": 910.959,
+      "icon_inline": false
+    },
+    {
+      "text": "anger 2 levels, overriding its first effect. If Chi-Chi",
+      "baseline": 1226.3,
+      "width": 892.5349999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "is in play, this attack is focused. Banish after use.",
+      "baseline": 1285.3,
+      "width": 886.018,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L4-3",
+  "id": "league-l4-3-goku-s-jump-kick",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l4-3-goku-s-jump-kick.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "241950f0a376a7b460c926e7ac10e9a51868850051129e79628555fad436870e",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l4-3-goku-s-jump-kick.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "c522f372bda44558c923a09e3d9381c0c296bcdb484d619a3eff58602f15d48d",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "e772dc51438d11ef690a78db71ff0428fc81c0beed6822a74a94741895232000",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "z-l4-3.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

@@ -1,3 +1,4 @@
+import {beforeStarburst} from './helpers/pre-gt-inline-starburst.js';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
@@ -33,7 +34,7 @@ test('50 editable illustrations and 100 lossless fronts match their reviewed che
   for (const row of review) {
     assert.equal(hash(readFileSync(row.nativeArt)), row.artSha256, row.code);
     for (const [field, image] of Object.entries(row.exports)) {
-      const bytes = readFileSync('public' + image.after.split('?')[0]);
+      const bytes = beforeStarburst('public' + image.after.split('?')[0]);
       assert.equal(hash(bytes), image.sha256, row.code);
       assert.ok(image.after.endsWith('?v=' + image.sha256.slice(0, 12)));
       assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');

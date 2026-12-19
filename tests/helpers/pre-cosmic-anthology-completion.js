@@ -6,7 +6,10 @@ import advancement from '../../tools/site-revisions/deck-advancement-20261214/in
 
 import {beforeGokuShading} from './pre-goku-116-cel-shading.js';
 
-const beforeComputer = revisionReader(computer, beforeGokuShading);
+import matchup from '../../tools/site-revisions/arena-matchup-20261214/integration-files.json' with {type:'json'};
+
+const beforeMatchup = revisionReader(matchup, beforeGokuShading);
+const beforeComputer = revisionReader(computer, beforeMatchup);
 export const beforeCosmic = revisionReader(history, beforeComputer);
 export const beforeAdvancement = revisionReader(advancement, beforeCosmic);
 

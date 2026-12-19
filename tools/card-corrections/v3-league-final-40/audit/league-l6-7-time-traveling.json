@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      310.197,
+      44.5,
+      438.606,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      778.183,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.983,
+      1392.65,
+      78.334,
+      33.708
+    ],
+    "rules-line-1": [
+      238.844,
+      1014.61,
+      581.313,
+      44.443
+    ],
+    "rules-line-2": [
+      250.984,
+      1072.53,
+      557.032,
+      45.913
+    ],
+    "rules-line-3": [
+      160.04,
+      1131.53,
+      738.92,
+      45.521
+    ],
+    "rules-line-4": [
+      184.956,
+      1190.53,
+      689.087,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. POWER: You may",
+      "baseline": 1049.3,
+      "width": 583.1490000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "use this when entering Combat.",
+      "baseline": 1108.3,
+      "width": 560.2660000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Put the top 3 cards of your discard pile on",
+      "baseline": 1167.3,
+      "width": 742.6930000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "top of your Life Deck. Banish after use.",
+      "baseline": 1226.3,
+      "width": 691.2920000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L6-7",
+  "id": "league-l6-7-time-traveling",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l6-7-time-traveling.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "cca7f72435d1a8d6406ef99a47e56fd430ceb9e1f68a2c3614afd6ad00769907",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l6-7-time-traveling.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "9a8061c425bc09027bc50104a58044ed2bb9cadebcac6675ba90cce6693aa513",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "402b10754464ee0e06f2bda44f24774c083583f39099042cc05068be96a65990",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "z-l6-7.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

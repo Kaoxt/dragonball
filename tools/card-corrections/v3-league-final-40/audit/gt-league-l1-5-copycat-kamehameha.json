@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      194.652,
+      44.5,
+      669.696,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      167.75,
+      1374.79,
+      88.0,
+      69.4248
+    ],
+    "footer-rarity": [
+      781.257,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      841.057,
+      1392.65,
+      72.186,
+      33.708
+    ],
+    "rules-line-1": [
+      102.806,
+      1013.53,
+      853.388,
+      45.913
+    ],
+    "rules-line-2": [
+      169.007,
+      1072.53,
+      720.986,
+      45.521
+    ],
+    "rules-line-3": [
+      162.025,
+      1132.85,
+      734.951,
+      44.5954
+    ],
+    "rules-line-4": [
+      183.29,
+      1190.53,
+      692.419,
+      45.521
+    ],
+    "rules-line-5": [
+      218.277,
+      1249.53,
+      622.447,
+      44.884
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 857.1121555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 13 life cards. You may have this",
+      "baseline": 1108.3,
+      "width": 723.975,
+      "icon_inline": false
+    },
+    {
+      "text": "attack copy the effects and base damage",
+      "baseline": 1167.3,
+      "width": 737.4010000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of an attack in your opponent's discard",
+      "baseline": 1226.3,
+      "width": 695.8000000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "pile with \"Kamehameha\" in its title.",
+      "baseline": 1285.3,
+      "width": 626.0239999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1-5",
+  "id": "gt-league-l1-5-copycat-kamehameha",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l1-5-copycat-kamehameha.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "6be2340e9e064e8e84a39e4d48f4c4d207abc7086cde6b82ca184fdd348904c9",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l1-5-copycat-kamehameha.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "f8ce1b4293ccaf29d31ad199a4ab2d16e35a16572b87a37cb46f6a99b36dde25",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "08684834849e945b6f3d354a9f1c9ae91eb2b682858e9c7371588adb01f74959",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l1-5.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-shenron.png"
+  ],
+  "approved_emblem": "shenron"
+}

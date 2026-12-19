@@ -42,7 +42,9 @@ export const subsetCollections = {
   "World Championships": {"group": "promos-subsets", "category": "World Championships"},
   "Movie 8: Broly – The Legendary Super Saiyan": {"group": "promos-subsets", "category": "Movie 8", "parentSet": "Majin Buu Saga", "totalCards": 36},
   "Movie 9: Bojack Unbound": {"group": "promos-subsets", "category": "Movie 9", "parentSet": "Kid Buu Saga", "totalCards": 36},
-  "Cosmic Anthology": {"group": "promos-subsets", "category": "Cosmic Anthology"}
+  "Cosmic Anthology": {"group": "promos-subsets", "category": "Cosmic Anthology"},
+  "League Promos": {"group": "promos-subsets", "category": "League Promos"},
+  "GT League Promos": {"group": "promos-subsets", "category": "League Promos"}
 };
 const promoReleaseOrder = new Map(Object.keys(subsetCollections).map((name, index) => [name, index]));
 // Main numbered checklists, including starter/Hi-Tech cards. Promos and

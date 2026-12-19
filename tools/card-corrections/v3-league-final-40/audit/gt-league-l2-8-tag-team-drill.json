@@ -1,0 +1,129 @@
+{
+  "bounds": {
+    "card-title": [
+      317.725,
+      44.5,
+      423.55,
+      69.0
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      173.99,
+      1373.02,
+      75.52,
+      72.96
+    ],
+    "footer-rarity": [
+      777.839,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.638,
+      1392.65,
+      79.023,
+      33.708
+    ],
+    "rules-line-1": [
+      148.487,
+      1015.0,
+      762.026,
+      44.051
+    ],
+    "rules-line-2": [
+      166.435,
+      1072.53,
+      726.131,
+      45.521
+    ],
+    "rules-line-3": [
+      109.876,
+      1131.53,
+      839.249,
+      45.521
+    ],
+    "rules-line-4": [
+      119.553,
+      1190.53,
+      819.894,
+      44.884
+    ],
+    "rules-line-5": [
+      128.704,
+      1249.53,
+      801.591,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 3. When an Ally attacks, you",
+      "baseline": 1049.3,
+      "width": 766.04375,
+      "icon_inline": true
+    },
+    {
+      "text": "may choose another of your Allies whose",
+      "baseline": 1108.3,
+      "width": 729.2669999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "power has not been used this Combat. That Ally",
+      "baseline": 1167.3,
+      "width": 841.9179999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot use their power for the rest of Combat,",
+      "baseline": 1226.3,
+      "width": 823.053,
+      "icon_inline": false
+    },
+    {
+      "text": "and the attack deals +4 life cards of damage.",
+      "baseline": 1285.3,
+      "width": 804.2860000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2-8",
+  "id": "gt-league-l2-8-tag-team-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l2-8-tag-team-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "de27dda2d87385c637acc8edad842970f5c5ae2d408f8b22dbebc0de51577be4",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l2-8-tag-team-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "41115c9d277f53ec91e41ae746f43a481cd6906f7e8894ade7da6673f1344234",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "9cfa42e321c732bc82db63ac14d1f0120607614fb27b205896056402e10b8d5f",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l2-8.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "pan"
+}

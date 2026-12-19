@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      268.943,
+      50.2213,
+      521.113,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.157,
+      1371.0,
+      77.1867,
+      77.0
+    ],
+    "footer-rarity": [
+      777.415,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.214,
+      1392.65,
+      79.871,
+      33.708
+    ],
+    "rules-line-1": [
+      244.195,
+      1013.53,
+      570.609,
+      45.521
+    ],
+    "rules-line-2": [
+      120.729,
+      1073.61,
+      817.542,
+      44.835
+    ],
+    "rules-line-3": [
+      124.441,
+      1132.61,
+      810.117,
+      44.443
+    ],
+    "rules-line-4": [
+      164.695,
+      1190.53,
+      729.61,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +7 stages. For the rest of Combat,",
+      "baseline": 1108.3,
+      "width": 821.338,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat cards and Setups your opponent uses",
+      "baseline": 1167.3,
+      "width": 812.6160000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "gain \"Banish after use.\" Banish after use.",
+      "baseline": 1226.3,
+      "width": 732.6970000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3-8",
+  "id": "gt-league-l3-8-kick-in-the-kisser",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l3-8-kick-in-the-kisser.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "9275f766c704514d7760227b9217312f16aebc6ae4f22bfd240d0d7f41b8395b",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l3-8-kick-in-the-kisser.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "497dc5ff473db5c5a99468a72b6f7976f22cd453b4ec8e7ad4a556d46530e79d",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "460baf0fb7b58c4c94a0a9237d1909d66c3f26ea1c31cdd4d526a389da01882a",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l3-8.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-goku.png"
+  ],
+  "approved_emblem": "goku"
+}

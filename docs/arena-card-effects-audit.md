@@ -6,13 +6,13 @@ Static effect-text coverage, not a claim of complete rules conformance. Numeric 
 
 | Type | Published cards | Explicit handlers | No unrecognized effect text | Printed exceptions remain |
 | --- | ---: | ---: | ---: | ---: |
-| Physical Combat | 820 | 0 | 280 | 540 |
+| Physical Combat | 828 | 0 | 280 | 548 |
 | Dragon Ball | 52 | 52 | 52 | 0 |
-| Setup | 361 | 0 | 67 | 294 |
-| Energy Combat | 553 | 0 | 178 | 375 |
+| Setup | 372 | 0 | 67 | 305 |
+| Energy Combat | 561 | 0 | 178 | 383 |
 | Main Personality | 749 | 0 | 161 | 588 |
-| Event | 330 | 0 | 33 | 297 |
-| Drill | 300 | 0 | 43 | 257 |
+| Event | 339 | 0 | 33 | 306 |
+| Drill | 304 | 0 | 43 | 261 |
 | Battleground | 14 | 0 | 1 | 13 |
 | Location | 18 | 0 | 2 | 16 |
 

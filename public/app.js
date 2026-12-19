@@ -2,9 +2,9 @@ import {renderGatefoldDetail} from './cards/gatefold-detail.js';
 import {characterHTML, styleCharacterPortraits, powerIcon} from './arena-character.js?v=20261212-power-bar';
 import {setupMatchResults} from './arena-results.js?v=20261209-ink-portraits';
 import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20261209';
-import {setupMatchup} from './arena-matchup.js?v=20261214-matchup-sweep';
+import {setupMatchup} from './arena-matchup.js?v=20261215-playmat';
 import {scouterHTML} from './arena-scouter.js?v=20261209-right-rail';
-import {setupTablePowerChoices} from './arena-powers.js?v=20261214-mat-controls';
+import {setupTablePowerChoices} from './arena-powers.js?v=20261215-playmat';
 import {cardViewImage} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck} from './decks/store.js';
@@ -21,8 +21,8 @@ import { setupBattleLog } from './arena-battle-log.js?v=20261210-menu';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
 import { automaticDrawAction, decisionSeat, setupCombatDeclaration, setupTurnConfirmation } from './arena-turn-flow.js?v=20261214-combat-entry';
 import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
-import { afterTableDraws, animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261214-combat-entry';
-import { setupArenaHand } from './arena-hand.js?v=20261209-close-fan';
+import { afterTableDraws, animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261215-playmat';
+import { setupArenaHand } from './arena-hand.js?v=20261215-playmat';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
 const battleLog = setupBattleLog(catalog, cardImage);
@@ -45,7 +45,7 @@ const selfPanelSize = new ResizeObserver(([entry]) => {
   playmat.style.setProperty('--self-panel-height', `${height}px`);
 });
 const renderCombat = setupCombatResponse(send, () => $('switch-seat').click(), cardImage);
-const renderPowers = setupTablePowerChoices(send, () => $('switch-seat').click(), cardImage);
+const powerChoices = setupTablePowerChoices(send, () => $('switch-seat').click(), cardImage);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let room = '', seat = 0, game, practiceGame, socket, selected, openPile, connected = false, reconnectTimer, intentional = false;
 let lobbyDeck = null, pendingLobbyLoad = null, editingLobbyDeck = false;
@@ -95,7 +95,7 @@ function disconnect() {
 }
 function returnToLobby() {
   arenaFullscreen.close();
-  battleLog.close(); renderCombat(null, seat, false);renderPowers(null,seat,false);
+  battleLog.close(); renderCombat(null, seat, false);powerChoices.render(null,seat,false);
   resumeAttempt++; intentional = true; disconnect(); clearArenaSession();
   room = ''; game = practiceGame = null; selected = openPile = null; pendingLobbyLoad = null;
   history.replaceState(null, '', location.pathname + location.search);
@@ -520,7 +520,7 @@ function render() {
   const p=game.players[seat], opponent=game.players[1-seat], playing=game.status==='playing';
   const bothSeats = !!practiceGame && !computerMatch();
   $('switch-seat').textContent = computerMatch() ? (seat === 0 ? 'Control Computer Seat' : 'Resume Computer') : 'Switch Practice Seat';
-  renderCombat(game, seat, bothSeats);renderPowers(game,seat,bothSeats);
+  renderCombat(game, seat, bothSeats);powerChoices.render(game,seat,bothSeats);
   const preparing=['waiting','setup'].includes(game.status);
   $('setup-bar').hidden=!preparing;
 
@@ -532,7 +532,7 @@ function render() {
   let actions = '';
   if (playing) {
     if (game.phase === 'Declare') actions = action('Enter Combat','turnAction','data-combat="true"') + action('Pass','turnAction','data-combat="false"');
-    else if (game.phase === 'Combat') actions = `<button class="arena-command" id="choose-attack" ${blocked?'disabled':''}>Attack</button>` + action('Pass','passAttack');
+    else if (game.phase === 'Combat') actions = action('Pass','passAttack');
     else if (game.phase === 'Draw' && automaticDrawFailed !== `${game.matchId}:${game.turnNumber}:${game.version}`) actions = '<span class="turn-auto-status" role="status">Drawing cards…</span>';
     else actions = action(({Draw:'Draw',Planning:'Continue','Power Up':'Power Up',Discard:'End Turn',Rejuvenation:'End Turn'})[game.phase] || 'Continue');
     if(game.phase==='Power Up'&&p.advancement==='discard') actions += action('Advance','ascend');
@@ -561,6 +561,8 @@ function render() {
   combatDeclaration.sync(game, seat);
   $('concede').disabled = !playing;
   arenaHand.render(p.zones.hand, seat, cardHTML);
+  powerChoices.markHand();
+  layoutDiscardTarget();
   $('search-panel').hidden=!p.searchCards;$('search-cards').innerHTML=p.searchCards?p.searchCards.map(c=>cardHTML(c,seat,'deck')).join(''):'';
   battleLog.render(game, seat); renderInspector(); renderPile(); results.render(game,seat);
   const snapshot = game, viewingSeat = seat;
@@ -595,7 +597,6 @@ function highlightSelectedCard() {
   document.querySelectorAll('[data-card]').forEach(card => card.classList.toggle('selected', card.dataset.card === selected));
 }
 function openArenaCard(key) {
-  if($('attack-picker')?.open)$('attack-picker').close();
   selected = key;
   openPile = null;
   if ($('pile-dialog').open) $('pile-dialog').close();
@@ -706,7 +707,11 @@ document.addEventListener('click', e => {
     return;
   }
   const card = e.target.closest('[data-card]');
-  if (card) { openArenaCard(card.dataset.card); return; }
+  if (card) {
+    if (card.closest('#hand') && powerChoices.discardId()) powerChoices.selectDiscard(card.dataset.card);
+    else openArenaCard(card.dataset.card);
+    return;
+  }
   if (e.target.closest('#view-mp-levels')) {
     const s = getSelected();
     if (s?.zone === 'mp') {
@@ -714,11 +719,6 @@ document.addEventListener('click', e => {
       openPile = {owner: s.owner, zone: 'mp'}; renderPile(); $('pile-dialog').showModal();
     }
     return;
-  }
-  if(e.target.closest('#choose-attack')) {
-    const p=game.players[seat], options=[['mp',p.personalities.slice(p.level-1,p.level)],['hand',p.zones.hand],['allies',p.zones.allies],['noncombat',p.zones.noncombat],['drills',p.zones.drills]];
-    $('attack-options').innerHTML=options.flatMap(([zone,cards])=>cards.filter(c=>attackPower(c,zone)||p.cardPowers?.[c.uid]?.actions.some(a=>!a.reason)).map(c=>cardHTML(c,seat,zone).replace('data-movable="true"',''))).join('')||'<p>No attacks available. You can use a card power or pass.</p>';
-    $('attack-picker').showModal(); return;
   }
   const action = e.target.closest('[data-action]');
   if (action && !action.disabled) {
@@ -789,13 +789,12 @@ function cancelCardDrag({returnToHand = false} = {}) {
   animation.finished.catch(()=>{}).finally(()=>{ghost.remove();if(dragging?.card!==d.card)d.card.classList.remove('is-dragging-from-hand');});
  } else { d?.ghost?.remove(); d?.card?.classList.remove('is-dragging-from-hand'); }
  dragging=null;
+ $('power-response').classList.remove('is-ready');
  $('arena-play-target').hidden=true;
  $('arena-play-target').classList.toggle('is-ready',false);
 }
-function showPlayTarget(d, makeRoom = true) {
- const target=$('arena-play-target');
- $('play-target-damage').textContent = d.combat?.preview || '';
- const hand = d.hand || $('hand');
+function positionHandTarget(target, makeRoom, mat = null) {
+ const hand = $('hand');
  const topEdge = window.visualViewport?.offsetTop || 0;
  const leftEdge = window.visualViewport?.offsetLeft || 0;
  const viewportHeight = window.visualViewport?.height || innerHeight;
@@ -810,13 +809,25 @@ function showPlayTarget(d, makeRoom = true) {
  const bottom = Math.min(handRect.top - 18, topEdge + viewportHeight * .8);
  const height = Math.min(340, Math.max(72, bottom - topEdge - 14));
  const left = Math.max(leftEdge + 16, Math.min(leftEdge + viewportWidth - width - 16, handRect.left + (handRect.width - width) / 2));
- target.style.left = `${left}px`; target.style.top = `${Math.max(topEdge + 12, bottom - height)}px`;
- target.style.width = `${width}px`; target.style.height = `${height}px`;
- target.hidden=false;
- d.targetRect=target.getBoundingClientRect();
+ const bounds = mat?.getBoundingClientRect();
+ target.style.left = (left - (bounds?.left || 0)) + 'px';
+ target.style.top = (Math.max(topEdge + 12, bottom - height) - (bounds?.top || 0)) + 'px';
+ target.style.width = width + 'px'; target.style.height = height + 'px';
+}
+function layoutDiscardTarget() {
+ if (!powerChoices.discardId()) return;
+ const panel = $('power-response');
+ positionHandTarget(panel, false, panel.parentElement);
+}
+function showPlayTarget(d, makeRoom = true) {
+ const target = $(d.discardId ? 'power-response' : 'arena-play-target');
+ if (!d.discardId) $('play-target-damage').textContent = d.combat?.preview || '';
+ positionHandTarget(target, makeRoom, d.discardId ? target.parentElement : null);
+ target.hidden = false;
+ d.targetRect = target.getBoundingClientRect();
 }
 function insidePlayTarget(d,x,y) {
- const r=d.targetRect;
+ const r=d.discardId ? $('power-response').getBoundingClientRect() : d.targetRect;
  return !!r && x>=r.left && x<=r.right && y>=r.top && y<=r.bottom;
 }
 document.addEventListener('dragstart',e=>{if(e.target.closest('[data-card]'))e.preventDefault();});
@@ -830,16 +841,17 @@ document.addEventListener('pointerdown',e=>{
  const c=e.target.closest('[data-movable]');if(!c||e.button!==0)return;
  const hand=c.closest('#hand'), canMove=['playing','setup'].includes(game?.status);
  const touchHand=hand && (e.pointerType==='touch'||e.pointerType==='pen');
- if(touchHand)arenaHand.previewCard(c);
+ if(touchHand)arenaHand.previewAt(e.clientX);
  if(!hand&&!canMove)return;
  const [owner,from,uid]=c.dataset.card.split(':');if(+owner!==seat||['mp','mastery','sensei'].includes(from))return;
  const handCard=from==='hand' && game.players[seat].zones.hand.find(card=>card.uid===uid);
- const play=handCard && game.status==='playing' ? cardPlayPlan(handCard) : null;
+ const discardId = handCard && powerChoices.discardId();
+ const play=handCard && game.status==='playing' ? discardId || cardPlayPlan(handCard) : null;
  const combat=handCard && combatAction(handCard, from);
 
- dragging={key:c.dataset.card,startX:e.clientX,startY:e.clientY,startTime:e.timeStamp,card:c,pointer:e.pointerId,play,combat,
+ dragging={key:c.dataset.card,startX:e.clientX,startY:e.clientY,startTime:e.timeStamp,card:c,pointer:e.pointerId,play,combat,discardId,
   viewportWidth:innerWidth,landscape:innerWidth>innerHeight,
-  hand,canMove,touchHand,scrub:touchHand && hand.hasAttribute('data-hand-fits'),startScroll:hand?.scrollLeft};
+  hand,canMove:canMove && !(hand && game.pendingPower && !discardId),touchHand,scrub:touchHand && hand.hasAttribute('data-hand-fits'),startScroll:hand?.scrollLeft};
 });
 document.addEventListener('pointermove',e=>{
  const d=dragging;if(!d||e.pointerId!==d.pointer)return;
@@ -877,7 +889,7 @@ document.addEventListener('pointermove',e=>{
  if (d.play) {
   const ready = insidePlayTarget(d, d.x, d.y);
   if (ready !== d.ready) {
-   $('arena-play-target').classList.toggle('is-ready', ready);
+   $(d.discardId ? 'power-response' : 'arena-play-target').classList.toggle('is-ready', ready);
    d.ready = ready;
   }
  }
@@ -894,6 +906,10 @@ document.addEventListener('pointerup',e=>{
  cancelCardDrag({returnToHand:!!d.play && !plays});
  if(!d.ghost || d.browsing)return;
  const [owner,from,uid]=d.key.split(':');if(+owner!==seat)return;
+ if(d.discardId){
+  if(plays && powerChoices.discardId()===d.discardId)powerChoices.selectDiscard(d.key,true);
+  return;
+ }
  if(d.play){if(plays)send(d.combat?.action || {type:'play',uid});return;}
  if(!z||+z.dataset.owner!==seat)return;
  const fixed=['mp','mastery','sensei'].includes(from);
@@ -926,10 +942,12 @@ function resizeCardDrag() {
  if (!window.visualViewport || innerWidth !== d.viewportWidth || (innerWidth > innerHeight) !== d.landscape) cancelCardDrag();
  else if (d.ghost && d.play) showPlayTarget(d, false);
 }
+new ResizeObserver(layoutDiscardTarget).observe($('hand'));
+window.addEventListener('scroll', layoutDiscardTarget, {passive:true});
+window.addEventListener('resize',layoutDiscardTarget);
 window.addEventListener('resize',resizeCardDrag);
 window.visualViewport?.addEventListener('resize',resizeCardDrag);
 $('room-form').onsubmit = e => { e.preventDefault(); join(true); };
-$('close-attack-picker').onclick=()=>$('attack-picker').close();
 $('join-form').onsubmit = e => { e.preventDefault(); join(false); };
 $('practice').onclick = practice;
 $('switch-seat').onclick = () => { if (!practiceGame) return; clearTimeout(computerTimer); computerPausedAt = null; hidePileCount(); battleLog.close(); seat = 1 - seat; selected = null; game = view(practiceGame, seat); practiceStatus(); render(); };

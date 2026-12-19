@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      183.339,
+      44.5,
+      692.323,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      167.75,
+      1374.79,
+      88.0,
+      69.4248
+    ],
+    "footer-rarity": [
+      781.151,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      840.951,
+      1392.65,
+      72.398,
+      33.708
+    ],
+    "rules-line-1": [
+      141.222,
+      1013.53,
+      776.556,
+      45.913
+    ],
+    "rules-line-2": [
+      136.642,
+      1072.53,
+      785.715,
+      45.913
+    ],
+    "rules-line-3": [
+      122.408,
+      1131.53,
+      814.184,
+      45.913
+    ],
+    "rules-line-4": [
+      155.777,
+      1190.53,
+      747.446,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 0. Physical and energy attack",
+      "baseline": 1049.3,
+      "width": 779.6921555438595,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 5 stages. DAMAGE: 10 life cards. This",
+      "baseline": 1108.3,
+      "width": 788.067,
+      "icon_inline": false
+    },
+    {
+      "text": "is also an Energy Combat card. Your opponent",
+      "baseline": 1167.3,
+      "width": 816.5849999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot use Endurance against this attack.",
+      "baseline": 1226.3,
+      "width": 750.5329999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1-8",
+  "id": "gt-league-l1-8-dragon-electric-torture",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l1-8-dragon-electric-torture.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "512bcdd3306e3a4536f92212dcfdfffad6de9106fe3d704c4519453a27b68703",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l1-8-dragon-electric-torture.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "5c5895378dff187adff08219f49e0758ddd9ec09f0d19cb0e7cede7e0818fd87",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "4c83aa1b23ed079a843471347aa112cec2e6d62705ec0b41aa341b0c93f22724",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l1-8.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-shenron.png"
+  ],
+  "approved_emblem": "shenron"
+}

@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      209.278,
+      44.5,
+      640.444,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      776.858,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.658,
+      1392.65,
+      80.984,
+      33.708
+    ],
+    "rules-line-1": [
+      156.772,
+      1014.61,
+      745.457,
+      44.443
+    ],
+    "rules-line-2": [
+      125.779,
+      1072.53,
+      807.442,
+      45.521
+    ],
+    "rules-line-3": [
+      103.729,
+      1131.53,
+      851.542,
+      44.884
+    ],
+    "rules-line-4": [
+      99.0595,
+      1190.53,
+      860.881,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. POWER: At the end of your",
+      "baseline": 1049.3,
+      "width": 747.005,
+      "icon_inline": false
+    },
+    {
+      "text": "turn, play the top 2 Non-Combat cards in your",
+      "baseline": 1108.3,
+      "width": 808.451,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile that are neither Limit 1 per deck nor",
+      "baseline": 1167.3,
+      "width": 853.433,
+      "icon_inline": false
+    },
+    {
+      "text": "named \"Scientific Repatching\". Banish after use.",
+      "baseline": 1226.3,
+      "width": 864.3109999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L6-8",
+  "id": "league-l6-8-scientific-repatching",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l6-8-scientific-repatching.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "47b8ac41d6381eb1abb82c33e09922c61bead3901d05c2c0f9e87e70f4394455",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l6-8-scientific-repatching.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "fba450b6a2af5979cd7b5e83ffc9e3486922d29719f89d7ea8afd46168a345a0",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "3574aefbc4a537450869096aa99d3e5a055b0d84c587880cb16a77ab4645d070",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "z-l6-8.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

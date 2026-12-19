@@ -1,8 +1,9 @@
 import {test, expect} from '@playwright/test';
 
-test.use({viewport:{width:390, height:844}, hasTouch:true, reducedMotion:'reduce'});
+test.use({viewport:{width:390, height:844}, hasTouch:true});
 
 test.beforeEach(async ({page}) => {
+  await page.emulateMedia({reducedMotion:'reduce'});
   await page.route('**/assets/cards/**', r => r.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="1484"><rect width="1060" height="1484" fill="#803042"/></svg>'}));
 });
 
@@ -52,7 +53,7 @@ test('a finger can preview every card in a visible hand without opening or playi
   await expect(page.locator('#card-zoom')).toBeVisible();
 });
 
-test('the default board keeps raised cards clear of the portraits above its slim corner panels', async ({page}) => {
+test('the default board fans cards on the bottom rim and shows a separate readable card above the hand', async ({page}) => {
   await page.goto('/arena/');
   await expect(page.locator('html')).toHaveAttribute('data-site-variant', 'v3');
   await page.locator('#practice').click();
@@ -99,10 +100,12 @@ test('the default board keeps raised cards clear of the portraits above its slim
     for (const [index, key] of ['Home', 'ArrowRight', 'End'].entries()) {
       await page.keyboard.press(key);
       await expect.poll(() => cards.nth(index).evaluate(card => {
-        const rect = card.getBoundingClientRect(), hand = card.closest('#hand').getBoundingClientRect();
-        const portrait = card.closest('.shared-playmat').querySelector('.player-field:not(.opponent) .character-avatar').getBoundingClientRect();
-        return new DOMMatrix(getComputedStyle(card).transform).a > 1.14 && rect.bottom < portrait.top &&
-          Math.min(rect.top - hand.top, hand.bottom - rect.bottom, rect.left - hand.left, hand.right - rect.right) >= 1;
+        const hand = card.closest('#hand').getBoundingClientRect();
+        const mat = card.closest('.shared-playmat').getBoundingClientRect();
+        const reader = document.querySelector('#hand-preview'), preview = reader.getBoundingClientRect();
+        return !reader.hidden && reader.querySelector('img').src === card.querySelector('img').src &&
+          preview.height > hand.height && preview.bottom <= hand.top + 20 &&
+          Math.abs(hand.bottom - mat.bottom) < 16;
       })).toBe(true);
     }
   }
@@ -154,4 +157,32 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
 
   await page.getByRole('button', {name:'Continue', exact:true}).click();
   await expect(page.getByRole('button', {name:'Power Up', exact:true})).toBeVisible();
+});
+
+test('play an attack directly from the hand or use the red combat Pass', async ({page}) => {
+  await page.goto('/arena/');
+  await page.evaluate(async () => {
+    const {newGame,addPlayer,act} = await import('/game.js');
+    const {practiceDeck} = await import('/practice-deck.js');
+    const {catalog} = await import('/cards/catalog.js');
+    const game = newGame();
+    addPlayer(game,'a','Goku'); addPlayer(game,'b','Vegeta');
+    for (let seat=0;seat<2;seat++) act(game,seat,{type:'load',deck:practiceDeck(Boolean(seat))});
+    act(game,0,{type:'start'}); act(game,0,{type:'ready'}); act(game,1,{type:'ready'});
+    game.phase='Combat'; game.combatActor=0;
+    game.players[0].zones.hand=[{...catalog.find(card=>card.id==='frieza-005-red-energy-disk'),uid:crypto.randomUUID()}];
+    sessionStorage.setItem('score-arena-session-v1',JSON.stringify({kind:'practice',game,seat:0,version:1}));
+  });
+  await page.reload();
+  const commands=page.locator('#turn-bar .turn-commands button');
+  await expect(commands).toHaveCount(1);
+  await expect(commands).toHaveText('Pass');
+  await expect(commands).toHaveCSS('background-color','rgb(202, 16, 51)');
+  const card=page.locator('#hand .card'), rect=await card.boundingBox();
+  const x=rect.x+rect.width/2,y=rect.y+rect.height/3;
+  await page.mouse.move(x,y);await page.mouse.down();await page.mouse.move(x,y-45,{steps:5});
+  const target=page.locator('#arena-play-target');await expect(target).toBeVisible();
+  const drop=await target.boundingBox();
+  await page.mouse.move(drop.x+drop.width/2,drop.y+drop.height/2);await page.mouse.up();
+  await expect.poll(()=>page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.pendingAttack?.name)).toBe('Red Energy Disk');
 });

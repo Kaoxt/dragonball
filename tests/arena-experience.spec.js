@@ -89,7 +89,9 @@ for(const width of [320,390,1440])test(`character HUD, card proportions and neut
    const fan=hand.getBoundingClientRect();
    return [...hand.querySelectorAll('.card')].map(card=>{
      const r=card.getBoundingClientRect();
-     return r.left>=fan.left-1 && r.right<=fan.right+1 && r.top>=fan.top-1 && r.bottom<=fan.bottom+1;
+     const visibleHeight=Math.min(r.bottom,fan.bottom)-Math.max(r.top,fan.top);
+     return r.left>=fan.left-1 && r.right<=fan.right+1 && visibleHeight>=fan.height*.65 &&
+       r.bottom>fan.bottom && card.offsetHeight<card.offsetWidth*1.4;
    });
  });
  expect(bounds).toEqual([true,true,true]);
@@ -148,10 +150,10 @@ test('the turn lights the acting player’s panel and long usernames fit both si
   }
   const hand=await page.locator('.opponent-hand-backs').boundingBox(),hud=await badges.first().boundingBox();
   expect(hand.y>=hud.y+hud.height-1 || hand.x+hand.width<=hud.x+1).toBe(true);
-  const self=await badges.last().boundingBox();
-  for(const card of await page.locator('#hand .card').all()){
-   const c=await card.boundingBox();expect(c.y+c.height).toBeLessThanOrEqual(self.y+1);
-  }
+  const fan=await page.locator('#hand').boundingBox(), mat=await page.locator('.shared-playmat').boundingBox();
+  expect(Math.abs(fan.y+fan.height-mat.y-mat.height)).toBeLessThan(16);
+  expect(await page.locator('.player-field:not(.opponent) .player-meta').evaluate(el=>Number(getComputedStyle(el).zIndex)))
+   .toBeGreaterThan(await page.locator('.player-hand').evaluate(el=>Number(getComputedStyle(el).zIndex)));
   if(width===390 || width===960) await page.locator('.shared-playmat').screenshot({path:testInfo.outputPath(`turn-panel-${width}.png`),animations:'disabled'});
  }
  await page.locator('#battle-log-toggle').click();await page.locator('#arena-settings-tab').click();

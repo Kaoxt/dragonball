@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      349.73,
+      50.2213,
+      359.54,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      167.75,
+      1374.79,
+      88.0,
+      69.4248
+    ],
+    "footer-rarity": [
+      782.476,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.276,
+      1392.65,
+      69.748,
+      33.708
+    ],
+    "rules-line-1": [
+      191.204,
+      1013.53,
+      676.592,
+      36.162
+    ],
+    "rules-line-2": [
+      151.686,
+      1072.53,
+      755.629,
+      45.521
+    ],
+    "rules-line-3": [
+      116.675,
+      1131.53,
+      825.65,
+      45.521
+    ],
+    "rules-line-4": [
+      204.189,
+      1190.53,
+      650.622,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: If \"Shenron\" is in",
+      "baseline": 1049.3,
+      "width": 680.414,
+      "icon_inline": false
+    },
+    {
+      "text": "your MP's title, attach this card to your MP.",
+      "baseline": 1108.3,
+      "width": 757.834,
+      "icon_inline": false
+    },
+    {
+      "text": "While attached, your attacks deal +2 life cards",
+      "baseline": 1167.3,
+      "width": 827.4629999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage and your MP gains +1 PUR.",
+      "baseline": 1226.3,
+      "width": 653.7090000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1-7",
+  "id": "gt-league-l1-7-icicle-claws",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l1-7-icicle-claws.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "ae9d6bed128465660b94c724b4fa709d8233db44053c43a39278f83aa75fe069",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l1-7-icicle-claws.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "794f1b46a7022756385aa842113904a410ecb822db0af38e1895f866a036e709",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "cb04d62849eb6ba32894ede286bdb26d1688d672b5619c6bb9fb8ac214301464",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l1-7.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-shenron.png"
+  ],
+  "approved_emblem": "shenron"
+}

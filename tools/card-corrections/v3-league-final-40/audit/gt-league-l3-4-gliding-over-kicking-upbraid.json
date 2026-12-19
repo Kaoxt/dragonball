@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      48.085,
+      760.0,
+      61.83
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.157,
+      1371.0,
+      77.1867,
+      77.0
+    ],
+    "footer-rarity": [
+      776.461,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.261,
+      1392.65,
+      81.779,
+      33.708
+    ],
+    "rules-line-1": [
+      240.422,
+      1013.53,
+      578.155,
+      45.521
+    ],
+    "rules-line-2": [
+      152.362,
+      1073.61,
+      754.277,
+      44.835
+    ],
+    "rules-line-3": [
+      147.192,
+      1131.53,
+      764.616,
+      45.521
+    ],
+    "rules-line-4": [
+      113.196,
+      1190.53,
+      832.608,
+      44.884
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. Choose one of your",
+      "baseline": 1108.3,
+      "width": 756.8049999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Non-Combat cards in play. Your",
+      "baseline": 1167.3,
+      "width": 766.507,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent cannot use it for the rest of this turn.",
+      "baseline": 1226.3,
+      "width": 835.695,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3-4",
+  "id": "gt-league-l3-4-gliding-over-kicking-upbraid",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l3-4-gliding-over-kicking-upbraid.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "500c899566c3552cfc916899dfd844b55d31ed497b9b3da7cbc7ab7fb6a880ef",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l3-4-gliding-over-kicking-upbraid.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "8c8d0fed3e7b5863683d6b8494a7e8f9374d08b946961c593c9c1b550bf01eae",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "4025ec4e9edcb330d2d470308dafffbab6402d309284df4e35b8be8ca6f6073b",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l3-4.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-goku.png"
+  ],
+  "approved_emblem": "goku"
+}

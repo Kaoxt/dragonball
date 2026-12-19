@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      345.815,
+      51.6409,
+      367.369,
+      54.7182
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.157,
+      1371.0,
+      77.1867,
+      77.0
+    ],
+    "footer-rarity": [
+      777.415,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.214,
+      1392.65,
+      79.871,
+      33.708
+    ],
+    "rules-line-1": [
+      207.242,
+      1022.11,
+      644.516,
+      34.8939
+    ],
+    "rules-line-2": [
+      113.231,
+      1081.11,
+      832.537,
+      34.596
+    ],
+    "rules-line-3": [
+      89.0439,
+      1140.11,
+      880.912,
+      34.8939
+    ],
+    "rules-line-4": [
+      105.597,
+      1199.11,
+      847.806,
+      34.8939
+    ],
+    "rules-line-5": [
+      196.537,
+      1258.11,
+      665.926,
+      34.596
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards. You may discard a card from your hand",
+      "baseline": 1108.3,
+      "width": 1099.4619999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "that can perform an attack to add its base damage to this attack.",
+      "baseline": 1167.3,
+      "width": 1161.3,
+      "icon_inline": false
+    },
+    {
+      "text": "This effect cannot add more than +20 life cards and/or stages.",
+      "baseline": 1226.3,
+      "width": 1118.2779999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Banish 2 cards from your opponent's discard pile.",
+      "baseline": 1285.3,
+      "width": 879.942,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3-6",
+  "id": "gt-league-l3-6-in-your-face",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l3-6-in-your-face.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "5ec96b5376d6c7933eb313499ae917fba3d9981e9f45e946ae1887039514b47a",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l3-6-in-your-face.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "9fe33375d00fec4656eb50dc743857e4c4f67408b7acc98c37ff578b80ebda16",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "ca54bb4edcda27a3b593e243f52acd6169481362acc93dfa6b6352ba5306ff38",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l3-6.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-goku.png"
+  ],
+  "approved_emblem": "goku"
+}

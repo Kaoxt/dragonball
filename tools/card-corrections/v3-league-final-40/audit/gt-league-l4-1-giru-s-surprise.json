@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      309.896,
+      44.5,
+      439.208,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.636,
+      1371.0,
+      76.2274,
+      77.0
+    ],
+    "footer-rarity": [
+      781.39,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      841.19,
+      1392.65,
+      71.921,
+      33.708
+    ],
+    "rules-line-1": [
+      182.996,
+      1014.61,
+      693.007,
+      44.443
+    ],
+    "rules-line-2": [
+      148.55,
+      1072.53,
+      761.901,
+      45.521
+    ],
+    "rules-line-3": [
+      171.236,
+      1131.53,
+      716.527,
+      44.884
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: All players reveal",
+      "baseline": 1049.3,
+      "width": 696.8290000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "their hands and discard every card in them",
+      "baseline": 1108.3,
+      "width": 764.204,
+      "icon_inline": false
+    },
+    {
+      "text": "with \"Limit 1 per deck\" in its card power.",
+      "baseline": 1167.3,
+      "width": 718.8790000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L4-1",
+  "id": "gt-league-l4-1-giru-s-surprise",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l4-1-giru-s-surprise.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "ff220132416ba86dca816d798a31e01799f6e85c27a58885d7d70113989626e2",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l4-1-giru-s-surprise.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "62b7cee51c68b8f4c959b3657e8bc004305060a734a85aeb5d4fc877f3bf03ce",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "9d4dbcd9055c89bba526f26a36a357b84521e61d64a5be49a75e66f71a8e3ab3",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l4-1.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-giru.png"
+  ],
+  "approved_emblem": "giru"
+}

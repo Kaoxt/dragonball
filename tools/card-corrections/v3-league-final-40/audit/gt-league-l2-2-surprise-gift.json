@@ -1,0 +1,105 @@
+{
+  "bounds": {
+    "card-title": [
+      343.277,
+      44.5,
+      372.445,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.99,
+      1373.02,
+      75.52,
+      72.96
+    ],
+    "footer-rarity": [
+      778.607,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      838.407,
+      1392.65,
+      77.486,
+      33.708
+    ],
+    "rules-line-1": [
+      249.637,
+      1012.11,
+      559.727,
+      46.305
+    ],
+    "rules-line-2": [
+      171.359,
+      1073.61,
+      716.282,
+      44.443
+    ],
+    "rules-line-3": [
+      187.063,
+      1131.53,
+      684.873,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "(Limit 1 per deck.) Endurance 2.",
+      "baseline": 1049.3,
+      "width": 561.3439999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: Your MP and your opponent's MP",
+      "baseline": 1108.3,
+      "width": 719.3689999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "each advance 1 level. Banish after use.",
+      "baseline": 1167.3,
+      "width": 687.96,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2-2",
+  "id": "gt-league-l2-2-surprise-gift",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l2-2-surprise-gift.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "549128844a93ec21ebd92ec1c9682e7c6f844c31379ba7ab13aa15d01489ff2b",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l2-2-surprise-gift.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "82fa9a62a22c2ccee02c2c8929778a3204486c50dad7ef6f3f2f0ca73927c26c",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "f6fff539ced83a840cfc01f00b5d68945cb1290c3552e9f5659c0e9413c2eba9",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l2-2.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "pan"
+}

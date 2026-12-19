@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      293.635,
+      44.5,
+      471.729,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      167.75,
+      1374.79,
+      88.0,
+      69.4248
+    ],
+    "footer-rarity": [
+      781.92,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      841.719,
+      1392.65,
+      70.861,
+      33.708
+    ],
+    "rules-line-1": [
+      240.422,
+      1013.53,
+      578.155,
+      45.521
+    ],
+    "rules-line-2": [
+      176.553,
+      1072.53,
+      705.894,
+      45.913
+    ],
+    "rules-line-3": [
+      205.095,
+      1131.53,
+      648.809,
+      45.521
+    ],
+    "rules-line-4": [
+      160.309,
+      1191.85,
+      738.381,
+      44.5954
+    ],
+    "rules-line-5": [
+      158.864,
+      1249.53,
+      741.272,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. You may discard",
+      "baseline": 1108.3,
+      "width": 709.912,
+      "icon_inline": false
+    },
+    {
+      "text": "one of your Allies to have this attack",
+      "baseline": 1167.3,
+      "width": 651.3080000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +5 stages. If your opponent owns the",
+      "baseline": 1226.3,
+      "width": 741.2230000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "discarded Ally, this attack is unstoppable.",
+      "baseline": 1285.3,
+      "width": 744.3590000000002,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1-2",
+  "id": "gt-league-l1-2-bowling-for-pan",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l1-2-bowling-for-pan.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "ddc5c24cb3913581e82f9ca6c79c1e25bb2c692d156f3c540b502a928fd1c0da",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l1-2-bowling-for-pan.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "1511213b7d0e434985429db26bb176357f9a05d7eef8d4f57400c791eb5895cb",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "bfba422ad6c3294bf0203f2a182272f01593cf57257c8fa6b19c3078d446be3c",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l1-2.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-shenron.png"
+  ],
+  "approved_emblem": "shenron"
+}

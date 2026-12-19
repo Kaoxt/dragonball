@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      51.4273,
+      760.0,
+      55.1453
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.157,
+      1371.0,
+      77.1867,
+      77.0
+    ],
+    "footer-rarity": [
+      798.323,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      858.123,
+      1392.65,
+      38.054,
+      33.708
+    ],
+    "rules-line-1": [
+      204.375,
+      1022.11,
+      650.251,
+      34.8939
+    ],
+    "rules-line-2": [
+      98.8864,
+      1081.11,
+      861.227,
+      34.8939
+    ],
+    "rules-line-3": [
+      92.7865,
+      1140.11,
+      873.427,
+      34.596
+    ],
+    "rules-line-4": [
+      137.065,
+      1199.11,
+      784.87,
+      34.596
+    ],
+    "rules-line-5": [
+      154.419,
+      1258.11,
+      750.163,
+      34.8939
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 859.3171555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 10 life cards and 2 stages. You may banish any number",
+      "baseline": 1108.3,
+      "width": 1135.722,
+      "icon_inline": false
+    },
+    {
+      "text": "of Goku Named cards from your discard pile for +1 life card each.",
+      "baseline": 1167.3,
+      "width": 1152.3329999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: If used by Goku, search your Life Deck and/or discard",
+      "baseline": 1226.3,
+      "width": 1036.742,
+      "icon_inline": false
+    },
+    {
+      "text": "pile for up to 2 Allies and play them at 5 stages above 0.",
+      "baseline": 1285.3,
+      "width": 990.6329999999998,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3",
+  "id": "gt-league-l3-goku-s-dimension-breaker",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-league-l3-goku-s-dimension-breaker.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "e5a98490d3005807e404e491747839d458dd3ed2cd964cb2559c5f8cc0beec78",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-league-l3-goku-s-dimension-breaker.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "3c7ea896417dfb70b17c9801ccf335917017d8bd6952718f82351585b56194c4",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "6ff3055c90215fb6e01b996082f87a6b68e0ec97154ce90a3278b719fcf2ac78",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "gt-l3.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-goku.png"
+  ],
+  "approved_emblem": "goku"
+}

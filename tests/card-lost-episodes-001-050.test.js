@@ -1,3 +1,4 @@
+import {beforeStarburst} from './helpers/pre-gt-inline-starburst.js';
 import assert from 'node:assert/strict';
 import {gunzipSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
@@ -70,7 +71,7 @@ test('every Lost Episodes master, illustration, print review and both lossless e
       assert.equal(file.sha256, proof.sha256);
       assert.ok(proof.native_png_pixel_match);
       assert.equal(version, file.sha256.slice(0,12));
-      const bytes = readFileSync('public' + path);
+      const bytes = beforeStarburst('public' + path);
       assert.equal(bytes.length, proof.bytes);
       assert.equal(digest(bytes),file.sha256);
       assert.equal(bytes.toString('ascii',8,16),'WEBPVP8L');

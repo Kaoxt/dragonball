@@ -72,6 +72,7 @@ test('all new printed Personalities expose their stage charts and the complete O
 
 test('all native front links resolve and the approved images match the historical footer-only changes', () => {
   const output = execFileSync(process.env.ARTWORK_PYTHON || 'python3',
-    ['tools/deployment/verify_shadow_emblem.py'], {encoding:'utf8'});
+    ['tools/deployment/verify_shadow_emblem.py',
+      '--before', 'tools/card-corrections/gt-inline-starburst/integration-files.json'], {encoding:'utf8'});
   assert.match(output, /Verified 333 cards, 786 lossless exports and 506 footer-only image replacements/);
 });

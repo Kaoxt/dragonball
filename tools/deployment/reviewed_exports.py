@@ -1,5 +1,6 @@
 """Check a combined GT release against its card inventory, source artwork and published catalog."""
 import csv
+import gzip
 import hashlib
 import json
 import re
@@ -24,14 +25,33 @@ def indexed(rows, key):
     return result
 
 
-def verify_reviewed_exports(root, package):
+def revision_reader(root, revisions):
+    """Read release bytes and verify each historical transition, newest first."""
+    histories = [indexed(json.loads((root / file).read_bytes()), "path") for file in revisions]
+    def source_bytes(path):
+        data = (root / path).read_bytes()
+        for history in histories:
+            if path not in history:
+                continue
+            row = history[path]
+            require(hashlib.sha256(data).hexdigest() == row["after_sha256"], "Incorrect subsequent revision for " + path)
+            data = (root / row["before_file"]).read_bytes()
+            if row["before_encoding"] == "gzip":
+                data = gzip.decompress(data)
+            require(hashlib.sha256(data).hexdigest() == row["before_sha256"], "Incorrect previous revision for " + path)
+        return data
+    return source_bytes
+
+
+def verify_reviewed_exports(root, package, revisions=()):
+    source_bytes = revision_reader(root, revisions)
     package = Path(package).resolve()
     read = lambda file: json.loads((package / file).read_bytes())
     patches = indexed(read("site/catalog-image-patch.json"), "id")
     records = indexed(read("site/catalog-records-if-missing.json"), "id")
     audits = indexed(read("site/export-audit.json"), "id")
     old_files = indexed(read("integration-files.json"), "path")
-    source = (root / "public/cards/catalog.js").read_text()
+    source = source_bytes("public/cards/catalog.js").decode()
     catalog = indexed(json.loads(source.removeprefix("export const catalog = ").strip().removesuffix(";")), "id")
     require(patches.keys() == records.keys() == audits.keys(), "Inconsistent card identities")
     with (package / "review/Included-cards.csv").open(encoding="utf-8-sig", newline="") as inventory:
@@ -68,7 +88,7 @@ def verify_reviewed_exports(root, package):
             if fix:
                 info = fix["versions"][field]
                 require((path, digest, proof["dimensions"]) == (info["path"], info["after"], info["dimensions"]), card_id)
-            data = (root / path).read_bytes()
+            data = source_bytes(path)
             require(hashlib.sha256(data).hexdigest() == digest and data[8:16] == b"WEBPVP8L", path)
             scale = DIMENSIONS[field]
             dims = (1060 * scale, 1484 * scale)

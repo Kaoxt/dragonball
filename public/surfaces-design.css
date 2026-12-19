@@ -188,7 +188,7 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
  /* News and forum actions share the Arena command face, border and interaction states. */
  .arena-table-page :is(
   #create,#join-form button,.arena-fullscreen-toggle,#start-practice-match,[data-action="start"],[data-action="flipFirst"],
-  [data-action="ready"],[data-action="turnAction"]:not([data-combat="false"]),[data-action="ascend"],
+  [data-action="ready"],[data-action="turnAction"],[data-action="passAttack"],[data-action="ascend"],
   #search-panel [data-action="shuffle"],#deck-form [type="submit"],[data-confirm-sensei],
   [data-confirm-turn],#inspect .primary,#power-response [type="submit"],#use-endurance,#take-hit,
   .results-proceed,.matchup-skip
@@ -205,7 +205,7 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
   #setup-bar .arena-command,#search-panel [data-action="shuffle"],.table-management button,
   #deck-form .toolbar button,.sensei-setup-actions button,.turn-confirm-actions button,
   #inspect button,#power-response button,#combat-response button,#defense-picker button,
-  #close-attack-picker,.matchup-skip,#arena-results button,[data-edit-power]
+  .matchup-skip,#arena-results button,[data-edit-power]
  ),
  html:root[data-site-design=v2] body.community-page main .forum-shell :is(#new-topic,.forum-reply-shortcut):not([hidden]),
  html:root[data-site-design=v2] body.home-page main .forum-shell .story-comments {
