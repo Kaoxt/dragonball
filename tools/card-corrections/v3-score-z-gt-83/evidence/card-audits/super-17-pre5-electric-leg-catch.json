@@ -1,0 +1,126 @@
+{
+  "id": "super-17-pre5-electric-leg-catch",
+  "number": "Pre5",
+  "svg_sha256": "12372278e1f8aad88f7006fce09e2a929d244ae970f3f1621c55b4e28c242b95",
+  "art_sha256": "a0ec1f35a38fbb1a68c4b93113b6237a37d54986c2ab26c249151dce3561e44a",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Stops a",
+      "baseline": 1049.3,
+      "width": 472.685,
+      "icon_inline": true,
+      "leading_inline_symbol": "starburst",
+      "inline_stop_icon": true
+    },
+    {
+      "text": "physical attack. If a Villain uses this card, move",
+      "baseline": 1108.3,
+      "width": 850.346,
+      "icon_inline": false
+    },
+    {
+      "text": "the bottom 3 cards of your discard pile to the",
+      "baseline": 1167.3,
+      "width": 802.473,
+      "icon_inline": false
+    },
+    {
+      "text": "bottom of your Life Deck and gain 3 stages.",
+      "baseline": 1226.3,
+      "width": 770.476,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "new_visible_bounds": [
+      586.778,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "first_capital": "S",
+    "position_change_display_pixels": [
+      -68,
+      0
+    ]
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "bytes": 1519468,
+      "sha256": "b08f9e2104c0ebe2a362aee0f716ca6a53547ab844a38c48ac53f5357a2091a4",
+      "before_sha256": "e6c91952cf4aaac9e57f14900d85fd89e74c49c65498f7dd487a54c11763fe9e",
+      "decoded_rgb_sha256": "19f91335d43eecca7d8d331526d2457363329d7d2374a5f1512c690f6160eb1a",
+      "mask_xyxy_exclusive": [
+        220,
+        1007,
+        840,
+        1064
+      ],
+      "changed_bbox_xyxy_inclusive": [
+        224,
+        1011,
+        834,
+        1058
+      ],
+      "changed_pixels": 13204,
+      "outside_mask_changed_pixels": 0,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "bytes": 4940506,
+      "sha256": "b512af58d3ec32b7c3d61d96b517098dd0bcae07bd9ced6f15eeee9d43404411",
+      "before_sha256": "1ccddddeacc8ef2f163aa509753de72e2136ae99a648f80a8264baaf58048563",
+      "decoded_rgb_sha256": "9e47ce99c1bf2a6b99fe1082c0f18dd92581fca94d41ae1f08aed5bc001ce33e",
+      "mask_xyxy_exclusive": [
+        440,
+        2014,
+        1680,
+        2128
+      ],
+      "changed_bbox_xyxy_inclusive": [
+        449,
+        2023,
+        1668,
+        2116
+      ],
+      "changed_pixels": 47198,
+      "outside_mask_changed_pixels": 0,
+      "native_png_pixel_match": true
+    }
+  },
+  "starburst": {
+    "icon": "leading-starburst",
+    "line": "rules-line-1",
+    "visible_bounds": [
+      293.41,
+      1011.51,
+      39.1809,
+      41.9822
+    ],
+    "before": "Endurance 2.",
+    "reference_card": "super-17-011-black-guard",
+    "reference_revision": "06565453b0e0a1a9da7ca5d168bcba4f78438e79",
+    "symbol_svg_sha256": "d3e746492e467c6f227e35f09269314a0bb8a420be21edb163f75f2f5b8b625d"
+  }
+}

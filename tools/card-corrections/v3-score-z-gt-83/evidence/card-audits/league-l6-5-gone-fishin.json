@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      348.827,
+      50.2213,
+      361.347,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      776.964,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.764,
+      1392.65,
+      80.772,
+      33.708
+    ],
+    "rules-line-1": [
+      162.318,
+      1014.61,
+      734.363,
+      44.443
+    ],
+    "rules-line-2": [
+      130.211,
+      1072.53,
+      798.579,
+      45.913
+    ],
+    "rules-line-3": [
+      136.716,
+      1131.53,
+      785.568,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Endurance 2. POWER: End",
+      "baseline": 1049.3,
+      "width": 737.401,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat. During this turn's Rejuvenation Step,",
+      "baseline": 1108.3,
+      "width": 801.885,
+      "icon_inline": false
+    },
+    {
+      "text": "you may keep 1 additional card in your hand.",
+      "baseline": 1167.3,
+      "width": 787.7729999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L6-5",
+  "id": "league-l6-5-gone-fishin",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l6-5-gone-fishin.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "193ecc2668c8bebf179dac8f343ac651b1b080a107baca6b7ee9c913772311d3",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l6-5-gone-fishin.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "b8ff99f8488de43f695c56bdd654461cd8f1989e02f9b32b2626921198dbe151",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "3a5596ea03de7d9e947bf7a7899f368d27e9ceb0e2f42b628769a2e45eb8ccba",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l6-5-gone-fishin.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

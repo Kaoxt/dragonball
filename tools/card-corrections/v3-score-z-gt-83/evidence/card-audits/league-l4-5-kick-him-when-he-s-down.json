@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      51.2012,
+      760.0,
+      55.5976
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      776.938,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.738,
+      1392.65,
+      80.825,
+      33.708
+    ],
+    "rules-line-1": [
+      149.881,
+      1016.75,
+      759.238,
+      41.7808
+    ],
+    "rules-line-2": [
+      88.9419,
+      1075.75,
+      881.116,
+      41.7808
+    ],
+    "rules-line-3": [
+      127.98,
+      1134.75,
+      803.039,
+      41.4241
+    ],
+    "rules-line-4": [
+      119.74,
+      1193.75,
+      819.52,
+      41.4241
+    ],
+    "rules-line-5": [
+      105.025,
+      1252.75,
+      848.949,
+      41.7808
+    ]
+  },
+  "rules": [
+    {
+      "text": "League and Tuff Enuff only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 838.0511555438595,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +4 stages. Raise your anger 1 level. If your",
+      "baseline": 1108.3,
+      "width": 970.7879999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent passed their last Attack Phase and your",
+      "baseline": 1167.3,
+      "width": 884.352,
+      "icon_inline": false
+    },
+    {
+      "text": "attack hit in your last Attack Phase, your opponent",
+      "baseline": 1226.3,
+      "width": 902.6289999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "loses 4 stages and this attack deals +4 more stages.",
+      "baseline": 1285.3,
+      "width": 936.1449999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L4-5",
+  "id": "league-l4-5-kick-him-when-he-s-down",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l4-5-kick-him-when-he-s-down.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "a4fe568840f5edfdb943ae6b227368466b5d0377b037a4df022aaf8f9cdb1ad4",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l4-5-kick-him-when-he-s-down.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "7e8e24e0b5ef89075266c5b9eba959f029ff88e4f6a33fe07a5d522f252c3096",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "59a61a9e1c9379ed2feea7711fc7ede5b4662a80dfd5137dfcf40e4ef106970a",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l4-5-kick-him-when-he-s-down.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

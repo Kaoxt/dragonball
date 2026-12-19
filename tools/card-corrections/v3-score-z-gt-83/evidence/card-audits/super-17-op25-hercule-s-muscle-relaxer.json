@@ -1,0 +1,66 @@
+{
+  "id": "super-17-op25-hercule-s-muscle-relaxer",
+  "number": "OP25",
+  "svg_sha256": "7810f815f4ad6dd0dd0bcac8c37f68f8a8ea1def8d3aa0350656fee61fbd015c",
+  "art_sha256": "6fdcb051a6cf88f75d0971e1077a63fe1f5e28ded42f37f6d15b85abf2308e9d",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: For the rest of Combat,",
+      "baseline": 1049.3,
+      "width": 789.88,
+      "icon_inline": false
+    },
+    {
+      "text": "reduce damage to either player by 5 stages and",
+      "baseline": 1108.3,
+      "width": 846.0339999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "5 life cards. Move the bottom 2 cards of your",
+      "baseline": 1167.3,
+      "width": 792.9179999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile to the bottom of your Life Deck.",
+      "baseline": 1226.3,
+      "width": 779.2469999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fe854bc27aefca6ee22d8a9abd91e018da0d3430c839b54bbdba7ae20e39806d",
+      "sha256": "1b17b5f26a7a77a8847a5d615a6929e10ac89cc546637c0a29fc7383ae89081d",
+      "bytes": 1409168,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "626dbe2ff7eabaccc36efb3e741f79a750c88934b11f5aebb8a58d72d5e3f418",
+      "sha256": "90e8ea6afec33bdb4e433e1bce7b41d4585a8ddb878eb053694f881078483ff8",
+      "bytes": 4551334,
+      "native_png_pixel_match": true
+    }
+  }
+}

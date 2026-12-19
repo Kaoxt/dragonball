@@ -1,0 +1,100 @@
+{
+  "id": "super-17-op20-goku-s-final-assault",
+  "number": "OP20",
+  "svg_sha256": "3e0b0474ec98d973fabd7845a0651b089ecd7df8dfa116a3bd8492e55a16ec14",
+  "art_sha256": "5d63a2c594d9a8979ed5f82352e1710604e70e9378b825332b8b74e48a4e7b2d",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.96,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 822.8276693221048,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 stages and 11 life cards. If your",
+      "baseline": 1108.3,
+      "width": 715.2902399999999,
+      "icon_inline": false
+    },
+    {
+      "text": "physical attack hit earlier this Combat, Super",
+      "baseline": 1167.3,
+      "width": 770.8915199999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Android 17’s Absorption cannot stop this attack. In",
+      "baseline": 1226.3,
+      "width": 854.8579199999998,
+      "icon_inline": false
+    },
+    {
+      "text": "that case, only Endurance can prevent its damage.",
+      "baseline": 1285.3,
+      "width": 864.5011199999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      351.588,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "capital_visible_bounds": [
+      403.999,
+      1015.69,
+      17.2637,
+      32.928
+    ],
+    "new_visible_bounds": [
+      351.588,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "15a756088d33437e790222c1c330c649cfd9f31d3d3aad3b8989c6ae6a81974f",
+      "sha256": "862591d9a4f44e9daf6a223cd554083883c1e72006ac9ffda18481b4a8e2aba7",
+      "bytes": 1311418,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9058f856c7236ed857edfd41fd88a9abcfb913ce3d4197ad15cd2d8dec40eb5e",
+      "sha256": "b085f385c022f16fb2773591422f768c52d0a200f02dc6ac038c4374d2962c03",
+      "bytes": 4146186,
+      "native_png_pixel_match": true
+    }
+  }
+}

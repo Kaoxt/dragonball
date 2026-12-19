@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      445.444,
+      51.6409,
+      168.112,
+      54.7182
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      777.839,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.638,
+      1392.65,
+      79.023,
+      33.708
+    ],
+    "rules-line-1": [
+      226.95,
+      1014.85,
+      605.101,
+      44.2034
+    ],
+    "rules-line-2": [
+      229.302,
+      1072.53,
+      600.397,
+      45.913
+    ],
+    "rules-line-3": [
+      202.278,
+      1131.53,
+      654.444,
+      45.521
+    ],
+    "rules-line-4": [
+      221.241,
+      1190.53,
+      616.518,
+      44.884
+    ]
+  },
+  "rules": [
+    {
+      "text": "If your opponent does not perform",
+      "baseline": 1049.3,
+      "width": 608.923,
+      "icon_inline": false
+    },
+    {
+      "text": "an attack during their next Attack",
+      "baseline": 1108.3,
+      "width": 602.504,
+      "icon_inline": false
+    },
+    {
+      "text": "Phase, they play with their hand face",
+      "baseline": 1167.3,
+      "width": 657.874,
+      "icon_inline": false
+    },
+    {
+      "text": "up until the start of their next turn.",
+      "baseline": 1226.3,
+      "width": 619.7520000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2-6",
+  "id": "league-l2-6-taunt",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l2-6-taunt.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "3906e66747252d40a5f6dd0b389eca97a19e00ce07a77112b89214e88bd8f96f",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l2-6-taunt.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "6799f1009a45db4e49d6dd552c2b9698e03a912dbe352c66c1d23b9ab20bf3f6",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "f17a656008b803475267175dd88d35ce34d8b8ef484928ca62bd1fbd032172ab",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l2-6-taunt.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

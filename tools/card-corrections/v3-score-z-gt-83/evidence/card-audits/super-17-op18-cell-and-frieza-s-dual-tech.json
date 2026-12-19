@@ -1,0 +1,94 @@
+{
+  "id": "super-17-op18-cell-and-frieza-s-dual-tech",
+  "number": "OP18",
+  "svg_sha256": "7d45e5520bd6653c5c2d4ecdaa20e841c07bd8174414fc9f53974b3b1b562909",
+  "art_sha256": "f2992aa998065ec7b2ab92a6cfae0dbee77da776e7053316870359c0288d2793",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 857.1121555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 15 life cards. If you have both Cell and",
+      "baseline": 1108.3,
+      "width": 834.127,
+      "icon_inline": false
+    },
+    {
+      "text": "Frieza in play and either one uses this attack,",
+      "baseline": 1167.3,
+      "width": 807.0790000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard 2 opposing Setups or Drills in play.",
+      "baseline": 1226.3,
+      "width": 753.13,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      344.175,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      398.77,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      344.175,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "103a74d58125104d122560d198bf8079615f67ad2aca9b16903c3f0d0770a4f7",
+      "sha256": "6240fcfd7250a21f1a5ebd723791369d79965e50ccb51661259b0adb635e619f",
+      "bytes": 1324010,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "88003fad8c20d2b91efff43d8127ad93d3b19faba26773e9095ea72ef395bca4",
+      "sha256": "ed8e3c6df7c7e155e02f233124bed4e77b1caae312a5c4f62fcf99ef8fc4c0d3",
+      "bytes": 4222552,
+      "native_png_pixel_match": true
+    }
+  }
+}

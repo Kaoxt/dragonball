@@ -1,0 +1,66 @@
+{
+  "id": "super-17-pre6-accelerated-agility-drill",
+  "number": "Pre6",
+  "svg_sha256": "3ddb706962b7c59655ed82f7a3fbd6990d49d0dd0e243c8557439ea3bdce93e6",
+  "art_sha256": "f2683993298fda0ae1e5c1bc01fcb914dfd5bcd424d41df55ce0ea7b3640fbfc",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Players cannot use the power",
+      "baseline": 1049.3,
+      "width": 760.725,
+      "icon_inline": false
+    },
+    {
+      "text": "of a Dragon Ball they play. After a player",
+      "baseline": 1108.3,
+      "width": 715.645,
+      "icon_inline": false
+    },
+    {
+      "text": "uses a card that is banished after use, they",
+      "baseline": 1167.3,
+      "width": 769.447,
+      "icon_inline": false
+    },
+    {
+      "text": "discard the top 3 cards of their Life Deck.",
+      "baseline": 1226.3,
+      "width": 736.519,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d34532d3a1856c350a9bb9c4331662f5755c1d09216c7eda3a3beb4a233208dd",
+      "sha256": "f096245efc5f14de9a875a97da31441ae4672c91e20f453051dd88ddfa664efa",
+      "bytes": 1363952,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "5c2f133a1bc7eca432d50f81c5da8eacefd94a8ead488cd1647465a5d25ef07b",
+      "sha256": "7c21f0dccd26107e676be7b4f734f7b547f52e1ab7d4c641fbc40f826438fbb5",
+      "bytes": 4376530,
+      "native_png_pixel_match": true
+    }
+  }
+}

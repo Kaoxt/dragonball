@@ -1,0 +1,86 @@
+{
+  "id": "super-17-152-mark-of-the-dragon",
+  "number": "152",
+  "svg_sha256": "6f6a09df50522f1a3a7ba60b00c35911e019471fd01e2906f51c74e38b7cb22d",
+  "art_sha256": "b69274a5d11aae26d6ca332075b901b0d6dd458807b5cbca524de641b3de08f2",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 1.",
+      "baseline": 1049.3,
+      "width": 523.32,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: Take a Physical Combat card,",
+      "baseline": 1108.3,
+      "width": 672.966,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy Combat card or Event from your",
+      "baseline": 1167.3,
+      "width": 701.1899999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck into your hand. Banish after use.",
+      "baseline": 1226.3,
+      "width": 753.1790000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fd2c1282bffe9822603cb5218a52998f85dec9aa2398ae44172c76260188d522",
+      "sha256": "e25d336fa45285f392850456c9e65d40cb43b559d24fbc8843d78f8f28771f8a",
+      "bytes": 1398574,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "165bf43590f1cbaf33673e970ace0609932677ef31311ed61f5e38fe3ed812ce",
+      "sha256": "3e6cca11144d669750200c2b9c26ece29042cb5a74447eda7e1c556ca249c34f",
+      "bytes": 4516128,
+      "native_png_pixel_match": true
+    },
+    "foil_image": {
+      "width": 1060,
+      "height": 1484,
+      "bytes": 1683258,
+      "sha256": "247ae7ca7811657acfaae5e4168f6c9ed8a8c1690971b9a6577a32897cb2502d",
+      "decoded_rgb_sha256": "3b4b842e30a0df7320fdd2f31b80943099b45d07eda06b68c6f563197a05bf72",
+      "lossless_pixel_match": true,
+      "finish_pixels": 1181821,
+      "protected_pixels": 364641
+    },
+    "foil_download": {
+      "width": 2120,
+      "height": 2968,
+      "bytes": 5431982,
+      "sha256": "2df12d4f637415d1b74a3b2cc3ee3c7136ae8c3ece428570295342731604d48a",
+      "decoded_rgb_sha256": "d0ff5af3575ec88487155267e0d7f79a764e41a49b9c666079d0d17bfef6f5d2",
+      "lossless_pixel_match": true,
+      "finish_pixels": 4718571,
+      "protected_pixels": 1458739
+    }
+  }
+}

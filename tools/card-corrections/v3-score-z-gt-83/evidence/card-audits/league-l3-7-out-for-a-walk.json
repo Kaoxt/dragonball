@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      315.961,
+      50.2213,
+      427.077,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      778.74,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      838.54,
+      1392.65,
+      77.221,
+      33.708
+    ],
+    "rules-line-1": [
+      287.513,
+      1014.85,
+      483.973,
+      44.5954
+    ],
+    "rules-line-2": [
+      153.155,
+      1072.53,
+      752.689,
+      45.913
+    ],
+    "rules-line-3": [
+      160.002,
+      1131.53,
+      738.997,
+      45.521
+    ],
+    "rules-line-4": [
+      157.492,
+      1190.53,
+      744.016,
+      45.521
+    ],
+    "rules-line-5": [
+      147.717,
+      1249.53,
+      763.567,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "League and Tuff Enuff only.",
+      "baseline": 1049.3,
+      "width": 487.69700000000006,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: Use during your Non-Combat Step.",
+      "baseline": 1108.3,
+      "width": 756.364,
+      "icon_inline": false
+    },
+    {
+      "text": "At end of turn, if you skipped Combat, you",
+      "baseline": 1167.3,
+      "width": 741.517,
+      "icon_inline": false
+    },
+    {
+      "text": "may search your Life Deck for any 2 Allies",
+      "baseline": 1226.3,
+      "width": 746.6620000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "and put them into play at 4 stages above 0.",
+      "baseline": 1285.3,
+      "width": 766.262,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3-7",
+  "id": "league-l3-7-out-for-a-walk",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l3-7-out-for-a-walk.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "8e58309516a2959e727364bb72fe2eaef50217a9f8d783119318c5d5d2879ec5",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l3-7-out-for-a-walk.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "aa0c4f86eac743d94c81691af4ecadb472a07df7be052f948a0822b7861eb460",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "3b166620912f4c86346137360d2cd4cf9a36b7da265c70d309aa1b6f483d5fff",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l3-7-out-for-a-walk.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

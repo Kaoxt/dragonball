@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      165.787,
+      44.5,
+      727.425,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      177.85,
+      1376.6,
+      67.8,
+      65.8
+    ],
+    "footer-rarity": [
+      785.709,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      845.509,
+      1392.65,
+      63.282,
+      33.708
+    ],
+    "rules-line-1": [
+      160.579,
+      1012.11,
+      737.842,
+      47.334
+    ],
+    "rules-line-2": [
+      209.334,
+      1072.53,
+      640.332,
+      45.521
+    ],
+    "rules-line-3": [
+      194.928,
+      1131.53,
+      669.144,
+      45.521
+    ],
+    "rules-line-4": [
+      162.711,
+      1190.53,
+      733.579,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "(Limit 1 per deck.) League only. This must",
+      "baseline": 1049.3,
+      "width": 738.8220000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "be the first card you play in Combat.",
+      "baseline": 1108.3,
+      "width": 643.7620000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Reveal your hand. If every card in it is",
+      "baseline": 1167.3,
+      "width": 672.1329999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy Combat, raise your anger 3 levels.",
+      "baseline": 1226.3,
+      "width": 737.303,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1-1",
+  "id": "league-l1-1-showing-off-your-power",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l1-1-showing-off-your-power.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "e2943fb071d3dbcce1ff05450eae423818de10f81349f7911b48e8a9703a6a17",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l1-1-showing-off-your-power.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "679277deb3911595a92fc596bb6c5c791f901cd94891df93546aa36839dae94f",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "e9c3eed7c560f887da82956f5e2e1b31c5894c61ba7a5ea1a5afac4f0f394167",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l1-1-showing-off-your-power.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "hex"
+}

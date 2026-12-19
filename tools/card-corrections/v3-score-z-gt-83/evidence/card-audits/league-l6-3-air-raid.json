@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      413.482,
+      50.2213,
+      232.036,
+      57.5574
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      777.547,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.347,
+      1392.65,
+      79.606,
+      33.708
+    ],
+    "rules-line-1": [
+      201.095,
+      1017.73,
+      656.811,
+      40.7998
+    ],
+    "rules-line-2": [
+      300.735,
+      1075.75,
+      507.211,
+      41.7808
+    ],
+    "rules-line-3": [
+      90.9796,
+      1134.75,
+      877.041,
+      41.4241
+    ],
+    "rules-line-4": [
+      137.353,
+      1193.75,
+      784.294,
+      41.7808
+    ],
+    "rules-line-5": [
+      115.839,
+      1252.75,
+      827.323,
+      41.7808
+    ]
+  },
+  "rules": [
+    {
+      "text": "Vegeta and Tuff Enuff only. Endurance 2.",
+      "baseline": 1049.3,
+      "width": 724.416,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1108.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 5 life cards. Empower 3. HIT: You may search",
+      "baseline": 1167.3,
+      "width": 967.6030000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck for Vegeta's Quickness Drill, Majin",
+      "baseline": 1226.3,
+      "width": 864.164,
+      "icon_inline": false
+    },
+    {
+      "text": "Vegeta's Rage, or Vegeta's Fury and put it into play.",
+      "baseline": 1285.3,
+      "width": 911.7919999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L6-3",
+  "id": "league-l6-3-air-raid",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l6-3-air-raid.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "8516c38c0b2bbe2d3e66c35c1840922727be6c8863e09470120905c45ee14d97",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l6-3-air-raid.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "b5419181eab786895e0209097b61cb954e9091f2d5a3bb5d4f8255bb042b9051",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "2bf1bd9810399132896f9fd8e1db74091e175261c2c2d6513a507f5412feffe6",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l6-3-air-raid.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      373.863,
+      44.5,
+      311.274,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      776.09,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      835.89,
+      1392.65,
+      82.521,
+      33.708
+    ],
+    "rules-line-1": [
+      237.458,
+      1014.85,
+      584.084,
+      44.5954
+    ],
+    "rules-line-2": [
+      186.01,
+      1072.53,
+      686.98,
+      45.913
+    ],
+    "rules-line-3": [
+      183.462,
+      1131.53,
+      692.076,
+      45.521
+    ],
+    "rules-line-4": [
+      195.614,
+      1190.53,
+      667.772,
+      45.913
+    ],
+    "rules-line-5": [
+      110.036,
+      1249.53,
+      838.929,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Energy attack",
+      "baseline": 1049.3,
+      "width": 586.2401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 2 stages. DAMAGE: 4 life cards.",
+      "baseline": 1108.3,
+      "width": 690.0670000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "You may discard any cards attached to",
+      "baseline": 1167.3,
+      "width": 694.7220000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "the attacking personality. This attack",
+      "baseline": 1226.3,
+      "width": 669.389,
+      "icon_inline": false
+    },
+    {
+      "text": "deals +2 life cards per card discarded this way.",
+      "baseline": 1285.3,
+      "width": 842.0160000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L5-4",
+  "id": "league-l5-4-spirit-shot",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l5-4-spirit-shot.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "27e48407f036c26fbc5831e49d349b6bc27d2b067c0b0baedc661280b9a5f543",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l5-4-spirit-shot.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "e30b8b75cb82bd99fdea00d195f4b653cdad901937939334927eb8d30399d281",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "c36af28acddafbe4c483d377da6cd9a7d51627a4a1ffb5ca0d01b9803e168272",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l5-4-spirit-shot.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

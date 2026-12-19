@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      158.733,
+      44.5,
+      741.535,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      778.104,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.903,
+      1392.65,
+      78.493,
+      33.708
+    ],
+    "rules-line-1": [
+      112.336,
+      1013.53,
+      834.327,
+      45.913
+    ],
+    "rules-line-2": [
+      128.215,
+      1072.53,
+      802.571,
+      45.913
+    ],
+    "rules-line-3": [
+      110.966,
+      1131.53,
+      837.067,
+      45.913
+    ],
+    "rules-line-4": [
+      133.85,
+      1190.53,
+      791.301,
+      45.913
+    ],
+    "rules-line-5": [
+      196.888,
+      1249.53,
+      665.224,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "League and Tuff Enuff only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 838.0511555438595,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +3 stages for every 4 stages this",
+      "baseline": 1108.3,
+      "width": 805.56,
+      "icon_inline": false
+    },
+    {
+      "text": "personality is above 0. Raise your anger 1 level.",
+      "baseline": 1167.3,
+      "width": 840.644,
+      "icon_inline": false
+    },
+    {
+      "text": "If damage is redirected to an Ally, the stages",
+      "baseline": 1226.3,
+      "width": 794.29,
+      "icon_inline": false
+    },
+    {
+      "text": "of damage become life cards instead.",
+      "baseline": 1285.3,
+      "width": 668.3109999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3-3",
+  "id": "league-l3-3-huge-strength-maneuver",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l3-3-huge-strength-maneuver.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "80d4e94b02cee891810806a87970efa62e3f6d2e9f9d56ea842c5e003789b0c0",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l3-3-huge-strength-maneuver.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "2eb597e053567586fbb8dcfb1024e8f7b14176246d4fd5f86061b42edf351f4e",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "0b672e940c0d14a7cab954bf02feb30a4ff1ddd8eb36cc3b688fcf76c6dc969c",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l3-3-huge-strength-maneuver.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

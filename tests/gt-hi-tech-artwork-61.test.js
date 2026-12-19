@@ -78,6 +78,7 @@ test('eligible reviewed Hi-Techs render with each compatible printed Backer', ()
 test('the combined export audit verifies every reviewed finish, size and editable source', () => {
   const output = execFileSync(process.env.ARTWORK_PYTHON || 'python3',
     ['tools/deployment/check-artwork-batch.py','--reviewed-exports',directory,
+      '--before', 'tools/card-corrections/v3-score-z-gt-83/integration-files.json',
       '--before','tools/card-corrections/gt-inline-starburst/integration-files.json'],{encoding:'utf8'});
   assert.match(output,/Verified 61 card IDs, 228 lossless exports, 16 correction reports/);
 });

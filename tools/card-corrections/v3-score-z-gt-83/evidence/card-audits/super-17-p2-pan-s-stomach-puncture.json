@@ -1,0 +1,88 @@
+{
+  "id": "super-17-p2-pan-s-stomach-puncture",
+  "number": "P2",
+  "svg_sha256": "59f43fb5492f87142efd24c9e137ff28adb496c829e3ea5075b76a0bef80ad17",
+  "art_sha256": "8d6805fa55c3481ff6e00d5d221f775e3adc2e5bec8ca90fd23536f20b359402",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: 12 stages.",
+      "baseline": 1049.3,
+      "width": 688.7531555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "For the rest of Combat, your opponent can",
+      "baseline": 1108.3,
+      "width": 749.7980000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "add cards to their hand only by drawing them.",
+      "baseline": 1167.3,
+      "width": 814.7719999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      185.907,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      240.454,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      185.907,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "39e294afacb164c0137c32fbd512a3f16eee4247306adfe6ae510fb2d64ed080",
+      "sha256": "466b79483825fed23914224d1ba559988b666b2ac610ca016f9ee7a6b2a46742",
+      "bytes": 1546540,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "501b3fecf8b872abf24cf234fbf5ee0924adcadea32d33bccaff464bda5ef5e7",
+      "sha256": "d0cac764e41b7152b348ed70d2b24189f8478f08cd787ff4846a7ec679e0cc10",
+      "bytes": 5043482,
+      "native_png_pixel_match": true
+    }
+  }
+}

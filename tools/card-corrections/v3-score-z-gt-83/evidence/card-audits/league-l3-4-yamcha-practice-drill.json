@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      205.148,
+      50.2213,
+      648.703,
+      57.5574
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      776.461,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.261,
+      1392.65,
+      81.779,
+      33.708
+    ],
+    "rules-line-1": [
+      198.771,
+      1018.98,
+      661.458,
+      39.2439
+    ],
+    "rules-line-2": [
+      94.2683,
+      1076.82,
+      870.463,
+      40.0585
+    ],
+    "rules-line-3": [
+      110.589,
+      1135.82,
+      837.822,
+      40.4034
+    ],
+    "rules-line-4": [
+      108.123,
+      1194.82,
+      842.755,
+      40.0585
+    ],
+    "rules-line-5": [
+      120.248,
+      1253.82,
+      818.504,
+      40.4034
+    ]
+  },
+  "rules": [
+    {
+      "text": "League and Tuff Enuff only. When your",
+      "baseline": 1049.3,
+      "width": 754.18575,
+      "icon_inline": true
+    },
+    {
+      "text": "physical attack hits, place a card from your discard pile",
+      "baseline": 1108.3,
+      "width": 992.4949999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "facedown under this Drill. When entering Combat with",
+      "baseline": 1167.3,
+      "width": 954.6179999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "4 or more cards under it, you may discard them all for",
+      "baseline": 1226.3,
+      "width": 958.7339999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your physical attacks to deal +4 stages this Combat.",
+      "baseline": 1285.3,
+      "width": 932.3229999999998,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3-4",
+  "id": "league-l3-4-yamcha-practice-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l3-4-yamcha-practice-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "be3df72c8569925be827f47ca036fd01cbff0cc9014efafd64877b65a35bee02",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l3-4-yamcha-practice-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "40f99faab391e5103c491b0e0c3e48e8c8fa5855247ed1ab3ce5de73850e7bfa",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "cba7c69b58aaf21cc20848b8d9417c08ac16a92d4114a385d682b0d6f77f4f10",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l3-4-yamcha-practice-drill.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

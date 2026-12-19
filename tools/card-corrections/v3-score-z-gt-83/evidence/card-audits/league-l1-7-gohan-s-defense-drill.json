@@ -1,0 +1,105 @@
+{
+  "bounds": {
+    "card-title": [
+      209.45,
+      50.2213,
+      640.1,
+      57.5574
+    ],
+    "card-category": [
+      448.339,
+      891.991,
+      162.322,
+      33.0187
+    ],
+    "saga-emblem": [
+      177.85,
+      1376.6,
+      67.8,
+      65.8
+    ],
+    "footer-rarity": [
+      782.476,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.276,
+      1392.65,
+      69.748,
+      33.708
+    ],
+    "rules-line-1": [
+      210.595,
+      1014.61,
+      637.811,
+      44.835
+    ],
+    "rules-line-2": [
+      177.778,
+      1072.53,
+      703.444,
+      44.884
+    ],
+    "rules-line-3": [
+      166.532,
+      1131.53,
+      725.935,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "League and Gohan only. Defense",
+      "baseline": 1049.3,
+      "width": 641.28975,
+      "icon_inline": true
+    },
+    {
+      "text": "Shield: Stops the first unstopped attack",
+      "baseline": 1108.3,
+      "width": 705.7470000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "performed against Gohan during Combat.",
+      "baseline": 1167.3,
+      "width": 729.5120000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1-7",
+  "id": "league-l1-7-gohan-s-defense-drill",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l1-7-gohan-s-defense-drill.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "8faaf8a3b454fecf4e0a3f28173c611e525a83b1bf0d8fe0df89091819707d3c",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l1-7-gohan-s-defense-drill.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "d2853fce0cbab3ef079fbc91df206ca1af60023b960d411d0c72b7a5daf92a92",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "0a14c202140ce3088936a2e1f9630ef37dac9f69fd7b68fadf73a6f20582c150",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l1-7-gohan-s-defense-drill.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "hex"
+}

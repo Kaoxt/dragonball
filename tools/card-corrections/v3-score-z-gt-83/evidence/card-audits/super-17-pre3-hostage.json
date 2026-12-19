@@ -1,0 +1,66 @@
+{
+  "id": "super-17-pre3-hostage",
+  "number": "Pre3",
+  "svg_sha256": "c9f5038dceb039acd6c6b42b7f388ed51bb7d84ee96f04f5abb988f6e728c9a1",
+  "art_sha256": "d1dbe31c5428f6f831e01a14d6a5eecf599c20f8e2d441fa4e2fbe823e6cc642",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. POWER: Attach to an opposing Ally.",
+      "baseline": 1049.3,
+      "width": 863.0369999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "While attached, opposing attacks have −2 stages",
+      "baseline": 1108.3,
+      "width": 871.906,
+      "icon_inline": false
+    },
+    {
+      "text": "and −2 life cards of base damage, to a minimum",
+      "baseline": 1167.3,
+      "width": 850.248,
+      "icon_inline": false
+    },
+    {
+      "text": "of 0. Detach when your opponent’s hand is empty.",
+      "baseline": 1226.3,
+      "width": 883.862,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e68fa821e036a41ce2f592df09186b9228ee83c39bee3b8c3af27248ee9d7b61",
+      "sha256": "71d3636676ff778cdefc6372fb5e3f62d90b349e64c36ce9304fef622928e0ed",
+      "bytes": 1321168,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0d34153903895101651b4f87361360532c1bfb0583701dea9018a63d62c919e0",
+      "sha256": "5094be3d0c57e64cb30636628aca169909a9c877f30d0f3f5581b86333c60d8d",
+      "bytes": 4199354,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "bounds": {
+    "card-title": [
+      200.89,
+      44.5,
+      657.221,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      180.1,
+      1377.85,
+      63.3,
+      63.3
+    ],
+    "footer-rarity": [
+      802.192,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      861.992,
+      1392.65,
+      30.316,
+      33.708
+    ],
+    "rules-line-1": [
+      261.47,
+      1013.53,
+      536.06,
+      44.884
+    ],
+    "rules-line-2": [
+      334.798,
+      1072.53,
+      389.403,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Raise all personalities",
+      "baseline": 1049.3,
+      "width": 539.0,
+      "icon_inline": false
+    },
+    {
+      "text": "to their highest stage.",
+      "baseline": 1108.3,
+      "width": 391.60800000000006,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1",
+  "id": "league-l1-warrior-s-preparation",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l1-warrior-s-preparation.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "fbe8c63aeb8073f8fff2b96f4e6ffc63d339b6c014d0925634c9975503dc711d",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l1-warrior-s-preparation.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "9e936ebd51cdf07a15093ddb669f971b3e61f69595885d67f83c0c6addab7e21",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "8f4cb0debce2c59d4d76af82dbebee389fb5b765be4485ab47094c55e7c35788",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l1-warrior-s-preparation.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "dragon"
+}

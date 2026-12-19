@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      376.014,
+      50.2213,
+      306.973,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      177.85,
+      1376.6,
+      67.8,
+      65.8
+    ],
+    "footer-rarity": [
+      781.151,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      840.951,
+      1392.65,
+      72.398,
+      33.708
+    ],
+    "rules-line-1": [
+      173.344,
+      1012.11,
+      712.313,
+      46.942
+    ],
+    "rules-line-2": [
+      209.015,
+      1072.53,
+      640.969,
+      45.521
+    ],
+    "rules-line-3": [
+      106.189,
+      1131.53,
+      846.622,
+      45.913
+    ],
+    "rules-line-4": [
+      175.622,
+      1191.46,
+      707.756,
+      44.982
+    ]
+  },
+  "rules": [
+    {
+      "text": "(Limit 1 per deck.) POWER: Use after you",
+      "baseline": 1049.3,
+      "width": 714.2239999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "discard or remove an Ally from play.",
+      "baseline": 1108.3,
+      "width": 644.056,
+      "icon_inline": false
+    },
+    {
+      "text": "Each opposing Ally loses 4 stages to a minimum",
+      "baseline": 1167.3,
+      "width": 850.444,
+      "icon_inline": false
+    },
+    {
+      "text": "of 0. Your opponent's MP loses 3 stages.",
+      "baseline": 1226.3,
+      "width": 710.843,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1-6",
+  "id": "league-l1-6-pain-hurts",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l1-6-pain-hurts.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "bf4410a81af22c973c7e3178fc9bbe6e9c0002f96361e7a4b2ea1293452e1b34",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l1-6-pain-hurts.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "b11577b91d419c4354de0090410cdd3f33acee453bb22a36a17804d3f8ea998b",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "dce311c449432bd67b5f24a2d19b4c9cbc31fd8cb2774384069b5012674ca077",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l1-6-pain-hurts.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "hex"
+}

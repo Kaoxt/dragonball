@@ -4161,6 +4161,36 @@
         4317
       ],
       "status": "resolved-broad-non-combat-family"
+    },
+    {
+      "id": "super-17-op22-frieza-s-vengeance",
+      "rules": "Endurance 1. Energy attack costing 5 stages. DAMAGE: 13 life cards. Empower 4. For the rest of Combat, your opponent’s Named Combat cards and Named Setups cost +3 stages to use.",
+      "reason": "Frieza’s Vengeance raises the cost of Named Physical Combat, Energy Combat and Event cards. The additional reference to Named Setups excludes Drills.",
+      "source_scan": "tools/card-templates/v3/score-z-gt-83/sources/super-17-op22-frieza-s-vengeance.jpg",
+      "source_sha256": "1238f2e7e087f651af192693cd5b989d91febf881d494b0096498fb7f2a0e8c0",
+      "native_rules_audit": "tools/card-corrections/v3-score-z-gt-83/evidence/card-audits/super-17-op22-frieza-s-vengeance.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        848,
+        867,
+        4219,
+        4220
+      ],
+      "status": "resolved-broad-combat-family"
+    },
+    {
+      "id": "gt-judge-j3-judging-the-landscape",
+      "rules": "Endurance 3. Search your Life Deck for a Non-Combat, Location, or Battleground card and set it aside. Put it into your hand at the end of your next turn. Banish after use.",
+      "reason": "Judging the Landscape can find either a Setup or a Drill. Locations and Battlegrounds are separately named choices.",
+      "source_scan": "tools/card-templates/v3/score-z-gt-83/sources/gt-judge-j3-judging-the-landscape.jpg",
+      "source_sha256": "87e1a5222dbc1c8c501b093f69db9a976412f8c0de04694b7ca02ed0fd92a967",
+      "native_rules_audit": "tools/card-corrections/v3-score-z-gt-83/evidence/card-audits/gt-judge-j3-judging-the-landscape.json",
+      "crd_sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "crd_lines": [
+        874,
+        4317
+      ],
+      "status": "resolved-broad-non-combat-family"
     }
   ]
 }

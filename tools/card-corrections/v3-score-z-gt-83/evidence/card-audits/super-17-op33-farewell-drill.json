@@ -1,0 +1,92 @@
+{
+  "id": "super-17-op33-farewell-drill",
+  "number": "OP33",
+  "svg_sha256": "571e02e780f16020e48640703947cd3cdcc48785f425cd4444184d7a100d4e96",
+  "art_sha256": "7777f7748c7c773f4ce0a39d904767d6147873885493008b7e1d1b2e9571873c",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Expanded only. Endurance 2.",
+      "baseline": 1049.3,
+      "width": 809.578,
+      "icon_inline": false
+    },
+    {
+      "text": "Your MP gets +3 PUR. You may keep 1 extra",
+      "baseline": 1108.3,
+      "width": 758.9120000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card at the end of Rejuvenation. At the end",
+      "baseline": 1167.3,
+      "width": 757.5889999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "of your turn, move the bottom card of your",
+      "baseline": 1226.3,
+      "width": 758.03,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile to the bottom of your Life Deck.",
+      "baseline": 1285.3,
+      "width": 779.2469999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bc648f0baf88ce85f23cf6a812db05e245d4e652ce99a4676eee37e96a545acf",
+      "sha256": "b850aa0490a106c23b6d75a9b85e6d39c1734c44ad83abed746afa50204097d7",
+      "bytes": 1307570,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "dedf18bae628f7698d50326cb0376ce0e20191af54551e5188512d7673529a1f",
+      "sha256": "0a856de7614f7e1cc30d3e4746eef301ca6820c9108ec3fba3c3bfa7a18ddaf8",
+      "bytes": 4147044,
+      "native_png_pixel_match": true
+    },
+    "foil_image": {
+      "width": 1060,
+      "height": 1484,
+      "bytes": 1604266,
+      "sha256": "68cc18c6e9532c9539b02d9adc168d3ccdc5b44c644e4dab1b33a4af7db3ffab",
+      "decoded_rgb_sha256": "8a4430fc7f4ea6f37a923c2c5c26ac6d5bb3202ce3f4a6b689c182ea7e9149f3",
+      "lossless_pixel_match": true,
+      "finish_pixels": 1185753,
+      "protected_pixels": 364641
+    },
+    "foil_download": {
+      "width": 2120,
+      "height": 2968,
+      "bytes": 5092314,
+      "sha256": "1b4eaf1c6379acac14c13c360106808da32cce874165b0d8bee861c7f42ad7d8",
+      "decoded_rgb_sha256": "a5e6fb85a157ad9d688ff60eb53ba6c025061f50e0c7390283c863ca652ffc0e",
+      "lossless_pixel_match": true,
+      "finish_pixels": 4733489,
+      "protected_pixels": 1458739
+    }
+  }
+}

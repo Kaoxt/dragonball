@@ -1,0 +1,120 @@
+{
+  "id": "super-17-153-super-android-17-the-indestructible",
+  "number": "153",
+  "svg_sha256": "7c12c4da1516e249802d71e1c96a3dbbb3e43289334054398aa58ca0011aa598",
+  "art_sha256": "86e7e380b576e9bae649aade39d6a9625c0f2707dc1db55a25ffd6363393bc9a",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Super Android 17 is a separate Personality from",
+      "baseline": 1049.3,
+      "width": 840.9869999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Android 17. If this is your MP, you may use",
+      "baseline": 1108.3,
+      "width": 805.5867499999998,
+      "icon_inline": true
+    },
+    {
+      "text": "its lower-level Powers and Constant Powers.",
+      "baseline": 1167.3,
+      "width": 793.212,
+      "icon_inline": false
+    },
+    {
+      "text": "When entering Combat, put a card with “17”",
+      "baseline": 1226.3,
+      "width": 768.3199999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "in its title from your Life Deck into your hand.",
+      "baseline": 1285.3,
+      "width": 804.874,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 10,
+    "previous_visible_bounds": [
+      331.021,
+      1081.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      398.771,
+      1074.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      331.021,
+      1081.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e8d9adb4c8425e52b280fc37e95fb5f289c6e4cd8c9d31158aa6c923b2225dd9",
+      "sha256": "f5f34715aa0c9fb0bdebda40d8ec3cd4d63553f0b679714d325d235374ef9042",
+      "bytes": 1378262,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "55ea444ac30bf0f6e5848e3f62f4be6450ffc12d9f244aab7d145e4653daf90d",
+      "sha256": "94e2d0aeac2c6f4db8a2ff0ff5327a9ab676b4ffb9fac07934921ccd2f710b3d",
+      "bytes": 4454278,
+      "native_png_pixel_match": true
+    },
+    "foil_image": {
+      "width": 1060,
+      "height": 1484,
+      "bytes": 1616588,
+      "sha256": "a96f27c55ea33a04b8d04b538ccf1196534c80bb519fbb932c558c3e1cd602a2",
+      "decoded_rgb_sha256": "bcaa3fdd2ec3e167957d2897a884c3316c9824b1f2d2d5abac0060b29e4bf4ae",
+      "lossless_pixel_match": true,
+      "finish_pixels": 1152932,
+      "protected_pixels": 364641
+    },
+    "foil_download": {
+      "width": 2120,
+      "height": 2968,
+      "bytes": 5113678,
+      "sha256": "4efa3f22cbb599eeb4eb7093c97ae584afd3901307cab77114f939a7b09e0e09",
+      "decoded_rgb_sha256": "da81272fd7bdc9f462bd565249140105dfd24783d67b947bc08ee8f9cc397223",
+      "lossless_pixel_match": true,
+      "finish_pixels": 4590261,
+      "protected_pixels": 1458739
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "bounds": {
+    "card-title": [
+      237.756,
+      50.2213,
+      583.489,
+      57.5574
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      177.85,
+      1376.6,
+      67.8,
+      65.8
+    ],
+    "footer-rarity": [
+      780.197,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      839.997,
+      1392.65,
+      74.306,
+      33.708
+    ],
+    "rules-line-1": [
+      144.581,
+      1012.11,
+      769.839,
+      47.334
+    ],
+    "rules-line-2": [
+      147.03,
+      1072.53,
+      764.939,
+      45.913
+    ],
+    "rules-line-3": [
+      118.488,
+      1131.53,
+      822.024,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "(Limit 1 per deck.) League only. For the rest",
+      "baseline": 1049.3,
+      "width": 770.8190000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of the game, all Frieza Saga energy attacks",
+      "baseline": 1108.3,
+      "width": 767.291,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +3 life cards of damage. Banish after use.",
+      "baseline": 1167.3,
+      "width": 825.1110000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1-4",
+  "id": "league-l1-4-blast-from-the-past",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l1-4-blast-from-the-past.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "e86646ea625b447969f1ae24244e679506e8621b2b7e9c0e671117a82528a47b",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l1-4-blast-from-the-past.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "1724b18c496d96088e26d793f8c4d8fbd917cd94a5a39ee5bb8bff8b12ca99ee",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "0bc048a1453e207021582c9986cd615c60229aa688b66fe2d8757bfd5b5e8b1a",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l1-4-blast-from-the-past.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "hex"
+}

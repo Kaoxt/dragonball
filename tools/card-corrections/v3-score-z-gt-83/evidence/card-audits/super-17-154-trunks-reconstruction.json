@@ -1,0 +1,80 @@
+{
+  "id": "super-17-154-trunks-reconstruction",
+  "number": "154",
+  "svg_sha256": "bd515f5a1a11bec649a861615309674aa4705c3d76ed31a1672615fa3e08566c",
+  "art_sha256": "d45c3f6ad39014eb5db94c9db26abecbb8e26c1b95935e2501ab94fcfcd62375",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 1. POWER: Choose",
+      "baseline": 1049.3,
+      "width": 810.1659999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "an Ally, Setup or Drill from your Life Deck",
+      "baseline": 1108.3,
+      "width": 727.4050000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "and put it into play. Banish after use.",
+      "baseline": 1167.3,
+      "width": 653.4639999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3a426cc5f6a96433a4ebd73b7151539b6a53da8b84dea729964cb50aa82fc47f",
+      "sha256": "6d74b20040718b2141b0104e4859a777023bd6ce0a38ed22b5ba2dd53ff8dd42",
+      "bytes": 1504088,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ad56e7f68cb63f66935dbb33ba39b3fa6b3a0049326f4398b5c14fa64adacee8",
+      "sha256": "0251ee9e89e00dda037a7fb51b39083d8bd766f44e2212b307216601120a515c",
+      "bytes": 5002966,
+      "native_png_pixel_match": true
+    },
+    "foil_image": {
+      "width": 1060,
+      "height": 1484,
+      "bytes": 1786938,
+      "sha256": "77967aaa0ded332be203d16be8a19d5b39ccd4e3097850c04512031aa04a2ce1",
+      "decoded_rgb_sha256": "150d9816abee86209a58891f482187d396d67e5af670e3849ae464391e8bfb40",
+      "lossless_pixel_match": true,
+      "finish_pixels": 1179421,
+      "protected_pixels": 364641
+    },
+    "foil_download": {
+      "width": 2120,
+      "height": 2968,
+      "bytes": 5866474,
+      "sha256": "f9c4c252154c242e0f927699288ac0b02e0135746453f4c64d050b8f5cccd48a",
+      "decoded_rgb_sha256": "1c79da0c56f9799168dad888325899473779bc3ed68040607c5a7c742b6da395",
+      "lossless_pixel_match": true,
+      "finish_pixels": 4709367,
+      "protected_pixels": 1458739
+    }
+  }
+}

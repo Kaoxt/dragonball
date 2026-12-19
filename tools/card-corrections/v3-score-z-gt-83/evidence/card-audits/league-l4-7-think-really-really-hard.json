@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      165.357,
+      44.5,
+      728.286,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      778.157,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.956,
+      1392.65,
+      78.387,
+      33.708
+    ],
+    "rules-line-1": [
+      96.8538,
+      1021.05,
+      865.292,
+      36.5682
+    ],
+    "rules-line-2": [
+      100.116,
+      1078.97,
+      858.767,
+      37.6487
+    ],
+    "rules-line-3": [
+      127.067,
+      1137.97,
+      804.867,
+      37.6487
+    ],
+    "rules-line-4": [
+      114.983,
+      1196.97,
+      829.034,
+      37.3272
+    ],
+    "rules-line-5": [
+      107.168,
+      1255.97,
+      844.664,
+      37.3272
+    ]
+  },
+  "rules": [
+    {
+      "text": "League and Tuff Enuff only. Your opponent chooses even or",
+      "baseline": 1049.3,
+      "width": 1057.763,
+      "icon_inline": false
+    },
+    {
+      "text": "odd. Discard the top card of your Life Deck. If they guessed",
+      "baseline": 1108.3,
+      "width": 1050.658,
+      "icon_inline": false
+    },
+    {
+      "text": "its number correctly, raise your MP to its highest stage,",
+      "baseline": 1167.3,
+      "width": 984.655,
+      "icon_inline": false
+    },
+    {
+      "text": "put the bottom 5 cards of your discard pile on the bottom",
+      "baseline": 1226.3,
+      "width": 1014.6919999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "of your Life Deck and shuffle this card into your Life Deck.",
+      "baseline": 1285.3,
+      "width": 1033.165,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L4-7",
+  "id": "league-l4-7-think-really-really-hard",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l4-7-think-really-really-hard.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "44cdc7a24db7c937453d22bb3c030822f96af7a570f947d1b47e606adbe7b594",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l4-7-think-really-really-hard.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "d9f0d693a4a40bd92d5216645592fbf9e431c343f39b8a1a31b7c6f6ddf4459f",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "7be52ba3cf9a405ac09d37ac1da18ebe400639d0be42347d9ac6b254f567a183",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l4-7-think-really-really-hard.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      315.402,
+      45.9196,
+      428.196,
+      66.1608
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      777.415,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.214,
+      1392.65,
+      79.871,
+      33.708
+    ],
+    "rules-line-1": [
+      112.336,
+      1013.53,
+      834.327,
+      45.913
+    ],
+    "rules-line-2": [
+      93.8165,
+      1073.46,
+      871.367,
+      44.982
+    ],
+    "rules-line-3": [
+      139.264,
+      1131.53,
+      780.472,
+      36.162
+    ],
+    "rules-line-4": [
+      117.435,
+      1190.53,
+      824.131,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "League and Tuff Enuff only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 838.0511555438595,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +3 stages. Set all players' anger to 0.",
+      "baseline": 1108.3,
+      "width": 875.091,
+      "icon_inline": false
+    },
+    {
+      "text": "Drills cannot be used for the rest of Combat.",
+      "baseline": 1167.3,
+      "width": 784.196,
+      "icon_inline": false
+    },
+    {
+      "text": "Damage from this attack cannot be prevented.",
+      "baseline": 1226.3,
+      "width": 827.855,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3-8",
+  "id": "league-l3-8-mean-squeeze",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l3-8-mean-squeeze.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "6ebbbdff798a584170a17d33d771253e3b7a2ac30ea739bc44693d4eda113887",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l3-8-mean-squeeze.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "f26c39bd793baf9af9a1687a7c6c5fd6add08372d294b63803027df43f96e7b3",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "8e889e9ce3630ab29772577f4112d18315c856346265f223e779c75460be5b79",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l3-8-mean-squeeze.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

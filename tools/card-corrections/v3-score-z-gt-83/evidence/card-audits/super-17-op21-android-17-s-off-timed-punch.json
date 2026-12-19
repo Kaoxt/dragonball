@@ -1,0 +1,94 @@
+{
+  "id": "super-17-op21-android-17-s-off-timed-punch",
+  "number": "OP21",
+  "svg_sha256": "a976a2c8652f7d38aca3657798ef4d4ec8108b0ce402622184fa3b97d638ec36",
+  "art_sha256": "bc2db6112279c487fca8fe357ad249060d5b2dce781d03de99bb6431795c10db",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +2 stages. You may also play this",
+      "baseline": 1108.3,
+      "width": 811.734,
+      "icon_inline": false
+    },
+    {
+      "text": "at the end of your opponent’s Non-Combat",
+      "baseline": 1167.3,
+      "width": 750.337,
+      "icon_inline": false
+    },
+    {
+      "text": "Step as though it were your Attack Phase.",
+      "baseline": 1226.3,
+      "width": 743.2810000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d0e0f9925a24e95a190ffc11c89c70526da081b59bd4878f31d13dd245f67b4e",
+      "sha256": "bc6766de3303563557d8e191e96500bfb921b60ffd1c3ca04bc79713434ca416",
+      "bytes": 1396472,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "64a225501b69971d9d06645f8155872e869f1153c8c1a08bfeca9f8c3b958806",
+      "sha256": "2875935845ec6b0e955abeaa5af3becc0445be79633581e961df08c5d3326a56",
+      "bytes": 4638716,
+      "native_png_pixel_match": true
+    }
+  }
+}

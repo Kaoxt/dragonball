@@ -1,0 +1,60 @@
+{
+  "id": "super-17-pre2-soul-recharge",
+  "number": "Pre2",
+  "svg_sha256": "57b19859088770ce66d12ebce676642ce10c199c21e86dfae9c5c81b8a682d68",
+  "art_sha256": "2f9b3d6241f3b3360e82a4e266fb4263731be7a483a062dc29d70c281b5c0d77",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: Raise your MP to",
+      "baseline": 1049.3,
+      "width": 673.6519999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "maximum stages. If you have 7 other",
+      "baseline": 1108.3,
+      "width": 656.061,
+      "icon_inline": false
+    },
+    {
+      "text": "Setups in play, advance your MP 1 level.",
+      "baseline": 1167.3,
+      "width": 698.397,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d6bc05fd332a9d7ddb3e5354cf7737f7e3681d3accb2640877db840276459d40",
+      "sha256": "d82714c557227b93d60b8198d08cf7166b48cdd114ce3ee0405db720b9501ac6",
+      "bytes": 1421794,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3403b943df37726b1c2a96c970615cd963d4aed3a006f334c82264dd88c97306",
+      "sha256": "d985a6813fe6bbc7e4358748932255c489a20778b4726b6b03d9cddd8c40b084",
+      "bytes": 4559416,
+      "native_png_pixel_match": true
+    }
+  }
+}

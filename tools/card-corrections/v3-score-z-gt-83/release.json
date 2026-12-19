@@ -1,0 +1,19 @@
+{
+  "sourceArchive": "Score-Z-and-GT-Codex-Handoff-Pre5-Fixed.zip",
+  "archiveSha256": "b8f81c0f709308ae7e4102cfa453ea299be3ff0f1fd42ffd03d5e3d97198d686",
+  "parentCommit": "bcae5999eff4acc05af047b2e3c44ae98bc6e719",
+  "sets": {
+    "League Promos": 50,
+    "Super 17 Saga": 31,
+    "GT Judge Promos": 2
+  },
+  "catalogAdditions": "catalog-additions.json",
+  "codeAdditions": "append-deck-code-ids.json",
+  "assetManifest": "asset-manifest.json",
+  "exports": 184,
+  "foilPairs": 9,
+  "existingLeague": 40,
+  "sourceRoot": "tools/card-templates/v3/score-z-gt-83",
+  "previousSuper17ArchiveSha256": "5318efedaf313f9f0d5849b8f2f80a746144c04248a414487874c9687c88d0a0",
+  "sourceCatalogCommit": "0500c23e42740d9c129a1a2e148202c2818be2b2"
+}

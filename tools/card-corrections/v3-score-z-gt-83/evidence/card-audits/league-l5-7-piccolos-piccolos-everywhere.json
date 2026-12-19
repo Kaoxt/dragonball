@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      51.1502,
+      760.0,
+      56.5329
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      778.369,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      838.169,
+      1392.65,
+      77.963,
+      33.708
+    ],
+    "rules-line-1": [
+      163.068,
+      1013.53,
+      732.864,
+      45.521
+    ],
+    "rules-line-2": [
+      168.419,
+      1072.53,
+      722.162,
+      45.521
+    ],
+    "rules-line-3": [
+      141.2,
+      1131.53,
+      776.601,
+      45.913
+    ],
+    "rules-line-4": [
+      231.727,
+      1190.53,
+      595.546,
+      44.884
+    ],
+    "rules-line-5": [
+      218.571,
+      1249.53,
+      621.859,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Search your Life Deck for",
+      "baseline": 1049.3,
+      "width": 734.412,
+      "icon_inline": false
+    },
+    {
+      "text": "up to 3 Piccolo personality cards and put",
+      "baseline": 1108.3,
+      "width": 724.759,
+      "icon_inline": false
+    },
+    {
+      "text": "them into play as Allies at 5 stages above 0.",
+      "baseline": 1167.3,
+      "width": 778.806,
+      "icon_inline": false
+    },
+    {
+      "text": "This effect allows multiple copies",
+      "baseline": 1226.3,
+      "width": 597.5550000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of Piccolo in play. Banish after use.",
+      "baseline": 1285.3,
+      "width": 624.9459999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L5-7",
+  "id": "league-l5-7-piccolos-piccolos-everywhere",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l5-7-piccolos-piccolos-everywhere.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "04b3dc1aaf10bbc5503e26816c439887e33695419e689e5e87f815b2a74f584b",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l5-7-piccolos-piccolos-everywhere.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "6af4a6589b986d5dd708bc89bf222446d0ada0c01c305c87fd0f03e3b11bff4d",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "70b6d3d4d0167ea69186ba1fe423d8572408364a4091912a816f37fff15e69ec",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l5-7-piccolos-piccolos-everywhere.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "path": "docs/card-type-audit-2026-10-25.json",
+    "before_file": "tools/card-corrections/v3-score-z-gt-83/before/docs/card-type-audit-2026-10-25.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "f1c6f7a64ecc86066f3ae5df33d4b2f65ff0182257194698281c6d3020518d46",
+    "after_sha256": "c84011aa138c6b966dfb2f09ba13c3b459945c1b7d383f54d6083d4d33397b59"
+  },
+  {
+    "path": "package.json",
+    "before_file": "tools/card-corrections/v3-score-z-gt-83/before/package.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "b0886e571b0bee3d3cb86d2fb058bbb8e275dbf4e93e33668d4c74bd5d0d82e9",
+    "after_sha256": "e71fb2905859bb5958fa0cd4a6390863a2eb3149ca72454b99efbaef7526d352"
+  },
+  {
+    "path": "public/cards/card-links.js",
+    "before_file": "tools/card-corrections/v3-score-z-gt-83/before/public/cards/card-links.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "dd008d15d5e4d48d23b99e4f30cdcedce53ec9cb47b5dd7dcda0cf1f88176867",
+    "after_sha256": "a8f4e78615442aba5af74018ace3eb2a180b6812d8595810d8378f5e65a94a06"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/v3-score-z-gt-83/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "c000b52d7ff035b254dd2bad37a43fa1587be3d7a0b46d4e1c38122d0ad0f65a",
+    "after_sha256": "74b285e06687e0470e3f44e4bc7ea39b4e7513475ce5956c081226da2a4cd004"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_file": "tools/card-corrections/v3-score-z-gt-83/before/public/decks/code-card-ids.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "102ceb83dd14a3e94ee0b001ec16cf13629412187adafc78d11cad0fad91e5e0",
+    "after_sha256": "bdb09bcf70716e9be8b1c0fd6086ff936968a3924b584b8286724de3c46d4353"
+  },
+  {
+    "path": "tests/card-gt-inline-starburst.test.js",
+    "before_file": "tools/card-corrections/v3-score-z-gt-83/before/tests/card-gt-inline-starburst.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "60395cc31c09d2b0b2c6c7140e975ab4eeb6617201122d650d5a68b898a2004a",
+    "after_sha256": "1b59e25fea921132864712996bee7e58d292fae69c2f799212b63df968e1068b"
+  },
+  {
+    "path": "tests/card-league-final-40.test.js",
+    "before_file": "tools/card-corrections/v3-score-z-gt-83/before/tests/card-league-final-40.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "29e77fd2fa461b0d47cbe6a8987094bb6ddd6799f7d547145fb6eb698705fb68",
+    "after_sha256": "2483cc12c5a57332e99202343a4a96aaf1298a08ec2a155243c4d8bd1bfde718"
+  },
+  {
+    "path": "tests/card-surface.test.js",
+    "before_file": "tools/card-corrections/v3-score-z-gt-83/before/tests/card-surface.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "ee6fbd2c67cfdcc947d6214123187eca085201829bd87515e89664ff500873f5",
+    "after_sha256": "0cedbba78cee5b267fbd37f736740cecbf15a0707692e65031ab242543166eb8"
+  },
+  {
+    "path": "tests/gt-artwork-review-49.test.js",
+    "before_file": "tools/card-corrections/v3-score-z-gt-83/before/tests/gt-artwork-review-49.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "8ed286cf6dcb870346a3e07579907d7d6b19bc832aef6b94eb92f922270d2b09",
+    "after_sha256": "349e4a0726a4e3249329797f3d7f5a05acddac9e0aefea5e8c04431fa41fd1d2"
+  },
+  {
+    "path": "tests/gt-hi-tech-artwork-61.test.js",
+    "before_file": "tools/card-corrections/v3-score-z-gt-83/before/tests/gt-hi-tech-artwork-61.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "2020faed3a8858631bdf300101e9d67f7e58b9cc34fc664d30dbfb67621fd06b",
+    "after_sha256": "c62505acd7ae1e5178867cf6239dd45a0e3d511de692819fa6af40496dc43fa2"
+  },
+  {
+    "path": "tests/helpers/pre-gt-inline-starburst.js",
+    "before_file": "tools/card-corrections/v3-score-z-gt-83/before/tests/helpers/pre-gt-inline-starburst.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "8ba11d590ef32bffca2ce00ae63c9f56a9de4c4067a0d94a3e7732785fcffc60",
+    "after_sha256": "be3a3214e3cd16f6ca9fb3158e3702858de04cff15f2086fc7fa6f4337d067b4"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_file": "tools/card-corrections/v3-score-z-gt-83/before/tools/deployment/artwork-tests.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "b95759b3f6f74f6a85622a84095b40f84128d330900ddb2794a97d5dd36edef9",
+    "after_sha256": "6e8943522b7545c2ae9c3994b941913c09d64c41f8c6127f051b2752cc2f75e4"
+  },
+  {
+    "path": "tools/deployment/batch-test-sources.json",
+    "before_file": "tools/card-corrections/v3-score-z-gt-83/before/tools/deployment/batch-test-sources.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "8087b221dae0c2407e2b696cf893c0de5623efbf313e8c1dcd46fd6dceb2fce9",
+    "after_sha256": "f811cb42717db13b2defb16d270e8c95a5a375773be0a9f45781eff0fa84add0"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/v3-score-z-gt-83/before/tools/test_card_type_references.py.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "57891cf3f065eb8bea7fd4f3732d3312ef5b1b112cd70dd320942cbd303521e2",
+    "after_sha256": "62fcc10ee6493e44f33b9c58ad5c588cebab0a4b5fd644db60a3dd1b42181968"
+  }
+]

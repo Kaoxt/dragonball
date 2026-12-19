@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      274.45,
+      44.5,
+      510.101,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      797.634,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      857.434,
+      1392.65,
+      39.432,
+      33.708
+    ],
+    "rules-line-1": [
+      145.079,
+      1024.26,
+      807.058,
+      32.1391
+    ],
+    "rules-line-2": [
+      95.5788,
+      1083.26,
+      867.842,
+      32.1391
+    ],
+    "rules-line-3": [
+      92.4151,
+      1142.26,
+      874.17,
+      31.8647
+    ],
+    "rules-line-4": [
+      93.9758,
+      1201.26,
+      871.048,
+      32.1391
+    ],
+    "rules-line-5": [
+      115.413,
+      1260.26,
+      828.173,
+      31.8647
+    ]
+  },
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages. DAMAGE: 5 life cards. Lower your",
+      "baseline": 1049.3,
+      "width": 1207.908155543859,
+      "icon_inline": true
+    },
+    {
+      "text": "opponent's anger 2 levels. Raise your anger 1 level. If Goku is your Ally",
+      "baseline": 1108.3,
+      "width": 1241.9539999999997,
+      "icon_inline": false
+    },
+    {
+      "text": "in play, this is focused and deals +4 life cards. If this card is discarded",
+      "baseline": 1167.3,
+      "width": 1252.1459999999997,
+      "icon_inline": false
+    },
+    {
+      "text": "from your Life Deck, at the start of the next Fight Back phase this turn",
+      "baseline": 1226.3,
+      "width": 1246.9029999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "you may search your Life Deck for a level 1 Ally and put it into play.",
+      "baseline": 1285.3,
+      "width": 1185.3099999999997,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L6",
+  "id": "league-l6-double-whammy",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l6-double-whammy.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "3d6da047d43a483ed7daa217a9f20b5e8b7cf6dc175e437c9561ad48eb0c44d7",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l6-double-whammy.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "6f390617cea90e45f9dda53411ec5bd3961515a0f4311a143e94bd5c7aa1030f",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "d77c10248910bb128b1250fcfc35879534d2637baebb448e5a0e455740090b82",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l6-double-whammy.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

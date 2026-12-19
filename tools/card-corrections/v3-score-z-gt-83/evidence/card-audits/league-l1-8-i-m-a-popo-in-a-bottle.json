@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      186.135,
+      44.5,
+      686.731,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      177.85,
+      1376.6,
+      67.8,
+      65.8
+    ],
+    "footer-rarity": [
+      781.151,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      840.951,
+      1392.65,
+      72.398,
+      33.708
+    ],
+    "rules-line-1": [
+      253.287,
+      1012.11,
+      552.426,
+      47.334
+    ],
+    "rules-line-2": [
+      243.07,
+      1072.53,
+      572.859,
+      45.521
+    ],
+    "rules-line-3": [
+      134.829,
+      1131.53,
+      789.341,
+      45.521
+    ],
+    "rules-line-4": [
+      149.358,
+      1190.53,
+      760.284,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "(Limit 1 per deck.) League only.",
+      "baseline": 1049.3,
+      "width": 554.0430000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: Attach to an Ally in play.",
+      "baseline": 1108.3,
+      "width": 576.5340000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "While attached, that Ally cannot take control",
+      "baseline": 1167.3,
+      "width": 791.987,
+      "icon_inline": false
+    },
+    {
+      "text": "of Combat or have damage redirected to it.",
+      "baseline": 1226.3,
+      "width": 763.371,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1-8",
+  "id": "league-l1-8-i-m-a-popo-in-a-bottle",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l1-8-i-m-a-popo-in-a-bottle.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "437a8c7332ffc5cd058413d391ebb7dc60c0353e1131f25b237a61c267cea518",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l1-8-i-m-a-popo-in-a-bottle.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "cb19688363aaf3094516c996fd23df00a150ca61592a986342a710a59e1046c4",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "d838a821683b61bc6f0fa840ccf8a116d4e29d8156ed21f53b75bd33eae8eedb",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l1-8-i-m-a-popo-in-a-bottle.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "hex"
+}

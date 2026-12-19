@@ -1,0 +1,100 @@
+{
+  "id": "super-17-pre1-goku-s-cosmic-ball",
+  "number": "Pre1",
+  "svg_sha256": "ff510068bdc669d5a52cf420e70a1c1a150fd8bd1736283f17bd931b956fa32b",
+  "art_sha256": "1afb97a614f02e573691f27d02a83924a0eecca39b5e2e35edb79743d1470c4e",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 849.4191555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 life cards. You may discard a",
+      "baseline": 1108.3,
+      "width": 712.068,
+      "icon_inline": false
+    },
+    {
+      "text": "card from your hand to draw 1. Card effects",
+      "baseline": 1167.3,
+      "width": 772.289,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot make you skip an Attack Phase",
+      "baseline": 1226.3,
+      "width": 688.2050000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "for the rest of Combat. Banish after use.",
+      "baseline": 1285.3,
+      "width": 714.469,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      395.071,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.475,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b76936d46165be690476c502f43fee819bdc119b1a341d7302e5724c13a315c7",
+      "sha256": "ed40a0231fabf6a031a4ef9a9d28027b94234eeef375f9ad1910381a539ce89f",
+      "bytes": 1327534,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d1c9155df0578eba5890b441c7c5689f3d0822603e8227a5e86ea0e54da9b3be",
+      "sha256": "28bd99735f5b5c5d7ae8d358b2c4a30fedf5b4c525804153beaf812f7eb59a6a",
+      "bytes": 4279482,
+      "native_png_pixel_match": true
+    }
+  }
+}

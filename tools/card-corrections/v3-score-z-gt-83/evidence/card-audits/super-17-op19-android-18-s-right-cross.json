@@ -1,0 +1,88 @@
+{
+  "id": "super-17-op19-android-18-s-right-cross",
+  "number": "OP19",
+  "svg_sha256": "eded3e6cbe0e3ec2d2e6528ec3e93479228b31a4d3b1c8f39e8ab68690e1ba06",
+  "art_sha256": "3e6e623c70f188cc60a4ec1d583c0aad162da98c0ac51a4180e2629ff970f789",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +6 stages. Move the bottom 3 cards",
+      "baseline": 1108.3,
+      "width": 851.424,
+      "icon_inline": false
+    },
+    {
+      "text": "of your discard pile to the top of your Life Deck.",
+      "baseline": 1167.3,
+      "width": 846.4259999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2acb83481a03b63688490f0bb15142f72644c2fd87eab943b0f8b16dda693dfc",
+      "sha256": "e56b3461c3a7ecb0ef590e3527d343d698df34c583537a1920fd92b1655e6e18",
+      "bytes": 1433772,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "feeb2690dbc4fed68d6d158c21df24ae11d317c6a4cc8ca5fc761d2e337b6b5b",
+      "sha256": "322135b9b43c121fc2589bfee6e056d144f56ce969e530efc3739d816e52f7c6",
+      "bytes": 4636508,
+      "native_png_pixel_match": true
+    }
+  }
+}

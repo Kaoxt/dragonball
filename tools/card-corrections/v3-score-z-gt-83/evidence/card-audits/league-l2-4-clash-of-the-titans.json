@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      252.984,
+      50.2213,
+      553.032,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      776.885,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.685,
+      1392.65,
+      80.931,
+      33.708
+    ],
+    "rules-line-1": [
+      98.104,
+      1013.53,
+      862.792,
+      45.913
+    ],
+    "rules-line-2": [
+      94.331,
+      1072.53,
+      870.338,
+      45.913
+    ],
+    "rules-line-3": [
+      125.74,
+      1132.95,
+      807.52,
+      44.1
+    ],
+    "rules-line-4": [
+      92.763,
+      1190.53,
+      873.474,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "League only. POWER: Use when entering Combat.",
+      "baseline": 1049.3,
+      "width": 866.516,
+      "icon_inline": false
+    },
+    {
+      "text": "Each player sets their MP to its highest stage and",
+      "baseline": 1108.3,
+      "width": 874.356,
+      "icon_inline": false
+    },
+    {
+      "text": "draws 5 cards. Your opponent's MP may pay 3",
+      "baseline": 1167.3,
+      "width": 810.6069999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "stages when you use this card to stop its effects.",
+      "baseline": 1226.3,
+      "width": 876.218,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2-4",
+  "id": "league-l2-4-clash-of-the-titans",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l2-4-clash-of-the-titans.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "fb3dff95b92c5a8282a11ad19467766594ef6815f5106e428f09ccd030fe6de1",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l2-4-clash-of-the-titans.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "2333aa7ba303d187286b16ef623a9cc5f236c1f3559b7ea8cf2d4211d81f1cb7",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "c2b48d452f7cd3d8969e70983fc361d6ceba430911e230c19b2859955a11c2d2",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l2-4-clash-of-the-titans.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

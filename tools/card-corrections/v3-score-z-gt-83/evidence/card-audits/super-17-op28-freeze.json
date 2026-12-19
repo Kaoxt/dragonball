@@ -1,0 +1,60 @@
+{
+  "id": "super-17-op28-freeze",
+  "number": "OP28",
+  "svg_sha256": "0b2d7fd47a892d9ad7c0b9b22ba00856743a5a25d164cb4f0d1448dcd643600a",
+  "art_sha256": "d45d2585f84e25131a258a3d9cdd264a1d95010925bd9e01f70cc97527631fcd",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: Attach to a Setup,",
+      "baseline": 1049.3,
+      "width": 704.767,
+      "icon_inline": false
+    },
+    {
+      "text": "Drill or Ally in play. Neither player may",
+      "baseline": 1108.3,
+      "width": 678.0620000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "use that card while Freeze! is attached.",
+      "baseline": 1167.3,
+      "width": 702.5620000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ab3fd818cf070b988ed28881ce266069ae8b8944637fec4cbc4d16a359f0d1e4",
+      "sha256": "243cf944d84281a53acc2e58755a440af16b07321ede3c355e5c6fd01f57e4d2",
+      "bytes": 1487834,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c1af4d8981665a2f36c4eed59cf0be92f0b3e1f71bf166c639efaeab442cab73",
+      "sha256": "1973b24d9a8cfa82fb9d747e507c2b5e4af5451ea8338a7b51379774d471e2c3",
+      "bytes": 4908490,
+      "native_png_pixel_match": true
+    }
+  }
+}

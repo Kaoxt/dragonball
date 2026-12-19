@@ -1,0 +1,80 @@
+{
+  "id": "super-17-op29-energy-surfing-drill",
+  "number": "OP29",
+  "svg_sha256": "951ef093e75a933a161a6a0fc4564f00d02358df351a11d5ed5d6412e985824b",
+  "art_sha256": "8c2e341caf49441fa6a5fe8c385f03b2bc47eca75b1df905161410234b0389ec",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Once per Combat, when you stop",
+      "baseline": 1049.3,
+      "width": 812.959,
+      "icon_inline": false
+    },
+    {
+      "text": "an opposing energy attack, you may perform",
+      "baseline": 1108.3,
+      "width": 797.23,
+      "icon_inline": false
+    },
+    {
+      "text": "that same attack during your next Attack Phase.",
+      "baseline": 1167.3,
+      "width": 862.155,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "dd298fad36168194a349806b2d3d65a43391b3717717d132ff533767f4d2ecff",
+      "sha256": "43eb4dd92f1f656bf991711c2a6452b1bb5a7e6555da5815d594b333a4b89f09",
+      "bytes": 1348332,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ffb7f3be39b6656ae638f302ba456b0ea8107e8174493f2c0e942ba29ca7a608",
+      "sha256": "613d5cefe0116df8abd2709283cbc007fbbb12b851ed8286d9647a7554411e86",
+      "bytes": 4368610,
+      "native_png_pixel_match": true
+    },
+    "foil_image": {
+      "width": 1060,
+      "height": 1484,
+      "bytes": 1582234,
+      "sha256": "dee869c58f04d4c9833838bae946340f5040bc6efde99bb7f69536cfebd6be70",
+      "decoded_rgb_sha256": "627c911fd12d8114f1c5317cd12cd3aba00431a0d5d074e37c487334a1d5b4ee",
+      "lossless_pixel_match": true,
+      "finish_pixels": 1181331,
+      "protected_pixels": 364641
+    },
+    "foil_download": {
+      "width": 2120,
+      "height": 2968,
+      "bytes": 5116374,
+      "sha256": "023f3ab37bd3835404b796ccaf820876d21d2ea6bf28fef12668a734bdcdc864",
+      "decoded_rgb_sha256": "740da1cf0635a3c7c0731280194f7ae56ff68d73287e0b3316b40babee309fec",
+      "lossless_pixel_match": true,
+      "finish_pixels": 4718021,
+      "protected_pixels": 1458739
+    }
+  }
+}

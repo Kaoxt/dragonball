@@ -1,0 +1,125 @@
+{
+  "bounds": {
+    "card-title": [
+      182.779,
+      44.5,
+      693.441,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      173.636,
+      1371.0,
+      76.2274,
+      77.0
+    ],
+    "footer-rarity": [
+      796.415,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      856.215,
+      1392.65,
+      41.87,
+      33.708
+    ],
+    "rules-line-1": [
+      169.375,
+      1013.53,
+      720.251,
+      45.521
+    ],
+    "rules-line-2": [
+      140.244,
+      1072.53,
+      778.512,
+      45.913
+    ],
+    "rules-line-3": [
+      148.231,
+      1131.53,
+      762.538,
+      45.521
+    ],
+    "rules-line-4": [
+      183.07,
+      1190.53,
+      692.86,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Endurance 3. Search your Life Deck for a",
+      "baseline": 1049.3,
+      "width": 723.9259999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Non-Combat, Location, or Battleground card",
+      "baseline": 1108.3,
+      "width": 782.5300000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "and set it aside. Put it into your hand at the",
+      "baseline": 1167.3,
+      "width": 764.988,
+      "icon_inline": false
+    },
+    {
+      "text": "end of your next turn. Banish after use.",
+      "baseline": 1226.3,
+      "width": 695.9469999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "J3",
+  "id": "gt-judge-j3-judging-the-landscape",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-judge-j3-judging-the-landscape.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "e27c0e3bd79fceb3a2055211bb94fd1c3a09f780425149ce525c0e4fb7e04246",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-judge-j3-judging-the-landscape.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "1890e91bbf766e959c4a51cbd62c19ad4441f0aa5ae2ee54a158d387986a8e31",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "24992441fd573fe48396cbdbcefb810f9e499dd662f74a874155db6e6079c03d",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "J3.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "emblem-giru.png"
+  ],
+  "approved_emblem": "lost-episodes",
+  "reference_sha256": "87e1a5222dbc1c8c501b093f69db9a976412f8c0de04694b7ca02ed0fd92a967",
+  "illustration_sha256": "e431321b2b328bc61d5cb82bc4f992b12bcf0232bd6226a2addebb9759c7e3d1",
+  "png_sha256": "cef5541666e101e579c383279240064dedaa592a348079e8cfc54f41aea63172",
+  "print_review": "Pan, Trunks and child Goku stand head to toe on the right. Clothing, arms and grassy ledge match the print.",
+  "style_review": "Clean anime contours and cel shading. Foil removed from illustration.",
+  "verified_rules": "Endurance 3. Search your Life Deck for a Non-Combat, Location, or Battleground card and set it aside. Put it into your hand at the end of your next turn. Banish after use.",
+  "full_size_pixel_equality": true
+}

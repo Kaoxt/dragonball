@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      198.05,
+      44.5,
+      662.899,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      777.044,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.844,
+      1392.65,
+      80.613,
+      33.708
+    ],
+    "rules-line-1": [
+      218.911,
+      1013.53,
+      621.177,
+      45.521
+    ],
+    "rules-line-2": [
+      109.864,
+      1072.53,
+      839.272,
+      45.913
+    ],
+    "rules-line-3": [
+      188.46,
+      1131.53,
+      682.08,
+      44.884
+    ],
+    "rules-line-4": [
+      188.264,
+      1190.53,
+      682.472,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 623.9211555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +6 stages. Raise your anger 1 level.",
+      "baseline": 1108.3,
+      "width": 842.996,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Your opponent shuffles their hand",
+      "baseline": 1167.3,
+      "width": 686.0980000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "into their Life Deck and draws 2 cards.",
+      "baseline": 1226.3,
+      "width": 685.51,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L5-8",
+  "id": "league-l5-8-staggering-super-slap",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l5-8-staggering-super-slap.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "1c02747665dcb0298d8df2bea9f114098643de785bd35b2b60fbf4f8fa9163b9",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l5-8-staggering-super-slap.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "0c4c54d07bda8bc41fd1568acd302f1c34f5d40c9fa806f9aeaeb828fa3492dc",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "e7d7ec863737840cd8a5d232240b35a0a8601da868690e64cdb414cc4c6cccac",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l5-8-staggering-super-slap.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

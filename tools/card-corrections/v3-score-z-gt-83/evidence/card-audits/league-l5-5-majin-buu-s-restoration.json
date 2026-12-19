@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      173.014,
+      44.5,
+      712.971,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      777.15,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.95,
+      1392.65,
+      80.401,
+      33.708
+    ],
+    "rules-line-1": [
+      148.01,
+      1014.61,
+      762.979,
+      44.443
+    ],
+    "rules-line-2": [
+      156.365,
+      1072.53,
+      746.27,
+      45.521
+    ],
+    "rules-line-3": [
+      116.809,
+      1131.53,
+      825.382,
+      45.913
+    ],
+    "rules-line-4": [
+      126.5,
+      1190.53,
+      806.001,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. For the rest of Combat, you",
+      "baseline": 1049.3,
+      "width": 766.017,
+      "icon_inline": false
+    },
+    {
+      "text": "may Banish 3 cards from your discard pile",
+      "baseline": 1108.3,
+      "width": 749.406,
+      "icon_inline": false
+    },
+    {
+      "text": "during your Attack Phase to play an Ally of any",
+      "baseline": 1167.3,
+      "width": 827.561,
+      "icon_inline": false
+    },
+    {
+      "text": "level from your discard pile. Banish after use.",
+      "baseline": 1226.3,
+      "width": 809.2349999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L5-5",
+  "id": "league-l5-5-majin-buu-s-restoration",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l5-5-majin-buu-s-restoration.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "465d0689da58438e05dee48c7fc62813c3d5c085a352ad0563510ff0b6cc79b0",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l5-5-majin-buu-s-restoration.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "f56f779d837d18ab3ca8505bdf7c8a214cb57e88d57a0bf6f6d982384f59ff63",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "52a416c045146ee235ba1674a3ba51d1dc4c4ccf30c084a4e5eabc14499b1492",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l5-5-majin-buu-s-restoration.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

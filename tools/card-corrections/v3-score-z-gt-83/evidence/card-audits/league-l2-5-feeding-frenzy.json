@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      303.4,
+      44.5,
+      452.2,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      777.945,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.744,
+      1392.65,
+      78.811,
+      33.708
+    ],
+    "rules-line-1": [
+      210.105,
+      1014.61,
+      638.79,
+      44.835
+    ],
+    "rules-line-2": [
+      156.377,
+      1073.85,
+      746.247,
+      44.2034
+    ],
+    "rules-line-3": [
+      189.758,
+      1131.53,
+      679.483,
+      45.521
+    ],
+    "rules-line-4": [
+      183.403,
+      1190.53,
+      692.194,
+      45.521
+    ],
+    "rules-line-5": [
+      153.597,
+      1249.53,
+      751.807,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "League only. For the rest of Combat,",
+      "baseline": 1049.3,
+      "width": 642.586,
+      "icon_inline": false
+    },
+    {
+      "text": "whenever you play a card from your hand,",
+      "baseline": 1108.3,
+      "width": 748.6709999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "put the bottom 2 cards of your discard",
+      "baseline": 1167.3,
+      "width": 683.354,
+      "icon_inline": false
+    },
+    {
+      "text": "pile on the bottom of your Life Deck for",
+      "baseline": 1226.3,
+      "width": 694.5749999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your MP to gain 2 stages. Banish after use.",
+      "baseline": 1285.3,
+      "width": 754.012,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2-5",
+  "id": "league-l2-5-feeding-frenzy",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l2-5-feeding-frenzy.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "42bd23d3ca5633f4c2d37c775066e0cf2a597759519a08532f3d9162b1abe3b3",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l2-5-feeding-frenzy.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "a3e320a0a1b7c12b946562bca88361768ffd256055b4453b9df6fb9957a4dca4",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "ed42838dad5da2b742be69c6384a55e190f07bb48e80938a3fd450bc3f099f0d",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l2-5-feeding-frenzy.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

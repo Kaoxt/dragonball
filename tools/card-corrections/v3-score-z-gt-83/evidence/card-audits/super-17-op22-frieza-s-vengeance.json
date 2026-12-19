@@ -1,0 +1,94 @@
+{
+  "id": "super-17-op22-frieza-s-vengeance",
+  "number": "OP22",
+  "svg_sha256": "0dd6482e5798e4ef3d372d36772c38de99d146b48866b475d57c29398daa1c4c",
+  "art_sha256": "c132aecf6244851ce32e1308fa1a63cbead275038e057e04689aa9bb4d93a198",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 849.5661555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 13 life cards. Empower 4. For the rest",
+      "baseline": 1108.3,
+      "width": 825.209,
+      "icon_inline": false
+    },
+    {
+      "text": "of Combat, your opponent’s Named Combat",
+      "baseline": 1167.3,
+      "width": 765.8699999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "cards and Named Setups cost +3 stages to use.",
+      "baseline": 1226.3,
+      "width": 839.615,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.402,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      394.997,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.402,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "26c3e08effb5f3143490c622c3da5f0d6cd87b0a6c19fce163b6ae00d88df129",
+      "sha256": "2d6ce225f8fb09a2c3562d3e8b49083db8dcff473af543bfb569ff3b487035ae",
+      "bytes": 1250062,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "219f64eefaa9698a944b5c2504c0edb8604dd909775e8fbed7789cafca364052",
+      "sha256": "a738b6f8025cfb142bf8a7dd7853ff4140998910cee8516e8e03c8c818f1161e",
+      "bytes": 4030044,
+      "native_png_pixel_match": true
+    }
+  }
+}

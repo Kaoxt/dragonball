@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      319.919,
+      44.5,
+      419.162,
+      69.0
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      777.415,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.214,
+      1392.65,
+      79.871,
+      33.708
+    ],
+    "rules-line-1": [
+      157.588,
+      1013.53,
+      743.824,
+      45.521
+    ],
+    "rules-line-2": [
+      256.536,
+      1072.53,
+      545.929,
+      36.162
+    ],
+    "rules-line-3": [
+      240.082,
+      1131.53,
+      578.837,
+      44.884
+    ],
+    "rules-line-4": [
+      182.433,
+      1190.53,
+      694.134,
+      45.913
+    ],
+    "rules-line-5": [
+      205.635,
+      1249.53,
+      647.731,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Yamcha only. Focused physical attack.",
+      "baseline": 1049.3,
+      "width": 746.5681555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 5 life cards. HIT: Your",
+      "baseline": 1108.3,
+      "width": 548.4570000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent skips their next Attack",
+      "baseline": 1167.3,
+      "width": 581.336,
+      "icon_inline": false
+    },
+    {
+      "text": "Phase and your next energy attack this",
+      "baseline": 1226.3,
+      "width": 697.0740000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat is focused. Banish after use.",
+      "baseline": 1285.3,
+      "width": 650.9649999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3-6",
+  "id": "league-l3-6-yamcha-vigor",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l3-6-yamcha-vigor.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "4b62e09cbacd4f4d4a1ff369cc91f143db79aa09cafd9c56429d5f7050d13cdf",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l3-6-yamcha-vigor.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "8d65be6725611df3d73d43c78fddc142c00518a4084170040898897137ff6399",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "57a25dfecb2a2305bc5f7ba0f9b611c6d8e932f435c7d85e5390d7ae0081febe",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l3-6-yamcha-vigor.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "super-17-p4-hair-grab",
+  "number": "P4",
+  "svg_sha256": "040b4d227382784e41bddf5348c9ec14e71cb130efa128280a34aede2fc393d4",
+  "art_sha256": "8911905ff20b417a84781e9fc36a16c2dd4255ad484fb79421c3922c846cb4d2",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +2 stages. HIT: Your next",
+      "baseline": 1108.3,
+      "width": 666.7920000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attack this Combat cannot be stopped.",
+      "baseline": 1167.3,
+      "width": 687.0780000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4660c4b9c745501ed37adfa444ec08fb17c28a7baf09e4ac47d44f3d16d636d6",
+      "sha256": "a16a68b585f7d0747691562bcdbbd217356c10390017d7d22b7e1d3e2a97eb30",
+      "bytes": 1248026,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a0033e7a2383e06ce0ed7d6213cc0d12bf37c194af706cc217d01294a85d1449",
+      "sha256": "5fd68d0124cf7fb9a76f91a0424d04454b83a3bc427a183e05c7fd13ba241286",
+      "bytes": 4019856,
+      "native_png_pixel_match": true
+    }
+  }
+}

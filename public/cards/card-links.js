@@ -44,7 +44,8 @@ export const subsetCollections = {
   "Movie 9: Bojack Unbound": {"group": "promos-subsets", "category": "Movie 9", "parentSet": "Kid Buu Saga", "totalCards": 36},
   "Cosmic Anthology": {"group": "promos-subsets", "category": "Cosmic Anthology"},
   "League Promos": {"group": "promos-subsets", "category": "League Promos"},
-  "GT League Promos": {"group": "promos-subsets", "category": "League Promos"}
+  "GT League Promos": {"group": "promos-subsets", "category": "League Promos"},
+  "GT Judge Promos": {"group": "promos-subsets", "category": "Judge Promos"}
 };
 const promoReleaseOrder = new Map(Object.keys(subsetCollections).map((name, index) => [name, index]));
 // Main numbered checklists, including starter/Hi-Tech cards. Promos and

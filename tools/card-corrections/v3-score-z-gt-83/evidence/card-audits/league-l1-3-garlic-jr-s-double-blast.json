@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      171.208,
+      50.2213,
+      716.585,
+      57.5574
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      177.85,
+      1376.6,
+      67.8,
+      65.8
+    ],
+    "footer-rarity": [
+      781.84,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      841.64,
+      1392.65,
+      71.02,
+      33.708
+    ],
+    "rules-line-1": [
+      237.458,
+      1014.85,
+      584.084,
+      44.5954
+    ],
+    "rules-line-2": [
+      112.779,
+      1072.53,
+      833.441,
+      45.913
+    ],
+    "rules-line-3": [
+      104.033,
+      1131.53,
+      850.934,
+      45.913
+    ],
+    "rules-line-4": [
+      144.875,
+      1190.53,
+      769.251,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Energy attack",
+      "baseline": 1049.3,
+      "width": 586.2401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 2 stages. DAMAGE: 5 life cards. If Garlic",
+      "baseline": 1108.3,
+      "width": 836.1850000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Jr. performs this attack and its damage defeats",
+      "baseline": 1167.3,
+      "width": 852.4530000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent, your opponent is overkilled.",
+      "baseline": 1226.3,
+      "width": 771.4559999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L1-3",
+  "id": "league-l1-3-garlic-jr-s-double-blast",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l1-3-garlic-jr-s-double-blast.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "d264e09086dc73c8d236403693c84de95165a72d1d80f0461458caa9d55aedba",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l1-3-garlic-jr-s-double-blast.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "e62f47319bae5d10791dba23e803cc1b672c184331ce62121f068c7afa96b3df",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "a9d82c41fb67c22fd40e05367dda7822b59dcedb2d3e7553f34058d692ba1d63",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l1-3-garlic-jr-s-double-blast.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "hex"
+}

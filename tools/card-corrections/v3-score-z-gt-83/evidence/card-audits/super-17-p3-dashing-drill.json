@@ -1,0 +1,66 @@
+{
+  "id": "super-17-p3-dashing-drill",
+  "number": "P3",
+  "svg_sha256": "4af86a3815705221b7e8d5e622724e4334c5a02f2045bbefeacdc5edd2b1c3e6",
+  "art_sha256": "c067e38bfceba474db19bf96836f5a0f0d2d18dadd13de8909daa830beb581bf",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Your physical attacks",
+      "baseline": 1049.3,
+      "width": 620.585,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +2 stages. Your opponent’s MP cannot",
+      "baseline": 1108.3,
+      "width": 758.569,
+      "icon_inline": false
+    },
+    {
+      "text": "use its highest 3 stages. If it occupies",
+      "baseline": 1167.3,
+      "width": 672.1330000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "any of those stages, it loses 3 stages.",
+      "baseline": 1226.3,
+      "width": 668.899,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "78045f22ba30b0140f0e0077a4d0f4d94fbbc6cde04df878874da34918970b93",
+      "sha256": "c4fb0407c068e5f31a94941d34bdfd4dded34475d128ef2bed974a98027841a5",
+      "bytes": 1354660,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "82db206fce69313a7309c903d02287fbf61fb3bd374da55dbc9dcf6b19adc34f",
+      "sha256": "2067c7ba1538669a2dea7ab78df3361b99825806ed0566cd4693de0dba1ed335",
+      "bytes": 4496058,
+      "native_png_pixel_match": true
+    }
+  }
+}

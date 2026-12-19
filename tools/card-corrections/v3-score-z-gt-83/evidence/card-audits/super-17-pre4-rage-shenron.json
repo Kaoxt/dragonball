@@ -1,0 +1,88 @@
+{
+  "id": "super-17-pre4-rage-shenron",
+  "number": "Pre4",
+  "svg_sha256": "5cf5f3276ccfd2028aa071b540f3db342629521be02a141fcb6c2053192721f3",
+  "art_sha256": "6c644391c2926b19cc6f49eb26cc49419dbb7f5e3a643f7cf734030b59a2c282",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT stages",
+      "baseline": 1049.3,
+      "width": 688.9981555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "and 3 life cards. You may use",
+      "baseline": 1108.3,
+      "width": 520.4780000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "this power twice per Combat.",
+      "baseline": 1167.3,
+      "width": 520.331,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      185.417,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      239.964,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      185.417,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "07c18285e34476b28a257e93329fc7919ee70d75b423ccf2c8e0f772a61c6865",
+      "sha256": "677b6f724ef3cb7d02dc9d999aa37a5bd25b0418415ee1a742b38b0b53e093ce",
+      "bytes": 1409284,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1538b8d1ab30a240ef436e02a9299a196ac26f8c1aa7e9f63aa9cfe4637e414d",
+      "sha256": "3079abd355dcf33662f9b7e15b2875600c8476813c4f778512c09464354cbe97",
+      "bytes": 4660736,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "super-17-p6-erratic-energy-drill",
+  "number": "P6",
+  "svg_sha256": "b19c87bb23367c40b4a7156e99fa397e26a9c2535623d94d5484744146f6a0f7",
+  "art_sha256": "8d99f78029771675fb322840166720076eba769d220a3683c8e70299a414631f",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Your opponent pays 2 additional",
+      "baseline": 1049.3,
+      "width": 805.3149999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "stages for each energy attack they perform.",
+      "baseline": 1108.3,
+      "width": 788.7040000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "386954a703d4a0b2b573ee11ce0f678d8a4a4b54761f9e0ff8e1f03cc927f05c",
+      "sha256": "0ca34418f56dac5dd9fee738ed8a7159059313fcee566e2e4dec0a5b4a55f4ce",
+      "bytes": 1342708,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0aadffef05d5b2754c2b858f624614d4da327a2e7b3521aa2fcaf9e49af588cd",
+      "sha256": "3299597adb21290eebea224e9e13a5c4f8ec19134f4e4c7c65f5cb22e30c4646",
+      "bytes": 4592694,
+      "native_png_pixel_match": true
+    }
+  }
+}

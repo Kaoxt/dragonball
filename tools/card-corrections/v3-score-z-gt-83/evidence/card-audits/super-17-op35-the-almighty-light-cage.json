@@ -1,0 +1,120 @@
+{
+  "id": "super-17-op35-the-almighty-light-cage",
+  "number": "OP35",
+  "svg_sha256": "1d82aa5bbb8c9e323206a549c6826a0eb6c474143c3dc1d562610552c7b64fa6",
+  "art_sha256": "c5c7c7b703f9b1cd2b27795db801a3a17ab865bf3e55b4c71de17c2e199ef5c3",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.92,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Expanded only. Phil McGrath only.",
+      "baseline": 1049.3,
+      "width": 822.16904,
+      "icon_inline": false
+    },
+    {
+      "text": "Endurance 10. Energy attack costing 3 stages.",
+      "baseline": 1108.3,
+      "width": 801.8868631003506,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 16 life cards. Take a card from your discard",
+      "baseline": 1167.3,
+      "width": 862.47056,
+      "icon_inline": false
+    },
+    {
+      "text": "pile into your hand. If you could play it during your",
+      "baseline": 1226.3,
+      "width": 818.9683600000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Non-Combat Step, play it now. Banish after use.",
+      "baseline": 1285.3,
+      "width": 777.26936,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 12,
+    "previous_visible_bounds": [
+      365.808,
+      1075.37,
+      37.204,
+      31.556
+    ],
+    "capital_visible_bounds": [
+      416.036,
+      1075.37,
+      16.5444,
+      31.556
+    ],
+    "new_visible_bounds": [
+      365.808,
+      1075.37,
+      37.204,
+      31.556
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "36e9fa1318c371c6b9a9e18ccd03dd288bdedff74b1342519fdfeb9023ed8832",
+      "sha256": "a3bd8b3348f3cc15ed900955403dcd1f2b791f0d3841339c39443ca2fbcebe8d",
+      "bytes": 1298538,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ed21173cc5f566557a1cc5932eacda9b2e3e8e0a291b3706b03714797e8fcc7a",
+      "sha256": "4a9a5ee6b5d8512f61f091b6a835e05e5afa7b0525cd22e3cc540711f9d981f5",
+      "bytes": 4062282,
+      "native_png_pixel_match": true
+    },
+    "foil_image": {
+      "width": 1060,
+      "height": 1484,
+      "bytes": 1391342,
+      "sha256": "345133f4e1aee5c5de6e3d2ea59e086c8c5822e3d4b34f349e4b75c5781909fb",
+      "decoded_rgb_sha256": "03cfcb49b234a4e7cd367ff3927e863edc076f71eca1f7c577209ae57aa4f254",
+      "lossless_pixel_match": true,
+      "finish_pixels": 1168281,
+      "protected_pixels": 364641
+    },
+    "foil_download": {
+      "width": 2120,
+      "height": 2968,
+      "bytes": 4315408,
+      "sha256": "3a073e44502262582bec856e1f81d707efdba721f381fd871c362fc2be3f5820",
+      "decoded_rgb_sha256": "80b96ca5ec8940c97d20bf949edafc95720d30fe4ed79b855ba2be40dc86f260",
+      "lossless_pixel_match": true,
+      "finish_pixels": 4662950,
+      "protected_pixels": 1458739
+    }
+  }
+}

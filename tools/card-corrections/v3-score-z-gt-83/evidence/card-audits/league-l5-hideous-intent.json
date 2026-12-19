@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      311.1,
+      50.2213,
+      436.799,
+      57.5574
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      797.74,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      857.54,
+      1392.65,
+      39.22,
+      33.708
+    ],
+    "rules-line-1": [
+      189.44,
+      1013.53,
+      680.12,
+      45.521
+    ],
+    "rules-line-2": [
+      209.505,
+      1072.53,
+      639.989,
+      45.521
+    ],
+    "rules-line-3": [
+      189.014,
+      1132.61,
+      680.973,
+      44.443
+    ],
+    "rules-line-4": [
+      193.629,
+      1190.53,
+      671.741,
+      45.521
+    ],
+    "rules-line-5": [
+      186.402,
+      1249.53,
+      686.196,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "Put the bottom 3 cards of your discard",
+      "baseline": 1049.3,
+      "width": 684.089,
+      "icon_inline": false
+    },
+    {
+      "text": "pile on the bottom of your Life Deck.",
+      "baseline": 1108.3,
+      "width": 643.566,
+      "icon_inline": false
+    },
+    {
+      "text": "For the rest of Combat, whenever your",
+      "baseline": 1167.3,
+      "width": 683.501,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent passes, they must discard a",
+      "baseline": 1226.3,
+      "width": 674.7790000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card from their hand. Banish after use.",
+      "baseline": 1285.3,
+      "width": 689.2829999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L5",
+  "id": "league-l5-hideous-intent",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l5-hideous-intent.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "bceda1f376b77d16777cee21bd821d39cd489d04c11aed1cecbee7105ed071a3",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l5-hideous-intent.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "547b9e101a2b84aac33b21c39948502670abe2d11da5ccfa649e1790b85aa1e0",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "704b2b6ee2e78161593ff39f4138d5a78213673f52c8b0c9b8a7e68db849ec68",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l5-hideous-intent.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

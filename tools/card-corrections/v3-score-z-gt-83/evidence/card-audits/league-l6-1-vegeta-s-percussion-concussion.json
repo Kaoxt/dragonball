@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      52.2995,
+      760.0,
+      53.4011
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      781.416,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      841.216,
+      1392.65,
+      71.868,
+      33.708
+    ],
+    "rules-line-1": [
+      218.911,
+      1013.53,
+      621.177,
+      45.521
+    ],
+    "rules-line-2": [
+      329.09,
+      1073.61,
+      400.82,
+      44.835
+    ],
+    "rules-line-3": [
+      212.078,
+      1131.53,
+      634.844,
+      45.521
+    ],
+    "rules-line-4": [
+      231.996,
+      1190.53,
+      595.007,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 623.9211555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages.",
+      "baseline": 1108.3,
+      "width": 404.54400000000004,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Banish your opponent's discard",
+      "baseline": 1167.3,
+      "width": 638.8620000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "pile and raise your anger 2 levels.",
+      "baseline": 1226.3,
+      "width": 598.5840000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L6-1",
+  "id": "league-l6-1-vegeta-s-percussion-concussion",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l6-1-vegeta-s-percussion-concussion.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "11691ad307f4722ccd53c797832d5fc2f7cb8c8de6d1fbd97c5eb14781802149",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l6-1-vegeta-s-percussion-concussion.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "c527e82197b0359e187378c1b7aa50e0b007e5bd4e13e660d88898ce1529f076",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "bfa939fb3a9b36b25828d1e534b6ea370641836638da3f7788e33200e9aa07dc",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l6-1-vegeta-s-percussion-concussion.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

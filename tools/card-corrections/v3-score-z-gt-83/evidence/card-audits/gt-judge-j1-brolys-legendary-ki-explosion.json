@@ -1,0 +1,124 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      50.5709,
+      760.0,
+      56.8582
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      173.99,
+      1373.02,
+      75.52,
+      72.96
+    ],
+    "footer-rarity": [
+      800.284,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      860.084,
+      1392.65,
+      34.132,
+      33.708
+    ],
+    "rules-line-1": [
+      96.7789,
+      1012.11,
+      865.442,
+      47.334
+    ],
+    "rules-line-2": [
+      180.228,
+      1072.53,
+      698.544,
+      45.913
+    ],
+    "rules-line-3": [
+      167.331,
+      1131.53,
+      724.338,
+      44.884
+    ],
+    "rules-line-4": [
+      213.278,
+      1190.53,
+      632.443,
+      36.162
+    ]
+  },
+  "rules": [
+    {
+      "text": "(Limit 1 per deck.) Endurance 1. Energy attack",
+      "baseline": 1049.3,
+      "width": 866.4711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 3 stages. DAMAGE: 12 life cards.",
+      "baseline": 1108.3,
+      "width": 701.631,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent discards 1 card from their",
+      "baseline": 1167.3,
+      "width": 725.8860000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "hand. Draw 1 card. Banish after use.",
+      "baseline": 1226.3,
+      "width": 635.873,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "J1",
+  "id": "gt-judge-j1-brolys-legendary-ki-explosion",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/gt-judge-j1-brolys-legendary-ki-explosion.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "af7b651ad16905cdddf05c321eee09efe320126dadb2c8e9edf3ab0b8f1d8710",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/gt-judge-j1-brolys-legendary-ki-explosion.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "1d7476e8d3bb0dda1e44bb61efb3f67d3f2c015a105a701b2a1e4d16abd9b6ca",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "069ecb601f456015f9984a184d658bf2854db09c392ba001ae5575d6dc1d1c57",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "J1.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "super-17",
+  "reference_sha256": "8a2693f76a9e02b2bde93b72b28d55c1ee546d5e62b8816cbe3c334e5b0ed1fa",
+  "illustration_sha256": "b86614c39dbde2660f2597dd2878c0b681caf16fbbe467e2d3d90d133d091e8a",
+  "png_sha256": "491ab4e6a634883fb07e09f2e21fa19de1344c238cb7c932400ae2ec61340ae9",
+  "print_review": "Orb and hand in left foreground. Narrow face, hoops and bare chest on the right.",
+  "style_review": "Clean anime contours and cel shading. Foil removed from illustration.",
+  "verified_rules": "(Limit 1 per deck.) Endurance 1. Energy attack costing 3 stages. DAMAGE: 12 life cards. Your opponent discards 1 card from their hand. Draw 1 card. Banish after use.",
+  "full_size_pixel_equality": true
+}

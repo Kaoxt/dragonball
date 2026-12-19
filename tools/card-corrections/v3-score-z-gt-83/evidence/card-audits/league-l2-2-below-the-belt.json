@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      312.821,
+      50.2213,
+      433.358,
+      57.5574
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      778.607,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      838.407,
+      1392.65,
+      77.486,
+      33.708
+    ],
+    "rules-line-1": [
+      149.601,
+      1013.53,
+      759.798,
+      45.913
+    ],
+    "rules-line-2": [
+      121.244,
+      1072.53,
+      816.513,
+      45.913
+    ],
+    "rules-line-3": [
+      154.91,
+      1131.53,
+      749.181,
+      45.521
+    ],
+    "rules-line-4": [
+      106.017,
+      1190.53,
+      846.965,
+      45.521
+    ],
+    "rules-line-5": [
+      133.164,
+      1249.53,
+      792.673,
+      44.884
+    ]
+  },
+  "rules": [
+    {
+      "text": "League and Krillin only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 763.5221555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT stages and +3 life cards. You may",
+      "baseline": 1108.3,
+      "width": 819.3290000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Banish 15 even-numbered cards from your",
+      "baseline": 1167.3,
+      "width": 751.709,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile. HIT: If you did, your opponent must",
+      "baseline": 1226.3,
+      "width": 849.415,
+      "icon_inline": false
+    },
+    {
+      "text": "pass their next 3 Attack Phases this Combat.",
+      "baseline": 1285.3,
+      "width": 796.2499999999999,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2-2",
+  "id": "league-l2-2-below-the-belt",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l2-2-below-the-belt.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "2dbe77cd3b71f1036c16bd3ca1983af0164a5a14fa48e2579cc7a0e9a682f097",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l2-2-below-the-belt.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "290edeee523c0007d701a366d41629e3a617fb6b663bd45bdda087ccb11a884d",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "640783149946aba65b5361aa2c037a150086764dfc3825405a9b5fbad58c0f66",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l2-2-below-the-belt.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

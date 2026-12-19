@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      339.234,
+      50.2213,
+      380.532,
+      57.5574
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      777.839,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.638,
+      1392.65,
+      79.023,
+      33.708
+    ],
+    "rules-line-1": [
+      116.984,
+      1014.61,
+      825.033,
+      44.835
+    ],
+    "rules-line-2": [
+      153.204,
+      1072.53,
+      752.591,
+      45.521
+    ],
+    "rules-line-3": [
+      172.952,
+      1132.85,
+      713.097,
+      44.5954
+    ],
+    "rules-line-4": [
+      146.295,
+      1190.53,
+      766.409,
+      44.884
+    ],
+    "rules-line-5": [
+      125.838,
+      1249.53,
+      807.324,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "League only. For the rest of Combat, whenever",
+      "baseline": 1049.3,
+      "width": 827.5609999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your successful physical attack deals less",
+      "baseline": 1108.3,
+      "width": 754.061,
+      "icon_inline": false
+    },
+    {
+      "text": "than 5 stages of damage, your opponent",
+      "baseline": 1167.3,
+      "width": 714.6650000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discards the top card of their Life Deck and",
+      "baseline": 1226.3,
+      "width": 769.7900000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot attack during their next Attack Phase.",
+      "baseline": 1285.3,
+      "width": 810.4110000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2-8",
+  "id": "league-l2-8-that-tickles",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l2-8-that-tickles.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "da4da83bd878a07ced03b4c0390643e76b592386d4b8e90ce3f529e5e3b5f5c1",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l2-8-that-tickles.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "e57e7bff11b6b9af1a25f1e512dee009b2896376c9f101a992a68a1eaba157d6",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "9e56ac8cc1df8b0750f3396465d532a7334225b43a0285cd35ebd41490997e3d",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l2-8-that-tickles.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

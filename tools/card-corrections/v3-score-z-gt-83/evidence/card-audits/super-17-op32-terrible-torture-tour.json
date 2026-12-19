@@ -1,0 +1,66 @@
+{
+  "id": "super-17-op32-terrible-torture-tour",
+  "number": "OP32",
+  "svg_sha256": "b7534da6fa2c2dfb01c2fb1358e50858380cc01115c88cbc1040c729ef7559c5",
+  "art_sha256": "acfbdba843179a598d7f2f379929eb7ab384e8fb33375f25cc441f3e34503495",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Expanded only. Endurance 1. POWER: Choose",
+      "baseline": 1049.3,
+      "width": 789.537,
+      "icon_inline": false
+    },
+    {
+      "text": "Ally, Drill or Setup. If your opponent has more",
+      "baseline": 1108.3,
+      "width": 802.277,
+      "icon_inline": false
+    },
+    {
+      "text": "of that type in play than you, play 2 matching",
+      "baseline": 1167.3,
+      "width": 799.827,
+      "icon_inline": false
+    },
+    {
+      "text": "cards from your discard pile. Banish after use.",
+      "baseline": 1226.3,
+      "width": 825.6500000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1db00187d44416d1a10faa588f4ede5ed8f774fbc1cfe4bad3e78ab1f39daa6c",
+      "sha256": "b92170308d3179eea0aece127689f6b98b209147027a31a3daa4f362921d73d5",
+      "bytes": 1549814,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ee07900f9a977d06afa901870e64950962205513cf9c091cee24fe55c4c9b928",
+      "sha256": "ce566ad5d7de9230fc22ab3d026d5eede2b9a8ac67f645c1c69f38216b53fa88",
+      "bytes": 5052556,
+      "native_png_pixel_match": true
+    }
+  }
+}

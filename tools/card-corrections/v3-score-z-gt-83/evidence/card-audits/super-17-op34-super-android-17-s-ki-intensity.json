@@ -1,0 +1,120 @@
+{
+  "id": "super-17-op34-super-android-17-s-ki-intensity",
+  "number": "OP34",
+  "svg_sha256": "2959d1a23c71cc0b691952736c502d6dde0e28946c7147a202f8bde2135d93a2",
+  "art_sha256": "950e3f3ed97678c4cf227bf0be904a1dc73f7add1f1a1071e27f8f7b3fc76664",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Expanded only. Endurance 2.",
+      "baseline": 1049.3,
+      "width": 809.578,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy attack costing 3 stages.",
+      "baseline": 1108.3,
+      "width": 613.4401555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 13 life cards. Your opponent banishes a",
+      "baseline": 1167.3,
+      "width": 859.068,
+      "icon_inline": false
+    },
+    {
+      "text": "card from their hand. Empower 4. HIT: Advance",
+      "baseline": 1226.3,
+      "width": 841.5749999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your MP 1 level and keep your Drills in play.",
+      "baseline": 1285.3,
+      "width": 757.834,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.564,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.159,
+      1074.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.564,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "05a249ddbcaa53b4a4e108e2c15c3a1b10929f4537c5deec6def3dffd355360c",
+      "sha256": "b8db90573c66716a48a0d6e56822c67afb05764d5db98be817597c4ccdf2d180",
+      "bytes": 1275358,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3981017b41b8a9f27348231306b061f783f2dcdd0fe44833bb8f4a35d2580d30",
+      "sha256": "a4e05af2958d7edf0eb99aa2caba9d984d2628431f62e9c6ab7768f92d9f1cec",
+      "bytes": 4026862,
+      "native_png_pixel_match": true
+    },
+    "foil_image": {
+      "width": 1060,
+      "height": 1484,
+      "bytes": 1563204,
+      "sha256": "149dc646ff90c1af92cd7814c8fb61b9485fd72076c8140c15a3009c4bcf8037",
+      "decoded_rgb_sha256": "3caebbef72627eb96266e5304ee0c36dd50057ebc9d038000c82a7fe878c2315",
+      "lossless_pixel_match": true,
+      "finish_pixels": 1175437,
+      "protected_pixels": 364641
+    },
+    "foil_download": {
+      "width": 2120,
+      "height": 2968,
+      "bytes": 5018408,
+      "sha256": "7e87a8b13d71773e9e9c4d29fbede0a5157557ab3d0598af0f4126031e5f10ba",
+      "decoded_rgb_sha256": "66154f24f3eddfe5f161fe49b45a23b005e40b46f781ee82fb7da059196e851a",
+      "lossless_pixel_match": true,
+      "finish_pixels": 4690687,
+      "protected_pixels": 1458739
+    }
+  }
+}

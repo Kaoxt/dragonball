@@ -1,0 +1,94 @@
+{
+  "id": "super-17-op26-general-rilldo-s-metal-lightning",
+  "number": "OP26",
+  "svg_sha256": "ad8ab080cfd0f486166b0ddee03c6e636b4cffa75b501ffd2a4bb46822fb7400",
+  "art_sha256": "a4970b1226e86203cc46d2be9b9093ac9107796001f636f30adf54684a9734f8",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack costing 6 stages.",
+      "baseline": 1049.3,
+      "width": 857.1611555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 16 life cards. If General",
+      "baseline": 1108.3,
+      "width": 569.9190000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Rilldo uses this attack, gain 6 stages.",
+      "baseline": 1167.3,
+      "width": 661.157,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Discard all opposing Allies in play.",
+      "baseline": 1226.3,
+      "width": 683.746,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      344.15,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      398.746,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      344.15,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "09e1ffb4d463fe77e883e182952624062acc5babb389b3c6ac49b8051f9b0e5c",
+      "sha256": "0904253e54f0a94a0566bf7a85096573eb36fedc1bbfd794188400ec21cead54",
+      "bytes": 1287324,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2a5c6e9ad58da358b517718f9cc83813ef2330ee6d88a6793c76dabc1692387d",
+      "sha256": "78257151fc82532153cb265412c018168b83e04f7e00083e514b732762747b92",
+      "bytes": 4067558,
+      "native_png_pixel_match": true
+    }
+  }
+}

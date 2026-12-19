@@ -1,0 +1,86 @@
+{
+  "id": "super-17-151-dr-myuu-the-evil-engineer",
+  "number": "151",
+  "svg_sha256": "6754441f332b1ae9245b7c7d7fa71c7d703eb0b87f751ea2dab643cb436959c3",
+  "art_sha256": "9cff49a83aae4af3597b28b59694161cdb5fdf7ebc46f432cc0efa5a83c28d2e",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Privately choose 2 cards from",
+      "baseline": 1049.3,
+      "width": 681.639,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck. Dragon Balls are eligible.",
+      "baseline": 1108.3,
+      "width": 715.3020000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "You may play any Allies, Setups or Drills",
+      "baseline": 1167.3,
+      "width": 706.5799999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "you chose. Put the rest into your hand.",
+      "baseline": 1226.3,
+      "width": 685.461,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "549f02ab05c199d7e57ad38645e51082ee6252dcbd4a9034663dffa82cba8537",
+      "sha256": "bbb6715173db004ba2fec4a67f5db421fa243633d3de5c001ca72283e7dfa04e",
+      "bytes": 1374990,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "abfc5a288aea955a8f0ced8784da194f84562d90debdfc16be26348d5abb03fa",
+      "sha256": "d68e72c3050ed773b7c5fd482b0f22227ba5e4dc91531c48aae96054341b4c59",
+      "bytes": 4308586,
+      "native_png_pixel_match": true
+    },
+    "foil_image": {
+      "width": 1060,
+      "height": 1484,
+      "bytes": 1695382,
+      "sha256": "5e7d73bc85d677573b7de791acb62a9ed6314a75b84c15f868e914a221de9b69",
+      "decoded_rgb_sha256": "ed5faba98559abc0c8ae98ea5eabc034a854b0c4980281f8e0a7c16ea9dc99f4",
+      "lossless_pixel_match": true,
+      "finish_pixels": 1155829,
+      "protected_pixels": 364641
+    },
+    "foil_download": {
+      "width": 2120,
+      "height": 2968,
+      "bytes": 5354656,
+      "sha256": "3d8663f5e9fa4691eba47ce949398616ff9308b1cd38dd106e2324d5a9f5b2c5",
+      "decoded_rgb_sha256": "3dd4122610b09a8d0e43b03242d86e361e72d90d3e7262ed340d987d4e91e432",
+      "lossless_pixel_match": true,
+      "finish_pixels": 4603275,
+      "protected_pixels": 1458739
+    }
+  }
+}

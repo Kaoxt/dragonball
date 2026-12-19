@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      285.161,
+      50.2213,
+      488.678,
+      57.5574
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      776.832,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.632,
+      1392.65,
+      81.037,
+      33.708
+    ],
+    "rules-line-1": [
+      152.739,
+      1014.85,
+      753.522,
+      44.5954
+    ],
+    "rules-line-2": [
+      152.641,
+      1072.53,
+      753.718,
+      44.884
+    ],
+    "rules-line-3": [
+      121.33,
+      1131.53,
+      816.34,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "League and Tuff Enuff only. Your opponent",
+      "baseline": 1049.3,
+      "width": 756.609,
+      "icon_inline": false
+    },
+    {
+      "text": "discards the top 2 cards of their Life Deck.",
+      "baseline": 1108.3,
+      "width": 756.8050000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Shuffle this card into your Life Deck after use.",
+      "baseline": 1167.3,
+      "width": 819.231,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L4-8",
+  "id": "league-l4-8-hercule-s-nibble",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l4-8-hercule-s-nibble.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "9b5dc4918ec8784d43c8749961bf395f9d9a27d8a2b86983bbb5bbc62af39a27",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l4-8-hercule-s-nibble.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "daa3d2313d21e8643441ef1172b86615f2f60cd9dc04bf725f8ac1dbd8b35159",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "2903376c20dbc390019c5c1d9eda720d47a8af5f0f221d732c17813746de5fe7",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l4-8-hercule-s-nibble.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "super-17-op31-super-dragon-fist",
+  "number": "OP31",
+  "svg_sha256": "7a31f3044ffbc27502a3e39893addb56a0b8459c9aa84d082aa8d4b735679d2b",
+  "art_sha256": "f92055e66106865fde9db9aab4e498cb30b5609b52d63dbae6cead100660b4a8",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 10.",
+      "baseline": 1049.3,
+      "width": 545.517,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical attack. DAMAGE: AT +10 stages",
+      "baseline": 1108.3,
+      "width": 756.3731555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "and 9 life cards. Privately choose any card",
+      "baseline": 1167.3,
+      "width": 756.854,
+      "icon_inline": false
+    },
+    {
+      "text": "from your Life Deck and add it to your hand.",
+      "baseline": 1226.3,
+      "width": 779.5899999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Balls are eligible. Banish after use.",
+      "baseline": 1285.3,
+      "width": 750.6310000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      151.73,
+      1074.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      206.276,
+      1073.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      151.73,
+      1073.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4d4c8eed37a109fc83f180bdd4cc2349e71b3ecef49f1ed3850cec04d1c55feb",
+      "sha256": "0ec144843b38d904ecba94666328bca5177b03dd384f75f7fdea9994a10bca95",
+      "bytes": 1409400,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "580abdf53404b49b21bb341b43eec141c686d1d2aa0cf36ab1c874ae77f76521",
+      "sha256": "1675ae38faa1f22a3a92a656ac86fc0f1ccef188543136d8b436625aee439eee",
+      "bytes": 4530994,
+      "native_png_pixel_match": true
+    },
+    "foil_image": {
+      "width": 1060,
+      "height": 1484,
+      "bytes": 1647736,
+      "sha256": "64feba1dc6de78e4df8207f2669ef83766c324f20c9dabe4fa322bddb1041e57",
+      "decoded_rgb_sha256": "c5be1035ae91ad51dfbec0555705e3c53267f53730735ce5849954dc1c64ad41",
+      "lossless_pixel_match": true,
+      "finish_pixels": 1176852,
+      "protected_pixels": 364641
+    },
+    "foil_download": {
+      "width": 2120,
+      "height": 2968,
+      "bytes": 5316888,
+      "sha256": "ec63298076ad93bc2cdca1d3d7e240a7406d863d2b696b496e7c32b5ff868a73",
+      "decoded_rgb_sha256": "e0d54197cb167aad1268c56ca7a0a202d61eca53dd52895e5b5e21fe0091a5f9",
+      "lossless_pixel_match": true,
+      "finish_pixels": 4696456,
+      "protected_pixels": 1458739
+    }
+  }
+}

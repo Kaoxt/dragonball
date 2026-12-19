@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      281.978,
+      44.5,
+      495.045,
+      69.0
+    ],
+    "card-category": [
+      242.726,
+      891.391,
+      573.549,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      777.812,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.612,
+      1392.65,
+      79.076,
+      33.708
+    ],
+    "rules-line-1": [
+      218.911,
+      1013.53,
+      621.177,
+      45.521
+    ],
+    "rules-line-2": [
+      235.034,
+      1072.53,
+      588.931,
+      45.913
+    ],
+    "rules-line-3": [
+      212.103,
+      1131.53,
+      634.795,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 623.9211555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +3 stages. HIT: Raise",
+      "baseline": 1108.3,
+      "width": 592.4100000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "any personality to its highest stage.",
+      "baseline": 1167.3,
+      "width": 637.49,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L5-2",
+  "id": "league-l5-2-supersonic-jabs",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l5-2-supersonic-jabs.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "3439149a0d7b5767d39d2cc0736e072d4a0b190c803c74c0822804130434d61b",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l5-2-supersonic-jabs.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "a226cc92b6fc66862c3b661ab5e6624b6215b9c6b075c4c8a9c69d83bd327397",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "b7df01fd05bdad828134a7869a2d520757fed7a1a50917fdc24b32a95e3a0ef8",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l5-2-supersonic-jabs.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      328.221,
+      50.2213,
+      402.557,
+      57.5574
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      775.904,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      835.704,
+      1392.65,
+      82.892,
+      33.708
+    ],
+    "rules-line-1": [
+      141.83,
+      1017.82,
+      775.341,
+      40.4034
+    ],
+    "rules-line-2": [
+      90.7238,
+      1076.82,
+      877.552,
+      40.0585
+    ],
+    "rules-line-3": [
+      130.597,
+      1136.98,
+      797.806,
+      38.899
+    ],
+    "rules-line-4": [
+      111.861,
+      1194.82,
+      835.278,
+      40.4034
+    ],
+    "rules-line-5": [
+      129.346,
+      1253.82,
+      800.307,
+      40.4034
+    ]
+  },
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Attach to an opposing Ally in play.",
+      "baseline": 1049.3,
+      "width": 883.813,
+      "icon_inline": false
+    },
+    {
+      "text": "While attached, at the start of your opponent's Defender",
+      "baseline": 1108.3,
+      "width": 998.5710000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Defends phase, you may have that Ally take control",
+      "baseline": 1167.3,
+      "width": 910.42,
+      "icon_inline": false
+    },
+    {
+      "text": "of Combat for your opponent until the next Fight Back",
+      "baseline": 1226.3,
+      "width": 951.6779999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "phase, even if their MP is 2 or more stages above 0.",
+      "baseline": 1285.3,
+      "width": 913.017,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L6-4",
+  "id": "league-l6-4-sic-em-goku",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l6-4-sic-em-goku.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "4dbeddc58d0bdfb0d984c1ce96fcdd714f3e16b96b3543602efdf05c98a36f10",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l6-4-sic-em-goku.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "965d7d2875472b072cef3dc589ee87ffb17ed2e9c5ffb4d413d1d094a1ff798e",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "5983a1892560645060a0fe9fb68a0a38fe339e0f581f2fd9849dbbbc3110ea82",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l6-4-sic-em-goku.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

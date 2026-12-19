@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      247.521,
+      50.2213,
+      563.959,
+      57.5574
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      777.521,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.32,
+      1392.65,
+      79.659,
+      33.708
+    ],
+    "rules-line-1": [
+      105.013,
+      1013.53,
+      848.974,
+      45.913
+    ],
+    "rules-line-2": [
+      110.476,
+      1072.53,
+      838.047,
+      45.521
+    ],
+    "rules-line-3": [
+      130.101,
+      1131.53,
+      798.798,
+      45.913
+    ],
+    "rules-line-4": [
+      109.263,
+      1190.53,
+      840.474,
+      45.521
+    ],
+    "rules-line-5": [
+      144.875,
+      1250.85,
+      769.251,
+      44.5954
+    ]
+  },
+  "rules": [
+    {
+      "text": "League and Tuff Enuff only. If you have 2 copies",
+      "baseline": 1049.3,
+      "width": 851.9629999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "of the same card in your hand that can perform",
+      "baseline": 1108.3,
+      "width": 841.232,
+      "icon_inline": false
+    },
+    {
+      "text": "an energy attack, reveal both and attach this",
+      "baseline": 1167.3,
+      "width": 800.7579999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "card to your MP. While attached, you do not pay",
+      "baseline": 1226.3,
+      "width": 842.653,
+      "icon_inline": false
+    },
+    {
+      "text": "costs for energy attacks your MP performs.",
+      "baseline": 1285.3,
+      "width": 772.338,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3-5",
+  "id": "league-l3-5-a-pair-of-goodness",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l3-5-a-pair-of-goodness.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "7fea091287787ab5c72fd94bfed840959dc6e74440835b7932ad85644b3471e7",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l3-5-a-pair-of-goodness.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "b6b981be70581befcf9a000556c06053e2889e62882ce18d785bb2dc217b1146",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "5fbb656018eed8b21ca2bde3535ae5a9bce0cfecf0f706678a1a67d2b51c72ff",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l3-5-a-pair-of-goodness.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

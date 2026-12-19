@@ -1,0 +1,118 @@
+{
+  "bounds": {
+    "card-title": [
+      396.533,
+      44.5,
+      265.934,
+      69.0
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      776.832,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      836.632,
+      1392.65,
+      81.037,
+      33.708
+    ],
+    "rules-line-1": [
+      234.103,
+      1013.53,
+      590.793,
+      45.521
+    ],
+    "rules-line-2": [
+      115.891,
+      1072.53,
+      827.218,
+      45.521
+    ],
+    "rules-line-3": [
+      149.26,
+      1131.53,
+      760.48,
+      45.913
+    ],
+    "rules-line-4": [
+      151.71,
+      1190.53,
+      755.58,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "Goku only. Attach to your Chi-Chi.",
+      "baseline": 1049.3,
+      "width": 594.0270000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "While attached, you may draw the bottom card",
+      "baseline": 1108.3,
+      "width": 830.0600000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of your discard pile when entering Combat.",
+      "baseline": 1167.3,
+      "width": 763.567,
+      "icon_inline": false
+    },
+    {
+      "text": "Chi-Chi may have only 1 Wedding attached.",
+      "baseline": 1226.3,
+      "width": 758.8140000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L4-6",
+  "id": "league-l4-6-wedding",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l4-6-wedding.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "db950e66836927cc8572cf914c0648b77be20ecbb31ad6731509983e46851813",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l4-6-wedding.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "bbf6ed888793d0f0516d735941f10524940a945800320dc36ccc4cf38789b103",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "e1540f9f6756d50d41c1615b013ce5d2a001e9b8bf9d1970bacc0489ed3217a7",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l4-6-wedding.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

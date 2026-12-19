@@ -1,0 +1,66 @@
+{
+  "id": "super-17-op24-energy-assimilation-drill",
+  "number": "OP24",
+  "svg_sha256": "c4fd9013b194e5eb50ed64a5a6588196eba7022053d565e90cc2c0707cf3bbc2",
+  "art_sha256": "6d6dc8e54c5408f698ebc91aa81fdfdc442988a3c7ed635fa8b2324482676aae",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: When defending against an",
+      "baseline": 1049.3,
+      "width": 862.8899999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "energy attack, you may discard the top 2 cards",
+      "baseline": 1108.3,
+      "width": 838.39,
+      "icon_inline": false
+    },
+    {
+      "text": "of your Life Deck. If you do, prevent all life card",
+      "baseline": 1167.3,
+      "width": 842.9960000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "damage from that attack and gain 3 stages.",
+      "baseline": 1226.3,
+      "width": 776.552,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d934a81c735bb91e4768a33b2e4e2f9ea92b074d4ad8dae7e741b8a572400a73",
+      "sha256": "a3e651b897c997d6c31adc68e259d3cd148066b99032c37eea5f6a8a840b786d",
+      "bytes": 1307158,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0c7ae47d097c89e2796bff08e5c4fe365c08ec319e8387a2a84c47df02433041",
+      "sha256": "b6dea78b0ef50685a71c333dd70d61a461b6d23690ac4037689597f0efad93c8",
+      "bytes": 4299956,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "bounds": {
+    "card-title": [
+      423.118,
+      44.5,
+      212.764,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      167.483,
+      1370.67,
+      88.5352,
+      77.6625
+    ],
+    "footer-rarity": [
+      798.403,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      858.203,
+      1392.65,
+      37.895,
+      33.708
+    ],
+    "rules-line-1": [
+      159.831,
+      1013.53,
+      739.338,
+      45.913
+    ],
+    "rules-line-2": [
+      107.145,
+      1072.53,
+      844.711,
+      40.572
+    ],
+    "rules-line-3": [
+      170.551,
+      1131.53,
+      717.899,
+      45.913
+    ],
+    "rules-line-4": [
+      190.935,
+      1191.46,
+      677.131,
+      44.982
+    ]
+  },
+  "rules": [
+    {
+      "text": "POWER: Search your Life Deck for Vegeta,",
+      "baseline": 1049.3,
+      "width": 743.085,
+      "icon_inline": false
+    },
+    {
+      "text": "Trunks, Gohan, Piccolo, Krillin, Tien, or Yamcha.",
+      "baseline": 1108.3,
+      "width": 847.4549999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Put that personality into play at 3 stages",
+      "baseline": 1167.3,
+      "width": 720.8389999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "above 0, regardless of your MP's level.",
+      "baseline": 1226.3,
+      "width": 679.826,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2",
+  "id": "league-l2-line-up",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l2-line-up.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "c81b8e450906e1552a64bfa0a991ce36f98f20cf31b2b153519a08c79f50acd2",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l2-line-up.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "200ba0db7196d06389d90aea46633c4e90aa2b3a32a03bd0eeb0fb1ddbe9aa3c",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "09ace6aed6b757f3ca5849a8f596534ac11074059dc804cd0666f89bd3c27c66",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l2-line-up.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png"
+  ],
+  "approved_emblem": "red-ribbon"
+}

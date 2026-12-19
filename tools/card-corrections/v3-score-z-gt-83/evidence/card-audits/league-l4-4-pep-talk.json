@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      403.502,
+      44.5,
+      251.996,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      775.878,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      835.677,
+      1392.65,
+      82.945,
+      33.708
+    ],
+    "rules-line-1": [
+      119.591,
+      1014.61,
+      819.819,
+      44.835
+    ],
+    "rules-line-2": [
+      124.809,
+      1072.53,
+      809.382,
+      45.768
+    ],
+    "rules-line-3": [
+      94.8945,
+      1131.53,
+      869.211,
+      45.913
+    ],
+    "rules-line-4": [
+      125.324,
+      1191.61,
+      808.353,
+      44.835
+    ],
+    "rules-line-5": [
+      92.175,
+      1249.53,
+      874.65,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "League and Tuff Enuff only. POWER: Use at the",
+      "baseline": 1049.3,
+      "width": 823.298,
+      "icon_inline": false
+    },
+    {
+      "text": "start of your Rejuvenation Step if you skipped",
+      "baseline": 1108.3,
+      "width": 812.42,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat. Raise your MP to its highest stage. Raise",
+      "baseline": 1167.3,
+      "width": 872.1999999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your anger 2 levels. Put the bottom 2 cards of",
+      "baseline": 1226.3,
+      "width": 810.019,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile on the bottom of your Life Deck.",
+      "baseline": 1285.3,
+      "width": 876.855,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L4-4",
+  "id": "league-l4-4-pep-talk",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l4-4-pep-talk.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "41f14a0679d91585b22775afe7909e8c1de976482463e754c952778549af176e",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l4-4-pep-talk.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "cc77ea342dd97721a5edd30a77183c10cea2c014f068f319c86133e556984fef",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "2a1f611a0538b90f0423e786d048c90e0f830ff639841b9836d418b5d6e53788",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l4-4-pep-talk.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

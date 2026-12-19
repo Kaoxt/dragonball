@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      149.5,
+      52.8762,
+      760.0,
+      52.2476
+    ],
+    "card-category": [
+      270.969,
+      891.391,
+      517.061,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      778.183,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.983,
+      1392.65,
+      78.334,
+      33.708
+    ],
+    "rules-line-1": [
+      130.883,
+      1014.85,
+      797.234,
+      44.5954
+    ],
+    "rules-line-2": [
+      180.938,
+      1072.53,
+      697.123,
+      45.913
+    ],
+    "rules-line-3": [
+      180.681,
+      1131.53,
+      697.639,
+      45.521
+    ],
+    "rules-line-4": [
+      133.237,
+      1190.53,
+      792.526,
+      45.521
+    ],
+    "rules-line-5": [
+      113.417,
+      1249.53,
+      832.167,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "League and Tuff Enuff only. Energy attack",
+      "baseline": 1049.3,
+      "width": 800.3701555438595,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 7 stages. DAMAGE: 12 life cards.",
+      "baseline": 1108.3,
+      "width": 700.21,
+      "icon_inline": false
+    },
+    {
+      "text": "When you perform this attack, you may",
+      "baseline": 1167.3,
+      "width": 699.279,
+      "icon_inline": false
+    },
+    {
+      "text": "discard any of your Setups or Drills in play to",
+      "baseline": 1226.3,
+      "width": 795.515,
+      "icon_inline": false
+    },
+    {
+      "text": "reduce its cost by 2 stages per card discarded.",
+      "baseline": 1285.3,
+      "width": 835.597,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3-2",
+  "id": "league-l3-2-super-arm-cannon-of-super-stuff",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l3-2-super-arm-cannon-of-super-stuff.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "d6f53476bdb86d7d8906081a8a5ad34d43b9b3738d906df44f01d34c7f175084",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l3-2-super-arm-cannon-of-super-stuff.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "e9e854699033322a54b48b5c7c5fd086d7ed04ff9d91b2d4813d223b29d77b75",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "a17f410a3a8764664d300132f4bf457975d867e14ec49579b1bddbeb71eedd4f",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l3-2-super-arm-cannon-of-super-stuff.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

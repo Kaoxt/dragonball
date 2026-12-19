@@ -1,0 +1,66 @@
+{
+  "id": "super-17-op27-dual-shock-drill",
+  "number": "OP27",
+  "svg_sha256": "d3b44196cbfa09375fea341c1717ca3045ad19ec0de618bc1d8fec1a25b7aeb3",
+  "art_sha256": "298090e11505879c2758e66007f2d49edb99e4cc670824dd242a44f2104e1115",
+  "footer_emblem": {
+    "x": 173.99,
+    "y": 1373.02,
+    "width": 75.52,
+    "height": 72.96
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. When one of your attacks",
+      "baseline": 1049.3,
+      "width": 688.94,
+      "icon_inline": false
+    },
+    {
+      "text": "deals at least 5 life cards of damage",
+      "baseline": 1108.3,
+      "width": 645.3300000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "after Endurance, you may discard",
+      "baseline": 1167.3,
+      "width": 600.2990000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "an opposing Setup or Drill in play.",
+      "baseline": 1226.3,
+      "width": 591.7240000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d86e08f6c492f87bad407d2e86768508b8672491f2d1f59ec8aafcaf1e807548",
+      "sha256": "4101a9585449dd9b0ae75f1411b221441c52eeef6639f0cd7023c74914f70633",
+      "bytes": 1399412,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "164009d4578ab01fdda7d1fffed25333ab29f3bedf0a473db2638c0225e460eb",
+      "sha256": "d51f626a7a2a284d1ff16bcd785cc7a34c7848fed3aac164333d6cbefef816ad",
+      "bytes": 4601766,
+      "native_png_pixel_match": true
+    }
+  }
+}

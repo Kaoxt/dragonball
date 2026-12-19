@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      340.008,
+      44.5,
+      378.984,
+      69.0
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      782.397,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      842.196,
+      1392.65,
+      69.907,
+      33.708
+    ],
+    "rules-line-1": [
+      112.927,
+      1014.61,
+      833.147,
+      44.835
+    ],
+    "rules-line-2": [
+      129.255,
+      1072.53,
+      800.49,
+      45.521
+    ],
+    "rules-line-3": [
+      111.089,
+      1131.53,
+      836.822,
+      45.913
+    ]
+  },
+  "rules": [
+    {
+      "text": "League only. POWER: Use at the end of Combat.",
+      "baseline": 1049.3,
+      "width": 836.8709999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Put all Allies discarded or Banished from play",
+      "baseline": 1108.3,
+      "width": 803.257,
+      "icon_inline": false
+    },
+    {
+      "text": "this Combat back into play at 3 stages above 0.",
+      "baseline": 1167.3,
+      "width": 839.027,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L2-1",
+  "id": "league-l2-1-krillin-s-help",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l2-1-krillin-s-help.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "50308dff5129bb9ed3c954a8802b1fb8c452787466af6f8019f4d4000b9fdc0e",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l2-1-krillin-s-help.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "3cf0b6ed9ae46e537328dea5a1f4028953e53d80000cead4a90e08b761985c1f",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "d039c832bfe51ea5a6add5cc87db83d0c24ad618cef34858e748829c3af0843c",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l2-1-krillin-s-help.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

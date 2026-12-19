@@ -1,0 +1,130 @@
+{
+  "bounds": {
+    "card-title": [
+      242.057,
+      50.2213,
+      574.885,
+      57.5574
+    ],
+    "card-category": [
+      432.072,
+      891.391,
+      194.856,
+      34.2188
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      777.733,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      837.532,
+      1392.65,
+      79.235,
+      33.708
+    ],
+    "rules-line-1": [
+      159.271,
+      1013.53,
+      740.459,
+      45.768
+    ],
+    "rules-line-2": [
+      144.238,
+      1072.53,
+      770.525,
+      45.768
+    ],
+    "rules-line-3": [
+      169.791,
+      1131.53,
+      719.418,
+      45.521
+    ],
+    "rules-line-4": [
+      145.757,
+      1190.53,
+      767.487,
+      45.913
+    ],
+    "rules-line-5": [
+      196.52,
+      1249.53,
+      665.959,
+      45.768
+    ]
+  },
+  "rules": [
+    {
+      "text": "Majin Buu and Tuff Enuff only. POWER: For",
+      "baseline": 1049.3,
+      "width": 742.8400000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "the rest of Combat, attacks from your Majin",
+      "baseline": 1108.3,
+      "width": 772.828,
+      "icon_inline": false
+    },
+    {
+      "text": "Buu's personality power are focused and",
+      "baseline": 1167.3,
+      "width": 723.436,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +3 stages of damage. You may discard",
+      "baseline": 1226.3,
+      "width": 770.8679999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "any cards attached to your Majin Buu.",
+      "baseline": 1285.3,
+      "width": 668.6540000000001,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L5-3",
+  "id": "league-l5-3-tooth-maintenance",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l5-3-tooth-maintenance.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "aa5a507d612428572003da81970ed83c5aeeaa1fcd1203c9e535d6864a28cf99",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l5-3-tooth-maintenance.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "69c29ff1bfa59a7ad99e56a8e970da074a1a2887144e6750030dde1ebe68fa5d",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "158fc661ba692e395b7563322ce2175cb4738230c1cc23c45e7b472cf12b49a1",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l5-3-tooth-maintenance.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}

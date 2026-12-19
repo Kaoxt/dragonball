@@ -1,0 +1,106 @@
+{
+  "bounds": {
+    "card-title": [
+      269.373,
+      50.2213,
+      520.253,
+      57.5574
+    ],
+    "card-category": [
+      433.596,
+      891.991,
+      191.808,
+      33.0187
+    ],
+    "saga-emblem": [
+      172.185,
+      1370.67,
+      79.1294,
+      77.6625
+    ],
+    "footer-rarity": [
+      781.973,
+      1385.7,
+      47.6,
+      47.6
+    ],
+    "card-number": [
+      841.772,
+      1392.65,
+      70.755,
+      33.708
+    ],
+    "rules-line-1": [
+      126.695,
+      1014.85,
+      805.609,
+      44.5954
+    ],
+    "rules-line-2": [
+      93.7185,
+      1072.53,
+      871.563,
+      45.913
+    ],
+    "rules-line-3": [
+      151.808,
+      1131.53,
+      755.384,
+      45.521
+    ]
+  },
+  "rules": [
+    {
+      "text": "League and Tuff Enuff only. Use as a defense.",
+      "baseline": 1049.3,
+      "width": 809.3330000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Prevent all but 2 life cards of damage the current",
+      "baseline": 1108.3,
+      "width": 874.601,
+      "icon_inline": false
+    },
+    {
+      "text": "attack would deal to you. Banish after use.",
+      "baseline": 1167.3,
+      "width": 758.079,
+      "icon_inline": false
+    }
+  ],
+  "native_text_outlines": true,
+  "review_status": "native_render_verified",
+  "number": "L3-1",
+  "id": "league-l3-1-defensive-stance",
+  "status": "ready",
+  "exports": [
+    {
+      "path": "display/league-l3-1-defensive-stance.webp",
+      "size": [
+        1060,
+        1484
+      ],
+      "sha256": "e45b03868c9dc82f65149165520a30fb4d3354f971ae5875b4b83205920645dd",
+      "lossless_verified": true
+    },
+    {
+      "path": "downloads/league-l3-1-defensive-stance.webp",
+      "size": [
+        2120,
+        2968
+      ],
+      "sha256": "9647734141b4bdb774881c40396ec590f06a8572aa8e0ae4ce9b9e669882cf31",
+      "lossless_verified": true
+    }
+  ],
+  "source_svg_sha256": "14b879d4a1589e2960aed3828443b4c00633cf57b92e3794d46467615218d3db",
+  "assets": [
+    "a2ee2eebc46e2e2016fd2f05e7187543bbd1c6687ee9814ddce92a378f6751b7.png",
+    "7bd0b9808c3c20fb8f1b9083d78ebd6f78a6b6a732179729be538988ec2bd099.png",
+    "league-l3-1-defensive-stance.png",
+    "d97f846b81db9edf6cb3b665f237d984ae36478f09bdf9ec0d0a23730b6c7ecb.png",
+    "4f4316b9a0584330e06ebb809fe05dc0f5893c0e012d2cfc8dec451bc26215c5.png"
+  ],
+  "approved_emblem": "cell"
+}
