@@ -643,14 +643,19 @@
   }
 }
 
-/* Compact account controls: the same rounded black face and red edge
-   as the News actions. The mobile menu uses the site's striped panels. */
+/* Compact account controls and the striped mobile menu. */
 @media screen {
  html:root[data-site-variant=v3] body .site-header #site-navigation .account-dropdown-panel {
   background:var(--account-menu-surface);border:1px solid #393a40;border-radius:0;
   -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
  }
  @media(max-width:899px),(max-width:1200px) and (orientation:portrait){
+  html[data-site-variant=v3] body .site-header {
+   --menu-gutter:12px;
+   /* The menu brush has about 5px more inset inside its control than the logo artwork. */
+   padding-left:calc(max(var(--menu-gutter),env(safe-area-inset-left)) + 5px);
+   padding-right:max(var(--menu-gutter),env(safe-area-inset-right));
+  }
   html[data-site-variant=v3] .site-header .account-menu-profile strong {font-size:17px}
   html:root[data-site-variant=v3] body .site-header #site-navigation {
    background:var(--account-menu-surface);border:1px solid #393a40;border-radius:0;
@@ -663,12 +668,13 @@
  }
  html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link),
  html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link):is(:hover,:focus-visible) {
-  --small-edge:var(--news-red);--small-face:#060607;
   display:inline-flex;position:relative;isolation:isolate;align-items:center;justify-content:center;
-  min-width:0;width:auto;min-height:34px;padding:6px 13px;
-  border:2px solid var(--small-edge);border-radius:var(--action-radius);box-shadow:none;background:var(--small-face);color:#fff;
+  min-width:0;width:auto;min-height:34px;padding:8px 15px;
+  border:0;border-radius:var(--action-radius);box-shadow:none;
+  background:var(--button-fill,var(--news-red));color:var(--button-ink,#fff);
   font:750 12px/1.2 var(--font-ui),sans-serif;text-transform:none;
  }
- html:root[data-site-variant=v3] body .site-header #site-navigation #nav-logout {--small-edge:#777b82}
- html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link):hover {--small-face:#292a30}
+ html:root[data-site-variant=v3] body .site-header #site-navigation #nav-logout {
+  --button-fill:var(--action-neutral-fill);--button-ink:var(--action-neutral-ink);
+ }
 }
