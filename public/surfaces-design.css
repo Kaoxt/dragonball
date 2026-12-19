@@ -1,5 +1,7 @@
 html[data-site-design=v2] {
  --action-radius:999px;
+ --action-neutral-fill:#d8dee2;
+ --action-neutral-ink:#151a1e;
 }
 html[data-site-design=v2] :where(a,button,summary,[role=button]) {
  -webkit-tap-highlight-color:transparent;
@@ -634,20 +636,21 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
 }
 
 @media screen {
- /* News links and expansion controls share the same rounded outline. */
+ /* Primary actions and secondary links use solid fills. */
  html:root[data-site-design=v2] body.arena-page:not(.arena-table-page) :is(main,dialog)
  :is(button.primary,a.primary-link,button.read-more,#forum-content .post-actions a:not(.news-comment-link),#more-news) {
-  position:relative;isolation:isolate;background:#08090c;
-  color:#fff;border:2px solid var(--button-edge,var(--action-red,#b50d1b));border-radius:var(--action-radius);box-shadow:none;clip-path:none;
-  font-weight:700;min-height:40px;padding:11px 20px;max-width:100%;text-align:center;text-shadow:none;
+  position:relative;isolation:isolate;background:var(--button-fill,var(--action-red));
+  color:var(--button-ink,#fff);border:0;border-radius:var(--action-radius);box-shadow:none;clip-path:none;
+  font-weight:700;min-height:40px;padding:13px 22px;max-width:100%;text-align:center;text-shadow:none;
   transition:transform .16s ease,background-color .16s ease;
   &:is(.post-actions button,.post-actions a,#more-news) {width:auto;min-height:44px}
-  &:hover:not(:disabled) {transform:translateY(-1px);color:#fff;background:#27282c}
-  &:focus-visible {outline:2px solid #fff;outline-offset:-4px}
+  &:hover:not(:disabled) {transform:translateY(-1px);color:var(--button-ink,#fff);background:var(--button-fill,var(--action-red))}
+  &:focus-visible {outline:2px solid currentColor;outline-offset:-4px}
   &:disabled {background:#52565c;color:#abb0b9;opacity:1;transform:none}
  }
  html:root[data-site-design=v2] body.home-page #forum-content .post-actions a:not(.news-comment-link) {
-  --button-edge:#79838b;text-transform:capitalize;text-decoration:none;
+  --button-fill:var(--action-neutral-fill);--button-ink:var(--action-neutral-ink);
+  text-transform:capitalize;text-decoration:none;
  }
  html:root[data-site-design=v2] body.home-page .post-actions button.read-more {min-width:110px}
  html:root[data-site-design=v2] body.home-page .post-actions button.read-more::after,
