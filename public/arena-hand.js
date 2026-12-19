@@ -1,6 +1,25 @@
 export function setupArenaHand(hand) {
   let slots = [], stride = 0, width = 0, cardWidth = 0, centerIndex = 0, frame = 0, previewIndex = -1, lastMarkup;
   let handLeft = 0, originDirty = true, scrollTimer = 0, paintedScroll = -1;
+  const reader = document.getElementById('hand-preview');
+  const art = reader.querySelector('img'), caption = reader.querySelector('strong');
+  let shownCard = null, scrollIntent = false, browsingTimer = 0;
+  function showCard(button) {
+    if (shownCard === button) return;
+    shownCard = button;
+    reader.hidden = !button;
+    const src = button?.querySelector('img')?.getAttribute('src');
+    art.hidden = !src;
+    if (src) art.src = src;
+    else art.removeAttribute('src');
+    caption.hidden = Boolean(src);
+    caption.textContent = button?.getAttribute('title') || '';
+  }
+  function browseScroll() {
+    scrollIntent = true;
+    clearTimeout(browsingTimer);
+    browsingTimer = setTimeout(() => { scrollIntent = false; preview(-1); }, 850);
+  }
   const painted = new WeakMap();
   const alternate = () => document.documentElement.dataset.siteVariant === 'v3';
 
@@ -14,9 +33,10 @@ export function setupArenaHand(hand) {
     paintedScroll = hand.scrollLeft;
     centerIndex = center;
     const peak = previewIndex;
+    showCard(slots[peak]?.firstElementChild || null);
     const compactFan = alternate();
     hand.toggleAttribute('data-hand-preview', peak >= 0);
-    const degreesPerCard = 7 / Math.max(1, Math.min(3, (slots.length - 1) / 2));
+    const degreesPerCard = 11 / Math.max(1, Math.min(3, (slots.length - 1) / 2));
     const furthestCenter = Math.max(center, slots.length - 1 - center) * stride;
     hand.toggleAttribute('data-hand-fits', slots.length > 0 && furthestCenter + cardWidth / 2 <= width / 2 + 1);
     // The scroll container clips distant cards. Only promote and paint the
@@ -27,7 +47,7 @@ export function setupArenaHand(hand) {
       if (slot.hasAttribute('data-hand-near') !== near) slot.toggleAttribute('data-hand-near', near);
       if (!near) continue;
       const lift = i === peak ? 1 : 0;
-      const turn = lift ? 0 : Math.max(-7, Math.min(7, (i - center) * degreesPerCard));
+      const turn = lift ? 0 : Math.max(-11, Math.min(11, (i - center) * degreesPerCard));
       const restingOffset = compactFan ? .015 + Math.abs(turn) * .003 : .025 + Math.abs(turn) * .005;
       const y = (lift && compactFan ? -1 : cardWidth * (lift ? -.08 : restingOffset)).toFixed(2) + 'px';
       const scale = 1 + .16 * lift;
@@ -111,7 +131,10 @@ export function setupArenaHand(hand) {
   hand.addEventListener('scroll', () => {
     // Firefox can deliver a queued scroll after the mouse has already previewed
     // a card at that offset. Keep that newer preview; clear it for fresh motion.
-    if (hand.scrollLeft !== paintedScroll) previewIndex = -1;
+    if (hand.scrollLeft !== paintedScroll && scrollIntent) {
+      previewIndex = Math.round(position());
+      browseScroll();
+    }
     scrolling(); schedulePaint();
   }, {passive: true});
   // Refresh the hit-test origin on entry or document movement, not after each
@@ -124,6 +147,15 @@ export function setupArenaHand(hand) {
     if (event.target.closest('.hand-slot')) previewAt(event.clientX);
     else preview(-1);
   });
+  hand.addEventListener('pointermove', event => {
+    if (event.buttons && !hand.hasAttribute('data-hand-fits')) browseScroll();
+  }, {passive:true});
+  hand.addEventListener('touchmove', () => {
+    if (!hand.hasAttribute('data-hand-fits')) browseScroll();
+  }, {passive:true});
+  hand.addEventListener('wheel', event => {
+    if (!event.ctrlKey && (event.deltaX || event.shiftKey)) browseScroll();
+  }, {passive:true});
   hand.addEventListener('pointerleave', event => {
     if (event.pointerType !== 'touch') preview(-1);
   });
@@ -134,8 +166,8 @@ export function setupArenaHand(hand) {
     const target = Math.max(0, Math.min(end, current + delta));
     if (Math.abs(target - current) < .5) return;
     event.preventDefault();
-    scrolling();
-    previewIndex = -1;
+    browseScroll(); scrolling();
+    previewIndex = Math.round(target / stride);
     hand.scrollLeft = target;
     schedulePaint();
   }, {passive: false});
@@ -169,6 +201,8 @@ export function setupArenaHand(hand) {
     const anchor = sameSeat && slots[index]?.firstElementChild.dataset.card;
     const focused = sameSeat && hand.contains(document.activeElement) && document.activeElement.dataset.card;
     hand.dataset.owner = owner;
+    scrollIntent = false;
+    clearTimeout(browsingTimer);
     lastMarkup = markup;
     hand.innerHTML = markup;
     slots = Array.from(hand.querySelectorAll('.hand-slot'));
@@ -183,5 +217,11 @@ export function setupArenaHand(hand) {
     paintNow();
   }
 
-  return {render, previewAt, previewCard: card => preview(slots.indexOf(card.parentElement)), clearPreview: () => preview(-1)};
+  function clearPreview() {
+    scrollIntent = false;
+    clearTimeout(browsingTimer);
+    preview(-1);
+  }
+  window.addEventListener('blur', clearPreview);
+  return {render, previewAt, clearPreview};
 }

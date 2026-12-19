@@ -3,7 +3,26 @@ export function setupMatchup(imageFor) {
   const dialog = document.createElement('dialog');
   dialog.id = 'arena-matchup';
   dialog.setAttribute('aria-label', 'Matchup');
-  document.body.append(dialog);
+  const mat = document.querySelector('.shared-playmat');
+  mat.append(dialog);
+  function fitPlaymat() {
+    const box = mat.getBoundingClientRect();
+    Object.assign(dialog.style, {left: box.left + 'px', top: box.top + 'px', width: box.width + 'px', height: box.height + 'px'});
+  }
+  const observer = new ResizeObserver(() => { if (dialog.open) fitPlaymat(); });
+  function show() {
+    fitPlaymat();
+    dialog.showModal();
+    observer.observe(mat);
+    window.addEventListener('scroll', fitPlaymat, true);
+    window.addEventListener('resize', fitPlaymat);
+    fitPlaymat();
+  }
+  dialog.addEventListener('close', () => {
+    observer.disconnect();
+    window.removeEventListener('scroll', fitPlaymat, true);
+    window.removeEventListener('resize', fitPlaymat);
+  });
   const seen = new Set();
   const waiting = [];
   const timers = new Set();
@@ -72,11 +91,11 @@ export function setupMatchup(imageFor) {
           for (const owner of [0, 1]) labels[owner].textContent = owner === game.firstPlayer.winner ? 'Going first' : 'Going second';
           skip.remove(); later(close, 2200);
         };
-        dialog.showModal();
+        show();
         if (reduced) revealCoin();
         else later(() => { showCoin(); launch.classList.add('is-flipping'); rotor.classList.add('is-flipping'); later(() => revealCoin?.(), 2200); }, 900);
       } else {
-        dialog.showModal(); later(close, reduced ? 1400 : 3200);
+        show(); later(close, reduced ? 1400 : 3200);
       }
     }
   };
