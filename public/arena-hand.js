@@ -2,12 +2,21 @@ export function setupArenaHand(hand) {
   let slots = [], stride = 0, width = 0, cardWidth = 0, centerIndex = 0, frame = 0, previewIndex = -1, lastMarkup;
   let handLeft = 0, originDirty = true, scrollTimer = 0, paintedScroll = -1;
   const reader = document.getElementById('hand-preview');
+  const mat = hand.closest('.shared-playmat');
   const art = reader.querySelector('img'), caption = reader.querySelector('strong');
   let shownCard = null, scrollIntent = false, browsingTimer = 0;
+  function fitReaderToViewport() {
+    if (reader.hidden) return;
+    const bounds = mat.getBoundingClientRect();
+    reader.style.setProperty('--preview-clip-top', Math.max(0, -bounds.top) + 'px');
+    reader.style.setProperty('--preview-clip-bottom', Math.max(0, bounds.bottom - window.innerHeight) + 'px');
+  }
   function showCard(button) {
     if (shownCard === button) return;
+    const opening = reader.hidden && button;
     shownCard = button;
     reader.hidden = !button;
+    if (opening) fitReaderToViewport();
     const src = button?.querySelector('img')?.getAttribute('src');
     art.hidden = !src;
     if (src) art.src = src;
@@ -48,8 +57,8 @@ export function setupArenaHand(hand) {
       if (!near) continue;
       const lift = i === peak ? 1 : 0;
       const turn = lift ? 0 : Math.max(-11, Math.min(11, (i - center) * degreesPerCard));
-      const restingOffset = compactFan ? .015 + Math.abs(turn) * .003 : .025 + Math.abs(turn) * .005;
-      const y = (lift && compactFan ? -1 : cardWidth * (lift ? -.08 : restingOffset)).toFixed(2) + 'px';
+      const restingOffset = compactFan ? .015 + Math.abs(turn) * .012 : .025 + Math.abs(turn) * .005;
+      const y = lift && compactFan ? 'calc(0px - var(--hand-rise,1px))' : (cardWidth * (lift ? -.08 : restingOffset)).toFixed(2) + 'px';
       const scale = 1 + .16 * lift;
       let x = '0';
       if (lift && compactFan) {
@@ -141,7 +150,11 @@ export function setupArenaHand(hand) {
   // transform write. Touch previews still update immediately at card boundaries.
   hand.addEventListener('pointerenter', () => { originDirty = true; }, {passive: true});
   hand.addEventListener('pointerdown', () => { originDirty = true; }, {passive: true});
-  window.addEventListener('scroll', () => { originDirty = true; }, {passive: true, capture: true});
+  window.addEventListener('scroll', event => {
+    originDirty = true;
+    if (event.target !== hand) fitReaderToViewport();
+  }, {passive: true, capture: true});
+  window.addEventListener('resize', fitReaderToViewport, {passive: true});
   hand.addEventListener('pointermove', event => {
     if (event.pointerType !== 'mouse' || event.buttons) return;
     if (event.target.closest('.hand-slot')) previewAt(event.clientX);
