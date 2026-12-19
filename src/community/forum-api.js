@@ -19,7 +19,9 @@ const latestReply = `(SELECT lr.id FROM forum_replies lr WHERE lr.topic_id=t.id 
 const latestFields = `lm.id AS latest_member_id,COALESCE(NULLIF(lp.display_name,''),lm.author) AS latest_author,COALESCE(CASE WHEN la.url!='' THEN la.url WHEN la.id IS NOT NULL THEN '/api/avatars/'||la.id END,lm.avatar_url) AS latest_avatar_url,lm.avatar_color AS latest_avatar_color,COALESCE(last_reply.created_at,t.created_at) AS latest_posted_at,last_reply.id AS latest_reply_id`;
 const latestJoins = `LEFT JOIN forum_replies last_reply ON last_reply.id=${latestReply} JOIN forum_members lm ON lm.id=COALESCE(last_reply.member_id,t.member_id) LEFT JOIN account_preferences lp ON lp.user_id=lm.user_id LEFT JOIN account_avatars la ON la.user_id=lm.user_id`;
 const memberLikes = counts.slice(counts.indexOf('(SELECT COUNT(*) FROM forum_likes'));
-const topicSelect = `SELECT t.*,${memberLikes},${latestFields},c.name AS category_name,${memberSelect},((SELECT COUNT(*) FROM forum_topics ft WHERE ft.member_id=m.id AND ft.hidden=0)+(SELECT COUNT(*) FROM forum_replies fr JOIN forum_topics ft ON ft.id=fr.topic_id WHERE fr.member_id=m.id AND fr.hidden=0 AND ft.hidden=0)) AS post_count,(SELECT COUNT(*) FROM forum_replies r WHERE r.topic_id=t.id AND r.hidden=0) AS reply_count FROM forum_topics t JOIN forum_categories c ON c.id=t.category_id ${memberJoin} ${latestJoins}`;
+const memberGroup = `CASE WHEN (SELECT role FROM auth_accounts WHERE id=m.user_id)='admin' THEN 'Administrator' ELSE 'Member' END AS member_group`;
+const topicFieldsFrom = `t.*,${memberLikes},${latestFields},c.name AS category_name,${memberSelect},((SELECT COUNT(*) FROM forum_topics ft WHERE ft.member_id=m.id AND ft.hidden=0)+(SELECT COUNT(*) FROM forum_replies fr JOIN forum_topics ft ON ft.id=fr.topic_id WHERE fr.member_id=m.id AND fr.hidden=0 AND ft.hidden=0)) AS post_count,(SELECT COUNT(*) FROM forum_replies r WHERE r.topic_id=t.id AND r.hidden=0) AS reply_count FROM forum_topics t JOIN forum_categories c ON c.id=t.category_id ${memberJoin} ${latestJoins}`;
+const topicSelect = `SELECT ${topicFieldsFrom}`;
 const topicPages=async(db,from,values,current)=>{
   const {total}=await db.prepare(`SELECT COUNT(*) AS total ${from}`).bind(...values).first();
   const totalPages=Math.max(1,Math.ceil(total/25)),selected=Math.min(current,totalPages);
@@ -62,20 +64,19 @@ export const onRequestGet = context => forumHandle(context,false,async({db,sessi
   }
   if(view==='self'){const stats=me?await db.prepare(`SELECT ${counts} FROM forum_members m WHERE m.id=?`).bind(me.id).first():{topic_count:0,reply_count:0,likes_received:0};const follows=me?await db.prepare(`SELECT COUNT(*) AS total,COALESCE(SUM(CASE WHEN ${unreadSql}>0 THEN 1 ELSE 0 END),0) AS unread FROM forum_topics t LEFT JOIN forum_follows f ON f.topic_id=t.id AND f.member_id=? LEFT JOIN forum_category_follows cf ON cf.category_id=t.category_id AND cf.member_id=? WHERE (f.member_id IS NOT NULL OR cf.member_id IS NOT NULL) AND t.hidden=0`).bind(me.id,me.id).first():{total:0,unread:0};return reply({...common,about:me?.about||'',stats,follows});}
   if(view==='member'){
-    const member=await db.prepare(`SELECT ${memberSelect},m.about,m.created_at,${counts},
-     CASE WHEN account.role='admin' THEN 'Administrator' ELSE 'Member' END AS member_group
-     FROM forum_members m LEFT JOIN auth_accounts account ON account.id=m.user_id LEFT JOIN account_preferences p ON p.user_id=m.user_id LEFT JOIN account_avatars a ON a.user_id=m.user_id WHERE m.id=?`).bind(q.get('id')||'').first();
+    const member=await db.prepare(`SELECT ${memberSelect},m.about,m.created_at,${counts},${memberGroup}
+     FROM forum_members m LEFT JOIN account_preferences p ON p.user_id=m.user_id LEFT JOIN account_avatars a ON a.user_id=m.user_id WHERE m.id=?`).bind(q.get('id')||'').first();
     if(!member)throw new IssueError('Member not found.',404);
     const pagination=await topicPages(db,'FROM forum_topics t WHERE t.member_id=? AND t.hidden=0',[member.member_id],current);
     const rows=(await db.prepare(`${topicSelect} WHERE t.member_id=? AND t.hidden=0 ORDER BY t.id DESC LIMIT 25 OFFSET ?`).bind(member.member_id,(pagination.page-1)*25).all()).results;
     return reply({...common,member,topics:rows,...pagination});
   }
   if(view==='topic'||view==='newsTopic'||view==='newsLegacy'){
-    const topic=await db.prepare(`${topicSelect} WHERE t.id=? ${admin?'':'AND t.hidden=0'} ${isNews?'AND t.category_id='+ANNOUNCEMENTS_ID:''}`).bind(view==='newsLegacy'?legacyId:id(q.get('id'))).first();
+    const topic=await db.prepare(`SELECT ${memberGroup},${topicFieldsFrom} WHERE t.id=? ${admin?'':'AND t.hidden=0'} ${isNews?'AND t.category_id='+ANNOUNCEMENTS_ID:''}`).bind(view==='newsLegacy'?legacyId:id(q.get('id'))).first();
     if(!topic)throw new IssueError('Discussion not found.',404);
     if(!topic.hidden&&!q.has('after'))topic.view_count=recordTopicView(db,context.request,session,topic.id);
     const after=q.get('reply')?id(q.get('reply'))-1:Math.max(0,Number(q.get('after'))||0);
-    const rows=(await db.prepare(`SELECT t.id,t.body,t.created_at,t.edited_at,t.hidden,${memberSelect},${memberLikes},((SELECT COUNT(*) FROM forum_topics ft WHERE ft.member_id=m.id AND ft.hidden=0)+(SELECT COUNT(*) FROM forum_replies fr JOIN forum_topics ft ON ft.id=fr.topic_id WHERE fr.member_id=m.id AND fr.hidden=0 AND ft.hidden=0)) AS post_count FROM forum_replies t ${memberJoin} WHERE t.topic_id=? AND t.id>? ${admin?'':'AND t.hidden=0'} ORDER BY t.id LIMIT 21`).bind(topic.id,after).all()).results;
+    const rows=(await db.prepare(`SELECT t.id,t.body,t.created_at,t.edited_at,t.hidden,${memberSelect},${memberGroup},${memberLikes},((SELECT COUNT(*) FROM forum_topics ft WHERE ft.member_id=m.id AND ft.hidden=0)+(SELECT COUNT(*) FROM forum_replies fr JOIN forum_topics ft ON ft.id=fr.topic_id WHERE fr.member_id=m.id AND fr.hidden=0 AND ft.hidden=0)) AS post_count FROM forum_replies t ${memberJoin} WHERE t.topic_id=? AND t.id>? ${admin?'':'AND t.hidden=0'} ORDER BY t.id LIMIT 21`).bind(topic.id,after).all()).results;
     const visible=rows.slice(0,20);
     const follow=await db.prepare('SELECT COUNT(*) AS follower_count,COALESCE(MAX(CASE WHEN member_id=? THEN 1 ELSE 0 END),0) AS following FROM forum_follows WHERE topic_id=?').bind(me?.id||'',topic.id).first();
     if(me&&follow.following&&visible.length)await db.prepare('UPDATE forum_follows SET last_read_reply=MAX(last_read_reply,?) WHERE topic_id=? AND member_id=?').bind(visible.at(-1).id,topic.id,me.id).run();

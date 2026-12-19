@@ -58,3 +58,18 @@ test('admin exposes section creation, section editing, and forum assignment with
  assert.match(forumsPage.html,/href="#sections"/);assert.match(forumsPage.html,/name="sectionId"/);
  assert.match(forumsPage.html,/<option value="2" selected>TCG &amp; Games/);assert.match(forumsPage.html,/>Save forum<\/button>/);
 });
+
+test('post and profile badges represent each author’s member group', async () => {
+ const topic={id:5,member_id:'one',author:'One',member_group:'Administrator',title:'Roles',category_id:1,created_at:'2026-11-02',body:'Topic'};
+ const reply={id:7,member_id:'two',author:'Two',member_group:'Member',created_at:'2026-11-03',body:'Reply'};
+ const detail=await render('#topic/5',{topic,replies:[reply]});
+ const badges=[...detail.html.matchAll(/<aside class="forum-post-author">([\s\S]*?)<\/aside>/g)];
+ assert.equal(badges.length,2);
+ assert.match(badges[0][1],/forum-author-stats[\s\S]*administrator\.webp" alt="Administrator"/);
+ assert.match(badges[1][1],/forum-author-stats[\s\S]*member\.webp" alt="Member"/);
+ for (const member of [topic,reply]) {
+   const profile=await render('#member/'+member.member_id,{member,isAdmin:true});
+   assert.ok(profile.html.includes('alt="'+member.member_group+'"'));
+   assert.doesNotMatch(profile.html,/<dt>Member group<\/dt>/);
+ }
+});
