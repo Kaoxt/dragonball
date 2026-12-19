@@ -13,7 +13,6 @@
     --account-menu-surface: var(--panel-stripes) rgb(0 0 0 / 85%);
     --forum-row-gloss: radial-gradient(ellipse at 90% 100%, rgb(255 255 255 / 16%), transparent 60%);
     --heading-art-height:clamp(38.4px,5.96vw,74px);
-    --news-cut: polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);
   }
   html[data-site-variant=v3] body .site-header {
     --nav-wordmark-height:19px;
@@ -284,8 +283,7 @@
   }
   .latest-arena::after {
     z-index:-1;inset:4% -2% 5%;clip-path:polygon(0 17%,5% 8%,100% 0,100% 92%,0 100%);
-    background:linear-gradient(177deg,var(--news-red) 0 9%,transparent 9.25%),
-      linear-gradient(108deg,#1c1d21 5%,#1a1b1ff7 33%,#17171ade 51%,#141316bd 67%,#09090b8c);
+    background:linear-gradient(177deg,var(--news-red) 0 9%,transparent 9.25%),var(--striped-panel);
   }
   .latest-arena h2 {font-size:clamp(40px,6vw,88px);margin:0 0 .15em}
   .latest-arena p {max-width:28ch;color:#e3e5e8;margin:0 0 1.25em;font-size:clamp(16px,1.65vw,24px);line-height:1.4}
@@ -296,26 +294,13 @@
     transform:perspective(90rem) rotateY(-6deg) rotateZ(1deg) skewX(-6deg) scale(.96,.84);
   }
   html[data-site-variant=v3] .home-page .news-action-link:any-link {
-    --news-action-offset:4px;--news-action-edge:#fdb01c;
-    --news-cut:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px);
-    position:relative;isolation:isolate;display:inline-flex;justify-content:center;align-items:center;
-    box-sizing:border-box;width:fit-content;max-width:100%;min-height:52px;
-    /* Keep 18px on both sides of the label inside the black face. */
-    padding:9px calc(18px + var(--news-action-offset)) 13px 18px;
-    background:transparent;color:#fff;text-decoration:none;text-shadow:none;text-transform:none;
+    display:inline-flex;justify-content:center;align-items:center;
+    box-sizing:border-box;width:fit-content;max-width:100%;min-height:52px;padding:10px 22px;
+    border-radius:var(--action-radius);background:var(--news-red);color:#fff;
+    text-decoration:none;text-shadow:none;text-transform:none;
     font:800 1.05rem/1.2 var(--font-ui),sans-serif;
   }
-  html[data-site-variant=v3] .home-page .latest-all-news:any-link {--news-action-edge:var(--news-red)}
-  .news-action-link::before,.news-action-link::after {
-    content:'';position:absolute;clip-path:var(--news-cut);
-  }
-  .news-action-link::before {
-    inset:0 var(--news-action-offset) var(--news-action-offset) 0;z-index:-1;background:#000;
-  }
-  .news-action-link::after {
-    inset:var(--news-action-offset) 0 0 var(--news-action-offset);z-index:-2;background:var(--news-action-edge);
-  }
-  html[data-site-variant=v3] .home-page .news-action-link:any-link:focus-visible {outline:2px solid var(--news-action-edge);outline-offset:3px}
+  html[data-site-variant=v3] .home-page .news-action-link:any-link:focus-visible {outline:2px solid currentColor;outline-offset:-4px}
   /* Anchor the readouts to opposite corners of the playing surface, above the two hands. */
   @media (min-width:1001px) {
     html[data-site-variant=v3] .arena-table-page .workspace {grid-template-columns:minmax(0,1fr) clamp(230px,20vw,320px)}
@@ -652,11 +637,13 @@
     .latest-arena-copy p {margin-bottom:clamp(8px,2vw,16px);font-size:clamp(14px,2.3vw,18px);line-height:1.35}
     .latest-arena-board {transform:perspective(90rem) rotateY(-4deg) skewX(-3deg) scale(.97,.86)}
     html[data-site-variant=v3] .home-page .latest-arena-action:any-link {
-      min-height:44px;padding-block:7px 11px;font-size:clamp(.8rem,2.2vw,1.05rem);text-align:center;
+      min-height:44px;padding:8px 16px;font-size:clamp(.8rem,2.2vw,1.05rem);text-align:center;
     }
   }
   @media(max-width:620px) {
     html[data-site-variant=v3] body.home-page main {--home-gutter:12px}
+    /* Keep the heading and action inside the slanted panel when the copy wraps. */
+    .latest-arena-copy {padding-block:22px 14px}
     .latest-tiles,.latest-archive-grid {gap:9px}
     .latest-tiles strong,.latest-tiles small {margin-inline:10px}
     .latest-tiles img {aspect-ratio:2.1}
@@ -690,12 +677,14 @@
  html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link),
  html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link):is(:hover,:focus-visible) {
   display:inline-flex;position:relative;isolation:isolate;align-items:center;justify-content:center;
-  min-width:0;width:auto;min-height:34px;padding:8px 15px;
+  min-width:0;width:auto;min-height:34px;padding-block:var(--account-label-padding,8px);padding-inline:15px;
   border:0;border-radius:var(--action-radius);box-shadow:none;
   background:var(--button-fill,var(--news-red));color:var(--button-ink,#fff);
-  font:750 12px/1.2 var(--font-ui),sans-serif;text-transform:none;
+  font:750 12px/1 var(--font-ui),sans-serif;text-transform:none;
  }
  html:root[data-site-variant=v3] body .site-header #site-navigation :is(#nav-logout,a.account-nav-link) {
+  /* Lift the label 1px to center the full height of the lettering, including the g. */
+  --account-label-padding:7px 9px;
   --button-fill:var(--action-neutral-fill);--button-ink:var(--action-neutral-ink);
  }
 }
