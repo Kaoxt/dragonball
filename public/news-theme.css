@@ -91,8 +91,6 @@
   html[data-site-variant=v3] body :is(main,#manual-top) h1.page-wordmark img {
     display:block;width:auto;max-width:100%;height:var(--heading-art-height);max-height:none;object-fit:contain;filter:none;
   }
-  .forum-profile-head .forum-member-group { display:flex; flex-wrap:wrap; gap:.5em; margin:4px 0 0; }
-  .forum-profile-head .forum-member-group dd { margin:0; color:#fff; font-weight:600; }
   /* Variable page titles use the same 900-weight face, 18° shear, outline and shadow as the vector titles. */
   html[data-site-variant=v3] body :is(main,#deck-access) :is(h1:not(.page-wordmark,.sr-only,.forum-accessible-title,.story-headline),
     .latest-archive-heading h2,#forum-content>.issue-card:first-child>h2:first-child) {
