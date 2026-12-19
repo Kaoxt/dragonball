@@ -156,7 +156,7 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   await expect(cards).toHaveCount(33);
 
   await page.getByRole('button', {name:'Continue', exact:true}).click();
-  await expect(page.getByRole('button', {name:'Power Up', exact:true})).toBeVisible();
+  await expect(page.locator('#turn-bar .phase-name')).toHaveText('Declare');
 });
 
 test('play an attack directly from the hand or use the red combat Pass', async ({page}) => {

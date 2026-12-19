@@ -42,7 +42,7 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   if(width===1440)await page.screenshot({path:testInfo.outputPath('arena-desktop-brushes.png'),fullPage:true});
   await page.getByRole('button',{name:'Continue',exact:true}).click();
-  await page.locator('#turn-bar').getByRole('button',{name:'Power Up',exact:true}).click();
+  await expect(page.locator('#turn-bar .phase-name')).toHaveText('Declare');
   await page.getByRole('button',{name:'Pass',exact:true}).click();
   await expect(page.locator('#arena-turn-confirm')).toBeVisible();
   await page.locator('[data-cancel-turn]').click();

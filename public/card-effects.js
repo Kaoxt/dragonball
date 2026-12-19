@@ -1,5 +1,5 @@
 import { cardData, cardRules, cardName, compileCard } from './card-rules.js';
-import { cardPlayPlan } from './card-play.js?v=20261206-card-effects';
+import { cardPlayPlan, handAttackRestriction } from './card-play.js?v=20261206-card-effects';
 import { personalityMetadata, personalityCharacter } from './cards/personality-identity.js';
 import {dragonBallEffects, dragonBallKey} from './dragon-ball-effects.js';
 import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261209-availability';
@@ -100,6 +100,10 @@ export function takeAllyControl(g,seat,c) {
 export function validateCardPlacement(g,seat,c){for(const op of compileCard(c).immediate.filter(x=>x.op==='require'))require(condition(g,seat,op.condition)!==false,'This card requires: '+op.text);}
 export function validateCardUse(g,seat,c,zone,{defense=false,attackType='',preview=false}={}) {
   const p=g.players[seat], program=compileCard(c);
+  if (!defense && zone === 'hand') {
+    const restriction = handAttackRestriction(g,c);
+    if (restriction) throw new Error(restriction);
+  }
   const costReason=setupCostReason(g,seat,setupUseCost(g,seat,c,zone));
   if(costReason)throw new Error(costReason);
   if(!defense&&attackType&&g.combatSequence!==undefined&&p.cardEffects?.forbiddenSequence===g.combatSequence)require(p.cardEffects.forbiddenAttack!==attackType,'This card effect prevents '+attackType+' attacks during this Attack Phase.');

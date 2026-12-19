@@ -239,6 +239,18 @@ export function animateTableEffect(game, seat, sound, cardImage) {
   const owner = event.owner, player = game.players[owner], mine = seat === owner;
   if (!player) return;
   const actor = mine ? 'You' : player.name;
+  if (event.type === 'powerUp') {
+    const allies = event.allies || [];
+    showNotice(player.name, 'Power Up', [`MP +${event.gain} stages`, ...allies.map(ally =>
+      `${player.zones.allies.find(c=>c.uid===ally.uid)?.name || 'Ally'} +${ally.gain}`)].join(' · '), '');
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      for (const [zone,uid] of [['mp',event.mpUid],...allies.map(ally=>['allies',ally.uid])]) {
+        const card = document.querySelector(`[data-card="${CSS.escape(owner+':'+zone+':'+uid)}"]`);
+        card?.animate?.([{filter:'brightness(1)'},{filter:'brightness(1.45) drop-shadow(0 0 6px #69bfff)',offset:.45},{filter:'brightness(1)'}],{duration:850});
+      }
+    }
+    return;
+  }
   if (event.type === 'attackResponse') {
     const tookHit = event.choice === 'take';
     showNotice(actor + (tookHit ? ' took the hit' : ' chose manual defense'), event.name,
