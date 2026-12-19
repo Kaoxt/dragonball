@@ -85,7 +85,7 @@ test(`shared coin ${winner?'tails':'heads'} at ${width}px${reduced?' with reduce
   const broadcast=()=>{for(const [seat,socket] of sockets)socket.send(JSON.stringify({type:'state',seat,game:view(g,seat)}));};
   try {
     for(const [seat,page] of pages.entries()) {
-      await page.clock.install({time:new Date('2026-12-08T12:00:00Z')});await page.clock.pauseAt(new Date('2026-12-08T12:00:00Z'));
+      await page.clock.install({time:new Date('2026-12-08T11:59:00Z')});await page.clock.pauseAt(new Date('2026-12-08T12:00:00Z'));
       page.on('pageerror',error=>errors.push(error.message));
       await page.route('**/api/room/*/resume',r=>r.fulfill({json:{id:room,seat}}));
       await page.routeWebSocket('**/api/room/*/socket',socket=>{
