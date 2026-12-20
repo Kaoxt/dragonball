@@ -294,10 +294,12 @@
     transform:perspective(90rem) rotateY(-6deg) rotateZ(1deg) skewX(-6deg) scale(.96,.84);
   }
   html[data-site-variant=v3] .home-page .news-action-link:any-link {
-    max-width:100%;text-align:center;text-decoration:none;text-shadow:none;
+    display:inline-flex;align-items:center;justify-content:center;
+    max-width:100%;min-height:48px;padding:12px min(20px,5vw);
+    border-radius:var(--action-radius);background:var(--news-red);color:#fff;
+    font:600 1rem/1.5 var(--font-ui),sans-serif;
+    text-align:center;text-decoration:none;text-shadow:none;text-transform:none;
   }
-  /* Keep a 44px tap target around the compact buttons. */
-  .news-action-link::after {content:"";position:absolute;inset:-5px 0}
   html[data-site-variant=v3] .home-page .news-action-link:any-link:focus-visible {outline:2px solid currentColor;outline-offset:-4px}
   /* Anchor the readouts to opposite corners of the playing surface, above the two hands. */
   @media (min-width:1001px) {
@@ -646,7 +648,7 @@
   }
 }
 
-/* Striped mobile menu and compact buttons for News and account actions. */
+/* Striped mobile menu and compact account buttons. */
 @media screen {
  html:root[data-site-variant=v3] body .site-header #site-navigation .account-dropdown-panel {
   background:var(--account-menu-surface);border:1px solid #393a40;border-radius:0;
@@ -669,7 +671,6 @@
    -webkit-backdrop-filter:none;backdrop-filter:none;
   }
  }
- html[data-site-variant=v3] .home-page .news-action-link:any-link,
  html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link),
  html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link):is(:hover,:focus-visible) {
   display:inline-flex;position:relative;isolation:isolate;align-items:center;justify-content:center;
