@@ -187,3 +187,45 @@ test('play an attack directly from the hand or use the orange combat Pass', asyn
   await page.mouse.move(drop.x+drop.width/2,drop.y+drop.height/2);await page.mouse.up();
   await expect.poll(()=>page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.pendingAttack?.name)).toBe('Red Energy Disk');
 });
+
+test('the hand marks only legal attacks in red while the player has combat priority', async ({page}) => {
+  await page.goto('/arena/');
+  await page.evaluate(async () => {
+    const {newGame, addPlayer, act} = await import('/game.js');
+    const {practiceDeck} = await import('/practice-deck.js');
+    const {catalog} = await import('/cards/catalog.js');
+    const game = newGame();
+    addPlayer(game, 'a', 'Kaoxt');
+    addPlayer(game, 'b', 'Opponent');
+    for (const seat of [0, 1]) act(game, seat, {type:'load', deck:practiceDeck(Boolean(seat))});
+    act(game, 0, {type:'start'});
+    act(game, 0, {type:'ready'});
+    act(game, 1, {type:'ready'});
+    game.phase = 'Combat';
+    game.turn = game.combatActor = 0;
+    game.players[0].stages = 0;
+    const card = id => ({...catalog.find(c => c.id === id), uid:crypto.randomUUID()});
+    game.players[0].zones.hand = [
+      card('saiyan-006-red-lunge-punch'), card('baby-072-red-headbutt'),
+      card('frieza-p9-red-blocking-hand'), card('trunks-070-orange-resistance'),
+      card('frieza-005-red-energy-disk')
+    ];
+    sessionStorage.setItem('score-arena-session-v1', JSON.stringify({kind:'practice', game, seat:0, version:1}));
+  });
+  await page.reload();
+  const hand = page.locator('#hand');
+  const attacks = hand.locator('.can-attack');
+  await expect(attacks).toHaveCount(2);
+  await expect(attacks.nth(0)).toHaveAccessibleName('Red Lunge Punch · Can attack');
+  await expect(attacks.nth(1)).toHaveAccessibleName('Red Headbutt · Can attack');
+  for (const attack of await attacks.all()) {
+    const edge = await attack.evaluate(el => getComputedStyle(el, '::after').borderTopColor);
+    expect(edge).toBe('rgb(255, 64, 89)');
+  }
+  await attacks.first().focus();
+  await page.keyboard.press('Enter');
+  await page.getByRole('button', {name:'Use physical attack', exact:true}).click();
+  await expect(page.locator('#combat-response')).toBeVisible();
+  await expect(hand.getByRole('button', {name:'Red Headbutt', exact:true})).toHaveCount(1);
+  await expect(attacks).toHaveCount(0);
+});

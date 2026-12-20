@@ -412,6 +412,11 @@
   html[data-site-variant=v3] #hand .card[data-orientation=sideways]>img {
     top:calc(var(--hand-width) * .7);width:140%;height:var(--hand-width);
   }
+  html[data-site-variant=v3] #hand .card.can-attack::after {
+    content:'';position:absolute;inset:0;z-index:4;pointer-events:none;border-radius:inherit;
+    border:3px solid #ff4059;box-shadow:inset 0 0 0 1px #720f22,inset 0 0 7px #ff405980;
+    animation:none;opacity:1;
+  }
   html[data-site-variant=v3] #hand .card[aria-pressed=true] {outline:3px solid #a9ffcd;outline-offset:-3px;filter:brightness(1.13)}
   #hand-preview {
     position:absolute;inset-inline:4%;z-index:4;
@@ -573,8 +578,8 @@
   html[data-site-variant=v3] #arena-matchup .matchup-banner>strong {
     grid-area:1/1;align-self:end;justify-self:start;max-width:114%;margin:0;
     font:400 clamp(12px,min(7cqw,78cqw / var(--matchup-name-length,1),15cqh),70px)/1.07 'Lalezar',sans-serif;
-    letter-spacing:.085em;text-transform:uppercase;
-    color:#090a0c;-webkit-text-stroke:.035em #fcfcff;paint-order:stroke fill;text-shadow:.025em .04em #fcfcff;
+    letter-spacing:.085em;text-transform:none;
+    color:#fff;-webkit-text-stroke:.055em #101115;paint-order:stroke fill;text-shadow:.025em .04em #101115;
     transform:scaleX(.84) skewX(-16deg);transform-origin:left bottom;
   }
   html[data-site-variant=v3] #arena-matchup .matchup-banner>span {
