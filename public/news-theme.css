@@ -572,7 +572,7 @@
   html[data-site-variant=v3] #arena-matchup .character-avatar::after {content:none}
   html[data-site-variant=v3] #arena-matchup .matchup-banner>strong {
     grid-area:1/1;align-self:end;justify-self:start;max-width:114%;margin:0;
-    font:400 clamp(12px,min(7cqw,78cqw / var(--matchup-name-length,1),15cqh),70px)/.98 'Lalezar',sans-serif;
+    font:400 clamp(12px,min(7cqw,78cqw / var(--matchup-name-length,1),15cqh),70px)/1.07 'Lalezar',sans-serif;
     letter-spacing:.085em;text-transform:uppercase;
     color:#090a0c;-webkit-text-stroke:.035em #fcfcff;paint-order:stroke fill;text-shadow:.025em .04em #fcfcff;
     transform:scaleX(.84) skewX(-16deg);transform-origin:left bottom;
