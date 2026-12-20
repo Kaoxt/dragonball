@@ -57,6 +57,7 @@ export function setupMatchup(imageFor) {
         });
         styleCharacterPortraits(portrait);
         const name = document.createElement('strong'); name.textContent = player.name;
+        name.style.setProperty('--matchup-name-length', String(Math.max(1, Array.from(player.name).length)));
         const first = document.createElement('span');
         first.textContent = coin ? (owner === 0 ? 'Heads' : 'Tails') : (owner === game.turn ? 'Going first' : 'Going second');
         labels[owner] = first;
