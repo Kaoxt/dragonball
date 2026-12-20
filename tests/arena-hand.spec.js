@@ -29,7 +29,7 @@ test('a finger can preview every card in a visible hand without opening or playi
     for (const [step, i] of indices.entries()) {
       if(cdp) await cdp.send('Input.dispatchTouchEvent', {type:step ? 'touchMove' : 'touchStart', touchPoints:[centers[i]]});
       else await slots.nth(indices[0]).locator('button').dispatchEvent(step?'pointermove':'pointerdown', {pointerType:'touch',pointerId:7,isPrimary:true,button:0,buttons:1,clientX:centers[i].x,clientY:centers[i].y});
-      await expect.poll(() => slots.nth(i).locator('button').evaluate(el => new DOMMatrix(getComputedStyle(el).transform).a)).toBeGreaterThan(1.14);
+      await expect.poll(() => slots.nth(i).locator('button').evaluate(el => new DOMMatrix(getComputedStyle(el).transform).a)).toBeGreaterThan(1.035);
       await expect(page.locator('#arena-play-target')).toBeHidden();
     }
     if(cdp) await cdp.send('Input.dispatchTouchEvent', {type:'touchEnd', touchPoints:[]});
@@ -53,7 +53,7 @@ test('a finger can preview every card in a visible hand without opening or playi
   await expect(page.locator('#card-zoom')).toBeVisible();
 });
 
-test('the default board fans cards on the bottom rim and shows a separate readable card above the hand', async ({page}) => {
+test('the default board lifts the selected card slightly inside the bottom fan', async ({page}) => {
   await page.goto('/arena/');
   await expect(page.locator('html')).toHaveAttribute('data-site-variant', 'v3');
   await page.locator('#practice').click();
@@ -102,9 +102,10 @@ test('the default board fans cards on the bottom rim and shows a separate readab
       await expect.poll(() => cards.nth(index).evaluate(card => {
         const hand = card.closest('#hand').getBoundingClientRect();
         const mat = card.closest('.shared-playmat').getBoundingClientRect();
-        const reader = document.querySelector('#hand-preview'), preview = reader.getBoundingClientRect();
-        return !reader.hidden && reader.querySelector('img').src === card.querySelector('img').src &&
-          preview.height > hand.height && preview.bottom <= hand.top + 20 &&
+        const slot = card.parentElement.getBoundingClientRect();
+        const rise = (slot.top - card.getBoundingClientRect().top) / slot.width;
+        return document.querySelector('#hand-preview').hidden &&
+          card.getBoundingClientRect().height > slot.height && rise > .14 && rise < .24 &&
           Math.abs(hand.bottom - mat.bottom) < 16;
       })).toBe(true);
     }
@@ -125,7 +126,7 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   await cards.nth(1).focus();
   await page.keyboard.press('ArrowRight');
   await expect(cards.nth(2)).toBeFocused();
-  await expect.poll(() => cards.nth(2).evaluate(el => new DOMMatrix(getComputedStyle(el).transform).a)).toBeGreaterThan(1.14);
+  await expect.poll(() => cards.nth(2).evaluate(el => new DOMMatrix(getComputedStyle(el).transform).a)).toBeGreaterThan(1.035);
   for (const viewport of [{width:844, height:390}, {width:390, height:844}]) {
     await page.setViewportSize(viewport);
     await expect.poll(() => cards.nth(2).evaluate(card => {
@@ -159,7 +160,7 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   await expect(page.locator('#turn-bar .phase-name')).toHaveText('Declare');
 });
 
-test('play an attack directly from the hand or use the red combat Pass', async ({page}) => {
+test('play an attack directly from the hand or use the orange combat Pass', async ({page}) => {
   await page.goto('/arena/');
   await page.evaluate(async () => {
     const {newGame,addPlayer,act} = await import('/game.js');
@@ -177,7 +178,7 @@ test('play an attack directly from the hand or use the red combat Pass', async (
   const commands=page.locator('#turn-bar .turn-commands button');
   await expect(commands).toHaveCount(1);
   await expect(commands).toHaveText('Pass');
-  await expect(commands).toHaveCSS('background-color','rgb(202, 16, 51)');
+  await expect(commands).toHaveCSS('background-color','rgb(243, 102, 43)');
   const card=page.locator('#hand .card'), rect=await card.boundingBox();
   const x=rect.x+rect.width/2,y=rect.y+rect.height/3;
   await page.mouse.move(x,y);await page.mouse.down();await page.mouse.move(x,y-45,{steps:5});

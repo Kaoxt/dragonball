@@ -42,10 +42,11 @@ export function setupArenaHand(hand) {
     paintedScroll = hand.scrollLeft;
     centerIndex = center;
     const peak = previewIndex;
-    showCard(slots[peak]?.firstElementChild || null);
     const compactFan = alternate();
+    showCard(compactFan ? null : slots[peak]?.firstElementChild || null);
     hand.toggleAttribute('data-hand-preview', peak >= 0);
-    const degreesPerCard = 11 / Math.max(1, Math.min(3, (slots.length - 1) / 2));
+    const maxTilt = compactFan ? 5 : 11;
+    const degreesPerCard = maxTilt / Math.max(1, Math.min(3, (slots.length - 1) / 2));
     const furthestCenter = Math.max(center, slots.length - 1 - center) * stride;
     hand.toggleAttribute('data-hand-fits', slots.length > 0 && furthestCenter + cardWidth / 2 <= width / 2 + 1);
     // The scroll container clips distant cards. Only promote and paint the
@@ -56,10 +57,10 @@ export function setupArenaHand(hand) {
       if (slot.hasAttribute('data-hand-near') !== near) slot.toggleAttribute('data-hand-near', near);
       if (!near) continue;
       const lift = i === peak ? 1 : 0;
-      const turn = lift ? 0 : Math.max(-11, Math.min(11, (i - center) * degreesPerCard));
-      const restingOffset = compactFan ? .015 + Math.abs(turn) * .012 : .025 + Math.abs(turn) * .005;
+      const turn = lift ? 0 : Math.max(-maxTilt, Math.min(maxTilt, (i - center) * degreesPerCard));
+      const restingOffset = compactFan ? .01 + Math.abs(turn) * .008 : .025 + Math.abs(turn) * .005;
       const y = lift && compactFan ? 'calc(0px - var(--hand-rise,1px))' : (cardWidth * (lift ? -.08 : restingOffset)).toFixed(2) + 'px';
-      const scale = 1 + .16 * lift;
+      const scale = 1 + (compactFan ? .045 : .16) * lift;
       let x = '0';
       if (lift && compactFan) {
         // Pull a partially visible preview inside the scrollport without moving the slots under the finger.

@@ -113,7 +113,7 @@ test('desktop hover, fine wheel, keyboard and large hands stay responsive withou
   const slot=hand.locator('.hand-slot').nth(12),box=await slot.boundingBox();
   const next = await hand.locator('.hand-slot').nth(13).boundingBox();
   await page.mouse.move((box.x+next.x)/2,box.y+box.height/2);
-  await expect.poll(()=>cards.nth(12).evaluate(el=>new DOMMatrix(getComputedStyle(el).transform).a)).toBeGreaterThan(1.14);
+  await expect.poll(()=>cards.nth(12).evaluate(el=>new DOMMatrix(getComputedStyle(el).transform).a)).toBeGreaterThan(1.035);
   const before=await hand.evaluate(el=>el.scrollLeft);
   for(let i=0;i<8;i++)await page.mouse.wheel(0,8);
   await expect.poll(()=>hand.evaluate(el=>el.scrollLeft)).toBeGreaterThan(before+20);
@@ -121,7 +121,7 @@ test('desktop hover, fine wheel, keyboard and large hands stay responsive withou
   await cards.nth(13).focus();await page.keyboard.press('Home');await expect(cards.first()).toBeFocused();
   await expect.poll(()=>hand.evaluate(el=>el.scrollLeft)).toBeLessThan(2);
   await page.keyboard.press('End');await expect(cards.last()).toBeFocused();
-  await expect.poll(()=>cards.last().evaluate(el=>new DOMMatrix(getComputedStyle(el).transform).a)).toBeGreaterThan(1.14);
+  await expect.poll(()=>cards.last().evaluate(el=>new DOMMatrix(getComputedStyle(el).transform).a)).toBeGreaterThan(1.035);
   await expect(page.locator('#card-zoom')).toBeHidden();await expect(page.locator('#arena-play-target')).toBeHidden();await expect(cards).toHaveCount(39);
 });
 
@@ -189,6 +189,8 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
   const closeBox=await close.boundingBox(),art=await preview.locator('#card-zoom-image').boundingBox();
   expect(closeBox.width).toBeGreaterThan(44);
   expect(Math.abs(closeBox.x+closeBox.width-art.x-art.width)).toBeLessThan(1.5);
+  await expect(close).toHaveCSS('color','rgb(255, 255, 255)');
+  await expect(preview).toHaveCSS('scrollbar-width','none');
   const closeMask=await close.evaluate(el=>getComputedStyle(el,'::before').maskImage);
   expect(closeMask).toBe(await page.locator('html').evaluate(el=>getComputedStyle(el).getPropertyValue('--nav-close-shape').trim()));
   await preview.screenshot({path:testInfo.outputPath(`mastery-clean-${viewport.width}.png`)});
@@ -312,15 +314,15 @@ test('compact lobby commands, striped player panels and Arena controls at '+view
  await page.locator('#practice').press('Enter');
  const start=page.locator('#start-practice-match');
  await expect(start).toBeVisible();
- const red=await start.evaluate(el=>{
+ const command=await start.evaluate(el=>{
    const c=getComputedStyle(el);return {color:c.backgroundColor,shadow:c.boxShadow,border:c.borderTopColor};
  });
- expect(red.color).toBe('rgb(202, 16, 51)');
- expect(red.shadow).not.toContain('inset');
- expect(red.border).toBe('rgb(19, 19, 21)');
+ expect(command.color).toBe('rgb(243, 102, 43)');
+ expect(command.shadow).not.toContain('inset');
+ expect(command.border).toBe('rgb(19, 19, 21)');
  const full=page.locator('#table .arena-fullscreen-toggle');
  await expect(full).toHaveAccessibleName('Full Screen');
- await expect(full).toHaveCSS('background-color',red.color);
+ await expect(full).toHaveCSS('background-color','rgb(202, 16, 51)');
  await expect(full).toHaveCSS('border-radius','9px');
  expect(await full.evaluate(el=>getComputedStyle(el).backgroundImage)).toContain('radial-gradient');
  const icon=await full.locator('svg').boundingBox(),label=await full.locator('span').boundingBox();
