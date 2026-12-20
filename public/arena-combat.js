@@ -6,6 +6,8 @@ const $ = id => document.getElementById(id);
 const zones = {hand:'Hand', mp:'Main Personality', mastery:'Mastery', noncombat:'Setup', drills:'Drill', allies:'Ally', combat:'In play'};
 export function setupCombatResponse(send, switchSeat, imageFor) {
   const tray = $('combat-response'), picker = $('defense-picker'), list = $('defense-options');
+  const art = $('combat-response-art');
+  art.addEventListener('error', () => { art.hidden = true; });
   let current, defending, player, lastOptions;
   function respond(choice, card) {
     if (current && defending) send({type:'respond', attackVersion:current.version, choice, ...card});
@@ -75,7 +77,21 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     }
     current = attack; defending = attack?.owner === 1-seat;
     tray.hidden = !attack;
-    if (!attack) return;
+    tray.toggleAttribute('data-defending', !!attack && defending);
+    if (!attack) {
+      art.removeAttribute('src');
+      art.hidden = true;
+      return;
+    }
+    if (newChoice && defending) {
+      const source = combatCardsIn(game.players[attack.owner], attack.zone).find(c => c.uid === attack.uid);
+      const image = imageFor(source || {id:attack.cardId});
+      art.hidden = !image;
+      if (image) art.src = image;
+      else art.removeAttribute('src');
+    } else if (!defending) {
+      art.hidden = true;
+    }
     player = game.players[seat];
     const playerName = game.players[1-seat].name;
     const heading = defending ? playerName + ' attacked' : 'Waiting for ' + playerName;

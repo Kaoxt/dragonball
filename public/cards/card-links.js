@@ -45,7 +45,9 @@ export const subsetCollections = {
   "Cosmic Anthology": {"group": "promos-subsets", "category": "Cosmic Anthology"},
   "League Promos": {"group": "promos-subsets", "category": "League Promos"},
   "GT League Promos": {"group": "promos-subsets", "category": "League Promos"},
-  "GT Judge Promos": {"group": "promos-subsets", "category": "Judge Promos"}
+  "GT Judge Promos": {"group": "promos-subsets", "category": "Judge Promos"},
+  "Judge Promos": {"group": "promos-subsets", "category": "Judge Promos"},
+  "GT Atari Promos": {"group": "promos-subsets", "category": "Atari Promos"}
 };
 const promoReleaseOrder = new Map(Object.keys(subsetCollections).map((name, index) => [name, index]));
 // Main numbered checklists, including starter/Hi-Tech cards. Promos and
