@@ -17,7 +17,7 @@ grand-kai guldo haze-shenron hercule hercule-goku icarus jeice jewel kabito-kai 
 korin krillin ledgic luud mai majin-babidi majin-bibidi majin-buu majin-buus-kamikaze-ghost majin-dabura
 majin-pui-pui majin-spopovich majin-yakon maraikoh maron master-roshi mutant-robot mutchy nail nappa naturon-shenron nouva-shenron
 oceanus-shenron olibu omega-shenron oolong pan paragus piccolo pikkon raditz rage-shenron saibaimen shu shusugoro sigma-force son-para-para spice sugoro
-supreme-kai supreme-west-kai tapkar tien torbie trunks turles uub valese vegeta vegito videl vinegar yajirobe
+supreme-kai supreme-west-kai tapkar tien torbie trunks turles turtle uub valese vegeta vegito videl vinegar yajirobe
 yamcha zangya zarbon zoonama
 `.trim().split(/\s+/));
 
