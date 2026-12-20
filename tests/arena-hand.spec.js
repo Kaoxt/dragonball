@@ -229,3 +229,38 @@ test('the hand marks only legal attacks in red while the player has combat prior
   await expect(hand.getByRole('button', {name:'Red Headbutt', exact:true})).toHaveCount(1);
   await expect(attacks).toHaveCount(0);
 });
+
+test('discard down previews exactly the selected hand cards before confirmation', async ({page}) => {
+  await page.goto('/arena/');
+  await page.locator('#practice').click();
+  await page.locator('#start-practice-match').click();
+  await expect(page.locator('#arena-matchup')).toBeHidden();
+  await page.getByRole('button', {name:'Continue', exact:true}).click();
+  await page.getByRole('button', {name:'Pass', exact:true}).click();
+  await page.locator('[data-confirm-turn]').click();
+
+  const hand = page.locator('#hand [data-card]');
+  const box = page.locator('#power-response.discard-target');
+  const previews = box.getByRole('list', {name:'Cards selected for discard'}).getByRole('img');
+  const confirm = box.getByRole('button', {name:'Confirm Discard'});
+  await expect(hand).toHaveCount(3);
+  const art = await hand.locator('img').evaluateAll(images => images.map(img => img.src));
+  const kept = await hand.nth(1).getAttribute('data-card');
+  await expect(previews).toHaveCount(0);
+  await hand.nth(0).press('Enter');
+  await expect(previews).toHaveCount(1);
+  await expect(previews.first()).toHaveJSProperty('src', art[0]);
+  await expect(confirm).toBeDisabled();
+  await hand.nth(1).press('Enter');
+  await expect(previews).toHaveCount(2);
+  await expect(previews.nth(1)).toHaveJSProperty('src', art[1]);
+  await hand.nth(1).press('Enter');
+  await expect(previews).toHaveCount(1);
+  await hand.nth(2).press('Enter');
+  await expect(previews.nth(1)).toHaveJSProperty('src', art[2]);
+  await expect(hand).toHaveCount(3);
+  await confirm.click();
+  await expect(box).toBeHidden();
+  await expect(hand).toHaveCount(1);
+  await expect(hand).toHaveAttribute('data-card', kept);
+});
