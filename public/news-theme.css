@@ -3,6 +3,11 @@
   font-family:"M PLUS 1 Heading";font-style:normal;font-weight:900;font-display:swap;
   src:url('/assets/fonts/mplus-1-black.woff2') format('woff2');
 }
+@font-face {
+  font-family:'Lalezar';src:url('/arena/lalezar.woff2') format('woff2');
+  font-weight:400;font-style:normal;font-display:swap;
+  size-adjust:119%;ascent-override:73%;descent-override:19%;line-gap-override:0%;
+}
 @media screen {
   html[data-site-variant=v3] {
     --site-header-texture:linear-gradient(105deg,#050507f0,#0d0e10e8),url('/assets/legends-x-background.webp') center/cover;
@@ -566,9 +571,11 @@
   html[data-site-variant=v3] #arena-matchup .character-avatar::before,
   html[data-site-variant=v3] #arena-matchup .character-avatar::after {content:none}
   html[data-site-variant=v3] #arena-matchup .matchup-banner>strong {
-    grid-area:1/1;align-self:end;justify-self:start;max-width:100%;margin:0;color:#fff;
-    font-size:clamp(20px,7cqw,70px);line-height:1.07;letter-spacing:.035em;
-    -webkit-text-stroke:.13em #101115;paint-order:stroke fill;text-shadow:2px 3px #101115;
+    grid-area:1/1;align-self:end;justify-self:start;max-width:114%;margin:0;
+    font:400 clamp(12px,min(7cqw,78cqw / var(--matchup-name-length,1),15cqh),70px)/1.07 'Lalezar',sans-serif;
+    letter-spacing:.085em;text-transform:uppercase;
+    color:#090a0c;-webkit-text-stroke:.035em #fcfcff;paint-order:stroke fill;text-shadow:.025em .04em #fcfcff;
+    transform:scaleX(.84) skewX(-16deg);transform-origin:left bottom;
   }
   html[data-site-variant=v3] #arena-matchup .matchup-banner>span {
     grid-area:2/1;align-self:start;justify-self:start;max-width:100%;width:auto;margin:5px 0 0;color:#fff;
@@ -580,7 +587,9 @@
     z-index:1;transform:rotate(-6deg);background:linear-gradient(#67bfff 0 20%,#f7f8fa 20% 78%,#e33c50 78%);
   }
   html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .matchup-banner {height:24%}
-  html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .matchup-banner>strong {font-size:clamp(15px,4cqw,30px)}
+  html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .matchup-banner>strong {
+    font-size:clamp(10px,min(4cqw,66cqw / var(--matchup-name-length,1),9cqh),30px);
+  }
   html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .character-avatar {width:min(100%,24cqh)}
   html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .matchup-coin {inset:24% 6%;gap:3px}
   #arena-matchup.matchup-coin-phase .coin-launch {width:min(30cqh,40cqw);height:auto;aspect-ratio:1}
