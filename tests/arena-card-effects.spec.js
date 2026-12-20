@@ -36,7 +36,7 @@ test('Ally inspector can attack, pays Ally stages, and waits for the opponent',a
   await host.locator('[data-card*="0:allies:"]').first().click();await host.getByRole('button',{name:'Use energy attack',exact:true}).click();
   await expect(guest.locator('#combat-response')).toBeVisible();expect(run.game.players[0].zones.allies[0].stages).toBe(2);expect(run.game.players[0].stages).toBe(1);expect(run.game.players[1].zones.deck).toHaveLength(40);
   await Promise.all(run.pages.map(async page=>{
-   const ribbon=page.locator('[data-combat="attack"] #arena-play-reveal-name');
+   const ribbon=page.locator(page===host?'[data-combat="attack"] #arena-play-reveal-name':'#combat-response-name');
    await expect(ribbon).toHaveText(/Raditz/);
    expect(await ribbon.evaluate(el=>getComputedStyle(el).clipPath)).toBe('none');
   }));
@@ -94,23 +94,41 @@ for (const owner of [0,1]) test('combat entry names seat ' + owner + ' before ei
   if (owner===1) await Promise.all(run.pages.map(page=>page.emulateMedia({reducedMotion:'reduce'})));
   await run.pages[owner].getByRole('button',{name:'Enter Combat',exact:true}).click();
   await Promise.all(run.pages.map(async(page,seat)=>{
-   const cue=page.locator('#arena-combat-declaration');
-   await expect(cue).toBeVisible();await expect(cue).toHaveText(name+' is entering combat');
+   const cue=page.locator('#arena-combat-notice');
+   await expect(cue).toBeVisible();
+   await expect(cue.locator('strong')).toHaveText('Entering Combat');
+   await expect(cue.locator('span')).toHaveText(name);
    await expect(cue).toHaveAttribute('data-side',owner===seat?'self':'opponent');
-   expect(await cue.evaluate(el=>getComputedStyle(el).outlineStyle)).toBe('none');
-   expect(await cue.locator('div').evaluate(el=>getComputedStyle(el,'::before').maskImage)).toContain('matchup-sweep.svg');
+   expect(await cue.evaluate(el=>el.closest('.shared-playmat')!==null)).toBe(true);
+   await expect(cue).toHaveCSS('pointer-events','none');
+   await expect(cue.locator('strong')).toHaveCSS('font-family',/Arena Headline/);
    if (owner===1) expect(await cue.locator('div').evaluate(el=>getComputedStyle(el).animationName)).toBe('none');
   }));
   // Another client can send the first attack even while this browser is reading the declaration.
   act(run.game,owner,{type:'attack',uid:attacking.uid,from:'hand'});run.broadcast();
-  await Promise.all(run.pages.map(async page=>{
-   await expect(page.locator('#arena-play-reveal')).toBeHidden();
-   await expect(page.locator('#arena-combat-declaration')).toBeHidden();
-   await expect(page.locator('#arena-play-reveal-name')).toHaveText('Red Energy Disk');
+  await Promise.all(run.pages.map(async (page,seat)=>{
+   const cue=page.locator('#arena-combat-notice');
+   await expect(cue).toHaveAttribute('data-kind','attack');
+   await expect(cue.locator('strong')).toHaveText(/energy\s+attack/i);
+   await expect(cue.locator('span')).toHaveText('Red Energy Disk');
+   await expect(cue).toBeHidden();
+   if(seat===owner) await expect(page.locator('#arena-play-reveal-name')).toHaveText('Red Energy Disk');
   }));
-  await run.pages[1-owner].reload();
-  await expect(run.pages[1-owner].locator('#combat-response')).toBeVisible();
-  await expect(run.pages[1-owner].locator('#arena-combat-declaration')).toBeHidden();
+  const defender=run.pages[1-owner];
+  await defender.reload();
+  await expect(defender.locator('#arena-combat-notice')).toBeHidden();
+  const art=defender.locator('#combat-response-art'),block=defender.locator('#choose-defense'),hit=defender.locator('#take-hit');
+  await expect(art).toBeVisible();
+  await expect(art).toHaveAttribute('src',/red-energy-disk/);
+  await expect(block).toHaveCSS('background-color','rgb(243, 102, 43)');
+  await expect(hit).toHaveCSS('background-color','rgb(213, 214, 216)');
+  const mat=await defender.locator('.shared-playmat').boundingBox(),left=await art.boundingBox(),right=await hit.boundingBox();
+  expect(left.x+left.width).toBeLessThan(right.x);
+  expect(right.x).toBeGreaterThan(mat.x+mat.width/2);
+  expect(right.x+right.width).toBeLessThanOrEqual(mat.x+mat.width);
+  await defender.locator('.shared-playmat').screenshot({path:test.info().outputPath('attack-response.png')});
+  await hit.click();
+  await expect(defender.locator('#combat-response')).toBeHidden();
   expect(run.errors).toEqual([]);
  } finally {await run.close();}
 });
@@ -119,11 +137,78 @@ test('undo cancels a combat splash and passing skips it',async({browser,baseURL}
  const run=await clients(browser,baseURL,g=>{g.phase='Declare';g.turn=0;g.combatDeclared=false;});
  try {
   await run.pages[0].getByRole('button',{name:'Enter Combat',exact:true}).click();
-  await expect(run.pages[1].locator('#arena-combat-declaration')).toBeVisible();
+  await expect(run.pages[1].locator('#arena-combat-notice')).toBeVisible();
   act(run.game,0,{type:'undo'});run.broadcast();
-  await Promise.all(run.pages.map(page=>expect(page.locator('#arena-combat-declaration')).toBeHidden()));
+  await Promise.all(run.pages.map(page=>expect(page.locator('#arena-combat-notice')).toBeHidden()));
   act(run.game,0,{type:'turnAction',expectedVersion:run.game.version,combat:false});run.broadcast();
-  await Promise.all(run.pages.map(page=>expect(page.locator('#arena-combat-declaration')).toBeHidden()));
+  await Promise.all(run.pages.map(page=>expect(page.locator('#arena-combat-notice')).toBeHidden()));
   expect(run.errors).toEqual([]);
  } finally {await run.close();}
+});
+
+test('the right-side choices handle an empty defense hand and revealed Endurance',async({browser,baseURL})=>{
+ const run=await clients(browser,baseURL,g=>{
+  g.phase='Combat';g.turn=0;g.combatActor=0;g.players[0].stages=10;
+  g.players[0].zones.hand=[card('frieza-005-red-energy-disk')];
+  g.players[1].zones.hand=[];
+  g.players[1].mastery=card('saiyan-144-red-style-mastery');
+  g.players[1].tokui='Red';
+  g.players[1].zones.deck.unshift(card('cell-games-034-black-double-attack-drill'));
+ });
+ try {
+  const defender=run.pages[1];
+  act(run.game,0,{type:'attack',from:'hand',uid:run.game.players[0].zones.hand[0].uid});run.broadcast();
+  await defender.locator('#choose-defense').click();
+  await expect(defender.locator('#defense-empty')).toBeVisible();
+  await defender.locator('#defense-close').click();
+  await defender.locator('#take-hit').click();
+  await expect(defender.locator('#use-endurance')).toBeVisible();
+  await expect(defender.locator('#take-hit')).toBeHidden();
+  await defender.locator('#use-endurance').click();
+  await expect(defender.locator('#combat-response')).toBeHidden();
+  expect(run.game.lastDamage.prevented).toBe(2);
+  expect(run.errors).toEqual([]);
+ } finally {await run.close();}
+});
+
+test('defender keeps a block, takes the hit, reconnects and blocks the next attack',async({browser,baseURL})=>{
+  const run=await clients(browser,baseURL,g=>{
+    g.phase='Combat';g.combatActor=0;g.turn=0;
+    g.players[0].zones.hand=Array.from({length:2},()=>card('saiyan-006-red-lunge-punch'));
+    g.players[1].zones.hand=[card('frieza-p9-red-blocking-hand')];
+  });
+  const [host,guest]=run.pages;
+  const attack=async()=>{
+    await host.locator('#hand .card').first().press('Enter');
+    await host.getByRole('button',{name:'Use physical attack',exact:true}).click();
+    await expect(guest.locator('#combat-response-art')).toBeVisible();
+    await expect(guest.locator('#arena-play-reveal')).toBeHidden();
+  };
+  try {
+    await attack();
+    await expect(host.locator('#arena-play-reveal-name')).toHaveText('Red Lunge Punch');
+    await expect(host.locator('#combat-response-status')).toHaveText('Waiting for Bob');
+    await expect(host.locator('#choose-defense')).toBeHidden();
+    await guest.locator('#choose-defense').click();
+    await expect(guest.locator('.defense-option')).toHaveCount(1);
+    await guest.locator('#defense-close').click();
+    await guest.locator('#take-hit').click();
+    await expect(guest.locator('#combat-response')).toBeHidden();
+    await expect(guest.locator('#hand .card')).toHaveCount(1);
+    await guest.locator('[data-action=passAttack]').click();
+    await attack();
+    await guest.reload();
+    await expect(guest.locator('#combat-response-name')).toHaveText('Red Lunge Punch');
+    await expect(guest.locator('#combat-response-art')).toBeVisible();
+    await expect(guest.locator('#arena-combat-notice')).toBeHidden();
+    await guest.locator('#choose-defense').click();
+    await guest.getByRole('button',{name:'Block with Red Blocking Hand from Hand',exact:true}).click();
+    for(const page of run.pages) {
+      await expect(page.locator('#combat-response')).toBeHidden();
+      await expect(page.locator('#arena-play-reveal[data-combat=block] #arena-play-reveal-name')).toHaveText('Red Blocking Hand');
+      await expect(page.locator('#arena-play-reveal-destination')).toHaveText('Stopped Red Lunge Punch');
+    }
+    expect(run.game.lastDamage.blocked).toBe(true);
+    expect(run.errors).toEqual([]);
+  } finally {await run.close();}
 });

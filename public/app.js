@@ -10,7 +10,7 @@ import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck} from './decks/store.js';
 import { practiceDeck, playtestDeck } from './practice-deck.js?v=20261214-computer';
 import { attackPower, cardPlayPlan, defensePower, handAttackRestriction } from './card-play.js?v=20261206-card-effects';
-import { setupCombatResponse } from './arena-combat.js?v=20261210-rules';
+import { setupCombatResponse } from './arena-combat.js?v=20261220-notices';
 import { catalog } from './cards/catalog.js';
 import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261214-battle';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261214-battle';
@@ -19,8 +19,8 @@ import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261210-menu';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
-import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupCombatDeclaration, setupTurnConfirmation } from './arena-turn-flow.js?v=20261214-combat-entry';
-import { setupArenaAudio } from './arena-audio.js?v=20261205-card-recordings';
+import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupCombatNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261220-notices';
+import { setupArenaAudio } from './arena-audio.js?v=20261220-notices';
 import { afterTableDraws, animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261215-playmat';
 import { setupArenaHand } from './arena-hand.js?v=20261215-playmat';
 const $ = id => document.getElementById(id);
@@ -70,7 +70,7 @@ function showPileCount(button) {
   button.parentElement.querySelector('[data-pile-count]').hidden = false;
   pileCountTimer = setTimeout(hidePileCount, 2000);
 }
-const combatDeclaration = setupCombatDeclaration();
+const combatNotices = setupCombatNotices(arenaAudio.play);
 const turnConfirmation = setupTurnConfirmation(send, () => ({game, seat}));
 const senseiSetup = setupSenseiChoice(send, () => ({game, seat}), cardImage);
 let resumeAttempt = 0, resumeRoomId = '', storageWarningShown = false;
@@ -88,7 +88,7 @@ function disconnect() {
   clearTimeout(computerTimer); computerPausedAt = null;
   hidePileCount();
   automaticStepKey = automaticStepFailed = ''; turnConfirmation.close(); senseiSetup.close();
-  results.close(); matchup.close(true); combatDeclaration.reset(); resetPlayMotion(); resetBattleEffects(); resetDeckShuffle(); resetTableEffects(); arenaAudio.stopAll();
+  results.close(); matchup.close(true); combatNotices.reset(); resetPlayMotion(); resetBattleEffects(); resetDeckShuffle(); resetTableEffects(); arenaAudio.stopAll();
   clearTimeout(reconnectTimer);
   if (socket) { socket.onclose = socket.onmessage = socket.onerror = null; socket.close(); socket = null; }
   connected = false;
@@ -178,7 +178,7 @@ function requestComputerMove(snapshot) {
   const source = practiceGame;
   computerTimer = setTimeout(async () => {
     if (game !== snapshot || !computerPlaying() || document.hidden) return;
-    if (snapshot.phase === 'Combat' && ($('arena-combat-declaration').open ||
+    if (snapshot.phase === 'Combat' && (combatNotices.showing ||
         !$('arena-draw-layer').hidden || !$('arena-play-reveal').hidden || !$('arena-battle-layer').hidden)) {
       requestComputerMove(snapshot);
       return;
@@ -248,7 +248,7 @@ function connect() {
     }
   };
   socket.onclose = event => {
-    if (event.target === socket) combatDeclaration.reset();
+    if (event.target === socket) combatNotices.reset();
     connected = false;
     if (pendingLobbyLoad?.room === room) pendingLobbyLoad.sent = false;
     automaticStepKey = automaticStepFailed = '';
@@ -564,7 +564,7 @@ function render() {
   styleCharacterPortraits($('board'));
   layoutPlayedCards();
   matchup.render(game, seat);
-  combatDeclaration.sync(game, seat);
+  combatNotices.sync(game, seat);
   $('concede').disabled = !playing;
   arenaHand.render(p.zones.hand, seat, cardHTML);
   powerChoices.markHand();
@@ -572,7 +572,7 @@ function render() {
   $('search-panel').hidden=!p.searchCards;$('search-cards').innerHTML=p.searchCards?p.searchCards.map(c=>cardHTML(c,seat,'deck')).join(''):'';
   battleLog.render(game, seat); renderInspector(); renderPile(); results.render(game,seat);
   const snapshot = game, viewingSeat = seat;
-  matchup.after(() => combatDeclaration.after(() => {
+  matchup.after(() => combatNotices.after(() => {
     const sameTable = () => game?.matchId === snapshot.matchId && seat === viewingSeat;
     if (!sameTable()) return;
     animateDeckShuffle(snapshot, arenaAudio.play);
@@ -581,7 +581,8 @@ function render() {
       if (!sameTable()) return;
       if (snapshot.phase === 'Combat' && game.status === 'playing' &&
           (game.turnNumber !== snapshot.turnNumber || game.phase !== 'Combat')) return;
-      animatePlayMotion(motion, arenaAudio.play);
+      // The defender reads this attack on the left until they answer.
+      if (motion?.play.cue?.kind !== 'attack' || motion.mine) animatePlayMotion(motion, arenaAudio.play);
       animateBattleEffects(battle, snapshot, cardImage);
       if (game === snapshot) requestComputerMove(snapshot);
     };

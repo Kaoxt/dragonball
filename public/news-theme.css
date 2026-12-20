@@ -355,7 +355,7 @@
     --dock-gap:clamp(7px,2.5cqw,24px);
     --dock-card:min(88px,calc((100cqw - 5 * var(--dock-gap)) / 6.3));
     width:100%;max-width:calc(6.3 * var(--dock-card) + 5 * var(--dock-gap));
-    grid-template-areas:"discard banished life mp mastery sensei";
+    grid-template-areas:"banished discard life mp mastery sensei";
     grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.3fr) repeat(2,minmax(0,1fr));
     gap:var(--dock-gap);padding-block:2px;
   }
@@ -567,7 +567,7 @@
   html[data-site-variant=v3] #arena-matchup .character-avatar::after {content:none}
   html[data-site-variant=v3] #arena-matchup .matchup-banner>strong {
     grid-area:1/1;align-self:end;justify-self:start;max-width:100%;margin:0;color:#fff;
-    font-size:clamp(20px,7cqw,70px);line-height:1.07;letter-spacing:-.025em;
+    font-size:clamp(20px,7cqw,70px);line-height:1.07;letter-spacing:.035em;
     -webkit-text-stroke:.13em #101115;paint-order:stroke fill;text-shadow:2px 3px #101115;
   }
   html[data-site-variant=v3] #arena-matchup .matchup-banner>span {

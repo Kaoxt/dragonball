@@ -289,7 +289,7 @@ for(const width of [390,844,1440])test('all six dock cards use consistent spacin
   await page.goto('/arena/');await page.locator('#practice').click();
   for(const dock of await page.locator('.arena-dock').all()){
     const gaps=await dock.evaluate(el=>{
-      const zones=['discard','removed','deck','mp','mastery','senseiDeck'];
+      const zones=['removed','discard','deck','mp','mastery','senseiDeck'];
       const rects=zones.map(z=>el.querySelector('[data-zone='+z+'] :is(.card,.pile-cover)').getBoundingClientRect());
       return rects.slice(1).map((r,i)=>r.left-rects[i].right);
     });

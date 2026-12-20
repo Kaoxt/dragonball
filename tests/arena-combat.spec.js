@@ -34,12 +34,10 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
       await host.getByRole('button',{name:'Use physical attack', exact:true}).click();
     };
     await attack();
-    for(const page of pages) {
-      await expect(page.locator('#arena-play-reveal[data-combat=attack] #arena-play-reveal-name')).toBeVisible();
-      await expect(page.locator('#arena-play-reveal[data-combat=attack] #arena-play-reveal-name')).toHaveText('Red Lunge Punch');
-      await expect(page.locator('#arena-play-reveal-destination')).toHaveText(forecast);
-      await expect(page.locator('#combat-response')).toBeVisible();
-    }
+    await expect(host.locator('#arena-play-reveal[data-combat=attack] #arena-play-reveal-name')).toHaveText('Red Lunge Punch');
+    await expect(host.locator('#arena-play-reveal-destination')).toHaveText(forecast);
+    await expect(guest.locator('#combat-response-art')).toBeVisible();
+    await expect(guest.locator('#arena-play-reveal')).toBeHidden();
     await expect(host.locator('#combat-response-status')).toHaveText('Waiting for Vegeta');
     await expect(host.locator('#choose-defense')).toBeHidden();
     await expect(guest.locator('[data-action=damage]')).toBeDisabled();
