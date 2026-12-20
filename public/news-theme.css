@@ -294,12 +294,10 @@
     transform:perspective(90rem) rotateY(-6deg) rotateZ(1deg) skewX(-6deg) scale(.96,.84);
   }
   html[data-site-variant=v3] .home-page .news-action-link:any-link {
-    display:inline-flex;justify-content:center;align-items:center;
-    box-sizing:border-box;width:fit-content;max-width:100%;min-height:52px;padding:10px 22px;
-    border-radius:var(--action-radius);background:var(--news-red);color:#fff;
-    text-decoration:none;text-shadow:none;text-transform:none;
-    font:800 1.05rem/1.2 var(--font-ui),sans-serif;
+    max-width:100%;text-align:center;text-decoration:none;text-shadow:none;
   }
+  /* Keep a 44px tap target around the compact buttons. */
+  .news-action-link::after {content:"";position:absolute;inset:-5px 0}
   html[data-site-variant=v3] .home-page .news-action-link:any-link:focus-visible {outline:2px solid currentColor;outline-offset:-4px}
   /* Anchor the readouts to opposite corners of the playing surface, above the two hands. */
   @media (min-width:1001px) {
@@ -636,9 +634,6 @@
     .latest-arena h2 {font-size:clamp(26px,5vw,40px)}
     .latest-arena-copy p {margin-bottom:clamp(8px,2vw,16px);font-size:clamp(14px,2.3vw,18px);line-height:1.35}
     .latest-arena-board {transform:perspective(90rem) rotateY(-4deg) skewX(-3deg) scale(.97,.86)}
-    html[data-site-variant=v3] .home-page .latest-arena-action:any-link {
-      min-height:44px;padding:8px 16px;font-size:clamp(.8rem,2.2vw,1.05rem);text-align:center;
-    }
   }
   @media(max-width:620px) {
     html[data-site-variant=v3] body.home-page main {--home-gutter:12px}
@@ -651,7 +646,7 @@
   }
 }
 
-/* Compact account controls and the striped mobile menu. */
+/* Striped mobile menu and compact buttons for News and account actions. */
 @media screen {
  html:root[data-site-variant=v3] body .site-header #site-navigation .account-dropdown-panel {
   background:var(--account-menu-surface);border:1px solid #393a40;border-radius:0;
@@ -674,6 +669,7 @@
    -webkit-backdrop-filter:none;backdrop-filter:none;
   }
  }
+ html[data-site-variant=v3] .home-page .news-action-link:any-link,
  html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link),
  html:root[data-site-variant=v3] body .site-header #site-navigation :is(.account-menu-admin,#nav-logout,a.account-nav-link):is(:hover,:focus-visible) {
   display:inline-flex;position:relative;isolation:isolate;align-items:center;justify-content:center;
