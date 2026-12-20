@@ -8,7 +8,7 @@ test('an article and its forum topic read and write the same replies',async({pag
   const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAFElEQVR4nGNUUNFigAEmBiSAmwMAFnYAdlMKo1IAAAAASUVORK5CYII=','base64');
   const replies=[];
   let signedIn=false,following=false;
-  await page.route('**/news/4',route=>route.fulfill({path:'public/index.html'}));
+  await page.route('**/news/4*',route=>route.fulfill({path:'public/index.html'}));
   await page.route('**/forums/topic/4*',route=>route.fulfill({path:'public/forums/index.html'}));
   await page.route('**/api/auth/session',route=>route.fulfill({json:{user:null}}));
   await page.route('**/api/forum**',route=>{
@@ -28,7 +28,7 @@ test('an article and its forum topic read and write the same replies',async({pag
       return route.fulfill({status:201,json:{id}});
     }
     const view=query.get('view');
-    if(view==='news')return route.fulfill({json:{articles:[topic]}});
+    if(view==='news')return route.fulfill({json:{articles:[{...topic,reply_count:replies.length}]}});
     expect(view).toBe(new URL(page.url()).pathname.startsWith('/news/')?'newsTopic':'topic');
     expect(query.get('id')).toBe(String(topic.id));
     return route.fulfill({json:{
@@ -85,5 +85,15 @@ test('an article and its forum topic read and write the same replies',async({pag
   await expect(comments.locator('.news-comment')).toHaveCount(2);
   await expect(comments.locator('.news-comment').last()).toContainText('Posted from Forums');
   await expect(comments.locator('#discussion-heading .issue-badge')).toHaveText('2');
+  await page.goto('/');
+  const countLink=page.getByRole('link',{name:'2 Comments on Saiyan Saga'});
+  const heading=page.locator('.latest-feature h3'), date=page.locator('.latest-story-meta time');
+  expect(Math.abs((await heading.boundingBox()).x - (await date.boundingBox()).x)).toBeLessThan(1);
+  await countLink.click();
+  await expect(page).toHaveURL(/\/news\/4\?comments=1$/);
+  await expect(page.locator('#discussion-heading')).toBeFocused();
+  expect(await comments.evaluate(el=>getComputedStyle(el).backgroundImage)).toBe(await page.locator('.story-detail').evaluate(el=>getComputedStyle(el).backgroundImage));
+  await page.goBack();
+  await expect(page.locator('a.latest-story[href="/news/4"] img')).toBeVisible();
   expect(replies).toHaveLength(2);
 });

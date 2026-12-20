@@ -638,7 +638,7 @@ function renderTableCardActions(owner, zone, card) {
     return `<button type="button" class="primary" data-card-action="usePower" data-power-key="${esc(power.key)}" data-previous-use="${card.lastPowerVersion || 0}" title="${esc(power.label)}">${esc(label)}</button>`;
   });
   if (attack && !attack.reason) buttons.push(`<p class="attack-damage-preview">${esc(attack.preview)}</p><button type="button" class="primary" data-card-action="combatPower">Use ${name} Power</button>`);
-  if (zone === 'sensei') buttons.push('<button type="button" id="view-sensei-deck">View Sensei Deck</button>');
+  if (zone === 'sensei') buttons.push('<button type="button" class="primary" id="view-sensei-deck">View Sensei Deck</button>');
   $('inspect').hidden = !buttons.length;
   $('inspect').innerHTML = buttons.length ? `<div class="inspect-actions">${buttons.join('')}</div>` : '';
 }
@@ -651,7 +651,7 @@ function renderInspector() {
   }
   const {owner, zone, c} = s, mine = owner === seat, hidden = c.faceDown && !mine;
   const tableCard = zone === 'mastery' || zone === 'sensei';
-  dialog.classList.toggle('table-card-preview', tableCard);
+  dialog.classList.toggle('table-card-preview', tableCard || zone === 'mp' || zone === 'allies');
   dialog.ariaLabel = hidden ? 'Face-down card' : c.name;
   const fixed = zone === 'mp' || tableCard;
   const isCurrent = zone !== 'mp' || game.players[owner].personalities[game.players[owner].level-1]?.uid === c.uid;
@@ -678,11 +678,14 @@ function renderInspector() {
   const target = zone === 'hand' ? plan?.to : plan?.afterUse;
   const mastery = mine && isCurrent && !combat ? game.players[owner].cardPowers?.[c.uid] : null;
   const level = zone === 'mp' ? game.players[owner].personalities.findIndex(card => card.uid === c.uid) + 1 : 0;
+  if (level && !hidden) dialog.ariaLabel = c.name + ', Level ' + level;
+  const showDetails = !source || (zone !== 'mp' && zone !== 'allies');
+  const details = showDetails ? `<span class="eyebrow">${esc(labels[zone])}${level ? ` · Level ${level}` : ''}</span><h2 id="inspect-name">${esc(hidden ? 'Face-down card' : c.name)}</h2><p class="inspect-meta">${esc(hidden ? 'Hidden card' : c.id)}${c.rested && !hidden ? ' · Used' : ''}${mine && c.faceDown ? ' · Face down' : ''}</p>` : '';
   $('inspect').hidden = false;
-  $('inspect').innerHTML = `<span class="eyebrow">${esc(labels[zone])}${level ? ` · Level ${level}` : ''}</span><h2 id="inspect-name">${esc(hidden ? 'Face-down card' : c.name)}</h2><p class="inspect-meta">${esc(hidden ? 'Hidden card' : c.id)}${c.rested && !hidden ? ' · Used' : ''}${mine && c.faceDown ? ' · Face down' : ''}</p>
+  $('inspect').innerHTML = `${details}
     ${combat ? `<div class="inspect-actions">${combat.preview ? `<p class="attack-damage-preview">${esc(combat.preview)}</p>` : ''}<button type="button" class="primary wide arena-play-card" data-card-action="combatPower" ${combat.reason?'disabled':''}>${esc(combat.label)}</button>${combat.reason?`<p class="fine">${esc(combat.reason)}</p>`:''}</div>` : ''}
     ${mastery ? `<div class="inspect-actions">${mastery.actions.map(power=>`<button type="button" class="primary wide" data-card-action="usePower" data-power-key="${esc(power.key)}" data-previous-use="${c.lastPowerVersion||0}" ${power.reason?`disabled title="${esc(power.reason)}"`:''}>${esc(power.label)}</button>${power.reason?`<p class="fine">${esc(power.reason)}</p>`:''}`).join('')}<p id="mastery-power-note" class="fine">${esc(mastery.reason||mastery.note)}</p>${mastery.exceptions?.length?`<details class="fine"><summary>Printed effects to resolve on the table</summary>${mastery.exceptions.map(text=>`<p>${esc(text)}</p>`).join('')}</details>`:''}</div>` : ''}
-    ${zone === 'mp' ? '<button type="button" id="view-mp-levels">View All Levels</button>' : ''}
+    ${zone === 'mp' ? '<div class="inspect-actions"><button type="button" class="primary" id="view-mp-levels">View All Levels</button></div>' : ''}
     ${mine && zone === 'senseiDeck' && game.status === 'setup' ? '<p class="fine">Close this view to choose your Sensei swap cards below the table.</p>' : ''}
     ${mine && handRestriction ? `<p class="inspect-meta">${esc(handRestriction)}</p>` : ''}
     ${mine && game.status === 'playing' && !fixed ? `<div class="inspect-actions">${quick && !mastery?.actions?.some(a=>a.key==='card') && (!combat || zone === 'combat') ? `<button type="button" class="primary wide arena-play-card" data-card-action="${zone === 'hand' ? 'play' : 'resolve'}">${zone === 'hand' ? plan.label : zone === 'noncombat' ? 'Use Setup' : 'Finish Card'} <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button><p class="arena-play-destination">Moves to ${esc(labels[target])}</p>${plan.note ? `<p class="fine">${esc(plan.note)}</p>` : ''}` : ''}<label for="destination">Move to</label><select id="destination">${Object.entries(labels).filter(([z]) => z !== zone && !['mp','mastery','sensei'].includes(z)).map(([z,l]) => `<option value="${z}">${l}${z === 'deck' ? ' (top)' : ''}</option>`).join('')}${zone !== 'deck' ? '<option value="deck-bottom">Life Deck (bottom)</option>' : ''}</select><label for="move-effect-source">Card causing this move<select id="move-effect-source"><option value="">Manual adjustment</option>${(game.moveEffectSources||[]).map(x=>`<option value="${esc(x.uid)}">${esc(game.players[x.owner].name)} · ${esc(x.name)}</option>`).join('')}</select></label><button type="button" class="primary wide" id="move-selected">Move Card <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>

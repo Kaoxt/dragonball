@@ -115,7 +115,9 @@ test('all MP levels remain reachable and selecting another level previews the co
   a.click('[data-mp-preview]',{mpPreview:'0:2'});
   assert.equal(a.elements['pile-dialog'].open,false); assert.equal(a.elements['card-zoom'].open,true);
   assert.equal(a.elements['card-zoom-image'].src,cardImage(p.personalities[2]));
-  assert.match(a.elements.inspect.innerHTML,/Level 3/);
+  assert.match(a.elements['card-zoom'].ariaLabel,/Level 3/);
+  assert.doesNotMatch(a.elements.inspect.innerHTML,/inspect-name|inspect-meta/);
+  assert.match(a.elements.inspect.innerHTML,/View All Levels/);
   assert.equal(p.level,1,'inspecting another level never changes gameplay');
 });
 
