@@ -53,36 +53,73 @@ export function setupTurnConfirmation(send, current) {
   };
 }
 
-// A declaration is a transition, so opening a table already in Combat stays quiet.
-export function setupCombatDeclaration() {
-  const dialog = document.getElementById('arena-combat-declaration');
-  const title = document.getElementById('combat-declaration-name');
+// Present committed room transitions before their associated draw or card reveal.
+export function setupCombatNotices(playSound) {
+  const notice = document.getElementById('arena-combat-notice');
+  const title = notice.querySelector('.combat-notice-title');
+  const detail = notice.querySelector('.combat-notice-detail');
   const waiting = [];
-  let previous, viewer, timer;
-  function close(discard = false) {
+  let previous, viewer, timer, queuedAttack, sound;
+
+  function clear(discard = false) {
     clearTimeout(timer);
-    if (dialog.open) dialog.close();
+    sound?.cancel();
+    sound = null;
+    notice.hidden = true;
+    queuedAttack = null;
     const callbacks = waiting.splice(0);
     if (!discard) for (const run of callbacks) run();
   }
-  dialog.addEventListener('cancel', event => { event.preventDefault(); close(); });
-  document.addEventListener('visibilitychange', () => { if (document.hidden) close(true); });
+
+  function show(kind, label, caption, owner) {
+    notice.dataset.kind = kind;
+    notice.dataset.side = owner === viewer ? 'self' : 'opponent';
+    title.textContent = label.replace(/ (?=\S+$)/, '\n');
+    detail.textContent = caption;
+    notice.hidden = false;
+    sound = playSound(kind === 'entry' ? 'combatEntry' : 'attackNotice');
+    timer = setTimeout(() => {
+      if (queuedAttack) {
+        const attack = queuedAttack;
+        queuedAttack = null;
+        showAttack(attack);
+      } else clear();
+    }, kind === 'entry' ? 1350 : 950);
+  }
+
+  function showAttack(attack) {
+    show('attack', attack.label || 'Attack Played', attack.name, attack.owner);
+  }
+
+  document.addEventListener('visibilitychange', () => { if (document.hidden) clear(true); });
   return {
-    reset() { previous = null; close(true); },
-    after(run) { if (dialog.open) waiting.push(run); else run(); },
+    get showing() { return !notice.hidden; },
+    reset() { previous = null; clear(true); },
+    after(run) { if (notice.hidden) run(); else waiting.push(run); },
     sync(game, seat) {
       const before = previous;
       const sameTable = before && before.matchId === game.matchId && viewer === seat;
-      previous = game; viewer = seat;
+      previous = game;
+      viewer = seat;
       if (!sameTable || document.hidden || game.status !== 'playing' || game.phase !== 'Combat' ||
-          !game.combatDeclared || before.turnNumber !== game.turnNumber) { close(true); return; }
-      if (before.phase !== 'Declare' || before.combatDeclared || before.turn !== game.turn ||
-          game.version <= before.version) return;
-      const name = game.players[game.turn].name;
-      title.textContent = name + (name === 'You' ? ' are entering combat' : ' is entering combat');
-      dialog.dataset.side = game.turn === seat ? 'self' : 'opponent';
-      dialog.showModal();
-      timer = setTimeout(close, 2700);
+          before.turnNumber !== game.turnNumber) {
+        clear(true);
+        return;
+      }
+      if (game.version <= before.version) return;
+      if (game.combatDeclared && !before.combatDeclared && before.phase === 'Declare' && before.turn === game.turn) {
+        show('entry', 'Entering Combat', game.players[game.turn].name, game.turn);
+        return;
+      }
+      const play = game.lastPlay;
+      const attack = game.pendingAttack;
+      if (attack && play?.cue?.kind === 'attack' && play.uid === attack.uid && play.version > before.version) {
+        if (notice.hidden) showAttack(attack);
+        else queuedAttack = attack;
+      } else if (before.pendingAttack && !attack && game.undonePlayVersion === before.lastPlay?.version &&
+                 game.undonePlayVersion != null) {
+        clear(true);
+      }
     }
   };
 }

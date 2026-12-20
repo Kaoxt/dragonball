@@ -468,30 +468,94 @@ body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-
  32%,80%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-65%) scale(.98)}
 }
 
-#arena-combat-declaration {
- position:fixed;inset:0;margin:auto;padding:0;border:0;outline:none;border-radius:0;box-shadow:none;overflow:visible;
- width:min(850px,100vw);max-width:100vw;background:transparent;color:#fff;
+/* Match lettering uses the full alphabet from the same licensed face as the counters. */
+@font-face {
+  font-family:'Arena Headline';src:url('/arena/count-numerals.ttf') format('truetype');
+  font-weight:900;font-style:italic;font-display:swap;
 }
-#arena-combat-declaration::backdrop{background:rgba(7,9,14,.68)}
-.combat-declaration-splash {
- --paint-light:#62c7f2;--paint-dark:#21588b;
- position:relative;isolation:isolate;display:grid;place-items:center;text-align:center;
- box-sizing:border-box;min-height:clamp(120px,25dvh,210px);padding:1.6em 7%;
+.arena-table-page {--arena-headline:'Arena Headline','Arial Narrow',sans-serif}
+#arena-matchup .matchup-banner>:is(strong,span),
+#arena-results .results-heading :is(h2,p),
+.mat-controls .turn-status p:has(.phase-name),.mat-controls .turn-auto-status {
+  font-family:var(--arena-headline);font-style:italic;font-weight:900;
 }
-#arena-combat-declaration[data-side="opponent"] .combat-declaration-splash{--paint-light:#ff8961;--paint-dark:#a22b37}
-.combat-declaration-splash::before {
- content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(150deg,var(--paint-light),var(--paint-dark) 90%);
- -webkit-mask:url('/arena/matchup-sweep.svg') center/100% 100% no-repeat;
- mask:url('/arena/matchup-sweep.svg') center/100% 100% no-repeat;
+#arena-results .results-heading h2 {letter-spacing:.065em;text-transform:uppercase}
+#arena-results .results-heading p,.mat-controls .phase-name {letter-spacing:.055em}
+
+#arena-combat-notice {
+  position:absolute;z-index:12;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:min(54%,26rem);margin:0;pointer-events:none;text-align:center;
+  filter:drop-shadow(0 3px 2px #090a0c88);
 }
-#combat-declaration-name {
- max-width:100%;overflow-wrap:anywhere;color:white;font:italic 900 clamp(1.35rem,4.9vw,3rem)/1.1 var(--font-ui);
- transform:rotate(-4deg);text-shadow:0 2px 0 #18151a,1px 0 0 #18151a,-1px 0 0 #18151a,0 3px 4px #15131ac4
+#arena-combat-notice[hidden] {display:none}
+.combat-notice-stamp {
+  --notice-ink:#fb782f;position:relative;isolation:isolate;display:grid;justify-items:center;
+  gap:.4em;padding:clamp(12px,2.4cqw,27px) 8%;color:#111318;
+}
+#arena-combat-notice[data-kind=attack] .combat-notice-stamp {--notice-ink:#29cebd}
+.combat-notice-stamp::before,.combat-notice-stamp::after {
+  content:'';position:absolute;pointer-events:none;z-index:-1;
+}
+.combat-notice-stamp::before {
+  inset:8% 0 7%;background:radial-gradient(#42445033 .8px,transparent 1px) right/4px 4px,#eeefec;
+  clip-path:polygon(0 66%,13% 25%,10% 24%,21% 9%,92% 0,86% 19%,100% 16%,85% 74%,91% 74%,80% 93%,6% 100%,13% 76%);
+}
+.combat-notice-stamp::after {
+  inset:0 11%;transform:rotate(-3deg);
+  background:linear-gradient(110deg,transparent 13%,var(--notice-ink) 13.5% 75%,transparent 76%),
+    radial-gradient(var(--notice-ink) 1.1px,transparent 1.4px) center/4px 4px;
+  clip-path:polygon(3% 72%,15% 43%,7% 46%,26% 12%,40% 16%,49% 0,96% 6%,82% 31%,98% 26%,87% 58%,96% 56%,70% 85%,62% 82%,56% 99%,8% 91%,18% 70%);
+}
+.combat-notice-title {
+  max-width:100%;font:italic 900 clamp(22px,5.9cqw,61px)/.9 var(--arena-headline);
+  letter-spacing:.07em;text-transform:uppercase;white-space:pre-line;
+  text-shadow:1px 2px #fff;
+}
+.combat-notice-detail {
+  max-width:100%;overflow-wrap:anywhere;padding:.14em .55em .2em;background:#15171b;color:white;
+  font:700 clamp(10px,1.7cqw,16px)/1.13 var(--font-ui,sans-serif);
 }
 @media(prefers-reduced-motion:no-preference) {
- #arena-combat-declaration[open] .combat-declaration-splash {animation:combat-declaration-in 2700ms both}
+  #arena-combat-notice[data-kind=entry] .combat-notice-stamp {animation:combat-stamp-entry .16s ease-out both}
+  #arena-combat-notice[data-kind=attack] .combat-notice-stamp {animation:combat-stamp-attack .14s ease-out both}
+  @keyframes combat-stamp-entry {from{opacity:.1;transform:translateX(-5%) scale(.93)}}
+  @keyframes combat-stamp-attack {from{opacity:.1;transform:scale(1.09)}}
 }
-@keyframes combat-declaration-in {
- 0%{opacity:0;transform:translateX(-10%)}12%,88%{opacity:1;transform:translateX(0)}
- 100%{opacity:0;transform:translateX(6%)}
+
+/* The playmat stays interactive behind the decision so a defender can also use their hand. */
+.shared-playmat #combat-response {
+  position:absolute;inset:0;z-index:10;box-sizing:border-box;width:100%;max-width:none;
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;
+  gap:5%;margin:0;padding:3% 5%;pointer-events:none;border:0;border-radius:inherit;
+  background:transparent;box-shadow:none;
 }
+.shared-playmat #combat-response[hidden],.shared-playmat #combat-response [hidden] {display:none}
+.shared-playmat:has(#arena-combat-notice:not([hidden])) #combat-response {visibility:hidden}
+.shared-playmat #combat-response[data-defending] {
+  background:linear-gradient(105deg,#0a0a1266,transparent 48%,#0a0a124d);
+}
+#combat-response-art {
+  grid-area:1/1;justify-self:start;max-width:100%;width:min(33cqw,29dvh,275px);
+  height:auto;aspect-ratio:5/7;object-fit:contain;
+  filter:drop-shadow(0 0 2px #f1b37b) drop-shadow(0 5px 8px #08080eb3);
+}
+.combat-response-choice {
+  grid-area:1/2;justify-self:end;width:min(100%,250px);max-height:100%;min-height:0;
+  box-sizing:border-box;padding:clamp(8px,1.5cqw,16px);overflow:auto;pointer-events:auto;
+  background:linear-gradient(118deg,#23242b,#18191e 80%);border-inline-end:3px solid #f3662b;
+  box-shadow:0 3px 12px #05050970;
+}
+#combat-response .combat-response-choice [role=status] {text-align:start}
+#combat-response-name {font:italic 900 clamp(15px,2.7cqw,24px)/1.05 var(--arena-headline)}
+#combat-response-detail,#combat-response-note {font-size:clamp(11px,1.55cqw,14px)}
+#combat-response #combat-defender-actions:not([hidden]) {display:grid;gap:6px;margin-top:10px}
+#combat-response #combat-switch-seat {margin-top:8px}
+html:root[data-site-design=v2] body.arena-table-page #table #combat-response button {
+  --command-paper:#d5d6d8;--command-dots:#babcc0;--command-ink:#151518;
+  width:100%;padding:7px 10px;border-radius:999px;min-height:44px;
+  font:italic 900 clamp(16px,2.3cqw,22px)/1.05 var(--arena-headline);
+}
+html:root[data-site-design=v2] body.arena-table-page #table #combat-response :is(#choose-defense,#use-endurance) {
+  --command-paper:#f3662b;--command-dots:#ba491a;
+}
+.shared-playmat:has(#combat-response:not([hidden])) .mat-controls .turn-commands {visibility:hidden}
