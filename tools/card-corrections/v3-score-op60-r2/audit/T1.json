@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-t1-master-roshi",
+  "number": "T1",
+  "svg_sha256": "e06b10216be46dd2eace03fb565b60d7a59e0399eb6023a60097a1fedd963987",
+  "art_sha256": "908b01903c3b9eb51c39339745360944f97d21e27b9455a54f5e24eefff31add",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "At the beginning of your turn and",
+      "baseline": 1049.3,
+      "width": 649.28175,
+      "icon_inline": true
+    },
+    {
+      "text": "when entering Combat, look at the top",
+      "baseline": 1108.3,
+      "width": 675.8080000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "8 cards of your Life Deck instead of the",
+      "baseline": 1167.3,
+      "width": 698.789,
+      "icon_inline": false
+    },
+    {
+      "text": "top 6 and put them back in any order.",
+      "baseline": 1226.3,
+      "width": 663.6560000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      205.79,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      272.042,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      205.79,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "db626f3532a6377906f29a953ace410bf564bdca6c3a71db754989245a1a1f32",
+      "sha256": "b3ef29a873237da3652f6a776c46913994b177be7e4587d34ce855b5b1f0bb55",
+      "bytes": 1470738,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "61ac089163b0036cc422bb39d68894ba9e2a297a8d9e1c3d42a510577eb05afb",
+      "sha256": "a8ed30f1cae55a3b0ed103cd459d45dfbfe4555aa142c15b58485c1cc26657fe",
+      "bytes": 4677488,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "lost-episodes-op62-pan-s-loving-hug",
+  "number": "OP62",
+  "svg_sha256": "12a1207c5f7fe883b80d75a9d81a18db71d5ca835a05ccf46aee1517def24301",
+  "art_sha256": "2c7d51762352a544c8f56ae3c7eaabedb21d26308ab9e0a399d1cb351bc28026",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 0. Prevent",
+      "baseline": 1049.3,
+      "width": 732.316,
+      "icon_inline": true,
+      "leading_inline_symbol": "starburst"
+    },
+    {
+      "text": "all damage from your opponent's attacks",
+      "baseline": 1108.3,
+      "width": 729.1200000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for the rest of Combat. Banish after use.",
+      "baseline": 1167.3,
+      "width": 714.469,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "L",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      164.217,
+      1011.16,
+      39.1809,
+      41.9822
+    ],
+    "capital_visible_bounds": [
+      217.963,
+      1015.0,
+      18.032,
+      34.3
+    ],
+    "new_visible_bounds": [
+      164.217,
+      1011.16,
+      39.1809,
+      41.9822
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.001099999999951251,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1ca36d75a2618ab6720df13b4a9ef765d51d37a2eb7bfcfd0e2e54a8bfdd60c4",
+      "sha256": "7add69fe8d04914cc9d136993ca67cd779e74b935c14e897904f7773017e0b39",
+      "bytes": 1343130,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e1897a5979927788e398dab7a393b340ba3737fa8401774c122d1731a361a85c",
+      "sha256": "74801f21deb09f1cea521c72f99b84526b33375acc9b049b5050ebff248b894e",
+      "bytes": 4497286,
+      "native_png_pixel_match": true
+    }
+  }
+}

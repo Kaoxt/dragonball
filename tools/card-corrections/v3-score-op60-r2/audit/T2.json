@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-t2-strength-of-the-dragon",
+  "number": "T2",
+  "svg_sha256": "19c9d0cbf44b782b126c391faa26c1471e9d1a9f5cc903949f4eaeb640b71c9d",
+  "art_sha256": "a6c31b412f521ff3a08b58f691f1e09abff15fb6e7a810d672560d866e0adbf8",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 8 life cards. This attack is unstoppable.",
+      "baseline": 1108.3,
+      "width": 866.4180000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2bda176ee5f960d2d39561b0ce2f2dc381bbed81f48db1afdad542bcc0892268",
+      "sha256": "80992ca1ab2fbbcdd4120b8601d0976f13916cb8adc093de3b06b90d47fad428",
+      "bytes": 1427326,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0ffb4f751f169dbc480b94210b7a0e55d083a82c4e65837999c36c925e1938eb",
+      "sha256": "44a90925ae7b6f4cf9c4d19cdf5157bcbc7b91b3199c1ab1b33570c19ecb9d54",
+      "bytes": 4893288,
+      "native_png_pixel_match": true
+    }
+  }
+}

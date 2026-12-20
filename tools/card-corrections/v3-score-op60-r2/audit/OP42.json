@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-op42-screwball-windup",
+  "number": "OP42",
+  "svg_sha256": "c5d1e17d8402e907fdf6b040bf8374216270bd75d701feeb8265f68de4cd6b0a",
+  "art_sha256": "cd57d7957329cbb61175736324ba7b16c9af21a90cdc063794ad1b5864776bf5",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 857.7001555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 9 life cards. HIT: You may Shift",
+      "baseline": 1108.3,
+      "width": 710.892,
+      "icon_inline": false
+    },
+    {
+      "text": "a Ball card that is not a Dragon Ball.",
+      "baseline": 1167.3,
+      "width": 631.806,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      344.616,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      399.211,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      344.616,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "58c2d7850db6b4f74e75f0e9711c971eb49e3f55b67f5ff163ddd862dd20804d",
+      "sha256": "ba98d6ef8494aa231e531737fdc6ac324ca201fe2e15d6e341bdfaae9677f94b",
+      "bytes": 1493906,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fbaa09747b45999c5cac9e34aea8a402324075ddc73ce26e2d5ed06e9e8d25db",
+      "sha256": "ec0cf98a2f2cbcfb73ca20b4c1e6ef49df7c2654bc113bed01abcbd3744090b5",
+      "bytes": 5092674,
+      "native_png_pixel_match": true
+    }
+  }
+}

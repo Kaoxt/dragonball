@@ -1,0 +1,88 @@
+{
+  "id": "lost-episodes-op55-heroic-head-butt",
+  "number": "OP55",
+  "svg_sha256": "72356f5cadd19bb299316caa0517bfa503481a6483e75cb8548deccbc5508114",
+  "art_sha256": "dd30f310e0d69e4f7726c0b08aab7cdaf4e1a8c9bdc7ff331eece7113c1df6c2",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Physical attack.",
+      "baseline": 1049.3,
+      "width": 582.6141555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +2 stages. You may have",
+      "baseline": 1108.3,
+      "width": 662.8230000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your MP lose up to 6 stages. This attack",
+      "baseline": 1167.3,
+      "width": 704.6200000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deals +1 stage for each stage lost this way.",
+      "baseline": 1226.3,
+      "width": 763.2729999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      482.159,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.705,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      482.159,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "705c5225ea9e9a82471c05fb8e05cb5e3b8d3d2d080741f43d74615175ee576b",
+      "sha256": "c746dc8be16432caacdd759acf9a1dd9b50f50d4413386da6d3b9cf16c21990f",
+      "bytes": 1388658,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4dffb6c5cd5883fd8ce5b0aa2de54b506df2d7ce086bb22fc4e33beac40e7046",
+      "sha256": "739e7c89e77322985f07f396718016470fc792abcbc88142a3f13a5814386e83",
+      "bytes": 4623280,
+      "native_png_pixel_match": true
+    }
+  }
+}

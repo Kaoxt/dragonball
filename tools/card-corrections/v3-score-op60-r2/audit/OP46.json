@@ -1,0 +1,54 @@
+{
+  "id": "lost-episodes-op46-trunks-feeding-time",
+  "number": "OP46",
+  "svg_sha256": "cd453591aa5e70523eb8bda5964913a0981ad3418a0870c39a8c5b6b97a64173",
+  "art_sha256": "9626c8335d35269cde7e3ed742ec8384f80188290b05278a1f7f71c0b671ba49",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: For the rest",
+      "baseline": 1049.3,
+      "width": 588.2940000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "of Combat, at the beginning of your",
+      "baseline": 1108.3,
+      "width": 624.407,
+      "icon_inline": false
+    },
+    {
+      "text": "Attack Phase, your MP gains 2 stages.",
+      "baseline": 1167.3,
+      "width": 672.4270000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d6b63036b9b5d448a09bf666a7d2f156c6b2ed7bcd8e5ef6eddd3639166cd0de",
+      "sha256": "d02d4670453e0a06be9d179e97958857a8fbb818f70625b87f68780a81541ced",
+      "bytes": 1355460,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "772b3bb62e69631ae396d16d2bd1f69377c9f777089c6afabca474a11dada98f",
+      "sha256": "adaf4af6514cc0e6f2e8e9372f2ad25676d9eef63d413819da9718f005cd5a0d",
+      "bytes": 4670542,
+      "native_png_pixel_match": true
+    }
+  }
+}

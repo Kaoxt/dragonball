@@ -1,0 +1,48 @@
+{
+  "id": "lost-episodes-op57-unhinged",
+  "number": "OP57",
+  "svg_sha256": "7d7ca0951b962e92cf42929c4703b4893e83c6284c4d0675efef3658dfd3987f",
+  "art_sha256": "5f333e1c1caead4cc6c1caeb5e24ef57b2d22f5b8a247f314d29bc586fb73d6e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Discard an Ally in play.",
+      "baseline": 1049.3,
+      "width": 642.488,
+      "icon_inline": false
+    },
+    {
+      "text": "Discard a Setup in play. Banish after use.",
+      "baseline": 1108.3,
+      "width": 727.0130000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0d471aa6b1d2cb5bf89d6ebfb9609ea7df0292f975279c58fbc2030f165c7c34",
+      "sha256": "fe7c587d451e7cb16c16a2edfdc1690ae59b5bf3d700b90a110291f33f2b28f4",
+      "bytes": 1458878,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6a20019d61690616b68cd50329e239b4430a62029a154105675ddf8409baa847",
+      "sha256": "a72c736b0da5561333f2b79702591201a163de4f6d830884552cb27fe974fa56",
+      "bytes": 4980548,
+      "native_png_pixel_match": true
+    }
+  }
+}

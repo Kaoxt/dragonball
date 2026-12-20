@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-p3-magical-eyedrops",
+  "number": "P3",
+  "svg_sha256": "83cb53311b3323738d353028c89cbb012d576dba71436218f2e061a0fd906a61",
+  "art_sha256": "841a4d35f1f3e0e843820ac8de0d048b7b90ba834433181d588e1d881906b031",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.96,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: End all effects preventing you",
+      "baseline": 1049.3,
+      "width": 883.03488,
+      "icon_inline": false
+    },
+    {
+      "text": "from looking at your opponent's hand and discard",
+      "baseline": 1108.3,
+      "width": 846.3436800000001,
+      "icon_inline": false
+    },
+    {
+      "text": "the Drills causing them. For the rest of Combat,",
+      "baseline": 1167.3,
+      "width": 803.3961599999999,
+      "icon_inline": false
+    },
+    {
+      "text": "when you use a Setup, Event, Physical Combat",
+      "baseline": 1226.3,
+      "width": 787.92,
+      "icon_inline": false
+    },
+    {
+      "text": "or Energy Combat card, your MP gains 2 stages.",
+      "baseline": 1285.3,
+      "width": 809.6054399999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c1a4d044dc319db99bff61467cfae17fbfcd4425848c103e123cbbdb88e9db2c",
+      "sha256": "16640a8f0aaff8be49f9cbb3e3a7b3903fa4531c3bee681ec6334f7636de8fbf",
+      "bytes": 1340604,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "12bf8d08ed2fd0fa15695db0ca535255333302f8f737ed7f8a50a6d9499639a9",
+      "sha256": "1250f4852f18a04801cbffc068a02faa0180850a90e30b80128c8be5279e7c15",
+      "bytes": 4514346,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "lost-episodes-op45-integration",
+  "number": "OP45",
+  "svg_sha256": "7fb7a0455c62392a6153bb2959de810206f182254dee11bc2bfc4b45afeb24a5",
+  "art_sha256": "a850d69b59f8fe67ade260825a7a58122389be5ab5fca5e9cec4eb929ef48966",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. POWER: You may Augment a card",
+      "baseline": 1049.3,
+      "width": 830.893,
+      "icon_inline": false
+    },
+    {
+      "text": "that can play a Dragon Ball. Banish after use.",
+      "baseline": 1108.3,
+      "width": 796.789,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9c9be55ff5765a2af943674f2de289f638b0f591a04308301ce8318dbbd6b7a5",
+      "sha256": "acef08209f2d224bc8d0b01b5f30a4b2cfbe839800f10655b9dd69472724a6c1",
+      "bytes": 1251226,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "02edad98699241d204a456fddd0318db8c1cba77c344e8d8315de5c1f803f25c",
+      "sha256": "7f0d9d43958f85e971c5682e979c911bc0cca02cc8bb0c94cf64d563a756b298",
+      "bytes": 4245280,
+      "native_png_pixel_match": true
+    }
+  }
+}

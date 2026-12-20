@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-vi11-king-cold-the-baron",
+  "number": "VI11",
+  "svg_sha256": "14600239531ae02291b1e1a4fcd11fa3b82cc1962734a65c640b44ef67c4f310",
+  "art_sha256": "08e97d8de767aa359ef50fcfd48766ac28dc1d8d5cfb5698a675e885bcc1ba4b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "If your opponent has no cards in their",
+      "baseline": 1049.3,
+      "width": 732.14075,
+      "icon_inline": true
+    },
+    {
+      "text": "hand, your attacks deal +8 life cards.",
+      "baseline": 1108.3,
+      "width": 659.589,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      163.616,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      231.366,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      163.616,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2ec232c7bbd553b3fe05e40baf8b776ae438a7a8de78599b3631ccf8b183eb81",
+      "sha256": "28d580cfc451b65838d67b8f39e9a772b3e4d8e89c1285927caa2fd8220ae725",
+      "bytes": 1500746,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3948a0356f737ee2f042b2c3872bbf5df077e809cedcb69cfed73ef70799ae04",
+      "sha256": "360d037ffe2f30251d640400ebdd48d88460b20a59dfad74aba4edfb8f7c1888",
+      "bytes": 4877020,
+      "native_png_pixel_match": true
+    }
+  }
+}

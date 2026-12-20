@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-b1-griping-drill",
+  "number": "B1",
+  "svg_sha256": "10e8f3422b32dbdbf70face9636c2f7b6d1541ee83ee91b7a8ae96acf8bb5af0",
+  "art_sha256": "a0002c4930cb115bf9cecdb020c13e8161495b4cf33e3138bf41a5ae0e128131",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. When a non-damage effect",
+      "baseline": 1049.3,
+      "width": 714.6650000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "makes you discard cards from your",
+      "baseline": 1108.3,
+      "width": 631.6590000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Life Deck, banish them instead.",
+      "baseline": 1167.3,
+      "width": 762.048,
+      "icon_inline": false
+    },
+    {
+      "text": "If a Dragon Ball would be discarded, play",
+      "baseline": 1226.3,
+      "width": 718.536,
+      "icon_inline": false
+    },
+    {
+      "text": "it under your control as if you captured it.",
+      "baseline": 1285.3,
+      "width": 741.1250000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b0bd6ee4217b477169126521282306ab618d3cc319c25e985f9fde0ed35c9376",
+      "sha256": "bc0300e32f92311a88c365645cafbb2a9949fc21a8c20d93f71b6031fc7b5f74",
+      "bytes": 1380538,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a36d9225a493117d9fbae82a7edefe14dcb8989b5107ac3c7aa5f26ea3fe081e",
+      "sha256": "4dea1b59e337eba7fce9e5f24301654f8d0800ff265a738bf858cb410d4f7631",
+      "bytes": 4668864,
+      "native_png_pixel_match": true
+    }
+  }
+}

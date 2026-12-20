@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-b2-goku-ss4-s-chest-crush",
+  "number": "B2",
+  "svg_sha256": "e8e80988b2535e942237c9dddd724523baf89e67d8fee99d9defd5ae646a1b09",
+  "art_sha256": "c670f876b41912505963d08456bbdf39e31d910677c6e227f1ad184e895b3b74",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.8791555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +5 stages. If used against a",
+      "baseline": 1108.3,
+      "width": 709.128,
+      "icon_inline": false
+    },
+    {
+      "text": "personality with \"Shenron\" in the title, put",
+      "baseline": 1167.3,
+      "width": 746.221,
+      "icon_inline": false
+    },
+    {
+      "text": "the bottom 3 cards of your discard pile on the",
+      "baseline": 1226.3,
+      "width": 810.117,
+      "icon_inline": false
+    },
+    {
+      "text": "bottom of your Life Deck. Banish after use.",
+      "baseline": 1285.3,
+      "width": 760.1370000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.791,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.338,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.791,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "977555a5e6d522de3f5ef25d74004e4c3467c779a7d81d9f02d16023d5a61ab5",
+      "sha256": "5f28ecffd821c855f3d2609012ba750f35b869404e18cfe4b5346d08e102dab9",
+      "bytes": 1441074,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4ef02f6a046ae9121035e30acef896231e5377cb00cda0a7eb2e56d9cb5b6758",
+      "sha256": "19056731187d1e522b76ca49e166541126ca5ce71960df935a63c51f94b5456f",
+      "bytes": 4835152,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-b4-vegeta-ss4-s-tri-blast",
+  "number": "B4",
+  "svg_sha256": "b987538197a5da0d11f8dea7fb345c4255b8fde0597117ab7220b6500b1e2e7b",
+  "art_sha256": "e692ec4043321e9612596d228f7d802774a483ac6d66ca9cbde67f3508f7fdcc",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 3 stages.",
+      "baseline": 1049.3,
+      "width": 857.7001555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 5 life cards. Remain 2.",
+      "baseline": 1108.3,
+      "width": 558.9920000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      344.616,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      399.211,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      344.616,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "10e501473200a49ee888b9b667aeb3253769230509ecbc53e8e9753ad53c13b0",
+      "sha256": "dcfba7674a63aa988651e8adbee9d9e4fe3e6c312bdf02c68b2483880b53256e",
+      "bytes": 1432844,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3fb5666907ac71cddeaaf90a486f3107031f814c45c82c783f4af2d3da3dfb59",
+      "sha256": "2bab6b611582964601493daec9ebe5d4c3ace5868180bf9eae76d714d851a38c",
+      "bytes": 4919484,
+      "native_png_pixel_match": true
+    }
+  }
+}

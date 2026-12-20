@@ -1,0 +1,76 @@
+{
+  "id": "lost-episodes-op52-awestruck",
+  "number": "OP52",
+  "svg_sha256": "b0e4c441b3e093bc62b5b4c0eb7be8271db73a5284d9192e5260ed1877ce2bdb",
+  "art_sha256": "354d24589ae1663c451e62fd16e303843207b5bbbc5d8a6667959c7a5225b24a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Skip your next Attack",
+      "baseline": 1049.3,
+      "width": 667.645947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "Phase to stop any attack. Banish after use.",
+      "baseline": 1108.3,
+      "width": 763.518,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      431.068,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      481.76,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      431.068,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "db246576d25f36abe757287ed44def55905a380301737c29a0f755e75c5fbb2c",
+      "sha256": "8f3af4e0c7a473302e34543075d887bcd8436f2059aa2aa61eb5a8dd88ae3e55",
+      "bytes": 1455266,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "cd6f17843b2243c819e15bfbf36a4422adad1e8eaeabfa18c1395c5aaca968f5",
+      "sha256": "903165b38f7ffaf0854ce8edf7055a2608b37e4c88c840e0ed3cb14a3dd4883b",
+      "bytes": 4976426,
+      "native_png_pixel_match": true
+    }
+  }
+}

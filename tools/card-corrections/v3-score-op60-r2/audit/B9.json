@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-b9-rain-of-fish",
+  "number": "B9",
+  "svg_sha256": "777d66443a599f0ea537b021f15fe1d4e69c75721085638705197d90e9999405",
+  "art_sha256": "2a2fa44554a8a883c5415d79e8b4bab71c31e042696fa723eb30a676787d806b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Discard the top X cards of your",
+      "baseline": 1049.3,
+      "width": 791.2519999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's Life Deck. X equals your MP's PUR.",
+      "baseline": 1108.3,
+      "width": 809.578,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5f023ccb8b022e31a400f8d2242139a5e13edf33d3654ba9769bd1fa0051a9db",
+      "sha256": "747dd1578c45a879a45e42437ceca4f096b7ee24b5342f1de9a5d6b389aa0789",
+      "bytes": 1326900,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "eb8b586481a7b191066aec31270e56831be3bfdbe956b11129f7d9fcc979f7ea",
+      "sha256": "3be885be404c74fda9aa40b5e6ea8f50c8e97e5adda49b9b4451267be778e023",
+      "bytes": 4624372,
+      "native_png_pixel_match": true
+    }
+  }
+}

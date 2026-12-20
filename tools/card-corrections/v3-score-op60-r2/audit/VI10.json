@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-vi10-king-cold-father-of-frieza",
+  "number": "VI10",
+  "svg_sha256": "3896ee341b3d00ceb355ed3248af2a326da139ace326e98f1a0f810e50bcbecf",
+  "art_sha256": "2488f7ac1f22d1697a0472901b9a8f0cdb7f60b264b75edb7621806b2f4a3315",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When you perform an attack, banish",
+      "baseline": 1049.3,
+      "width": 710.1887500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "the bottom 2 cards of your opponent's",
+      "baseline": 1108.3,
+      "width": 677.0820000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile. Your attacks with \"discard\"",
+      "baseline": 1167.3,
+      "width": 720.447,
+      "icon_inline": false
+    },
+    {
+      "text": "in the text box deal +2 life cards.",
+      "baseline": 1226.3,
+      "width": 582.1690000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      175.239,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      241.812,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      175.239,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1557ec028d4485f535a53781da74752c71542cd65217c934ec0acb78db0f692a",
+      "sha256": "df08b24a6dabc066296f97505f9de3ff379fc8b7d79718ecb5342dd2ecec3303",
+      "bytes": 1477320,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b388d016710c0b4d4fdccc3313478539f1751cd68e1f1490643358e22c10c5f9",
+      "sha256": "f3b269cb8896c9a47f8424475b1c3ff3c047a705e29794a64a50e2931483a0e8",
+      "bytes": 4777808,
+      "native_png_pixel_match": true
+    }
+  }
+}

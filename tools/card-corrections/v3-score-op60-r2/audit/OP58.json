@@ -1,0 +1,54 @@
+{
+  "id": "lost-episodes-op58-villainous-roar",
+  "number": "OP58",
+  "svg_sha256": "c217d34d29859178188b316fa7cd51543b5328bb0a8ebfa2d2dbd3035ae8e832",
+  "art_sha256": "529eef436582d6f4368b05b06b88201011ffc02b615535755d9f5bd67f397a74",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Villains only. Use at the",
+      "baseline": 1049.3,
+      "width": 654.444,
+      "icon_inline": false
+    },
+    {
+      "text": "beginning of the Rejuvenation Step. All of",
+      "baseline": 1108.3,
+      "width": 728.7769999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent's personalities lose 5 stages.",
+      "baseline": 1167.3,
+      "width": 781.9909999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "896ceaa99f2f35b4b2871183d7425d7d23b759032e4e2ee0334a3a5c3787ce9e",
+      "sha256": "d584e3f1cf45f98e8299ab0db4fe21f2a46390e24a7e8f69e0496e1d5d227c16",
+      "bytes": 1470132,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "871d7d3bc68381cbfc39ce04b5737fae5ff791c06236f25bb9541a29beb74332",
+      "sha256": "7edd570ca234a45cacc332423aa98492dd319ed5f3b7edc85c496fa74ba7451c",
+      "bytes": 4986024,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "lost-episodes-op53-goku-s-right-driving-kick",
+  "number": "OP53",
+  "svg_sha256": "9648563b2b2761fef5167d1ae0d2bf8c9352c9fb838795892c832b8418f17d8b",
+  "art_sha256": "a8ad6e3425c677ac5c261e50b5d39832b11007c7b0000d13eea2a9de551ba82b",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Physical attack.",
+      "baseline": 1049.3,
+      "width": 574.3331555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +6 stages. If you have at least",
+      "baseline": 1108.3,
+      "width": 754.2569999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "5 cards in your discard pile with \"Right\" or",
+      "baseline": 1167.3,
+      "width": 751.464,
+      "icon_inline": false
+    },
+    {
+      "text": "\"Left\" in the title, this attack deals +6 stages.",
+      "baseline": 1226.3,
+      "width": 806.197,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      478.018,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      532.565,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      478.018,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4402591223637cc171e54e45dce21b84fed6336c735f318a0fb3ea05bf6ddaad",
+      "sha256": "d86e4ae8cc8586f2a19766622a7c9ec18b3980d804e408b026a1735bb8b4b89f",
+      "bytes": 1299438,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "624bed61d350ed7ba09bd7b837009e36d7811ab2d51808b06c2a2d219966ea31",
+      "sha256": "71059b474cbc5dea5109aef3f6e59da3ba61f761ecddc501a492b4f516c1f53d",
+      "bytes": 4310364,
+      "native_png_pixel_match": true
+    }
+  }
+}

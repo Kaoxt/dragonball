@@ -109,7 +109,8 @@ export const requiresFusion = card => card?.id === 'shadow-dragon-192-gogeta-sup
 export function startsInSenseiDeck(card) {
   const current = currentCard(card);
   // Preserve existing saved decks for earlier releases.
-  return requiresFusion(card) || (current?.set === 'Cosmic Anthology' && current.senseiDeckOnly === true);
+  return requiresFusion(card) || (current?.senseiDeckOnly === true &&
+    (current.set === 'Cosmic Anthology' || current.id === 'shadow-dragon-t4-old-school-beatdown'));
 }
 function placementError(card, destination) {
   const current = currentCard(card);

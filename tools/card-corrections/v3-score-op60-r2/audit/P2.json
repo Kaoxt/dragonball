@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-p2-shenron-s-call",
+  "number": "P2",
+  "svg_sha256": "623284f862e1948871e0ceb3941bc62e9459b45dc5f2759d6eab86abd6e13cfe",
+  "art_sha256": "8db3ad1901707d914d9e009f7c8816dd48c46e659e21fcbcf707647c5deffc93",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. POWER: For the rest of Combat,",
+      "baseline": 1049.3,
+      "width": 789.88,
+      "icon_inline": false
+    },
+    {
+      "text": "no player may play or capture Dragon Balls.",
+      "baseline": 1108.3,
+      "width": 773.318,
+      "icon_inline": false
+    },
+    {
+      "text": "Raise a personality in play to its highest stage.",
+      "baseline": 1167.3,
+      "width": 828.8839999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "540858e9b33af55f34df021e300769301b38c9f32e7658fb7cc4e9e52726e258",
+      "sha256": "1d6998540b25c9cd860eff5f8c7097f52f1885ea5135b5dbd6c8e3b3039de350",
+      "bytes": 1493006,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e0bc248641b0a529f9610618de061f1d50ce14e4bf73af46950292a46f35bebd",
+      "sha256": "ba46ae60def5709dfafca24c2b7bcf02a66de34ed36bddc62a2761a6e55d2a06",
+      "bytes": 5031640,
+      "native_png_pixel_match": true
+    }
+  }
+}

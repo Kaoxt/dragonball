@@ -1,0 +1,60 @@
+{
+  "id": "lost-episodes-op60-feeding-the-youngins",
+  "number": "OP60",
+  "svg_sha256": "626da685d3c21c98b5f741e31855252d4cd5528a6a39d0f25e5351160da4bf35",
+  "art_sha256": "6d333b5d7701dd90f34a066e073318f966a1829c1f2637344afc422a106d75ee",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Play up to 2 Allies from",
+      "baseline": 1049.3,
+      "width": 648.7600000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your Banished Zone at 3 stages above 0.",
+      "baseline": 1108.3,
+      "width": 714.7629999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "If your MP is Pan, you may play the Allies from",
+      "baseline": 1167.3,
+      "width": 815.3110000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile or Banished Zone instead.",
+      "baseline": 1226.3,
+      "width": 765.233,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1dd4f13349e5a73555d744ae96ee3d0c7b883aaec1c894965f311cc9cac585fe",
+      "sha256": "ed7a3a030e4cf365b55dd1ce9d18713df90014ebae4f683fed8f955941148434",
+      "bytes": 1475074,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d1960e25bff6fec35837110c44365bb2d46c9324263a161687964bb12f3d556b",
+      "sha256": "a2f17f42b111ac5e4d8d61337b46ad678c33f367481d22e726004c988eea22bb",
+      "bytes": 4956118,
+      "native_png_pixel_match": true
+    }
+  }
+}

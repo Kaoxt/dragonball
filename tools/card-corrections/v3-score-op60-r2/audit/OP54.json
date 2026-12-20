@@ -1,0 +1,48 @@
+{
+  "id": "lost-episodes-op54-nap-time",
+  "number": "OP54",
+  "svg_sha256": "3b36e3df00f0cd5155377915b73f68f71206140c7e0ac50abe7983bdd3c47a50",
+  "art_sha256": "130a3a5786ad2eb219cb7d8c061c39470cd86d913588cf015d413ddc0c3c334e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Your opponent draws 1",
+      "baseline": 1049.3,
+      "width": 636.167,
+      "icon_inline": false
+    },
+    {
+      "text": "fewer card during their next Draw Step.",
+      "baseline": 1108.3,
+      "width": 701.19,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b34540221645877c4ee1c88bd1a72e623c9f98561289fa6f42a3b9433ed4ea9d",
+      "sha256": "0d0295d2b0f2f8310f8bf81bb2d9d65f23e61de11285f1c99bb7e59b24d59c39",
+      "bytes": 1402730,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a667e3dc84750c37657fb62c47e0398f6c1c1130b6df3d344c35e93e3caebd47",
+      "sha256": "ec3c8c3ea7a910c7431a04426a6ac08757ae52177dfe098638bbe0daddfdea1b",
+      "bytes": 4753130,
+      "native_png_pixel_match": true
+    }
+  }
+}

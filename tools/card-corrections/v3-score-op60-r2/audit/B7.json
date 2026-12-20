@@ -1,0 +1,60 @@
+{
+  "id": "shadow-dragon-b7-saiyan-distress",
+  "number": "B7",
+  "svg_sha256": "df281d91fc5c2f394ca3b30c682f6cd5d1f4ed718275c799f78e518f3fd7bc8c",
+  "art_sha256": "4cd7f7e36705fec7dd3ed0d994f3e7a9fbbd0834c40f78f99948e33a9e713917",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance 1. If you Shift",
+      "baseline": 1049.3,
+      "width": 726.1309999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "for this card, draw a card. POWER: Shuffle",
+      "baseline": 1108.3,
+      "width": 746.221,
+      "icon_inline": false
+    },
+    {
+      "text": "your hand into your Life Deck and draw the",
+      "baseline": 1167.3,
+      "width": 762.9300000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "same number of cards. Banish after use.",
+      "baseline": 1226.3,
+      "width": 721.329,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "55e227ae27f473a7af87e0128cecf900da407cc2219096e5536c646fb141dc35",
+      "sha256": "dd15f4e90bac0251f5bd263100a2c7455270a5e175ad9a99adc6e0a2a25ddd31",
+      "bytes": 1491450,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "055c8fda2d02421f7d05cdc1bb87ee8c45ce2d62c49f8b2bdfb6ce2bba58df98",
+      "sha256": "a7958156d8ce3d4e186cb40de70fa009f6b3b1bfcb099546286af528c5ff9ef1",
+      "bytes": 4993198,
+      "native_png_pixel_match": true
+    }
+  }
+}

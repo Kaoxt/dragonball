@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-t3-blitz-drill",
+  "number": "T3",
+  "svg_sha256": "e7b9603e49dd369607f9052adb48be9d1e145d6350b5b9242fcefabf820077ba",
+  "art_sha256": "51ac74c64cd004eca26de25193c922fb14072e2c5de65469858f5d3912dd8e6c",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Any Remain on your cards gains +1.",
+      "baseline": 1049.3,
+      "width": 866.4179999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "You can only have 1 Blitz Drill in play at a time.",
+      "baseline": 1108.3,
+      "width": 817.222,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d4e1609ecfc2ffffa36d8a35dc215210da4afa79e9320a1f805b29be0f13c54a",
+      "sha256": "97dbe7e68062e93d06e66d8a7d3bf261b20cc23a0b572e1e0d0773a4c2aaf51f",
+      "bytes": 1494822,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c54ee870b7829a27e583807854c09777376960f0a2c367a14e18d9bfc85f5635",
+      "sha256": "3b7ad5e8e8b0e1038014cf8f9109876c93e16ac2d3fd8b604e1d45df3ff0b6e1",
+      "bytes": 5038248,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "lost-episodes-op48-luud-s-impending-doom",
+  "number": "OP48",
+  "svg_sha256": "57d609a8d89b91203791a54ee00dfb70e63ed8db7fb48e3d938220eb85e1f580",
+  "art_sha256": "cfb40e1f933b5ea7aa07f0efd5985e4bb899661dd0a52fed50b15fdc303a0768",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Use when your opponent",
+      "baseline": 1049.3,
+      "width": 677.768,
+      "icon_inline": false
+    },
+    {
+      "text": "uses an Augment, Shift or Train effect.",
+      "baseline": 1108.3,
+      "width": 686.7350000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: Your opponent discards a",
+      "baseline": 1167.3,
+      "width": 601.8180000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card from their hand. Banish after use.",
+      "baseline": 1226.3,
+      "width": 689.2829999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "71410b1f50ea9b740cb720d8235fe3df7f69f4554cc35638b15468611cb4da45",
+      "sha256": "69131ce27527947f3be2dca73ca71ab6b9e2d52d37dcbcc34d0addeb58e18e2b",
+      "bytes": 1379084,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "30de5f8dbb39355bdfe775a04479f636ce4046c1d083720aebc3283de8af3c2f",
+      "sha256": "7e2e69404fb7124da9641bdd24d2ae27d13afc3cb965ed01c21e3aba15254741",
+      "bytes": 4703590,
+      "native_png_pixel_match": true
+    }
+  }
+}

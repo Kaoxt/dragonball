@@ -1,0 +1,54 @@
+{
+  "id": "lost-episodes-op50-jolt-of-electricity",
+  "number": "OP50",
+  "svg_sha256": "7fa4351bda1703711de19c3869a68ce51a52a7bed4ee14a99fcd88844c7deabc",
+  "art_sha256": "1afe48c88b57c5cc5b21d3e86b4c4e0d3b463c74b7e33cc85312c38f0b22f225",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. At the beginning of each of",
+      "baseline": 1049.3,
+      "width": 710.6469999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your next 2 Attack Phases this Combat, all of",
+      "baseline": 1108.3,
+      "width": 796.005,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent's personalities lose 5 stages.",
+      "baseline": 1167.3,
+      "width": 781.9909999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c6c1eae969a38641c3a6f0817a1588148535be271dad653480dc92f7ed81ac14",
+      "sha256": "922cc34e154f6967944cc6d0a0201c5babfc9b436463fe442214900ab529679a",
+      "bytes": 1470306,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c4e46bc2c288642467a536dfb2b6f11e6bf8444c0155646e5bdb11b921c49034",
+      "sha256": "c746575d99d246f55c281b4f23d2244d006355ce7a18a17ffd18a87c11e4125c",
+      "bytes": 4919930,
+      "native_png_pixel_match": true
+    }
+  }
+}

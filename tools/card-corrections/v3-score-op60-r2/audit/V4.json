@@ -1,0 +1,48 @@
+{
+  "id": "baby-v4-red-roll",
+  "number": "V4",
+  "svg_sha256": "14ef1b60aa5beef23e32aee64c7b399fe8807f240addf1f8f26f73a84e739224",
+  "art_sha256": "d9a05c481eb1b5ae227923eb52d1f444e6d2eca03ed4418e7013693910ed94ac",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. All numbers on the Attack",
+      "baseline": 1049.3,
+      "width": 698.9850000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Table are 3 for the rest of Combat.",
+      "baseline": 1108.3,
+      "width": 611.1770000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "96624f5bd0cdc5f70c87b8994f17929b3947109f861c67390dfd401429fc754f",
+      "sha256": "f9a6201d91a4a94f9cb29cfb8185dbfb9277b03d9d36f65b725de2680a2a43ff",
+      "bytes": 1247456,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "7c7673715661fdec27049cfa61d1c9f2756b73ddab403d9e9b8088f8ddc02633",
+      "sha256": "5ef8dd7b499439bad98c9b4588580c8289039ba333ba5b026b07abf428040005",
+      "bytes": 4299322,
+      "native_png_pixel_match": true
+    }
+  }
+}

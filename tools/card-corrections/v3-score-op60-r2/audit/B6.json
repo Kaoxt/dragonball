@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-b6-pan-s-aggression",
+  "number": "B6",
+  "svg_sha256": "e08d2683e8e5c650edc75298925067150f7c549234e4c57d2e21036289c58acc",
+  "art_sha256": "d77178c8436cac7eb1f0bce5d241980bc6bd333b2d2109e49d2dc615577e3371",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. Physical attack.",
+      "baseline": 1049.3,
+      "width": 581.7811555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT stages. This attack deals +1 stage",
+      "baseline": 1108.3,
+      "width": 822.1220000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "for each Pan Named card in your discard pile.",
+      "baseline": 1167.3,
+      "width": 809.0880000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      481.742,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      536.289,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      481.742,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8e41ce51d70ac1a280850a12fe0b8bdbe69d2ce7ce11bb972c5e51027444f9cc",
+      "sha256": "92077de3fbbb0024f7451b95073281fa20996e61876c1f14df1ddbf2f8e48ae4",
+      "bytes": 1413214,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9c034bcbabdb296181bbf924f96356ac92d9906a5f16c0eaefda9b5a7f2b38ea",
+      "sha256": "7134f84e7bd5336791d2ad67aca10a28c8b1853a92676ea88f220bc07080c55e",
+      "bytes": 4827182,
+      "native_png_pixel_match": true
+    }
+  }
+}

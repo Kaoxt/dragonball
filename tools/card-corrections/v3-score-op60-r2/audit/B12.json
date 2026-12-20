@@ -1,0 +1,76 @@
+{
+  "id": "shadow-dragon-b12-turtle",
+  "number": "B12",
+  "svg_sha256": "ff1fca32ae73b60cb3c5ea9962359b68964d692f2d50c6892108ae73f9e7f266",
+  "art_sha256": "21134a4350dead42a6a7013d5843fe125a92dd0f9d5108dce813497da5784b68",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your Allies gain +2 PUR. Turtle does not",
+      "baseline": 1049.3,
+      "width": 761.93275,
+      "icon_inline": true
+    },
+    {
+      "text": "need to control Combat to use this power.",
+      "baseline": 1108.3,
+      "width": 741.4680000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      148.999,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      215.769,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      148.999,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c518a0d123991d6468801f444af1eaf538e7a1eea910ee9997274177e1325dbb",
+      "sha256": "f92d60e75c0acd20225c389f94a54fc8fcfa199fccff657905585bd38f215ab4",
+      "bytes": 1441322,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8a34264a21b1a80e6e029a55c7ee3e6b52ebb67a5fabbe27e5dc601ee2c4a236",
+      "sha256": "190860ad7dcf891e2700d130a5ad2d7c76bb6249c3e8ad77fee7b615a9bfd22e",
+      "bytes": 4637662,
+      "native_png_pixel_match": true
+    }
+  }
+}

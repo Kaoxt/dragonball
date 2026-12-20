@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-gki2-your-wish-has-been-granted",
+  "number": "GKI2",
+  "svg_sha256": "04a0b168b637a2e8361b5d8189bc532994dced20b3e4bfa6d2123b98bf747d72",
+  "art_sha256": "c72dbaf4d8901ea4af57b0ce65ad2c389753623c9ff65a6bd6caff16723638b9",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.84,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Endurance X. X equals your MP's current",
+      "baseline": 1049.3,
+      "width": 851.1064799999998,
+      "icon_inline": false
+    },
+    {
+      "text": "PUR. POWER: Raise your MP to its highest stage. For each",
+      "baseline": 1108.3,
+      "width": 849.0896399999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Dragon Ball you have in play, you may shuffle 3 cards from",
+      "baseline": 1167.3,
+      "width": 873.78564,
+      "icon_inline": false
+    },
+    {
+      "text": "your discard pile into your Life Deck. Look at your opponent's",
+      "baseline": 1226.3,
+      "width": 914.5751999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "hand and play and use a non-Personality card from it.",
+      "baseline": 1285.3,
+      "width": 799.7388,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "77249505fc9e0f6fea9a877a26f8f41e5434a635834577dfb845980e06ebe916",
+      "sha256": "ec1094e3564221f3648f8317a200d5ab84908f90a2c46f7edcadcfc29fc7735f",
+      "bytes": 1653528,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4087b065c3443b42d11e09ceb37ea241f6bb3266bd97d03468a45d446fe164af",
+      "sha256": "23c6320233843eff0edd3e16cbcc5d52456129d3e167942dbf21ddc4ee055bf3",
+      "bytes": 5461010,
+      "native_png_pixel_match": true
+    }
+  }
+}

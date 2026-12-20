@@ -1,0 +1,66 @@
+{
+  "id": "shadow-dragon-b11-immortal-enemies",
+  "number": "B11",
+  "svg_sha256": "24e2ed442d4ecdf522d524e841fc500d54f82a3df2d213f01472b7f7fbd9219f",
+  "art_sha256": "8ee94354e4ff24e575fa892709eec725cd87aa39b775db62c04580e5cad37183",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Choose 1 of your opponent's",
+      "baseline": 1049.3,
+      "width": 735.5390000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "personalities. For the rest of Combat,",
+      "baseline": 1108.3,
+      "width": 661.5980000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "that personality controls Combat",
+      "baseline": 1167.3,
+      "width": 584.864,
+      "icon_inline": false
+    },
+    {
+      "text": "and none of your opponent's other",
+      "baseline": 1226.3,
+      "width": 608.0410000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "personalities can take control of Combat.",
+      "baseline": 1285.3,
+      "width": 735.245,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "82504d6b2261111b288907ada6bd0f79a105f6da7bb80c28304eb067f3b0186e",
+      "sha256": "c31f350ab1e71b6a752cff372989933d1b162251bd2b47c2c030bd542cab68b6",
+      "bytes": 1338260,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0078deedd707ccfaa51f96a3cc2cfca2ff62d91ac0f619445d7c6848fcfaeef4",
+      "sha256": "e33a0b8b9e401b5a277c0c20fe8c31c165501a4b7bb04b947ff71df9627eeaf8",
+      "bytes": 4563160,
+      "native_png_pixel_match": true
+    }
+  }
+}

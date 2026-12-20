@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-t4-old-school-beatdown",
+  "number": "T4",
+  "svg_sha256": "5d673d2421084c6b3bebe6204db6ee0ddbf0e63840a70505f577b6ba7f28d55b",
+  "art_sha256": "580fc97bb64efb84da58006e50a54d2b71dffa6153971e210ad31612b36ef6f6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.72,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Expanded only. Sensei Deck only. Endurance 1.",
+      "baseline": 1049.3,
+      "width": 807.9472799999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical attack. DAMAGE: AT +3 stages. Focused. Masked.",
+      "baseline": 1108.3,
+      "width": 775.3551519915786,
+      "icon_inline": true
+    },
+    {
+      "text": "Empower 3. Shift an Ultra Rare card. Augment a card with a DBZ back.",
+      "baseline": 1167.3,
+      "width": 889.4087999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Train an Ability. If you declared a Tokui-Waza, raise your anger 2",
+      "baseline": 1226.3,
+      "width": 828.9035999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "levels. Discard any cards in any player's Sensei Deck. Banish after use.",
+      "baseline": 1285.3,
+      "width": 907.0487999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-2",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      142.387,
+      1078.8,
+      29.1162,
+      24.696
+    ],
+    "capital_visible_bounds": [
+      181.66,
+      1078.77,
+      14.1826,
+      24.7313
+    ],
+    "new_visible_bounds": [
+      142.387,
+      1078.79,
+      29.1162,
+      24.696
+    ],
+    "vertical_shift": -0.012349999999969441,
+    "center_error": 0.002349999999978536,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "744f475169408a60270c22697089055f1a5107254051e76199bc763f12ce8425",
+      "sha256": "aeaeb40deeb241e20abb7fe5dfad6cff7acf3930078d450d13e3b827ba441ae7",
+      "bytes": 1431400,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e62cfb498a65e85c91ceb060e874cbb200f023b224bdbdd736045edebdc5fe6d",
+      "sha256": "af4b37332f7f09f22be5833650f3ab4a22ff29bff094d50a16d67295ccbc26a3",
+      "bytes": 4864152,
+      "native_png_pixel_match": true
+    }
+  }
+}

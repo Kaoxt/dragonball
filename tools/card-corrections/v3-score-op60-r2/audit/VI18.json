@@ -1,0 +1,82 @@
+{
+  "id": "shadow-dragon-vi18-nappa-bald-saiyan",
+  "number": "VI18",
+  "svg_sha256": "aa024f9c3d93b483ac2d4a05617c2fcbb848ae57d1598b77d70ed9569b720cb2",
+  "art_sha256": "d703fd00e8cf52dbd172fd1008177b22dcfbadda8c60bf33163b3c784b1a7d95",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "During your Power Up Step, you",
+      "baseline": 1049.3,
+      "width": 621.2047500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "may banish 1 or more cards from your",
+      "baseline": 1108.3,
+      "width": 672.4270000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile to Ascend instead of 10.",
+      "baseline": 1167.3,
+      "width": 638.0779999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "D",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      219.829,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      287.578,
+      1015.0,
+      19.306,
+      34.3
+    ],
+    "new_visible_bounds": [
+      219.829,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b824cb5a54e703d9a10903b6ede68cc6636e82b7f61e7c841fe1cdde78f8d6e4",
+      "sha256": "62b2e5fb17f1bf942f4bb501c0d6132764afeff48c0aad08410576cc8b92ba6c",
+      "bytes": 1493618,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fbf877c095325a36a225a46d26887f37757343ea1fd7c6b5cadac406b341bf3c",
+      "sha256": "3730a46904d57c59741eafc3169f7ed1a11315b701094b432952506a56485c6b",
+      "bytes": 4860472,
+      "native_png_pixel_match": true
+    }
+  }
+}

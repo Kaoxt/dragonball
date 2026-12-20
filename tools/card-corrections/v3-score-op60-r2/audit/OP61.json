@@ -1,0 +1,60 @@
+{
+  "id": "lost-episodes-op61-ultimate-friendship",
+  "number": "OP61",
+  "svg_sha256": "a28a6e39974ac7081020338dd33f123b5f5a03a6a801f4b722d08df18e7e2267",
+  "art_sha256": "b48b0ecf4cb11b9b175ebb7aa29211f5e6c207a14e8ef9b0fbf2cc28963cf1b4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Use when entering Combat.",
+      "baseline": 1049.3,
+      "width": 726.278,
+      "icon_inline": false
+    },
+    {
+      "text": "Choose 1 of your Allies. That Ally may take",
+      "baseline": 1108.3,
+      "width": 746.4660000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "control when entering Combat and during any",
+      "baseline": 1167.3,
+      "width": 809.137,
+      "icon_inline": false
+    },
+    {
+      "text": "of your Attack Phases for the rest of the turn.",
+      "baseline": 1226.3,
+      "width": 810.166,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cbe925c0735cc67aedd509c1d286a49acf95303e97b4505f3b941bb1e04fc934",
+      "sha256": "732eb5589d8c5a7a97cdeefbc69e4fdbf083b3c0382c5f90b59efa70f0ebbb54",
+      "bytes": 1431148,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "424ad4dacc45eaed1e8bd155dbc99e006c418e241bd4f5d15b449cac617f618b",
+      "sha256": "eaf4a77d8d4b2f5e7d2367790037f815959ca689322cad8f15650957caeceea2",
+      "bytes": 4848678,
+      "native_png_pixel_match": true
+    }
+  }
+}

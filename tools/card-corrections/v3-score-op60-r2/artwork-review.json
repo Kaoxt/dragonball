@@ -1,0 +1,506 @@
+{
+  "scope": "Compared the original prints with the V3 fronts and illustration crops. Reviewed character poses, linework, palette, composition, frame, emblem and type. The supplied paintings clarify details in soft scans and extend the old irregular windows to the rectangular V3 crop. Colors and small details differ from the printed screens. No replacement illustrations were generated.",
+  "checks": "The per-card reports record the native layout checks, card data, file digests and pixel verification of both lossless exports. Source and illustration hashes are recorded separately in cards.json.",
+  "cards": [
+    {
+      "number": "B1",
+      "name": "Griping Drill",
+      "artwork": "01-GT-B1",
+      "revision": "repainted",
+      "visual_review": "Pan's open mouth and Giru face each other in close-up. The mechanical arm and bow stay in view.",
+      "source": "sources/01-GT-B1.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/B1.json"
+    },
+    {
+      "number": "B2",
+      "name": "Goku SS4's Chest Crush",
+      "artwork": "02-GT-B2",
+      "revision": "repainted",
+      "visual_review": "Goku's charge meets the purple torso. The illustration keeps the claws, tail and lateral speed lines.",
+      "source": "sources/02-GT-B2.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/B2.json"
+    },
+    {
+      "number": "B3",
+      "name": "Surprise Sewer Shot",
+      "artwork": "03-GT-B3",
+      "revision": "repainted",
+      "visual_review": "A blue wake links the entering foot and water. The hand remains at lower right.",
+      "source": "sources/03-GT-B3.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/B3.json"
+    },
+    {
+      "number": "B4",
+      "name": "Vegeta SS4's Tri-Blast",
+      "artwork": "04-GT-B4",
+      "revision": "repainted",
+      "visual_review": "Vegeta fires two yellow bolts and keeps the bent knee and tail in frame.",
+      "source": "sources/04-GT-B4.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/B4.json"
+    },
+    {
+      "number": "B5",
+      "name": "Omega Shenron's Evil Drill",
+      "artwork": "05-GT-B5",
+      "revision": "repainted",
+      "visual_review": "Omega Shenron is behind the red sphere with both fists and shoulder spikes visible.",
+      "source": "sources/05-GT-B5.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/B5.json"
+    },
+    {
+      "number": "B6",
+      "name": "Pan's Aggression",
+      "artwork": "06-GT-B6",
+      "revision": "repainted",
+      "visual_review": "Pan extends her gloved hand into the dragon's side. Keep the open jaw on the right.",
+      "source": "sources/06-GT-B6.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/B6.json"
+    },
+    {
+      "number": "B7",
+      "name": "Saiyan Distress",
+      "artwork": "07-GT-B7",
+      "revision": "approved retained",
+      "visual_review": "The three travelers keep their left-to-right order against the dark interior.",
+      "source": "sources/07-GT-B7.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/B7.json"
+    },
+    {
+      "number": "B8",
+      "name": "Gunk Entrapment Drill",
+      "artwork": "08-GT-B8",
+      "revision": "approved retained",
+      "visual_review": "The pink tendrils separate the dragon, Pan and Goku. The illustration fills the old frame cutouts.",
+      "source": "sources/08-GT-B8.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/B8.json"
+    },
+    {
+      "number": "B9",
+      "name": "Rain of Fish",
+      "artwork": "09-GT-B9",
+      "revision": "repainted",
+      "visual_review": "Small falling fish arc above the dragon's profile.",
+      "source": "sources/09-GT-B9.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/B9.json"
+    },
+    {
+      "number": "B10",
+      "name": "Straining Shenron Move",
+      "artwork": "10-GT-B10",
+      "revision": "repainted",
+      "visual_review": "The open jaw emits a white beam toward the left. Banded gold chest and horns remain on the right.",
+      "source": "sources/10-GT-B10.jpg",
+      "rules_review": "Non-Combat includes Setups and Drills.",
+      "audit": "audit/B10.json"
+    },
+    {
+      "number": "B11",
+      "name": "Immortal Enemies",
+      "artwork": "11-GT-B11",
+      "revision": "repainted",
+      "visual_review": "Frieza and Cell look down from opposite sides of the dark background.",
+      "source": "sources/11-GT-B11.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/B11.json"
+    },
+    {
+      "number": "B12",
+      "name": "Turtle",
+      "artwork": "12-GT-B12",
+      "revision": "repainted",
+      "visual_review": "Turtle's face and shell remain centered clear of the stage column.",
+      "source": "sources/12-GT-B12.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/B12.json"
+    },
+    {
+      "number": "A1",
+      "name": "Gohan, Ascended Super Saiyan",
+      "artwork": "13-GT-A1",
+      "revision": "repainted",
+      "visual_review": "Gohan's hair, white glove and dark costume follow the diagonal attack pose.",
+      "source": "sources/13-GT-A1.jpg",
+      "rules_review": "All stages, PUR and attack are fixed on the printing.",
+      "audit": "audit/A1.json"
+    },
+    {
+      "number": "A2",
+      "name": "Goku, Golden Oozaru",
+      "artwork": "14-GT-A2",
+      "revision": "repainted",
+      "visual_review": "The golden ape has raised arms and an open mouth against a yellow aura.",
+      "source": "sources/14-GT-A2.jpg",
+      "rules_review": "Only the top six stages and PUR are blank. Keep the printed power and remaining stages.",
+      "audit": "audit/A2.json"
+    },
+    {
+      "number": "T1",
+      "name": "Master Roshi",
+      "artwork": "15-GT-T1",
+      "revision": "repainted",
+      "visual_review": "Roshi's glasses, beard and red scarf are clear against horizontal blue siding.",
+      "source": "sources/15-GT-T1.jpg",
+      "rules_review": "The top 8 replace the usual top 6 at both timings.",
+      "audit": "audit/T1.json"
+    },
+    {
+      "number": "T2",
+      "name": "Strength of the Dragon",
+      "artwork": "16-GT-T2",
+      "revision": "repainted",
+      "visual_review": "The blast intersects the white dragon in a dark sky. Bright flames fill the lower right.",
+      "source": "sources/16-GT-T2.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/T2.json"
+    },
+    {
+      "number": "T3",
+      "name": "Blitz Drill",
+      "artwork": "17-GT-T3",
+      "revision": "repainted",
+      "visual_review": "The white dragon and SS4 Goku clash against teal streaks.",
+      "source": "sources/17-GT-T3.jpg",
+      "rules_review": "Only 1 Blitz Drill may be in play for this player.",
+      "audit": "audit/T3.json"
+    },
+    {
+      "number": "T4",
+      "name": "Old School Beatdown",
+      "artwork": "18-GT-T4",
+      "revision": "repainted",
+      "visual_review": "The forward fist and smaller trailing fist frame Goku's face.",
+      "source": "sources/18-GT-T4.jpg",
+      "rules_review": "Limit 1 per deck. Remove Remain 1 and banish after use.",
+      "audit": "audit/T4.json"
+    },
+    {
+      "number": "V3",
+      "name": "Overwhelming Odds",
+      "artwork": "19-GT-V3",
+      "revision": "repainted",
+      "visual_review": "The red, white and blue robots crowd around Goku in the center.",
+      "source": "sources/19-GT-V3.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/V3.json"
+    },
+    {
+      "number": "V4",
+      "name": "Red Roll",
+      "artwork": "20-GT-V4",
+      "revision": "repainted",
+      "visual_review": "The white die shows three, six and three visible pips on the respective faces as illustrated.",
+      "source": "sources/20-GT-V4.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/V4.json"
+    },
+    {
+      "number": "GKI2",
+      "name": "Your Wish Has Been Granted",
+      "artwork": "21-GT-GKI2",
+      "revision": "repainted",
+      "visual_review": "The group stands beneath the coils with the blue sky occupying the center.",
+      "source": "sources/21-GT-GKI2.jpg",
+      "rules_review": "The card played and used from the opposing hand must be a non-Personality.",
+      "audit": "audit/GKI2.json"
+    },
+    {
+      "number": "OP42",
+      "name": "Screwball Windup",
+      "artwork": "22-GT-OP42",
+      "revision": "repainted",
+      "visual_review": "The winged figure cups the bright attack in the forward hand.",
+      "source": "sources/22-GT-OP42.jpg",
+      "rules_review": "Remove the printed Starburst.",
+      "audit": "audit/OP42.json"
+    },
+    {
+      "number": "OP45",
+      "name": "Integration",
+      "artwork": "23-GT-OP45",
+      "revision": "repainted",
+      "visual_review": "The circular green display keeps its grid, yellow marks and white housing.",
+      "source": "sources/23-GT-OP45.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP45.json"
+    },
+    {
+      "number": "OP46",
+      "name": "Trunks' Feeding Time",
+      "artwork": "24-GT-OP46",
+      "revision": "repainted",
+      "visual_review": "Trunks looks over the food at the bottom right.",
+      "source": "sources/24-GT-OP46.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP46.json"
+    },
+    {
+      "number": "OP47",
+      "name": "Consoling Drill",
+      "artwork": "25-GT-OP47",
+      "revision": "repainted",
+      "visual_review": "Pan and Goku flank a seated Trunks on orange steps.",
+      "source": "sources/25-GT-OP47.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP47.json"
+    },
+    {
+      "number": "OP48",
+      "name": "Luud's Impending Doom",
+      "artwork": "26-GT-OP48",
+      "revision": "repainted",
+      "visual_review": "The robot's round chest panel stays centered between the two figures.",
+      "source": "sources/26-GT-OP48.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP48.json"
+    },
+    {
+      "number": "OP49",
+      "name": "At Attention Drill",
+      "artwork": "27-GT-OP49",
+      "revision": "repainted",
+      "visual_review": "The tall red-clad figure and shorter bearded figure stand side by side.",
+      "source": "sources/27-GT-OP49.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP49.json"
+    },
+    {
+      "number": "OP50",
+      "name": "Jolt of Electricity",
+      "artwork": "28-GT-OP50",
+      "revision": "repainted",
+      "visual_review": "Jagged electricity surrounds the two trapped figures.",
+      "source": "sources/28-GT-OP50.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP50.json"
+    },
+    {
+      "number": "OP51",
+      "name": "Dr. Myuu",
+      "artwork": "29-GT-OP51",
+      "revision": "repainted",
+      "visual_review": "Myuu's gold helmet and orange mustache fit left of the stage rail.",
+      "source": "sources/29-GT-OP51.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP51.json"
+    },
+    {
+      "number": "OP52",
+      "name": "Awestruck?",
+      "artwork": "30-GT-OP52",
+      "revision": "repainted",
+      "visual_review": "The stall and round-eyed figures fill both sides of the frame.",
+      "source": "sources/30-GT-OP52.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP52.json"
+    },
+    {
+      "number": "OP53",
+      "name": "Goku's Right Driving Kick",
+      "artwork": "31-GT-OP53",
+      "revision": "repainted",
+      "visual_review": "Goku is airborne above the dark rounded foreground.",
+      "source": "sources/31-GT-OP53.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP53.json"
+    },
+    {
+      "number": "OP54",
+      "name": "Nap Time!",
+      "artwork": "32-GT-OP54",
+      "revision": "repainted",
+      "visual_review": "The sleeping figure and inverted figure remain on opposite sides.",
+      "source": "sources/32-GT-OP54.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP54.json"
+    },
+    {
+      "number": "OP55",
+      "name": "Heroic Head Butt",
+      "artwork": "33-GT-OP55",
+      "revision": "repainted",
+      "visual_review": "The figures meet against green lines. Pan's scarf trails right.",
+      "source": "sources/33-GT-OP55.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP55.json"
+    },
+    {
+      "number": "OP56",
+      "name": "Trunks",
+      "artwork": "34-GT-OP56",
+      "revision": "repainted",
+      "visual_review": "The cable crosses Trunks's chest. The device covers the top of his face.",
+      "source": "sources/34-GT-OP56.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP56.json"
+    },
+    {
+      "number": "OP57",
+      "name": "Unhinged!",
+      "artwork": "35-GT-OP57",
+      "revision": "repainted",
+      "visual_review": "The red figure towers over blue water and rocks.",
+      "source": "sources/35-GT-OP57.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP57.json"
+    },
+    {
+      "number": "OP58",
+      "name": "Villainous Roar",
+      "artwork": "36-GT-OP58",
+      "revision": "repainted",
+      "visual_review": "A gold mane surrounds the open mouth. The smaller figures are below.",
+      "source": "sources/36-GT-OP58.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP58.json"
+    },
+    {
+      "number": "OP59",
+      "name": "Luud's Eye Lasers",
+      "artwork": "37-GT-OP59",
+      "revision": "repainted",
+      "visual_review": "Two red eye beams reach the top of the frame.",
+      "source": "sources/37-GT-OP59.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP59.json"
+    },
+    {
+      "number": "OP60",
+      "name": "Feeding the Youngins'",
+      "artwork": "38-GT-OP60",
+      "revision": "repainted",
+      "visual_review": "Pan holds a honey drop among the small bees, with the honeycomb behind.",
+      "source": "sources/38-GT-OP60.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP60.json"
+    },
+    {
+      "number": "OP61",
+      "name": "Ultimate Friendship",
+      "artwork": "39-GT-OP61",
+      "revision": "repainted",
+      "visual_review": "The handshake, four faces and Piccolo's cape are visible.",
+      "source": "sources/39-GT-OP61.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP61.json"
+    },
+    {
+      "number": "OP62",
+      "name": "Pan's Loving Hug",
+      "artwork": "40-GT-OP62",
+      "revision": "repainted",
+      "visual_review": "Pan embraces the bee against pastel stripes. Both antennae remain visible.",
+      "source": "sources/40-GT-OP62.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/OP62.json"
+    },
+    {
+      "number": "P1",
+      "name": "Piccolo, King of HFIL",
+      "artwork": "41-GT-Promo-1",
+      "revision": "approved retained",
+      "visual_review": "Piccolo's turban and white cape surround his face clear of the stage rail.",
+      "source": "sources/41-GT-Promo-1.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/P1.json"
+    },
+    {
+      "number": "P2",
+      "name": "Shenron's Call",
+      "artwork": "42-GT-Promo-2",
+      "revision": "repainted",
+      "visual_review": "The green dragon coils above the trees, with the yellow belly following the coils.",
+      "source": "sources/42-GT-Promo-2.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/P2.json"
+    },
+    {
+      "number": "P3",
+      "name": "Magical Eyedrops",
+      "artwork": "43-GT-Promo-3",
+      "revision": "repainted",
+      "visual_review": "The green bottle and attached cord lie across the open palm.",
+      "source": "sources/43-GT-Promo-3.jpg",
+      "rules_review": "Combat includes Event, Physical Combat and Energy Combat.",
+      "audit": "audit/P3.json"
+    },
+    {
+      "number": "VI9",
+      "name": "King Cold",
+      "artwork": "44-GT-VI9",
+      "revision": "repainted",
+      "visual_review": "King Cold's folded arms and horns are seen from below against green lighting.",
+      "source": "sources/44-GT-VI9.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/VI9.json"
+    },
+    {
+      "number": "VI10",
+      "name": "King Cold, Father of Frieza",
+      "artwork": "45-GT-VI10",
+      "revision": "repainted",
+      "visual_review": "The helmet, angled face and black armor stand out against ceiling lights.",
+      "source": "sources/45-GT-VI10.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/VI10.json"
+    },
+    {
+      "number": "VI11",
+      "name": "King Cold, the Baron",
+      "artwork": "46-GT-VI11",
+      "revision": "repainted",
+      "visual_review": "Both hands, lips and cheeks are visible in the close-up.",
+      "source": "sources/46-GT-VI11.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/VI11.json"
+    },
+    {
+      "number": "VI18",
+      "name": "Nappa, Bald Saiyan",
+      "artwork": "47-GT-VI18",
+      "revision": "repainted",
+      "visual_review": "Nappa reaches through the blue doorway with his gold shoulder armor visible.",
+      "source": "sources/47-GT-VI18.jpg",
+      "rules_review": "Ascend replaces the original level advancement wording.",
+      "audit": "audit/VI18.json"
+    },
+    {
+      "number": "J1",
+      "name": "Fatherly Advice",
+      "artwork": "48-Z-J1",
+      "revision": "approved retained",
+      "visual_review": "Two younger figures flank Goku under a blue sky beside a tree.",
+      "source": "sources/48-Z-J1.jpg",
+      "rules_review": "Use the Life Deck or discard pile and put the chosen Combat card in hand. The Expanded definition includes Event, Physical Combat and Energy Combat. The illustration proof used Event alone.",
+      "audit": "audit/J1.json"
+    },
+    {
+      "number": "J2",
+      "name": "Blue Backbreaker",
+      "artwork": "49-Z-J2",
+      "revision": "repainted",
+      "visual_review": "The pale figures overlap at the neck. Restrained purple and orange accents match the print.",
+      "source": "sources/49-Z-J2.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/J2.json"
+    },
+    {
+      "number": "J3",
+      "name": "Excessive Aggression",
+      "artwork": "50-Z-J3",
+      "revision": "repainted",
+      "visual_review": "Two orange-clad fighters meet at the forearms against the blue burst.",
+      "source": "sources/50-Z-J3.jpg",
+      "rules_review": "No card-specific change found.",
+      "audit": "audit/J3.json"
+    }
+  ]
+}

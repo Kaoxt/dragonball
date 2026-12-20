@@ -1,0 +1,82 @@
+{
+  "id": "z-judge-j2-blue-backbreaker",
+  "number": "J2",
+  "svg_sha256": "158d8ab37b23ad36b481a13afe1f003154a144be221526d94fbd49d3fb581aa6",
+  "art_sha256": "fb90d5a79d38f291a4d29a9bc4d8ceeef40a85f343a64bc58631d65725dd0e4d",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +5 stages.",
+      "baseline": 1049.3,
+      "width": 752.6981555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "If you stopped an attack during your last Defender",
+      "baseline": 1108.3,
+      "width": 893.1229999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Defends phase, raise your anger 2 levels.",
+      "baseline": 1167.3,
+      "width": 730.884,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.935,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.481,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.935,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e9472c85844375fcd9d8bdc2622a819f6c4f0e488c76f3b3d7a5e56d45bd4fde",
+      "sha256": "7499ccad7c36bf5cf512180eaef6d89c691e51ac68b87cabd22533f32badc4a8",
+      "bytes": 1432890,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1dae83bac2de1a6781d715186c963e3fb61cd528fc9a70290d9ab9ceb6b639af",
+      "sha256": "78c5959fd89fea08addd0fe7395ddf24a07781d336b7a0647cd076b8d7e19b4a",
+      "bytes": 4897142,
+      "native_png_pixel_match": true
+    }
+  }
+}

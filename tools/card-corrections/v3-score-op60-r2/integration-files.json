@@ -1,0 +1,86 @@
+[
+  {
+    "path": "package.json",
+    "before_file": "tools/card-corrections/v3-score-op60-r2/before/package.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "e71fb2905859bb5958fa0cd4a6390863a2eb3149ca72454b99efbaef7526d352",
+    "after_sha256": "ffd8534ee33cc9ae6d2aec90fa16ef000ed5ee12a5e8f4b2a48c8e28c6f2b032"
+  },
+  {
+    "path": "public/cards/card-links.js",
+    "before_file": "tools/card-corrections/v3-score-op60-r2/before/public/cards/card-links.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "a8f4e78615442aba5af74018ace3eb2a180b6812d8595810d8378f5e65a94a06",
+    "after_sha256": "63a7e10164728847e234dc2fd200b78fe4cf15badb074d403025e68f30d1cbbf"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/v3-score-op60-r2/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "74b285e06687e0470e3f44e4bc7ea39b4e7513475ce5956c081226da2a4cd004",
+    "after_sha256": "b50ec303a7a38097a10e92a4f4224a185d5d4432529c6caa571e1918e4c4be62"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_file": "tools/card-corrections/v3-score-op60-r2/before/public/decks/code-card-ids.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "bdb09bcf70716e9be8b1c0fd6086ff936968a3924b584b8286724de3c46d4353",
+    "after_sha256": "834eec53346901122f50ca4075c93c9f34b61de4ee120f90e322da621ee649b9"
+  },
+  {
+    "path": "public/decks/eligibility.js",
+    "before_file": "tools/card-corrections/v3-score-op60-r2/before/public/decks/eligibility.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "d1c7e426cd71ef29b56c85c09b70d544820a0714509590c33a916cefef71e5a7",
+    "after_sha256": "c1f5fbd8ae59d112843edafbca9f1f6b12957a4a6357dac25430144f9c875e1f"
+  },
+  {
+    "path": "tests/card-score-z-gt-83.test.js",
+    "before_file": "tools/card-corrections/v3-score-op60-r2/before/tests/card-score-z-gt-83.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "ac5c3a23417b26d88a81319feea08ab4de3fd6e852ce626ce5459888a65ae529",
+    "after_sha256": "de428d68b83f34cda98a453f04990234cee44a0c50b36e9fc789ba282a5114e0"
+  },
+  {
+    "path": "tests/gt-artwork-review-49.test.js",
+    "before_file": "tools/card-corrections/v3-score-op60-r2/before/tests/gt-artwork-review-49.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "349e4a0726a4e3249329797f3d7f5a05acddac9e0aefea5e8c04431fa41fd1d2",
+    "after_sha256": "8629f0894617bed08062c8e0338ed15c395a0b14aa30175a7704c90401a0999c"
+  },
+  {
+    "path": "tests/gt-hi-tech-artwork-61.test.js",
+    "before_file": "tools/card-corrections/v3-score-op60-r2/before/tests/gt-hi-tech-artwork-61.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "c62505acd7ae1e5178867cf6239dd45a0e3d511de692819fa6af40496dc43fa2",
+    "after_sha256": "ea7b17e987f880475194f67b7a0d789743bdddeb3d9f31734aadfcee1154fdbd"
+  },
+  {
+    "path": "tests/helpers/pre-score-z-gt-83.js",
+    "before_file": "tools/card-corrections/v3-score-op60-r2/before/tests/helpers/pre-score-z-gt-83.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "d0001959c6df29c58cf4b282033a456a50c8fe85b055155af67bd688a1c0f874",
+    "after_sha256": "77e95f60dbed68c288e869cb29b705b21994493cab041878c67fb5042d1ce7cb"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_file": "tools/card-corrections/v3-score-op60-r2/before/tools/deployment/artwork-tests.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "6e8943522b7545c2ae9c3994b941913c09d64c41f8c6127f051b2752cc2f75e4",
+    "after_sha256": "3db4f2516d21a574b5b5cef6dc822b75fb3a63ae03c81bbba38368133b50b1e6"
+  },
+  {
+    "path": "tools/deployment/batch-test-sources.json",
+    "before_file": "tools/card-corrections/v3-score-op60-r2/before/tools/deployment/batch-test-sources.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "f811cb42717db13b2defb16d270e8c95a5a375773be0a9f45781eff0fa84add0",
+    "after_sha256": "409981c8bdae3188b49df544375b28100b33108fde6939dcb7e208e139c742eb"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/v3-score-op60-r2/before/tools/test_card_type_references.py.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "62fcc10ee6493e44f33b9c58ad5c588cebab0a4b5fd644db60a3dd1b42181968",
+    "after_sha256": "a1f75b7faa06bfe0602344ba9e5cbfdc558f1b5c866bad1938c76e4b987de913"
+  }
+]

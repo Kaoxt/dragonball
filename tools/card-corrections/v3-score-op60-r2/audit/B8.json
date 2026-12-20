@@ -1,0 +1,48 @@
+{
+  "id": "shadow-dragon-b8-gunk-entrapment-drill",
+  "number": "B8",
+  "svg_sha256": "6e8ba4d8884cba7e38f984ee87c682a1f4a7f977218e2e1e3e5b3193821127b4",
+  "art_sha256": "64ab25ac78684332cf5e4b82833ba54d16b1670e63389da26b10a96405ae4a2a",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. When you Augment a card, banish",
+      "baseline": 1049.3,
+      "width": 835.107,
+      "icon_inline": false
+    },
+    {
+      "text": "the top card of your opponent's Life Deck.",
+      "baseline": 1108.3,
+      "width": 742.8399999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3bfc0ff6d010beaa8975ae78ca291ba4e8bc3e74bc3667bb7a7c856d00aa2eeb",
+      "sha256": "1da9486401dd3dd9a61e9427456208b40185966483177dda171f2dd2ae686c25",
+      "bytes": 1539526,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "809f2e5b441a0ff51959b2cf7a3df7fa5fb4be4987867464fbf4fe8e779caa2c",
+      "sha256": "c369a60a51057af856a7b87e9505d14498fe90ef7bcc3315fa1a5462aeabc425",
+      "bytes": 5181122,
+      "native_png_pixel_match": true
+    }
+  }
+}

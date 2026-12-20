@@ -1,0 +1,54 @@
+{
+  "id": "shadow-dragon-b5-omega-shenron-s-evil-drill",
+  "number": "B5",
+  "svg_sha256": "70d29a3c693041a741b85cfe5186b83e4c9753440a21bc6b2e34f1ed1ac9954c",
+  "art_sha256": "56c6792750bb6f9295fb1e54ff45012db5fe49152ac5e29e85f4db08f2a21de1",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Your energy attacks deal +1 life card",
+      "baseline": 1049.3,
+      "width": 890.428,
+      "icon_inline": false
+    },
+    {
+      "text": "for each Setup you have in play. You can",
+      "baseline": 1108.3,
+      "width": 719.0750000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "only have 1 copy of this Drill in play at a time.",
+      "baseline": 1167.3,
+      "width": 797.818,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "18fd412f91f50174d1d0d8fd088e939c0e36aa1088b0515996baeeff34507860",
+      "sha256": "15e000f78f2fe9a9739527f9ff029500df2ac10239d154a49647093cca6fec3d",
+      "bytes": 1238804,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e8f109f52450135bd73526f44d974063ba963c076522d26ea76c2cb656fe3323",
+      "sha256": "b194f33b410272409b698be12943035b1fb1e99a6a106584d9acac08509511d0",
+      "bytes": 4356714,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "lost-episodes-op59-luud-s-eye-lasers",
+  "number": "OP59",
+  "svg_sha256": "951554f1d6487aae5ee52feed82a75fac50cfa047f27938b6d7dbbaf67ef604f",
+  "art_sha256": "50bb0aca169e0c3f7b6e05e27a7a888b6d15778c8b1d3775330278d5b535bad4",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 0. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 860.0521555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 12 life cards. If used by Luud, you",
+      "baseline": 1108.3,
+      "width": 752.6400000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "may put a Named card from your discard",
+      "baseline": 1167.3,
+      "width": 727.209,
+      "icon_inline": false
+    },
+    {
+      "text": "pile into your hand. Banish after use.",
+      "baseline": 1226.3,
+      "width": 652.1410000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      398.035,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      343.44,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3b34450a1d3fd2c62f72924108b5ee67cd3012e6fec384efb7fe8df225bb3c70",
+      "sha256": "0ddcc9fea2054f7e36a9ea05da6315428c274e0a2c91b2a2ac9ffd15d479d62c",
+      "bytes": 1206830,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "cc4408fd6d70a8efcf1ba7e4d6917325d58309dc7b1ecdd37ad06e107038a662",
+      "sha256": "751a4e8a9e342f132d6aa5e39a8fe41a9ac8b1e768c2b6b62770dc593c87ebd0",
+      "bytes": 4005236,
+      "native_png_pixel_match": true
+    }
+  }
+}

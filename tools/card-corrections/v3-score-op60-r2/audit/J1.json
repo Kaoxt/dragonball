@@ -1,0 +1,54 @@
+{
+  "id": "z-judge-j1-fatherly-advice",
+  "number": "J1",
+  "svg_sha256": "bbad548ef8a72106131a88c7a8857420d645f93644302a3c245f429f51d70668",
+  "art_sha256": "8aa0d09994e3234a086ed2a2bb3f6d9354939c0075338789fb135d5a98cc1922",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. POWER: Search your Life Deck",
+      "baseline": 1049.3,
+      "width": 835.989,
+      "icon_inline": false
+    },
+    {
+      "text": "or discard pile for an Event, Physical Combat",
+      "baseline": 1108.3,
+      "width": 795.613,
+      "icon_inline": false
+    },
+    {
+      "text": "or Energy Combat card and put it in your hand.",
+      "baseline": 1167.3,
+      "width": 824.7189999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "222c0c753ebcc2dcd2390540e58c10146339edc6c29fc2006b999eb636d8f045",
+      "sha256": "5d0a2925a9ab55634c61502d1bc95abb4c6a36b4ef94ed9d354f71c78ba4aa0c",
+      "bytes": 1486726,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d324405f1a697c200788294fb32cb453e0b985f5c1de0b55073305de49003832",
+      "sha256": "cdd01bfe8baebe80a13c791fa55eb668a0e525574209d6a4c3dcfc51ca2f2223",
+      "bytes": 5012820,
+      "native_png_pixel_match": true
+    }
+  }
+}

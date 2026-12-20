@@ -1,0 +1,94 @@
+{
+  "id": "lost-episodes-op51-dr-myuu",
+  "number": "OP51",
+  "svg_sha256": "8688e1b76a9648b5f2790e6620ba8e9724e3bd767b3b4d3ba138b41f03296eb6",
+  "art_sha256": "d60360cb62b04580801b81f7c5d7f735a6189b46ffdcdf57bbea6f125e71085e",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 615.7921555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT stages and 15 life cards. You may",
+      "baseline": 1108.3,
+      "width": 811.9300000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "convert any life cards of damage from this attack",
+      "baseline": 1167.3,
+      "width": 884.1070000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "to stages. If you do, banish life cards of damage",
+      "baseline": 1226.3,
+      "width": 852.6,
+      "icon_inline": false
+    },
+    {
+      "text": "from this attack instead of discarding them.",
+      "baseline": 1285.3,
+      "width": 784.2450000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      276.983,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      222.388,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fd303844061fcf8ff7ff2d9f84ff9923c419949c275262b1112f1bdffb76938b",
+      "sha256": "4318a33927007c5ff2d0d0d3a21e5ed5a1623b7c8b205688d71e3ddeeae022df",
+      "bytes": 1499246,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "72e2f0d173928e80f23e655db9f60555faa78775b5636f2d0ab26b634ce0b1d1",
+      "sha256": "382c68a5c06e0f083dc7192a4823cf7061daa1a47597ee1bd244fa741034dacb",
+      "bytes": 4830670,
+      "native_png_pixel_match": true
+    }
+  }
+}

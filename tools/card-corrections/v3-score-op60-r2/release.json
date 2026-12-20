@@ -1,0 +1,18 @@
+{
+  "sourceArchive": "Score-50-V3-Cel-Illustrations-OP60-R2-Codex.zip",
+  "archiveSha256": "08a335c44ce3383178f993cce958518c2491fff4c0184caa92122dd157caa252",
+  "parentCommit": "60947efa09febe78e7e9a51fa376a99b8786b136",
+  "sets": {
+    "Shadow Dragon Saga": 25,
+    "GT Atari Promos": 2,
+    "Baby Saga": 2,
+    "Lost Episodes Saga": 18,
+    "Judge Promos": 3
+  },
+  "catalogAdditions": "catalog-additions.json",
+  "codeAdditions": "append-deck-code-ids.json",
+  "assetManifest": "asset-manifest.json",
+  "sourceRoot": "tools/card-templates/v3/score-op60-r2",
+  "exports": 100,
+  "artworks": 50
+}

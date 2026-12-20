@@ -1,0 +1,54 @@
+{
+  "id": "lost-episodes-op49-at-attention-drill",
+  "number": "OP49",
+  "svg_sha256": "b4317db849513220ba97295e5c6166e1bb38c0f26a7dcf71e4455f80d1cad72c",
+  "art_sha256": "86d0efef4dfbe7873c82f916371dacc018f9d0d1e39e35e921ea3e0fab5bfd35",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. At the end of your Power",
+      "baseline": 1049.3,
+      "width": 671.398,
+      "icon_inline": false
+    },
+    {
+      "text": "Up Step, you may have any personality",
+      "baseline": 1108.3,
+      "width": 685.5590000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "gain X stages. X equals your MP's PUR.",
+      "baseline": 1167.3,
+      "width": 677.719,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b9e4147f57cb506c83428ea4136f8ea83948af37035a14c3a7287cb9f5e92c6b",
+      "sha256": "901462e93f4190f79c98a0e9857fdddbe63c574dbccb719c67c407fbc12b8fe7",
+      "bytes": 1325842,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b432bb83f1f11f8b3d723b4b553615be79369b21193660b858f3e7bf09ef2d14",
+      "sha256": "39428013212d23b513d18ce32f54c17a0bdec65384e125321bdb98b6ee6a0d33",
+      "bytes": 4582406,
+      "native_png_pixel_match": true
+    }
+  }
+}

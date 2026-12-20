@@ -1,0 +1,60 @@
+{
+  "id": "z-judge-j3-excessive-aggression",
+  "number": "J3",
+  "svg_sha256": "3853c7262140541f1ed33ed75aacfc335a7403069707c6180ecb148a64028887",
+  "art_sha256": "143c576bf8b49f624b1f8c020728288053c66784c71d1906e17351aec30075a6",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. If you played 3 attacks from 3",
+      "baseline": 1049.3,
+      "width": 771.75,
+      "icon_inline": false
+    },
+    {
+      "text": "different cards from your hand in 3 consecutive",
+      "baseline": 1108.3,
+      "width": 850.1990000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Attacker Attacks phases this Combat, discard",
+      "baseline": 1167.3,
+      "width": 814.723,
+      "icon_inline": false
+    },
+    {
+      "text": "the top 9 cards of your opponent's Life Deck.",
+      "baseline": 1226.3,
+      "width": 794.143,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c90c21ca45ac7abfb09c8669b444f13f74b9418747720073890fae971763eef6",
+      "sha256": "6cbbc3c9eb39b92a2b72d130b31dd8e996468bacd73f55c623c5a31c504836bf",
+      "bytes": 1477802,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f3349d3a15d052179ba12b18fcbb3963646b508c5626e9236297a8e99c82ce10",
+      "sha256": "b2363910bdf55d0a2710e9301411aa8a32cd3fe758b57a5636ea688ad19adc2f",
+      "bytes": 4999400,
+      "native_png_pixel_match": true
+    }
+  }
+}

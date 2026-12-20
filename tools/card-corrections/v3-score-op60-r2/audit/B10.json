@@ -1,0 +1,94 @@
+{
+  "id": "shadow-dragon-b10-straining-shenron-move",
+  "number": "B10",
+  "svg_sha256": "2f336d9794e4d03c6cbb7d89869bb2d14f17e9ecf835df5392b5ede431769518",
+  "art_sha256": "5008417f300fbeeb082b3217aaf540420b540f0093966bcf615d61f97f4802d3",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 2. Energy attack costing 5 stages.",
+      "baseline": 1049.3,
+      "width": 857.1121555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 stages and 13 life cards.",
+      "baseline": 1108.3,
+      "width": 626.9060000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "For each card in your discard pile with both",
+      "baseline": 1167.3,
+      "width": 770.9169999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "\"Straining\" and \"Move\" in the title, discard 1 of",
+      "baseline": 1226.3,
+      "width": 818.692,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent's Setups, Drills or Allies in play.",
+      "baseline": 1285.3,
+      "width": 818.545,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      344.175,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      398.77,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      344.175,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "820d6d94e6a94ea98f2699d9ca0de6b9d1dd4fba9f2fb3bd00fe0fe128c96dc7",
+      "sha256": "8d169f835b33ab390548d9f847a03fc9daf1f3fdeb6d0c9f72b8aa8375d31955",
+      "bytes": 1367632,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "db19d5bde65b7f5d3e0df131d84cdf8ed28c29e90ec9c11974f687c35323a400",
+      "sha256": "409644093c653a513c17560b1add3b078be09449c59b4e797a7e817d44e5c413",
+      "bytes": 4641298,
+      "native_png_pixel_match": true
+    }
+  }
+}

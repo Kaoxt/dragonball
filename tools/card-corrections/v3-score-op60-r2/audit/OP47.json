@@ -1,0 +1,48 @@
+{
+  "id": "lost-episodes-op47-consoling-drill",
+  "number": "OP47",
+  "svg_sha256": "d14d11d2020022231911e59ae70791eba1d7fa137838f2c57d31b787a1371d6d",
+  "art_sha256": "98def66da1c178ed0ac1392b72a579e1c1b0fec7453e855e24cc3efc32828819",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1. Whenever you Shift a card, all",
+      "baseline": 1049.3,
+      "width": 764.547,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent's personalities lose 2 stages.",
+      "baseline": 1108.3,
+      "width": 781.9419999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3bf42287815c30feabe7db0476b880b5ba0ea42bea8626499db729318aa55a95",
+      "sha256": "03d427b6d11fef0abfceb93bde8abe656512a1e8ad83fe9a636a8ea397f5e324",
+      "bytes": 1445138,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4ab52828d347c1e651bf7896239665b7f77e2bea9a1bbb9bc398d92831e1607a",
+      "sha256": "f3ef197e7503ba4035955536f33e582d2ec41f5e531ca95074f981b642b286e6",
+      "bytes": 4936722,
+      "native_png_pixel_match": true
+    }
+  }
+}

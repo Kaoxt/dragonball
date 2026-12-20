@@ -1,0 +1,82 @@
+{
+  "id": "gt-atari-a2-goku-golden-oozaru",
+  "number": "A2",
+  "svg_sha256": "39590046bc02735e3b1948e556cef48c93212e6b47d50cab18a4fb278b52651e",
+  "art_sha256": "412ffdc53eff833dcf7b80588b1639372709843716ea9e276372b8457deb751f",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When entering Combat, draw the top card",
+      "baseline": 1049.3,
+      "width": 803.8277499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "of your discard pile. If it is a Goku Named",
+      "baseline": 1108.3,
+      "width": 728.7280000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card, your attacks deal +5 stages this turn.",
+      "baseline": 1167.3,
+      "width": 765.2330000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      128.517,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      195.091,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      128.517,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "679704786ad204fb4de540cbfd8cbcdc95b9e3d053bc23a2e075af4c4232ef28",
+      "sha256": "9bd823819feaf12f9775e83da6b5f6fd9292ba5df0b981f0399f96c7c984a724",
+      "bytes": 1596310,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f3ebd838c55e49be41137fbbf3e3c1b5bb51c9720ef8421e5f108507b223b265",
+      "sha256": "8e333348487fdfd55db1e58fa77babf13646e4ac767b5bad6311b913c032d6b6",
+      "bytes": 5199334,
+      "native_png_pixel_match": true
+    }
+  }
+}

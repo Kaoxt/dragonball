@@ -1,0 +1,88 @@
+{
+  "id": "gt-atari-a1-gohan-ascended-super-saiyan",
+  "number": "A1",
+  "svg_sha256": "2e37852a78958206f7a5ce9919bdc084137e18c78d3f626208c1cc48c9db132b",
+  "art_sha256": "aaa1da467ff23f9ecd6788e3471e13d35f9039b6301ee0cdfc60e76b375ceea3",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: 18 stages.",
+      "baseline": 1049.3,
+      "width": 688.8511555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Your opponent discards a card from their hand.",
+      "baseline": 1108.3,
+      "width": 842.0160000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Search your discard pile for a Gohan",
+      "baseline": 1167.3,
+      "width": 644.9870000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Named card and put it in your hand.",
+      "baseline": 1226.3,
+      "width": 632.5410000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      185.858,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      240.405,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      185.858,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3317144ff6861b3e2762f1d01b4ddf240025206a33b574f8ecc043431358aaab",
+      "sha256": "b3a4ea0a8163c183128a0c89729cb4d4d31ee80acbd04bb5bbc636d656b016df",
+      "bytes": 1484866,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "26d925a547e2393dd23a38612f391dd7ba4a2ebcc9424e998bd90435f17e719b",
+      "sha256": "a80482b7a520fa3c83623b9d5ce4654d79d97af9a91cdde0654a6614654d0eb2",
+      "bytes": 4717986,
+      "native_png_pixel_match": true
+    }
+  }
+}

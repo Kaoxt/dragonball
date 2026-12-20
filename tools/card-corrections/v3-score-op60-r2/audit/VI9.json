@@ -1,0 +1,88 @@
+{
+  "id": "shadow-dragon-vi9-king-cold",
+  "number": "VI9",
+  "svg_sha256": "e3b0003ec5cd2c9b0b43211288f0c363229ea3c77b2322ee31103daff8722e58",
+  "art_sha256": "59d55a8309ff987e311386b909249a1b33de4bfe8d89aaae20d43985a30ec446",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When a card is discarded from your",
+      "baseline": 1049.3,
+      "width": 698.96775,
+      "icon_inline": true
+    },
+    {
+      "text": "opponent's hand, you may put a card",
+      "baseline": 1108.3,
+      "width": 652.4840000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "from your discard pile on the bottom",
+      "baseline": 1167.3,
+      "width": 649.789,
+      "icon_inline": false
+    },
+    {
+      "text": "of your Life Deck and gain 2 stages.",
+      "baseline": 1226.3,
+      "width": 634.0600000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      180.202,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      246.776,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      180.202,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 17,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "81c5751e7a30e3293a40cc86cee4a49ffbdd3837c5fca5c810d7583f487e6f40",
+      "sha256": "eb62b9441a9cc16c65b13aaf64ba91bd3c2f8beacff80eb4e6ee8e1e3ca44504",
+      "bytes": 1478364,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3175fec71b7bc2d433965ad7194509655e49ae5cb1bd62d3d8d99cf490bd3163",
+      "sha256": "dae7d74e33a51489f658ac3e8584189b5cbfbadfeb657738259ee86e99e2704f",
+      "bytes": 4811122,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "baby-v3-overwhelming-odds",
+  "number": "V3",
+  "svg_sha256": "0278204461d4ce858d62de59e9e466ad3efe43349950c660f39b55632383f173",
+  "art_sha256": "09223944beef79492f396cc669f7a72d4e098f5400b4f96a22ccedef99b59dcb",
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 3. For the rest of Combat, when your",
+      "baseline": 1049.3,
+      "width": 844.76,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent stops an attack performed by an Ally,",
+      "baseline": 1108.3,
+      "width": 841.771,
+      "icon_inline": false
+    },
+    {
+      "text": "they must discard a card from their Life Deck.",
+      "baseline": 1167.3,
+      "width": 818.0549999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0f3fe4bb3e1ee28c43de430fb831f1dcbbdc1cba279cbc9fdd1983c8bc9999e9",
+      "sha256": "6e50b31848ad962ef862c6ea3d7658b1d45b3f4bc69852d6a199a265f2ab60e5",
+      "bytes": 1550682,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3ba087ff35d3f399bba376c7853adb4f37573d99ba41c4a365c685febe28e932",
+      "sha256": "48c5ab32cec2f03f9173d2be742ad776504cae5130da68ffdc221c2a96a6ebd3",
+      "bytes": 5186714,
+      "native_png_pixel_match": true
+    }
+  }
+}
