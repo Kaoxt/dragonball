@@ -294,15 +294,19 @@ function startPracticeMatch() {
 }
 function cardHTML(c, owner, zone, onMat = false) {
   c = {...c, image: cardImage(c)};
-  const mine = owner === seat, available = mine && game?.players[owner]?.availableCards?.includes(`${zone}:${c.uid}`), key = `${owner}:${zone}:${c.uid}`, hidden = c.faceDown && !mine;
+  const mine = owner === seat, key = `${owner}:${zone}:${c.uid}`, hidden = c.faceDown && !mine;
+  const available = mine && game?.players[owner]?.availableCards?.includes(`${zone}:${c.uid}`) &&
+    (zone !== 'hand' || !handAttackRestriction(game, c));
   const landscape = (onMat && zone === 'location') ||
     ((onMat || zone === 'hand') && !hidden && landscapeCardIds.has(c.id));
   const defense = mine && zone === 'hand' && game?.pendingAttack?.owner !== seat ? defensePower(c, zone, game?.pendingAttack) : null;
   const response = defense?.outcome === 'blocked' ? 'Block' : defense?.outcome === 'reduced' ? 'Reduce' : '';
+  const canAttack = available && zone === 'hand' && (game.combatActor ?? game.turn) === seat && game.attackPreviews?.[c.uid];
+  const hint = response ? ' · Can ' + response.toLowerCase() + ' this attack' : canAttack ? ' · Can attack' : '';
   const orientation = landscape ? ` data-orientation="${onMat ? 'landscape' : 'sideways'}"` : '';
   const scouter = !hidden && (zone === 'mp' && game?.players[owner]?.personalities[game.players[owner].level-1]?.uid === c.uid || zone === 'allies' && onMat) ? scouterHTML(c, zone === 'mp' ? game.players[owner].stages : c.stages) : '';
   const position = onMat && Number.isFinite(Number(c.position?.x)) && Number.isFinite(Number(c.position?.y)) ? ` data-x="${esc(c.position.x)}" data-y="${esc(c.position.y)}"` : '';
-  return `<button class="card ${available ? 'is-available' : ''} ${response ? 'can-defend' : ''} ${c.rested ? 'rested' : ''} ${selected === key ? 'selected' : ''} ${hidden ? 'back' : ''} ${c.image && !hidden ? 'has-image' : ''}" data-card="${esc(key)}"${orientation}${position} ${mine && !['mp','mastery','sensei'].includes(zone) ? 'data-movable="true"' : ''} title="${esc(hidden ? 'Face-down card' : c.name)}" aria-label="${esc(hidden ? 'Face-down card' : c.name + (response ? ' · Can ' + response.toLowerCase() + ' this attack' : ''))}">${response ? `<span class="hand-defense-label">${response}</span>` : ''}${hidden ? '' : `${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer">` : ''}<strong>${esc(c.name)}</strong><small>${esc(c.id)}${c.faceDown ? ' · Face down' : ''}${c.rested ? ' · Used' : ''}${zone === 'allies' ? `<br>Stages: ${c.stages}` : ''}</small>${scouter}${zone === 'allies' && onMat ? `<span class="ally-stage-counter" aria-label="${c.stages} stages above zero">${powerIcon}<b>${c.stages}</b></span>` : ''}${c.image&&(c.faceDown||c.rested)?`<span class="card-state">${c.faceDown?'Face down':''}${c.rested?' · Used':''}</span>`:''}`}</button>`;
+  return `<button class="card ${available ? 'is-available' : ''} ${response ? 'can-defend' : canAttack ? 'can-attack' : ''} ${c.rested ? 'rested' : ''} ${selected === key ? 'selected' : ''} ${hidden ? 'back' : ''} ${c.image && !hidden ? 'has-image' : ''}" data-card="${esc(key)}"${orientation}${position} ${mine && !['mp','mastery','sensei'].includes(zone) ? 'data-movable="true"' : ''} title="${esc(hidden ? 'Face-down card' : c.name)}" aria-label="${esc(hidden ? 'Face-down card' : c.name + hint)}">${response ? `<span class="hand-defense-label">${response}</span>` : ''}${hidden ? '' : `${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer">` : ''}<strong>${esc(c.name)}</strong><small>${esc(c.id)}${c.faceDown ? ' · Face down' : ''}${c.rested ? ' · Used' : ''}${zone === 'allies' ? `<br>Stages: ${c.stages}` : ''}</small>${scouter}${zone === 'allies' && onMat ? `<span class="ally-stage-counter" aria-label="${c.stages} stages above zero">${powerIcon}<b>${c.stages}</b></span>` : ''}${c.image&&(c.faceDown||c.rested)?`<span class="card-state">${c.faceDown?'Face down':''}${c.rested?' · Used':''}</span>`:''}`}</button>`;
 }
 function zoneHTML(p, owner, zone) {
   const data = p.zones[zone], hidden = !Array.isArray(data), count = hidden ? data.count : data.length;
