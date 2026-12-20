@@ -17,13 +17,14 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
   function selectDiscard(value, fromDrop = false) {
     if (!discard?.eligible.has(value)) return;
     if (selected.has(value)) {
-      if (!fromDrop) selected.delete(value);
+      if (fromDrop) return;
+      selected.delete(value);
     } else if (discard.max === 1) {
       selected.clear();
       selected.add(value);
     } else if (selected.size < discard.max) selected.add(value);
-    discard.status.textContent = selected.size + ' of ' + discard.max + ' selected';
-    discard.confirm.disabled = selected.size !== discard.max;
+    else return;
+    discard.refresh(selected.has(value));
     markHand();
   }
   let currentId = null,
@@ -82,14 +83,42 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
       const label = document.createElement('strong');
       label.textContent = 'Discard Here';
       description.textContent = 'Drag or select ' + power.max + (power.max === 1 ? ' card' : ' cards') + ' from your hand.';
+      const preview = document.createElement('ul');
+      preview.className = 'discard-preview';
+      preview.setAttribute('aria-label', 'Cards selected for discard');
+      const footer = document.createElement('div');
+      footer.className = 'discard-footer';
       const status = document.createElement('small');
-      status.textContent = selected.size + ' of ' + power.max + ' selected';
       const confirm = document.createElement('button');
       confirm.type = 'submit'; confirm.textContent = 'Confirm Discard';
-      confirm.disabled = selected.size !== power.max;
       confirm.onclick = () => { if (!confirm.disabled) answer([...selected]); };
-      discard = {id, max: power.max, eligible: new Set(options.filter(o => !o.disabled).map(o => o.value)), status, confirm};
-      panel.replaceChildren(icon, label, description, status, confirm);
+      const eligible = new Map(options.filter(o => !o.disabled).map(o => [o.value, o]));
+      for (const value of selected) if (!eligible.has(value)) selected.delete(value);
+      function refresh(revealLatest = false) {
+        const items = [];
+        for (const value of selected) {
+          const option = eligible.get(value);
+          const item = document.createElement('li');
+          const src = option.card && imageFor(option.card);
+          if (src) {
+            const img = document.createElement('img');
+            img.alt = option.label;
+            img.onerror = () => { item.textContent = option.label; };
+            img.src = src;
+            item.append(img);
+          } else item.textContent = option.label;
+          items.push(item);
+        }
+        preview.replaceChildren(...items);
+        preview.hidden = selected.size === 0;
+        if (revealLatest) preview.scrollLeft = preview.scrollWidth;
+        status.textContent = selected.size + ' of ' + power.max + ' selected';
+        confirm.disabled = selected.size !== power.max;
+      }
+      discard = {id, max: power.max, eligible, refresh};
+      footer.append(status, confirm);
+      panel.replaceChildren(icon, label, description, preview, footer);
+      refresh();
       markHand();
       return;
     }

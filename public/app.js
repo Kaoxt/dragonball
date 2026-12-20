@@ -4,7 +4,7 @@ import {setupMatchResults} from './arena-results.js?v=20261209-ink-portraits';
 import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20261209';
 import {setupMatchup} from './arena-matchup.js?v=20261220-versus-names';
 import {scouterHTML} from './arena-scouter.js?v=20261209-right-rail';
-import {setupTablePowerChoices} from './arena-powers.js?v=20261215-playmat';
+import {setupTablePowerChoices} from './arena-powers.js?v=20261220-discard-preview';
 import {cardViewImage} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck} from './decks/store.js';
