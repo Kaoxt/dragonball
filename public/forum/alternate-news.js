@@ -10,7 +10,8 @@ export function articleInFeed(root, id) {
 function storyImage(article, upload, {sizes, lead = false, eager = lead, fallback = false, thumbnail}) {
   const source = storyImageSource(article.id, upload?.getAttribute('src'), fallback);
   if (!source) return null;
-  const image = thumbnail?.getAttribute('src') === source ? thumbnail : new Image();
+  // Keep the feed image in its card when the reader returns from the discussion.
+  const image = thumbnail?.getAttribute('src') === source ? thumbnail.cloneNode(false) : new Image();
   image.alt = fallback ? '' : upload?.alt || '';
   image.decoding = 'async';
   image.loading = eager ? 'eager' : 'lazy';
@@ -52,6 +53,8 @@ function storyCard(article, {rich, date}, featured, lead = false, eager = lead) 
   link.append(storyImage(article, upload, {sizes, lead, eager, fallback:true}));
   link.append(heading);
   if (featured) {
+    const card = document.createElement('article');
+    card.className = 'latest-feature';
     const meta = document.createElement('div');
     meta.className = 'latest-story-meta';
     const published = article.created_at ? new Date(article.created_at) : null;
@@ -74,7 +77,15 @@ function storyCard(article, {rich, date}, featured, lead = false, eager = lead) 
       author.textContent = article.author;
       meta.append(author);
     }
-    if (meta.childElementCount) link.append(meta);
+    const comments = document.createElement('a');
+    const count = article.reply_count ?? 0;
+    comments.className = 'latest-comment-link';
+    comments.href = link.pathname + '?comments=1';
+    comments.textContent = count + (count === 1 ? ' Comment' : ' Comments');
+    comments.setAttribute('aria-label', comments.textContent + ' on ' + article.title);
+    meta.append(comments);
+    card.append(link, meta);
+    return card;
   }
   return link;
 }
@@ -153,9 +164,9 @@ function bindCarousel(carousel, signal) {
 }
 
 export function fillLatestStories(track, articles, helpers) {
-  const previous = [...track.children].map(link=>feedArticles.get(link));
+  const previous = [...track.querySelectorAll('a.latest-story')].map(link=>feedArticles.get(link));
   if (articles.length && articles.length === previous.length && articles.every((article,index) =>
-    previous[index] && ['id','body','title','created_at','author'].every(key=>article[key] === previous[index][key]))) return;
+    previous[index] && ['id','body','title','created_at','author','reply_count'].every(key=>article[key] === previous[index][key]))) return;
   const wide = matchMedia('(min-width: 1001px), (min-width: 900px) and (orientation: landscape)').matches;
   track.replaceChildren(...articles.map((article,index)=>storyCard(article, helpers, true, index === 0, index < (wide ? 3 : 2))));
   if (!articles.length) track.textContent = 'No news posts yet.';

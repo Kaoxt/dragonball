@@ -243,9 +243,10 @@ body.arena-table-page dialog :is(#move-selected, #deck-form button[type="submit"
 
 /* One card view contains both the interactive artwork and its game controls. */
 body.arena-table-page #card-zoom {
-  width: min(960px, 96vw); max-height: 92dvh; padding: 16px 20px 24px;
+  width: min(960px, 96vw); max-height: 92dvh; scrollbar-width:none; padding: 16px 20px 24px;
   border: 1px solid var(--arena-border); border-radius: 18px; background: #191919;
 }
+.arena-table-page #card-zoom::-webkit-scrollbar {display:none}
 .arena-table-page #close-card-zoom {margin: 0 0 4px auto}
 .arena-card-layout {display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(220px, 1fr); align-items: center; gap: 28px}
 .arena-table-page #card-zoom .card-motion-view {--card-motion-height: 70dvh; align-self: center}
@@ -441,7 +442,7 @@ body.arena-table-page.at-table .turn-bar {padding: 8px 10px; gap: 8px}
   .arena-table-page .shared-playmat .player-field:not(.opponent) .counter > span {flex-basis: 55%; text-align: right}
 }
 
-/* Masteries need only their artwork and available power buttons. */
+/* Frameless card previews keep the artwork and its available actions together. */
 body.arena-table-page #card-zoom.table-card-preview {
   --preview-card-width:min(calc(100% - clamp(56px,12vw,64px)),42.857dvh,calc((92dvh - 130px) * .714286));
   width:min(520px,96vw);box-sizing:border-box;padding:6px 12px 14px;
@@ -812,7 +813,7 @@ body.arena-table-page .shared-playmat .player-identity .hand-size{display:inline
 html[data-site-design=v2] body.arena-table-page #close-card-zoom{display:grid;place-items:center;width:40px;height:40px;padding:6px;color:#fff;background:none;border:0;box-shadow:none;border-radius:0}
 html[data-site-design=v2] body.arena-table-page .table-card-preview #close-card-zoom{
   width:50px!important;height:50px!important;padding:4px!important;margin:0 max(0px,calc((100% - var(--preview-card-width)) / 2)) 4px auto;
-  color:#fa3954!important;filter:drop-shadow(0 1px 2px #130406);
+  color:#fff!important;filter:drop-shadow(0 1px 2px #130406);
 }
 .table-card-preview #close-card-zoom .site-close-icon{display:none!important}
 .table-card-preview #close-card-zoom::before{
