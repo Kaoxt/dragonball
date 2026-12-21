@@ -2,12 +2,13 @@ import {renderGatefoldDetail} from './cards/gatefold-detail.js';
 import {characterHTML, styleCharacterPortraits, powerIcon} from './arena-character.js?v=20261212-power-bar';
 import {setupMatchResults} from './arena-results.js?v=20261209-ink-portraits';
 import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20261209';
+import {printedAlignment} from './arena-setup-rules.js?v=20261208-coin-flip';
 import {setupMatchup} from './arena-matchup.js?v=20261220-versus-names';
 import {scouterHTML} from './arena-scouter.js?v=20261209-right-rail';
 import {setupTablePowerChoices} from './arena-powers.js?v=20261220-discard-preview';
 import {cardViewImage} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
-import {readDecks, exportDeck} from './decks/store.js';
+import {readDecks, exportDeck, count as countCards} from './decks/store.js';
 import { practiceDeck, playtestDeck } from './practice-deck.js?v=20261214-computer';
 import { attackPower, cardPlayPlan, defensePower, handAttackRestriction } from './card-play.js?v=20261206-card-effects';
 import { setupCombatResponse } from './arena-combat.js?v=20261220-notices';
@@ -39,10 +40,12 @@ if (playmat) new ResizeObserver(([entry]) => {
   // Keep the far edge at a consistent inset as the table grows during play.
   if (height) playmat.style.setProperty('--mat-perspective', `${Math.max(1500, height * 2.5)}px`);
 }).observe(playmat);
-// Leave room below the hand when the local player’s name wraps.
+// Reserve the local badge's actual footprint, including when the name wraps.
 const selfPanelSize = new ResizeObserver(([entry]) => {
   const height = entry.borderBoxSize?.[0]?.blockSize ?? entry.target.offsetHeight;
+  const width = entry.borderBoxSize?.[0]?.inlineSize ?? entry.target.offsetWidth;
   playmat.style.setProperty('--self-panel-height', `${height}px`);
+  playmat.style.setProperty('--self-panel-width', `${width}px`);
 });
 const renderCombat = setupCombatResponse(send, () => $('switch-seat').click(), cardImage);
 const powerChoices = setupTablePowerChoices(send, () => $('switch-seat').click(), cardImage);
@@ -103,6 +106,7 @@ function returnToLobby() {
   $('search-panel').hidden = true;
   document.querySelectorAll('dialog[open]').forEach(dialog => dialog.close());
   document.body.classList.remove('at-table'); status('Online card game');
+  refreshLobbyDecks();
 }
 async function resumeTable(id) {
   const attempt = ++resumeAttempt;
@@ -144,6 +148,11 @@ function restoreTable() {
     } catch { returnToLobby(); toast('The saved practice game could not be restored.'); }
   }
 }
+// The computer plays the saved main deck as built, without optional pregame swaps.
+// A human controlling either seat still gets the normal Sensei dialog.
+function canAutoReady(table, index) {
+  return table.players[index].alignment && ((computerPlaying() && index === 1) || !needsSenseiChoice(table,index));
+}
 function send(action, owner = seat) {
   if (practiceGame) {
     try {
@@ -151,7 +160,7 @@ function send(action, owner = seat) {
       act(next, owner, action);
       const other = 1 - owner;
       if (action.type === 'ready' && next.status === 'setup' && !next.players[other].ready &&
-          next.players[other].alignment && !needsSenseiChoice(next,other)) act(next,other,{type:'ready'});
+          canAutoReady(next,other)) act(next,other,{type:'ready'});
       practiceGame = next; game = view(next, seat); render(); return true;
     } catch (e) { toast(e.message); return false; }
   } else if (socket?.readyState === WebSocket.OPEN && connected) socket.send(JSON.stringify(action));
@@ -268,12 +277,20 @@ setInterval(() => { if (socket?.readyState === WebSocket.OPEN) socket.send('ping
 function practice() {
   // Validate before leaving the lobby; a bad saved deck must not create a broken table.
   const next = newGame();
+  const opponent = selectedComputerDeck();
+  if (!opponent) { $('computer-deck').focus(); return; }
   try {
     const deck = $('lobby-deck').value === '@practice' ? playtestDeck() : selectedLobbyDeck() || playtestDeck();
     next.computerSeat = 1;
     addPlayer(next, 'practice-a', arenaProfile?.displayName || arenaProfile?.username || $('name').value || 'You', arenaProfile?.avatarUrl);
     addPlayer(next, 'practice-b', 'Computer');
-    act(next, 0, {type:'load',deck}); act(next, 1, {type:'load',deck:playtestDeck(true)}); act(next, 0, {type:'start'});
+    act(next, 0, {type:'load',deck});
+    act(next, 1, {type:'load',deck:opponent});
+    act(next, 0, {type:'start'});
+    const computer = next.players[1];
+    if (!computer.alignment) {
+      act(next, 1, {type:'alignment', alignment:printedAlignment(computer.personalities[0]) || 'villain'});
+    }
   } catch (e) { return toast(e.message); }
   resumeAttempt++; intentional = true; disconnect(); room = ''; location.hash = ''; seat = 0; pendingLobbyLoad = null;
   practiceGame = next; game = view(practiceGame, seat); selected = null; practiceStatus(); render();
@@ -484,8 +501,7 @@ function setupHTML(p) {
   const options=p.alignmentOptions||[];
   const alignment = options.length>1&&!p.ready?`<label>Alignment<select id="alignment-choice"><option value="" ${!p.alignment?'selected':''} disabled>Choose…</option>${options.map(value=>`<option value="${value}" ${p.alignment===value?'selected':''}>${value[0].toUpperCase()+value.slice(1)}</option>`).join('')}</select></label>`:'';
   const needsCards = needsSenseiChoice(game,seat);
-  const canStartPractice = practiceGame && game.players.every((player,i) =>
-    player.ready || (player.alignment && !needsSenseiChoice(game,i)));
+  const canStartPractice = practiceGame && game.players.every((player,i) => player.ready || canAutoReady(game,i));
   if (canStartPractice) return alignment + '<button id="start-practice-match" class="arena-command">Start</button>';
   if (p.ready) return '<span role="status">Waiting for opponent</span>';
   return alignment + `<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>${needsCards?'Choose Sensei Cards':'Start'}</button>`;
@@ -570,6 +586,7 @@ function render() {
   matchup.render(game, seat);
   combatNotices.sync(game, seat);
   $('concede').disabled = !playing;
+  playmat.style.setProperty('--hand-count', p.zones.hand.length);
   arenaHand.render(p.zones.hand, seat, cardHTML);
   powerChoices.markHand();
   layoutDiscardTarget();
@@ -843,10 +860,12 @@ function positionHandTarget(target, makeRoom, mat = null) {
   window.scrollBy(0, handRect.top - topEdge - Math.min(viewportHeight * .64, viewportHeight - 100));
   handRect = hand.getBoundingClientRect();
  }
- const width = Math.min(620, viewportWidth - 32, handRect.width);
+ // Keep play and discard targets centered on the full row even beside a player badge.
+ const row = hand.parentElement?.getBoundingClientRect() || handRect;
+ const width = Math.min(620, viewportWidth - 32, row.width);
  const bottom = Math.min(handRect.top - 18, topEdge + viewportHeight * .8);
  const height = Math.min(340, Math.max(72, bottom - topEdge - 14));
- const left = Math.max(leftEdge + 16, Math.min(leftEdge + viewportWidth - width - 16, handRect.left + (handRect.width - width) / 2));
+ const left = Math.max(leftEdge + 16, Math.min(leftEdge + viewportWidth - width - 16, row.left + (row.width - width) / 2));
  const bounds = mat?.getBoundingClientRect();
  target.style.left = (left - (bounds?.left || 0)) + 'px';
  target.style.top = (Math.max(topEdge + 12, bottom - height) - (bounds?.top || 0)) + 'px';
@@ -1034,18 +1053,55 @@ function selectedLobbyDeck() {
     if(!lobbyDeck)throw Error('Import your deck again before starting.');
     return validatedDeck(lobbyDeck);
   }
+  return savedLobbyDeck(key);
+}
+function savedLobbyDeck(key) {
   const deck=lobbyDecks.find(d=>d.id===key);
   if(!deck)throw Error('Choose a saved deck again.');
   const last=deck.personalities.findLastIndex(Boolean);
   if(last<2||deck.personalities.slice(0,last+1).some(c=>!c))throw Error('Complete consecutive Main Personality levels in the deck builder first.');
   return validatedDeck(exportDeck(deck));
 }
+function selectedComputerDeck() {
+  const select=$('computer-deck'), hint=$('computer-deck-status');
+  try {
+    const useDefault=select.value==='@practice';
+    const deck=useDefault ? playtestDeck(true) : savedLobbyDeck(select.value);
+    select.removeAttribute('aria-invalid');
+    if (useDefault) {
+      hint.textContent=lobbyDecks.length ? 'Choose a deck from My Decks to play against.' : 'Save a deck in Deck Builder to play against it here.';
+    } else {
+      const size=countCards(deck.cards);
+      hint.textContent=[deck.personalities[0].name, deck.tokui, size+' Life Deck '+(size===1?'card':'cards')].filter(Boolean).join(' · ');
+    }
+    return deck;
+  } catch (error) {
+    select.setAttribute('aria-invalid','true');
+    hint.textContent=error.message;
+    return null;
+  }
+}
+function refreshComputerDecks(previous) {
+  const select=$('computer-deck');
+  select.replaceChildren(new Option('Vegeta · Practice Deck','@practice'));
+  if (lobbyDecks.length) {
+    const group=document.createElement('optgroup');
+    group.label='My Decks';
+    for(const deck of lobbyDecks) group.append(new Option(deck.name || 'Untitled deck',deck.id));
+    select.append(group);
+  }
+  select.value=previous;
+  selectedComputerDeck();
+}
+$('computer-deck').onchange=selectedComputerDeck;
 async function refreshLobbyDecks() {
-  const request=++lobbyDeckRequest, select=$('lobby-deck'), previous=select.value;
+  const request=++lobbyDeckRequest, select=$('lobby-deck');
   try {
     const decks=await savedArenaDecks();
     if(request!==lobbyDeckRequest)return;
+    const previous=select.value;
     lobbyDecks=decks;
+    refreshComputerDecks($('computer-deck').value);
     select.replaceChildren(new Option('Choose a deck…',''),new Option('Practice Deck','@practice'));
     for(const deck of decks)select.add(new Option(deck.name||'Untitled deck',deck.id));
     if(lobbyDeck)select.add(new Option(lobbyDeck.name||'Imported deck','@imported'));
@@ -1141,4 +1197,4 @@ async function loadArenaProfile() {
 }
 loadArenaProfile();refreshLobbyDecks();
 window.addEventListener('dragon:auth-signed-in',()=>{loadArenaProfile();refreshLobbyDecks();});
-window.addEventListener('dragon:auth-signed-out',()=>{lobbyDecks=[];lobbyDeck=null;$('lobby-deck').replaceChildren(new Option('Choose a deck…',''),new Option('Practice Deck','@practice',true,true));refreshLobbyDecks();});
+window.addEventListener('dragon:auth-signed-out',()=>{lobbyDecks=[];lobbyDeck=null;refreshComputerDecks('@practice');$('lobby-deck').replaceChildren(new Option('Choose a deck…',''),new Option('Practice Deck','@practice',true,true));refreshLobbyDecks();});
