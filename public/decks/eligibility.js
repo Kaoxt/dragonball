@@ -110,7 +110,10 @@ export function startsInSenseiDeck(card) {
   const current = currentCard(card);
   // Preserve existing saved decks for earlier releases.
   return requiresFusion(card) || (current?.senseiDeckOnly === true &&
-    (current.set === 'Cosmic Anthology' || current.id === 'shadow-dragon-t4-old-school-beatdown'));
+    (current.set === 'Cosmic Anthology' || current.id === 'shadow-dragon-t4-old-school-beatdown' ||
+     current.id === 'collectors-tin-1-majin-buu-s-loogie' ||
+     current.id === 'grand-kai-invitational-gki1-you-re-invited' ||
+     current.id === 'miscellaneous-z-promos-cb1-power-of-cookies'));
 }
 function placementError(card, destination) {
   const current = currentCard(card);

@@ -9,6 +9,7 @@ const aliases = new Map(Object.entries({
   'dende the unlikely hero':'dende', 'dodoria in flight':'dodoria', 'dodoria the mocking':'dodoria',
   'frieza the conqueror':'frieza', 'frieza the cyborg':'frieza', 'frieza the master':'frieza', 'frieza the monster':'frieza',
   'gohan empowered':'gohan', 'goku on namek':'goku', 'super saiyan goku':'goku',
+  'super saiyan gohan':'gohan', 'super saiyan vegeta':'vegeta',
   'jeice attacks':'jeice', 'jeice with style':'jeice', 'krillin enraged':'krillin', 'krillin on namek':'krillin',
   'nail inspired':'nail', 'nail the namekian':'nail', 'nail the namekian hero':'nail',
   'nappa restored':'nappa', 'piccolo enraged':'piccolo', 'piccolo the trained':'piccolo', 'raditz restored':'raditz',

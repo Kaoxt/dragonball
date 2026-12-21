@@ -2,6 +2,10 @@
 // Index 0 is zero; index 1 is the first printed power stage above zero.
 // Practice placeholders deliberately use the chart of their displayed artwork.
 const charts = {
+  "capsule-corp-power-pack-2-cp31-king-kai-the-mentor": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
+  "colossal-redemption-cr1-mr-popo": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
+  "colossal-redemption-cr2-mr-popo": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
+  "colossal-redemption-cr3-mr-popo": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
   "cosmic-anthology-ca1-supreme-west-kai": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
   "cosmic-anthology-ca2-supreme-west-kai": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
   "cosmic-anthology-ca3-supreme-west-kai": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
