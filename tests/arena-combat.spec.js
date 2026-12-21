@@ -5,42 +5,53 @@ import {catalog} from '../public/cards/catalog.js';
 test('two seats see combat reveals and a defender can keep a block, reconnect, and play it later', async ({browser, baseURL}) => {
   test.setTimeout(75000);
   const host = await browser.newPage({baseURL, viewport:{width:1120,height:840}});
-  const guest = await browser.newPage({baseURL, viewport:{width:390,height:844}, reducedMotion:'reduce'});
+  const guest = await browser.newPage({baseURL, viewport:{width:390,height:844}});
   const pages = [host, guest];
   try {
+    // Private matches use a manual defender draw. Seed that hand through
+    // the local room's normal action so the Worker deals real, private cards.
+    let defender;
+    await guest.routeWebSocket('**/api/room/*/socket', socket => { defender = socket.connectToServer(); });
     for (const page of pages) await page.goto('/arena/');
+    for(const [i,page] of pages.entries()) {
+      const deck = practiceDeck(!!i);
+      const id = i ? 'frieza-p9-red-blocking-hand' : 'saiyan-006-red-lunge-punch';
+      deck.cards = [{...catalog.find(c=>c.id===id),qty:12}];
+      await page.locator('#lobby-import').click();
+      await page.locator('#deck-text').fill(JSON.stringify(deck));
+      await page.locator('#deck-form button[type=submit]').click();
+    }
     await host.locator('#name').fill('Goku'); await host.locator('#create').click();
     await expect(host).toHaveURL(/#[a-f0-9]{32}$/);
     const room = new URL(host.url()).hash.slice(1);
     await guest.locator('#name').fill('Vegeta'); await guest.locator('#room-code').fill(room);
     await guest.locator('#join-form button').click();
-    for(const [i,page] of pages.entries()) {
-      const deck = practiceDeck(!!i);
-      const id = i ? 'frieza-p9-red-blocking-hand' : 'saiyan-006-red-lunge-punch';
-      deck.cards = [{...catalog.find(c=>c.id===id),qty:4}];
-      await page.locator('#open-deck').click();
-      await page.locator('#deck-text').fill(JSON.stringify(deck));
-      await page.locator('#deck-form button[type=submit]').click();
-    }
     await host.locator('[data-action=start]').click();
     for (const page of pages) await page.locator('[data-action=ready]').click();
-    for (const page of pages) await page.locator('[data-action=draw3]').click();
+    await host.getByRole('button',{name:'Continue', exact:true}).click();
+    await host.getByRole('button',{name:'Enter Combat', exact:true}).click();
+    await expect(guest.locator('#turn-bar .phase-name')).toHaveText('Attack');
+    defender.send(JSON.stringify({type:'draw',count:3}));
     await expect(guest.locator('#hand .card')).toHaveCount(3);
-    await expect(host.locator('#hand .arena-draw-pending')).toHaveCount(0,{timeout:15000});
+    for (const page of pages) {
+      await expect(page.locator('#arena-combat-notice')).toBeHidden();
+      await expect(page.locator('#arena-draw-layer')).toBeHidden({timeout:15000});
+    }
     let forecast;
     const attack = async () => {
-      await host.locator('#hand .card').first().click();
+      await host.locator('#hand .can-attack').first().press('Enter');
       forecast = (await host.locator('#inspect .attack-damage-preview').innerText()).replace('If unblocked · ', 'Damage · ');
-      await host.getByRole('button',{name:'Use physical attack', exact:true}).click();
+      await host.locator('#close-card-zoom').click();
+      await host.locator('#hand .can-attack').first().press('Shift+Enter');
     };
     await attack();
-    await expect(host.locator('#arena-play-reveal[data-combat=attack] #arena-play-reveal-name')).toHaveText('Red Lunge Punch');
+    await expect(host.locator('#combat-response-status')).toHaveText('Waiting for Vegeta');
+    await expect(host.locator('#arena-play-reveal-name')).toHaveText('Red Lunge Punch');
     await expect(host.locator('#arena-play-reveal-destination')).toHaveText(forecast);
     await expect(guest.locator('#combat-response-art')).toBeVisible();
     await expect(guest.locator('#arena-play-reveal')).toBeHidden();
-    await expect(host.locator('#combat-response-status')).toHaveText('Waiting for Vegeta');
     await expect(host.locator('#choose-defense')).toBeHidden();
-    await expect(guest.locator('[data-action=damage]')).toBeDisabled();
+    await expect(guest.locator('[data-action=damage]')).toHaveCount(0);
     await guest.locator('#choose-defense').click();
     await expect(guest.locator('.defense-option')).toHaveCount(3);
     await guest.locator('#defense-close').click();
@@ -49,13 +60,13 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
     for(const page of pages) await expect(page.locator('#combat-response')).toBeHidden();
     await expect(guest.locator('#hand .card')).toHaveCount(3);
     await expect(host.locator('#log')).toContainText('took the hit from Red Lunge Punch');
-    await expect(guest.locator('[data-action=damage]')).toBeEnabled();
+    await guest.locator('[data-action=passAttack]').click();
     await attack();
     await expect(guest.locator('#combat-response')).toBeVisible();
     await guest.reload();
     await expect(guest.locator('#combat-response-name')).toHaveText('Red Lunge Punch');
     await expect(guest.locator('#arena-play-reveal')).toBeHidden();
-    await guest.locator('#hand .card').first().click();
+    await guest.locator('#hand .can-defend').first().press('Enter');
     await guest.getByRole('button',{name:'Block with this card',exact:true}).click();
     for(const page of pages) {
       await expect(page.locator('#arena-play-reveal[data-combat=block] #arena-play-reveal-name')).toHaveText('Red Blocking Hand');

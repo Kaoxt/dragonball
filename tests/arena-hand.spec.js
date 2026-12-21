@@ -7,7 +7,7 @@ test.beforeEach(async ({page}) => {
   await page.route('**/assets/cards/**', r => r.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="1484"><rect width="1060" height="1484" fill="#803042"/></svg>'}));
 });
 
-test('a finger can preview every card in a visible hand without opening or playing one', async ({page,browserName}) => {
+test('swiping browses the hand while holding or tapping enlarges the chosen card', async ({page,browserName}) => {
   await page.goto('/arena/');
   await page.locator('#practice').click();
   await page.locator('#start-practice-match').click();
@@ -41,16 +41,24 @@ test('a finger can preview every card in a visible hand without opening or playi
     expect(Math.abs(await hand.evaluate(el => el.scrollLeft) - before)).toBeLessThan(2);
     await expect(slots).toHaveCount(3);
   }
+  const middle = slots.nth(1).locator('button');
+  const zoom = page.locator('#card-zoom');
+  const touch = {pointerType:'touch',pointerId:8,isPrimary:true,button:0,clientX:centers[1].x,clientY:centers[1].y};
+  if(cdp) await cdp.send('Input.dispatchTouchEvent', {type:'touchStart', touchPoints:[centers[1]]});
+  else await middle.dispatchEvent('pointerdown', {...touch,buttons:1});
+  await expect(zoom).toBeVisible();
+  await expect(zoom).toHaveAccessibleName(await middle.getAttribute('title'));
   if(cdp) {
-    await cdp.send('Input.dispatchTouchEvent', {type:'touchStart', touchPoints:[centers[1]]});
-    await page.waitForTimeout(350);
     await cdp.send('Input.dispatchTouchEvent', {type:'touchEnd', touchPoints:[]});
-    await expect(page.locator('#card-zoom')).toBeHidden();
-    await expect(hand).not.toHaveAttribute('data-hand-preview', '');
     await cdp.detach();
-  }
+  } else await middle.dispatchEvent('pointerup', touch);
+  await expect(zoom).toBeVisible();
+  await expect(hand).not.toHaveAttribute('data-hand-preview', '');
+  await expect(slots).toHaveCount(3);
+  await page.locator('#close-card-zoom').click();
   await page.touchscreen.tap(centers[1].x, centers[1].y);
-  await expect(page.locator('#card-zoom')).toBeVisible();
+  await expect(zoom).toBeVisible();
+  await expect(zoom).toHaveAccessibleName(await middle.getAttribute('title'));
 });
 
 test('the default board lifts the selected card slightly inside the bottom fan', async ({page}) => {
@@ -181,8 +189,29 @@ test('play an attack directly from the hand or use the orange combat Pass', asyn
   await expect(commands).toHaveCSS('background-color','rgb(243, 102, 43)');
   const card=page.locator('#hand .card'), rect=await card.boundingBox();
   const x=rect.x+rect.width/2,y=rect.y+rect.height/3;
+  await page.mouse.move(x,y);await page.mouse.down();
+  const zoom=page.locator('#card-zoom');
+  await expect(zoom).toBeVisible();
+  await page.mouse.up();
+  await expect(zoom).toHaveClass(/table-card-preview/);
+  await expect(zoom).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
+  await expect(zoom.locator('#inspect')).toHaveText('If unblocked · 2 life cards');
+  await expect(zoom.locator('#inspect :is(button,select,label,h2,.inspect-meta)')).toHaveCount(0);
+  const image=await zoom.locator('#card-zoom-image').boundingBox();
+  const damage=await zoom.locator('.attack-damage-preview').boundingBox();
+  const close=zoom.locator('#close-card-zoom');
+  const cross=await close.boundingBox();
+  expect(cross.width).toBeGreaterThan(44);
+  expect(Math.abs(cross.x+cross.width-image.x-image.width)).toBeLessThan(1.5);
+  expect(await close.evaluate(el=>getComputedStyle(el,'::before').maskImage))
+    .toBe(await page.locator('html').evaluate(el=>getComputedStyle(el).getPropertyValue('--nav-close-shape').trim()));
+  expect(damage.y).toBeGreaterThanOrEqual(image.y+image.height-1);
+  expect(damage.y+damage.height).toBeLessThan(844);
+  await page.locator('#close-card-zoom').click();
+  await expect(card).toHaveCount(1);
   await page.mouse.move(x,y);await page.mouse.down();await page.mouse.move(x,y-45,{steps:5});
   const target=page.locator('#arena-play-target');await expect(target).toBeVisible();
+  await expect(target.locator('#play-target-damage')).toHaveText('If unblocked · 2 life cards');
   const drop=await target.boundingBox();
   await page.mouse.move(drop.x+drop.width/2,drop.y+drop.height/2);await page.mouse.up();
   await expect.poll(()=>page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.pendingAttack?.name)).toBe('Red Energy Disk');
@@ -224,7 +253,9 @@ test('the hand marks only legal attacks in red while the player has combat prior
   }
   await attacks.first().focus();
   await page.keyboard.press('Enter');
-  await page.getByRole('button', {name:'Use physical attack', exact:true}).click();
+  await expect(page.locator('#inspect')).toHaveText('If unblocked · 1 life card');
+  await page.keyboard.press('Escape');
+  await attacks.first().press('Shift+Enter');
   await expect(page.locator('#combat-response')).toBeVisible();
   await expect(hand.getByRole('button', {name:'Red Headbutt', exact:true})).toHaveCount(1);
   await expect(attacks).toHaveCount(0);
@@ -246,6 +277,13 @@ test('discard down previews exactly the selected hand cards before confirmation'
   await expect(hand).toHaveCount(3);
   const art = await hand.locator('img').evaluateAll(images => images.map(img => img.src));
   const kept = await hand.nth(1).getAttribute('data-card');
+  await hand.last().scrollIntoViewIfNeeded();
+  const last = await hand.last().boundingBox();
+  await page.mouse.move(last.x+last.width*.7, last.y+last.height*.4);
+  await page.mouse.down();
+  await expect(page.locator('#card-zoom')).toBeVisible();
+  await page.mouse.up();
+  await page.locator('#close-card-zoom').click();
   await expect(previews).toHaveCount(0);
   await hand.nth(0).press('Enter');
   await expect(previews).toHaveCount(1);

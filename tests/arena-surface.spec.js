@@ -45,9 +45,11 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   }
   await intro.screenshot({path:testInfo.outputPath(`matchup-brush-${viewport.width}.png`),animations:'disabled'});
   for(const name of await intro.locator('.matchup-banner strong').all()){
-    await expect(name).toHaveCSS('text-transform','none');
+    await expect(name).toHaveCSS('text-transform','uppercase');
+    await expect(name).toHaveCSS('font-family',/Lalezar/);
+    expect(await name.innerText()).toBe((await name.textContent()).toUpperCase());
     await expect(name).toHaveCSS('color','rgb(255, 255, 255)');
-    expect(await name.evaluate(el=>el.clientHeight>=parseFloat(getComputedStyle(el).fontSize))).toBe(true);
+    expect(await name.evaluate(el=>Math.abs(el.clientHeight-parseFloat(getComputedStyle(el).lineHeight)))).toBeLessThan(1);
   }
   await page.clock.runFor(2500);await expect(intro).toBeHidden();await page.clock.resume();
   await expect(page.locator('#arena-draw-layer')).toBeHidden();

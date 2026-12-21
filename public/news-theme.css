@@ -601,11 +601,11 @@
   html[data-site-variant=v3] #arena-matchup .character-avatar::before,
   html[data-site-variant=v3] #arena-matchup .character-avatar::after {content:none}
   html[data-site-variant=v3] #arena-matchup .matchup-banner>strong {
-    grid-area:1/1;align-self:end;justify-self:start;max-width:114%;margin:0;
-    font:400 clamp(12px,min(7cqw,78cqw / var(--matchup-name-length,1),15cqh),70px)/1.07 'Lalezar',sans-serif;
-    letter-spacing:.085em;text-transform:none;
+    grid-area:1/1;align-self:end;justify-self:start;width:max-content;max-width:112%;margin:0;
+    font:400 clamp(12px,min(7cqw,55cqw / var(--matchup-name-length,1),15cqh),70px)/1.07 'Lalezar',sans-serif;
+    letter-spacing:.22em;text-transform:uppercase;
     color:#fff;-webkit-text-stroke:.055em #101115;paint-order:stroke fill;text-shadow:.025em .04em #101115;
-    transform:scaleX(.84) skewX(-16deg);transform-origin:left bottom;
+    transform:scaleX(.91) skewX(-12deg);transform-origin:left bottom;
   }
   html[data-site-variant=v3] #arena-matchup .matchup-banner>span {
     grid-area:2/1;align-self:start;justify-self:start;max-width:100%;width:auto;margin:5px 0 0;color:#fff;
@@ -618,7 +618,7 @@
   }
   html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .matchup-banner {height:24%}
   html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .matchup-banner>strong {
-    font-size:clamp(10px,min(4cqw,66cqw / var(--matchup-name-length,1),9cqh),30px);
+    font-size:clamp(10px,min(4cqw,55cqw / var(--matchup-name-length,1),9cqh),30px);
   }
   html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .character-avatar {width:min(100%,24cqh)}
   html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .matchup-coin {inset:24% 6%;gap:3px}

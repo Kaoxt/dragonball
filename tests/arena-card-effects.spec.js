@@ -179,8 +179,7 @@ test('defender keeps a block, takes the hit, reconnects and blocks the next atta
   });
   const [host,guest]=run.pages;
   const attack=async()=>{
-    await host.locator('#hand .card').first().press('Enter');
-    await host.getByRole('button',{name:'Use physical attack',exact:true}).click();
+    await host.locator('#hand .can-attack').first().press('Shift+Enter');
     await expect(guest.locator('#combat-response-art')).toBeVisible();
     await expect(guest.locator('#arena-play-reveal')).toBeHidden();
   };

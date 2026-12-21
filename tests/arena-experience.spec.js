@@ -179,7 +179,10 @@ test('legal cards pulse, used Mastery stops, upright attacks show damage',async(
  await mastery.click();await page.getByRole('button',{name:'Use Mastery Power',exact:true}).click();
  await expect(mastery).not.toHaveClass(/is-available/);
  await page.evaluate(async()=>{const k='score-arena-session-v1',s=JSON.parse(sessionStorage.getItem(k));s.game.combatActor=0;sessionStorage.setItem(k,JSON.stringify(s));});await page.reload();
- await page.locator('#hand .card').click();await page.locator('[data-card-action=combatPower]').click();
+ await page.locator('#hand .card').click();
+ await expect(page.locator('#inspect')).toHaveText('If unblocked · 2 life cards');
+ await page.locator('#close-card-zoom').click();
+ await page.locator('#hand .can-attack').press('Shift+Enter');
  const reveal=page.locator('#arena-play-reveal');await expect(reveal).toBeVisible();
  const art=reveal.locator('.arena-play-reveal-art');expect(await art.evaluate(el=>getComputedStyle(el).transform)).toBe('none');
  await expect(reveal.locator('#arena-play-reveal-destination')).toHaveText('Damage · 2 life cards');

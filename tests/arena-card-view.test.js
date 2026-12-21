@@ -64,8 +64,10 @@ test('one tap immediately opens enlarged hand, Sensei, Mastery and current MP ca
   }
 });
 
-test('game actions are available in the large view and moving a card closes its old selection', () => {
+test('non-attacks keep manual actions and moving a card closes its old selection', () => {
   const a = arena(), card = a.game.players[0].zones.hand[0];
+  card.id = 'frieza-013-empowerment';
+  a.refresh();
   a.tap('hand',card); assert.match(a.elements.inspect.innerHTML,/id="move-selected"/);
   a.elements.destination.value = 'combat'; a.click('#move-selected');
   assert.ok(a.game.players[0].zones.combat.some(c => c.uid === card.uid));
@@ -76,6 +78,20 @@ test('game actions are available in the large view and moving a card closes its 
   a.click('[data-card-action]',{cardAction:'flip'});
   assert.equal(a.game.players[0].zones.combat[0].faceDown,true);
   assert.equal(a.elements['card-zoom-image'].alt,card.name,'owner retains access to own card');
+});
+
+test('hand attacks distinguish printed damage from a live forecast and never offer manual moves', () => {
+  const a = arena(), card = a.game.players[0].zones.hand[0];
+  card.id = 'frieza-005-red-energy-disk';
+  a.refresh(); a.tap('hand', card);
+  assert.equal(a.elements['card-zoom'].classList['table-card-preview'], true);
+  assert.match(a.elements.inspect.innerHTML, /Printed damage · 6 life cards/);
+  a.game.phase = 'Combat';
+  a.game.turn = a.game.combatActor = 0;
+  a.refresh();
+  assert.match(a.elements.inspect.innerHTML, /If unblocked · 2 life cards/);
+  assert.doesNotMatch(a.elements.inspect.innerHTML, /button|select|inspect-meta|inspect-name/);
+  assert.ok(!a.game.pendingAttack);
 });
 
 test('automatic Mastery and passive Sensei previews offer only relevant controls', () => {
