@@ -3,12 +3,12 @@
   const earlyNews = document.currentScript?.hasAttribute('data-news-entry');
   const newsPage = earlyNews || document.getElementById('forum-content')?.dataset.news === 'true';
   const admin = location.pathname.startsWith('/forums/admin');
-  const files = newsPage ? ['common', 'media', 'format', 'forum'] : admin ? ['media', 'common', 'admin'] : ['media', 'common', 'format', ...(location.pathname.startsWith('/forums') ? ['inbox'] : []), 'forum'];
+  const files = admin ? ['media', 'common', 'admin'] : ['common', 'media', 'format', 'forum'];
   // Each page versions the topic renderer through its boot script URL.
   const bootURL = document.currentScript?.src;
   const pageKey = bootURL && new URL(bootURL).searchParams.get('v');
   const forumKey = encodeURIComponent(pageKey || '20261211-forum-action-row');
-  const scriptURL = name => name === 'format' ? '/forum/format.js' : '/forum/' + name + '.js?v=' + (['forum','common','inbox'].includes(name) ? forumKey : '20261104-navigation-layout');
+  const scriptURL = name => name === 'format' ? '/forum/format.js' : '/forum/' + name + '.js?v=' + (['forum','common'].includes(name) ? forumKey : '20261104-navigation-layout');
   // Fetch in parallel, but execute only once each preceding dependency is ready.
   for (const name of files) {
     const preload = document.createElement('link');
@@ -81,6 +81,10 @@
         // Share the first feed read with the controller while its other scripts initialize.
         if (files[next] === 'common' && homeFeed) {
           window.DragonForum.api({view:'news'}, undefined, {reuse:true}).catch(() => {});
+        }
+        if (files[next] === 'common' && !newsPage && !admin) {
+          const {view, key:id, params} = window.DragonForum.readRoute(location);
+          if (view === 'topic') window.DragonForum.api({...Object.fromEntries(params), view, id}, undefined, {reuse:true}).catch(() => {});
         }
         next++;
       }

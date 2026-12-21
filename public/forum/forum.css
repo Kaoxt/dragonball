@@ -460,14 +460,19 @@ html[data-theme=light] .forum-shell .forum-page-links a[aria-current=page]{backg
 .forum-shell .forum-sign-in-note a{font-weight:600}
 
 /* Quote controls belong to the post; the selected posts stay together in the reply. */
-.forum-shell .forum-quote-controls {display:flex;align-items:center;gap:3px}
-.forum-shell .forum-quote-controls button {
-  min-width:40px;min-height:42px;padding:5px 9px;background:transparent;color:#ff5676;
-  border:0;border-radius:5px;box-shadow:none;font:600 14px/1.2 var(--font-ui),sans-serif;
+#forum-content .forum-quote-controls {display:flex;align-items:center;gap:3px}
+.forum-shell #forum-content .forum-quote-controls button[type=button] {
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;
+  padding:0 6px;border:0;background:transparent;color:#ff536f;box-shadow:none;
+  font:600 14px/1.25 var(--font-ui);text-transform:none;letter-spacing:normal;
 }
-.forum-shell .forum-quote-controls [data-multiquote] {font-size:20px}
-.forum-shell .forum-quote-controls [aria-pressed=true] {background:#88203b;color:white}
-.forum-shell .forum-quote-controls [data-quote] span {margin-right:3px}
+#forum-content .forum-quote-controls [data-multiquote] {width:44px;padding:0}
+.forum-shell #forum-content .forum-quote-controls button[type=button]:hover {color:#ff8095}
+.forum-quote-controls svg {display:block;flex:none}
+.forum-quote-controls [aria-pressed=false] .quote-check,
+.forum-quote-controls [aria-pressed=true] .quote-plus {display:none}
+.forum-topic-intro-body {padding:0 20px 16px}
+[data-topic-intro] .forum-topic-details {font-size:14px;color:var(--issue-muted)}
 .news-comment-body .forum-quote-controls {margin-top:8px}
 .forum-shell .forum-multiquote-tray:not([hidden]) {
   position:fixed;z-index:30;inset:auto max(14px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) auto;
@@ -494,24 +499,37 @@ html[data-theme=light] .forum-shell .forum-page-links a[aria-current=page]{backg
   position:absolute;inset:3px 3px auto auto;min-width:36px;min-height:36px;padding:0;font-size:21px;
   color:white;background:transparent;border:0;box-shadow:none;
 }
-.forum-shell .forum-report-dialog {
-  width:min(480px,calc(100% - 32px));max-height:calc(100dvh - 32px);box-sizing:border-box;
-  padding:0;border:1px solid #49414a;border-top:3px solid #ca1033;border-radius:8px;
-  background:#1b1d22;color:#f4f4f7;box-shadow:0 18px 70px #000a;
+#forum-content .forum-report-dialog {
+  width:min(760px,calc(100% - 24px));max-height:calc(100dvh - 32px);box-sizing:border-box;
+  margin:clamp(16px,6dvh,64px) auto auto;padding:0;overflow:auto;
+  border:1px solid #393b42;border-radius:10px;background:#202126;color:#f4f4f7;
+  box-shadow:0 16px 56px #0009;
 }
-.forum-report-dialog::backdrop {background:#09090bd6}
-.forum-shell .forum-report-dialog header,.forum-shell .forum-report-dialog footer {display:flex;align-items:center;padding:12px 18px}
-.forum-shell .forum-report-dialog header {justify-content:space-between;border-bottom:1px solid #37373e}
-.forum-shell .forum-report-dialog h2 {margin:0;font-size:20px}
-.forum-shell .forum-report-dialog [data-close] {min-width:44px;min-height:44px;background:transparent;border:0;color:white;font-size:24px}
-.forum-report-fields {padding:18px}
-.forum-report-fields label {display:block;margin-bottom:8px;font-weight:600}
-.forum-report-fields label span {color:#b6b8c0;font-weight:400}
-.forum-shell .forum-report-fields textarea {display:block;box-sizing:border-box;width:100%;min-height:72px;padding:10px;border:1px solid #585b63;border-radius:5px;background:#13151a;color:white;resize:vertical}
-.forum-shell .forum-report-fields textarea:focus {outline:2px solid #d72047;outline-offset:1px}
+.forum-report-dialog::backdrop {background:#08090cd9;backdrop-filter:blur(2px)}
+#forum-content .forum-report-dialog header,#forum-content .forum-report-dialog footer {
+  display:flex;align-items:center;padding:8px 16px;
+}
+#forum-content .forum-report-dialog header {justify-content:space-between}
+#forum-content .forum-report-dialog h2 {margin:0;font:700 18px/1.3 var(--font-ui);text-transform:none}
+#forum-content .forum-report-dialog [data-close] {
+  min-width:44px;min-height:44px;padding:0;background:transparent;border:0;box-shadow:none;color:white;font-size:25px;
+}
+.forum-report-fields {padding:clamp(14px,2.5vw,22px);background:#181a20}
+.forum-report-input {position:relative}
+.forum-report-input svg {position:absolute;inset:15px auto auto 14px;color:#a6acb5;pointer-events:none}
+#forum-content .forum-report-input textarea {
+  display:block;box-sizing:border-box;width:100%;min-height:50px;height:50px;padding:13px 12px 10px 40px;
+  border:1px solid #626570;border-radius:6px;background:#191b22;color:white;resize:vertical;
+  font:400 15px/1.5 var(--font-ui);
+}
+#forum-content .forum-report-input textarea::placeholder {color:#acafb8;opacity:1}
+#forum-content .forum-report-input textarea:focus-visible {outline:2px solid #d72047;outline-offset:1px}
 .forum-report-fields [data-status]:empty {display:none}
-.forum-shell .forum-report-dialog footer {justify-content:center;border-top:1px solid #37373e}
-.forum-shell .forum-report-dialog footer button {min-height:44px;padding:8px 18px;background:#bd1237;color:white;border:0;border-radius:6px;font-weight:700}
+#forum-content .forum-report-dialog footer {justify-content:center;padding:12px 16px;border-top:1px solid #33353b}
+#forum-content dialog.forum-report-dialog footer button[type] {
+  width:auto;min-height:44px;padding:8px 18px;background:#bd1237;color:white;
+  border:0;border-radius:7px;box-shadow:none;font:700 14px/1.3 var(--font-ui);
+}
 .forum-report-reason {white-space:pre-wrap;overflow-wrap:anywhere}
 
 .story-post-tools {display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
