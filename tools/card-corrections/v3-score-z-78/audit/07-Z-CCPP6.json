@@ -1,0 +1,85 @@
+{
+  "id": "capsule-corp-power-pack-2-ccpp6-black-thought-focus",
+  "number": "CCPP6",
+  "svg_sha256": "04036514fd4b84029de1c33afd4809af8ec693ca91d2b5c9ba3bca2f05710118",
+  "art_sha256": "0b28842fbd4cead89139106af0309b053e223f8d87c95fdaa4a2a924e2d68bbf",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      34.787817938420346,
+      146.0,
+      991.4243641231593,
+      706.0
+    ],
+    "source": [
+      1049,
+      747
+    ],
+    "scale": 0.9451137884872824
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: When you discard a card for your Cell",
+      "baseline": 1049.3,
+      "width": 812.4199999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Saga Black Style Mastery, you may have your",
+      "baseline": 1108.3,
+      "width": 800.4639999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent choose and discard a card from",
+      "baseline": 1167.3,
+      "width": 740.439,
+      "icon_inline": false
+    },
+    {
+      "text": "their hand before the Mastery discards a card.",
+      "baseline": 1226.3,
+      "width": 822.808,
+      "icon_inline": false
+    },
+    {
+      "text": "Banish the top 2 cards of their Life Deck.",
+      "baseline": 1285.3,
+      "width": 722.701,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "893c42415b42472661e3d49e3f2b3694c44d0b2f8923575f3558af228c7971db",
+      "sha256": "937bd23366c3f47d1e2abf96e2202fae67a684d96c4104156b66ba814fb5df1a",
+      "bytes": 1322962,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "6be21d62144011f0604b29888232586a2b4feed0d16079f786a40749ef5d1b81",
+      "sha256": "1963dfdc566711e2dd56bd689518e374d9bc2763883abe91e7f81f610de18d91",
+      "bytes": 3733600,
+      "native_png_pixel_match": true
+    }
+  }
+}

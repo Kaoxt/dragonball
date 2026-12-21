@@ -1,0 +1,101 @@
+{
+  "id": "frieza-redemption-p12-frieza",
+  "number": "P12",
+  "svg_sha256": "6939682dcb4f380ade75502d1c2d73971aa8794d28f94d7d00aac24c1c465aae",
+  "art_sha256": "15e7ab3149e637df5fec3f938a1282c87ae0b826ecfb459ffab38f89c72ad204",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      100.15620300751874,
+      145.99999999999994,
+      627.4375939849625,
+      706.0000000000001
+    ],
+    "source": [
+      1182,
+      1330
+    ],
+    "scale": 0.530827067669173
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "After your successful energy attack",
+      "baseline": 1049.3,
+      "width": 706.1217500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "deals 6 or more life cards of damage, you",
+      "baseline": 1108.3,
+      "width": 735.2940000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "may capture 2 Dragon Balls instead of 1.",
+      "baseline": 1167.3,
+      "width": 709.1769999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      176.929,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      243.181,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      176.929,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b5374dd43654f2bab8a8fb124a635843257fe0f02a1ef73a5317ae941d1922de",
+      "sha256": "ac21f2c9df85abf95319f1c587db710bbf0e9c584f7e6508de05e1ec8589495c",
+      "bytes": 1783842,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8d4d9976c35801953ad1c1e75f25e68a3aacc052935be801eabe75d6147745f3",
+      "sha256": "cc6aa2965418f47e2e657051c6b8c36f675dd31bfcd8e7b138f95934d9c0897b",
+      "bytes": 5216720,
+      "native_png_pixel_match": true
+    }
+  }
+}

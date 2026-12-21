@@ -1,0 +1,113 @@
+{
+  "id": "miscellaneous-z-promos-a1-true-grit",
+  "number": "A1",
+  "svg_sha256": "579806aefa2efc0c3e436b175a5e63f8e2595bec565d3bafb62d830bc997f2dc",
+  "art_sha256": "073cf035914b51d1e78af5c71242af9a3d79e783882aef3e3bf00b7d45417f23",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      21.83514246947084,
+      146.0,
+      1017.3297150610583,
+      706.0
+    ],
+    "source": [
+      1062,
+      737
+    ],
+    "scale": 0.9579375848032564
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 6 life cards. For the rest of",
+      "baseline": 1108.3,
+      "width": 637.8820000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, damage from your attacks",
+      "baseline": 1167.3,
+      "width": 627.543,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot be prevented. HIT: Banish 6",
+      "baseline": 1226.3,
+      "width": 619.556,
+      "icon_inline": false
+    },
+    {
+      "text": "cards from your opponent's discard pile.",
+      "baseline": 1285.3,
+      "width": 719.2710000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.515,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.11,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.515,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d43869e27a7d3b281be06723cb48c230c99d2d881f5b8b22f3b261eebd95c800",
+      "sha256": "c6e45d7190f52f1a88bf0b347a538c70966db83a9c87d58b0d3f5465f7415988",
+      "bytes": 1414710,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d7448114109ad31948f23b63556b8cbc5fcca6a881daa02d32d9e3ef95530495",
+      "sha256": "872b54108314adde6c8c4a44006c20f3298fae8f0f034399ec16da3f51fa5b78",
+      "bytes": 4056092,
+      "native_png_pixel_match": true
+    }
+  }
+}

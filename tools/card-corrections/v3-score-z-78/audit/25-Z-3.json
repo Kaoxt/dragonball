@@ -1,0 +1,73 @@
+{
+  "id": "collectors-tin-3-pan-s-victory",
+  "number": "3",
+  "svg_sha256": "414a415321d600cc581264060fc26b74d7701ae892d35d4ed49756bbb77b22dd",
+  "art_sha256": "61a987c38add6221bece6a2fbc772204cc27a5721f7cbfb85f559e557c39441e",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      159.39652014652017,
+      1033.0,
+      679.2069597069597
+    ],
+    "source": [
+      1092,
+      718
+    ],
+    "scale": 0.9459706959706959
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Shuffle up to 4 cards from your discard pile",
+      "baseline": 1049.3,
+      "width": 772.436,
+      "icon_inline": false
+    },
+    {
+      "text": "into your Life Deck. Banish up to 4 cards from",
+      "baseline": 1108.3,
+      "width": 812.665,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent's discard pile. Banish after use.",
+      "baseline": 1167.3,
+      "width": 824.817,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "169fced3ea65d19ac71bceb85067d453355654d0067ea457d63f0abec1328d6e",
+      "sha256": "f83bfed3a731078bc65bc96703688815a1b09304974793a1fb9af7a501a5f347",
+      "bytes": 1332430,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "71899206ec3e9e8567d49af356f3c6c6e174920454f40051094a67004b4e6421",
+      "sha256": "db29f732126896e545fa804bc60deafe6020f4d5709b4eb7762943eaf237876b",
+      "bytes": 3808828,
+      "native_png_pixel_match": true
+    }
+  }
+}

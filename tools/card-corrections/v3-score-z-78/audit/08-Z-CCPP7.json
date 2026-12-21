@@ -1,0 +1,95 @@
+{
+  "id": "capsule-corp-power-pack-2-ccpp7-red-arm-cannon",
+  "number": "CCPP7",
+  "svg_sha256": "04c5d2dd39daf87512c3b5bb2b32f3148a6382a29dc0281c3a411c03151c0273",
+  "art_sha256": "57c786aca2c76a4a6c360894af6b5f115fde1f1b8bad2085826b3929ea7fc70c",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      34.787817938420346,
+      146.0,
+      991.4243641231593,
+      706.0
+    ],
+    "source": [
+      1049,
+      747
+    ],
+    "scale": 0.9451137884872824
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 4. Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 859.3171555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 3 +X life cards. X is your current anger.",
+      "baseline": 1108.3,
+      "width": 858.7249999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      345.326,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      399.922,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      345.326,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bb820f9e583f8380fc7b84d91158e894d0525cd025fd8d1403cf4a26bbef601d",
+      "sha256": "f5a303d3d09d950430072c88a2c607a7582438f509523af408bdf206d3242e82",
+      "bytes": 1480714,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "fb3eaf15857a17f997d97014483a0d1369bb3d2891f4cc16d6070d3edd84a312",
+      "sha256": "d94359bca99b8893a7b5add3d233e7450cd2457daea9e01c56b5a8682443d5dc",
+      "bytes": 4319422,
+      "native_png_pixel_match": true
+    }
+  }
+}

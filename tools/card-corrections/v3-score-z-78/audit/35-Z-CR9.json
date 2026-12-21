@@ -1,0 +1,73 @@
+{
+  "id": "colossal-redemption-cr9-gotenks-potential",
+  "number": "CR9",
+  "svg_sha256": "70b27f9bc8bf12f5dd652593ebced5b4bda989ebce3dc314e523c977c7a9aac7",
+  "art_sha256": "e76394e115153dbb18bc6fab3cba5fce0aa0b3d46aaa0123ba5944f2083f246f",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      36.866310160427815,
+      146.0,
+      987.2673796791444,
+      706.0
+    ],
+    "source": [
+      1046,
+      748
+    ],
+    "scale": 0.9438502673796791
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "If your MP is a fused Personality,",
+      "baseline": 1049.3,
+      "width": 579.0330000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "shuffle 7 cards from your discard pile",
+      "baseline": 1108.3,
+      "width": 667.7230000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "into your Life Deck. Banish after use.",
+      "baseline": 1167.3,
+      "width": 655.914,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b4908877d44a5304a5e100ef42dbbf552069e3252bce9efb44846c37d85ee98a",
+      "sha256": "dc840ed9cc88111d4c2145f36ed3be5baee1745a9b8b4b5fef152cae431efe87",
+      "bytes": 1372318,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "884a2c8056ddcfddec49b357ca924de746f34e5934046878f0f493aed43c5689",
+      "sha256": "98b8e7d432c324246219dbcfb380f06942b2e1a84b2f47c82c37769ecea39cd2",
+      "bytes": 4015542,
+      "native_png_pixel_match": true
+    }
+  }
+}

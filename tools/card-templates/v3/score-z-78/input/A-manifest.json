@@ -1,0 +1,1454 @@
+{
+  "purpose": "OCG illustration review. No front renders, rules changes or publication.",
+  "batch": "A",
+  "boxFormat": "left, top, right exclusive, bottom exclusive in original print pixels",
+  "source": "Zbindr Score Z scans, indexed by release and printed number",
+  "cards": [
+    {
+      "id": "CP31",
+      "key": "01-Z-CP31",
+      "title": "King Kai, the Mentor, LV 4",
+      "release": "Capsule Corp Power Pack 2",
+      "url": "https://static.zbindr.io/cards/dbz-score/capsule-corp-2/CP31.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/capsule-corp-2",
+      "size": [
+        733,
+        1033
+      ],
+      "print": "Prints/01-Z-CP31.jpg",
+      "art": "Artwork/01-Z-CP31.png",
+      "box": [
+        63,
+        84,
+        546,
+        589
+      ],
+      "note": "King Kai reaches toward the lower left, shouting. The vertical logo covers his far side in the print.",
+      "width": 1226,
+      "height": 1283,
+      "sourceHash": "b3a5448fa6790829a6fc194b495e194e51c4808c5084bfe9fbe2241dafa23a05",
+      "artHash": "45d01279c68747f6f9563dd82fd5765b4161c8a2e35fa1cf7c84bda0b88ee682",
+      "aspectDelta": -0.0009020653908653475,
+      "paintedBackground": false
+    },
+    {
+      "id": "CCPP1",
+      "key": "02-Z-CCPP1",
+      "title": "Namekian Healing",
+      "release": "Capsule Corp Power Pack 2",
+      "url": "https://static.zbindr.io/cards/dbz-score/capsule-corp-2/CCPP1.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/capsule-corp-2",
+      "size": [
+        370,
+        518
+      ],
+      "print": "Prints/02-Z-CCPP1.jpg",
+      "art": "Artwork/02-Z-CCPP1.png",
+      "box": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "note": "Green liquid cuts across Cell’s face and outstretched arm.",
+      "width": 1049,
+      "height": 746,
+      "sourceHash": "4adfa28c301542ac2205ea81ab2bff316b6b726592910f1dadafa8a587e7d2aa",
+      "artHash": "ba85c80418799cbe72b8925012837b00ac23aae0a184d3c3eb8e8aeb59732963",
+      "aspectDelta": 0.004995268885033877,
+      "paintedBackground": false
+    },
+    {
+      "id": "CCPP2",
+      "key": "03-Z-CCPP2",
+      "title": "Saiyan Conservation",
+      "release": "Capsule Corp Power Pack 2",
+      "url": "https://static.zbindr.io/cards/dbz-score/capsule-corp-2/CCPP2.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/capsule-corp-2",
+      "size": [
+        370,
+        518
+      ],
+      "print": "Prints/03-Z-CCPP2.jpg",
+      "art": "Artwork/03-Z-CCPP2.png",
+      "box": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "note": "Goku adjusts Chi-Chi’s head bandage while Gohan watches from the foreground.",
+      "width": 1049,
+      "height": 748,
+      "sourceHash": "02f494e1aed1a6ce35256a5943b9750e67569a240296c846949628a49d0db342",
+      "artHash": "165121b9124eb601c890b35f83d5a1c0745afd35bdfdf23813006e0c6433e483",
+      "aspectDelta": 0.002308115759672713,
+      "paintedBackground": false
+    },
+    {
+      "id": "CCPP3",
+      "key": "04-Z-CCPP3",
+      "title": "Anger Management",
+      "release": "Capsule Corp Power Pack 2",
+      "url": "https://static.zbindr.io/cards/dbz-score/capsule-corp-2/CCPP3.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/capsule-corp-2",
+      "size": [
+        370,
+        518
+      ],
+      "print": "Prints/04-Z-CCPP3.jpg",
+      "art": "Artwork/04-Z-CCPP3.png",
+      "box": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "note": "Goku has both fists raised behind the curved purple slashes.",
+      "width": 1049,
+      "height": 747,
+      "sourceHash": "4def6e37c4bc42f0798e8befc781f028fb4e7fa9bf5b88500605fef77d6d017d",
+      "artHash": "d1ec14a2b87a46856be1918220d0b12c81a77b5c1815e3ca3c0aaa518f45501b",
+      "aspectDelta": 0.003649893692416528,
+      "paintedBackground": false
+    },
+    {
+      "id": "CCPP4",
+      "key": "05-Z-CCPP4",
+      "title": "Reserves",
+      "release": "Capsule Corp Power Pack 2",
+      "url": "https://static.zbindr.io/cards/dbz-score/capsule-corp-2/CCPP4.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/capsule-corp-2",
+      "size": [
+        370,
+        518
+      ],
+      "print": "Prints/05-Z-CCPP4.jpg",
+      "art": "Artwork/05-Z-CCPP4.png",
+      "box": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "note": "Four bright bands cross the figure. The very dark scan leaves facial details uncertain.",
+      "width": 1049,
+      "height": 747,
+      "sourceHash": "c8a0ea1add67cc355b56feb37de273aecd4d6a4ec37ea62cc429faa07d12b5e3",
+      "artHash": "a5489315277de6a48c5b26c21842054fc562c672208481946500a1210c7b24a7",
+      "aspectDelta": 0.003649893692416528,
+      "paintedBackground": false
+    },
+    {
+      "id": "CCPP5",
+      "key": "06-Z-CCPP5",
+      "title": "Unpredictable",
+      "release": "Capsule Corp Power Pack 2",
+      "url": "https://static.zbindr.io/cards/dbz-score/capsule-corp-2/CCPP5.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/capsule-corp-2",
+      "size": [
+        370,
+        520
+      ],
+      "print": "Prints/06-Z-CCPP5.jpg",
+      "art": "Artwork/06-Z-CCPP5.png",
+      "box": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "note": "Uub kicks across Goku’s bent arm. His other foot stays tucked below his waist.",
+      "width": 1049,
+      "height": 747,
+      "sourceHash": "b291d926799eb50a2b9fa4c3724278330e8ef9053d17a52de69f4b1c120a9f1a",
+      "artHash": "279217501d89be3137e36a914915f4a94204d3d056bae2ba4e0bd8b42d3accbe",
+      "aspectDelta": 0.003649893692416528,
+      "paintedBackground": false
+    },
+    {
+      "id": "CCPP6",
+      "key": "07-Z-CCPP6",
+      "title": "Black Thought Focus",
+      "release": "Capsule Corp Power Pack 2",
+      "url": "https://static.zbindr.io/cards/dbz-score/capsule-corp-2/CCPP6.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/capsule-corp-2",
+      "size": [
+        370,
+        520
+      ],
+      "print": "Prints/07-Z-CCPP6.jpg",
+      "art": "Artwork/07-Z-CCPP6.png",
+      "box": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "note": "The taller fighter’s hand rests on the smaller fighter’s shoulder. Their eyes meet.",
+      "width": 1049,
+      "height": 747,
+      "sourceHash": "693ae1fe1481aba4b60297f6017868a0be5fb316cbe8b9cafcad92adbd0563c2",
+      "artHash": "0b28842fbd4cead89139106af0309b053e223f8d87c95fdaa4a2a924e2d68bbf",
+      "aspectDelta": 0.003649893692416528,
+      "paintedBackground": false
+    },
+    {
+      "id": "CCPP7",
+      "key": "08-Z-CCPP7",
+      "title": "Red Arm Cannon",
+      "release": "Capsule Corp Power Pack 2",
+      "url": "https://static.zbindr.io/cards/dbz-score/capsule-corp-2/CCPP7.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/capsule-corp-2",
+      "size": [
+        370,
+        520
+      ],
+      "print": "Prints/08-Z-CCPP7.jpg",
+      "art": "Artwork/08-Z-CCPP7.png",
+      "box": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "note": "The overhead view places Vegeta on the right and the blast on the left.",
+      "width": 1049,
+      "height": 747,
+      "sourceHash": "ce6301f2f6002383c9cd8ca6d61f9d54da222b51078c05fcef725d8c9cb8b6c0",
+      "artHash": "57c786aca2c76a4a6c360894af6b5f115fde1f1b8bad2085826b3929ea7fc70c",
+      "aspectDelta": 0.003649893692416528,
+      "paintedBackground": false
+    },
+    {
+      "id": "CCPP8",
+      "key": "09-Z-CCPP8",
+      "title": "________'s Guard Crush",
+      "release": "Capsule Corp Power Pack 2",
+      "url": "https://static.zbindr.io/cards/dbz-score/capsule-corp-2/CCPP8.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/capsule-corp-2",
+      "size": [
+        370,
+        520
+      ],
+      "print": "Prints/09-Z-CCPP8.jpg",
+      "art": "Artwork/09-Z-CCPP8.png",
+      "box": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "note": "Trunks’ boot crosses the shadowed figure of Vegeta. The dark print obscures Vegeta’s face.",
+      "width": 1049,
+      "height": 747,
+      "sourceHash": "0c095098c77d80efe109ea2e30b665f98a63c9cf47596210057165a11d28adef",
+      "artHash": "58b1824fec59723f87db3a3d26873b2f73be65efb38e84af4f71622609991d83",
+      "aspectDelta": 0.003649893692416528,
+      "paintedBackground": false
+    },
+    {
+      "id": "CCPP9",
+      "key": "10-Z-CCPP9",
+      "title": "Momentum",
+      "release": "Capsule Corp Power Pack 2",
+      "url": "https://static.zbindr.io/cards/dbz-score/capsule-corp-2/CCPP9.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/capsule-corp-2",
+      "size": [
+        370,
+        520
+      ],
+      "print": "Prints/10-Z-CCPP9.jpg",
+      "art": "Artwork/10-Z-CCPP9.png",
+      "box": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "note": "Cell’s head and shoulders fill the foreground, with Trunks diving toward him.",
+      "width": 1049,
+      "height": 747,
+      "sourceHash": "12c9ac95d1137750730e4f694bf2c6ed174e1c63d31b62f7281eb480d272d33c",
+      "artHash": "d3ab18a7c1130c041193b2e7b582daf3c8062680adc6643ea3c015c7d9d8b0e8",
+      "aspectDelta": 0.003649893692416528,
+      "paintedBackground": false
+    },
+    {
+      "id": "CCPP10",
+      "key": "11-Z-CCPP10",
+      "title": "Blitz!",
+      "release": "Capsule Corp Power Pack 2",
+      "url": "https://static.zbindr.io/cards/dbz-score/capsule-corp-2/CCPP10.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/capsule-corp-2",
+      "size": [
+        370,
+        520
+      ],
+      "print": "Prints/11-Z-CCPP10.jpg",
+      "art": "Artwork/11-Z-CCPP10.png",
+      "box": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "note": "The shoulder and dark hair hide most of the fighter at left. The attacker looks down from the right.",
+      "width": 1049,
+      "height": 747,
+      "sourceHash": "fdd0f4563704bfe341d3b429ea54f75d9a94cf0dc5b607864b7c7cfbb54ed303",
+      "artHash": "c07eaa4c1cd443b85a0cc91c631e2c67f7e65d8adb5562e21218248c66960ad7",
+      "aspectDelta": 0.003649893692416528,
+      "paintedBackground": false
+    },
+    {
+      "id": "CCPP11",
+      "key": "12-Z-CCPP11",
+      "title": "Tuff Enuff Crush",
+      "release": "Capsule Corp Power Pack 2",
+      "url": "https://static.zbindr.io/cards/dbz-score/capsule-corp-2/CCPP11.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/capsule-corp-2",
+      "size": [
+        370,
+        520
+      ],
+      "print": "Prints/12-Z-CCPP11.jpg",
+      "art": "Artwork/12-Z-CCPP11.png",
+      "box": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "note": "Cell Jr. is directly behind Krillin, whose eyes are shut and both hands reach forward.",
+      "width": 1049,
+      "height": 747,
+      "sourceHash": "d9b1afc810e6f6311e73bec185afce61db8f52be0fcb2dbf1853a00096fce8ba",
+      "artHash": "d09b0ab8fac1990e77ab942f3365ef57d0476fa9c75ad2736575597ec8006234",
+      "aspectDelta": 0.003649893692416528,
+      "paintedBackground": false
+    },
+    {
+      "id": "CCPP12",
+      "key": "13-Z-CCPP12",
+      "title": "A Helping Hand",
+      "release": "Capsule Corp Power Pack 2",
+      "url": "https://static.zbindr.io/cards/dbz-score/capsule-corp-2/CCPP12.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/capsule-corp-2",
+      "size": [
+        370,
+        520
+      ],
+      "print": "Prints/13-Z-CCPP12.jpg",
+      "art": "Artwork/13-Z-CCPP12.png",
+      "box": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "note": "Goku points toward Krillin across the rocky ground.",
+      "width": 1049,
+      "height": 747,
+      "sourceHash": "2f3d1806f0bb5239ce87927328137f2c766c84a0416ee7eabb7e7da2336aabc6",
+      "artHash": "6f12a87853bf44ab1f98e36e6d36e54c8febe49315eba3242645b21b1ca987d6",
+      "aspectDelta": 0.003649893692416528,
+      "paintedBackground": false
+    },
+    {
+      "id": "CC1",
+      "key": "14-Z-CC1",
+      "title": "Namekian Strike",
+      "release": "Collector’s Club",
+      "url": "https://static.zbindr.io/cards/dbz-score/collectors-club/CC1-android-foil.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/collectors-club",
+      "size": [
+        405,
+        565
+      ],
+      "print": "Prints/14-Z-CC1.jpg",
+      "art": "Artwork/14-Z-CC1.png",
+      "box": [
+        44,
+        92,
+        349,
+        282
+      ],
+      "note": "Piccolo’s spread palm fills the foreground. His turban and cape sit behind the fingers.",
+      "width": 1122,
+      "height": 698,
+      "sourceHash": "7caa96e1448911b44bc422236355304be9bdd15cb245c4d642c140ad80ac5092",
+      "artHash": "15087297bd2db70f2a5e1e41a9bf7e973b418e61f6bfd0c0bd23b8fbe08727ce",
+      "aspectDelta": 0.0013622058339985976,
+      "paintedBackground": false
+    },
+    {
+      "id": "CC2",
+      "key": "15-Z-CC2",
+      "title": "Cell's Aerial Maneuvers",
+      "release": "Collector’s Club",
+      "url": "https://static.zbindr.io/cards/dbz-score/collectors-club/CC2.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/collectors-club",
+      "size": [
+        415,
+        558
+      ],
+      "print": "Prints/15-Z-CC2.jpg",
+      "art": "Artwork/15-Z-CC2.png",
+      "box": [
+        54,
+        90,
+        363,
+        283
+      ],
+      "note": "Krillin runs in front of the airborne fight. The smaller figures on the left are partly obscured.",
+      "width": 1122,
+      "height": 698,
+      "sourceHash": "8d4092042bcf6c2e9678d0459f0472b7fe5f35bbe189d925bdedc3dae3887415",
+      "artHash": "b28d2fc14736d06b0ad9cac48c091f9d733b9adb2d341f84786a96780f332da8",
+      "aspectDelta": 0.004005897571424555,
+      "paintedBackground": false
+    },
+    {
+      "id": "CC3",
+      "key": "16-Z-CC3",
+      "title": "Homework Time …",
+      "release": "Collector’s Club",
+      "url": "https://static.zbindr.io/cards/dbz-score/collectors-club/CC3.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/collectors-club",
+      "size": [
+        412,
+        558
+      ],
+      "print": "Prints/16-Z-CC3.jpg",
+      "art": "Artwork/16-Z-CC3.png",
+      "box": [
+        61,
+        88,
+        361,
+        279
+      ],
+      "note": "The lamp, pointer, chair and stacks of books frame the desk.",
+      "width": 1128,
+      "height": 694,
+      "sourceHash": "3ccb62b1939389635c8bfe12ea0fdd5deaeda630e81d22b55b45f497635a3dbb",
+      "artHash": "6778e5bf0e0ac0c6623dc889f93e829bb9fdf44931464022e207b2ef1f3cc6c7",
+      "aspectDelta": 0.03481268011527372,
+      "paintedBackground": false
+    },
+    {
+      "id": "CC4",
+      "key": "17-Z-CC4",
+      "title": "Impressive Power",
+      "release": "Collector’s Club",
+      "url": "https://static.zbindr.io/cards/dbz-score/collectors-club/CC4.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/collectors-club",
+      "size": [
+        409,
+        555
+      ],
+      "print": "Prints/17-Z-CC4.jpg",
+      "art": "Artwork/17-Z-CC4.png",
+      "box": [
+        53,
+        80,
+        376,
+        273
+      ],
+      "note": "Diagonal white streaks pass in front of the dark suit.",
+      "width": 1128,
+      "height": 694,
+      "sourceHash": "d802706661f61c058c227a0adb7a611ee3633b1a94f1f71fa09cc9caba612282",
+      "artHash": "10942cc7f5b5d7fa2993417a06f919e95af1670c52e03f0779eb06d1bff0731b",
+      "aspectDelta": -0.02880952168520967,
+      "paintedBackground": false
+    },
+    {
+      "id": "CC5",
+      "key": "18-Z-CC5",
+      "title": "Piccolo's Multiform",
+      "release": "Collector’s Club",
+      "url": "https://static.zbindr.io/cards/dbz-score/collectors-club/CC5.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/collectors-club",
+      "size": [
+        409,
+        555
+      ],
+      "print": "Prints/18-Z-CC5.jpg",
+      "art": "Artwork/18-Z-CC5.png",
+      "box": [
+        56,
+        86,
+        357,
+        270
+      ],
+      "note": "Three Piccolos stand in a staggered row. The center figure is lower than the other two.",
+      "width": 1145,
+      "height": 685,
+      "sourceHash": "cf38acfa4491e1c1bc499789059b367ef8826931fbfef8e8c36755cdb11cd498",
+      "artHash": "9f037c295bf5bedf1fe355315f9993c56b635187f022cafac44bd64c1067ec39",
+      "aspectDelta": 0.02180080995222733,
+      "paintedBackground": false
+    },
+    {
+      "id": "CC6",
+      "key": "19-Z-CC6",
+      "title": "Majin Funny Face",
+      "release": "Collector’s Club",
+      "url": "https://static.zbindr.io/cards/dbz-score/collectors-club/CC6.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/collectors-club",
+      "size": [
+        418,
+        561
+      ],
+      "print": "Prints/19-Z-CC6.jpg",
+      "art": "Artwork/19-Z-CC6.png",
+      "box": [
+        53,
+        93,
+        364,
+        276
+      ],
+      "note": "Buu sticks out his tongue with his hands raised. The other figure is cropped at lower right.",
+      "width": 1145,
+      "height": 683,
+      "sourceHash": "52c4bafe9580ad2c5e831fec36a3b121ea1ea419887c5662891d9e96452cf00a",
+      "artHash": "1003c6c368bf19dfeeca9d9873e4f25a10897ccc5e7abe698efb3e8bd0356b03",
+      "aspectDelta": -0.013549076563110662,
+      "paintedBackground": false
+    },
+    {
+      "id": "CC7",
+      "key": "20-Z-CC7",
+      "title": "Unbelievable Strength",
+      "release": "Collector’s Club",
+      "url": "https://static.zbindr.io/cards/dbz-score/collectors-club/CC7.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/collectors-club",
+      "size": [
+        418,
+        561
+      ],
+      "print": "Prints/20-Z-CC7.jpg",
+      "art": "Artwork/20-Z-CC7.png",
+      "box": [
+        61,
+        94,
+        364,
+        278
+      ],
+      "note": "Cell and Goku face each other across diagonal speed lines.",
+      "width": 1141,
+      "height": 686,
+      "sourceHash": "82480518cd584421bebeeb8363bfc50cfdb8343228a1b140d1cb833936ef964b",
+      "artHash": "12fe94c5fc73e660101976e7582c195de1cad26b11d4e4f298419b6c7cdfd370",
+      "aspectDelta": 0.01003569744729571,
+      "paintedBackground": false
+    },
+    {
+      "id": "CC8",
+      "key": "21-Z-CC8",
+      "title": "Namekian Sky Beam",
+      "release": "Collector’s Club",
+      "url": "https://static.zbindr.io/cards/dbz-score/collectors-club/CC8.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/collectors-club",
+      "size": [
+        412,
+        558
+      ],
+      "print": "Prints/21-Z-CC8.jpg",
+      "art": "Artwork/21-Z-CC8.png",
+      "box": [
+        38,
+        89,
+        353,
+        278
+      ],
+      "note": "The beam widens toward the upper right. The impact hides much of the figure at left.",
+      "width": 1141,
+      "height": 687,
+      "sourceHash": "395666ec681c48db6ee09b5b4c8dc00da353c0f2c7f919ad2ae0425ba869b913",
+      "artHash": "4a65abeb5cd2e75a476a09aef70b74dcd022be420b1f4e9cd71f634157f75be1",
+      "aspectDelta": -0.003493449781659441,
+      "paintedBackground": false
+    },
+    {
+      "id": "CC9",
+      "key": "22-Z-CC9",
+      "title": "Ki-Charged Palm Block",
+      "release": "Collector’s Club",
+      "url": "https://static.zbindr.io/cards/dbz-score/collectors-club/CC9.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/collectors-club",
+      "size": [
+        425,
+        561
+      ],
+      "print": "Prints/22-Z-CC9.jpg",
+      "art": "Artwork/22-Z-CC9.png",
+      "box": [
+        55,
+        80,
+        389,
+        316
+      ],
+      "note": "The print shows a smaller figure inside a circular inset between the two fighters.",
+      "width": 1068,
+      "height": 733,
+      "sourceHash": "f424d011d3a6586f9aa1c8257b4d6b67dbb801aaa0e456eaaa46762b24d47aea",
+      "artHash": "330a2e327bd22ca16caa5cc9eaf6aecc5452c29db5fce8da7ea2d1ead26de1a4",
+      "aspectDelta": 0.029515321335500833,
+      "paintedBackground": false
+    },
+    {
+      "id": "1",
+      "key": "23-Z-1",
+      "title": "Majin Buu's Loogie",
+      "release": "Collector’s Tin",
+      "url": "https://static.zbindr.io/cards/dbz-score/collectors-tin/1.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/collectors-tin",
+      "size": [
+        412,
+        558
+      ],
+      "print": "Prints/23-Z-1.jpg",
+      "art": "Artwork/23-Z-1.png",
+      "box": [
+        39,
+        68,
+        376,
+        294
+      ],
+      "note": "Buu purses his lips in profile. Mr. Satan watches from the right.",
+      "width": 1068,
+      "height": 733,
+      "sourceHash": "870c4f61e141fb7ed564edca5026d4e2370d36ef05139b11316a6eb9c33c5204",
+      "artHash": "06076c27309517c0850892c221750b451499a494ed6a29e3f15f1b9368c622a9",
+      "aspectDelta": -0.022884694013869167,
+      "paintedBackground": false
+    },
+    {
+      "id": "2",
+      "key": "24-Z-2",
+      "title": "A New Addition",
+      "release": "Collector’s Tin",
+      "url": "https://static.zbindr.io/cards/dbz-score/collectors-tin/2.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/collectors-tin",
+      "size": [
+        409,
+        552
+      ],
+      "print": "Prints/24-Z-2.jpg",
+      "art": "Artwork/24-Z-2.png",
+      "box": [
+        35,
+        66,
+        373,
+        288
+      ],
+      "note": "Goku rests his palm on the child’s head in the clearing. The figures at both edges are cropped.",
+      "width": 1092,
+      "height": 716,
+      "sourceHash": "de22dd0355640674c27684bdc13d1080871011ba8c39f2be97f4d73b2af7890f",
+      "artHash": "53ee1fba7dba82d49b9d8ed0f437607c419f9c2a09861f237a36de0d21ab31e5",
+      "aspectDelta": 0.001718951439621863,
+      "paintedBackground": false
+    },
+    {
+      "id": "3",
+      "key": "25-Z-3",
+      "title": "Pan's Victory",
+      "release": "Collector’s Tin",
+      "url": "https://static.zbindr.io/cards/dbz-score/collectors-tin/3.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/collectors-tin",
+      "size": [
+        399,
+        555
+      ],
+      "print": "Prints/25-Z-3.jpg",
+      "art": "Artwork/25-Z-3.png",
+      "box": [
+        35,
+        68,
+        371,
+        290
+      ],
+      "note": "Pan holds up two fingers while Trunks has her by the wrist.",
+      "width": 1092,
+      "height": 718,
+      "sourceHash": "a19da097d28f965b5648070a5e1e926052a6a18d1e6839fc19c06ec9e0a1f381",
+      "artHash": "61a987c38add6221bece6a2fbc772204cc27a5721f7cbfb85f559e557c39441e",
+      "aspectDelta": 0.004874651810584885,
+      "paintedBackground": false
+    },
+    {
+      "id": "4",
+      "key": "26-Z-4",
+      "title": "Jawbreaker Hail Storm",
+      "release": "Collector’s Tin",
+      "url": "https://static.zbindr.io/cards/dbz-score/collectors-tin/4.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/collectors-tin",
+      "size": [
+        395,
+        558
+      ],
+      "print": "Prints/26-Z-4.jpg",
+      "art": "Artwork/26-Z-4.png",
+      "box": [
+        33,
+        73,
+        366,
+        294
+      ],
+      "note": "Mr. Satan has a striped candy in his mouth and another in his hand. The dog looks up from the crater.",
+      "width": 1074,
+      "height": 727,
+      "sourceHash": "1d0a3f593b6b9f8ca537d918d80b64e9056289f5a6b5fedced95e810964d35a5",
+      "artHash": "c26e6705e637a0ab04f90b4d49e07d2508e53f56cc2a5c72767ba7412338658f",
+      "aspectDelta": -0.01956702231805396,
+      "paintedBackground": false
+    },
+    {
+      "id": "CR1",
+      "key": "27-Z-CR1",
+      "title": "Mr. Popo, LV 1",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "url": "https://static.zbindr.io/cards/dbz-score/colossal-redemption/CR1.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/colossal-redemption",
+      "size": [
+        420,
+        586
+      ],
+      "print": "Prints/27-Z-CR1.jpg",
+      "art": "Artwork/27-Z-CR1.png",
+      "box": [
+        54,
+        67,
+        323,
+        334
+      ],
+      "note": "Mr. Popo looks up with his mouth slightly open. The watermark crosses the vest.",
+      "width": 1254,
+      "height": 1254,
+      "sourceHash": "94941ad73ef7f7017efaa5740e7ac5e2e49456096e93c5e588dc680a24d01f17",
+      "artHash": "c032394d94e986d1729aeca83d750eb663eb1d22135348132bf2f3c1657500ae",
+      "aspectDelta": -0.0074349442379182396,
+      "paintedBackground": false
+    },
+    {
+      "id": "CR2",
+      "key": "28-Z-CR2",
+      "title": "Mr. Popo, LV 2",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "url": "https://static.zbindr.io/cards/dbz-score/colossal-redemption/CR2.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/colossal-redemption",
+      "size": [
+        420,
+        586
+      ],
+      "print": "Prints/28-Z-CR2.jpg",
+      "art": "Artwork/28-Z-CR2.png",
+      "box": [
+        54,
+        66,
+        320,
+        328
+      ],
+      "note": "Mr. Popo looks down with a worried mouth and a drop of sweat near his eye.",
+      "width": 1254,
+      "height": 1254,
+      "sourceHash": "4e735fe2e2e38a4e437f6dc20a5f51775c02a05d11a0d82daa8fe7a46e8d809a",
+      "artHash": "7d0976cdbbb6f6f1d3dd2ca04e92209dc116906039ffff2a8c7959cbdf5e9d1b",
+      "aspectDelta": -0.015037593984962405,
+      "paintedBackground": false
+    },
+    {
+      "id": "CR3",
+      "key": "29-Z-CR3",
+      "title": "Mr. Popo, LV 3",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "url": "https://static.zbindr.io/cards/dbz-score/colossal-redemption/CR3.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/colossal-redemption",
+      "size": [
+        420,
+        586
+      ],
+      "print": "Prints/29-Z-CR3.jpg",
+      "art": "Artwork/29-Z-CR3.png",
+      "box": [
+        56,
+        67,
+        320,
+        329
+      ],
+      "note": "Mr. Popo faces forward with a small smile. The vest is visible on both sides.",
+      "width": 1254,
+      "height": 1254,
+      "sourceHash": "513f4fe21c6511cadbc616deb4b8345c350f039b602fc683fd274ae3d69f1c87",
+      "artHash": "fa5c1eca483ed3c2f0f9d93ddea69bb9570a0bbb771a9b22da4fd8701f29baff",
+      "aspectDelta": -0.007575757575757458,
+      "paintedBackground": false
+    },
+    {
+      "id": "CR4",
+      "key": "30-Z-CR4",
+      "title": "Rescuing Drill",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "url": "https://static.zbindr.io/cards/dbz-score/colossal-redemption/CR4.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/colossal-redemption",
+      "size": [
+        420,
+        586
+      ],
+      "print": "Prints/30-Z-CR4.jpg",
+      "art": "Artwork/30-Z-CR4.png",
+      "box": [
+        47,
+        73,
+        386,
+        310
+      ],
+      "note": "Goku pulls on the pink appendage above the large green eye. The watermark obscures the lower right.",
+      "width": 1074,
+      "height": 731,
+      "sourceHash": "c8d52c2e1d973cbd2064c86f37a13734ead7437884a672ebae52f4295bf716e0",
+      "artHash": "c97607c3bd1f9f00e7c25bbffedcee7289b0f9415229a894b0de3619795b264a",
+      "aspectDelta": 0.02715397745844572,
+      "paintedBackground": false
+    },
+    {
+      "id": "CR5",
+      "key": "31-Z-CR5",
+      "title": "Feverish",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "url": "https://static.zbindr.io/cards/dbz-score/colossal-redemption/CR5.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/colossal-redemption",
+      "size": [
+        420,
+        586
+      ],
+      "print": "Prints/31-Z-CR5.jpg",
+      "art": "Artwork/31-Z-CR5.png",
+      "box": [
+        43,
+        74,
+        365,
+        306
+      ],
+      "note": "Chi-Chi checks Goku’s forehead. A thermometer extends from his mouth.",
+      "width": 1038,
+      "height": 755,
+      "sourceHash": "6be3ee26222f76e03b10a42a07fb8500bcdeae236204662bd99e426ec17413a7",
+      "artHash": "70e891d2a20a7b5a84f60e8aa04d89f1309b35af518c740cacf07657619e3c86",
+      "aspectDelta": -0.00943605775163503,
+      "paintedBackground": false
+    },
+    {
+      "id": "CR6",
+      "key": "32-Z-CR6",
+      "title": "Frieza's Daunting Bombardment",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "url": "https://static.zbindr.io/cards/dbz-score/colossal-redemption/CR6.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/colossal-redemption",
+      "size": [
+        420,
+        586
+      ],
+      "print": "Prints/32-Z-CR6.jpg",
+      "art": "Artwork/32-Z-CR6.png",
+      "box": [
+        46,
+        75,
+        370,
+        314
+      ],
+      "note": "Frieza extends a palm toward Goku. The red ring sits over the ground between them.",
+      "width": 1038,
+      "height": 754,
+      "sourceHash": "c5f17ec743c89681aca37300d3e146c56cfc756d2430b95f54d4a897b0a36930",
+      "artHash": "bde907dc6d57b2ad5a68ef7f228bc1c2e57732c7e90d3f9d27ad890c33fda482",
+      "aspectDelta": 0.015497593083799943,
+      "paintedBackground": false
+    },
+    {
+      "id": "CR7",
+      "key": "33-Z-CR7",
+      "title": "Interview with the Green Guy",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "url": "https://static.zbindr.io/cards/dbz-score/colossal-redemption/CR7.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/colossal-redemption",
+      "size": [
+        420,
+        586
+      ],
+      "print": "Prints/33-Z-CR7.jpg",
+      "art": "Artwork/33-Z-CR7.png",
+      "box": [
+        47,
+        74,
+        368,
+        311
+      ],
+      "note": "Cell folds his arms while the helmeted reporter lifts the microphone.",
+      "width": 1033,
+      "height": 758,
+      "sourceHash": "9f885cdd8c601610034759991771c7cc32222846c77f521e97922c1857e0caec",
+      "artHash": "af5f43e2450890e65784db697879ab1738fd48da2d067a03ff28787f7d47deef",
+      "aspectDelta": 0.006177101570784105,
+      "paintedBackground": false
+    },
+    {
+      "id": "CR8",
+      "key": "34-Z-CR8",
+      "title": "DELETED!",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "url": "https://static.zbindr.io/cards/dbz-score/colossal-redemption/CR8.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/colossal-redemption",
+      "size": [
+        420,
+        586
+      ],
+      "print": "Prints/34-Z-CR8.jpg",
+      "art": "Artwork/34-Z-CR8.png",
+      "box": [
+        50,
+        75,
+        373,
+        313
+      ],
+      "note": "Both gloved hands meet at Buu’s face. The watermark covers part of the lower leg.",
+      "width": 1033,
+      "height": 759,
+      "sourceHash": "97e94ecfd4ab14fde4fe1b45fe3a337bed18706f3ed6d6073f5280279f1f1ef5",
+      "artHash": "68981073b18688d7088f933d7194417f64ce817e1dbf404d40cfaa351afde81b",
+      "aspectDelta": 0.0028430760696205315,
+      "paintedBackground": false
+    },
+    {
+      "id": "CR9",
+      "key": "35-Z-CR9",
+      "title": "Gotenks' Potential",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "url": "https://static.zbindr.io/cards/dbz-score/colossal-redemption/CR9.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/colossal-redemption",
+      "size": [
+        420,
+        586
+      ],
+      "print": "Prints/35-Z-CR9.jpg",
+      "art": "Artwork/35-Z-CR9.png",
+      "box": [
+        46,
+        73,
+        373,
+        315
+      ],
+      "note": "Gotenks looks to the left with both fists clenched inside the bright aura.",
+      "width": 1046,
+      "height": 748,
+      "sourceHash": "25292f2465121b472ccf0c6a04591b1acb0acfa26da9bc17c01e12965c6874b5",
+      "artHash": "e76394e115153dbb18bc6fab3cba5fce0aa0b3d46aaa0123ba5944f2083f246f",
+      "aspectDelta": 0.034898363014930656,
+      "paintedBackground": false
+    },
+    {
+      "id": "CR10",
+      "key": "36-Z-CR10",
+      "title": "Nagging Drill",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "url": "https://static.zbindr.io/cards/dbz-score/colossal-redemption/CR10.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/colossal-redemption",
+      "size": [
+        420,
+        586
+      ],
+      "print": "Prints/36-Z-CR10.jpg",
+      "art": "Artwork/36-Z-CR10.png",
+      "box": [
+        44,
+        73,
+        383,
+        308
+      ],
+      "note": "Buu sits bent forward beside Chi-Chi. The hourglass stands in the foreground.",
+      "width": 1046,
+      "height": 749,
+      "sourceHash": "d33106717b91c9af8a2b11a0848e92eced7dd08c6fc319ef5576b46e4ed2918f",
+      "artHash": "b4e99b6cd23cefc91f9e1955145596a9d33a6981ce24f52de65abafcfea24cb4",
+      "aspectDelta": -0.03190488005639758,
+      "paintedBackground": false
+    },
+    {
+      "id": "CR11",
+      "key": "37-Z-CR11",
+      "title": "Goku's High Kick",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "url": "https://static.zbindr.io/cards/dbz-score/colossal-redemption/CR11.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/colossal-redemption",
+      "size": [
+        420,
+        586
+      ],
+      "print": "Prints/37-Z-CR11.jpg",
+      "art": "Artwork/37-Z-CR11.png",
+      "box": [
+        43,
+        74,
+        369,
+        309
+      ],
+      "note": "Both fighters have halos. The kick crosses the dark sky at an upward angle.",
+      "width": 1031,
+      "height": 760,
+      "sourceHash": "580849285a4c3acfffbb66eaf8118fd5346f989b4eb5aad9752e51992a86b188",
+      "artHash": "dfcab31b9fbca743e16a1d8f490b51191e7803c5ade4accf37190a1d22b27190",
+      "aspectDelta": -0.022097998062641233,
+      "paintedBackground": false
+    },
+    {
+      "id": "F1",
+      "key": "38-Z-F1",
+      "title": "Half-Nelson",
+      "release": "FUNimation video promos",
+      "url": "https://static.zbindr.io/cards/dbz-score/funimation/F1.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/funimation",
+      "size": [
+        431,
+        571
+      ],
+      "print": "Prints/38-Z-F1.jpg",
+      "art": "Artwork/38-Z-F1.png",
+      "box": [
+        58,
+        80,
+        391,
+        333
+      ],
+      "note": "Piccolo’s head is bowed between the arms of the fighter behind him.",
+      "width": 1031,
+      "height": 760,
+      "sourceHash": "8ecd9ec2605571dcf1fd2a80ada1cc2ff036b51289c4c9bf333d433936230006",
+      "artHash": "30fe3b77d87f51e058ba9f2e5522b976723d0290a53e95dc4db7e54bce58a5f9",
+      "aspectDelta": 0.030674095147779523,
+      "paintedBackground": false
+    },
+    {
+      "id": "F2",
+      "key": "39-Z-F2",
+      "title": "Grand Kai's Palace",
+      "release": "FUNimation video promos",
+      "url": "https://static.zbindr.io/cards/dbz-score/funimation/F2.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/funimation",
+      "size": [
+        546,
+        405
+      ],
+      "print": "Prints/39-Z-F2.jpg",
+      "art": "Artwork/39-Z-F2.png",
+      "box": [
+        32,
+        55,
+        510,
+        229
+      ],
+      "note": "The front entrance sits on the centerline between low buildings, trees and paths.",
+      "width": 2078,
+      "height": 757,
+      "sourceHash": "fbdacd921ba98588945497b3cbe64356e0a886e8802a685adb23450624be0b3a",
+      "artHash": "4e7bf94c9a669fdfc1c72b0229df5904a42ce35300b3f7ad5779c68e438654ec",
+      "aspectDelta": -0.0007572282131073083,
+      "paintedBackground": false
+    },
+    {
+      "id": "F3",
+      "key": "40-Z-F3",
+      "title": "Orange Conversion Drill",
+      "release": "FUNimation video promos",
+      "url": "https://static.zbindr.io/cards/dbz-score/funimation/F3.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/funimation",
+      "size": [
+        1608,
+        2214
+      ],
+      "print": "Prints/40-Z-F3.jpg",
+      "art": "Artwork/40-Z-F3.png",
+      "box": [
+        174,
+        347,
+        1540,
+        1100
+      ],
+      "note": "The pale sphere overlaps Cell on the left. Goku stands low on the other side of the light streak.",
+      "width": 1690,
+      "height": 931,
+      "sourceHash": "4a9c199fe2783b7988fac0c2f3c8eb9059c5e165777156ff630413f3fb634efd",
+      "artHash": "cb0d227951694a515c7179a87d529fecf88ee270baf78f5de07b1d3ec9d614cf",
+      "aspectDelta": 0.0006479281240121537,
+      "paintedBackground": false
+    },
+    {
+      "id": "F4",
+      "key": "41-Z-F4",
+      "title": "Black Stomach Breaker",
+      "release": "FUNimation video promos",
+      "url": "https://static.zbindr.io/cards/dbz-score/funimation/F4.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/funimation",
+      "size": [
+        409,
+        565
+      ],
+      "print": "Prints/41-Z-F4.jpg",
+      "art": "Artwork/41-Z-F4.png",
+      "box": [
+        44,
+        79,
+        366,
+        320
+      ],
+      "note": "Orange rays cross the smaller fighter’s torso. The print obscures the point of contact.",
+      "width": 1007,
+      "height": 778,
+      "sourceHash": "3a78962a7c25e712020ea50a7828e58b0314429a46e3d5fd42ffbf082c6cbf82",
+      "artHash": "b079e1334980d7169dd3619518995d71d21548dbbd4e88eed1b52e2c4b273fb8",
+      "aspectDelta": -0.031251496910376986,
+      "paintedBackground": false
+    },
+    {
+      "id": "P12",
+      "key": "42-Z-P12",
+      "title": "Frieza, LV 1 HT",
+      "release": "Frieza Redemption",
+      "url": "https://static.zbindr.io/cards/dbz-score/frieza-redemption/P12.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/frieza-redemption",
+      "size": [
+        418,
+        561
+      ],
+      "print": "Prints/42-Z-P12.jpg",
+      "art": "Artwork/42-Z-P12.png",
+      "box": [
+        32,
+        88,
+        318,
+        410
+      ],
+      "note": "Frieza reaches toward opposite edges. The power scale covers part of the lifted leg.",
+      "width": 1182,
+      "height": 1330,
+      "sourceHash": "38ee9ca90769d0d6b0a46440f5bc894de5bccd4f41374ac2017233dfded1b728",
+      "artHash": "15e7ab3149e637df5fec3f938a1282c87ae0b826ecfb459ffab38f89c72ad204",
+      "aspectDelta": 0.0005888847994111046,
+      "paintedBackground": true,
+      "layers": {
+        "character": "Hi-Tech/Characters/42-Z-P12.png",
+        "background": "Hi-Tech/Backgrounds/paint-Frieza.png",
+        "file": "paint-Frieza.png",
+        "source": "fidelity--trunks-191-frieza-the-master.webp",
+        "master": "Frieza",
+        "backgroundCrop": {
+          "top": 4,
+          "left": 221,
+          "width": 467,
+          "height": 500
+        },
+        "method": "Scale to cover from center, then overlay the transparent foreground at native size, origin (0,0).",
+        "backgroundHash": "d18ad8fc9b4fee240865b7803e42d0b41b8add50033eeb8a2d9348e0e2b7b0eb",
+        "characterHash": "97bb3bdeecd6a6f2b06768caf5f4089764ec754a18992ed73e9d6f10a247c62c"
+      }
+    },
+    {
+      "id": "P13",
+      "key": "43-Z-P13",
+      "title": "Garlic Jr., LV 1 HT",
+      "release": "Frieza Redemption",
+      "url": "https://static.zbindr.io/cards/dbz-score/frieza-redemption/P13.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/frieza-redemption",
+      "size": [
+        405,
+        561
+      ],
+      "print": "Prints/43-Z-P13.jpg",
+      "art": "Artwork/43-Z-P13.png",
+      "box": [
+        25,
+        91,
+        312,
+        407
+      ],
+      "note": "Garlic Jr. flies head-on with his cape spread behind him.",
+      "width": 1195,
+      "height": 1316,
+      "sourceHash": "1ef06109cc37247889e02b6d9be72e55eb582e028e394f4aee7df8bc05a12ccd",
+      "artHash": "d90eef7dcbd60d88c4ef62e6b33e2aa4c26115b9ace860215e121b35d6fc5daa",
+      "aspectDelta": -0.0001906315198626496,
+      "paintedBackground": true,
+      "layers": {
+        "character": "Hi-Tech/Characters/43-Z-P13.png",
+        "background": "Hi-Tech/Backgrounds/paint-Garlic-Jr.png",
+        "file": "paint-Garlic-Jr.png",
+        "source": "fidelity--trunks-196-garlic-jr-the-merciless.webp",
+        "master": "Garlic-Jr",
+        "backgroundCrop": {
+          "top": 4,
+          "left": 226,
+          "width": 477,
+          "height": 459
+        },
+        "method": "Scale to cover from center, then overlay the transparent foreground at native size, origin (0,0).",
+        "backgroundHash": "c6c1b4dc1834cf0d9bfcb5407a6371b0a9ddea4560a0836c8c743d6a8e832fad",
+        "characterHash": "374bc3cfe0a186acdf366d9d04c22c1036998843a6649c498a911cd695fd6604"
+      }
+    },
+    {
+      "id": "P14",
+      "key": "44-Z-P14",
+      "title": "Trunks, LV 1 HT",
+      "release": "Frieza Redemption",
+      "url": "https://static.zbindr.io/cards/dbz-score/frieza-redemption/P14.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/frieza-redemption",
+      "size": [
+        412,
+        565
+      ],
+      "print": "Prints/44-Z-P14.jpg",
+      "art": "Artwork/44-Z-P14.png",
+      "box": [
+        28,
+        65,
+        311,
+        407
+      ],
+      "note": "Trunks looks down. The sword hilt rises behind his shoulder and the strap crosses his chest.",
+      "width": 1141,
+      "height": 1379,
+      "sourceHash": "1135b88280f05ee51267bb5387518c980a44827e2a90a6bc55091506e4030ea8",
+      "artHash": "52efd00c078949d428b24d5f7228dd8fd465ccda9631bec52790e66b02f025fe",
+      "aspectDelta": -0.00008968448996427014,
+      "paintedBackground": true,
+      "layers": {
+        "character": "Hi-Tech/Characters/44-Z-P14.png",
+        "background": "Hi-Tech/Backgrounds/paint-Trunks.png",
+        "file": "paint-Trunks.png",
+        "source": "trunks-base.png",
+        "master": "Trunks",
+        "backgroundCrop": {
+          "left": 0,
+          "top": 0,
+          "width": 1060,
+          "height": 1484
+        },
+        "method": "Scale to cover from center, then overlay the transparent foreground at native size, origin (0,0).",
+        "backgroundHash": "1be237c8e0c750c07353e5e5fc774502653550430417322568da9c4b847cbdec",
+        "characterHash": "3ab63dbdd2ccbb932c3e75c21a03400cbc7aab73c5256759329288a14c7f1640"
+      }
+    },
+    {
+      "id": "P15",
+      "key": "45-Z-P15",
+      "title": "Captain Ginyu, LV 1 HT",
+      "release": "Frieza Redemption",
+      "url": "https://static.zbindr.io/cards/dbz-score/frieza-redemption/P15.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/frieza-redemption",
+      "size": [
+        418,
+        578
+      ],
+      "print": "Prints/45-Z-P15.jpg",
+      "art": "Artwork/45-Z-P15.png",
+      "box": [
+        33,
+        85,
+        321,
+        417
+      ],
+      "note": "Ginyu reaches forward with one hand. This preview uses Olibu’s gold backdrop because the archive has no Ginyu paint.",
+      "width": 1168,
+      "height": 1347,
+      "sourceHash": "9766814667a9b95ef841334e64cc4a0e07a9727438090a50a78c1fdc868f7e9c",
+      "artHash": "c60bfe6b40916df4e4a6ce12ff7c19eecc625a451b8d52218a74dee08796266e",
+      "aspectDelta": -0.00041243916522315516,
+      "paintedBackground": true,
+      "layers": {
+        "character": "Hi-Tech/Characters/45-Z-P15.png",
+        "background": "Hi-Tech/Backgrounds/paint-Olibu.png",
+        "file": "paint-Olibu.png",
+        "source": "olibu.png",
+        "master": "Olibu",
+        "backgroundCrop": {
+          "left": 0,
+          "top": 0,
+          "width": 1060,
+          "height": 1484
+        },
+        "method": "Scale to cover from center, then overlay the transparent foreground at native size, origin (0,0).",
+        "backgroundHash": "b32bdd5db42f9ac159aa3e35d5c3e292853de33006d61669ca8225d2352801b3",
+        "characterHash": "d56808225356797814e4c65f0d6700d6d52ee92a911de85fba01b090cf876132"
+      }
+    },
+    {
+      "id": "P16",
+      "key": "46-Z-P16",
+      "title": "Spice, LV 1 HT",
+      "release": "Frieza Redemption",
+      "url": "https://static.zbindr.io/cards/dbz-score/frieza-redemption/P16.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/frieza-redemption",
+      "size": [
+        412,
+        571
+      ],
+      "print": "Prints/46-Z-P16.jpg",
+      "art": "Artwork/46-Z-P16.png",
+      "box": [
+        31,
+        88,
+        317,
+        410
+      ],
+      "note": "Spice clasps his hands beneath his face. The original crop leaves open space above his hair.",
+      "width": 1182,
+      "height": 1330,
+      "sourceHash": "f97b6db82ca0c8c9a989e72294b48569d80eaabb063d1d6ea87744393d760998",
+      "artHash": "b9b5aa9f03354056920b0070cdd892a8aaca2087d5c981f486176335f64acf4e",
+      "aspectDelta": 0.0005888847994111046,
+      "paintedBackground": true,
+      "layers": {
+        "character": "Hi-Tech/Characters/46-Z-P16.png",
+        "background": "Hi-Tech/Backgrounds/paint-Spice.png",
+        "file": "paint-Spice.png",
+        "source": "197-afffb5231a5b49e330fa315aebcbd5fcb81cd0e6ed416b59fcca49d6b8b00fea.png",
+        "master": "Spice",
+        "backgroundCrop": {
+          "top": 4,
+          "left": 653,
+          "width": 403,
+          "height": 464
+        },
+        "method": "Scale to cover from center, then overlay the transparent foreground at native size, origin (0,0).",
+        "backgroundHash": "6e64502a168ed8cdbc4a71b3912c044896f72be33a1b1650d81a59bcf4371aed",
+        "characterHash": "7ff0bacc03f9a61a404de793025b6cc64a0c2ba4c390d4f868fce0e9ddc2b5ea"
+      }
+    },
+    {
+      "id": "P17",
+      "key": "47-Z-P17",
+      "title": "Vinegar, LV 1 HT",
+      "release": "Frieza Redemption",
+      "url": "https://static.zbindr.io/cards/dbz-score/frieza-redemption/P17.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/frieza-redemption",
+      "size": [
+        422,
+        571
+      ],
+      "print": "Prints/47-Z-P17.jpg",
+      "art": "Artwork/47-Z-P17.png",
+      "box": [
+        34,
+        96,
+        331,
+        425
+      ],
+      "note": "Vinegar reaches forward with an open hand. The opposite hand is clenched.",
+      "width": 1191,
+      "height": 1320,
+      "sourceHash": "50e7a8354f30bdc8cd91ce2ab9daae56c4d8cf8e4c3a1aa1b7a6abbd408fbd29",
+      "artHash": "e7de4d317159728fd79f1ee6ba67cf559c27b206b9461f61d698a62b7f24fb3e",
+      "aspectDelta": -0.0005127027854301414,
+      "paintedBackground": true,
+      "layers": {
+        "character": "Hi-Tech/Characters/47-Z-P17.png",
+        "background": "Hi-Tech/Backgrounds/paint-Vinegar.png",
+        "file": "paint-Vinegar.png",
+        "source": "198-c4dc5455540409505bbc2d4b663340524f879c85de7b75d63e720b28d57a3e56.png",
+        "master": "Vinegar",
+        "backgroundCrop": {
+          "top": 4,
+          "left": 710,
+          "width": 346,
+          "height": 400
+        },
+        "method": "Scale to cover from center, then overlay the transparent foreground at native size, origin (0,0).",
+        "backgroundHash": "24a8ec305b5ae2ae3965fa4cdb0b3e27c31a5e4d446bbcc7b1fe135a86a6b8b6",
+        "characterHash": "e3c506220483278975d3bb308510de49c4933729b975db888983039e4c65e00d"
+      }
+    },
+    {
+      "id": "GKI-1",
+      "key": "48-Z-GKI-1",
+      "title": "You're Invited",
+      "release": "Grand Kai Invitational",
+      "url": "https://static.zbindr.io/cards/dbz-score/gki/GKI-1.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/gki",
+      "size": [
+        415,
+        571
+      ],
+      "print": "Prints/48-Z-GKI-1.jpg",
+      "art": "Artwork/48-Z-GKI-1.png",
+      "box": [
+        57,
+        77,
+        361,
+        321
+      ],
+      "note": "Grand Kai sits with one boot over the other leg and his sunglasses on.",
+      "width": 1007,
+      "height": 778,
+      "sourceHash": "0c33e4f2ffce33d63ca184a36cebc9f072d633df19df4e74adcbd1f6e15def0b",
+      "artHash": "ef9fe7e67f04388a9e8279ddfa73e6c6ba0449b26facb321973e747df086d059",
+      "aspectDelta": 0.038881748071979416,
+      "paintedBackground": false
+    },
+    {
+      "id": "IR1",
+      "key": "49-Z-IR1",
+      "title": "Super Saiyan Goku, LV 1",
+      "release": "Irwin Toy",
+      "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR1.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/irwin-toy",
+      "size": [
+        372,
+        522
+      ],
+      "print": "Prints/49-Z-IR1.jpg",
+      "art": "Artwork/49-Z-IR1.png",
+      "box": [
+        40,
+        59,
+        237,
+        304
+      ],
+      "note": "Goku stands with both fists lowered. His torn shirt and sash hang over the orange trousers.",
+      "width": 1124,
+      "height": 1399,
+      "sourceHash": "b208f437fcdf626a5b78abd45ea447ca0455977ac2560c81d1ac309ea7138a05",
+      "artHash": "9b1d38493dc7a24f97185231e24be90667f3cd32340369979669e6b94a181166",
+      "aspectDelta": -0.000809134878792972,
+      "paintedBackground": false
+    },
+    {
+      "id": "IR2",
+      "key": "50-Z-IR2",
+      "title": "Super Saiyan Gohan, LV 1",
+      "release": "Irwin Toy",
+      "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR2.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/irwin-toy",
+      "size": [
+        372,
+        522
+      ],
+      "print": "Prints/50-Z-IR2.jpg",
+      "art": "Artwork/50-Z-IR2.png",
+      "box": [
+        42,
+        61,
+        240,
+        301
+      ],
+      "note": "Gohan stands before the cliff with his shoulders turned and his fists down.",
+      "width": 1139,
+      "height": 1381,
+      "sourceHash": "9e3505c2a0fda33d22972288fb368c73a1178d723bb76d2b4103cd82b3686a05",
+      "artHash": "3fbda6a49c0eb2e82a58bd670ea8c6f944c3d4efab4a9a044a9c8adaa81acd43",
+      "aspectDelta": -0.00028525662124490037,
+      "paintedBackground": false
+    }
+  ]
+}

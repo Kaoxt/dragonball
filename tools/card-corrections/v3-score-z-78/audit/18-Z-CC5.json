@@ -1,0 +1,79 @@
+{
+  "id": "collectors-club-cc5-piccolo-s-multiform",
+  "number": "CC5",
+  "svg_sha256": "fd7e00d68c5cc160891a45feed4a78fe9c6610a696b4a02a2ea80bd963379981",
+  "art_sha256": "9f037c295bf5bedf1fe355315f9993c56b635187f022cafac44bd64c1067ec39",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      234.0043668122271,
+      1033.0,
+      617.9956331877729
+    ],
+    "source": [
+      1145,
+      685
+    ],
+    "scale": 0.9021834061135371
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Piccolo only. If you declared a Tokui-Waza,",
+      "baseline": 1049.3,
+      "width": 762.979,
+      "icon_inline": false
+    },
+    {
+      "text": "for the rest of Combat, physical attacks",
+      "baseline": 1108.3,
+      "width": 706.6780000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your Piccolo performs without Remain",
+      "baseline": 1167.3,
+      "width": 680.3159999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "gain Remain 1. Banish after use.",
+      "baseline": 1226.3,
+      "width": 563.892,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "831da8ab0cbc8ca731b283912f2829abd5c62a6f84e28037723e7212b65cdea1",
+      "sha256": "3cb68082aacee1cd40d40a01aca72ad90935084eca63144aae063a8b68325025",
+      "bytes": 1256996,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2a97a7de76b750c18480eeebe1a6cc49ad867c121c23ed539ac328a57d9edd6e",
+      "sha256": "3fa45e51af5d45381e41fc5afe5cf8cefad55088baeed12ac205b2d274fa0640",
+      "bytes": 3554582,
+      "native_png_pixel_match": true
+    }
+  }
+}

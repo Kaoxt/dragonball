@@ -1,0 +1,85 @@
+{
+  "id": "kraft-k4-majin-rapid-fire",
+  "number": "K4",
+  "svg_sha256": "d74d9edb964adff5cc8ae03aa10dc790bc720b9d0c111666ad4978089792a479",
+  "art_sha256": "d08361949b34015079e8003967f92887273a8f310f46632f84549df61f412235",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      151.79722222222222,
+      1033.0,
+      694.4055555555556
+    ],
+    "source": [
+      1080,
+      726
+    ],
+    "scale": 0.9564814814814815
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Majin only. Use when performing an energy attack",
+      "baseline": 1049.3,
+      "width": 886.9980000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "if you performed an energy attack during",
+      "baseline": 1108.3,
+      "width": 731.913,
+      "icon_inline": false
+    },
+    {
+      "text": "your previous Attacker Attacks phase.",
+      "baseline": 1167.3,
+      "width": 684.53,
+      "icon_inline": false
+    },
+    {
+      "text": "Shuffle the current attack into your Life Deck",
+      "baseline": 1226.3,
+      "width": 804.678,
+      "icon_inline": false
+    },
+    {
+      "text": "after use, even if it would be banished.",
+      "baseline": 1285.3,
+      "width": 687.9600000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ac53c6e695cba3b3b0b14f2e2589d01c75d894b2893f75a57ff91e173b06695a",
+      "sha256": "ebe2dce0abf98f9642f62d2d6fc9e3a6f2dba4c33920e639aee2d45355c93750",
+      "bytes": 1312854,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "77f8ae09f44b1399f2c3dcc3560a2a7962853bc44c30d8757d245d3d40076e9b",
+      "sha256": "d4e81c554c20e48ba20de83073ba89ce3949f96c0eabc7c1fc18bd76ccf09ae6",
+      "bytes": 3779734,
+      "native_png_pixel_match": true
+    }
+  }
+}

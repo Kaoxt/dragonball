@@ -1,0 +1,85 @@
+{
+  "id": "capsule-corp-power-pack-2-ccpp1-namekian-healing",
+  "number": "CCPP1",
+  "svg_sha256": "9690eb99d9c9b17cb050096b6f7262908b9c17962b861191d2ff64d6c2967273",
+  "art_sha256": "ba85c80418799cbe72b8925012837b00ac23aae0a184d3c3eb8e8aeb59732963",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      34.123324396782834,
+      146.0,
+      992.7533512064343,
+      706.0
+    ],
+    "source": [
+      1049,
+      746
+    ],
+    "scale": 0.9463806970509383
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Attach to your Cell Saga Namekian",
+      "baseline": 1049.3,
+      "width": 759.402,
+      "icon_inline": false
+    },
+    {
+      "text": "Style Mastery. While attached, whenever",
+      "baseline": 1108.3,
+      "width": 721.672,
+      "icon_inline": false
+    },
+    {
+      "text": "you use that Mastery, you may shuffle the",
+      "baseline": 1167.3,
+      "width": 742.3499999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "bottom card of your discard pile into your",
+      "baseline": 1226.3,
+      "width": 739.067,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck. Only 1 copy may be attached.",
+      "baseline": 1285.3,
+      "width": 698.936,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a8da5df75bff7c5d7de0a041e884727f392fe2a3ca1238a93f1a3e990f903f9e",
+      "sha256": "1295519e623c09aab41250459443bc11d7fad7d26a75c1483036d5bb10b9205f",
+      "bytes": 1449122,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "81860f1a85e9400b19c95f1e028b2e87ff958762d6aae338c3a8d394d47ccb77",
+      "sha256": "02407e480d3caa356ac61f84c9b368d5133ca3ab7eaf970d5243e0e7a8cec75d",
+      "bytes": 4186182,
+      "native_png_pixel_match": true
+    }
+  }
+}

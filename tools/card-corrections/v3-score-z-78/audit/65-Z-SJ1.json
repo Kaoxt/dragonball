@@ -1,0 +1,73 @@
+{
+  "id": "miscellaneous-z-promos-sj1-goku-the-mighty",
+  "number": "SJ1",
+  "svg_sha256": "e6026723b2428922e44feb55a9ef43369dfe9dca981ff3dac7ee7b59d695a875",
+  "art_sha256": "b2ab6dec9d8d7cf290fa7d40f1e20d47f5b2202beee5d9a8bbe6725c00d3be97",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      133.07954545454544,
+      146.0,
+      561.5909090909091,
+      706.0
+    ],
+    "source": [
+      1680,
+      2112
+    ],
+    "scale": 0.33428030303030304
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: For the rest of Combat, whenever you",
+      "baseline": 1049.3,
+      "width": 815.164,
+      "icon_inline": false
+    },
+    {
+      "text": "stop an attack with a Frieza Saga card, you may",
+      "baseline": 1108.3,
+      "width": 851.1789999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "shuffle that card into your Life Deck after use.",
+      "baseline": 1167.3,
+      "width": 822.857,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 13,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3cdf7b3f0a8d7e180b843f01a5e635fab39dba28465ca4260e0666ae8c13c892",
+      "sha256": "ffeaf0450411b5b1bb195d06821d5d9580ce62f04a598718c7e1a10b504a7475",
+      "bytes": 1304712,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c81bd5e18fe4e81c2007500be0c105ce9eb9181ca9aaaaacdd1667be488e883d",
+      "sha256": "8060b8a6867cdfbe0c295231c6c6236ed4747efe4ee9d02868b4522020a589ef",
+      "bytes": 3978012,
+      "native_png_pixel_match": true
+    }
+  }
+}

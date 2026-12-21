@@ -1,0 +1,780 @@
+{
+  "purpose": "OCG illustration review. No front renders, rules changes or publication.",
+  "batch": "B",
+  "boxFormat": "left, top, right exclusive, bottom exclusive in original print pixels",
+  "source": "Zbindr Score Z scans, indexed by release and printed number",
+  "cards": [
+    {
+      "id": "K1",
+      "key": "51-Z-K1",
+      "title": "Gohan's Kamehameha",
+      "release": "Kraft",
+      "url": "https://static.zbindr.io/cards/dbz-score/kraft/K1.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/kraft",
+      "size": [
+        412,
+        561
+      ],
+      "print": "Prints/51-Z-K1.jpg",
+      "art": "Artwork/51-Z-K1.png",
+      "box": [
+        46,
+        66,
+        369,
+        292
+      ],
+      "note": "Two figures face a wall of fire. The fighter at right directs the attack to the left.",
+      "width": 1065,
+      "height": 735,
+      "sourceHash": "13b8bc695444531f9601da96607b5e12ad76fd6b3b4217e211e95d74775a8d9b",
+      "artHash": "b954b63c80264ac5f9fecd2fb8daf712d2e206f49f8e40f84fb2c8503656ed56",
+      "aspectDelta": 0.013837113792885658,
+      "paintedBackground": false
+    },
+    {
+      "id": "K2",
+      "key": "52-Z-K2",
+      "title": "It's Empty?",
+      "release": "Kraft",
+      "url": "https://static.zbindr.io/cards/dbz-score/kraft/K2.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/kraft",
+      "size": [
+        409,
+        555
+      ],
+      "print": "Prints/52-Z-K2.jpg",
+      "art": "Artwork/52-Z-K2.png",
+      "box": [
+        40,
+        66,
+        369,
+        292
+      ],
+      "note": "Two empty halves lie on the ground. White steam rises from each.",
+      "width": 1065,
+      "height": 736,
+      "sourceHash": "991817917bcd9efbd68a90ce9c702a72817fa338b3bcee9013ea268ef28d44a9",
+      "artHash": "d693ffc7dd273fc08d38f57eb2211ed313c77ba90edb494d6ae3d8d9afd23b2f",
+      "aspectDelta": -0.006004691423285302,
+      "paintedBackground": false
+    },
+    {
+      "id": "K3",
+      "key": "53-Z-K3",
+      "title": "Supreme Kai Sensei",
+      "release": "Kraft",
+      "url": "https://static.zbindr.io/cards/dbz-score/kraft/K3.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/kraft",
+      "size": [
+        399,
+        555
+      ],
+      "print": "Prints/53-Z-K3.jpg",
+      "art": "Artwork/53-Z-K3.png",
+      "box": [
+        33,
+        73,
+        347,
+        278
+      ],
+      "note": "The Supreme Kai holds one finger up in front of his face. His earrings flank his jaw.",
+      "width": 1080,
+      "height": 724,
+      "sourceHash": "0aaf75d34d8df1ca242ce2489b9275f1de410937b7e6a051297804692a7abed1",
+      "artHash": "92364172ac69b5f0ce89a950afd381f5185ef48ec112e6b5278099679dfb4f17",
+      "aspectDelta": -0.026111130661223947,
+      "paintedBackground": false
+    },
+    {
+      "id": "K4",
+      "key": "54-Z-K4",
+      "title": "Majin Rapid Fire",
+      "release": "Kraft",
+      "url": "https://static.zbindr.io/cards/dbz-score/kraft/K4.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/kraft",
+      "size": [
+        418,
+        565
+      ],
+      "print": "Prints/54-Z-K4.jpg",
+      "art": "Artwork/54-Z-K4.png",
+      "box": [
+        40,
+        67,
+        373,
+        298
+      ],
+      "note": "A white flash masks part of the face and hand. Details in this area are uncertain.",
+      "width": 1080,
+      "height": 726,
+      "sourceHash": "ab10db0c55c2065131ecd5d876b031aed84d459e911122905b39d6c1ee9e404c",
+      "artHash": "d08361949b34015079e8003967f92887273a8f310f46632f84549df61f412235",
+      "aspectDelta": 0.03194103194103204,
+      "paintedBackground": false
+    },
+    {
+      "id": "K5",
+      "key": "55-Z-K5",
+      "title": "Stop!",
+      "release": "Kraft",
+      "url": "https://static.zbindr.io/cards/dbz-score/kraft/K5.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/kraft",
+      "size": [
+        402,
+        555
+      ],
+      "print": "Prints/55-Z-K5.jpg",
+      "art": "Artwork/55-Z-K5.png",
+      "box": [
+        42,
+        69,
+        363,
+        293
+      ],
+      "note": "Majin Vegeta flies in from the left. The fighter at right looks back across the energy column.",
+      "width": 1065,
+      "height": 735,
+      "sourceHash": "c6674dee88062f68f0e0d961e3f17c0605e7ad4dc85c3100d1a50ec479552751",
+      "artHash": "c6219af92c20b984bd912dec9e8932e376ed971418b1aabbc0566b281618de12",
+      "aspectDelta": 0.011125945705385165,
+      "paintedBackground": false
+    },
+    {
+      "id": "K6",
+      "key": "56-Z-K6",
+      "title": "Majin Buu's Childish Taunt",
+      "release": "Kraft",
+      "url": "https://static.zbindr.io/cards/dbz-score/kraft/K6.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/kraft",
+      "size": [
+        415,
+        563
+      ],
+      "print": "Prints/56-Z-K6.jpg",
+      "art": "Artwork/56-Z-K6.png",
+      "box": [
+        44,
+        68,
+        374,
+        295
+      ],
+      "note": "Buu extends one gloved finger toward the viewer. His cape trails to the left.",
+      "width": 1065,
+      "height": 736,
+      "sourceHash": "890129215016be5a79638a3bb8101756e5df4d3de71d36d134b9784959031651",
+      "artHash": "fdd29905c49ab2d1554513523c96bef047a063a582b474ea3ac3c84f11dedbeb",
+      "aspectDelta": -0.00463191699604748,
+      "paintedBackground": false
+    },
+    {
+      "id": "K7",
+      "key": "57-Z-K7",
+      "title": "Multi-Purpose Strike",
+      "release": "Kraft",
+      "url": "https://static.zbindr.io/cards/dbz-score/kraft/K7.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/kraft",
+      "size": [
+        418,
+        558
+      ],
+      "print": "Prints/57-Z-K7.jpg",
+      "art": "Artwork/57-Z-K7.png",
+      "box": [
+        46,
+        70,
+        373,
+        295
+      ],
+      "note": "The near fist enters from the bottom while the other arm trails high to the right.",
+      "width": 1068,
+      "height": 730,
+      "sourceHash": "eb03dad0f1b4e71c28ff321e2b45bedc7090ac40b0621d45be7263c22d93fdbd",
+      "artHash": "a51560d17074a20024cb747c0062edf812c298f03d9742c057255a062d3cb9f0",
+      "aspectDelta": 0.006660801809727168,
+      "paintedBackground": false
+    },
+    {
+      "id": "K8",
+      "key": "58-Z-K8",
+      "title": "Racing Drill",
+      "release": "Kraft",
+      "url": "https://static.zbindr.io/cards/dbz-score/kraft/K8.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/kraft",
+      "size": [
+        415,
+        558
+      ],
+      "print": "Prints/58-Z-K8.jpg",
+      "art": "Artwork/58-Z-K8.png",
+      "box": [
+        43,
+        67,
+        372,
+        295
+      ],
+      "note": "Buu leans left as he runs by a cliff. His belt carries the Majin symbol.",
+      "width": 1068,
+      "height": 737,
+      "sourceHash": "9e721d21413185e590fefba863dcb8a9fb70c738075d10086da31a7febab0685",
+      "artHash": "597aceb0297a9252b870f9d87b997f1326b37bfa9f901f54b53e91d08f040fb7",
+      "aspectDelta": 0.004252019812515329,
+      "paintedBackground": false
+    },
+    {
+      "id": "K9",
+      "key": "59-Z-K9",
+      "title": "Overhead Squeal",
+      "release": "Kraft",
+      "url": "https://static.zbindr.io/cards/dbz-score/kraft/K9.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/kraft",
+      "size": [
+        409,
+        561
+      ],
+      "print": "Prints/59-Z-K9.jpg",
+      "art": "Artwork/59-Z-K9.png",
+      "box": [
+        43,
+        68,
+        369,
+        291
+      ],
+      "note": "Buu’s eyes are shut and his teeth are clenched. His cape sweeps to the right.",
+      "width": 1062,
+      "height": 737,
+      "sourceHash": "fd85a243b0e452007942380c23d3a4cb71a2b49622c646a5e1918d03d866ae4e",
+      "artHash": "d7a894ad2fdfaa2816e80006a3dce5e3a0567882b9866905ab5592fe93729a0e",
+      "aspectDelta": -0.01430105468197207,
+      "paintedBackground": false
+    },
+    {
+      "id": "K10",
+      "key": "60-Z-K10",
+      "title": "Gohan, Released, LV 3",
+      "release": "Kraft",
+      "url": "https://static.zbindr.io/cards/dbz-score/kraft/K10.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/kraft",
+      "size": [
+        403,
+        558
+      ],
+      "print": "Prints/60-Z-K10.jpg",
+      "art": "Artwork/60-Z-K10.png",
+      "box": [
+        43,
+        67,
+        278,
+        306
+      ],
+      "note": "Gohan’s near fist is white and the trailing hand is bare in the print.",
+      "width": 1240,
+      "height": 1269,
+      "sourceHash": "1c2e56aed9f6f76ef666c7515cc92643028218c923ff745b73ba3453700d55f2",
+      "artHash": "e69e7d8dde8b165e0c4ec1dee43eb29ca409744eb20df30e3bf2522f62daa66d",
+      "aspectDelta": -0.006220344382408705,
+      "paintedBackground": false
+    },
+    {
+      "id": "A1",
+      "key": "61-Z-A1",
+      "title": "True Grit",
+      "release": "Miscellaneous Z promos",
+      "url": "https://static.zbindr.io/cards/dbz-score/miscellaneous/A1.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/miscellaneous",
+      "size": [
+        364,
+        510
+      ],
+      "print": "Prints/61-Z-A1.jpg",
+      "art": "Artwork/61-Z-A1.png",
+      "box": [
+        23,
+        42,
+        344,
+        269
+      ],
+      "note": "The taller figure at right looks down at the fighter holding the light between ruined buildings.",
+      "width": 1062,
+      "height": 737,
+      "sourceHash": "5f3784f9f738c5d138789035d2bd714b5165420ec9c4997f6c2066c88ef1bce4",
+      "artHash": "073cf035914b51d1e78af5c71242af9a3d79e783882aef3e3bf00b7d45417f23",
+      "aspectDelta": 0.019008610304467544,
+      "paintedBackground": false
+    },
+    {
+      "id": "CB1",
+      "key": "62-Z-CB1",
+      "title": "Power of Cookies!!!",
+      "release": "Miscellaneous Z promos",
+      "url": "https://static.zbindr.io/cards/dbz-score/miscellaneous/CB1.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/miscellaneous",
+      "size": [
+        409,
+        555
+      ],
+      "print": "Prints/62-Z-CB1.jpg",
+      "art": "Artwork/62-Z-CB1.png",
+      "box": [
+        42,
+        69,
+        365,
+        291
+      ],
+      "note": "A large rice ball with a rectangular strip of seaweed is held overhead.",
+      "width": 1059,
+      "height": 740,
+      "sourceHash": "0474be35ad026bf846f7ec9a681f6c0c382764c2803749342da1641935f29070",
+      "artHash": "7475eb44fd7b40475220b4eca68bed2bdf4b83474feeecf03bc242533f54a51c",
+      "aspectDelta": -0.016408668730650167,
+      "paintedBackground": false
+    },
+    {
+      "id": "GS1",
+      "key": "63-Z-GS1",
+      "title": "Startled",
+      "release": "Miscellaneous Z promos",
+      "url": "https://static.zbindr.io/cards/dbz-score/miscellaneous/GS1.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/miscellaneous",
+      "size": [
+        405,
+        558
+      ],
+      "print": "Prints/63-Z-GS1.jpg",
+      "art": "Artwork/63-Z-GS1.png",
+      "box": [
+        43,
+        88,
+        341,
+        301
+      ],
+      "note": "Buu reaches up from the cracked ground. His pupils are red against black.",
+      "width": 1059,
+      "height": 740,
+      "sourceHash": "ac3085171c087f2c88bbce87fae7cdc55adee1758dc7a8678081f96521bcbf08",
+      "artHash": "1811494b19061afcaf1996e445a35a619507d32d879d544b68024924849eb85c",
+      "aspectDelta": 0.022886812987484184,
+      "paintedBackground": false
+    },
+    {
+      "id": "K1",
+      "key": "64-Z-K1",
+      "title": "King Cold, the Mighty, LV 4",
+      "release": "Miscellaneous Z promos",
+      "url": "https://static.zbindr.io/cards/dbz-score/miscellaneous/K1.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/miscellaneous",
+      "size": [
+        409,
+        565
+      ],
+      "print": "Prints/64-Z-K1.jpg",
+      "art": "Artwork/64-Z-K1.png",
+      "box": [
+        49,
+        80,
+        272,
+        333
+      ],
+      "note": "King Cold leans forward under the cape and shoulder armor with his hands clasped.",
+      "width": 1177,
+      "height": 1336,
+      "sourceHash": "44f798bc6f3d9077f40ece85aeae0536a35293f065f563229f04ae6ec8770489",
+      "artHash": "d98e66ebadc4aafc2b5edbb180b0beedc93b2ec3a510fbd8dde3ef5aa9db903f",
+      "aspectDelta": -0.0004934078032275968,
+      "paintedBackground": false
+    },
+    {
+      "id": "SJ1",
+      "key": "65-Z-SJ1",
+      "title": "Goku, the Mighty, LV 1",
+      "release": "Miscellaneous Z promos",
+      "url": "https://static.zbindr.io/cards/dbz-score/miscellaneous/SJ1.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/miscellaneous",
+      "size": [
+        415,
+        561
+      ],
+      "print": "Prints/65-Z-SJ1.jpg",
+      "art": "Artwork/65-Z-SJ1.png",
+      "box": [
+        32,
+        66,
+        278,
+        375
+      ],
+      "note": "Goku faces forward with both fists closed. The revised portrait keeps the original yellow-green field and blue edges.",
+      "width": 1680,
+      "height": 2112,
+      "sourceHash": "30804fb0e1e3057d58b09992194a6989547f0db11a74fddabd1e0c83a842c508",
+      "artHash": "b2ab6dec9d8d7cf290fa7d40f1e20d47f5b2202beee5d9a8bbe6725c00d3be97",
+      "aspectDelta": -0.0008314855875831695,
+      "paintedBackground": false,
+      "vector": "Source/65-Z-SJ1.svg",
+      "revision": "R02",
+      "sourceLayers": {
+        "character": "Source/65-Z-SJ1-Goku.png",
+        "backdrop": "Source/65-Z-SJ1-Background.svg",
+        "composition": "Source/65-Z-SJ1.svg"
+      },
+      "sourceHashes": {
+        "character": "aa699f6f363f0af3b5e7a63add3b5cfced394e47af95dca8b6efda0885ffb571",
+        "backdrop": "19395a4718f29ca67df23cc56c3a1bcd5bb13688318c3ddc05cfb93e48571a1f",
+        "composition": "55df2a3a8851eec55d05d785d7e45af0a4ef4ca45b83338941c292afbae106a3"
+      }
+    },
+    {
+      "id": "SZ1",
+      "key": "66-Z-SZ1",
+      "title": "Black Lunge",
+      "release": "Scoring Zone",
+      "url": "https://static.zbindr.io/cards/dbz-score/scoring-zone/SZ1.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/scoring-zone",
+      "size": [
+        415,
+        548
+      ],
+      "print": "Prints/66-Z-SZ1.jpg",
+      "art": "Artwork/66-Z-SZ1.png",
+      "box": [
+        58,
+        88,
+        355,
+        270
+      ],
+      "note": "The extended arm cuts diagonally across Cell’s torso.",
+      "width": 1143,
+      "height": 685,
+      "sourceHash": "a02ac2d46e8476b708cc7f3b1ac2a65a731d8ae43abcc3428e32a5783887e5c4",
+      "artHash": "1f80e5ff43c0f0b34594df7fecf6f7f57c74a3865b1db25a5e7263ff02bd10b2",
+      "aspectDelta": 0.022517142225171316,
+      "paintedBackground": false
+    },
+    {
+      "id": "SZ2",
+      "key": "67-Z-SZ2",
+      "title": "Victorious",
+      "release": "Scoring Zone",
+      "url": "https://static.zbindr.io/cards/dbz-score/scoring-zone/SZ2.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/scoring-zone",
+      "size": [
+        412,
+        552
+      ],
+      "print": "Prints/67-Z-SZ2.jpg",
+      "art": "Artwork/67-Z-SZ2.png",
+      "box": [
+        59,
+        85,
+        354,
+        259
+      ],
+      "note": "Trunks raises one hand high with his sword hilt visible behind him.",
+      "width": 1143,
+      "height": 685,
+      "sourceHash": "ae7208b797ae9f4fbdc3e7ed443802e74e63963efe5c4e5d4afeecee21289ae4",
+      "artHash": "02a51922e1e744e96adfc0465fa3db768cfcfc817233808977ed61503002966a",
+      "aspectDelta": -0.015801063961400574,
+      "paintedBackground": false
+    },
+    {
+      "id": "SZ3",
+      "key": "68-Z-SZ3",
+      "title": "Champion Drill",
+      "release": "Scoring Zone",
+      "url": "https://static.zbindr.io/cards/dbz-score/scoring-zone/SZ3.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/scoring-zone",
+      "size": [
+        405,
+        561
+      ],
+      "print": "Prints/68-Z-SZ3.jpg",
+      "art": "Artwork/68-Z-SZ3.png",
+      "box": [
+        52,
+        80,
+        340,
+        268
+      ],
+      "note": "Goku holds two fingers to his forehead. The print’s lower band covers part of his arm.",
+      "width": 1083,
+      "height": 723,
+      "sourceHash": "a44f7b3a0d5f64f774ffaa6bc8592d8a146bb7be0492a468d20f875bcdd5a167",
+      "artHash": "b174ac50bfcd30e5016c127d48b8afa67a82bd0ee0a37d106a37ca514ed2d052",
+      "aspectDelta": -0.022187644075610913,
+      "paintedBackground": false
+    },
+    {
+      "id": "SZ4",
+      "key": "69-Z-SZ4",
+      "title": "Champion Belt",
+      "release": "Scoring Zone",
+      "url": "https://static.zbindr.io/cards/dbz-score/scoring-zone/SZ4.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/scoring-zone",
+      "size": [
+        399,
+        568
+      ],
+      "print": "Prints/69-Z-SZ4.jpg",
+      "art": "Artwork/69-Z-SZ4.png",
+      "box": [
+        46,
+        78,
+        354,
+        290
+      ],
+      "note": "The pig, wings, central character and curved lettering are part of the belt itself.",
+      "width": 1083,
+      "height": 723,
+      "sourceHash": "78dc3765f67c743f5532b82583d75bfbd2e0317ffac8ec7d7f2a10833691f979",
+      "artHash": "7e02a4dbc7e4db052f08045687cfe07fecba20c2a18bafa9a1fc4a76e7065c05",
+      "aspectDelta": 0.0310394999191681,
+      "paintedBackground": false
+    },
+    {
+      "id": "SZ5",
+      "key": "70-Z-SZ5",
+      "title": "Victorious Drill",
+      "release": "Scoring Zone",
+      "url": "https://static.zbindr.io/cards/dbz-score/scoring-zone/SZ5.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/scoring-zone",
+      "size": [
+        415,
+        561
+      ],
+      "print": "Prints/70-Z-SZ5.jpg",
+      "art": "Artwork/70-Z-SZ5.png",
+      "box": [
+        48,
+        76,
+        343,
+        281
+      ],
+      "note": "The eyes stay shut beneath the heavy brows. A wrapped wrist reaches above the frame.",
+      "width": 1087,
+      "height": 720,
+      "sourceHash": "8ed2238ade81e93ecd9684b9d1e0e01a65d2e7ed5c3ed49ee1ed83f2a1f15337",
+      "artHash": "33d886376f3047780e0e6bea947147de2f364b6824d6a1982464705a11c1bc44",
+      "aspectDelta": 0.0491290018832391,
+      "paintedBackground": false
+    },
+    {
+      "id": "SZ6",
+      "key": "71-Z-SZ6",
+      "title": "Champion's Aura",
+      "release": "Scoring Zone",
+      "url": "https://static.zbindr.io/cards/dbz-score/scoring-zone/SZ6.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/scoring-zone",
+      "size": [
+        405,
+        565
+      ],
+      "print": "Prints/71-Z-SZ6.jpg",
+      "art": "Artwork/71-Z-SZ6.png",
+      "box": [
+        45,
+        75,
+        362,
+        277
+      ],
+      "note": "Golden energy frames the face against a dark field.",
+      "width": 1087,
+      "height": 721,
+      "sourceHash": "a7b7c3d8fb15f8dad506e1192bb958855c8f80a286371b5bf72b58670ed462e4",
+      "artHash": "9d31ec4c9cebf0beff2dc64568308cf0cdcb8a626e5e677dd8abc10a84964d5b",
+      "aspectDelta": -0.03930310600856679,
+      "paintedBackground": false
+    },
+    {
+      "id": "R11",
+      "key": "72-Z-R11",
+      "title": "Super Saiyan Vegeta, LV 1",
+      "release": "Spring 2002 Redemption",
+      "url": "https://static.zbindr.io/cards/dbz-score/spring-2002-redemption/R11.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/spring-2002-redemption",
+      "size": [
+        260,
+        370
+      ],
+      "print": "Prints/72-Z-R11.jpg",
+      "art": "Artwork/72-Z-R11.png",
+      "box": [
+        25,
+        47,
+        177,
+        220
+      ],
+      "note": "Vegeta holds both hands forward and low against flying rock and dust.",
+      "width": 1176,
+      "height": 1338,
+      "sourceHash": "ea2a79b3f8ea438d8225b71bc67db1d834f540a4f2f97abee482affda33a92cb",
+      "artHash": "a2ef96e7c5803a800d65e3e60be0f257fced14275be77f0e40b709a4f5d89e3f",
+      "aspectDelta": 0.00035402407363704924,
+      "paintedBackground": false
+    },
+    {
+      "id": "R12",
+      "key": "73-Z-R12",
+      "title": "King Kai's New Home",
+      "release": "Spring 2002 Redemption",
+      "url": "https://static.zbindr.io/cards/dbz-score/spring-2002-redemption/R12.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/spring-2002-redemption",
+      "size": [
+        371,
+        266
+      ],
+      "print": "Prints/73-Z-R12.jpg",
+      "art": "Artwork/73-Z-R12.png",
+      "box": [
+        17,
+        54,
+        352,
+        169
+      ],
+      "note": "The sunset silhouettes stand left of the wooden cabin. King Kai gestures near the window.",
+      "width": 1503,
+      "height": 519,
+      "sourceHash": "2067f96ad354f88ccc73faa71d699bb42e84b29ea52dd3a9d37088fcf5129b9f",
+      "artHash": "ed29455ded3853afa2c4e5995284c40213e787bb3f35566a85ad95dd01cd9cf7",
+      "aspectDelta": -0.005866620653955712,
+      "paintedBackground": false
+    },
+    {
+      "id": "R13",
+      "key": "74-Z-R13",
+      "title": "Goku's House",
+      "release": "Spring 2002 Redemption",
+      "url": "https://static.zbindr.io/cards/dbz-score/spring-2002-redemption/R13.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/spring-2002-redemption",
+      "size": [
+        371,
+        266
+      ],
+      "print": "Prints/74-Z-R13.jpg",
+      "art": "Artwork/74-Z-R13.png",
+      "box": [
+        21,
+        54,
+        347,
+        169
+      ],
+      "note": "The house has a red door and narrow windows. A large tree stands in front on the right.",
+      "width": 1503,
+      "height": 521,
+      "sourceHash": "dcfab6c1ef7360bc2502ad3bb3c00947a31a421f999e483ee750c2a072887361",
+      "artHash": "2768d62771a2974b4ef518ae3fe8ab8af2a0b29e3141cabd3d2c4c0a77850af1",
+      "aspectDelta": 0.017657171790916415,
+      "paintedBackground": false
+    },
+    {
+      "id": "TR1",
+      "key": "75-Z-TR1",
+      "title": "Krillin's Overhead Smash",
+      "release": "Tapkar Redemption (World Games)",
+      "url": "https://static.zbindr.io/cards/dbz-score/tapkar-redemption/TR1.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/tapkar-redemption",
+      "size": [
+        420,
+        586
+      ],
+      "print": "Prints/75-Z-TR1.jpg",
+      "art": "Artwork/75-Z-TR1.png",
+      "box": [
+        49,
+        72,
+        365,
+        282
+      ],
+      "note": "Krillin reaches over the smaller boy, whose eyes are wide open.",
+      "width": 1087,
+      "height": 721,
+      "sourceHash": "efe20ce343dcfd745d317521cdd59cfd041483cd77e3f84cddad24936b357ee9",
+      "artHash": "3dd9fb5ca27eb1fed4605f330049891a74dbd50d13ffd2aaa14d53b2248f30f6",
+      "aspectDelta": 0.001904878948015165,
+      "paintedBackground": false
+    },
+    {
+      "id": "TR2",
+      "key": "76-Z-TR2",
+      "title": "Vegeta's Energy Thrust",
+      "release": "Tapkar Redemption (World Games)",
+      "url": "https://static.zbindr.io/cards/dbz-score/tapkar-redemption/TR2.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/tapkar-redemption",
+      "size": [
+        420,
+        586
+      ],
+      "print": "Prints/76-Z-TR2.jpg",
+      "art": "Artwork/76-Z-TR2.png",
+      "box": [
+        49,
+        71,
+        365,
+        282
+      ],
+      "note": "The yellow blast wraps around the glove. The watermark crosses the lower right.",
+      "width": 1087,
+      "height": 720,
+      "sourceHash": "8371cb85bf5c6f86a9136916041f2a40c333897b3962b66c49e08920f5d1b912",
+      "artHash": "1a1e9b5152f68dbe481f75d258f892aa0f28652c5abc0690d19ba804911c6f83",
+      "aspectDelta": 0.008074015471167373,
+      "paintedBackground": false
+    },
+    {
+      "id": "TR3",
+      "key": "77-Z-TR3",
+      "title": "Trunks' Sword Slice",
+      "release": "Tapkar Redemption (World Games)",
+      "url": "https://static.zbindr.io/cards/dbz-score/tapkar-redemption/TR3.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/tapkar-redemption",
+      "size": [
+        420,
+        586
+      ],
+      "print": "Prints/77-Z-TR3.jpg",
+      "art": "Artwork/77-Z-TR3.png",
+      "box": [
+        49,
+        71,
+        365,
+        282
+      ],
+      "note": "The sword travels from the left toward Goku’s raised index finger.",
+      "width": 1106,
+      "height": 708,
+      "sourceHash": "a1dee0d3bf77b284ce7747f338d2f272840271facf371f462a20c97ee096e80f",
+      "artHash": "a3c5e5a91923920ea7d46b7795e047c894dd06bd935c8046fd9b8deb0848108c",
+      "aspectDelta": 0.043079096045197884,
+      "paintedBackground": false
+    },
+    {
+      "id": "XTREME1",
+      "key": "78-Z-XTREME1",
+      "title": "Save!",
+      "release": "X Promos",
+      "url": "https://static.zbindr.io/cards/dbz-score/x-promo/XTREME1.jpg",
+      "ref": "https://zbindr.io/products/dbz-score/sets/x-promo",
+      "size": [
+        274,
+        400
+      ],
+      "print": "Prints/78-Z-XTREME1.jpg",
+      "art": "Artwork/78-Z-XTREME1.png",
+      "box": [
+        9,
+        38,
+        263,
+        195
+      ],
+      "note": "Great Saiyaman raises one arm above his helmet. The smaller figure is visible at lower left.",
+      "width": 1106,
+      "height": 708,
+      "sourceHash": "77ac73461f15e9261d8610018e7ad6f065b9eba05c89b0aea5ee0c87ed144f68",
+      "artHash": "e4e644d3d4f49fb394715133b912f2bdd5917f9290bebbc386e8dfc6f0f89508",
+      "aspectDelta": -0.034421015169713964,
+      "paintedBackground": false
+    }
+  ],
+  "revision": "R02",
+  "revisedItems": [
+    "65-Z-SJ1"
+  ]
+}

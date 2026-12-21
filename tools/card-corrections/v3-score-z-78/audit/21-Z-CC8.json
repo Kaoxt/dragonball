@@ -1,0 +1,107 @@
+{
+  "id": "collectors-club-cc8-namekian-sky-beam",
+  "number": "CC8",
+  "svg_sha256": "aab82f313a7022a9cccc522dc76f45c6aab975a1cfdc798829ff7bf212c22404",
+  "art_sha256": "4a65abeb5cd2e75a476a09aef70b74dcd022be420b1f4e9cd71f634157f75be1",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      146,
+      1033.0,
+      621.9728308501315
+    ],
+    "source": [
+      1141,
+      687
+    ],
+    "scale": 0.9053461875547765
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Focused energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 772.0531555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 life cards and 2 stages.",
+      "baseline": 1108.3,
+      "width": 613.0880000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "For the rest of Combat, your",
+      "baseline": 1167.3,
+      "width": 498.52600000000007,
+      "icon_inline": false
+    },
+    {
+      "text": "energy attacks deal +2 stages of damage.",
+      "baseline": 1226.3,
+      "width": 743.722,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "F",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      144.257,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      198.853,
+      1015.0,
+      17.934,
+      34.3
+    ],
+    "new_visible_bounds": [
+      144.257,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "332a606996e2e99e8e97712819863d70b7c03fc9597078f334cc0db35b0b0d87",
+      "sha256": "dd6910fc7ed68f8b76713314c4d462e52b906f287eba0eb6bf738b346a67abcc",
+      "bytes": 1341364,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "323e9f4c4fae8b50e5c2db51345ba843d8dcdb5a60ba880fafe2ee78190a6626",
+      "sha256": "26567da44ff4afa1a78a0964fbf8ebfa438b08ac8b03cebfb3f93ef5683f6a05",
+      "bytes": 3739930,
+      "native_png_pixel_match": true
+    }
+  }
+}

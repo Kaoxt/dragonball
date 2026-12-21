@@ -1,0 +1,85 @@
+{
+  "id": "capsule-corp-power-pack-2-ccpp9-momentum",
+  "number": "CCPP9",
+  "svg_sha256": "f5c10bc1925abdc7685821e953226f7cad681b2e661222f1a37b480cf48d0a05",
+  "art_sha256": "d3ab18a7c1130c041193b2e7b582daf3c8062680adc6643ea3c015c7d9d8b0e8",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      34.787817938420346,
+      146.0,
+      991.4243641231593,
+      706.0
+    ],
+    "source": [
+      1049,
+      747
+    ],
+    "scale": 0.9451137884872824
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: If you pass second when both players",
+      "baseline": 1049.3,
+      "width": 815.899,
+      "icon_inline": false
+    },
+    {
+      "text": "pass consecutively, you may banish this card.",
+      "baseline": 1108.3,
+      "width": 818.692,
+      "icon_inline": false
+    },
+    {
+      "text": "If you do and your opponent's turn is next,",
+      "baseline": 1167.3,
+      "width": 747.1519999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "skip that turn. You cannot play Setups or",
+      "baseline": 1226.3,
+      "width": 723.975,
+      "icon_inline": false
+    },
+    {
+      "text": "Drills on your next turn if you skip theirs.",
+      "baseline": 1285.3,
+      "width": 725.4450000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6dd262e462815c205970d2f34924c6493edf53d68b7dc1d82191337f29fe347b",
+      "sha256": "2abecd3aa19f5a6c3fa27edb92591f0b3860d3936fe8606f9940af9f04cede2b",
+      "bytes": 1322668,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c0da5126b78926bb046c6727473068fb3883b24cf21939fa8711d859a7cb67e6",
+      "sha256": "bc3987fe462f22cf97c3a14e0d48b73d86d6db7fab0d8dddd1556669e61e188a",
+      "bytes": 3707552,
+      "native_png_pixel_match": true
+    }
+  }
+}

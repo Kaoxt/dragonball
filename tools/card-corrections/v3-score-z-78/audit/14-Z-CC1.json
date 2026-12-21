@@ -1,0 +1,113 @@
+{
+  "id": "collectors-club-cc1-namekian-strike",
+  "number": "CC1",
+  "svg_sha256": "7bf4f9239edbb50be1e151331bb379df8acb85c9207024d9f453ea365e5f926a",
+  "art_sha256": "15087297bd2db70f2a5e1e41a9bf7e973b418e61f6bfd0c0bd23b8fbe08727ce",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      209.36720142602496,
+      1033.0,
+      642.632798573975
+    ],
+    "source": [
+      1122,
+      698
+    ],
+    "scale": 0.9206773618538324
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Namekian Heritage only. Energy attack",
+      "baseline": 1049.3,
+      "width": 746.2741555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 2 stages. DAMAGE: 4 life cards.",
+      "baseline": 1108.3,
+      "width": 690.0670000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If you declared a Tokui-Waza, you may search",
+      "baseline": 1167.3,
+      "width": 820.1129999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck for an Energy Combat card",
+      "baseline": 1226.3,
+      "width": 739.312,
+      "icon_inline": false
+    },
+    {
+      "text": "and put it into your hand. Banish after use.",
+      "baseline": 1285.3,
+      "width": 756.1189999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 21,
+    "previous_visible_bounds": [
+      601.376,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      655.971,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      601.376,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bf7efe38af54b2425cdfd66b22f55a63e4996fd98bb2e14d3031183f5776bab2",
+      "sha256": "3d9819c0d17b231e706a44ebbd844ac4ddb5a04d0d1151fd87e3677e458734ec",
+      "bytes": 1443822,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d069a168b42dda0ae88978b440ee2777b2f736b3632f92ce58cceca2f14f2006",
+      "sha256": "11b14617ac468b28587e909874f890ce9ebfdf2d5e3bd79d3939f4ab37932e93",
+      "bytes": 4004142,
+      "native_png_pixel_match": true
+    }
+  }
+}

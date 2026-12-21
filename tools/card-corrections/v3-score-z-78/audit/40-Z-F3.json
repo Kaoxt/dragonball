@@ -1,0 +1,107 @@
+{
+  "id": "funimation-video-promos-f3-orange-conversion-drill",
+  "number": "F3",
+  "svg_sha256": "cfa86da260e5b699443b9ade98b521ea4d6dd253c0041eb046d99368e1101513",
+  "art_sha256": "cb0d227951694a515c7179a87d529fecf88ee270baf78f5de07b1d3ec9d614cf",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      282.93313609467464,
+      1033.0,
+      569.0668639053254
+    ],
+    "source": [
+      1690,
+      931
+    ],
+    "scale": 0.6112426035502958
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: During your Attacker Attacks phase, you",
+      "baseline": 1049.3,
+      "width": 865.879,
+      "icon_inline": false
+    },
+    {
+      "text": "may discard a Setup or Drill from your hand for",
+      "baseline": 1108.3,
+      "width": 833.3919999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your MP to perform this attack. Energy attack",
+      "baseline": 1167.3,
+      "width": 865.2951555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "costing 1 stage. DAMAGE: 4 life cards.",
+      "baseline": 1226.3,
+      "width": 662.3330000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-3",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 26,
+    "previous_visible_bounds": [
+      661.646,
+      1133.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      716.241,
+      1133.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      661.646,
+      1133.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "413250461f9c72555edf62a8f1200951cb57bd44721c921c6b4cc13ab4ff1717",
+      "sha256": "8ee3fd423e3b0466ee2bfce045254dbcd47b8ca50fb0cf52916319cea30d81fd",
+      "bytes": 1295548,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e6cfbf473fd6684accdbcf83d27e5a5d0b79b630b16d255e40eee52c2b310cb6",
+      "sha256": "446f5762cbc39bd175db26289251c09cf291ecfb0bc812a19d0ad888ac4fae8e",
+      "bytes": 3670998,
+      "native_png_pixel_match": true
+    }
+  }
+}

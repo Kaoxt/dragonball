@@ -1,0 +1,101 @@
+{
+  "id": "frieza-redemption-p17-vinegar",
+  "number": "P17",
+  "svg_sha256": "c107f9b07e4bc61e93ff56cd6c6258e26a4154ce11d76633cc670009095af8d9",
+  "art_sha256": "e7de4d317159728fd79f1ee6ba67cf559c27b206b9461f61d698a62b7f24fb3e",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      95.37272727272733,
+      146.00000000000006,
+      637.0045454545453,
+      705.9999999999999
+    ],
+    "source": [
+      1191,
+      1320
+    ],
+    "scale": 0.5348484848484848
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 life cards.",
+      "baseline": 1108.3,
+      "width": 377.2020000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "This attack cannot be stopped.",
+      "baseline": 1167.3,
+      "width": 550.5640000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.515,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.11,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.515,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a27fd380c1afc2ee3cde0e695bfa6a728a96cca112c86eaa69721ab85bdaf419",
+      "sha256": "d7878ffee0cbff8f8275532f3df9ac397170a6b3210c67f47568a5c47ce4b4dc",
+      "bytes": 1584386,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "cb8cd0a39d49e3fb3519fb9c2246fe02563b0c6e7587173f663d4df72608e2cb",
+      "sha256": "d80b41d7be6e15f49ce534b3d20345f2e97c65d877bf88c2ccfdf493beee7304",
+      "bytes": 4723402,
+      "native_png_pixel_match": true
+    }
+  }
+}

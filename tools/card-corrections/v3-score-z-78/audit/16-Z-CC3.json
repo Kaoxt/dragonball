@@ -1,0 +1,85 @@
+{
+  "id": "collectors-club-cc3-homework-time",
+  "number": "CC3",
+  "svg_sha256": "6d88ca9ff129b386b1d84eb5f1465c2e833a28dc2bd0f7d964acf2832b0b1b7e",
+  "art_sha256": "6778e5bf0e0ac0c6623dc889f93e829bb9fdf44931464022e207b2ef1f3cc6c7",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      216.44858156028374,
+      1033.0,
+      635.5514184397163
+    ],
+    "source": [
+      1128,
+      694
+    ],
+    "scale": 0.9157801418439716
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Name a non-Dragon Ball card.",
+      "baseline": 1049.3,
+      "width": 675.0730000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Look at the top 5 cards of your Life Deck.",
+      "baseline": 1108.3,
+      "width": 731.2760000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If you find it, reveal it and set the 5 aside in order.",
+      "baseline": 1167.3,
+      "width": 885.6749999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Shuffle 5 cards from your discard pile into your",
+      "baseline": 1226.3,
+      "width": 839.1740000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck, then return the 5 to the top in order.",
+      "baseline": 1285.3,
+      "width": 824.9639999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5d58dc7d961c77df0a5d2569da8f33447744fe3d0b308a74976a1518091122e7",
+      "sha256": "bcb8c09ec13dc41373c2c0afb20a6d2de5eca237c64c254bcfaa09c926f4f31f",
+      "bytes": 1235270,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "edac67ebb8b59286e1cc9cd255aa637553ef8ef4dd9db642f703d9b6c2447187",
+      "sha256": "026b2df9d7f0a4a2fd23eb6a38fc8903f9988109f9eaca931272e110ef07a3bc",
+      "bytes": 3569074,
+      "native_png_pixel_match": true
+    }
+  }
+}

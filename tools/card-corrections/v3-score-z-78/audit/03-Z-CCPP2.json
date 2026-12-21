@@ -1,0 +1,85 @@
+{
+  "id": "capsule-corp-power-pack-2-ccpp2-saiyan-conservation",
+  "number": "CCPP2",
+  "svg_sha256": "631cfb22d1191e39382394bc39ed2db5ca339f36b0c95904d87af31588d4bd3f",
+  "art_sha256": "165121b9124eb601c890b35f83d5a1c0745afd35bdfdf23813006e0c6433e483",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      35.45053475935828,
+      146.0,
+      990.0989304812834,
+      706.0
+    ],
+    "source": [
+      1049,
+      748
+    ],
+    "scale": 0.9438502673796791
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Attach to your Cell Saga Saiyan Style",
+      "baseline": 1049.3,
+      "width": 798.4060000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Mastery. While attached, if you draw 2 cards with",
+      "baseline": 1108.3,
+      "width": 875.9239999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "it, you may shuffle the top card of your discard",
+      "baseline": 1167.3,
+      "width": 834.4209999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "pile into your Life Deck and raise your MP to",
+      "baseline": 1226.3,
+      "width": 778.022,
+      "icon_inline": false
+    },
+    {
+      "text": "their highest stage. Only 1 copy may be attached.",
+      "baseline": 1285.3,
+      "width": 868.5739999999997,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6a060fd1cc553f2a70c360714f4ca8f057982d6a213d9a115650b6ab96048536",
+      "sha256": "795efea1597ca0f7cfe9d63f087d7ec9842398ef62503f98a2d599ca952bdf17",
+      "bytes": 1212990,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1b0843deaaae90edca7e9a0b5a9804c5b3a558ca745761b004790e243f37ad23",
+      "sha256": "832d2dab0bf12e78ad595be58cb9ce59f35e1c778dfc67a6ad89329a6521549e",
+      "bytes": 3475210,
+      "native_png_pixel_match": true
+    }
+  }
+}

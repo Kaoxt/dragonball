@@ -1,0 +1,107 @@
+{
+  "id": "tapkar-redemption-tr2-vegeta-s-energy-thrust",
+  "number": "TR2",
+  "svg_sha256": "dc185b0054551403be08adcc9015d058427c81dd057b9f49a0f1ea7dc3678679",
+  "art_sha256": "1a1e9b5152f68dbe481f75d258f892aa0f28652c5abc0690d19ba804911c6f83",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      156.88408463661455,
+      1033.0,
+      684.2318307267709
+    ],
+    "source": [
+      1087,
+      720
+    ],
+    "scale": 0.9503219871205152
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 life cards. HIT: Shuffle all",
+      "baseline": 1108.3,
+      "width": 646.5060000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Vegeta Named cards from your discard",
+      "baseline": 1167.3,
+      "width": 696.5350000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "pile into your Life Deck. Banish after use.",
+      "baseline": 1226.3,
+      "width": 730.002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.515,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.11,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.515,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4b7f294b15d77c5c2176d0c3767ec2d81222595136c6d44e9600121fcf4ab926",
+      "sha256": "5e8f2ef8834ecdb02c5c96c171c516cc16e6cd8c3ef505fdbea1195db0a52b6d",
+      "bytes": 1339730,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3b896a16a254d342c2fa891fbd2433e5044266002640b18c2ad6f1f1ddd8c335",
+      "sha256": "4a3735891f9cc5b970012f8c28b365ff79f4b26f832d96e35b841c666372f9d7",
+      "bytes": 3745692,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "miscellaneous-z-promos-k1-king-cold-the-mighty",
+  "number": "K1",
+  "svg_sha256": "f5193ee2dad61546639d1fe2fee7639d282e5fae3dae002ae9ac8c0203f19b0d",
+  "art_sha256": "d98e66ebadc4aafc2b5edbb180b0beedc93b2ec3a510fbd8dde3ef5aa9db903f",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      102.88622754491018,
+      146.0,
+      621.9775449101796,
+      706.0
+    ],
+    "source": [
+      1177,
+      1336
+    ],
+    "scale": 0.5284431137724551
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Stop an energy attack.",
+      "baseline": 1049.3,
+      "width": 467.6387500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "Lower your opponent's anger 1 level.",
+      "baseline": 1108.3,
+      "width": 646.163,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      296.465,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      363.381,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      296.465,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c5c7c1e412a9a4ccf8298ed8d33a56ac5f9c5c0eb11db1fceac3238898d2e23f",
+      "sha256": "4d874880093de74ea3d5ac73b8253dca9e9fc7f3354fa50aab9a958deb22ed41",
+      "bytes": 1393860,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "353af3d02da74496c46913d81731a86b6cde7c0e562b6f3d3fc25bd7710143a9",
+      "sha256": "37e1f0e6d04f8b6d95edbb91a22dad370fc6892a335c17c8dc15c7c858afb17b",
+      "bytes": 4351296,
+      "native_png_pixel_match": true
+    }
+  }
+}

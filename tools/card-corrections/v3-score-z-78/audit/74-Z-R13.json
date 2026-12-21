@@ -1,0 +1,67 @@
+{
+  "id": "spring-2002-redemption-r13-goku-s-house",
+  "number": "R13",
+  "svg_sha256": "b4debdd372d94d1a8e16b4209b6d4eefb507b0e2f44a76fd1daf82dbf9990158",
+  "art_sha256": "2768d62771a2974b4ef518ae3fe8ab8af2a0b29e3141cabd3d2c4c0a77850af1",
+  "placement": {
+    "window": [
+      16,
+      145,
+      1451,
+      483.6666666666667
+    ],
+    "art": [
+      43.85028790786953,
+      145.0,
+      1395.299424184261,
+      483.6666666666667
+    ],
+    "source": [
+      1503,
+      521
+    ],
+    "scale": 0.9283429302623161
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Once per Combat, a player may shuffle the top 2 Event, Physical Combat",
+      "baseline": 815.983333333333,
+      "width": 1277.1849999999997,
+      "icon_inline": false
+    },
+    {
+      "text": "or Energy Combat cards from their discard pile into their Life Deck.",
+      "baseline": 866.983333333333,
+      "width": 1190.945,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1484,
+      "height": 1060,
+      "decoded_rgb_sha256": "e744d55369c2e1a7b64c61d363817fea3fb8708d98a2e70f7b639c2bdc9c6494",
+      "sha256": "ed6ce9097512cc1b2e2239f06ec19ffeead45e5fb310c101da8b9d457eeb21dc",
+      "bytes": 1439816,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2968,
+      "height": 2120,
+      "decoded_rgb_sha256": "65861418844e25115dbc6a9426ed409c8361ae04662e3d1a04bb9e68f955f8fa",
+      "sha256": "50036a3ec29190a6b9f009e44ac0a4004aa9687bb672bdaab44664dd1249b0b5",
+      "bytes": 3848724,
+      "native_png_pixel_match": true
+    }
+  }
+}

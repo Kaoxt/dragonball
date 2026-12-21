@@ -1,0 +1,107 @@
+{
+  "id": "capsule-corp-power-pack-2-cp31-king-kai-the-mentor",
+  "number": "CP31",
+  "svg_sha256": "7ba4d961a897f73d2fe5e1b9caa9379960f41549114abf4b0b087aacda5cc9d8",
+  "art_sha256": "45d01279c68747f6f9563dd82fd5765b4161c8a2e35fa1cf7c84bda0b88ee682",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      14,
+      146.0,
+      674.6344505066251,
+      706.0
+    ],
+    "source": [
+      1226,
+      1283
+    ],
+    "scale": 0.5502727981293842
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If you declared a Black Tokui-Waza, your",
+      "baseline": 1108.3,
+      "width": 726.4739999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent discards a random card from their hand.",
+      "baseline": 1167.3,
+      "width": 895.5239999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "You may use this power twice per Combat.",
+      "baseline": 1226.3,
+      "width": 755.6289999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      152.832,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      207.379,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      152.832,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1f5068c9b6ddc366bc31a48dff9599480605854d5023cff1d479265670cf8702",
+      "sha256": "3a5014dedc67776bd063a1846ff08765fdec7965dc21448ed8ebbadc0c77432a",
+      "bytes": 1377034,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "349c7c305ec032a6041f794908d6ee6d6a0fb1dec3bd8165594b59dffeedb1ad",
+      "sha256": "123aa85820884212479f5d036e11df84ddb635e0abe05b619373e1d3559d0c16",
+      "bytes": 4248128,
+      "native_png_pixel_match": true
+    }
+  }
+}

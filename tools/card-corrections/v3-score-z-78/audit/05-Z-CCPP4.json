@@ -1,0 +1,67 @@
+{
+  "id": "capsule-corp-power-pack-2-ccpp4-reserves",
+  "number": "CCPP4",
+  "svg_sha256": "f7b91a24f45e691339cccf7c43cc09cc64a971a0b0ac83ea141451ec026d0ac0",
+  "art_sha256": "a5489315277de6a48c5b26c21842054fc562c672208481946500a1210c7b24a7",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      34.787817938420346,
+      146.0,
+      991.4243641231593,
+      706.0
+    ],
+    "source": [
+      1049,
+      747
+    ],
+    "scale": 0.9451137884872824
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your MP gains 6 stages. Draw the bottom",
+      "baseline": 1049.3,
+      "width": 724.4649999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "card of your discard pile. Banish after use.",
+      "baseline": 1108.3,
+      "width": 756.511,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a9234da287ae527deb6c7201db905d3ee38021c62ce5eeb1dbf07945986f3b1d",
+      "sha256": "4101673837f635008e93417d021dfa36310453685292f29858fab574f2841143",
+      "bytes": 1229880,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "618b4335a563f4dcecbab58afb80ecbea841f19caf616dc7c526db9aadd44882",
+      "sha256": "a232ce92d195cea41e5b0a0c1cdef2a3ca5d68dc1deede19482880065794fade",
+      "bytes": 3588992,
+      "native_png_pixel_match": true
+    }
+  }
+}

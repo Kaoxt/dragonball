@@ -1,0 +1,35 @@
+{
+  "sources": [
+    {
+      "sourceArchive": "Score-Z-Batch-A-50-Artwork-Codex.zip",
+      "archiveSha256": "2010d3ec012f072e351d97e91492ad05cce78b44e825ab0d14ff0869f5589641"
+    },
+    {
+      "sourceArchive": "Score-Z-Batch-B-28-Artwork-Codex-R02.zip",
+      "archiveSha256": "31463899250b25f5fb69db83e0137065da5997aaf82f913fd588e6e506d553ef"
+    }
+  ],
+  "parentCommit": "e057983f6ff5602bd9abb743da9ec74c2c26de8a",
+  "sets": {
+    "Capsule Corp Power Pack 2": 13,
+    "Collectors Club": 9,
+    "Collectors Tin": 4,
+    "Colossal Redemption": 11,
+    "FUNimation Video Promos": 4,
+    "Frieza Redemption": 6,
+    "Grand Kai Invitational": 1,
+    "Irwin Toys": 2,
+    "Kraft": 10,
+    "Miscellaneous Z Promos": 5,
+    "Scoring Zone": 6,
+    "Spring 2002 Redemption": 3,
+    "Tapkar Redemption": 3,
+    "X Promos": 1
+  },
+  "catalogAdditions": "catalog-additions.json",
+  "codeAdditions": "append-deck-code-ids.json",
+  "assetManifest": "asset-manifest.json",
+  "sourceRoot": "tools/card-templates/v3/score-z-78",
+  "exports": 156,
+  "artworks": 78
+}

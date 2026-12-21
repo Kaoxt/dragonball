@@ -1,0 +1,85 @@
+{
+  "id": "collectors-club-cc6-majin-funny-face",
+  "number": "CC6",
+  "svg_sha256": "ec7fb317a66817da6d8689c81b914e8dab71f582094fd429ecd9a0ecfc79a4b6",
+  "art_sha256": "1003c6c368bf19dfeeca9d9873e4f25a10897ccc5e7abe698efb3e8bd0356b03",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      146,
+      1033.0,
+      616.1912663755459
+    ],
+    "source": [
+      1145,
+      683
+    ],
+    "scale": 0.9021834061135371
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "If you declared a Tokui-Waza, for the rest of",
+      "baseline": 1049.3,
+      "width": 785.1269999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, all HIT effects on Physical Combat and",
+      "baseline": 1108.3,
+      "width": 836.234,
+      "icon_inline": false
+    },
+    {
+      "text": "Energy Combat cards trigger if stopped instead.",
+      "baseline": 1167.3,
+      "width": 850.983,
+      "icon_inline": false
+    },
+    {
+      "text": "If your anger has already risen by a total of",
+      "baseline": 1226.3,
+      "width": 767.487,
+      "icon_inline": false
+    },
+    {
+      "text": "2 or more levels this Combat, draw a card.",
+      "baseline": 1285.3,
+      "width": 750.0919999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cb525356324d4bef24803ad87c8ae7651a1c9cf48f8d0a84ceab07831166f619",
+      "sha256": "69a8fe5c5074c2e022f02b22e08a3571e6901cb6522851411932370d6dd00c0c",
+      "bytes": 1287434,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "cb7b5a87c1fff4f48aede7a37ac4bc5377206caf58a8118138bf413df3588e81",
+      "sha256": "26e11c25dbf770eb74b819ecaaa2128105fcf1569c6c2c924ae5f59925d585bd",
+      "bytes": 3649748,
+      "native_png_pixel_match": true
+    }
+  }
+}

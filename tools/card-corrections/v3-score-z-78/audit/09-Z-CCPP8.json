@@ -1,0 +1,107 @@
+{
+  "id": "capsule-corp-power-pack-2-ccpp8-s-guard-crush",
+  "number": "CCPP8",
+  "svg_sha256": "370982eab163305a041c9a1786c7711bde3016c63a43350e6e733a1092a0fdbf",
+  "art_sha256": "58b1824fec59723f87db3a3d26873b2f73be65efb38e84af4f71622609991d83",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      34.787817938420346,
+      146.0,
+      991.4243641231593,
+      706.0
+    ],
+    "source": [
+      1049,
+      747
+    ],
+    "scale": 0.9451137884872824
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Focused physical attack. DAMAGE: AT +3 stages.",
+      "baseline": 1049.3,
+      "width": 910.3311555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "This damage cannot be prevented.",
+      "baseline": 1108.3,
+      "width": 614.705,
+      "icon_inline": false
+    },
+    {
+      "text": "This is a Named card for your MP",
+      "baseline": 1167.3,
+      "width": 583.1490000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "during deck construction and play.",
+      "baseline": 1226.3,
+      "width": 617.596,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "F",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      75.1184,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      129.714,
+      1015.0,
+      17.934,
+      34.3
+    ],
+    "new_visible_bounds": [
+      75.1184,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a2e5821ce6806f0047b20b8b1595aacf3614fa84d42fbd6c2eed9a8f95894aed",
+      "sha256": "6929c4f48ea211d9c068f72582e7e4432c883159f83e78e0ed653611b3b53ede",
+      "bytes": 1287562,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "519045c8ef36a2600039276e3eb9024fd8a2d7b3fcc1f07076da4de9f7b0e17b",
+      "sha256": "e334e59c0e5274c2029cd74ba535dd7abb55bd709d6398d86c1d46f1bf731b8d",
+      "bytes": 3713126,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "capsule-corp-power-pack-2-ccpp5-unpredictable",
+  "number": "CCPP5",
+  "svg_sha256": "4416dd3c8cbeadc4b675d63e8763b920dbcacb398c0a792362454cd20170a8b8",
+  "art_sha256": "279217501d89be3137e36a914915f4a94204d3d056bae2ba4e0bd8b42d3accbe",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      34.787817938420346,
+      146.0,
+      991.4243641231593,
+      706.0
+    ],
+    "source": [
+      1049,
+      747
+    ],
+    "scale": 0.9451137884872824
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Reveal the top 5 cards of your Life Deck.",
+      "baseline": 1049.3,
+      "width": 718.4380000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Put 1 of those Physical Combat cards that can",
+      "baseline": 1108.3,
+      "width": 810.2639999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "perform a physical attack into your hand. Return",
+      "baseline": 1167.3,
+      "width": 864.703,
+      "icon_inline": false
+    },
+    {
+      "text": "the others to the top of your Life Deck in any order.",
+      "baseline": 1226.3,
+      "width": 908.4599999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3cde6a117e413885b5a6e262fd1890db6b266396eb88d8b6cf29239ae1280d48",
+      "sha256": "55ec624ac0d883e60d3e16f0c219a060ecd17f6ac31bde62e9d0db9895c69a18",
+      "bytes": 1348852,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "71efbcdfb44e85654e541f3e3ac350750ccf001d22e47759e6bc0688806834de",
+      "sha256": "8049b8c3bdcbce191516d4b3b45a40d74ee94c9693798beddc8a026636b788a0",
+      "bytes": 3863610,
+      "native_png_pixel_match": true
+    }
+  }
+}

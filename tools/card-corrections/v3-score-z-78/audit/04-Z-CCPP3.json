@@ -1,0 +1,85 @@
+{
+  "id": "capsule-corp-power-pack-2-ccpp3-anger-management",
+  "number": "CCPP3",
+  "svg_sha256": "4d3fb5b41f1650576be0edce5e75266f9a906f262de4331fe22a81c3badcfcb0",
+  "art_sha256": "d1ec14a2b87a46856be1918220d0b12c81a77b5c1815e3ca3c0aaa518f45501b",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      34.787817938420346,
+      146.0,
+      991.4243641231593,
+      706.0
+    ],
+    "source": [
+      1049,
+      747
+    ],
+    "scale": 0.9451137884872824
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Tuff Enuff only. For the rest of Combat,",
+      "baseline": 1049.3,
+      "width": 691.9290000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your attacks deal +1 life card of damage",
+      "baseline": 1108.3,
+      "width": 710.647,
+      "icon_inline": false
+    },
+    {
+      "text": "per anger level you gain after playing this",
+      "baseline": 1167.3,
+      "width": 739.41,
+      "icon_inline": false
+    },
+    {
+      "text": "card, up to +5. Your next attack this Combat",
+      "baseline": 1226.3,
+      "width": 782.873,
+      "icon_inline": false
+    },
+    {
+      "text": "gains \"Draw a card.\" Banish after use.",
+      "baseline": 1285.3,
+      "width": 675.6120000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e22130bca1d9531890f8938d0d75f15dcb601ea0dd7fd9159a8dc7ac297ce3e3",
+      "sha256": "eb1d71a8ab22a76cdcb00bc124a50a5509cbbf45b5c20af76810217707f29e3c",
+      "bytes": 1353412,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "cef4e09c47a0141c033f7230e0865966e733479b39fb1bb2f04864eb289602e1",
+      "sha256": "ee0a98f145f161c30582801d8062e754d97f657c8bdc7026f252c1e0c32901b8",
+      "bytes": 3880012,
+      "native_png_pixel_match": true
+    }
+  }
+}

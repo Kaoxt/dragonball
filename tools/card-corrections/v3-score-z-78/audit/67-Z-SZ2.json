@@ -1,0 +1,95 @@
+{
+  "id": "scoring-zone-sz2-victorious",
+  "number": "SZ2",
+  "svg_sha256": "dcdf82bb7f0f31fb80574f75c6222b647e83c1fbd65c9b11a3d88f1d951f3ccb",
+  "art_sha256": "02a51922e1e744e96adfc0465fa3db768cfcfc817233808977ed61503002966a",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      232.92300962379704,
+      1033.0,
+      619.076990376203
+    ],
+    "source": [
+      1143,
+      685
+    ],
+    "scale": 0.9037620297462817
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Stop an energy attack. Raise your anger 1 level.",
+      "baseline": 1049.3,
+      "width": 889.816947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "Lower your opponent's anger 2 levels.",
+      "baseline": 1108.3,
+      "width": 673.8969999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      85.3755,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      136.067,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      85.3755,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5d2c7b87d1b31426d190c6d55a78e10e8ef1167970537581b25448aa26f0e9cc",
+      "sha256": "b88ec270317ac35eeda139ca903b26a51a9844283cd003e8360c0ae505186ade",
+      "bytes": 1151940,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9fb4c1eec62fe0d14f8467857837ce4f028035e796e8248020cbf9e116edc8fc",
+      "sha256": "96242075b994a0c36934338aa44498e6ddd05099f83cc39a745a2111ec75826f",
+      "bytes": 3379988,
+      "native_png_pixel_match": true
+    }
+  }
+}

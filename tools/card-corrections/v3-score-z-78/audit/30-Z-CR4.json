@@ -1,0 +1,79 @@
+{
+  "id": "colossal-redemption-cr4-rescuing-drill",
+  "number": "CR4",
+  "svg_sha256": "b3c16e0cf8e6c32ced915012a780fcb0627f07e9bd10b48c54d2e0fd61b3c52b",
+  "art_sha256": "c97607c3bd1f9f00e7c25bbffedcee7289b0f9415229a894b0de3619795b264a",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      147.4529795158287,
+      1033.0,
+      703.0940409683426
+    ],
+    "source": [
+      1074,
+      731
+    ],
+    "scale": 0.9618249534450651
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When you use a card effect to search",
+      "baseline": 1049.3,
+      "width": 663.754,
+      "icon_inline": false
+    },
+    {
+      "text": "your Life Deck for an Ally to put into play",
+      "baseline": 1108.3,
+      "width": 721.966,
+      "icon_inline": false
+    },
+    {
+      "text": "immediately, that Ally may be a higher level",
+      "baseline": 1167.3,
+      "width": 773.906,
+      "icon_inline": false
+    },
+    {
+      "text": "than your MP. Ally overlay rules still apply.",
+      "baseline": 1226.3,
+      "width": 750.043,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "54b9b9a9c482e807e5c9a578506f5a4727d7633c34e44aa58c2895ed6db85cda",
+      "sha256": "5c55dc34eadd42afed929d4ab03e700cb857ca0621a88f72b85cbd10336acb4e",
+      "bytes": 1290414,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "199b3070223795cf980a30ae7280cd63897e84821e45ccd3bca6acafc104570e",
+      "sha256": "26429939d3c658b843c12dfcff02b693b64694a5b6d38c87686012adecc2c025",
+      "bytes": 3649122,
+      "native_png_pixel_match": true
+    }
+  }
+}

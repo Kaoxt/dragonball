@@ -1,0 +1,67 @@
+{
+  "id": "collectors-tin-4-jawbreaker-hail-storm",
+  "number": "4",
+  "svg_sha256": "55e6f89baa3d300a24aca08ae5db5fb2bb2fcc8e9ca9d9f8491972b1396bc2a8",
+  "art_sha256": "c26e6705e637a0ab04f90b4d49e07d2508e53f56cc2a5c72767ba7412338658f",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      149.37662942271885,
+      1033.0,
+      699.2467411545623
+    ],
+    "source": [
+      1074,
+      727
+    ],
+    "scale": 0.9618249534450651
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "You may immediately put a Setup",
+      "baseline": 1049.3,
+      "width": 591.871,
+      "icon_inline": false
+    },
+    {
+      "text": "or Drill from your hand into play.",
+      "baseline": 1108.3,
+      "width": 573.839,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "9b3b129af63954c58a718de3bff12b363c5b108182cee89b61f54de003ae0153",
+      "sha256": "6e887bfe085cce363acb997d48124fed9e21912f540bcc4317fd1d3e40ee5923",
+      "bytes": 1462096,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3bcc84599a57f05f84740d942eaa6ee5bdb42b0caefef3f5da7aab264889f798",
+      "sha256": "fe22fd1ce2dbad31bf8fea64df816067004328389da1d42ce148d3eba39b97e2",
+      "bytes": 4343178,
+      "native_png_pixel_match": true
+    }
+  }
+}

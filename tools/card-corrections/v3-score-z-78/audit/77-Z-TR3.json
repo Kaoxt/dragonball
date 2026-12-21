@@ -1,0 +1,107 @@
+{
+  "id": "tapkar-redemption-tr3-trunks-sword-slice",
+  "number": "TR3",
+  "svg_sha256": "b0b843fe5e34b43d70e32c74a16590152c5a1aab26fb0656032446d79f3d7edb",
+  "art_sha256": "a3c5e5a91923920ea7d46b7795e047c894dd06bd935c8046fd9b8deb0848108c",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      168.36528028933088,
+      1033.0,
+      661.2694394213382
+    ],
+    "source": [
+      1106,
+      708
+    ],
+    "scale": 0.933996383363472
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Raise your anger 1 level. HIT: Search your Life Deck",
+      "baseline": 1108.3,
+      "width": 908.509,
+      "icon_inline": false
+    },
+    {
+      "text": "for a card with \"Sword\" in its title other than",
+      "baseline": 1167.3,
+      "width": 788.6060000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Trunks' Sword Slice and put it into your hand.",
+      "baseline": 1226.3,
+      "width": 803.796,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      152.832,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      207.379,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      152.832,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "24f615c96493207533e4f80c53d3bbcbabd4f19c82ba497d29ecf2dee50160e4",
+      "sha256": "9ed0a1cda52500a696d78b6981a03755f7cc2fe1694a3f9d8e583956b6b2ee80",
+      "bytes": 1426174,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "27886d70741f75d8becc713f41a95a16b1dd7efee362ed35b27447ac6e0b72f4",
+      "sha256": "696cb9cbda8d6bbd4402d55ff5f845d5e85db77a29f2bdd788177675bfa6da0d",
+      "bytes": 4126302,
+      "native_png_pixel_match": true
+    }
+  }
+}

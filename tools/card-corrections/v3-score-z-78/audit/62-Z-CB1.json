@@ -1,0 +1,85 @@
+{
+  "id": "miscellaneous-z-promos-cb1-power-of-cookies",
+  "number": "CB1",
+  "svg_sha256": "20f86d916a647cbe95926af1ff33294298b1d4a730bea3ad1a8e1b36b9da3d3a",
+  "art_sha256": "7475eb44fd7b40475220b4eca68bed2bdf4b83474feeecf03bc242533f54a51c",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      25.328378378378375,
+      146.0,
+      1010.3432432432433,
+      706.0
+    ],
+    "source": [
+      1059,
+      740
+    ],
+    "scale": 0.9540540540540541
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Sensei Deck only. Discard a Setup, Drill",
+      "baseline": 1049.3,
+      "width": 688.4010000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "or Ally in play. Search your opponent's",
+      "baseline": 1108.3,
+      "width": 678.846,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck for up to 2 cards and banish them.",
+      "baseline": 1167.3,
+      "width": 783.5590000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "They search your Life Deck for up to 2",
+      "baseline": 1226.3,
+      "width": 676.8370000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cards and banish them. Banish after use.",
+      "baseline": 1285.3,
+      "width": 727.2090000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b31828b8c55dfbe7f4798fcb75673c2d5d02c845f9eb4f31669017c6a9733602",
+      "sha256": "c638a89168e4a1491db1e851ffa990503df62f1a2bc876d9b35bb5faf740f985",
+      "bytes": 1370882,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3ffa8ac9234af9e1dcaee5c496661b895749c305c7529ac0e0d970eff829dc47",
+      "sha256": "69415588d538ae1661e3a273d7c70118f4f2f2d78e222d11066fde88b7824e9e",
+      "bytes": 3863658,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -58,6 +58,8 @@ const rows = [
   ['majin-buu-146-saiyan-style-mastery', []],
   ['kid-buu-102-goku-sensei', []],
   ['kid-buu-125-piccolo-sensei', []],
+  ['kraft-k3-supreme-kai-sensei', [action('supreme-kai', 'planning',
+    'Shuffle up to 5 styled discards into your Life Deck', 'game')]],
   ['baby-187-black-science-mastery', []],
   ['baby-188-black-energetic-mastery', []],
   ['baby-196-blue-summoning-mastery', [action('blue-summoning', 'defense',

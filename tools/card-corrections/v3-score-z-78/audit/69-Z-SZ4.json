@@ -1,0 +1,73 @@
+{
+  "id": "scoring-zone-sz4-champion-belt",
+  "number": "SZ4",
+  "svg_sha256": "ff9b70a7ff0cb655332c37ff34f3468c50854588edbcb384de0a2e026572569b",
+  "art_sha256": "7e02a4dbc7e4db052f08045687cfe07fecba20c2a18bafa9a1fc4a76e7065c05",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      154.18975069252076,
+      1033.0,
+      689.6204986149585
+    ],
+    "source": [
+      1083,
+      723
+    ],
+    "scale": 0.9538319482917821
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Use only if you used a Setup",
+      "baseline": 1049.3,
+      "width": 643.86,
+      "icon_inline": false
+    },
+    {
+      "text": "this turn. Your MP gains 4 stages.",
+      "baseline": 1108.3,
+      "width": 593.4390000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Raise your anger 1 level. Draw a card.",
+      "baseline": 1167.3,
+      "width": 662.6760000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2a9c604454850e36c30b8faaa6a3b8b368ba3f9533e5e5281594d57845c1de2a",
+      "sha256": "e9cc0008dd269914735da7091bdb454693d68bc08915a8079b8affdabae27226",
+      "bytes": 1286592,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a85fd15e73e8a14c76c6ad7d146022322130933549590358a105e5855f6cc2a9",
+      "sha256": "06cf64344778afa1528f2ffa6ce42f9337474c0eb5d4c71eede7429426794fe5",
+      "bytes": 3726822,
+      "native_png_pixel_match": true
+    }
+  }
+}

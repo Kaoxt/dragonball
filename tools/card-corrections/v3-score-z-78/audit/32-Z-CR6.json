@@ -1,0 +1,113 @@
+{
+  "id": "colossal-redemption-cr6-frieza-s-daunting-bombardment",
+  "number": "CR6",
+  "svg_sha256": "8113dc8f841eaaf002ba583554246407291614a1adc43d0936cab543fc90ba39",
+  "art_sha256": "bde907dc6d57b2ad5a68ef7f228bc1c2e57732c7e90d3f9d27ad890c33fda482",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      44.5397877984085,
+      146.0,
+      971.920424403183,
+      706.0
+    ],
+    "source": [
+      1038,
+      754
+    ],
+    "scale": 0.9363395225464191
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 0.96,
+  "rules": [
+    {
+      "text": "Focused energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 741.1710293221049,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 6 life cards. If Frieza uses this, Frieza",
+      "baseline": 1108.3,
+      "width": 795.3052799999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Named attacks deal +3 life cards for the rest of",
+      "baseline": 1167.3,
+      "width": 807.1593599999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat. HIT: Shuffle a Frieza Named card from your",
+      "baseline": 1226.3,
+      "width": 885.4339199999998,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile into your Life Deck. Banish after use.",
+      "baseline": 1285.3,
+      "width": 838.39392,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "F",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      159.667,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "capital_visible_bounds": [
+      212.078,
+      1015.69,
+      17.2166,
+      32.928
+    ],
+    "new_visible_bounds": [
+      159.667,
+      1015.69,
+      38.8216,
+      32.928
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "32d47c172eba7e8196f2cc7c55c38b94b6757abf55d3f74a4ce1e11fcbf75d86",
+      "sha256": "febbae2c80ac9fd389cc646e24a1782c8863bf9cb273e91e54dfc2ba4a07f010",
+      "bytes": 1496526,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a70705b798e631b12cad7733dfad0f87035b2abba92d19c263facc6f62bb594d",
+      "sha256": "900912609a8197e80ec8e912696860d5e287e0bdc2ae1c6b1ddfdbe495ae32fc",
+      "bytes": 4267926,
+      "native_png_pixel_match": true
+    }
+  }
+}

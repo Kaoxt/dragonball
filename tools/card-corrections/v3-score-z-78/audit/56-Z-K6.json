@@ -1,0 +1,113 @@
+{
+  "id": "kraft-k6-majin-buu-s-childish-taunt",
+  "number": "K6",
+  "svg_sha256": "1a05c79118a28fb39a69b1c198230faa144ca718964612d1d8af02fb7c3ef076",
+  "art_sha256": "fdd29905c49ab2d1554513523c96bef047a063a582b474ea3ac3c84f11dedbeb",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      19.70516304347825,
+      146.0,
+      1021.5896739130435,
+      706.0
+    ],
+    "source": [
+      1065,
+      736
+    ],
+    "scale": 0.9592391304347826
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +3 stages.",
+      "baseline": 1049.3,
+      "width": 752.5511555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "For the rest of the game, your opponent cannot",
+      "baseline": 1108.3,
+      "width": 837.4590000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "use cards to look at your hand or look at, reveal",
+      "baseline": 1167.3,
+      "width": 849.2679999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "or search your Life Deck. If Majin Buu uses",
+      "baseline": 1226.3,
+      "width": 753.326,
+      "icon_inline": false
+    },
+    {
+      "text": "this, it is focused and raises your anger 1 level.",
+      "baseline": 1285.3,
+      "width": 832.265,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      154.008,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.555,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      154.008,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cc202843d0dd938ff3f86d10ae3828983eb1c7af2a5781c0a8f9e459d99c6b9f",
+      "sha256": "9a6f9e83351d62a8fef4461af35b1388e2c543993640685ebc017f6a5c1fb6c8",
+      "bytes": 1310340,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "bce8b0f4b282c4c302665315563d43e5c18b6e992ceb3cae81fa2d09f0ced077",
+      "sha256": "f15bb5b193522ba1044ce38b46a2bc7dd5cfda5c1338b8aa5f95e2552a7b8958",
+      "bytes": 3717646,
+      "native_png_pixel_match": true
+    }
+  }
+}

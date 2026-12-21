@@ -1,0 +1,61 @@
+{
+  "id": "colossal-redemption-cr10-nagging-drill",
+  "number": "CR10",
+  "svg_sha256": "b335967e7af153ef0696fd71421156fabc07fa03d5ebef36d142096ae2587d8c",
+  "art_sha256": "b4e99b6cd23cefc91f9e1955145596a9d33a6981ce24f52de65abafcfea24cb4",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      37.52536715620829,
+      146.0,
+      985.9492656875834,
+      706.0
+    ],
+    "source": [
+      1046,
+      749
+    ],
+    "scale": 0.9425901201602136
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 1
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your attacks deal +2 stages of damage.",
+      "baseline": 1049.3,
+      "width": 703.5419999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "dd730e32b3c97f24c79df6b3d8b77eb150ceda1e6d9f1a476cd3da4b41452fee",
+      "sha256": "0284f252598f7cb5e6534be3bcc84a3f72c7063ec795406a11fea06d56411135",
+      "bytes": 1228286,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d47d98917a559f9a96aa38bdfb6e9bd1ccdaf5eec5fcd87aa5bd147b371ae188",
+      "sha256": "09469df182784e46084889ae00c11c624612dc7e1569abeaee96c264dfb8929f",
+      "bytes": 3531424,
+      "native_png_pixel_match": true
+    }
+  }
+}

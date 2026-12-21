@@ -1,0 +1,95 @@
+{
+  "id": "frieza-redemption-p13-garlic-jr",
+  "number": "P13",
+  "svg_sha256": "baca0b79c079784602c2b37abfa40d7b8924bab56b2e3364774a447c30009f30",
+  "art_sha256": "d90eef7dcbd60d88c4ef62e6b33e2aa4c26115b9ace860215e121b35d6fc5daa",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      93.33168693009117,
+      146.0,
+      641.0866261398177,
+      706.0
+    ],
+    "source": [
+      1195,
+      1316
+    ],
+    "scale": 0.5364741641337386
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Successful physical attacks against Garlic Jr.",
+      "baseline": 1049.3,
+      "width": 878.01375,
+      "icon_inline": true
+    },
+    {
+      "text": "deal -3 stages of damage, to a minimum of 0.",
+      "baseline": 1108.3,
+      "width": 800.3169999999998,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      91.2771,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      158.194,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      91.2771,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cc8b0da881e2781baa066aa8da83b9b808803d327a3765300d884c9a04e10ca7",
+      "sha256": "728cf515cb56448d10d5d6be83fb4f41fa67ecf7328b86ac77df3535d318c05e",
+      "bytes": 1670676,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a045370d9cbf66160aba5ee6ef2d1984b2f0c818355dcf02a34cadd18bfd8d2b",
+      "sha256": "63f411bdd09a6432277502399e906e008fd189d78434e5b443f1412b35dd9efe",
+      "bytes": 4880760,
+      "native_png_pixel_match": true
+    }
+  }
+}

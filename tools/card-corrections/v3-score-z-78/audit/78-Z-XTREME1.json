@@ -1,0 +1,67 @@
+{
+  "id": "x-promos-xtreme1-save",
+  "number": "XTREME1",
+  "svg_sha256": "b490b4a6ded6c8596534a32ae3907f52473281c1a358a7a2ed97ec10535a060a",
+  "art_sha256": "e4e644d3d4f49fb394715133b912f2bdd5917f9290bebbc386e8dfc6f0f89508",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      168.36528028933088,
+      1033.0,
+      661.2694394213382
+    ],
+    "source": [
+      1106,
+      708
+    ],
+    "scale": 0.933996383363472
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Use when your opponent is about to discard any",
+      "baseline": 1049.3,
+      "width": 851.7669999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Allies. Choose 1 of those Allies. It is not discarded.",
+      "baseline": 1108.3,
+      "width": 883.7639999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cc90048280bae19ec841675e85cd24305233cacf85e3a3ee759b16cda5887d86",
+      "sha256": "c13ed148a351dfbb03fc934d8394d242ecf4734102b0cb6709826b64a6b2a47e",
+      "bytes": 1310516,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2670abc16b4122fac3ccbbf80bf33ca6aa4a60ffec3a23ea6873a09d463a4844",
+      "sha256": "fd1606e5ce6e7a364636ce1959ef4a23d40e30c296355a8374bc8468e953e781",
+      "bytes": 3906146,
+      "native_png_pixel_match": true
+    }
+  }
+}

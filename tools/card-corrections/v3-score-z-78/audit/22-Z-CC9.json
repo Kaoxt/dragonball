@@ -1,0 +1,101 @@
+{
+  "id": "collectors-club-cc9-ki-charged-palm-block",
+  "number": "CC9",
+  "svg_sha256": "222c93ca8bc4eb230774869db1cb341d6cdb1fe893b74c1a2c2f8536d21721f1",
+  "art_sha256": "330a2e327bd22ca16caa5cc9eaf6aecc5452c29db5fce8da7ea2d1ead26de1a4",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      16.169849931787212,
+      146.0,
+      1028.6603001364256,
+      706.0
+    ],
+    "source": [
+      1068,
+      733
+    ],
+    "scale": 0.9631650750341064
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Stop a physical attack. For the rest of",
+      "baseline": 1049.3,
+      "width": 718.365947368421,
+      "icon_inline": true
+    },
+    {
+      "text": "Combat, cards in your Life Deck without",
+      "baseline": 1108.3,
+      "width": 708.5890000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Endurance gain Endurance 2. Banish after use.",
+      "baseline": 1167.3,
+      "width": 827.904,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "S",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      170.832,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      221.523,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      170.832,
+      1015.0,
+      37.3689,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.0019999999999527063,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6302d8984e08fb962cbd455fa71a43f23b41680ef0632eefed1018ba621d4a2a",
+      "sha256": "ef35e453a0a1daeef2dbbe81597d59cb1af59bf83b09226719d647d24988bcd8",
+      "bytes": 1457836,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "352bdc05d02084e8be4057b54131ca558d3363aa7a52951cc37f625cea98758b",
+      "sha256": "a36ba30a84ca665787c29b44f4bb06710025c05fd85d10d461a7235795617c90",
+      "bytes": 4244156,
+      "native_png_pixel_match": true
+    }
+  }
+}

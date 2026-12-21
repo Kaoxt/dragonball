@@ -1,0 +1,79 @@
+{
+  "id": "capsule-corp-power-pack-2-ccpp12-a-helping-hand",
+  "number": "CCPP12",
+  "svg_sha256": "591b7b696bb587878f5b6c4b1ce3a793bf0c9c81daac7e0e9c5d523ffeb8038f",
+  "art_sha256": "6f12a87853bf44ab1f98e36e6d36e54c8febe49315eba3242645b21b1ca987d6",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      34.787817938420346,
+      146.0,
+      991.4243641231593,
+      706.0
+    ],
+    "source": [
+      1049,
+      747
+    ],
+    "scale": 0.9451137884872824
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Attach to your MP. While attached,",
+      "baseline": 1049.3,
+      "width": 757.2460000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Stunned cannot be played or used and your",
+      "baseline": 1108.3,
+      "width": 765.968,
+      "icon_inline": false
+    },
+    {
+      "text": "opponent's card effects cannot make you",
+      "baseline": 1167.3,
+      "width": 738.038,
+      "icon_inline": false
+    },
+    {
+      "text": "lose stages. This does not affect stage damage.",
+      "baseline": 1226.3,
+      "width": 850.738,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "80503c46e4fcca2f8a8542bd78e86c4ee7c78c7aed50a9de99a5ff9e8fa39606",
+      "sha256": "781daecae0b62d86aad110d7019bb6d32a55e7be390d15a2c882eb6ff530d018",
+      "bytes": 1586526,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3dda7688d0e34de822891e053250b80f60b392d995f048d55e7e42dd0156d232",
+      "sha256": "6ea534f01e6b0d4e9fbb10c2ac1ea00e488cb0541b5aa7260f094b4ff44ecddc",
+      "bytes": 4681074,
+      "native_png_pixel_match": true
+    }
+  }
+}

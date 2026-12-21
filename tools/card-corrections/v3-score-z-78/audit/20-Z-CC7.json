@@ -1,0 +1,73 @@
+{
+  "id": "collectors-club-cc7-unbelievable-strength",
+  "number": "CC7",
+  "svg_sha256": "2757697d6a98a1bfb94db38a8e5fcbb243c95367065adef7f50d0844ec235905",
+  "art_sha256": "12fe94c5fc73e660101976e7582c195de1cad26b11d4e4f298419b6c7cdfd370",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      146,
+      1033.0,
+      621.0674846625767
+    ],
+    "source": [
+      1141,
+      686
+    ],
+    "scale": 0.9053461875547765
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: For the rest of Combat, whenever",
+      "baseline": 1049.3,
+      "width": 741.076,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent stops one of your attacks, they",
+      "baseline": 1108.3,
+      "width": 819.28,
+      "icon_inline": false
+    },
+    {
+      "text": "discard the top 2 cards of their Life Deck.",
+      "baseline": 1167.3,
+      "width": 736.617,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2fd16f75aab52846b0da1d7f676a89606cc9995c5bb185839ddb789c5abe3f04",
+      "sha256": "a8b82eeb718209d295c164d938cce9b9a27b407e3d72f0bfd12752e3c5f62319",
+      "bytes": 1464622,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "2b60c661af0e6e16083f16d01565260a046169876e85a4f52c135e945ffcccf3",
+      "sha256": "1a3bf34f3c302aa678e7e020ae5c2fe17931b00b7c5a2b274862e179ea8e6246",
+      "bytes": 4342512,
+      "native_png_pixel_match": true
+    }
+  }
+}

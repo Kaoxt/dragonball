@@ -737,6 +737,16 @@ function runPower(g, job) {
       q.masteryDisabledTurn = g.turnNumber;
       note(g, job, q.name + ' cannot use their Mastery for the rest of this turn.');
       break;
+    case 'supreme-kai': {
+      const styled = p.zones.discard.filter(c => style(c) && style(c) !== 'Freestyle');
+      const chosen = pick(g, job, 'styled', 'Choose up to 5 styled cards to shuffle into your Life Deck.',
+        styled, {min: 0, max: 5});
+      if (chosen === null) return false;
+      markUse(g, job);
+      for (const c of chosen) moveForPower(g, job, seat, 'discard', 'deck', c);
+      if (chosen.length) shuffle(g, seat);
+      break;
+    }
     case 'south-kai': {
       const cards = p.zones.deck.filter(c => personalityMetadata(c).level === 1 && !data(c).gtHiTech && !
         /Hi-Tech/.test(data(c).rarity || '') && personalityCharacter(c) !== personalityCharacter(mp(p)) && !

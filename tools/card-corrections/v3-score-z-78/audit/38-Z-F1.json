@@ -1,0 +1,113 @@
+{
+  "id": "funimation-video-promos-f1-half-nelson",
+  "number": "F1",
+  "svg_sha256": "672890768acd727e83af1fd743d9622a49e944591d7b2a185eebe5f5a9e322d3",
+  "art_sha256": "30fe3b77d87f51e058ba9f2e5522b976723d0290a53e95dc4db7e54bce58a5f9",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      51.62763157894739,
+      146.0,
+      957.7447368421052,
+      706.0
+    ],
+    "source": [
+      1031,
+      760
+    ],
+    "scale": 0.9289473684210526
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +2 stages.",
+      "baseline": 1049.3,
+      "width": 752.6491555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: Attach to your opponent's MP. While attached,",
+      "baseline": 1108.3,
+      "width": 895.6709999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "during their Attacker Attacks phase, this card's",
+      "baseline": 1167.3,
+      "width": 842.702,
+      "icon_inline": false
+    },
+    {
+      "text": "owner may discard a card from hand to make",
+      "baseline": 1226.3,
+      "width": 807.9609999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "that MP discard the top 2 cards of their Life Deck.",
+      "baseline": 1285.3,
+      "width": 878.1289999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.959,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.506,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.959,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "6bd9a5b38157c5e16648138c2d0d661f85e6f930ba7742e10b9f25b997f030b4",
+      "sha256": "77b6137bbff4da5d582fca78b84cc2395aecce1dd908a43cd1a6fd5d2c76d948",
+      "bytes": 1349234,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a06eef168b24b4826a5052ccc8d1fd73c9ce228e9b6c3e3c668a1e8de4d829bb",
+      "sha256": "2b0aec2531f06d5fb2209a872ba1d0b674574d2fd4e4c145e0abfd36cbc0c51b",
+      "bytes": 3742724,
+      "native_png_pixel_match": true
+    }
+  }
+}

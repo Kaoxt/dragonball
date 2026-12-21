@@ -1,0 +1,85 @@
+{
+  "id": "capsule-corp-power-pack-2-ccpp10-blitz",
+  "number": "CCPP10",
+  "svg_sha256": "2f4b3c0cd2068dfa69ff4d40c1687a06eacc1fbada7d9a6f0f990807cb682812",
+  "art_sha256": "c07eaa4c1cd443b85a0cc91c631e2c67f7e65d8adb5562e21218248c66960ad7",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      34.787817938420346,
+      146.0,
+      991.4243641231593,
+      706.0
+    ],
+    "source": [
+      1049,
+      747
+    ],
+    "scale": 0.9451137884872824
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Attach to 1 Ally in play. While",
+      "baseline": 1049.3,
+      "width": 654.493,
+      "icon_inline": false
+    },
+    {
+      "text": "attached, that Ally may use their power a",
+      "baseline": 1108.3,
+      "width": 730.59,
+      "icon_inline": false
+    },
+    {
+      "text": "second time each Combat. This excludes",
+      "baseline": 1167.3,
+      "width": 724.71,
+      "icon_inline": false
+    },
+    {
+      "text": "Constant Combat Powers and powers",
+      "baseline": 1226.3,
+      "width": 661.892,
+      "icon_inline": false
+    },
+    {
+      "text": "already usable multiple times per Combat.",
+      "baseline": 1285.3,
+      "width": 748.9649999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5c5c1d1009e05cd37130c7c1265940f899f29d8a4879f7cd91bbd2d5d80807d4",
+      "sha256": "b92df9f709ca2bb7892698a29386cd0027d92b45c4a8c7d8195dbb21edeb9fec",
+      "bytes": 1229564,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0d4790ad203dda92c0b42c88dcc6b53cc3dd16114478b7e7b4ffa1b920e56b11",
+      "sha256": "01d6ac801ac3b872cf4c02a38a247bfd043aba156256f57f60014a024458f067",
+      "bytes": 3457590,
+      "native_png_pixel_match": true
+    }
+  }
+}

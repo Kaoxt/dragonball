@@ -1,0 +1,73 @@
+{
+  "id": "scoring-zone-sz6-champion-s-aura",
+  "number": "SZ6",
+  "svg_sha256": "dbbda4271cacb7398f61d073285fce1a265ae38d75d1a8f057e72738b4b872e4",
+  "art_sha256": "9d31ec4c9cebf0beff2dc64568308cf0cdcb8a626e5e677dd8abc10a84964d5b",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      156.40892364305427,
+      1033.0,
+      685.1821527138915
+    ],
+    "source": [
+      1087,
+      721
+    ],
+    "scale": 0.9503219871205152
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Endurance 1,000,000. Your opponent looks at the",
+      "baseline": 1049.3,
+      "width": 865.5360000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "top 5 cards of your Life Deck and chooses 2.",
+      "baseline": 1108.3,
+      "width": 786.695,
+      "icon_inline": false
+    },
+    {
+      "text": "Put those 2 into your hand and discard the other 3.",
+      "baseline": 1167.3,
+      "width": 897.925,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "658bbe5eca1d480c38796294c1e60d1c61c9c2c435e2127da0ef62ba1af95c0b",
+      "sha256": "a91b57d7132e46cbf96a47004dd3096b4135490a3af049b20af9ff66484325f6",
+      "bytes": 1228200,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1dfa21c26c1ef8e391e4793d4d975043d6d03990ce07f8077c4221db5386007c",
+      "sha256": "7f0d7e733bcd8df20ba5eec2411fd76db8dd83cccfbd9b719cf720f4cbd2a06b",
+      "bytes": 3537318,
+      "native_png_pixel_match": true
+    }
+  }
+}

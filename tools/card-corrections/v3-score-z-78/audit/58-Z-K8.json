@@ -1,0 +1,79 @@
+{
+  "id": "kraft-k8-racing-drill",
+  "number": "K8",
+  "svg_sha256": "19fa31eec786a0bff697f947a6599e4081bdb24331faa0fcc45c76a9758dfb26",
+  "art_sha256": "597aceb0297a9252b870f9d87b997f1326b37bfa9f901f54b53e91d08f040fb7",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      18.961329715061083,
+      146.0,
+      1023.0773405698778,
+      706.0
+    ],
+    "source": [
+      1068,
+      737
+    ],
+    "scale": 0.9579375848032564
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When entering Combat, both players discard",
+      "baseline": 1049.3,
+      "width": 788.0179999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "the top card of their Life Deck. If the cards",
+      "baseline": 1108.3,
+      "width": 755.6289999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "are different types, your opponent discards",
+      "baseline": 1167.3,
+      "width": 773.9549999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "the next card from the top of their Life Deck.",
+      "baseline": 1226.3,
+      "width": 793.0160000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8560fad2d0229e78abb522b2915b6c577650fd29fac0a3d870cde09d3d4493ef",
+      "sha256": "5786b34a98ed5be35025bb4ec8b8c40ad84672fd56de19248c873f9abd26153d",
+      "bytes": 1309944,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1c9531889ba055690a8f721507bd8f0f5f6c11f51594d92485da058f42976f64",
+      "sha256": "f8ec0a8c81438b4ed1764e1eabcb8f60bfd8e56db453b17d3f8331a72d71035c",
+      "bytes": 3770242,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush",
+  "number": "CCPP11",
+  "svg_sha256": "963508c6514cfe6233aae24dab46277af3998598619eeeb38a2aedcce9649ddc",
+  "art_sha256": "d09b0ab8fac1990e77ab942f3365ef57d0476fa9c75ad2736575597ec8006234",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      34.787817938420346,
+      146.0,
+      991.4243641231593,
+      706.0
+    ],
+    "source": [
+      1049,
+      747
+    ],
+    "scale": 0.9451137884872824
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Physical attack.",
+      "baseline": 1049.3,
+      "width": 623.9211555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 1 stage +1 stage for each Tuff Enuff",
+      "baseline": 1108.3,
+      "width": 788.508,
+      "icon_inline": false
+    },
+    {
+      "text": "only card in your discard pile. Banish after use.",
+      "baseline": 1167.3,
+      "width": 837.2139999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 14,
+    "previous_visible_bounds": [
+      503.302,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      557.849,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      503.302,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "14a67f29df9d5f98f52990e7b1d1e620938aa38a3c4071a068e0958bcb59da48",
+      "sha256": "61772de3844fac8fab573ad07d36b72b349549bf93f2176d2ff5bdb7cabcf915",
+      "bytes": 1525970,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "052ebd216cdb2da20486d933fae45bf780a3834ec0b26a39377ad65a946157ac",
+      "sha256": "ac57dbf5cb2c8f3559e253ac89b2639a367a76af9c97f8aeea89f582a037cd18",
+      "bytes": 4461194,
+      "native_png_pixel_match": true
+    }
+  }
+}

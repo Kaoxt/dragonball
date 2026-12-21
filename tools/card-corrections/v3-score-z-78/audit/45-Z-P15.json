@@ -1,0 +1,89 @@
+{
+  "id": "frieza-redemption-p15-captain-ginyu",
+  "number": "P15",
+  "svg_sha256": "c23eb2ac686db812dee5ac5f30f50684592c3c0b6c35fccbfdb1f6b0d4905b36",
+  "art_sha256": "c60bfe6b40916df4e4a6ce12ff7c19eecc625a451b8d52218a74dee08796266e",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      107.78442835931696,
+      145.99999999999994,
+      612.1811432813661,
+      706.0000000000001
+    ],
+    "source": [
+      1168,
+      1347
+    ],
+    "scale": 0.5241276911655531
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 1
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: 6 life cards.",
+      "baseline": 1049.3,
+      "width": 723.2001555438592,
+      "icon_inline": true
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      168.684,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      223.23,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      168.684,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "54bb5c2226c265208c9f35d329a8aeac0977b2835386b8340f4cfb9f170529d1",
+      "sha256": "9bf826927f95e7bd6e76ea1ce88c0e590f0bbd419ecfb03adf2534ba48401e26",
+      "bytes": 1860974,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "07846d78a99e75b9d4668e00b70f117cf4930c890545c1a0223a47fc663c0013",
+      "sha256": "2e51d1bb9963bcd3d34193ef6b55d59a51f103c9f867059f4ec4c82ff2a2d803",
+      "bytes": 5767914,
+      "native_png_pixel_match": true
+    }
+  }
+}

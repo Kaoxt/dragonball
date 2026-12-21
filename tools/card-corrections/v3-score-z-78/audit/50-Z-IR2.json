@@ -1,0 +1,67 @@
+{
+  "id": "irwin-toys-ir2-super-saiyan-gohan",
+  "number": "IR2",
+  "svg_sha256": "e9e5d8ab5f9a9b237f43f8911471fca833485fc54280f904a4687ff2c3364d88",
+  "art_sha256": "3fbda6a49c0eb2e82a58bd670ea8c6f944c3d4efab4a9a044a9c8adaa81acd43",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      122.73307385952211,
+      146.0,
+      582.2838522809558,
+      706.0
+    ],
+    "source": [
+      1139,
+      1381
+    ],
+    "scale": 0.5112237509051412
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: When entering Combat as",
+      "baseline": 1049.3,
+      "width": 602.3080000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "the attacker, you may draw a card.",
+      "baseline": 1108.3,
+      "width": 622.4960000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a77f588ca869d9f3baad4cf5c5d08b209d48ea0f4d84038295ff90f439107c9b",
+      "sha256": "0f6372145f5f4e38894136e1509dc7bb2ddd38f956dd4bff8828f468849cef55",
+      "bytes": 1460592,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "cdffd11a258d504975fc14f65779da213fea8e12ddcd7e11d773709a22c86d49",
+      "sha256": "7061fbdf09a6f9579faca59dd08d459932f070e9d2c91dfa9abec15ea68a91f0",
+      "bytes": 4453400,
+      "native_png_pixel_match": true
+    }
+  }
+}

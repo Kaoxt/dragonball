@@ -1,0 +1,85 @@
+{
+  "id": "grand-kai-invitational-gki1-you-re-invited",
+  "number": "GKI1",
+  "svg_sha256": "5271003ff662cb9f6e38d222a19c0ed5e8872a3c9b9e64ff0e58ef8876f8d021",
+  "art_sha256": "ef9fe7e67f04388a9e8279ddfa73e6c6ba0449b26facb321973e747df086d059",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      73.59640102827763,
+      146.0,
+      913.8071979434447,
+      706.0
+    ],
+    "source": [
+      1007,
+      778
+    ],
+    "scale": 0.9074550128534704
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Sensei Deck only. You may put this into play",
+      "baseline": 1049.3,
+      "width": 780.08,
+      "icon_inline": false
+    },
+    {
+      "text": "from your Sensei Deck at the start of the game.",
+      "baseline": 1108.3,
+      "width": 841.5259999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "POWER: At the start of your opponent's Power Up",
+      "baseline": 1167.3,
+      "width": 866.712,
+      "icon_inline": false
+    },
+    {
+      "text": "Step, discard a card from your hand to force them",
+      "baseline": 1226.3,
+      "width": 888.1739999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "to declare Combat this turn. Banish after use.",
+      "baseline": 1285.3,
+      "width": 807.569,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "de7b6d5296060088ef83329904662defdc7fa0b5c7b4898bf34fe7ce74d931c7",
+      "sha256": "18b891a5f89c73783affe04b0999d8b41609ebb8df61ece6210e1b178ee68696",
+      "bytes": 1233146,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "15a6e16f0d2a2c056ac20336d2da0dc63dde403a8a1671aabd7aa7c5037f82e1",
+      "sha256": "8e108cd8d2479e68acc171fc1a8684c22fc75a746a84f462aa14ab161768c358",
+      "bytes": 3621604,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "kraft-k5-stop",
+  "number": "K5",
+  "svg_sha256": "96f7efbaf4ae1bdc681f28cc2e42a7d753a7daf9a01a93875ab2198edcdfd47e",
+  "art_sha256": "c6219af92c20b984bd912dec9e8932e376ed971418b1aabbc0566b281618de12",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      19.01020408163265,
+      146.0,
+      1022.9795918367347,
+      706.0
+    ],
+    "source": [
+      1065,
+      735
+    ],
+    "scale": 0.9605442176870749
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "End Combat. All players discard",
+      "baseline": 1049.3,
+      "width": 560.5110000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "their hands. Banish after use.",
+      "baseline": 1108.3,
+      "width": 523.859,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ac3a87eb0e3edaf8048e52e56b484321c19df8ef0132967def40686855d90372",
+      "sha256": "9c88b603d4946c0f203945815426dd199ef4cf76926b942e809a299d97a8d923",
+      "bytes": 1477756,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "771bbd6d4905bf401851f74c905d3d046e4f6afd0e3a557cb6e0262c60fc5091",
+      "sha256": "9b2c352e96124450fb634dd77c21e6ac163563e98612f3e3f06bbc1ce22b4ee4",
+      "bytes": 4245882,
+      "native_png_pixel_match": true
+    }
+  }
+}

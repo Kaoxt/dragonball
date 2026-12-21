@@ -134,10 +134,10 @@ function attack(g, id = red, seat = 0) {
 const styledAttack = (style, type, damage) => catalog.find(c => c.style === style && attackPower(c, 'hand')
   ?.type === type && attackPower(c, 'hand').damage === damage).id;
 
-test('all 59 published Mastery/Sensei identities are explicitly audited', () => {
+test('all 60 published Mastery/Sensei identities are explicitly audited', () => {
   assert.deepEqual(Object.keys(tablePowerRegistry).sort(), catalog.filter(c => ['Mastery', 'Sensei']
     .includes(c.type)).map(c => c.id).sort());
-  assert.equal(Object.keys(tablePowerRegistry).length, 59);
+  assert.equal(Object.keys(tablePowerRegistry).length, 60);
 });
 test('Grand Kai Sensei prevents two stages before overflow, once per Combat for either defender', () => {
   for (const seat of [0,1]) {
@@ -436,6 +436,38 @@ test('North Kai suppresses all Mastery effects for the turn and only twice per g
   assert.equal(activeMastery(g, 1), 'trunks-145-black-style-mastery');
   use(g, 0, 'sensei:north-kai');
   assert.throws(() => use(g, 0, 'sensei:north-kai'), /twice/);
+});
+test('Supreme Kai Sensei shuffles up to five styled discards on its owner’s Planning Step once per game', () => {
+  for (const seat of [0, 1]) {
+    const g = game(), p = g.players[seat], other = 1 - seat;
+    const power = () => use(g, seat, 'sensei:supreme-kai');
+    sensei(g, 'kraft-k3-supreme-kai-sensei', seat);
+    const styled = [red, black, blue, energy, red, blue].map(card);
+    const free = styleCard('Freestyle', 'Physical Combat');
+    p.zones.discard = [...styled, free];
+    const initial = p.zones.deck.length;
+    const opponent = g.players[other].zones.deck.map(c => c.uid);
+    assert.throws(power, /Planning Step/);
+    g.phase = 'Planning';
+    g.turn = other;
+    assert.throws(power, /Planning Step/);
+    g.turn = seat;
+    power();
+    assert.deepEqual(g.pendingPower.options.map(o => o.value).sort(), styled.map(c => c.uid).sort());
+    assert.equal(g.pendingPower.min, 0);
+    assert.equal(g.pendingPower.max, 5);
+    const chosen = styled.slice(0, seat ? 2 : 5).map(c => c.uid);
+    const expected = [...p.zones.deck, ...styled.slice(0, chosen.length)].map(c => c.id).sort();
+    choose(g, chosen, seat);
+    assert.equal(p.zones.deck.length, initial + chosen.length);
+    assert.deepEqual(p.zones.deck.map(c => c.id).sort(), expected);
+    assert.ok(p.zones.deck.every(c => !chosen.includes(c.uid)));
+    assert.deepEqual(p.zones.discard.map(c => c.uid), [...styled.slice(chosen.length), free].map(c => c.uid));
+    assert.deepEqual(g.players[other].zones.deck.map(c => c.uid), opponent);
+    assert.equal(g.lastShuffle.version, g.version);
+    g.turnNumber += 2;
+    assert.throws(power, /Already used/);
+  }
 });
 test('South Kai privately searches for a Level 1 Ally, then plays it at three stages', () => {
   const g = game();

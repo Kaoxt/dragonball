@@ -1,0 +1,3281 @@
+{
+  "scope": "Original print, supplied art, V3 display and 2x download. Both lossless WebP decodes match their native render.",
+  "cards": [
+    {
+      "id": "capsule-corp-power-pack-2-cp31-king-kai-the-mentor",
+      "number": "CP31",
+      "title": "King Kai, the Mentor",
+      "input": "01-Z-CP31",
+      "release": "Capsule Corp Power Pack 2",
+      "illustration_sha256": "45d01279c68747f6f9563dd82fd5765b4161c8a2e35fa1cf7c84bda0b88ee682",
+      "reference": "input/Prints/01-Z-CP31.jpg",
+      "observations": "King Kai reaches down to the left. The fingertips meet the frame and his raised fist clears the stage column.",
+      "source_window": [
+        63,
+        84,
+        546,
+        589
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14,
+          146.0,
+          674.6344505066251,
+          706.0
+        ],
+        "source": [
+          1226,
+          1283
+        ],
+        "scale": 0.5502727981293842
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "3a5014dedc67776bd063a1846ff08765fdec7965dc21448ed8ebbadc0c77432a",
+        "download": "123aa85820884212479f5d036e11df84ddb635e0abe05b619373e1d3559d0c16"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-ccpp1-namekian-healing",
+      "number": "CCPP1",
+      "title": "Namekian Healing",
+      "input": "02-Z-CCPP1",
+      "release": "Capsule Corp Power Pack 2",
+      "illustration_sha256": "ba85c80418799cbe72b8925012837b00ac23aae0a184d3c3eb8e8aeb59732963",
+      "reference": "input/Prints/02-Z-CCPP1.jpg",
+      "observations": "Cell leans forward across the blue sky with Vegeta on the right. The forearm still reaches the left edge.",
+      "source_window": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          34.123324396782834,
+          146.0,
+          992.7533512064343,
+          706.0
+        ],
+        "source": [
+          1049,
+          746
+        ],
+        "scale": 0.9463806970509383
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "1295519e623c09aab41250459443bc11d7fad7d26a75c1483036d5bb10b9205f",
+        "download": "02407e480d3caa356ac61f84c9b368d5133ca3ab7eaf970d5243e0e7a8cec75d"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-ccpp2-saiyan-conservation",
+      "number": "CCPP2",
+      "title": "Saiyan Conservation",
+      "input": "03-Z-CCPP2",
+      "release": "Capsule Corp Power Pack 2",
+      "illustration_sha256": "165121b9124eb601c890b35f83d5a1c0745afd35bdfdf23813006e0c6433e483",
+      "reference": "input/Prints/03-Z-CCPP2.jpg",
+      "observations": "Goku reaches toward the head bandage. Chi-Chi, Gohan and the green backdrop remain in view.",
+      "source_window": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          35.45053475935828,
+          146.0,
+          990.0989304812834,
+          706.0
+        ],
+        "source": [
+          1049,
+          748
+        ],
+        "scale": 0.9438502673796791
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "795efea1597ca0f7cfe9d63f087d7ec9842398ef62503f98a2d599ca952bdf17",
+        "download": "832d2dab0bf12e78ad595be58cb9ce59f35e1c778dfc67a6ad89329a6521549e"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-ccpp3-anger-management",
+      "number": "CCPP3",
+      "title": "Anger Management",
+      "input": "04-Z-CCPP3",
+      "release": "Capsule Corp Power Pack 2",
+      "illustration_sha256": "d1ec14a2b87a46856be1918220d0b12c81a77b5c1815e3ca3c0aaa518f45501b",
+      "reference": "input/Prints/04-Z-CCPP3.jpg",
+      "observations": "Goku shouts between the purple arcs with both fists visible.",
+      "source_window": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          34.787817938420346,
+          146.0,
+          991.4243641231593,
+          706.0
+        ],
+        "source": [
+          1049,
+          747
+        ],
+        "scale": 0.9451137884872824
+      },
+      "rules": [
+        "Count only subsequent anger gains. Cap the bonus at +5 and banish after use."
+      ],
+      "outputs": {
+        "image": "eb1d71a8ab22a76cdcb00bc124a50a5509cbbf45b5c20af76810217707f29e3c",
+        "download": "ee0a98f145f161c30582801d8062e754d97f657c8bdc7026f252c1e0c32901b8"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-ccpp4-reserves",
+      "number": "CCPP4",
+      "title": "Reserves",
+      "input": "05-Z-CCPP4",
+      "release": "Capsule Corp Power Pack 2",
+      "illustration_sha256": "a5489315277de6a48c5b26c21842054fc562c672208481946500a1210c7b24a7",
+      "reference": "input/Prints/05-Z-CCPP4.jpg",
+      "observations": "The bands of light remain distinct from the blue-green figure and the dark background.",
+      "source_window": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          34.787817938420346,
+          146.0,
+          991.4243641231593,
+          706.0
+        ],
+        "source": [
+          1049,
+          747
+        ],
+        "scale": 0.9451137884872824
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "4101673837f635008e93417d021dfa36310453685292f29858fab574f2841143",
+        "download": "a232ce92d195cea41e5b0a0c1cdef2a3ca5d68dc1deede19482880065794fade"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-ccpp5-unpredictable",
+      "number": "CCPP5",
+      "title": "Unpredictable",
+      "input": "06-Z-CCPP5",
+      "release": "Capsule Corp Power Pack 2",
+      "illustration_sha256": "279217501d89be3137e36a914915f4a94204d3d056bae2ba4e0bd8b42d3accbe",
+      "reference": "input/Prints/06-Z-CCPP5.jpg",
+      "observations": "The outstretched foot remains in the foreground. The two fighters overlap in the same order.",
+      "source_window": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          34.787817938420346,
+          146.0,
+          991.4243641231593,
+          706.0
+        ],
+        "source": [
+          1049,
+          747
+        ],
+        "scale": 0.9451137884872824
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "55ec624ac0d883e60d3e16f0c219a060ecd17f6ac31bde62e9d0db9895c69a18",
+        "download": "8049b8c3bdcbce191516d4b3b45a40d74ee94c9693798beddc8a026636b788a0"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-ccpp6-black-thought-focus",
+      "number": "CCPP6",
+      "title": "Black Thought Focus",
+      "input": "07-Z-CCPP6",
+      "release": "Capsule Corp Power Pack 2",
+      "illustration_sha256": "0b28842fbd4cead89139106af0309b053e223f8d87c95fdaa4a2a924e2d68bbf",
+      "reference": "input/Prints/07-Z-CCPP6.jpg",
+      "observations": "The two Super Saiyan figures face each other in close-up, with both hands on the shoulders.",
+      "source_window": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          34.787817938420346,
+          146.0,
+          991.4243641231593,
+          706.0
+        ],
+        "source": [
+          1049,
+          747
+        ],
+        "scale": 0.9451137884872824
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "937bd23366c3f47d1e2abf96e2202fae67a684d96c4104156b66ba814fb5df1a",
+        "download": "1963dfdc566711e2dd56bd689518e374d9bc2763883abe91e7f81f610de18d91"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-ccpp7-red-arm-cannon",
+      "number": "CCPP7",
+      "title": "Red Arm Cannon",
+      "input": "08-Z-CCPP7",
+      "release": "Capsule Corp Power Pack 2",
+      "illustration_sha256": "57c786aca2c76a4a6c360894af6b5f115fde1f1b8bad2085826b3929ea7fc70c",
+      "reference": "input/Prints/08-Z-CCPP7.jpg",
+      "observations": "The armored figure extends the blast to the left against the yellow and white rays.",
+      "source_window": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          34.787817938420346,
+          146.0,
+          991.4243641231593,
+          706.0
+        ],
+        "source": [
+          1049,
+          747
+        ],
+        "scale": 0.9451137884872824
+      },
+      "rules": [
+        "Remove the printed shuffle effect."
+      ],
+      "outputs": {
+        "image": "f5a303d3d09d950430072c88a2c607a7582438f509523af408bdf206d3242e82",
+        "download": "d94359bca99b8893a7b5add3d233e7450cd2457daea9e01c56b5a8682443d5dc"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-ccpp8-s-guard-crush",
+      "number": "CCPP8",
+      "title": "________'s Guard Crush",
+      "input": "09-Z-CCPP8",
+      "release": "Capsule Corp Power Pack 2",
+      "illustration_sha256": "58b1824fec59723f87db3a3d26873b2f73be65efb38e84af4f71622609991d83",
+      "reference": "input/Prints/09-Z-CCPP8.jpg",
+      "observations": "Trunks kicks to the left across the darkened portrait. The parallel motion lines pass his leg.",
+      "source_window": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          34.787817938420346,
+          146.0,
+          991.4243641231593,
+          706.0
+        ],
+        "source": [
+          1049,
+          747
+        ],
+        "scale": 0.9451137884872824
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "6929c4f48ea211d9c068f72582e7e4432c883159f83e78e0ed653611b3b53ede",
+        "download": "e334e59c0e5274c2029cd74ba535dd7abb55bd709d6398d86c1d46f1bf731b8d"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-ccpp9-momentum",
+      "number": "CCPP9",
+      "title": "Momentum",
+      "input": "10-Z-CCPP9",
+      "release": "Capsule Corp Power Pack 2",
+      "illustration_sha256": "d3ab18a7c1130c041193b2e7b582daf3c8062680adc6643ea3c015c7d9d8b0e8",
+      "reference": "input/Prints/10-Z-CCPP9.jpg",
+      "observations": "Cell and the smaller fighter overlap against the blue speed lines. Both hands and faces are retained.",
+      "source_window": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          34.787817938420346,
+          146.0,
+          991.4243641231593,
+          706.0
+        ],
+        "source": [
+          1049,
+          747
+        ],
+        "scale": 0.9451137884872824
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "2abecd3aa19f5a6c3fa27edb92591f0b3860d3936fe8606f9940af9f04cede2b",
+        "download": "bc3987fe462f22cf97c3a14e0d48b73d86d6db7fab0d8dddd1556669e61e188a"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-ccpp10-blitz",
+      "number": "CCPP10",
+      "title": "Blitz!",
+      "input": "11-Z-CCPP10",
+      "release": "Capsule Corp Power Pack 2",
+      "illustration_sha256": "c07eaa4c1cd443b85a0cc91c631e2c67f7e65d8adb5562e21218248c66960ad7",
+      "reference": "input/Prints/11-Z-CCPP10.jpg",
+      "observations": "The two fighters overlap across a dark sky. The back of the nearer head stays in the foreground.",
+      "source_window": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          34.787817938420346,
+          146.0,
+          991.4243641231593,
+          706.0
+        ],
+        "source": [
+          1049,
+          747
+        ],
+        "scale": 0.9451137884872824
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "b92df9f709ca2bb7892698a29386cd0027d92b45c4a8c7d8195dbb21edeb9fec",
+        "download": "01d6ac801ac3b872cf4c02a38a247bfd043aba156256f57f60014a024458f067"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush",
+      "number": "CCPP11",
+      "title": "Tuff Enuff Crush",
+      "input": "12-Z-CCPP11",
+      "release": "Capsule Corp Power Pack 2",
+      "illustration_sha256": "d09b0ab8fac1990e77ab942f3365ef57d0476fa9c75ad2736575597ec8006234",
+      "reference": "input/Prints/12-Z-CCPP11.jpg",
+      "observations": "Krillin reaches up with both hands while Cell descends from above.",
+      "source_window": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          34.787817938420346,
+          146.0,
+          991.4243641231593,
+          706.0
+        ],
+        "source": [
+          1049,
+          747
+        ],
+        "scale": 0.9451137884872824
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "61772de3844fac8fab573ad07d36b72b349549bf93f2176d2ff5bdb7cabcf915",
+        "download": "ac57dbf5cb2c8f3559e253ac89b2639a367a76af9c97f8aeea89f582a037cd18"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-ccpp12-a-helping-hand",
+      "number": "CCPP12",
+      "title": "A Helping Hand",
+      "input": "13-Z-CCPP12",
+      "release": "Capsule Corp Power Pack 2",
+      "illustration_sha256": "6f12a87853bf44ab1f98e36e6d36e54c8febe49315eba3242645b21b1ca987d6",
+      "reference": "input/Prints/13-Z-CCPP12.jpg",
+      "observations": "The pointing arm and both standing figures remain visible against the dirt field.",
+      "source_window": [
+        14,
+        46,
+        354,
+        289
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          34.787817938420346,
+          146.0,
+          991.4243641231593,
+          706.0
+        ],
+        "source": [
+          1049,
+          747
+        ],
+        "scale": 0.9451137884872824
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "781daecae0b62d86aad110d7019bb6d32a55e7be390d15a2c882eb6ff530d018",
+        "download": "6ea534f01e6b0d4e9fbb10c2ac1ea00e488cb0541b5aa7260f094b4ff44ecddc"
+      }
+    },
+    {
+      "id": "collectors-club-cc1-namekian-strike",
+      "number": "CC1",
+      "title": "Namekian Strike",
+      "input": "14-Z-CC1",
+      "release": "Collector’s Club",
+      "illustration_sha256": "15087297bd2db70f2a5e1e41a9bf7e973b418e61f6bfd0c0bd23b8fbe08727ce",
+      "reference": "input/Prints/14-Z-CC1.jpg",
+      "observations": "Piccolo's green fingers dominate the foreground, with his white cape behind him and gold ground above.",
+      "source_window": [
+        44,
+        92,
+        349,
+        282
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          209.36720142602496,
+          1033.0,
+          642.632798573975
+        ],
+        "source": [
+          1122,
+          698
+        ],
+        "scale": 0.9206773618538324
+      },
+      "rules": [
+        "Namekian Style. Banish after use."
+      ],
+      "outputs": {
+        "image": "3d9819c0d17b231e706a44ebbd844ac4ddb5a04d0d1151fd87e3677e458734ec",
+        "download": "11b14617ac468b28587e909874f890ce9ebfdf2d5e3bd79d3939f4ab37932e93"
+      }
+    },
+    {
+      "id": "collectors-club-cc2-cell-s-aerial-maneuvers",
+      "number": "CC2",
+      "title": "Cell's Aerial Maneuvers",
+      "input": "15-Z-CC2",
+      "release": "Collector’s Club",
+      "illustration_sha256": "b28d2fc14736d06b0ad9cac48c091f9d733b9adb2d341f84786a96780f332da8",
+      "reference": "input/Prints/15-Z-CC2.jpg",
+      "observations": "The upper flying group and lower cliff fight both remain in view. Krillin's raised fist stays in the foreground.",
+      "source_window": [
+        54,
+        90,
+        363,
+        283
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          146,
+          1033.0,
+          642.632798573975
+        ],
+        "source": [
+          1122,
+          698
+        ],
+        "scale": 0.9206773618538324
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "3f72712337fd6aae3c073184f4291fa61284f16788914d1ced236c46b6bedf07",
+        "download": "a9d2ffd1653dd0cadb68431433c66f0470e637ad5048bc9da660b2be88fe62bc"
+      }
+    },
+    {
+      "id": "collectors-club-cc3-homework-time",
+      "number": "CC3",
+      "title": "Homework Time...",
+      "input": "16-Z-CC3",
+      "release": "Collector’s Club",
+      "illustration_sha256": "6778e5bf0e0ac0c6623dc889f93e829bb9fdf44931464022e207b2ef1f3cc6c7",
+      "reference": "input/Prints/16-Z-CC3.jpg",
+      "observations": "The seated reader, standing teacher, books, globe and green lamp retain their positions.",
+      "source_window": [
+        61,
+        88,
+        361,
+        279
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          216.44858156028374,
+          1033.0,
+          635.5514184397163
+        ],
+        "source": [
+          1128,
+          694
+        ],
+        "scale": 0.9157801418439716
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "bcb8c09ec13dc41373c2c0afb20a6d2de5eca237c64c254bcfaa09c926f4f31f",
+        "download": "026b2df9d7f0a4a2fd23eb6a38fc8903f9988109f9eaca931272e110ef07a3bc"
+      }
+    },
+    {
+      "id": "collectors-club-cc4-impressive-power",
+      "number": "CC4",
+      "title": "Impressive Power",
+      "input": "17-Z-CC4",
+      "release": "Collector’s Club",
+      "illustration_sha256": "10942cc7f5b5d7fa2993417a06f919e95af1670c52e03f0779eb06d1bff0731b",
+      "reference": "input/Prints/17-Z-CC4.jpg",
+      "observations": "The shoulder, turning face and curved white streaks stay aligned on the dark blue field.",
+      "source_window": [
+        53,
+        80,
+        376,
+        273
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          146,
+          1033.0,
+          635.5514184397163
+        ],
+        "source": [
+          1128,
+          694
+        ],
+        "scale": 0.9157801418439716
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "637e31c72aeff9b64b41615f51acd7567909091861ac9c72741b4b2a7f9a7a50",
+        "download": "a4bb2775652ea56f5f988375e69d5d186187bd900ed4a008d812646d788b8109"
+      }
+    },
+    {
+      "id": "collectors-club-cc5-piccolo-s-multiform",
+      "number": "CC5",
+      "title": "Piccolo's Multiform",
+      "input": "18-Z-CC5",
+      "release": "Collector’s Club",
+      "illustration_sha256": "9f037c295bf5bedf1fe355315f9993c56b635187f022cafac44bd64c1067ec39",
+      "reference": "input/Prints/18-Z-CC5.jpg",
+      "observations": "Three separate Piccolo figures remain in formation against navy. All three heads and both front fists remain visible.",
+      "source_window": [
+        56,
+        86,
+        357,
+        270
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          234.0043668122271,
+          1033.0,
+          617.9956331877729
+        ],
+        "source": [
+          1145,
+          685
+        ],
+        "scale": 0.9021834061135371
+      },
+      "rules": [
+        "Only physical attacks by your Piccolo without Remain gain Remain 1 this Combat."
+      ],
+      "outputs": {
+        "image": "3cb68082aacee1cd40d40a01aca72ad90935084eca63144aae063a8b68325025",
+        "download": "3fa45e51af5d45381e41fc5afe5cf8cefad55088baeed12ac205b2d274fa0640"
+      }
+    },
+    {
+      "id": "collectors-club-cc6-majin-funny-face",
+      "number": "CC6",
+      "title": "Majin Funny Face",
+      "input": "19-Z-CC6",
+      "release": "Collector’s Club",
+      "illustration_sha256": "1003c6c368bf19dfeeca9d9873e4f25a10897ccc5e7abe698efb3e8bd0356b03",
+      "reference": "input/Prints/19-Z-CC6.jpg",
+      "observations": "Majin Buu sticks out his tongue and holds up both gloved hands. The second character faces him from the lower right.",
+      "source_window": [
+        53,
+        93,
+        364,
+        276
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          146,
+          1033.0,
+          616.1912663755459
+        ],
+        "source": [
+          1145,
+          683
+        ],
+        "scale": 0.9021834061135371
+      },
+      "rules": [
+        "The changed triggers apply for the rest of Combat."
+      ],
+      "outputs": {
+        "image": "69a8fe5c5074c2e022f02b22e08a3571e6901cb6522851411932370d6dd00c0c",
+        "download": "26e11c25dbf770eb74b819ecaaa2128105fcf1569c6c2c924ae5f59925d585bd"
+      }
+    },
+    {
+      "id": "collectors-club-cc7-unbelievable-strength",
+      "number": "CC7",
+      "title": "Unbelievable Strength",
+      "input": "20-Z-CC7",
+      "release": "Collector’s Club",
+      "illustration_sha256": "12fe94c5fc73e660101976e7582c195de1cad26b11d4e4f298419b6c7cdfd370",
+      "reference": "input/Prints/20-Z-CC7.jpg",
+      "observations": "Cell faces the Super Saiyan at close range. The black and white impact streaks fan downward.",
+      "source_window": [
+        61,
+        94,
+        364,
+        278
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          146,
+          1033.0,
+          621.0674846625767
+        ],
+        "source": [
+          1141,
+          686
+        ],
+        "scale": 0.9053461875547765
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "a8b82eeb718209d295c164d938cce9b9a27b407e3d72f0bfd12752e3c5f62319",
+        "download": "1a3bf34f3c302aa678e7e020ae5c2fe17931b00b7c5a2b274862e179ea8e6246"
+      }
+    },
+    {
+      "id": "collectors-club-cc8-namekian-sky-beam",
+      "number": "CC8",
+      "title": "Namekian Sky Beam",
+      "input": "21-Z-CC8",
+      "release": "Collector’s Club",
+      "illustration_sha256": "4a65abeb5cd2e75a476a09aef70b74dcd022be420b1f4e9cd71f634157f75be1",
+      "reference": "input/Prints/21-Z-CC8.jpg",
+      "observations": "The yellow beam passes through the center of a white impact burst. The armored leg stays visible on the right.",
+      "source_window": [
+        38,
+        89,
+        353,
+        278
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          146,
+          1033.0,
+          621.9728308501315
+        ],
+        "source": [
+          1141,
+          687
+        ],
+        "scale": 0.9053461875547765
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "dd6910fc7ed68f8b76713314c4d462e52b906f287eba0eb6bf738b346a67abcc",
+        "download": "26567da44ff4afa1a78a0964fbf8ebfa438b08ac8b03cebfb3f93ef5683f6a05"
+      }
+    },
+    {
+      "id": "collectors-club-cc9-ki-charged-palm-block",
+      "number": "CC9",
+      "title": "Ki-Charged Palm Block",
+      "input": "22-Z-CC9",
+      "release": "Collector’s Club",
+      "illustration_sha256": "330a2e327bd22ca16caa5cc9eaf6aecc5452c29db5fce8da7ea2d1ead26de1a4",
+      "reference": "input/Prints/22-Z-CC9.jpg",
+      "observations": "Piccolo and Goku meet at the blue circle. The translucent green figure in the sky belongs to this action print.",
+      "source_window": [
+        55,
+        80,
+        389,
+        316
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          16.169849931787212,
+          146.0,
+          1028.6603001364256,
+          706.0
+        ],
+        "source": [
+          1068,
+          733
+        ],
+        "scale": 0.9631650750341064
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "ef35e453a0a1daeef2dbbe81597d59cb1af59bf83b09226719d647d24988bcd8",
+        "download": "a36ba30a84ca665787c29b44f4bb06710025c05fd85d10d461a7235795617c90"
+      }
+    },
+    {
+      "id": "collectors-tin-1-majin-buu-s-loogie",
+      "number": "1",
+      "title": "Majin Buu's Loogie",
+      "input": "23-Z-1",
+      "release": "Collector’s Tin",
+      "illustration_sha256": "06076c27309517c0850892c221750b451499a494ed6a29e3f15f1b9368c622a9",
+      "reference": "input/Prints/23-Z-1.jpg",
+      "observations": "The left profile and the much smaller figure below the blue sky are separated by the horizontal projectile.",
+      "source_window": [
+        39,
+        68,
+        376,
+        294
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          16.169849931787212,
+          146.0,
+          1028.6603001364256,
+          706.0
+        ],
+        "source": [
+          1068,
+          733
+        ],
+        "scale": 0.9631650750341064
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "c200b2e88336f39d5afcd2891d5b061e2b8b5b82f99879026b191e6079331fc9",
+        "download": "8c2860c6db618d7a85a9e7795928ad2ae0f76089691f4569dbe2683ea9388004"
+      }
+    },
+    {
+      "id": "collectors-tin-2-a-new-addition",
+      "number": "2",
+      "title": "A New Addition",
+      "input": "24-Z-2",
+      "release": "Collector’s Tin",
+      "illustration_sha256": "53ee1fba7dba82d49b9d8ed0f437607c419f9c2a09861f237a36de0d21ab31e5",
+      "reference": "input/Prints/24-Z-2.jpg",
+      "observations": "The standing figure in teal remains framed by the group of smaller onlookers outdoors.",
+      "source_window": [
+        35,
+        66,
+        373,
+        288
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          160.34249084249086,
+          1033.0,
+          677.3150183150183
+        ],
+        "source": [
+          1092,
+          716
+        ],
+        "scale": 0.9459706959706959
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "4509a89c99cdeddccd0a9bf90dd9a2e5289ac69c14da06280bcf23344ac71631",
+        "download": "bbf05e33fe2d887ff80ed0406bda0086912c8aa80ca44dac0dfc6dabe081c600"
+      }
+    },
+    {
+      "id": "collectors-tin-3-pan-s-victory",
+      "number": "3",
+      "title": "Pan's Victory",
+      "input": "25-Z-3",
+      "release": "Collector’s Tin",
+      "illustration_sha256": "61a987c38add6221bece6a2fbc772204cc27a5721f7cbfb85f559e557c39441e",
+      "reference": "input/Prints/25-Z-3.jpg",
+      "observations": "Both small airborne figures remain visible above the larger cropped head, with the branch along the upper edge.",
+      "source_window": [
+        35,
+        68,
+        371,
+        290
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          159.39652014652017,
+          1033.0,
+          679.2069597069597
+        ],
+        "source": [
+          1092,
+          718
+        ],
+        "scale": 0.9459706959706959
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "f83bfed3a731078bc65bc96703688815a1b09304974793a1fb9af7a501a5f347",
+        "download": "db29f732126896e545fa804bc60deafe6020f4d5709b4eb7762943eaf237876b"
+      }
+    },
+    {
+      "id": "collectors-tin-4-jawbreaker-hail-storm",
+      "number": "4",
+      "title": "Jawbreaker Hail Storm",
+      "input": "26-Z-4",
+      "release": "Collector’s Tin",
+      "illustration_sha256": "c26e6705e637a0ab04f90b4d49e07d2508e53f56cc2a5c72767ba7412338658f",
+      "reference": "input/Prints/26-Z-4.jpg",
+      "observations": "The striped candy and dog remain visible around the seated figure in the crater.",
+      "source_window": [
+        33,
+        73,
+        366,
+        294
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          149.37662942271885,
+          1033.0,
+          699.2467411545623
+        ],
+        "source": [
+          1074,
+          727
+        ],
+        "scale": 0.9618249534450651
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "6e887bfe085cce363acb997d48124fed9e21912f540bcc4317fd1d3e40ee5923",
+        "download": "fe22fd1ce2dbad31bf8fea64df816067004328389da1d42ce148d3eba39b97e2"
+      }
+    },
+    {
+      "id": "colossal-redemption-cr1-mr-popo",
+      "number": "CR1",
+      "title": "Mr. Popo",
+      "input": "27-Z-CR1",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "illustration_sha256": "c032394d94e986d1729aeca83d750eb663eb1d22135348132bf2f3c1657500ae",
+      "reference": "input/Prints/27-Z-CR1.jpg",
+      "observations": "The turban and earring retain the upward-looking close-up. The stage rail clears the face.",
+      "source_window": [
+        54,
+        67,
+        323,
+        334
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          60.875,
+          146.0,
+          706.0,
+          706.0
+        ],
+        "source": [
+          1254,
+          1254
+        ],
+        "scale": 0.5629984051036683
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "123215e0894fe8d6d4b408ca223548be170236931a13ab0f23be1b316dddf70b",
+        "download": "b33e97fdc2db9d479d8e1d69040005ca627be875680c16000ec2dd1360cadb4e"
+      }
+    },
+    {
+      "id": "colossal-redemption-cr2-mr-popo",
+      "number": "CR2",
+      "title": "Mr. Popo",
+      "input": "28-Z-CR2",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "illustration_sha256": "7d0976cdbbb6f6f1d3dd2ca04e92209dc116906039ffff2a8c7959cbdf5e9d1b",
+      "reference": "input/Prints/28-Z-CR2.jpg",
+      "observations": "The tilt of the head, jewel, single sweat drop and purple-red vest remain visible.",
+      "source_window": [
+        54,
+        66,
+        320,
+        328
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          60.875,
+          146.0,
+          706.0,
+          706.0
+        ],
+        "source": [
+          1254,
+          1254
+        ],
+        "scale": 0.5629984051036683
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "092530c463e40ed3cda803b04821e8dfb41153532e1f624035918f95a15f8b47",
+        "download": "ad4f54d6370ac74af873f41ffdec17048461991aa8fb6ee96bf9f1221bf4133b"
+      }
+    },
+    {
+      "id": "colossal-redemption-cr3-mr-popo",
+      "number": "CR3",
+      "title": "Mr. Popo",
+      "input": "29-Z-CR3",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "illustration_sha256": "fa5c1eca483ed3c2f0f9d93ddea69bb9570a0bbb771a9b22da4fd8701f29baff",
+      "reference": "input/Prints/29-Z-CR3.jpg",
+      "observations": "The centered figure keeps the striped blue background, yellow armband and red vest.",
+      "source_window": [
+        56,
+        67,
+        320,
+        329
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          60.875,
+          146.0,
+          706.0,
+          706.0
+        ],
+        "source": [
+          1254,
+          1254
+        ],
+        "scale": 0.5629984051036683
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "cfe715a36d891fcf342de2e81b3392c928e2fd866367b118df64f3e1f8429d41",
+        "download": "e6c7ee9cc158d19aa0d2c4707bbddeddeb9ae098b2f081212dcdd4d3e468ac7c"
+      }
+    },
+    {
+      "id": "colossal-redemption-cr4-rescuing-drill",
+      "number": "CR4",
+      "title": "Rescuing Drill",
+      "input": "30-Z-CR4",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "illustration_sha256": "c97607c3bd1f9f00e7c25bbffedcee7289b0f9415229a894b0de3619795b264a",
+      "reference": "input/Prints/30-Z-CR4.jpg",
+      "observations": "The smaller orange figure pulls on the pink head from above against purple motion lines.",
+      "source_window": [
+        47,
+        73,
+        386,
+        310
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          147.4529795158287,
+          1033.0,
+          703.0940409683426
+        ],
+        "source": [
+          1074,
+          731
+        ],
+        "scale": 0.9618249534450651
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "5c55dc34eadd42afed929d4ab03e700cb857ca0621a88f72b85cbd10336acb4e",
+        "download": "26429939d3c658b843c12dfcff02b693b64694a5b6d38c87686012adecc2c025"
+      }
+    },
+    {
+      "id": "colossal-redemption-cr5-feverish",
+      "number": "CR5",
+      "title": "Feverish",
+      "input": "31-Z-CR5",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "illustration_sha256": "70e891d2a20a7b5a84f60e8aa04d89f1309b35af518c740cacf07657619e3c86",
+      "reference": "input/Prints/31-Z-CR5.jpg",
+      "observations": "The hand rests on the forehead of the character on the right. The foreground profiles face each other.",
+      "source_window": [
+        43,
+        74,
+        365,
+        306
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          45.183443708609275,
+          146.0,
+          970.6331125827815,
+          706.0
+        ],
+        "source": [
+          1038,
+          755
+        ],
+        "scale": 0.9350993377483444
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "a4222f20a7dda8b5d16d08fe27e38de8002b5d427cdf1a4c08881a22edc66718",
+        "download": "54f1a1f4c7f32e475d6ee3f3c98956b9a8d42ff9a92cbcda9d9510195525068a"
+      }
+    },
+    {
+      "id": "colossal-redemption-cr6-frieza-s-daunting-bombardment",
+      "number": "CR6",
+      "title": "Frieza's Daunting Bombardment",
+      "input": "32-Z-CR6",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "illustration_sha256": "bde907dc6d57b2ad5a68ef7f228bc1c2e57732c7e90d3f9d27ad890c33fda482",
+      "reference": "input/Prints/32-Z-CR6.jpg",
+      "observations": "Frieza fires the orange ring from the left. The smaller figure remains centered in his green aura.",
+      "source_window": [
+        46,
+        75,
+        370,
+        314
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          44.5397877984085,
+          146.0,
+          971.920424403183,
+          706.0
+        ],
+        "source": [
+          1038,
+          754
+        ],
+        "scale": 0.9363395225464191
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "febbae2c80ac9fd389cc646e24a1782c8863bf9cb273e91e54dfc2ba4a07f010",
+        "download": "900912609a8197e80ec8e912696860d5e287e0bdc2ae1c6b1ddfdbe495ae32fc"
+      }
+    },
+    {
+      "id": "colossal-redemption-cr7-interview-with-the-green-guy",
+      "number": "CR7",
+      "title": "Interview with the Green Guy",
+      "input": "33-Z-CR7",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "illustration_sha256": "af5f43e2450890e65784db697879ab1738fd48da2d067a03ff28787f7d47deef",
+      "reference": "input/Prints/33-Z-CR7.jpg",
+      "observations": "The reporter holds the microphone at Cell's shoulder under a blue sky.",
+      "source_window": [
+        47,
+        74,
+        368,
+        311
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          49.43271767810023,
+          146.0,
+          962.1345646437995,
+          706.0
+        ],
+        "source": [
+          1033,
+          758
+        ],
+        "scale": 0.9313984168865436
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "be768c7b70349d236295de5ff7b78f93c064587e407ca9d606f722a6cbb6b1c8",
+        "download": "34b1c389681d2895cc5ce4602c359778fe078f795b39eb89570310b9dbdc6ac3"
+      }
+    },
+    {
+      "id": "colossal-redemption-cr8-deleted",
+      "number": "CR8",
+      "title": "DELETED!",
+      "input": "34-Z-CR8",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "illustration_sha256": "68981073b18688d7088f933d7194417f64ce817e1dbf404d40cfaa351afde81b",
+      "reference": "input/Prints/34-Z-CR8.jpg",
+      "observations": "The descending strike meets the pink figure beneath the joined gloves. Both forearms stay in the frame.",
+      "source_window": [
+        50,
+        75,
+        373,
+        313
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          50.066534914361,
+          146.0,
+          960.866930171278,
+          706.0
+        ],
+        "source": [
+          1033,
+          759
+        ],
+        "scale": 0.930171277997365
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "2eec5eb64fe7971d588ae9595f5fbd23e188c2990ca476e3c1d5c24ee669c35f",
+        "download": "6d9c74ccc48de8fbbb8a76c501c261f11353bb18d55ce56925b9a4b27efae166"
+      }
+    },
+    {
+      "id": "colossal-redemption-cr9-gotenks-potential",
+      "number": "CR9",
+      "title": "Gotenks' Potential",
+      "input": "35-Z-CR9",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "illustration_sha256": "e76394e115153dbb18bc6fab3cba5fce0aa0b3d46aaa0123ba5944f2083f246f",
+      "reference": "input/Prints/35-Z-CR9.jpg",
+      "observations": "The yellow aura surrounds the side view of Gotenks with both fists visible.",
+      "source_window": [
+        46,
+        73,
+        373,
+        315
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          36.866310160427815,
+          146.0,
+          987.2673796791444,
+          706.0
+        ],
+        "source": [
+          1046,
+          748
+        ],
+        "scale": 0.9438502673796791
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "dc840ed9cc88111d4c2145f36ed3be5baee1745a9b8b4b5fef152cae431efe87",
+        "download": "98b8e7d432c324246219dbcfb380f06942b2e1a84b2f47c82c37769ecea39cd2"
+      }
+    },
+    {
+      "id": "colossal-redemption-cr10-nagging-drill",
+      "number": "CR10",
+      "title": "Nagging Drill",
+      "input": "36-Z-CR10",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "illustration_sha256": "b4e99b6cd23cefc91f9e1955145596a9d33a6981ce24f52de65abafcfea24cb4",
+      "reference": "input/Prints/36-Z-CR10.jpg",
+      "observations": "Chi-Chi stands at the right with the hourglass. Buu sits on the left against blue and white.",
+      "source_window": [
+        44,
+        73,
+        383,
+        308
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          37.52536715620829,
+          146.0,
+          985.9492656875834,
+          706.0
+        ],
+        "source": [
+          1046,
+          749
+        ],
+        "scale": 0.9425901201602136
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "0284f252598f7cb5e6534be3bcc84a3f72c7063ec795406a11fea06d56411135",
+        "download": "09469df182784e46084889ae00c11c624612dc7e1569abeaee96c264dfb8929f"
+      }
+    },
+    {
+      "id": "colossal-redemption-cr11-goku-s-high-kick",
+      "number": "CR11",
+      "title": "Goku's High Kick",
+      "input": "37-Z-CR11",
+      "release": "Colossal Redemption (Fusion Saga)",
+      "illustration_sha256": "dfcab31b9fbca743e16a1d8f490b51191e7803c5ade4accf37190a1d22b27190",
+      "reference": "input/Prints/37-Z-CR11.jpg",
+      "observations": "Two halos remain visible. The extended orange trouser leg reaches Piccolo in the star field.",
+      "source_window": [
+        43,
+        74,
+        369,
+        309
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          51.62763157894739,
+          146.0,
+          957.7447368421052,
+          706.0
+        ],
+        "source": [
+          1031,
+          760
+        ],
+        "scale": 0.9289473684210526
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "c007abff4cbe64982c24eca0c5345f06618b53a2321d43a05a657ed5385527d1",
+        "download": "ac4f80ebce35a642c61e361d060dd39807ddfd758bbeabe3b8c4d7a702230a25"
+      }
+    },
+    {
+      "id": "funimation-video-promos-f1-half-nelson",
+      "number": "F1",
+      "title": "Half-Nelson",
+      "input": "38-Z-F1",
+      "release": "FUNimation video promos",
+      "illustration_sha256": "30fe3b77d87f51e058ba9f2e5522b976723d0290a53e95dc4db7e54bce58a5f9",
+      "reference": "input/Prints/38-Z-F1.jpg",
+      "observations": "The white gloves close over Piccolo's head. The red arms maintain the hold.",
+      "source_window": [
+        58,
+        80,
+        391,
+        333
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          51.62763157894739,
+          146.0,
+          957.7447368421052,
+          706.0
+        ],
+        "source": [
+          1031,
+          760
+        ],
+        "scale": 0.9289473684210526
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "77b6137bbff4da5d582fca78b84cc2395aecce1dd908a43cd1a6fd5d2c76d948",
+        "download": "2b0aec2531f06d5fb2209a872ba1d0b674574d2fd4e4c145e0abfd36cbc0c51b"
+      }
+    },
+    {
+      "id": "funimation-video-promos-f2-grand-kai-s-palace",
+      "number": "F2",
+      "title": "Grand Kai's Palace",
+      "input": "39-Z-F2",
+      "release": "FUNimation video promos",
+      "illustration_sha256": "4e7bf94c9a669fdfc1c72b0229df5904a42ce35300b3f7ad5779c68e438654ec",
+      "reference": "input/Prints/39-Z-F2.jpg",
+      "observations": "The entire palace and tree-lined approach remain visible. The landscape rails clear the pink sky.",
+      "source_window": [
+        32,
+        55,
+        510,
+        229
+      ],
+      "native_placement": {
+        "window": [
+          16,
+          145,
+          1451,
+          483.6666666666667
+        ],
+        "art": [
+          77.65631880228977,
+          145.0,
+          1327.6873623954205,
+          483.6666666666667
+        ],
+        "source": [
+          2078,
+          757
+        ],
+        "scale": 0.638925583443417
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "1517fed70790701c5e82097df1aa876ca759e774f5d0f6d6eb191adcb55d708d",
+        "download": "75512bc7278ab5f3f6d91f900589a234a33849499f35437521141f017389735f"
+      }
+    },
+    {
+      "id": "funimation-video-promos-f3-orange-conversion-drill",
+      "number": "F3",
+      "title": "Orange Conversion Drill",
+      "input": "40-Z-F3",
+      "release": "FUNimation video promos",
+      "illustration_sha256": "cb0d227951694a515c7179a87d529fecf88ee270baf78f5de07b1d3ec9d614cf",
+      "reference": "input/Prints/40-Z-F3.jpg",
+      "observations": "The glowing orb obscures Cell's upper body as printed. The smaller fighter and slanting yellow rays remain in view.",
+      "source_window": [
+        174,
+        347,
+        1540,
+        1100
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          282.93313609467464,
+          1033.0,
+          569.0668639053254
+        ],
+        "source": [
+          1690,
+          931
+        ],
+        "scale": 0.6112426035502958
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "8ee3fd423e3b0466ee2bfce045254dbcd47b8ca50fb0cf52916319cea30d81fd",
+        "download": "446f5762cbc39bd175db26289251c09cf291ecfb0bc812a19d0ad888ac4fae8e"
+      }
+    },
+    {
+      "id": "funimation-video-promos-f4-black-stomach-breaker",
+      "number": "F4",
+      "title": "Black Stomach Breaker",
+      "input": "41-Z-F4",
+      "release": "FUNimation video promos",
+      "illustration_sha256": "b079e1334980d7169dd3619518995d71d21548dbbd4e88eed1b52e2c4b273fb8",
+      "reference": "input/Prints/41-Z-F4.jpg",
+      "observations": "The impact point, downward angle of the attacker and the crossed orange rays remain intact.",
+      "source_window": [
+        44,
+        79,
+        366,
+        320
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          73.59640102827763,
+          146.0,
+          913.8071979434447,
+          706.0
+        ],
+        "source": [
+          1007,
+          778
+        ],
+        "scale": 0.9074550128534704
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "81d77211cafde357b6508875d3aa277777e4124deec3fe07af58779ca275051a",
+        "download": "ba1550910c86e98d1ce455fbeff2802c732558e904e41ad7cee51b9bfc3a19b8"
+      }
+    },
+    {
+      "id": "frieza-redemption-p12-frieza",
+      "number": "P12",
+      "title": "Frieza",
+      "input": "42-Z-P12",
+      "release": "Frieza Redemption",
+      "illustration_sha256": "15e7ab3149e637df5fec3f938a1282c87ae0b826ecfb459ffab38f89c72ad204",
+      "reference": "input/Prints/42-Z-P12.jpg",
+      "observations": "Frieza reaches forward with both hands. His lifted leg and curling tail clear the blue and purple paint.",
+      "source_window": [
+        32,
+        88,
+        318,
+        410
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          100.15620300751874,
+          145.99999999999994,
+          627.4375939849625,
+          706.0000000000001
+        ],
+        "source": [
+          1182,
+          1330
+        ],
+        "scale": 0.530827067669173
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "ac21f2c9df85abf95319f1c587db710bbf0e9c584f7e6508de05e1ec8589495c",
+        "download": "cc6aa2965418f47e2e657051c6b8c36f675dd31bfcd8e7b138f95934d9c0897b"
+      }
+    },
+    {
+      "id": "frieza-redemption-p13-garlic-jr",
+      "number": "P13",
+      "title": "Garlic Jr.",
+      "input": "43-Z-P13",
+      "release": "Frieza Redemption",
+      "illustration_sha256": "d90eef7dcbd60d88c4ef62e6b33e2aa4c26115b9ace860215e121b35d6fc5daa",
+      "reference": "input/Prints/43-Z-P13.jpg",
+      "observations": "Garlic Jr.'s green face remains centered between the open sides of his white cape. Only one figure appears.",
+      "source_window": [
+        25,
+        91,
+        312,
+        407
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          93.33168693009117,
+          146.0,
+          641.0866261398177,
+          706.0
+        ],
+        "source": [
+          1195,
+          1316
+        ],
+        "scale": 0.5364741641337386
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "728cf515cb56448d10d5d6be83fb4f41fa67ecf7328b86ac77df3535d318c05e",
+        "download": "63f411bdd09a6432277502399e906e008fd189d78434e5b443f1412b35dd9efe"
+      }
+    },
+    {
+      "id": "frieza-redemption-p14-trunks",
+      "number": "P14",
+      "title": "Trunks",
+      "input": "44-Z-P14",
+      "release": "Frieza Redemption",
+      "illustration_sha256": "52efd00c078949d428b24d5f7228dd8fd465ccda9631bec52790e66b02f025fe",
+      "reference": "input/Prints/44-Z-P14.jpg",
+      "observations": "Trunks stands with the sword handle above his right shoulder against the orange and violet paint.",
+      "source_window": [
+        28,
+        65,
+        311,
+        407
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          121.79885786802026,
+          146.0,
+          584.1522842639595,
+          706.0
+        ],
+        "source": [
+          1141,
+          1379
+        ],
+        "scale": 0.5119651921682379
+      },
+      "rules": [
+        "Cap life card damage from opposing energy attacks as stated in Expanded."
+      ],
+      "outputs": {
+        "image": "c1de19c41ddb7ef159716613ab0327c4580fd734afb5b79e10197d356580e490",
+        "download": "83ec92cc148b327a07a8bb71af92e5d977bcb7890091192f15bdc08abb4c70cb"
+      }
+    },
+    {
+      "id": "frieza-redemption-p15-captain-ginyu",
+      "number": "P15",
+      "title": "Captain Ginyu",
+      "input": "45-Z-P15",
+      "release": "Frieza Redemption",
+      "illustration_sha256": "c60bfe6b40916df4e4a6ce12ff7c19eecc625a451b8d52218a74dee08796266e",
+      "reference": "input/Prints/45-Z-P15.jpg",
+      "observations": "Captain Ginyu reaches forward. The gold Olibu paint matches the requested substitute backdrop.",
+      "source_window": [
+        33,
+        85,
+        321,
+        417
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          107.78442835931696,
+          145.99999999999994,
+          612.1811432813661,
+          706.0000000000001
+        ],
+        "source": [
+          1168,
+          1347
+        ],
+        "scale": 0.5241276911655531
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "9bf826927f95e7bd6e76ea1ce88c0e590f0bbd419ecfb03adf2534ba48401e26",
+        "download": "2e51d1bb9963bcd3d34193ef6b55d59a51f103c9f867059f4ec4c82ff2a2d803"
+      }
+    },
+    {
+      "id": "frieza-redemption-p16-spice",
+      "number": "P16",
+      "title": "Spice",
+      "input": "46-Z-P16",
+      "release": "Frieza Redemption",
+      "illustration_sha256": "b9b5aa9f03354056920b0070cdd892a8aaca2087d5c981f486176335f64acf4e",
+      "reference": "input/Prints/46-Z-P16.jpg",
+      "observations": "Spice folds his arms beneath the white hair against the red splatter and diagonal brushwork.",
+      "source_window": [
+        31,
+        88,
+        317,
+        410
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          100.15620300751874,
+          145.99999999999994,
+          627.4375939849625,
+          706.0000000000001
+        ],
+        "source": [
+          1182,
+          1330
+        ],
+        "scale": 0.530827067669173
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "d61265aa04160e3401e17411e917b0b12927c892dbd4fc41547767e3213b6642",
+        "download": "65fdb0845093629fd51f528abcab240114a6a1115f35ce0b4c3c1658b9bccc4b"
+      }
+    },
+    {
+      "id": "frieza-redemption-p17-vinegar",
+      "number": "P17",
+      "title": "Vinegar",
+      "input": "47-Z-P17",
+      "release": "Frieza Redemption",
+      "illustration_sha256": "e7de4d317159728fd79f1ee6ba67cf559c27b206b9461f61d698a62b7f24fb3e",
+      "reference": "input/Prints/47-Z-P17.jpg",
+      "observations": "Vinegar's reaching fist is in front of his armor. The blue and purple paint retains a strong diagonal.",
+      "source_window": [
+        34,
+        96,
+        331,
+        425
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          95.37272727272733,
+          146.00000000000006,
+          637.0045454545453,
+          705.9999999999999
+        ],
+        "source": [
+          1191,
+          1320
+        ],
+        "scale": 0.5348484848484848
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "d7878ffee0cbff8f8275532f3df9ac397170a6b3210c67f47568a5c47ce4b4dc",
+        "download": "d80b41d7be6e15f49ce534b3d20345f2e97c65d877bf88c2ccfdf493beee7304"
+      }
+    },
+    {
+      "id": "grand-kai-invitational-gki1-you-re-invited",
+      "number": "GKI1",
+      "title": "You're Invited",
+      "input": "48-Z-GKI-1",
+      "release": "Grand Kai Invitational",
+      "illustration_sha256": "ef9fe7e67f04388a9e8279ddfa73e6c6ba0449b26facb321973e747df086d059",
+      "reference": "input/Prints/48-Z-GKI-1.jpg",
+      "observations": "The Grand Kai sits with sunglasses and folded arms. The portrait follows the printed position.",
+      "source_window": [
+        57,
+        77,
+        361,
+        321
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          73.59640102827763,
+          146.0,
+          913.8071979434447,
+          706.0
+        ],
+        "source": [
+          1007,
+          778
+        ],
+        "scale": 0.9074550128534704
+      },
+      "rules": [
+        "Use at the start of the opposing Power Up Step. A skipped Combat stays skipped."
+      ],
+      "outputs": {
+        "image": "18b891a5f89c73783affe04b0999d8b41609ebb8df61ece6210e1b178ee68696",
+        "download": "8e108cd8d2479e68acc171fc1a8684c22fc75a746a84f462aa14ab161768c358"
+      }
+    },
+    {
+      "id": "irwin-toys-ir1-super-saiyan-goku",
+      "number": "IR1",
+      "title": "Super Saiyan Goku",
+      "input": "49-Z-IR1",
+      "release": "Irwin Toy",
+      "illustration_sha256": "9b1d38493dc7a24f97185231e24be90667f3cd32340369979669e6b94a181166",
+      "reference": "input/Prints/49-Z-IR1.jpg",
+      "observations": "Super Saiyan Goku stands against the dark green backdrop. Both his hair and boots clear the frame.",
+      "source_window": [
+        40,
+        59,
+        237,
+        304
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          130.2638491779843,
+          146.00000000000006,
+          567.2223016440314,
+          705.9999999999999
+        ],
+        "source": [
+          1124,
+          1399
+        ],
+        "scale": 0.5046461758398856
+      },
+      "rules": [
+        "Keep Drills of one Martial Arts Style if this power is disabled."
+      ],
+      "outputs": {
+        "image": "d2d9891d7e593cb6f30b1e6f45752f2737923266459f4e47cf670f2d4bb84167",
+        "download": "8c9452e22882e5c519a140284076b8dedcdc4033a5e17e518f784e9bfe000d19"
+      }
+    },
+    {
+      "id": "irwin-toys-ir2-super-saiyan-gohan",
+      "number": "IR2",
+      "title": "Super Saiyan Gohan",
+      "input": "50-Z-IR2",
+      "release": "Irwin Toy",
+      "illustration_sha256": "3fbda6a49c0eb2e82a58bd670ea8c6f944c3d4efab4a9a044a9c8adaa81acd43",
+      "reference": "input/Prints/50-Z-IR2.jpg",
+      "observations": "Super Saiyan Gohan stands in front of the canyon. The blue sky and ground are visible at the edges.",
+      "source_window": [
+        42,
+        61,
+        240,
+        301
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          122.73307385952211,
+          146.0,
+          582.2838522809558,
+          706.0
+        ],
+        "source": [
+          1139,
+          1381
+        ],
+        "scale": 0.5112237509051412
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "0f6372145f5f4e38894136e1509dc7bb2ddd38f956dd4bff8828f468849cef55",
+        "download": "7061fbdf09a6f9579faca59dd08d459932f070e9d2c91dfa9abec15ea68a91f0"
+      }
+    },
+    {
+      "id": "kraft-k1-gohan-s-kamehameha",
+      "number": "K1",
+      "title": "Gohan's Kamehameha",
+      "input": "51-Z-K1",
+      "release": "Kraft",
+      "illustration_sha256": "b954b63c80264ac5f9fecd2fb8daf712d2e206f49f8e40f84fb2c8503656ed56",
+      "reference": "input/Prints/51-Z-K1.jpg",
+      "observations": "The two fighters remain between the yellow blasts. Both white smoke trails are visible.",
+      "source_window": [
+        46,
+        66,
+        369,
+        292
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          19.01020408163265,
+          146.0,
+          1022.9795918367347,
+          706.0
+        ],
+        "source": [
+          1065,
+          735
+        ],
+        "scale": 0.9605442176870749
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "1caf25c5f141019ef5fb3feda526dc280eaf2d3ab1257c39725e248ae4047441",
+        "download": "9fbcd676e446cefc9df4b48743da43eaea452cfb345e9e741394dd226d9cb75a"
+      }
+    },
+    {
+      "id": "kraft-k2-it-s-empty",
+      "number": "K2",
+      "title": "It's Empty?",
+      "input": "52-Z-K2",
+      "release": "Kraft",
+      "illustration_sha256": "d693ffc7dd273fc08d38f57eb2211ed313c77ba90edb494d6ae3d8d9afd23b2f",
+      "reference": "input/Prints/52-Z-K2.jpg",
+      "observations": "The two empty steaming halves remain separated on the sandy ground.",
+      "source_window": [
+        40,
+        66,
+        369,
+        292
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          19.70516304347825,
+          146.0,
+          1021.5896739130435,
+          706.0
+        ],
+        "source": [
+          1065,
+          736
+        ],
+        "scale": 0.9592391304347826
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "908266002b8990c1a90a84c3ad4d35968db98e2768c1ccbd27e0ec6cfe8081ab",
+        "download": "169ea320fa1728eaf8436e3e1a33d657a9133542a44643fa33da26ef2cdf3fd8"
+      }
+    },
+    {
+      "id": "kraft-k3-supreme-kai-sensei",
+      "number": "K3",
+      "title": "Supreme Kai Sensei",
+      "input": "53-Z-K3",
+      "release": "Kraft",
+      "illustration_sha256": "92364172ac69b5f0ce89a950afd381f5185ef48ec112e6b5278099679dfb4f17",
+      "reference": "input/Prints/53-Z-K3.jpg",
+      "observations": "Supreme Kai points toward the viewer. The portrait, mountain horizon and Sensei capacity badge remain separate.",
+      "source_window": [
+        33,
+        73,
+        347,
+        278
+      ],
+      "native_placement": {
+        "window": [
+          0,
+          146,
+          1060,
+          706.6666666666666
+        ],
+        "art": [
+          2.928176795580157,
+          146.0,
+          1054.1436464088397,
+          706.6666666666666
+        ],
+        "source": [
+          1080,
+          724
+        ],
+        "scale": 0.9760589318600368
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "aaaf192e83667d7459da6074ecfd85a2acb0530917253e4cbfbe3a4efefe18a4",
+        "download": "c3f20bfda903a415b2006caa9123ee081198708bb1acce4ec459d4ae96a15f48"
+      }
+    },
+    {
+      "id": "kraft-k4-majin-rapid-fire",
+      "number": "K4",
+      "title": "Majin Rapid Fire",
+      "input": "54-Z-K4",
+      "release": "Kraft",
+      "illustration_sha256": "d08361949b34015079e8003967f92887273a8f310f46632f84549df61f412235",
+      "reference": "input/Prints/54-Z-K4.jpg",
+      "observations": "The bright diagonal energy passes across Majin Vegeta's face and open hand as in the scan.",
+      "source_window": [
+        40,
+        67,
+        373,
+        298
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          151.79722222222222,
+          1033.0,
+          694.4055555555556
+        ],
+        "source": [
+          1080,
+          726
+        ],
+        "scale": 0.9564814814814815
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "ebe2dce0abf98f9642f62d2d6fc9e3a6f2dba4c33920e639aee2d45355c93750",
+        "download": "d4e81c554c20e48ba20de83073ba89ce3949f96c0eabc7c1fc18bd76ccf09ae6"
+      }
+    },
+    {
+      "id": "kraft-k5-stop",
+      "number": "K5",
+      "title": "Stop!",
+      "input": "55-Z-K5",
+      "release": "Kraft",
+      "illustration_sha256": "c6219af92c20b984bd912dec9e8932e376ed971418b1aabbc0566b281618de12",
+      "reference": "input/Prints/55-Z-K5.jpg",
+      "observations": "Both fighters remain visible and the vertical yellow blast separates their positions.",
+      "source_window": [
+        42,
+        69,
+        363,
+        293
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          19.01020408163265,
+          146.0,
+          1022.9795918367347,
+          706.0
+        ],
+        "source": [
+          1065,
+          735
+        ],
+        "scale": 0.9605442176870749
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "9c88b603d4946c0f203945815426dd199ef4cf76926b942e809a299d97a8d923",
+        "download": "9b2c352e96124450fb634dd77c21e6ac163563e98612f3e3f06bbc1ce22b4ee4"
+      }
+    },
+    {
+      "id": "kraft-k6-majin-buu-s-childish-taunt",
+      "number": "K6",
+      "title": "Majin Buu's Childish Taunt",
+      "input": "56-Z-K6",
+      "release": "Kraft",
+      "illustration_sha256": "fdd29905c49ab2d1554513523c96bef047a063a582b474ea3ac3c84f11dedbeb",
+      "reference": "input/Prints/56-Z-K6.jpg",
+      "observations": "Buu's raised glove, billowing cape and clenched fist remain distinct against the green rays.",
+      "source_window": [
+        44,
+        68,
+        374,
+        295
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          19.70516304347825,
+          146.0,
+          1021.5896739130435,
+          706.0
+        ],
+        "source": [
+          1065,
+          736
+        ],
+        "scale": 0.9592391304347826
+      },
+      "rules": [
+        "Includes revealing and searching the Life Deck. Opponent can still look through your own effects."
+      ],
+      "outputs": {
+        "image": "9a6f9e83351d62a8fef4461af35b1388e2c543993640685ebc017f6a5c1fb6c8",
+        "download": "f15bb5b193522ba1044ce38b46a2bc7dd5cfda5c1338b8aa5f95e2552a7b8958"
+      }
+    },
+    {
+      "id": "kraft-k7-multi-purpose-strike",
+      "number": "K7",
+      "title": "Multi-Purpose Strike",
+      "input": "57-Z-K7",
+      "release": "Kraft",
+      "illustration_sha256": "a51560d17074a20024cb747c0062edf812c298f03d9742c057255a062d3cb9f0",
+      "reference": "input/Prints/57-Z-K7.jpg",
+      "observations": "The near fist crosses the bottom edge. The other fist, spiked hair and blue motion lines match the print.",
+      "source_window": [
+        46,
+        70,
+        373,
+        295
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.056164383561622,
+          146.0,
+          1032.8876712328768,
+          706.0
+        ],
+        "source": [
+          1068,
+          730
+        ],
+        "scale": 0.9671232876712329
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "67293201d2037576dc653883d1da45e7433d19518c1a36385767f860e22a4fe0",
+        "download": "7f0a58e0976585ecc31beb73f8d0731b8cf032f6cf20caf54a27fcbf02188216"
+      }
+    },
+    {
+      "id": "kraft-k8-racing-drill",
+      "number": "K8",
+      "title": "Racing Drill",
+      "input": "58-Z-K8",
+      "release": "Kraft",
+      "illustration_sha256": "597aceb0297a9252b870f9d87b997f1326b37bfa9f901f54b53e91d08f040fb7",
+      "reference": "input/Prints/58-Z-K8.jpg",
+      "observations": "Majin Buu runs between the cliffs. Both gloves and the arc of his cape remain visible.",
+      "source_window": [
+        43,
+        67,
+        372,
+        295
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          18.961329715061083,
+          146.0,
+          1023.0773405698778,
+          706.0
+        ],
+        "source": [
+          1068,
+          737
+        ],
+        "scale": 0.9579375848032564
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "5786b34a98ed5be35025bb4ec8b8c40ad84672fd56de19248c873f9abd26153d",
+        "download": "f8ec0a8c81438b4ed1764e1eabcb8f60bfd8e56db453b17d3f8331a72d71035c"
+      }
+    },
+    {
+      "id": "kraft-k9-overhead-squeal",
+      "number": "K9",
+      "title": "Overhead Squeal",
+      "input": "59-Z-K9",
+      "release": "Kraft",
+      "illustration_sha256": "d7a894ad2fdfaa2816e80006a3dce5e3a0567882b9866905ab5592fe93729a0e",
+      "reference": "input/Prints/59-Z-K9.jpg",
+      "observations": "The raised gloves and grimacing face retain their positions against the green radial streaks.",
+      "source_window": [
+        43,
+        68,
+        369,
+        291
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          21.83514246947084,
+          146.0,
+          1017.3297150610583,
+          706.0
+        ],
+        "source": [
+          1062,
+          737
+        ],
+        "scale": 0.9579375848032564
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "6a7f4c8a11b50eadfb2b0a26f58f28434f7a594dc314240b13a89d77b8985bb8",
+        "download": "09f4a75c8b5563e6353c06f7b37779ed4ff10e5d9c074d1d0e99f1bfa7951705"
+      }
+    },
+    {
+      "id": "kraft-k10-gohan-released",
+      "number": "K10",
+      "title": "Gohan, Released",
+      "input": "60-Z-K10",
+      "release": "Kraft",
+      "illustration_sha256": "e69e7d8dde8b165e0c4ec1dee43eb29ca409744eb20df30e3bf2522f62daa66d",
+      "reference": "input/Prints/60-Z-K10.jpg",
+      "observations": "Gohan flies diagonally forward with the white glove in the lower left. The blue background reaches the chart.",
+      "source_window": [
+        43,
+        67,
+        278,
+        306
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14,
+          146.0,
+          689.866036249015,
+          706.0
+        ],
+        "source": [
+          1240,
+          1269
+        ],
+        "scale": 0.5563435776201734
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "55dd99d77188ae2dc23ef17045e1af6e94e0cba1dc76753e397c2f82bf544b95",
+        "download": "84ead5722149931242883487504827a468e130122a5133863046d9f2730b4658"
+      }
+    },
+    {
+      "id": "miscellaneous-z-promos-a1-true-grit",
+      "number": "A1",
+      "title": "True Grit",
+      "input": "61-Z-A1",
+      "release": "Miscellaneous Z promos",
+      "illustration_sha256": "073cf035914b51d1e78af5c71242af9a3d79e783882aef3e3bf00b7d45417f23",
+      "reference": "input/Prints/61-Z-A1.jpg",
+      "observations": "Both fighters face one another in the ruined city. The near glow, orange gi and low skyline remain visible.",
+      "source_window": [
+        23,
+        42,
+        344,
+        269
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          21.83514246947084,
+          146.0,
+          1017.3297150610583,
+          706.0
+        ],
+        "source": [
+          1062,
+          737
+        ],
+        "scale": 0.9579375848032564
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "c6e45d7190f52f1a88bf0b347a538c70966db83a9c87d58b0d3f5465f7415988",
+        "download": "872b54108314adde6c8c4a44006c20f3298fae8f0f034399ec16da3f51fa5b78"
+      }
+    },
+    {
+      "id": "miscellaneous-z-promos-cb1-power-of-cookies",
+      "number": "CB1",
+      "title": "Power of Cookies!!!",
+      "input": "62-Z-CB1",
+      "release": "Miscellaneous Z promos",
+      "illustration_sha256": "7475eb44fd7b40475220b4eca68bed2bdf4b83474feeecf03bc242533f54a51c",
+      "reference": "input/Prints/62-Z-CB1.jpg",
+      "observations": "The rice ball and raised arms occupy the left. The startled face and outstretched hand remain on the right.",
+      "source_window": [
+        42,
+        69,
+        365,
+        291
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          25.328378378378375,
+          146.0,
+          1010.3432432432433,
+          706.0
+        ],
+        "source": [
+          1059,
+          740
+        ],
+        "scale": 0.9540540540540541
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "c638a89168e4a1491db1e851ffa990503df62f1a2bc876d9b35bb5faf740f985",
+        "download": "69415588d538ae1661e3a273d7c70118f4f2f2d78e222d11066fde88b7824e9e"
+      }
+    },
+    {
+      "id": "miscellaneous-z-promos-gs1-startled",
+      "number": "GS1",
+      "title": "Startled",
+      "input": "63-Z-GS1",
+      "release": "Miscellaneous Z promos",
+      "illustration_sha256": "1811494b19061afcaf1996e445a35a619507d32d879d544b68024924849eb85c",
+      "reference": "input/Prints/63-Z-GS1.jpg",
+      "observations": "Buu reaches forward across cracked rock. The curved light at left remains visible.",
+      "source_window": [
+        43,
+        88,
+        341,
+        301
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          25.328378378378375,
+          146.0,
+          1010.3432432432433,
+          706.0
+        ],
+        "source": [
+          1059,
+          740
+        ],
+        "scale": 0.9540540540540541
+      },
+      "rules": [
+        "If the first Startled is stopped, a second may respond."
+      ],
+      "outputs": {
+        "image": "6dfa08ab76cd7d2f17055badf1bda3fa7ccd20dde000fbab26e3ce1e90cfa065",
+        "download": "94bbefd542fc131da90f9242671c7cf89f9619a03e2c8f09438f05333fc89b09"
+      }
+    },
+    {
+      "id": "miscellaneous-z-promos-k1-king-cold-the-mighty",
+      "number": "K1",
+      "title": "King Cold, the Mighty",
+      "input": "64-Z-K1",
+      "release": "Miscellaneous Z promos",
+      "illustration_sha256": "d98e66ebadc4aafc2b5edbb180b0beedc93b2ec3a510fbd8dde3ef5aa9db903f",
+      "reference": "input/Prints/64-Z-K1.jpg",
+      "observations": "King Cold stands with crossed arms against the orange sky and ice. The cape and feet clear the bottom rail.",
+      "source_window": [
+        49,
+        80,
+        272,
+        333
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          102.88622754491018,
+          146.0,
+          621.9775449101796,
+          706.0
+        ],
+        "source": [
+          1177,
+          1336
+        ],
+        "scale": 0.5284431137724551
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "4d874880093de74ea3d5ac73b8253dca9e9fc7f3354fa50aab9a958deb22ed41",
+        "download": "37e1f0e6d04f8b6d95edbb91a22dad370fc6892a335c17c8dc15c7c858afb17b"
+      }
+    },
+    {
+      "id": "miscellaneous-z-promos-sj1-goku-the-mighty",
+      "number": "SJ1",
+      "title": "Goku, the Mighty",
+      "input": "65-Z-SJ1",
+      "release": "Miscellaneous Z promos",
+      "illustration_sha256": "b2ab6dec9d8d7cf290fa7d40f1e20d47f5b2202beee5d9a8bbe6725c00d3be97",
+      "reference": "input/Prints/65-Z-SJ1.jpg",
+      "observations": "The supplied R02 Goku remains centered on the green and blue glow. His black hair and both fists are clear of the chart.",
+      "source_window": [
+        32,
+        66,
+        278,
+        375
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          133.07954545454544,
+          146.0,
+          561.5909090909091,
+          706.0
+        ],
+        "source": [
+          1680,
+          2112
+        ],
+        "scale": 0.33428030303030304
+      },
+      "rules": [
+        "This power lasts for the rest of Combat."
+      ],
+      "outputs": {
+        "image": "ffeaf0450411b5b1bb195d06821d5d9580ce62f04a598718c7e1a10b504a7475",
+        "download": "8060b8a6867cdfbe0c295231c6c6236ed4747efe4ee9d02868b4522020a589ef"
+      }
+    },
+    {
+      "id": "scoring-zone-sz1-black-lunge",
+      "number": "SZ1",
+      "title": "Black Lunge",
+      "input": "66-Z-SZ1",
+      "release": "Scoring Zone",
+      "illustration_sha256": "1f80e5ff43c0f0b34594df7fecf6f7f57c74a3865b1db25a5e7263ff02bd10b2",
+      "reference": "input/Prints/66-Z-SZ1.jpg",
+      "observations": "Black Lunge keeps both fighters and the yellow impact flash. The dark-blue forward limb crosses the lower edge.",
+      "source_window": [
+        58,
+        88,
+        355,
+        270
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          146,
+          1033.0,
+          619.076990376203
+        ],
+        "source": [
+          1143,
+          685
+        ],
+        "scale": 0.9037620297462817
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "5c9582e82d045cccf5e2965dda182084a5d2afe46020dde5b883333e30076ad6",
+        "download": "8d6b380693d33eeb7ff80389f3a933baf4e63e57af1ae10a28852836c512c689"
+      }
+    },
+    {
+      "id": "scoring-zone-sz2-victorious",
+      "number": "SZ2",
+      "title": "Victorious",
+      "input": "67-Z-SZ2",
+      "release": "Scoring Zone",
+      "illustration_sha256": "02a51922e1e744e96adfc0465fa3db768cfcfc817233808977ed61503002966a",
+      "reference": "input/Prints/67-Z-SZ2.jpg",
+      "observations": "The raised arm, open hand and sword hilt are visible against the yellow and blue field.",
+      "source_window": [
+        59,
+        85,
+        354,
+        259
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          232.92300962379704,
+          1033.0,
+          619.076990376203
+        ],
+        "source": [
+          1143,
+          685
+        ],
+        "scale": 0.9037620297462817
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "b88ec270317ac35eeda139ca903b26a51a9844283cd003e8360c0ae505186ade",
+        "download": "96242075b994a0c36934338aa44498e6ddd05099f83cc39a745a2111ec75826f"
+      }
+    },
+    {
+      "id": "scoring-zone-sz3-champion-drill",
+      "number": "SZ3",
+      "title": "Champion Drill",
+      "input": "68-Z-SZ3",
+      "release": "Scoring Zone",
+      "illustration_sha256": "b174ac50bfcd30e5016c127d48b8afa67a82bd0ee0a37d106a37ca514ed2d052",
+      "reference": "input/Prints/68-Z-SZ3.jpg",
+      "observations": "Goku holds two fingers to his forehead. The extended hand and colored streaks remain distinct.",
+      "source_window": [
+        52,
+        80,
+        340,
+        268
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          154.18975069252076,
+          1033.0,
+          689.6204986149585
+        ],
+        "source": [
+          1083,
+          723
+        ],
+        "scale": 0.9538319482917821
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "957859996c9ca7329a36230bf04cb8bbfbd8b21d3599bb2d58664c5c7a63250c",
+        "download": "71c23a9274a05be3b4123707a64b6cfc0b2275ce7adc0659036c6ff15a4cb784"
+      }
+    },
+    {
+      "id": "scoring-zone-sz4-champion-belt",
+      "number": "SZ4",
+      "title": "Champion Belt",
+      "input": "69-Z-SZ4",
+      "release": "Scoring Zone",
+      "illustration_sha256": "7e02a4dbc7e4db052f08045687cfe07fecba20c2a18bafa9a1fc4a76e7065c05",
+      "reference": "input/Prints/69-Z-SZ4.jpg",
+      "observations": "The gold winged medallion and CHAMPION lettering remain centered across the dark belt.",
+      "source_window": [
+        46,
+        78,
+        354,
+        290
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          154.18975069252076,
+          1033.0,
+          689.6204986149585
+        ],
+        "source": [
+          1083,
+          723
+        ],
+        "scale": 0.9538319482917821
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "e9cc0008dd269914735da7091bdb454693d68bc08915a8079b8affdabae27226",
+        "download": "06cf64344778afa1528f2ffa6ce42f9337474c0eb5d4c71eede7429426794fe5"
+      }
+    },
+    {
+      "id": "scoring-zone-sz5-victorious-drill",
+      "number": "SZ5",
+      "title": "Victorious Drill",
+      "input": "70-Z-SZ5",
+      "release": "Scoring Zone",
+      "illustration_sha256": "33d886376f3047780e0e6bea947147de2f364b6824d6a1982464705a11c1bc44",
+      "reference": "input/Prints/70-Z-SZ5.jpg",
+      "observations": "The raised fist and red shirt retain their printed positions against the blue sky.",
+      "source_window": [
+        48,
+        76,
+        343,
+        281
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          156.88408463661455,
+          1033.0,
+          684.2318307267709
+        ],
+        "source": [
+          1087,
+          720
+        ],
+        "scale": 0.9503219871205152
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "962197c2476f4921c97d8499d76ee727f781f6e6c90eff50ced4f372cf964abe",
+        "download": "73452e3c41b4da62b9a7c9c24dc9a82db64104975764714fef0da4915dc772d7"
+      }
+    },
+    {
+      "id": "scoring-zone-sz6-champion-s-aura",
+      "number": "SZ6",
+      "title": "Champion's Aura",
+      "input": "71-Z-SZ6",
+      "release": "Scoring Zone",
+      "illustration_sha256": "9d31ec4c9cebf0beff2dc64568308cf0cdcb8a626e5e677dd8abc10a84964d5b",
+      "reference": "input/Prints/71-Z-SZ6.jpg",
+      "observations": "The golden-haired fighter's profile sits between sharp yellow lightning shapes. The full endurance number is readable.",
+      "source_window": [
+        45,
+        75,
+        362,
+        277
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          156.40892364305427,
+          1033.0,
+          685.1821527138915
+        ],
+        "source": [
+          1087,
+          721
+        ],
+        "scale": 0.9503219871205152
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "a91b57d7132e46cbf96a47004dd3096b4135490a3af049b20af9ff66484325f6",
+        "download": "7f0d7e733bcd8df20ba5eec2411fd76db8dd83cccfbd9b719cf720f4cbd2a06b"
+      }
+    },
+    {
+      "id": "spring-2002-redemption-r11-super-saiyan-vegeta",
+      "number": "R11",
+      "title": "Super Saiyan Vegeta",
+      "input": "72-Z-R11",
+      "release": "Spring 2002 Redemption",
+      "illustration_sha256": "a2ef96e7c5803a800d65e3e60be0f257fced14275be77f0e40b709a4f5d89e3f",
+      "reference": "input/Prints/72-Z-R11.jpg",
+      "observations": "Super Saiyan Vegeta holds both open gloves in front of the blue suit and white armor against the clouds.",
+      "source_window": [
+        25,
+        47,
+        177,
+        220
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          103.61491031390136,
+          146.0,
+          620.5201793721973,
+          706.0
+        ],
+        "source": [
+          1176,
+          1338
+        ],
+        "scale": 0.5276532137518685
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "17a45621d405957c8e23fefcb491a334b14b9cb40aab38751ad06f9f8128ce0f",
+        "download": "172743441e9e74a4560c56d90dfd3c3fb75377559270fcef4f4a6c50cbbf1ea5"
+      }
+    },
+    {
+      "id": "spring-2002-redemption-r12-king-kai-s-new-home",
+      "number": "R12",
+      "title": "King Kai's New Home",
+      "input": "73-Z-R12",
+      "release": "Spring 2002 Redemption",
+      "illustration_sha256": "ed29455ded3853afa2c4e5995284c40213e787bb3f35566a85ad95dd01cd9cf7",
+      "reference": "input/Prints/73-Z-R12.jpg",
+      "observations": "The wide composition retains the figures at sunset, the cabin, King Kai and the tree trunk at the right.",
+      "source_window": [
+        17,
+        54,
+        352,
+        169
+      ],
+      "native_placement": {
+        "window": [
+          16,
+          145,
+          1451,
+          483.6666666666667
+        ],
+        "art": [
+          41.16184971098255,
+          145.0,
+          1400.676300578035,
+          483.6666666666667
+        ],
+        "source": [
+          1503,
+          519
+        ],
+        "scale": 0.9319203596660245
+      },
+      "rules": [
+        "Cosmic Backlash bypasses this limit."
+      ],
+      "outputs": {
+        "image": "36484acd1d71e35ca28b2b729446d3ec81597b79679d666a26bc0425711e559b",
+        "download": "5ec79a73748e14c70f68b3aaeb442746e6894c0bf6066d5ae361ac3ed6e09077"
+      }
+    },
+    {
+      "id": "spring-2002-redemption-r13-goku-s-house",
+      "number": "R13",
+      "title": "Goku's House",
+      "input": "74-Z-R13",
+      "release": "Spring 2002 Redemption",
+      "illustration_sha256": "2768d62771a2974b4ef518ae3fe8ab8af2a0b29e3141cabd3d2c4c0a77850af1",
+      "reference": "input/Prints/74-Z-R13.jpg",
+      "observations": "The landscape retains the full yellow house between the cliff at left and the trees and smaller structure at right.",
+      "source_window": [
+        21,
+        54,
+        347,
+        169
+      ],
+      "native_placement": {
+        "window": [
+          16,
+          145,
+          1451,
+          483.6666666666667
+        ],
+        "art": [
+          43.85028790786953,
+          145.0,
+          1395.299424184261,
+          483.6666666666667
+        ],
+        "source": [
+          1503,
+          521
+        ],
+        "scale": 0.9283429302623161
+      },
+      "rules": [
+        "Combat cards include Events, Physical Combat and Energy Combat cards."
+      ],
+      "outputs": {
+        "image": "ed6ce9097512cc1b2e2239f06ec19ffeead45e5fb310c101da8b9d457eeb21dc",
+        "download": "50036a3ec29190a6b9f009e44ac0a4004aa9687bb672bdaab44664dd1249b0b5"
+      }
+    },
+    {
+      "id": "tapkar-redemption-tr1-krillin-s-overhead-smack",
+      "number": "TR1",
+      "title": "Krillin's Overhead Smack",
+      "input": "75-Z-TR1",
+      "release": "Tapkar Redemption (World Games)",
+      "illustration_sha256": "3dd9fb5ca27eb1fed4605f330049891a74dbd50d13ffd2aaa14d53b2248f30f6",
+      "reference": "input/Prints/75-Z-TR1.jpg",
+      "observations": "Krillin and the smaller startled figure retain their positions against the black and yellow burst. The title follows the scan.",
+      "source_window": [
+        49,
+        72,
+        365,
+        282
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          156.40892364305427,
+          1033.0,
+          685.1821527138915
+        ],
+        "source": [
+          1087,
+          721
+        ],
+        "scale": 0.9503219871205152
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "296cd691b57edfa6f83a5ce2f8599fb6dd2e53cb426ce55413eadff7491bf72f",
+        "download": "e2ad627e4f5d735d462488e21bc4386a152198ea31c45980623446dedefd78fd"
+      }
+    },
+    {
+      "id": "tapkar-redemption-tr2-vegeta-s-energy-thrust",
+      "number": "TR2",
+      "title": "Vegeta's Energy Thrust",
+      "input": "76-Z-TR2",
+      "release": "Tapkar Redemption (World Games)",
+      "illustration_sha256": "1a1e9b5152f68dbe481f75d258f892aa0f28652c5abc0690d19ba804911c6f83",
+      "reference": "input/Prints/76-Z-TR2.jpg",
+      "observations": "Vegeta's glove and face are separated by a bright arc of energy. The blue field and white armor are visible.",
+      "source_window": [
+        49,
+        71,
+        365,
+        282
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          156.88408463661455,
+          1033.0,
+          684.2318307267709
+        ],
+        "source": [
+          1087,
+          720
+        ],
+        "scale": 0.9503219871205152
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "5e8f2ef8834ecdb02c5c96c171c516cc16e6cd8c3ef505fdbea1195db0a52b6d",
+        "download": "4a3735891f9cc5b970012f8c28b365ff79f4b26f832d96e35b841c666372f9d7"
+      }
+    },
+    {
+      "id": "tapkar-redemption-tr3-trunks-sword-slice",
+      "number": "TR3",
+      "title": "Trunks' Sword Slice",
+      "input": "77-Z-TR3",
+      "release": "Tapkar Redemption (World Games)",
+      "illustration_sha256": "a3c5e5a91923920ea7d46b7795e047c894dd06bd935c8046fd9b8deb0848108c",
+      "reference": "input/Prints/77-Z-TR3.jpg",
+      "observations": "Both fighters fit inside the rails. The sword meets the raised finger against the green and blue rays.",
+      "source_window": [
+        49,
+        71,
+        365,
+        282
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          168.36528028933088,
+          1033.0,
+          661.2694394213382
+        ],
+        "source": [
+          1106,
+          708
+        ],
+        "scale": 0.933996383363472
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "9ed0a1cda52500a696d78b6981a03755f7cc2fe1694a3f9d8e583956b6b2ee80",
+        "download": "696cb9cbda8d6bbd4402d55ff5f845d5e85db77a29f2bdd788177675bfa6da0d"
+      }
+    },
+    {
+      "id": "x-promos-xtreme1-save",
+      "number": "XTREME1",
+      "title": "Save!",
+      "input": "78-Z-XTREME1",
+      "release": "X Promos",
+      "illustration_sha256": "e4e644d3d4f49fb394715133b912f2bdd5917f9290bebbc386e8dfc6f0f89508",
+      "reference": "input/Prints/78-Z-XTREME1.jpg",
+      "observations": "The red cape and raised arm remain above the second figure at lower left. The orange architecture borders the blue sky.",
+      "source_window": [
+        9,
+        38,
+        263,
+        195
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          168.36528028933088,
+          1033.0,
+          661.2694394213382
+        ],
+        "source": [
+          1106,
+          708
+        ],
+        "scale": 0.933996383363472
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "c13ed148a351dfbb03fc934d8394d242ecf4734102b0cb6709826b64a6b2a47e",
+        "download": "fd1606e5ce6e7a364636ce1959ef4a23d40e30c296355a8374bc8468e953e781"
+      }
+    }
+  ]
+}

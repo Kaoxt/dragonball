@@ -1,0 +1,61 @@
+{
+  "id": "frieza-redemption-p16-spice",
+  "number": "P16",
+  "svg_sha256": "bba251ef53fec74e222b8dd78bebdf401e45dfbfb40d4e68ff0712b776b32e81",
+  "art_sha256": "b9b5aa9f03354056920b0070cdd892a8aaca2087d5c981f486176335f64acf4e",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      100.15620300751874,
+      145.99999999999994,
+      627.4375939849625,
+      706.0000000000001
+    ],
+    "source": [
+      1182,
+      1330
+    ],
+    "scale": 0.530827067669173
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 1
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Draw a card.",
+      "baseline": 1049.3,
+      "width": 371.81200000000007,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "852d9dc182ea81a2cfb6cdaf372b5ad7e4fc9d5accad7fb3ed45c9cf9754c83b",
+      "sha256": "d61265aa04160e3401e17411e917b0b12927c892dbd4fc41547767e3213b6642",
+      "bytes": 1704998,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4af259232690d0d751293088803052be06eae76b044c9582fe83c63eca5ca611",
+      "sha256": "65fdb0845093629fd51f528abcab240114a6a1115f35ce0b4c3c1658b9bccc4b",
+      "bytes": 5054538,
+      "native_png_pixel_match": true
+    }
+  }
+}

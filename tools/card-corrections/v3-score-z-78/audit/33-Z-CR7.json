@@ -1,0 +1,85 @@
+{
+  "id": "colossal-redemption-cr7-interview-with-the-green-guy",
+  "number": "CR7",
+  "svg_sha256": "d643bf6cadf6c7d76af700385dcdb08eff845da298cbc7cbe99a61aefe42bd3a",
+  "art_sha256": "af5f43e2450890e65784db697879ab1738fd48da2d067a03ff28787f7d47deef",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      49.43271767810023,
+      146.0,
+      962.1345646437995,
+      706.0
+    ],
+    "source": [
+      1033,
+      758
+    ],
+    "scale": 0.9313984168865436
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "For the rest of Combat, your attacks deal +2",
+      "baseline": 1049.3,
+      "width": 781.795,
+      "icon_inline": false
+    },
+    {
+      "text": "stages per Namekian Heritage Personality and",
+      "baseline": 1108.3,
+      "width": 823.3469999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "per Saibamen in play. If your MP is Saibamen, your",
+      "baseline": 1167.3,
+      "width": 891.5059999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Saiyan, Frieza and Trunks Saga energy attacks are",
+      "baseline": 1226.3,
+      "width": 901.5510000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "focused for the rest of Combat. Banish after use.",
+      "baseline": 1285.3,
+      "width": 867.0550000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1b0bcebb48a159d1c39cb6b83714ee3998c64613fab205195930cf06634e7946",
+      "sha256": "be768c7b70349d236295de5ff7b78f93c064587e407ca9d606f722a6cbb6b1c8",
+      "bytes": 1316518,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "43a346734f26a7b642e2a7dbaf0fc0ce7e3e240e03e498f00babfe620951a89d",
+      "sha256": "34b1c389681d2895cc5ce4602c359778fe078f795b39eb89570310b9dbdc6ac3",
+      "bytes": 3716098,
+      "native_png_pixel_match": true
+    }
+  }
+}

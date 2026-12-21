@@ -1,0 +1,101 @@
+{
+  "id": "colossal-redemption-cr1-mr-popo",
+  "number": "CR1",
+  "svg_sha256": "8ffdf8598db4b6ba98c66d6ae71f2a5601043cc6858e7b7dca3afe5790f83b88",
+  "art_sha256": "c032394d94e986d1729aeca83d750eb663eb1d22135348132bf2f3c1657500ae",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      60.875,
+      146.0,
+      706.0,
+      706.0
+    ],
+    "source": [
+      1254,
+      1254
+    ],
+    "scale": 0.5629984051036683
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +2 stages.",
+      "baseline": 1049.3,
+      "width": 752.6491555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "HIT: Your opponent discards",
+      "baseline": 1108.3,
+      "width": 503.62200000000007,
+      "icon_inline": false
+    },
+    {
+      "text": "a card from their hand.",
+      "baseline": 1167.3,
+      "width": 409.591,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.959,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.506,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.959,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f5fb52442d7dcd1472e0b5134db54b88e7c3633fa744fcae6c448f83c186225d",
+      "sha256": "123215e0894fe8d6d4b408ca223548be170236931a13ab0f23be1b316dddf70b",
+      "bytes": 1275410,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "aeba077524b5eea49dd3e7d5061ca13827ffe6cf0da329ab5d1e914ea9e9791b",
+      "sha256": "b33e97fdc2db9d479d8e1d69040005ca627be875680c16000ec2dd1360cadb4e",
+      "bytes": 4022496,
+      "native_png_pixel_match": true
+    }
+  }
+}

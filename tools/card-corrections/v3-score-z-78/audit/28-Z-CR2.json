@@ -1,0 +1,113 @@
+{
+  "id": "colossal-redemption-cr2-mr-popo",
+  "number": "CR2",
+  "svg_sha256": "15044628ec2392959d7307d968c4ed01b544a05ca7cc2ef794f7b10d0e7bcc96",
+  "art_sha256": "7d0976cdbbb6f6f1d3dd2ca04e92209dc116906039ffff2a8c7959cbdf5e9d1b",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      60.875,
+      146.0,
+      706.0,
+      706.0
+    ],
+    "source": [
+      1254,
+      1254
+    ],
+    "scale": 0.5629984051036683
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your first styled attack each Combat",
+      "baseline": 1049.3,
+      "width": 718.7637500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "gains \"HIT: Your opponent discards a",
+      "baseline": 1108.3,
+      "width": 658.315,
+      "icon_inline": false
+    },
+    {
+      "text": "card from their hand.\" If your opponent",
+      "baseline": 1167.3,
+      "width": 696.976,
+      "icon_inline": false
+    },
+    {
+      "text": "declared a Freestyle Tokui-Waza or no",
+      "baseline": 1226.3,
+      "width": 684.726,
+      "icon_inline": false
+    },
+    {
+      "text": "Tokui-Waza, all your attacks gain this effect.",
+      "baseline": 1285.3,
+      "width": 800.0719999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      170.584,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      237.353,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      170.584,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ef937d7e454de59fccd8f0343eb7959d1a408a80816213eea0dc45128d6692e2",
+      "sha256": "092530c463e40ed3cda803b04821e8dfb41153532e1f624035918f95a15f8b47",
+      "bytes": 1292852,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8ddca61897b5f302726d504941bb21c6e24087271f618eba642dacaee53e5d9a",
+      "sha256": "ad4f54d6370ac74af873f41ffdec17048461991aa8fb6ee96bf9f1221bf4133b",
+      "bytes": 3988006,
+      "native_png_pixel_match": true
+    }
+  }
+}

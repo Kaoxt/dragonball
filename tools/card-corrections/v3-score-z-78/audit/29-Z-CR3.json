@@ -1,0 +1,73 @@
+{
+  "id": "colossal-redemption-cr3-mr-popo",
+  "number": "CR3",
+  "svg_sha256": "01c006503a73630b9533cd3cd37a968329a581d1b979b4bb6a39532ffdcadb3b",
+  "art_sha256": "fa5c1eca483ed3c2f0f9d93ddea69bb9570a0bbb771a9b22da4fd8701f29baff",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      60.875,
+      146.0,
+      706.0,
+      706.0
+    ],
+    "source": [
+      1254,
+      1254
+    ],
+    "scale": 0.5629984051036683
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Gain 3 stages. Banish 1 random",
+      "baseline": 1049.3,
+      "width": 695.359,
+      "icon_inline": false
+    },
+    {
+      "text": "card from your opponent's hand.",
+      "baseline": 1108.3,
+      "width": 578.9350000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "This can affect Dragon Balls.",
+      "baseline": 1167.3,
+      "width": 510.6290000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "47abd4af792886eb069fe96a1323a8529f9ff8b5024368aaecfb43b821b4c23f",
+      "sha256": "cfe715a36d891fcf342de2e81b3392c928e2fd866367b118df64f3e1f8429d41",
+      "bytes": 1228362,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "26fb47014db68664d8f94237e8a6be17438d94a717840502c3d84043d427a39d",
+      "sha256": "e6c7ee9cc158d19aa0d2c4707bbddeddeb9ae098b2f081212dcdd4d3e468ac7c",
+      "bytes": 3857792,
+      "native_png_pixel_match": true
+    }
+  }
+}

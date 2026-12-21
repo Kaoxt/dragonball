@@ -1,0 +1,107 @@
+{
+  "id": "tapkar-redemption-tr1-krillin-s-overhead-smack",
+  "number": "TR1",
+  "svg_sha256": "15e959b0f96f91b48110cd43b18ea88422f64775ce41e3ef362195b5720f25b5",
+  "art_sha256": "3dd9fb5ca27eb1fed4605f330049891a74dbd50d13ffd2aaa14d53b2248f30f6",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      156.40892364305427,
+      1033.0,
+      685.1821527138915
+    ],
+    "source": [
+      1087,
+      721
+    ],
+    "scale": 0.9503219871205152
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +2 stages.",
+      "baseline": 1049.3,
+      "width": 752.6491555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "If the user lacks \"Puppet\" in their title and has",
+      "baseline": 1108.3,
+      "width": 821.7300000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "a current power rating below 300,000, this",
+      "baseline": 1167.3,
+      "width": 755.4329999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "attack cannot be stopped. Banish after use.",
+      "baseline": 1226.3,
+      "width": 776.356,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.959,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.506,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.959,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e31cd55cc90d7713e7b8aba8126d4d48697b38f2b811b3d0fb19392d32ad8697",
+      "sha256": "296cd691b57edfa6f83a5ce2f8599fb6dd2e53cb426ce55413eadff7491bf72f",
+      "bytes": 1255010,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "158567ce08197e5c355025dfc8ce043cf70bfd51ec6da9a04a7a8ed061eadb19",
+      "sha256": "e2ad627e4f5d735d462488e21bc4386a152198ea31c45980623446dedefd78fd",
+      "bytes": 3583610,
+      "native_png_pixel_match": true
+    }
+  }
+}

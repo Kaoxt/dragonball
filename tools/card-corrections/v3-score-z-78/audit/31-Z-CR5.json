@@ -1,0 +1,73 @@
+{
+  "id": "colossal-redemption-cr5-feverish",
+  "number": "CR5",
+  "svg_sha256": "53169f9b546b71ba3a5612cde95af35bd0e17a53f62f7812185f852d736aa01d",
+  "art_sha256": "70e891d2a20a7b5a84f60e8aa04d89f1309b35af518c740cacf07657619e3c86",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      45.183443708609275,
+      146.0,
+      970.6331125827815,
+      706.0
+    ],
+    "source": [
+      1038,
+      755
+    ],
+    "scale": 0.9350993377483444
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Attach to 1 of your opponent's",
+      "baseline": 1049.3,
+      "width": 675.1220000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Personalities. While attached, reduce that",
+      "baseline": 1108.3,
+      "width": 746.025,
+      "icon_inline": false
+    },
+    {
+      "text": "Personality's PUR by 1, to a minimum of 0.",
+      "baseline": 1167.3,
+      "width": 736.274,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b255ee02b1aa6f56f27e67ca93ce5172c3edec83dbd57bd6c06eab3e1faf8b97",
+      "sha256": "a4222f20a7dda8b5d16d08fe27e38de8002b5d427cdf1a4c08881a22edc66718",
+      "bytes": 1199336,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "55b3b874ab044ef3c3b90048d595c055b371913b672582a6da9efb3098976c17",
+      "sha256": "54f1a1f4c7f32e475d6ee3f3c98956b9a8d42ff9a92cbcda9d9510195525068a",
+      "bytes": 3429158,
+      "native_png_pixel_match": true
+    }
+  }
+}

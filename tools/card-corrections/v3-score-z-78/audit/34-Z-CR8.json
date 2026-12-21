@@ -1,0 +1,101 @@
+{
+  "id": "colossal-redemption-cr8-deleted",
+  "number": "CR8",
+  "svg_sha256": "24ea79b8d10b2fe3771eda94e3f202ca40dd3ec0a1d3f9a9e5417175d2f91912",
+  "art_sha256": "68981073b18688d7088f933d7194417f64ce817e1dbf404d40cfaa351afde81b",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      50.066534914361,
+      146.0,
+      960.866930171278,
+      706.0
+    ],
+    "source": [
+      1033,
+      759
+    ],
+    "scale": 0.930171277997365
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack costing 6 stages.",
+      "baseline": 1049.3,
+      "width": 640.3901555438595,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: AT +6 stages. HIT: Discard up to",
+      "baseline": 1108.3,
+      "width": 729.806,
+      "icon_inline": false
+    },
+    {
+      "text": "6 Setups or Drills in play. Banish after use.",
+      "baseline": 1167.3,
+      "width": 749.798,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      210.089,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      264.635,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      210.089,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "caf1af261ecb04ca67799e01fa46f23749396a7331b01d85fdedf5e1dd5555ab",
+      "sha256": "2eec5eb64fe7971d588ae9595f5fbd23e188c2990ca476e3c1d5c24ee669c35f",
+      "bytes": 1376368,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "888e635d392b6df8183452813cbd1191d358f36521d39be6c01b54a437d75c53",
+      "sha256": "6d9c74ccc48de8fbbb8a76c501c261f11353bb18d55ce56925b9a4b27efae166",
+      "bytes": 3941712,
+      "native_png_pixel_match": true
+    }
+  }
+}

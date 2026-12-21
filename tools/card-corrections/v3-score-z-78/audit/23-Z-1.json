@@ -1,0 +1,79 @@
+{
+  "id": "collectors-tin-1-majin-buu-s-loogie",
+  "number": "1",
+  "svg_sha256": "6d784c0b85d28b1fcfe7b7a892e34f0f37ea06e071a1fd85d315e8ab22b2d989",
+  "art_sha256": "06076c27309517c0850892c221750b451499a494ed6a29e3f15f1b9368c622a9",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      16.169849931787212,
+      146.0,
+      1028.6603001364256,
+      706.0
+    ],
+    "source": [
+      1068,
+      733
+    ],
+    "scale": 0.9631650750341064
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Sensei Deck only. If your opponent has a",
+      "baseline": 1049.3,
+      "width": 717.801,
+      "icon_inline": false
+    },
+    {
+      "text": "Physical Combat, Energy Combat or Event card",
+      "baseline": 1108.3,
+      "width": 831.2359999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "in play that can be used again this Combat,",
+      "baseline": 1167.3,
+      "width": 762.293,
+      "icon_inline": false
+    },
+    {
+      "text": "discard the top 10 cards of their Life Deck.",
+      "baseline": 1226.3,
+      "width": 751.268,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "38adbdfaafe594de5895cab9a86a03d9d3b82e0555d892cebe9d84ad0f45277c",
+      "sha256": "c200b2e88336f39d5afcd2891d5b061e2b8b5b82f99879026b191e6079331fc9",
+      "bytes": 1256266,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "df18c24321a1dc62d85a39b002cd60636f2e8058d2be54a3136f34b5dd4c0f86",
+      "sha256": "8c2860c6db618d7a85a9e7795928ad2ae0f76089691f4569dbe2683ea9388004",
+      "bytes": 3638664,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "miscellaneous-z-promos-gs1-startled",
+  "number": "GS1",
+  "svg_sha256": "0aba7c2b819adff2033463ec7d82b02897871ba7b63331eafc7fa5d4f76164e4",
+  "art_sha256": "1811494b19061afcaf1996e445a35a619507d32d879d544b68024924849eb85c",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      25.328378378378375,
+      146.0,
+      1010.3432432432433,
+      706.0
+    ],
+    "source": [
+      1059,
+      740
+    ],
+    "scale": 0.9540540540540541
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Use when your opponent uses a",
+      "baseline": 1049.3,
+      "width": 561.5400000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Setup. Stop that card's effects.",
+      "baseline": 1108.3,
+      "width": 551.152,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "20e69b3c8cc6af168e38f7f4a17f76bb6a327dedda3656655a3ecc44b2f222ff",
+      "sha256": "6dfa08ab76cd7d2f17055badf1bda3fa7ccd20dde000fbab26e3ce1e90cfa065",
+      "bytes": 1261532,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a3b577bd9104cf52c2f9c87a8fc069b892f44ea70ce6f06cac66605211b1d8dc",
+      "sha256": "94bbefd542fc131da90f9242671c7cf89f9619a03e2c8f09438f05333fc89b09",
+      "bytes": 3724672,
+      "native_png_pixel_match": true
+    }
+  }
+}

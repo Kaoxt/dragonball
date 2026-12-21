@@ -1,0 +1,73 @@
+{
+  "id": "spring-2002-redemption-r12-king-kai-s-new-home",
+  "number": "R12",
+  "svg_sha256": "9931c2472c384c84e7c10da77bc6ff4222e18093989f7cb8c6f4d4378d240bff",
+  "art_sha256": "ed29455ded3853afa2c4e5995284c40213e787bb3f35566a85ad95dd01cd9cf7",
+  "placement": {
+    "window": [
+      16,
+      145,
+      1451,
+      483.6666666666667
+    ],
+    "art": [
+      41.16184971098255,
+      145.0,
+      1400.676300578035,
+      483.6666666666667
+    ],
+    "source": [
+      1503,
+      519
+    ],
+    "scale": 0.9319203596660245
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "A player with 4 or more cards in hand cannot draw more",
+      "baseline": 790.483333333333,
+      "width": 999.0609999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "cards into their hand. The limit is 5 if they declared a",
+      "baseline": 841.483333333333,
+      "width": 938.5459999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "Saiyan Tokui-Waza. Cosmic Backlash bypasses this limit.",
+      "baseline": 892.483333333333,
+      "width": 1017.0439999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1484,
+      "height": 1060,
+      "decoded_rgb_sha256": "39b0df5ddc37bdd7aea0c558531710d9ba1ca04f4cb2c2adaa98033455da3fc2",
+      "sha256": "36484acd1d71e35ca28b2b729446d3ec81597b79679d666a26bc0425711e559b",
+      "bytes": 1326358,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2968,
+      "height": 2120,
+      "decoded_rgb_sha256": "724aa5d68b886e24b1d0d667794261c7e68bf9d0210067fed0e830bd3a5ca71f",
+      "sha256": "5ec79a73748e14c70f68b3aaeb442746e6894c0bf6066d5ae361ac3ed6e09077",
+      "bytes": 3594806,
+      "native_png_pixel_match": true
+    }
+  }
+}

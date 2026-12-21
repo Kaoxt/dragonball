@@ -1,0 +1,95 @@
+{
+  "id": "scoring-zone-sz1-black-lunge",
+  "number": "SZ1",
+  "svg_sha256": "8557a7d951f9e343b127cf0ca3f37a03c295f41b62a39624bb65263f0d337dd1",
+  "art_sha256": "1f80e5ff43c0f0b34594df7fecf6f7f57c74a3865b1db25a5e7263ff02bd10b2",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      146,
+      1033.0,
+      619.076990376203
+    ],
+    "source": [
+      1143,
+      685
+    ],
+    "scale": 0.9037620297462817
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT stages",
+      "baseline": 1049.3,
+      "width": 688.9981555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "and 3 life cards. Raise your anger 1 level.",
+      "baseline": 1108.3,
+      "width": 723.5830000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      185.417,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      239.964,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      185.417,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "168d7ab36820e92895cfb318c4f54bebabdd08717aa4f90d19c34c3320f59433",
+      "sha256": "5c9582e82d045cccf5e2965dda182084a5d2afe46020dde5b883333e30076ad6",
+      "bytes": 1389780,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "93ba94b549f76bbfcc8bf6fa6a3e4421b6c6635c1caf691a7abd480cf902be61",
+      "sha256": "8d6b380693d33eeb7ff80389f3a933baf4e63e57af1ae10a28852836c512c689",
+      "bytes": 4100946,
+      "native_png_pixel_match": true
+    }
+  }
+}

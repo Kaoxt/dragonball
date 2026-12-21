@@ -47,7 +47,19 @@ export const subsetCollections = {
   "GT League Promos": {"group": "promos-subsets", "category": "League Promos"},
   "GT Judge Promos": {"group": "promos-subsets", "category": "Judge Promos"},
   "Judge Promos": {"group": "promos-subsets", "category": "Judge Promos"},
-  "GT Atari Promos": {"group": "promos-subsets", "category": "Atari Promos"}
+  "GT Atari Promos": {"group": "promos-subsets", "category": "Atari Promos"},
+  "Capsule Corp Power Pack 2": {"group": "promos-subsets", "category": "Capsule Corp Power Pack 2"},
+  "Collectors Club": {"group": "promos-subsets", "category": "Collectors Club"},
+  "Collectors Tin": {"group": "promos-subsets", "category": "Collectors Tin"},
+  "Colossal Redemption": {"group": "promos-subsets", "category": "Colossal Redemption"},
+  "FUNimation Video Promos": {"group": "promos-subsets", "category": "FUNimation Video Promos"},
+  "Frieza Redemption": {"group": "promos-subsets", "category": "Frieza Redemption"},
+  "Grand Kai Invitational": {"group": "promos-subsets", "category": "Grand Kai Invitational"},
+  "Kraft": {"group": "promos-subsets", "category": "Kraft"},
+  "Miscellaneous Z Promos": {"group": "promos-subsets", "category": "Miscellaneous Z Promos"},
+  "Scoring Zone": {"group": "promos-subsets", "category": "Scoring Zone"},
+  "Spring 2002 Redemption": {"group": "promos-subsets", "category": "Spring 2002 Redemption"},
+  "Tapkar Redemption": {"group": "promos-subsets", "category": "Tapkar Redemption"}
 };
 const promoReleaseOrder = new Map(Object.keys(subsetCollections).map((name, index) => [name, index]));
 // Main numbered checklists, including starter/Hi-Tech cards. Promos and

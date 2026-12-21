@@ -1,0 +1,73 @@
+{
+  "id": "funimation-video-promos-f2-grand-kai-s-palace",
+  "number": "F2",
+  "svg_sha256": "55e08ce375f474863198acfa9009ccbe230b639ef6fe8ae1611e9cedddba6953",
+  "art_sha256": "4e7bf94c9a669fdfc1c72b0229df5904a42ce35300b3f7ad5779c68e438654ec",
+  "placement": {
+    "window": [
+      16,
+      145,
+      1451,
+      483.6666666666667
+    ],
+    "art": [
+      77.65631880228977,
+      145.0,
+      1327.6873623954205,
+      483.6666666666667
+    ],
+    "source": [
+      2078,
+      757
+    ],
+    "scale": 0.638925583443417
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When one of your Celestial Fighters stops an attack with",
+      "baseline": 790.483333333333,
+      "width": 1002.442,
+      "icon_inline": false
+    },
+    {
+      "text": "a card that banishes itself after use, you may put it on",
+      "baseline": 841.483333333333,
+      "width": 962.4089999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "the bottom of your Life Deck instead of banishing it.",
+      "baseline": 892.483333333333,
+      "width": 921.2980000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1484,
+      "height": 1060,
+      "decoded_rgb_sha256": "062807265995078e71bcf89d5564977de99304525807cc86faefbcc83e0a1610",
+      "sha256": "1517fed70790701c5e82097df1aa876ca759e774f5d0f6d6eb191adcb55d708d",
+      "bytes": 1391050,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2968,
+      "height": 2120,
+      "decoded_rgb_sha256": "fbcfe9c0ad5714fdf685e6ff82a2b3cd2025e867fb4976201c6e6c0947909b5d",
+      "sha256": "75512bc7278ab5f3f6d91f900589a234a33849499f35437521141f017389735f",
+      "bytes": 3942022,
+      "native_png_pixel_match": true
+    }
+  }
+}

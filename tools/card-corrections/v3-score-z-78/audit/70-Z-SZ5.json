@@ -1,0 +1,79 @@
+{
+  "id": "scoring-zone-sz5-victorious-drill",
+  "number": "SZ5",
+  "svg_sha256": "9df233aa05d4520981d74c42b7a13f8367f5dcd376e6a6e348304a20a8bcd634",
+  "art_sha256": "33d886376f3047780e0e6bea947147de2f364b6824d6a1982464705a11c1bc44",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      156.88408463661455,
+      1033.0,
+      684.2318307267709
+    ],
+    "source": [
+      1087,
+      720
+    ],
+    "scale": 0.9503219871205152
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. Before the first turn, you may",
+      "baseline": 1049.3,
+      "width": 823.6409999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "search your Life Deck for this Drill and put it into",
+      "baseline": 1108.3,
+      "width": 862.988,
+      "icon_inline": false
+    },
+    {
+      "text": "play. When entering Combat, lower your opponent's",
+      "baseline": 1167.3,
+      "width": 912.674,
+      "icon_inline": false
+    },
+    {
+      "text": "anger 2 levels and your MP gains 2 stages.",
+      "baseline": 1226.3,
+      "width": 750.729,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "fc95e0316d28e0db36b9bca0d85072280ff2669d0e8679cd31c431d77acda5f2",
+      "sha256": "962197c2476f4921c97d8499d76ee727f781f6e6c90eff50ced4f372cf964abe",
+      "bytes": 1049846,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8578ab5b2d662e1d57e3b70905f20f1ba9ed86b36b2305e9abb82358f2e5e950",
+      "sha256": "73452e3c41b4da62b9a7c9c24dc9a82db64104975764714fef0da4915dc772d7",
+      "bytes": 2986236,
+      "native_png_pixel_match": true
+    }
+  }
+}

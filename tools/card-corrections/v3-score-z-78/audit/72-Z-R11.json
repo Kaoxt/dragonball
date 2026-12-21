@@ -1,0 +1,67 @@
+{
+  "id": "spring-2002-redemption-r11-super-saiyan-vegeta",
+  "number": "R11",
+  "svg_sha256": "1747694bfc7c7a99670f7fdfa2270e93fc5e6134ce25a9ef17a4b23e45d8fb90",
+  "art_sha256": "a2ef96e7c5803a800d65e3e60be0f257fced14275be77f0e40b709a4f5d89e3f",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      103.61491031390136,
+      146.0,
+      620.5201793721973,
+      706.0
+    ],
+    "source": [
+      1176,
+      1338
+    ],
+    "scale": 0.5276532137518685
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Search your discard pile for a Vegeta",
+      "baseline": 1049.3,
+      "width": 806.6869999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Named card and shuffle it into your Life Deck.",
+      "baseline": 1108.3,
+      "width": 813.008,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "02b87503dda2ad4c863cbc8f2ccffe805bbae6d7ed264518534517941177d2e9",
+      "sha256": "17a45621d405957c8e23fefcb491a334b14b9cb40aab38751ad06f9f8128ce0f",
+      "bytes": 1528272,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9e30b1bb5d81a67f36b88dc76ac25227d356315432ada9e2aa5cefe21e16fa30",
+      "sha256": "172743441e9e74a4560c56d90dfd3c3fb75377559270fcef4f4a6c50cbbf1ea5",
+      "bytes": 4611450,
+      "native_png_pixel_match": true
+    }
+  }
+}

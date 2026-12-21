@@ -1,0 +1,79 @@
+{
+  "id": "collectors-club-cc4-impressive-power",
+  "number": "CC4",
+  "svg_sha256": "0d756935eb0142fd26afed78f65b3dcd86664592aaed80ad82ab33c455f485e3",
+  "art_sha256": "10942cc7f5b5d7fa2993417a06f919e95af1670c52e03f0779eb06d1bff0731b",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      146,
+      1033.0,
+      635.5514184397163
+    ],
+    "source": [
+      1128,
+      694
+    ],
+    "scale": 0.9157801418439716
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your MP gains 5 stages. For the rest of",
+      "baseline": 1049.3,
+      "width": 682.5210000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, whenever your MP performs",
+      "baseline": 1108.3,
+      "width": 654.4930000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "a styled physical attack, you may",
+      "baseline": 1167.3,
+      "width": 594.076,
+      "icon_inline": false
+    },
+    {
+      "text": "pay 3 stages to make it focused.",
+      "baseline": 1226.3,
+      "width": 577.0730000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "c1e6c009bd05bf00901db79cc9d49a2e032938156f375d6a99190ac1144fe7a5",
+      "sha256": "637e31c72aeff9b64b41615f51acd7567909091861ac9c72741b4b2a7f9a7a50",
+      "bytes": 1222534,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "12761297dfedb2ed9cd48d9d9aff94b9f853ad71a3677adcd2133ead98fa8f57",
+      "sha256": "a4bb2775652ea56f5f988375e69d5d186187bd900ed4a008d812646d788b8109",
+      "bytes": 3619788,
+      "native_png_pixel_match": true
+    }
+  }
+}

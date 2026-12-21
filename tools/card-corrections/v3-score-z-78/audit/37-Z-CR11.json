@@ -1,0 +1,107 @@
+{
+  "id": "colossal-redemption-cr11-goku-s-high-kick",
+  "number": "CR11",
+  "svg_sha256": "2d74582a6185c4364d080dc5a220e4970e4188494a6ff7ce0ed92297d9f0dc26",
+  "art_sha256": "dfcab31b9fbca743e16a1d8f490b51191e7803c5ade4accf37190a1d22b27190",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      51.62763157894739,
+      146.0,
+      957.7447368421052,
+      706.0
+    ],
+    "source": [
+      1031,
+      760
+    ],
+    "scale": 0.9289473684210526
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Lower your opponent's anger 3 levels. HIT: For",
+      "baseline": 1108.3,
+      "width": 822.7589999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "the rest of Combat, Goku Named cards in your",
+      "baseline": 1167.3,
+      "width": 815.115,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck without Endurance gain Endurance 2.",
+      "baseline": 1226.3,
+      "width": 836.2339999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      152.832,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      207.379,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      152.832,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "5e15dc526b210e64a553a6b06088c29b6c1d913d8e0f1c875133ff46c6d4c59c",
+      "sha256": "c007abff4cbe64982c24eca0c5345f06618b53a2321d43a05a657ed5385527d1",
+      "bytes": 1080390,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1b41681225d5988c5f1affda8c12639a612ab3b6ddd37fa351076dd9c40115f1",
+      "sha256": "ac4f80ebce35a642c61e361d060dd39807ddfd758bbeabe3b8c4d7a702230a25",
+      "bytes": 3171230,
+      "native_png_pixel_match": true
+    }
+  }
+}

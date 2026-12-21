@@ -1,0 +1,85 @@
+{
+  "id": "kraft-k2-it-s-empty",
+  "number": "K2",
+  "svg_sha256": "f9ed783e63fdd89d658853b6c89aee270d3aacd258a4b0801b522e3ccb5f4e0e",
+  "art_sha256": "d693ffc7dd273fc08d38f57eb2211ed313c77ba90edb494d6ae3d8d9afd23b2f",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      19.70516304347825,
+      146.0,
+      1021.5896739130435,
+      706.0
+    ],
+    "source": [
+      1065,
+      736
+    ],
+    "scale": 0.9592391304347826
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Search your Life Deck for a level",
+      "baseline": 1049.3,
+      "width": 724.612,
+      "icon_inline": false
+    },
+    {
+      "text": "1 Ally and put it into play face down.",
+      "baseline": 1108.3,
+      "width": 634.5500000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "You may ignore Ally uniqueness for it. When you",
+      "baseline": 1167.3,
+      "width": 853.4819999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "redirect attack damage to it or it takes control",
+      "baseline": 1226.3,
+      "width": 827.953,
+      "icon_inline": false
+    },
+    {
+      "text": "of Combat, turn it face up at its highest stage.",
+      "baseline": 1285.3,
+      "width": 815.5070000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8d3b9d06843428c40094190e23462bea279bc5fa7319eba90d6e49c1bd3e5e93",
+      "sha256": "908266002b8990c1a90a84c3ad4d35968db98e2768c1ccbd27e0ec6cfe8081ab",
+      "bytes": 1532108,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "0f783906208992da60f69a88b1f0985dfe3013299b4f0674c9f237d6c3c39705",
+      "sha256": "169ea320fa1728eaf8436e3e1a33d657a9133542a44643fa33da26ef2cdf3fd8",
+      "bytes": 4491024,
+      "native_png_pixel_match": true
+    }
+  }
+}

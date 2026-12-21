@@ -1,0 +1,107 @@
+{
+  "id": "kraft-k1-gohan-s-kamehameha",
+  "number": "K1",
+  "svg_sha256": "6b562e9b58180ecdcac5039849d3575e03f655a19e936b0b41759f81f1161f3a",
+  "art_sha256": "b954b63c80264ac5f9fecd2fb8daf712d2e206f49f8e40f84fb2c8503656ed56",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      19.01020408163265,
+      146.0,
+      1022.9795918367347,
+      706.0
+    ],
+    "source": [
+      1065,
+      735
+    ],
+    "scale": 0.9605442176870749
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Focused energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 772.0531555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 life cards +1 life card per card",
+      "baseline": 1108.3,
+      "width": 728.3850000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "in your discard pile with \"Kamehameha\"",
+      "baseline": 1167.3,
+      "width": 712.754,
+      "icon_inline": false
+    },
+    {
+      "text": "in the title. Raise your anger 1 level.",
+      "baseline": 1226.3,
+      "width": 629.9440000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "F",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      144.257,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      198.853,
+      1015.0,
+      17.934,
+      34.3
+    ],
+    "new_visible_bounds": [
+      144.257,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f22e6fc6ecde99b0e16c1a0583e64ca458413307f7197afe16100ba3e0eded21",
+      "sha256": "1caf25c5f141019ef5fb3feda526dc280eaf2d3ab1257c39725e248ae4047441",
+      "bytes": 1330598,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "46ccb8c0e1f5e5c1627d1c2d1be04d653509adfd0b30a98e60f80877a17c6139",
+      "sha256": "9fbcd676e446cefc9df4b48743da43eaea452cfb345e9e741394dd226d9cb75a",
+      "bytes": 3857284,
+      "native_png_pixel_match": true
+    }
+  }
+}

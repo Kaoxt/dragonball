@@ -1,0 +1,113 @@
+{
+  "id": "collectors-club-cc2-cell-s-aerial-maneuvers",
+  "number": "CC2",
+  "svg_sha256": "2dc5790338a43ed3677b8e3b49298232bd93ae9a73b0782574f02bfe8ee25fe2",
+  "art_sha256": "b28d2fc14736d06b0ad9cac48c091f9d733b9adb2d341f84786a96780f332da8",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      146,
+      1033.0,
+      642.632798573975
+    ],
+    "source": [
+      1122,
+      698
+    ],
+    "scale": 0.9206773618538324
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT stages and",
+      "baseline": 1049.3,
+      "width": 764.3601555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "1 life card. For the rest of Combat, after a",
+      "baseline": 1108.3,
+      "width": 729.9530000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "player takes damage from a successful",
+      "baseline": 1167.3,
+      "width": 702.4150000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "attack, they shuffle their hand into their",
+      "baseline": 1226.3,
+      "width": 711.97,
+      "icon_inline": false
+    },
+    {
+      "text": "Life Deck and draw that many cards.",
+      "baseline": 1285.3,
+      "width": 651.2100000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      148.251,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      202.797,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      148.251,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "656702815e422c768b5ea186af2d9d0367f8f22968524c2db71ad8c13e8f5cbb",
+      "sha256": "3f72712337fd6aae3c073184f4291fa61284f16788914d1ced236c46b6bedf07",
+      "bytes": 1419232,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e2d5715002bef37055e36955949c7e4f8697ae3a4f50ce452948f456d0297039",
+      "sha256": "a9d2ffd1653dd0cadb68431433c66f0470e637ad5048bc9da660b2be88fe62bc",
+      "bytes": 4058344,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "kraft-k3-supreme-kai-sensei",
+  "number": "K3",
+  "svg_sha256": "31fbc36a73bd7af1e3eec34c8b8ceb1603bf18e214e9a624fb4c5571e5e37892",
+  "art_sha256": "92364172ac69b5f0ce89a950afd381f5185ef48ec112e6b5278099679dfb4f17",
+  "placement": {
+    "window": [
+      0,
+      146,
+      1060,
+      706.6666666666666
+    ],
+    "art": [
+      2.928176795580157,
+      146.0,
+      1054.1436464088397,
+      706.6666666666666
+    ],
+    "source": [
+      1080,
+      724
+    ],
+    "scale": 0.9760589318600368
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Once per game",
+      "baseline": 1049.3,
+      "width": 411.9430000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "during your Planning Step,",
+      "baseline": 1108.3,
+      "width": 465.99,
+      "icon_inline": false
+    },
+    {
+      "text": "shuffle up to 5 styled",
+      "baseline": 1167.3,
+      "width": 373.87000000000006,
+      "icon_inline": false
+    },
+    {
+      "text": "cards from your discard",
+      "baseline": 1226.3,
+      "width": 429.2890000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "pile into your Life Deck.",
+      "baseline": 1285.3,
+      "width": 418.65600000000006,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e8cd588a23655ab4e3d6ec969cb22c2bd3acca0426b681d0976ab3ec20bda5d0",
+      "sha256": "aaaf192e83667d7459da6074ecfd85a2acb0530917253e4cbfbe3a4efefe18a4",
+      "bytes": 1337786,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9781f8b5856c35fe9adc024098b20a2b45d9a3e1e7e191f70c973e5d3f810169",
+      "sha256": "c3f20bfda903a415b2006caa9123ee081198708bb1acce4ec459d4ae96a15f48",
+      "bytes": 3652460,
+      "native_png_pixel_match": true
+    }
+  }
+}

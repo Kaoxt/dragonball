@@ -1,0 +1,73 @@
+{
+  "id": "scoring-zone-sz3-champion-drill",
+  "number": "SZ3",
+  "svg_sha256": "7363c832b24ba102696a89798bb21bc30638b83bde1af77da751bfc5ea055ab4",
+  "art_sha256": "b174ac50bfcd30e5016c127d48b8afa67a82bd0ee0a37d106a37ca514ed2d052",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      154.18975069252076,
+      1033.0,
+      689.6204986149585
+    ],
+    "source": [
+      1083,
+      723
+    ],
+    "scale": 0.9538319482917821
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Limit 1 per deck. POWER: Once per Combat, in",
+      "baseline": 1049.3,
+      "width": 801.5419999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "place of an attack, discard a card from your",
+      "baseline": 1108.3,
+      "width": 782.481,
+      "icon_inline": false
+    },
+    {
+      "text": "hand to draw the top 2 cards of your Life Deck.",
+      "baseline": 1167.3,
+      "width": 831.6769999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1f353bcf379159b31869914a941f9021502655241dab82a7119f590e100cf462",
+      "sha256": "957859996c9ca7329a36230bf04cb8bbfbd8b21d3599bb2d58664c5c7a63250c",
+      "bytes": 1507434,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "490e8e39a0817d0361a568bc1e3dd7126f12032298206bbfa4f02a61e64068c1",
+      "sha256": "71c23a9274a05be3b4123707a64b6cfc0b2275ce7adc0659036c6ff15a4cb784",
+      "bytes": 4348994,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "collectors-tin-2-a-new-addition",
+  "number": "2",
+  "svg_sha256": "ae2097f0e6bd5d39f13267c1cf8668ceccf8f2e13b05218757f323feb210982b",
+  "art_sha256": "53ee1fba7dba82d49b9d8ed0f437607c419f9c2a09861f237a36de0d21ab31e5",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      160.34249084249086,
+      1033.0,
+      677.3150183150183
+    ],
+    "source": [
+      1092,
+      716
+    ],
+    "scale": 0.9459706959706959
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Search your Life Deck for an Ally and put it into",
+      "baseline": 1049.3,
+      "width": 835.646,
+      "icon_inline": false
+    },
+    {
+      "text": "play 5 stages above 0, even if your opponent",
+      "baseline": 1108.3,
+      "width": 792.8689999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "has the same Personality at that level as an Ally.",
+      "baseline": 1167.3,
+      "width": 862.253,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "616951a88ba7a441f118b71259c0d6519ac73904bb0f1e0dceeec061860f3055",
+      "sha256": "4509a89c99cdeddccd0a9bf90dd9a2e5289ac69c14da06280bcf23344ac71631",
+      "bytes": 1447626,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3da743a49eee6118ce620389b69dbf20b1be971611ffc466d93ab9488b12ae06",
+      "sha256": "bbf05e33fe2d887ff80ed0406bda0086912c8aa80ca44dac0dfc6dabe081c600",
+      "bytes": 4124614,
+      "native_png_pixel_match": true
+    }
+  }
+}

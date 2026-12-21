@@ -1,0 +1,107 @@
+{
+  "id": "kraft-k9-overhead-squeal",
+  "number": "K9",
+  "svg_sha256": "231271d73590a3307ebed35401841f1b746f72f2237c074f2dcb2a789476693b",
+  "art_sha256": "d7a894ad2fdfaa2816e80006a3dce5e3a0567882b9866905ab5592fe93729a0e",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      21.83514246947084,
+      146.0,
+      1017.3297150610583,
+      706.0
+    ],
+    "source": [
+      1062,
+      737
+    ],
+    "scale": 0.9579375848032564
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: 7 stages.",
+      "baseline": 1049.3,
+      "width": 673.3181555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If this attack damages an Ally, discard that Ally.",
+      "baseline": 1108.3,
+      "width": 849.0719999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "If your MP is at least 5 stages above 0, shuffle",
+      "baseline": 1167.3,
+      "width": 814.9680000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "this card into your Life Deck after use.",
+      "baseline": 1226.3,
+      "width": 683.0600000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      193.625,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      248.171,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      193.625,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "3acbe5b5fde176ac4710dbbf6fd0f98cefa3ce3df9411e902698953015276bc5",
+      "sha256": "6a7f4c8a11b50eadfb2b0a26f58f28434f7a594dc314240b13a89d77b8985bb8",
+      "bytes": 1284466,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d172e2a618a7e2ffe837de1196a9a944e2e6fa4d26307fc243da801ce72fa6ab",
+      "sha256": "09f4a75c8b5563e6353c06f7b37779ed4ff10e5d9c074d1d0e99f1bfa7951705",
+      "bytes": 3631686,
+      "native_png_pixel_match": true
+    }
+  }
+}
