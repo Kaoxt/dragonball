@@ -340,13 +340,13 @@ html[data-theme=light] .forum-shell .forum-page-links a[aria-current=page]{backg
   background:#414953;font-size:calc(var(--avatar-size) * .47);
 }
 #reply-form .forum-reply-field {
-  position:relative;min-width:0;padding:8px;border:1px solid var(--reply-red);
+  --reply-outline:#535a63;position:relative;min-width:0;padding:8px;border:1px solid var(--reply-outline);
   border-radius:7px;background:var(--reply-paper);
 }
 #reply-form .forum-reply-field::before {
   content:"";position:absolute;z-index:1;top:calc(var(--avatar-size) / 2 - 7px);left:-7px;
   width:11px;height:11px;background:var(--reply-paper);
-  border-left:1px solid var(--reply-red);border-bottom:1px solid var(--reply-red);transform:rotate(45deg);
+  border-left:1px solid var(--reply-outline);border-bottom:1px solid var(--reply-outline);transform:rotate(45deg);pointer-events:none;
 }
 #reply-form .forum-editor {
   min-width:0;border:0;border-radius:0;background:transparent;overflow:visible;box-shadow:none;
@@ -368,7 +368,24 @@ html[data-theme=light] .forum-shell .forum-page-links a[aria-current=page]{backg
   color:#f2f4f6;line-height:1.55;resize:vertical;
 }
 #reply-form textarea:focus {outline:0;box-shadow:none}
-#reply-form .forum-reply-field:focus-within {box-shadow:0 0 0 1px var(--reply-red)}
+#reply-form .forum-reply-field:has(textarea:focus) {
+  --reply-outline:var(--reply-red);box-shadow:0 0 0 1px var(--reply-outline);
+}
+#reply-form .forum-reply-icon,
+#reply-form.is-compact .forum-reply-actions {display:none}
+#reply-form.is-compact {align-items:center}
+#reply-form.is-compact .forum-reply-field {padding:0}
+#reply-form.is-compact .forum-reply-field::before {top:calc(50% - 6px)}
+#reply-form.is-compact .forum-reply-icon {
+  display:block;position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);
+  width:18px;height:18px;color:#a8b1bb;pointer-events:none;
+}
+#reply-form.is-compact textarea {
+  --prompt-height:max(44px,var(--avatar-size));height:var(--prompt-height);min-height:0;
+  padding:calc((var(--prompt-height) - 1.5em) / 2) 12px;padding-inline-start:40px;
+  line-height:1.5;resize:none;overflow:hidden;
+}
+#reply-form.is-compact textarea::placeholder {color:#a8b1bb;opacity:1}
 #reply-form .forum-editor-hint {
   position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);
   white-space:nowrap;padding:0;margin:0;border:0;
