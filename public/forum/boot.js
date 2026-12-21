@@ -8,7 +8,7 @@
   const bootURL = document.currentScript?.src;
   const pageKey = bootURL && new URL(bootURL).searchParams.get('v');
   const forumKey = encodeURIComponent(pageKey || '20261211-forum-action-row');
-  const scriptURL = name => name === 'format' ? '/forum/format.js' : '/forum/' + name + '.js?v=' + (['forum','common'].includes(name) ? forumKey : '20261104-navigation-layout');
+  const scriptURL = name => name === 'format' ? '/forum/format.js' : '/forum/' + name + '.js?v=' + (['forum','common','inbox'].includes(name) ? forumKey : '20261104-navigation-layout');
   // Fetch in parallel, but execute only once each preceding dependency is ready.
   for (const name of files) {
     const preload = document.createElement('link');

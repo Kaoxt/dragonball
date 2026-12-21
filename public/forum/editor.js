@@ -376,6 +376,8 @@
       const editor = document.createElement('div');
       editor.className = 'forum-editor';
       input.before(editor);
+      const quotes=input.form?.querySelector('.forum-quoted-posts');
+      if(quotes)editor.append(quotes);
       editor.append(input);
       const bar = document.createElement('div');
       bar.className = 'forum-editor-tools';
