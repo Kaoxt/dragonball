@@ -1,0 +1,241 @@
+{
+  "revision": "R02",
+  "changedArt": [
+    "F5",
+    "F6",
+    "L0-9"
+  ],
+  "verification": "audit/R02-verification.json",
+  "edition": "Regular V3 review fronts",
+  "published": false,
+  "status": "Artwork review",
+  "referenceArt": "Kid Buu 6, 7, 79 and 80, Cell Saga P2, P4 and P9. Retained prior reviews for unchanged cards.",
+  "proof": "Score-Unreleased-7-Comparison-R02.pdf",
+  "proofSHA256": "9abb2668f465b8bafc539c06e38b60ec7def7491c25ed411cc7bddc8fe095997",
+  "cards": [
+    {
+      "id": "funimation-video-promos-f5-blue-energy-eruption-drill",
+      "name": "Blue Energy Eruption Drill",
+      "number": "F5",
+      "comparisonPage": 2,
+      "status": "For review",
+      "artworkChange": "corrected and rechecked",
+      "printComposition": "Buu is left of center above sloping rock. The original ground rises diagonally to the right. The revised artwork keeps this angle with larger slate blue planes, simpler edges and a dark shadow beneath Buu.",
+      "anatomyAndExpression": "Closed eyes, tight mouth and both forearms converge on the white orb. The cupped yellow gloves stay visible on either side of the ball. The scan obscures the fingertips.",
+      "OCGArt": "Rechecked at display and download size. The new lightning stays separate from the hands and the reduced pink glow leaves the rocks quiet.",
+      "cardData": {
+        "effect": "Continuous +3 to the Main Personality's Power Up Rating while in play.",
+        "source": "https://static.zbindr.io/cards/dbz-score/funimation/F5.jpg",
+        "type": "Drill",
+        "CRD": "No card-specific entry located in supplied text."
+      },
+      "exports": {
+        "image": {
+          "file": "display/funimation-video-promos-f5-blue-energy-eruption-drill.webp",
+          "width": 1060,
+          "height": 1484,
+          "sha256": "ff26a661ba5fa3eff4017e123088bab9da0f104aedcfc64d2d2f9f978d88c4b9"
+        },
+        "download": {
+          "file": "downloads/funimation-video-promos-f5-blue-energy-eruption-drill.webp",
+          "width": 2120,
+          "height": 2968,
+          "sha256": "ebd9e38b77393a5321b5e0bf2762d40e13addc325fba43fe5efadc87e6e92898"
+        }
+      },
+      "proofMatchesDisplayPixels": true
+    },
+    {
+      "id": "funimation-video-promos-f6-regeneration-drill",
+      "name": "Regeneration Drill",
+      "number": "F6",
+      "comparisonPage": 3,
+      "status": "Review small figures",
+      "artworkChange": "corrected and rechecked",
+      "printComposition": "The blue sky and the pink mass with a curling tail replace an earlier version with a horizon. The rounded mass keeps the trailing curl and seven merging figures, with one more arriving from the right.",
+      "anatomyAndExpression": "The scan is 294 × 400 pixels. The exact count, rotation and overlap of the small caped figures cannot be confirmed. Review their placement on page 3.",
+      "OCGArt": "Rechecked at both sizes. Broad cel shadows replace the glossy streaks. The purple capes and small gold boots remain distinct from the pink folds.",
+      "cardData": {
+        "effect": "Optional additional bottom-to-bottom transfer at the start of your Rejuvenation Step.",
+        "source": "https://static.zbindr.io/cards/dbz-score/funimation/F6.jpg",
+        "type": "Drill",
+        "CRD": "No card-specific entry located in supplied text."
+      },
+      "exports": {
+        "image": {
+          "file": "display/funimation-video-promos-f6-regeneration-drill.webp",
+          "width": 1060,
+          "height": 1484,
+          "sha256": "80c3c6da5be56e727f19dd4a9275be8547a3f31509724d8142b8ffb7d4cc583e"
+        },
+        "download": {
+          "file": "downloads/funimation-video-promos-f6-regeneration-drill.webp",
+          "width": 2120,
+          "height": 2968,
+          "sha256": "4fc52c3ee7668ec82fcb63a614b591b5c2c7761b03776a79731b944e35b9f48e"
+        }
+      },
+      "proofMatchesDisplayPixels": true
+    },
+    {
+      "id": "lost-episodes-l0-6-orange-henchman-blast",
+      "name": "Orange Henchman Blast",
+      "number": "L0-6",
+      "comparisonPage": 4,
+      "status": "For review",
+      "artworkChange": "unchanged",
+      "printComposition": "The helmeted figure occupies the left foreground. The second henchman is behind him on the right. The ship and square light are more defined.",
+      "anatomyAndExpression": "The foreground teeth are clenched. His fingers overlap the upright weapon. The second figure is shouting.",
+      "OCGArt": "The visor and blue helmet panels have hard white highlights. The rear figure has warmer orange shadows.",
+      "cardData": {
+        "effect": "Cost 6 stages, 20 life cards. Having declared a Tokui-Waza grants 5 additional life cards of damage to Ally attacks.",
+        "source": "https://static.zbindr.io/cards/dbz-gt/league-redemption/L0-6.jpg",
+        "type": "Energy Combat",
+        "CRD": "No card-specific entry located in supplied text."
+      },
+      "exports": {
+        "image": {
+          "file": "display/lost-episodes-l0-6-orange-henchman-blast.webp",
+          "width": 1060,
+          "height": 1484,
+          "sha256": "7795ab805d180436a1a6eac915299d5505edab1d582fa2abb8507525aaa37560"
+        },
+        "download": {
+          "file": "downloads/lost-episodes-l0-6-orange-henchman-blast.webp",
+          "width": 2120,
+          "height": 2968,
+          "sha256": "869940ee7821772bac79693f4f72d58a762f354feffdddc4d9e0960dd088eb3b"
+        }
+      },
+      "proofMatchesDisplayPixels": true
+    },
+    {
+      "id": "lost-episodes-l0-7-black-knock-out",
+      "name": "Black Knock Out",
+      "number": "L0-7",
+      "comparisonPage": 5,
+      "status": "For review",
+      "artworkChange": "unchanged",
+      "printComposition": "The spiral-eyed man occupies the lower left. Kid Goku looks down from the right. Star-marked barriers and a patrol car replace the city street from the first draft.",
+      "anatomyAndExpression": "The green hat and open mouth are in the foreground. Goku has wide eyes, a small open mouth, arms down and pink wristbands. The top hair tips meet the frame.",
+      "OCGArt": "Strong dark contours separate both heads from the light background. The sunny paving and shadows are newly drawn.",
+      "cardData": {
+        "effect": "Ability keyword. Discard three from the top of the opposing Life Deck.",
+        "source": "https://static.zbindr.io/cards/dbz-gt/league-redemption/L0-7.jpg",
+        "type": "Event",
+        "CRD": "No card-specific entry located in supplied text."
+      },
+      "exports": {
+        "image": {
+          "file": "display/lost-episodes-l0-7-black-knock-out.webp",
+          "width": 1060,
+          "height": 1484,
+          "sha256": "55deb2975d859f8f72bce20a9f45c721ef7a46214e5e4f5db099813c4b09994d"
+        },
+        "download": {
+          "file": "downloads/lost-episodes-l0-7-black-knock-out.webp",
+          "width": 2120,
+          "height": 2968,
+          "sha256": "b5a88bc1a4346187a63b32fd78cfac3cb4500f304a2b5935ca9eaa3a252c63ae"
+        }
+      },
+      "proofMatchesDisplayPixels": true
+    },
+    {
+      "id": "lost-episodes-l0-8-blue-surprised-blasts",
+      "name": "Blue Surprised Blasts",
+      "number": "L0-8",
+      "comparisonPage": 6,
+      "status": "For review",
+      "artworkChange": "unchanged",
+      "printComposition": "Pan recoils diagonally between orange and green metal arcs. The final framing shows her full bandana with a slightly larger face and less of her legs than the scan.",
+      "anatomyAndExpression": "The fingers press against both cheeks with elbows out. The wide eyes and clenched teeth show alarm.",
+      "OCGArt": "The orange rim and dark interior frame the face. Clean shadow shapes define the gloves, bandana and shirt.",
+      "cardData": {
+        "effect": "Cost 4 stages, 13 life cards. Gain 4 stages. A Hero MP protects your Dragon Balls through Combat. A Villain MP captures one.",
+        "source": "https://static.zbindr.io/cards/dbz-gt/league-redemption/L0-8.jpg",
+        "type": "Energy Combat",
+        "CRD": "No card-specific entry located in supplied text."
+      },
+      "exports": {
+        "image": {
+          "file": "display/lost-episodes-l0-8-blue-surprised-blasts.webp",
+          "width": 1060,
+          "height": 1484,
+          "sha256": "db6b26319db2fb3311f2bcf8a3aab8718136eea3a73cd271266b2c09b5583bca"
+        },
+        "download": {
+          "file": "downloads/lost-episodes-l0-8-blue-surprised-blasts.webp",
+          "width": 2120,
+          "height": 2968,
+          "sha256": "fd9e5a64b1972029b6a6e1b6df252288e1c3cc598cf57abcd154d46d6b49f3e4"
+        }
+      },
+      "proofMatchesDisplayPixels": true
+    },
+    {
+      "id": "lost-episodes-l0-9-red-cancan",
+      "name": "Red Cancan",
+      "number": "L0-9",
+      "comparisonPage": 7,
+      "status": "For review",
+      "artworkChange": "corrected and rechecked",
+      "printComposition": "All three dancers kick toward the right with the largest figure in the middle. A slight shift left gives the raised boot a clear gap from the center elbow. The framing includes all three hoods and feet.",
+      "anatomyAndExpression": "Each dancer has a raised leg, a bent lower leg and hands at the waist. The open mouths and narrow eyes remain readable. The scan does not resolve every facial line on the left.",
+      "OCGArt": "Rechecked at both sizes. Muted purple streaks and four subdued lights replace neon bloom. The red suit shadows have clean boundaries.",
+      "cardData": {
+        "effect": "Zero base stages. Ability and Empower 7. On a successful attack the opposing MP loses 14 stages as an effect. Banish after use.",
+        "source": "https://static.zbindr.io/cards/dbz-gt/league-redemption/L0-9.jpg",
+        "type": "Physical Combat",
+        "CRD": "No card-specific entry located in supplied text."
+      },
+      "exports": {
+        "image": {
+          "file": "display/lost-episodes-l0-9-red-cancan.webp",
+          "width": 1060,
+          "height": 1484,
+          "sha256": "e187f9c301bb019cea2235d39e735dc426ae19cf6dab257b7fb3b00320e9f321"
+        },
+        "download": {
+          "file": "downloads/lost-episodes-l0-9-red-cancan.webp",
+          "width": 2120,
+          "height": 2968,
+          "sha256": "e78e65d78320f779db871d1241482b1708ce1f8d42897094bfe58f98a302067f"
+        }
+      },
+      "proofMatchesDisplayPixels": true
+    },
+    {
+      "id": "lost-episodes-l0-10-saiyan-flipping-kick",
+      "name": "Saiyan Flipping Kick",
+      "number": "L0-10",
+      "comparisonPage": 8,
+      "status": "For review",
+      "artworkChange": "unchanged",
+      "printComposition": "Pan hangs upside down at the guard’s chin. The side rail and purple metal floor are visible. The rear leg is separated for readability, with more room at the right.",
+      "anatomyAndExpression": "The contact foot meets the chin. Both arms extend below the bandana and both legs are distinct. The angle of the second leg is interpreted from the overlap.",
+      "OCGArt": "Violet reflections on the floor and clothing tie the figures to the dark ship interior.",
+      "cardData": {
+        "effect": "AT plus 4 stages. Shift trigger discards a Setup or Drill in play. Triple base damage if every card you played this Combat is Saiyan Style.",
+        "source": "https://static.zbindr.io/cards/dbz-gt/league-redemption/L0-10.jpg",
+        "type": "Physical Combat",
+        "CRD": "No card-specific entry located in supplied text."
+      },
+      "exports": {
+        "image": {
+          "file": "display/lost-episodes-l0-10-saiyan-flipping-kick.webp",
+          "width": 1060,
+          "height": 1484,
+          "sha256": "2b57b95772bdbb352ed1745cc9494a4a8f524250143ae624b59a5e895e50c27b"
+        },
+        "download": {
+          "file": "downloads/lost-episodes-l0-10-saiyan-flipping-kick.webp",
+          "width": 2120,
+          "height": 2968,
+          "sha256": "1025b857df1df082f524d329bf24beea61b7d23a1bc3c17c558fb1a04a5cfbd9"
+        }
+      },
+      "proofMatchesDisplayPixels": true
+    }
+  ]
+}

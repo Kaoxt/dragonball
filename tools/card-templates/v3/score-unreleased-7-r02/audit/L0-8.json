@@ -1,0 +1,89 @@
+{
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      393.895,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      339.299,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 4 stages.",
+      "baseline": 1049.3,
+      "width": 851.7711555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 13 life cards. Gain 4 stages.",
+      "baseline": 1108.3,
+      "width": 649.642,
+      "icon_inline": false
+    },
+    {
+      "text": "If your MP is a Hero, your Dragon Balls cannot",
+      "baseline": 1167.3,
+      "width": 804.1880000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "be captured for the rest of Combat.",
+      "baseline": 1226.3,
+      "width": 626.171,
+      "icon_inline": false
+    },
+    {
+      "text": "If your MP is a Villain, capture a Dragon Ball.",
+      "baseline": 1285.3,
+      "width": 779.4430000000001,
+      "icon_inline": false
+    }
+  ],
+  "svg_sha256": "4c55aad3cb1ebaed653707d6794e55618e1874697f0dea2ce6396cf9b00192d1",
+  "art_sha256": "665da52efcaa305757d77847d43c429d87521a0df63528688a3846ee88359acf",
+  "footer_second_pass_changed": false,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "native_png_pixel_match": true,
+      "decoded_rgb_sha256": "a61e1fdb81d8ae439f78364675eeb94eab6be2dd1e4266ff782e3a24b70e6c6f",
+      "sha256": "db6b26319db2fb3311f2bcf8a3aab8718136eea3a73cd271266b2c09b5583bca"
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "native_png_pixel_match": true,
+      "decoded_rgb_sha256": "96d7deaa24766203f74d2d834394e44ad77d20fd484071fd11de8ba80ef624b3",
+      "sha256": "fd9e5a64b1972029b6a6e1b6df252288e1c3cc598cf57abcd154d46d6b49f3e4"
+    }
+  }
+}

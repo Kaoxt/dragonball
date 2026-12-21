@@ -1,0 +1,79 @@
+[
+  {
+    "path": "package.json",
+    "before_file": "tools/card-corrections/v3-score-unreleased-7-r02/before/package.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "347b01931c9860dcc1f160e5d8a0a86238e42a8c24a12cb8b3194c97349d2a90",
+    "after_sha256": "276a82469210d55a8d68d4411fb16de62e143e2a73631d424aac598eee606200"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/v3-score-unreleased-7-r02/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "692a0953df8b0a85d7cc29b6cceb8e0577f74b3265053573bb4026982a1f8e6b",
+    "after_sha256": "ce6f1d9a42cb619a6c03da07215da08e603f311b5838be9aff8f64f1bcc76d1d"
+  },
+  {
+    "path": "public/decks/code-card-ids.js",
+    "before_file": "tools/card-corrections/v3-score-unreleased-7-r02/before/public/decks/code-card-ids.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "de6c760ebd2a8b7380d5718a68164951e2f62112d1bd17374001ef0877c611b2",
+    "after_sha256": "2ded7a4304a6d0089c5b89dfb78015c3b51e24c222af015369d50863d2798062"
+  },
+  {
+    "path": "tests/card-browser.test.js",
+    "before_file": "tools/card-corrections/v3-score-unreleased-7-r02/before/tests/card-browser.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "4c089ff74672c1157ca18f4305d891570286b98ff34e29ed3477cb233c7892bc",
+    "after_sha256": "5ff0ce24c7c1af8a75cdb18a1d82fdbdd79a9266dd4be4bfc39cdb6a96648d59"
+  },
+  {
+    "path": "tests/card-score-z-50-r04.test.js",
+    "before_file": "tools/card-corrections/v3-score-unreleased-7-r02/before/tests/card-score-z-50-r04.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "bdcff9895ccf7ea08b41f93a425f4e1c05352dd4c8769c4cea5e3d904c936c28",
+    "after_sha256": "4237ae86d98307d058d726347f4380771385dee969a9303b25dc577fb06cf2fd"
+  },
+  {
+    "path": "tests/gt-artwork-review-49.test.js",
+    "before_file": "tools/card-corrections/v3-score-unreleased-7-r02/before/tests/gt-artwork-review-49.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "5495188d3d10e1af0c4374308ed66ebc7751b435800e6852aca70e45cc154f36",
+    "after_sha256": "d352a7d72f7ff985cb1b7fd4b1a0639281ec3261937e516b887d60d296e09877"
+  },
+  {
+    "path": "tests/gt-hi-tech-artwork-61.test.js",
+    "before_file": "tools/card-corrections/v3-score-unreleased-7-r02/before/tests/gt-hi-tech-artwork-61.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "14d8586e6586fe3b31361e9cca2222f6794e151df0af0958c7ca4bc8246bbf16",
+    "after_sha256": "b6f0da5e70dfa8e7ff2f8054f1614934930ab4b922c2289b33e0a2840e43c10c"
+  },
+  {
+    "path": "tests/helpers/pre-score-z-50-r04.js",
+    "before_file": "tools/card-corrections/v3-score-unreleased-7-r02/before/tests/helpers/pre-score-z-50-r04.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "fb6fd83df73af430efad8db261c07bff58111e1b3d0e11a7b9355575841cea99",
+    "after_sha256": "beb1bcce195c9929585959f7a1e4f243c61684664621cbe3a3c245426a76351b"
+  },
+  {
+    "path": "tools/deployment/artwork-tests.json",
+    "before_file": "tools/card-corrections/v3-score-unreleased-7-r02/before/tools/deployment/artwork-tests.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "adfd1ae5fa5ff2b21243e4ecc5d16a9c7257b2d050c2c09b99fcb6e00b7f6fa2",
+    "after_sha256": "0abc32e4f44a9562cd7583c6329bc5d75030d41cf917c703db020b6f46ef3cce"
+  },
+  {
+    "path": "tools/deployment/batch-test-sources.json",
+    "before_file": "tools/card-corrections/v3-score-unreleased-7-r02/before/tools/deployment/batch-test-sources.json.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "8b8611eb598a7e2d85071be34db4cd6b48e5d42279af4be190d176c18b400d90",
+    "after_sha256": "1f69a0b34bc1dcdfa343050bff2bcb2530f718a288cc19b305d2b73583cd46a0"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/v3-score-unreleased-7-r02/before/tools/test_card_type_references.py.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "2d30c7c674de174d4c708aa50055e2d4d1d4cdee2e6df238a72b79c16660201d",
+    "after_sha256": "dc574e12e111c947497d603295c5c59cefb46e563e00c6afb683b020ae4839fd"
+  }
+]

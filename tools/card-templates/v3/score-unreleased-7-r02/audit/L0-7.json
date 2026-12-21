@@ -1,0 +1,49 @@
+{
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "icon": null,
+  "rules": [
+    {
+      "text": "Endurance 2. Ability.",
+      "baseline": 1049.3,
+      "width": 364.36400000000003,
+      "icon_inline": false
+    },
+    {
+      "text": "Discard the top 3 cards from",
+      "baseline": 1108.3,
+      "width": 507.0030000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent\u2019s Life Deck.",
+      "baseline": 1167.3,
+      "width": 472.06600000000003,
+      "icon_inline": false
+    }
+  ],
+  "svg_sha256": "ce309ce752c788879575f9fdadda887601e35ff754c472ade768ff8ddb3751a6",
+  "art_sha256": "a343b6718f872be29d3482c0760fb8107daa81075f755fc8cbeb7efe0446a684",
+  "footer_second_pass_changed": false,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "native_png_pixel_match": true,
+      "decoded_rgb_sha256": "1b7a3a40490c983434caf32bfddb3c43e29f26c2fd5fe98d1edd71a001004677",
+      "sha256": "55deb2975d859f8f72bce20a9f45c721ef7a46214e5e4f5db099813c4b09994d"
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "native_png_pixel_match": true,
+      "decoded_rgb_sha256": "60023a2e2834fef4aa7ccad01f078ddacd56c598fda2c07329b994fb8671f79a",
+      "sha256": "b5a88bc1a4346187a63b32fd78cfac3cb4500f304a2b5935ca9eaa3a252c63ae"
+    }
+  }
+}

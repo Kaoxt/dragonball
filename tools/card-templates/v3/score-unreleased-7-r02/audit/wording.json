@@ -1,0 +1,54 @@
+{
+  "checked_files": 8,
+  "coverage": [
+    {
+      "file": "cards.json",
+      "rule_fields": 14,
+      "category_fields": 7,
+      "manual_wording_review_required": false
+    },
+    {
+      "file": "native/masters/funimation-video-promos-f5-blue-energy-eruption-drill.svg",
+      "rule_fields": 1,
+      "category_fields": 1,
+      "manual_wording_review_required": false
+    },
+    {
+      "file": "native/masters/funimation-video-promos-f6-regeneration-drill.svg",
+      "rule_fields": 3,
+      "category_fields": 1,
+      "manual_wording_review_required": false
+    },
+    {
+      "file": "native/masters/lost-episodes-l0-10-saiyan-flipping-kick.svg",
+      "rule_fields": 5,
+      "category_fields": 1,
+      "manual_wording_review_required": false
+    },
+    {
+      "file": "native/masters/lost-episodes-l0-6-orange-henchman-blast.svg",
+      "rule_fields": 4,
+      "category_fields": 1,
+      "manual_wording_review_required": false
+    },
+    {
+      "file": "native/masters/lost-episodes-l0-7-black-knock-out.svg",
+      "rule_fields": 3,
+      "category_fields": 1,
+      "manual_wording_review_required": false
+    },
+    {
+      "file": "native/masters/lost-episodes-l0-8-blue-surprised-blasts.svg",
+      "rule_fields": 5,
+      "category_fields": 1,
+      "manual_wording_review_required": false
+    },
+    {
+      "file": "native/masters/lost-episodes-l0-9-red-cancan.svg",
+      "rule_fields": 4,
+      "category_fields": 1,
+      "manual_wording_review_required": false
+    }
+  ],
+  "findings": []
+}

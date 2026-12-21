@@ -163,10 +163,10 @@ test('Subset chooser filters promotional categories and preserves selections thr
 
 test('every promo subset is selectable, and stale subset parameters cannot hide ordinary set cards',()=>{
  const expected={'Movie 7':34,'Androids Saga Promos':11,'Babidi Saga Previews':7,'Babidi Saga Promos':10,'Majin Buu Saga Promos':10,'Majin Buu Saga Previews':8,'Cell Games Saga Previews':6,'Cell Games Saga Promos':10,'Cell Saga Promos':10,'Frieza Saga Promos':11,'Fusion Saga Promos':10,'Saiyan Saga Promos':7,'Trunks Saga Promos':10,'World Games Saga Previews':7,'World Games Saga Promos':10,
-  'Burger King':7,'Cell Games Redemptions':4,'Cell Saga Wrapper Redemptions':4,'X Promos':6,'Trunks Saga Previews':6,'Androids Saga Previews':6,'Cell Saga Previews':6,'Fusion Saga Previews':6,'Kid Buu Saga Previews':6,'Kid Buu Saga Promos':10,'GT Previews':6,
+  'Burger King':7,'Cell Games Redemptions':4,'Cell Saga Wrapper Redemptions':4,'X Promos':6,'Trunks Saga Previews':6,'Androids Saga Previews':6,'Cell Saga Previews':6,'Fusion Saga Previews':6,'Kid Buu Saga Previews':6,'Kid Buu Saga Promos':10,'GT Previews':6,'Lost Episodes League Redemption':5,
   'Judge Promos':8,'Androids Redemption':15,'Capsule Corp Power Pack 1':15,
   'Capsule Corp Power Pack 2':28,'Collectors Club':9,'Collectors Tin':4,'Colossal Redemption':11,
-  'FUNimation Video Promos':4,'Frieza Redemption':6,'Grand Kai Invitational':1,'Irwin Toys':38,
+  'FUNimation Video Promos':6,'Frieza Redemption':6,'Grand Kai Invitational':1,'Irwin Toys':38,
   'Kraft':10,'Miscellaneous Z Promos':5,'Scoring Zone':6,'Spring 2002 Redemption':3,'Tapkar Redemption':3};
  for(const [category,count] of Object.entries(expected)){
   const b=browser('/cards/promotional-cards/?subset='+encodeURIComponent(category));

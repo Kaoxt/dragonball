@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {
+      "sourceArchive": "Score-Unreleased-7-V3-Codex-R02.zip",
+      "archiveSha256": "dafe0cb65322475c9be68359b36029ac0d61e8bcec2ccb8ff5af108f05e074d9"
+    }
+  ],
+  "parentCommit": "13ef2f1135985f5c6ac0b138539064efabac3b5a",
+  "sets": {
+    "FUNimation Video Promos": 2,
+    "Lost Episodes Saga": 5
+  },
+  "catalogAdditions": "catalog-additions.json",
+  "codeAdditions": "append-deck-code-ids.json",
+  "assetManifest": "asset-manifest.json",
+  "sourceRoot": "tools/card-templates/v3/score-unreleased-7-r02",
+  "exports": 14,
+  "artworks": 7
+}

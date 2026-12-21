@@ -1,0 +1,83 @@
+{
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 11,
+    "previous_visible_bounds": [
+      340.377,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      394.973,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      340.377,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Energy attack costing 6 stages.",
+      "baseline": 1049.3,
+      "width": 849.6151555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 20 life cards.",
+      "baseline": 1108.3,
+      "width": 397.1450000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If you declared a Tokui-Waza,",
+      "baseline": 1167.3,
+      "width": 528.318,
+      "icon_inline": false
+    },
+    {
+      "text": "your Allies\u2019 attacks deal +5 life cards.",
+      "baseline": 1226.3,
+      "width": 667.3310000000001,
+      "icon_inline": false
+    }
+  ],
+  "svg_sha256": "f5b1c779436c9ef6ac40e83b3edbe77dbd4796ad136e11ff82ecb7eef0d1a6c7",
+  "art_sha256": "5525b92f9a7ff9f34f1a086273ca1ddda535f4491d3270eb54a359ba97eb01a1",
+  "footer_second_pass_changed": false,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "native_png_pixel_match": true,
+      "decoded_rgb_sha256": "5aa27261554045e3b72fb62b18ef5228ff39c7ded89cfb31a9be8ecf35de9eb6",
+      "sha256": "7795ab805d180436a1a6eac915299d5505edab1d582fa2abb8507525aaa37560"
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "native_png_pixel_match": true,
+      "decoded_rgb_sha256": "ae769713e838dc70334fa9cf231713c1f1b4ae9b230332d82b1120404e0003f8",
+      "sha256": "869940ee7821772bac79693f4f72d58a762f354feffdddc4d9e0960dd088eb3b"
+    }
+  }
+}

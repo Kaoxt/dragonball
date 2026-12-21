@@ -1,0 +1,285 @@
+[
+  {
+    "id": "funimation-video-promos-f5-blue-energy-eruption-drill",
+    "number": "F5",
+    "name": "Blue Energy Eruption Drill",
+    "game": "Dragon Ball Z",
+    "set": "FUNimation Video Promos",
+    "subset": "FUNimation Video Promos",
+    "style": "Blue",
+    "category": "Drill",
+    "rarity": "Promo",
+    "rarityStars": 2,
+    "releaseStatus": "Unreleased",
+    "templateVersion": 3,
+    "artwork": "artwork/F5.png",
+    "svg": "native/masters/funimation-video-promos-f5-blue-energy-eruption-drill.svg",
+    "image": "display/funimation-video-promos-f5-blue-energy-eruption-drill.webp",
+    "download": "downloads/funimation-video-promos-f5-blue-energy-eruption-drill.webp",
+    "sourceScan": "https://static.zbindr.io/cards/dbz-score/funimation/F5.jpg",
+    "sourceReferenceSHA256": "0a408fef8a2f3b51bf7cf79e7983d71dc529ee94902e12921945f08f8d480dfb",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "effectReviewed": "Continuous +3 to the Main Personality's Power Up Rating while in play.",
+    "power_icon": "constant",
+    "icon_prefix": "",
+    "modern_rules": "Your MP has +3 PUR.",
+    "rule_lines": [
+      "@ICON@ Your MP has +3 PUR."
+    ],
+    "rules_max_width": 915
+  },
+  {
+    "id": "funimation-video-promos-f6-regeneration-drill",
+    "number": "F6",
+    "name": "Regeneration Drill",
+    "game": "Dragon Ball Z",
+    "set": "FUNimation Video Promos",
+    "subset": "FUNimation Video Promos",
+    "style": "Freestyle",
+    "category": "Drill",
+    "rarity": "Promo",
+    "rarityStars": 2,
+    "releaseStatus": "Unreleased",
+    "templateVersion": 3,
+    "artwork": "artwork/F6.png",
+    "svg": "native/masters/funimation-video-promos-f6-regeneration-drill.svg",
+    "image": "display/funimation-video-promos-f6-regeneration-drill.webp",
+    "download": "downloads/funimation-video-promos-f6-regeneration-drill.webp",
+    "sourceScan": "https://static.zbindr.io/cards/dbz-score/funimation/F6.jpg",
+    "sourceReferenceSHA256": "869cbf7492155c038822daa1676cf0c2524c268d5e3469fbf34a787f09cf91bd",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "effectReviewed": "Optional additional bottom-to-bottom transfer at the start of your Rejuvenation Step.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "modern_rules": "At the start of your Rejuvenation Step, you may move the bottom card of your discard pile to the bottom of your Life Deck.",
+    "rule_lines": [
+      "At the start of your Rejuvenation Step, you may",
+      "move the bottom card of your discard pile",
+      "to the bottom of your Life Deck."
+    ],
+    "rules_max_width": 915
+  },
+  {
+    "id": "lost-episodes-l0-6-orange-henchman-blast",
+    "number": "L0-6",
+    "name": "Orange Henchman Blast",
+    "game": "Dragon Ball GT",
+    "set": "Lost Episodes Saga",
+    "subset": "League Redemption",
+    "style": "Orange",
+    "category": "Energy Combat",
+    "rarity": "Promo",
+    "rarityStars": 2,
+    "releaseStatus": "Unreleased",
+    "templateVersion": 3,
+    "artwork": "artwork/L0-6.png",
+    "svg": "native/masters/lost-episodes-l0-6-orange-henchman-blast.svg",
+    "image": "display/lost-episodes-l0-6-orange-henchman-blast.webp",
+    "download": "downloads/lost-episodes-l0-6-orange-henchman-blast.webp",
+    "sourceScan": "https://static.zbindr.io/cards/dbz-gt/league-redemption/L0-6.jpg",
+    "sourceReferenceSHA256": "fc5e9ec57499e38a581f31b07c629805fb10b3935a7b3f8c5e72323f023b620e",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "effectReviewed": "Cost 6 stages, 20 life cards. Having declared a Tokui-Waza grants 5 additional life cards of damage to Ally attacks.",
+    "power_icon": "attack",
+    "icon_prefix": "Endurance 1.",
+    "modern_rules": "Endurance 1. Energy attack costing 6 stages. DAMAGE: 20 life cards. If you declared a Tokui-Waza, your Allies’ attacks deal +5 life cards.",
+    "rule_lines": [
+      "Endurance 1. @ICON@ Energy attack costing 6 stages.",
+      "DAMAGE: 20 life cards.",
+      "If you declared a Tokui-Waza,",
+      "your Allies’ attacks deal +5 life cards."
+    ],
+    "rules_max_width": 915,
+    "endurance": 1,
+    "printedCost": 6,
+    "attackPanel": {
+      "life_cards": 20,
+      "stages": null
+    }
+  },
+  {
+    "id": "lost-episodes-l0-7-black-knock-out",
+    "number": "L0-7",
+    "name": "Black Knock Out",
+    "game": "Dragon Ball GT",
+    "set": "Lost Episodes Saga",
+    "subset": "League Redemption",
+    "style": "Black",
+    "category": "Event",
+    "rarity": "Promo",
+    "rarityStars": 2,
+    "releaseStatus": "Unreleased",
+    "templateVersion": 3,
+    "artwork": "artwork/L0-7.png",
+    "svg": "native/masters/lost-episodes-l0-7-black-knock-out.svg",
+    "image": "display/lost-episodes-l0-7-black-knock-out.webp",
+    "download": "downloads/lost-episodes-l0-7-black-knock-out.webp",
+    "sourceScan": "https://static.zbindr.io/cards/dbz-gt/league-redemption/L0-7.jpg",
+    "sourceReferenceSHA256": "b4596ed073eefeceec39ff68fc360cb36e00fd170de2ad78bf94f20e48b2fad3",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "effectReviewed": "Ability keyword. Discard three from the top of the opposing Life Deck.",
+    "power_icon": null,
+    "icon_prefix": "",
+    "modern_rules": "Endurance 2. Ability. Discard the top 3 cards from your opponent’s Life Deck.",
+    "rule_lines": [
+      "Endurance 2. Ability.",
+      "Discard the top 3 cards from",
+      "your opponent’s Life Deck."
+    ],
+    "rules_max_width": 915,
+    "endurance": 2,
+    "keywords": [
+      "Ability"
+    ]
+  },
+  {
+    "id": "lost-episodes-l0-8-blue-surprised-blasts",
+    "number": "L0-8",
+    "name": "Blue Surprised Blasts",
+    "game": "Dragon Ball GT",
+    "set": "Lost Episodes Saga",
+    "subset": "League Redemption",
+    "style": "Blue",
+    "category": "Energy Combat",
+    "rarity": "Promo",
+    "rarityStars": 2,
+    "releaseStatus": "Unreleased",
+    "templateVersion": 3,
+    "artwork": "artwork/L0-8.png",
+    "svg": "native/masters/lost-episodes-l0-8-blue-surprised-blasts.svg",
+    "image": "display/lost-episodes-l0-8-blue-surprised-blasts.webp",
+    "download": "downloads/lost-episodes-l0-8-blue-surprised-blasts.webp",
+    "sourceScan": "https://static.zbindr.io/cards/dbz-gt/league-redemption/L0-8.jpg",
+    "sourceReferenceSHA256": "d832c70f3edff163b253ec3eb2417ea4d8617917b2083da20ca5f1d64e3245c1",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "effectReviewed": "Cost 4 stages, 13 life cards. Gain 4 stages. A Hero MP protects your Dragon Balls through Combat. A Villain MP captures one.",
+    "power_icon": "attack",
+    "icon_prefix": "Endurance 1.",
+    "modern_rules": "Endurance 1. Energy attack costing 4 stages. DAMAGE: 13 life cards. Gain 4 stages. If your MP is a Hero, your Dragon Balls cannot be captured for the rest of Combat. If your MP is a Villain, capture a Dragon Ball.",
+    "rule_lines": [
+      "Endurance 1. @ICON@ Energy attack costing 4 stages.",
+      "DAMAGE: 13 life cards. Gain 4 stages.",
+      "If your MP is a Hero, your Dragon Balls cannot",
+      "be captured for the rest of Combat.",
+      "If your MP is a Villain, capture a Dragon Ball."
+    ],
+    "rules_max_width": 915,
+    "endurance": 1,
+    "printedCost": 4,
+    "attackPanel": {
+      "life_cards": 13,
+      "stages": null
+    }
+  },
+  {
+    "id": "lost-episodes-l0-9-red-cancan",
+    "number": "L0-9",
+    "name": "Red Cancan",
+    "game": "Dragon Ball GT",
+    "set": "Lost Episodes Saga",
+    "subset": "League Redemption",
+    "style": "Red",
+    "category": "Physical Combat",
+    "rarity": "Promo",
+    "rarityStars": 2,
+    "releaseStatus": "Unreleased",
+    "templateVersion": 3,
+    "artwork": "artwork/L0-9.png",
+    "svg": "native/masters/lost-episodes-l0-9-red-cancan.svg",
+    "image": "display/lost-episodes-l0-9-red-cancan.webp",
+    "download": "downloads/lost-episodes-l0-9-red-cancan.webp",
+    "sourceScan": "https://static.zbindr.io/cards/dbz-gt/league-redemption/L0-9.jpg",
+    "sourceReferenceSHA256": "73d9a2c041534ac82177ab375e1c6790b4131227070b86c9125bd705b6f6764d",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "effectReviewed": "Zero base stages. Ability and Empower 7. On a successful attack the opposing MP loses 14 stages as an effect. Banish after use.",
+    "power_icon": "attack",
+    "icon_prefix": "Endurance 1. Ability.",
+    "modern_rules": "Endurance 1. Ability. Physical attack. DAMAGE: 0 stages. Empower 7. HIT: Your opponent’s MP loses 14 stages. Banish after use.",
+    "rule_lines": [
+      "Endurance 1. Ability. @ICON@ Physical attack.",
+      "DAMAGE: 0 stages. Empower 7.",
+      "HIT: Your opponent’s MP loses 14 stages.",
+      "Banish after use."
+    ],
+    "rules_max_width": 915,
+    "endurance": 1,
+    "attackPanel": {
+      "life_cards": 0,
+      "stages": 0
+    },
+    "keywords": [
+      "Ability",
+      "Empower 7"
+    ],
+    "banishAfterUse": true
+  },
+  {
+    "id": "lost-episodes-l0-10-saiyan-flipping-kick",
+    "number": "L0-10",
+    "name": "Saiyan Flipping Kick",
+    "game": "Dragon Ball GT",
+    "set": "Lost Episodes Saga",
+    "subset": "League Redemption",
+    "style": "Saiyan",
+    "category": "Physical Combat",
+    "rarity": "Promo",
+    "rarityStars": 2,
+    "releaseStatus": "Unreleased",
+    "templateVersion": 3,
+    "artwork": "artwork/L0-10.png",
+    "svg": "native/masters/lost-episodes-l0-10-saiyan-flipping-kick.svg",
+    "image": "display/lost-episodes-l0-10-saiyan-flipping-kick.webp",
+    "download": "downloads/lost-episodes-l0-10-saiyan-flipping-kick.webp",
+    "sourceScan": "https://static.zbindr.io/cards/dbz-gt/league-redemption/L0-10.jpg",
+    "sourceReferenceSHA256": "7ffa3dc501954e2010287273807314c49e8817fcd14c04cf8baa56ba1dcfb56a",
+    "crdReview": {
+      "source": "Expanded CRD.odt.txt",
+      "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
+      "card_specific_clarifications": []
+    },
+    "effectReviewed": "AT plus 4 stages. Shift trigger discards a Setup or Drill in play. Triple base damage if every card you played this Combat is Saiyan Style.",
+    "power_icon": "attack",
+    "icon_prefix": "",
+    "modern_rules": "Physical attack. DAMAGE: AT +4 stages. (When you Shift this card into your hand, discard a Setup or Drill in play.) If you’ve played only Saiyan Style cards this Combat, triple this attack’s base damage.",
+    "rule_lines": [
+      "@ICON@ Physical attack. DAMAGE: AT +4 stages.",
+      "(When you Shift this card into your hand,",
+      "discard a Setup or Drill in play.)",
+      "If you’ve played only Saiyan Style cards this",
+      "Combat, triple this attack’s base damage."
+    ],
+    "rules_max_width": 915,
+    "endurance": 0,
+    "attackPanel": {
+      "life_cards": 0,
+      "stages": {
+        "base": "AT",
+        "modifier": 4
+      }
+    }
+  }
+]

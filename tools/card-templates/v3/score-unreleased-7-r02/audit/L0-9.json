@@ -1,0 +1,83 @@
+{
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 19,
+    "previous_visible_bounds": [
+      544.438,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      598.984,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      544.438,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "rules": [
+    {
+      "text": "Endurance 1. Ability. Physical attack.",
+      "baseline": 1049.3,
+      "width": 707.1721555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 0 stages. Empower 7.",
+      "baseline": 1108.3,
+      "width": 543.312,
+      "icon_inline": false
+    },
+    {
+      "text": "HIT: Your opponent\u2019s MP loses 14 stages.",
+      "baseline": 1167.3,
+      "width": 720.006,
+      "icon_inline": false
+    },
+    {
+      "text": "Banish after use.",
+      "baseline": 1226.3,
+      "width": 301.54600000000005,
+      "icon_inline": false
+    }
+  ],
+  "svg_sha256": "9ef963134195bf93f447f647b3bc1f14b1be0b59b6e6d6a3519f75ba0a666dd6",
+  "art_sha256": "305c0f805dbbee7362e8c31485f7603c2d5925ab08fdc57494e48c06f8967844",
+  "footer_second_pass_changed": false,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "native_png_pixel_match": true,
+      "decoded_rgb_sha256": "61977414c101aa5858b7e07e17a1af814ef09b4b71f7b4e587774f68d63b2ab2",
+      "sha256": "e187f9c301bb019cea2235d39e735dc426ae19cf6dab257b7fb3b00320e9f321"
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "native_png_pixel_match": true,
+      "decoded_rgb_sha256": "8c930bd949e8683598184bfb9a4ccb8106193fb10823e0ab913c0db51c49dc92",
+      "sha256": "e78e65d78320f779db871d1241482b1708ce1f8d42897094bfe58f98a302067f"
+    }
+  }
+}

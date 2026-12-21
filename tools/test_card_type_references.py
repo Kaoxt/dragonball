@@ -142,6 +142,8 @@ class CardTypeReferences(unittest.TestCase):
         super17_final_index = ROOT / 'tools/card-corrections/v3-super17-130-150-print-review/integration-files.json'
         super17_final_history = {row['path']: row for row in json.loads(super17_final_index.read_text())}
 
+        unreleased7_batch = ROOT / 'tools/card-corrections/v3-score-unreleased-7-r02/integration-files.json'
+        unreleased7_history = {row['path']: row for row in json.loads(unreleased7_batch.read_text())}
         z50_batch = ROOT / 'tools/card-corrections/v3-score-z-50-r04/integration-files.json'
         z50_history = {row['path']: row for row in json.loads(z50_batch.read_text())}
         z78_batch = ROOT / 'tools/card-corrections/v3-score-z-78/integration-files.json'
@@ -210,7 +212,7 @@ class CardTypeReferences(unittest.TestCase):
 
         def before_portrait(name):
             current = (ROOT / name).read_bytes()
-            for revision in (z50_history, z78_history, op60_history, score_gt_history, starburst_history, league_history, shading_history, cosmic_history, score_history, completion_history, trunks_history, third_history, second_history, lost_history, *buu_revisions, gatefold_history, emblem_history, hi_tech_history, shadow_fifth_history, shadow_fourth_history, gt_art_history, shadow_dragon_third_history, shadow_dragon_second_history, shadow_dragon_history, super17_final_history, super17_next_history, super17_history, gt_history, dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
+            for revision in (unreleased7_history, z50_history, z78_history, op60_history, score_gt_history, starburst_history, league_history, shading_history, cosmic_history, score_history, completion_history, trunks_history, third_history, second_history, lost_history, *buu_revisions, gatefold_history, emblem_history, hi_tech_history, shadow_fifth_history, shadow_fourth_history, gt_art_history, shadow_dragon_third_history, shadow_dragon_second_history, shadow_dragon_history, super17_final_history, super17_next_history, super17_history, gt_history, dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
                 history = revision.get(name)
                 if history is None:
                     continue

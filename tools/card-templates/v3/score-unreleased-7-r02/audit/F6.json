@@ -1,0 +1,49 @@
+{
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "icon": null,
+  "rules": [
+    {
+      "text": "At the start of your Rejuvenation Step, you may",
+      "baseline": 1049.3,
+      "width": 838.2919999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "move the bottom card of your discard pile",
+      "baseline": 1108.3,
+      "width": 745.3389999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "to the bottom of your Life Deck.",
+      "baseline": 1167.3,
+      "width": 561.8340000000001,
+      "icon_inline": false
+    }
+  ],
+  "svg_sha256": "6d622444c7b8793096d65da74ec853ae06287512c38135ea338c0331028275b1",
+  "art_sha256": "3d0c407781f3ed0115158eee13054cb785e197ba6eec970510d200722976d5a6",
+  "footer_second_pass_changed": false,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "native_png_pixel_match": true,
+      "decoded_rgb_sha256": "a65baa23ff9235ec8c28eefa06d3354c642270f3d5cebd44f1eeb4f07fa26e79",
+      "sha256": "80c3c6da5be56e727f19dd4a9275be8547a3f31509724d8142b8ffb7d4cc583e"
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "native_png_pixel_match": true,
+      "decoded_rgb_sha256": "dcbd711cb3427d067b2d2b38333823d7d207628fb1409c11df6d962a15ded30d",
+      "sha256": "4fc52c3ee7668ec82fcb63a614b591b5c2c7761b03776a79731b944e35b9f48e"
+    }
+  }
+}

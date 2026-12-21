@@ -1,0 +1,89 @@
+{
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      152.832,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      207.379,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      152.832,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "(When you Shift this card into your hand,",
+      "baseline": 1108.3,
+      "width": 724.71,
+      "icon_inline": false
+    },
+    {
+      "text": "discard a Setup or Drill in play.)",
+      "baseline": 1167.3,
+      "width": 556.9340000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "If you\u2019ve played only Saiyan Style cards this",
+      "baseline": 1226.3,
+      "width": 778.414,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat, triple this attack\u2019s base damage.",
+      "baseline": 1285.3,
+      "width": 738.8220000000001,
+      "icon_inline": false
+    }
+  ],
+  "svg_sha256": "5098d7a45677013b33a4beaae0f1bea44c85c9750eaf557c16001cb283a8c504",
+  "art_sha256": "11f4597ce6dc2054ebb68d2cae55fc776cc71210df6bd27a0ad183a4b8417980",
+  "footer_second_pass_changed": false,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "native_png_pixel_match": true,
+      "decoded_rgb_sha256": "ae6269fba62cad1707c9cb6c4290ee27c4c5b36a81aa5d48e9b993cc24846dc3",
+      "sha256": "2b57b95772bdbb352ed1745cc9494a4a8f524250143ae624b59a5e895e50c27b"
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "native_png_pixel_match": true,
+      "decoded_rgb_sha256": "6b048a73f3d466ea3dcefdf72273dd8cb19f6637ab9d971a77885acf066ce910",
+      "sha256": "1025b857df1df082f524d329bf24beea61b7d23a1bc3c17c558fb1a04a5cfbd9"
+    }
+  }
+}
