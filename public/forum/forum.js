@@ -106,9 +106,17 @@
   });
   const removable=(post,d)=>d.isAdmin;
   const deleteButton=(post,d,kind)=>removable(post,d)?`<button type="button" class="forum-delete" data-delete="${kind}" data-id="${post.id}">Delete</button>`:'';
-  const postActions=(post,d,kind,extra='')=>{
-    const actions=`${extra}${post.can_edit?`<button type="button" data-edit="${kind}" data-id="${post.id}">Edit ${kind==='topic'&&newsPage?'news':'post'}</button>`:''}${kind==='topic'&&d.isAdmin?'<button type="button" id="manage-topic-toggle" aria-expanded="false" aria-controls="topic-management">Manage</button>':''}${kind==='reply'&&d.isAdmin?`<button type="button" data-reply="${post.id}" data-hidden="${post.hidden?0:1}">${post.hidden?'Restore':'Hide'}</button>`:''}${deleteButton(post,d,kind)}`;
-    return actions?`<details class="forum-post-actions"><summary aria-label="Post actions" title="Post actions"><span class="forum-action-icon" aria-hidden="true"></span></summary><div class="forum-action-menu" role="group" aria-label="Post actions">${actions}</div></details>`:'';
+  const postActions=(post,d,kind,{editing=true}={})=>{
+    const report=d.canPost&&!d.topic.hidden&&!post.hidden?`<button type="button" data-report="${kind}" data-id="${post.id}">Report</button>`:'';
+    const edit=editing&&post.can_edit?`<button type="button" data-edit="${kind}" data-id="${post.id}">Edit ${kind==='topic'&&newsPage?'news':'post'}</button>`:'';
+    let manage='';
+    if(editing&&d.isAdmin){
+      manage=kind==='topic'?'<button type="button" id="manage-topic-toggle" aria-expanded="false" aria-controls="topic-management">Manage</button>':
+        `<button type="button" data-reply="${post.id}" data-hidden="${post.hidden?0:1}">${post.hidden?'Restore':'Hide'}</button>`;
+      manage+=deleteButton(post,d,kind);
+    }
+    return `<details class="forum-post-actions"><summary aria-label="Post actions" title="Post actions"><span class="forum-action-icon" aria-hidden="true"></span></summary>
+      <div class="forum-action-menu" role="group" aria-label="Post actions">${report}<button type="button" data-share="${kind}" data-id="${post.id}">Share this post</button>${edit}${manage}</div></details>`;
   };
   function closePostActions(except=null){root.querySelectorAll('.forum-post-actions[open]').forEach(menu=>{if(menu!==except)menu.open=false;});}
   document.addEventListener('click',event=>{
@@ -130,14 +138,40 @@
   }
   const postHtml=(post,d,kind)=>`<article class="forum-post" id="${kind}-${post.id}"><header class="forum-post-bar"><a class="forum-post-bar-author" href="/forums/#member/${encodeURIComponent(post.member_id)}">${esc(post.author)}</a><div class="forum-post-meta"><span>Posted ${date(post.created_at)}</span>${kind==='reply'&&post.hidden?'<span class="issue-badge">Hidden</span>':''}${postActions(post,d,kind)}</div></header><aside class="forum-post-author">${author(post,{avatarOnly:true})}<div class="forum-author-stats" data-author-stats="${esc(post.member_id)}">${stat('posts',post.post_count,'posts')}<span data-author-likes>${stat('likes',post.likes_received,'likes received')}</span></div>${roleBadge(post)}</aside><div class="forum-post-main">${kind==='topic'?`${d.isAdmin?`<section id="topic-management" class="forum-management" hidden><h3>Manage discussion</h3><form id="moderate-topic" class="issue-form"><label>Category<select name="categoryId">${options(d.categories,post.category_id)}</select></label><div class="forum-controls">${['pinned','locked','hidden'].map(k=>`<label><input type="checkbox" name="${k}" ${post[k]?'checked':''}>${k[0].toUpperCase()+k.slice(1)}</label>`).join('')}</div>${status}<button class="forum-management-save">Save changes</button></form></section>`:''}`:''}<div class="forum-rich">${rich(post.body)}</div>${kind==='topic'?`<div data-release-link>${releaseLink(post)}</div>`:''}<div data-edited-note>${editedNote(post,kind)}</div>${socialFooter(post,d,kind)}</div></article>`;
   const postUrl=(kind,id,topicId)=>location.origin+'/forums/topic/'+topicId+(kind==='reply'?'?reply='+id:'');
-  const quoteAndShare=(post,d,kind)=>`<button type="button" data-quote="${kind}" data-id="${post.id}" ${canReply(d)?'':'disabled'}>Quote</button><button type="button" data-share="${kind}" data-id="${post.id}">Share</button>`;
+  const quoteControls=(post,d,kind)=>canReply(d)?`<div class="forum-quote-controls">
+    <button type="button" data-multiquote="${kind}" data-id="${post.id}" aria-label="Select post by ${esc(post.author)} to quote" aria-pressed="false">+</button>
+    <button type="button" data-quote="${kind}" data-id="${post.id}"><span aria-hidden="true">❝</span> Quote</button></div>`:'';
   const likeButton=(post,d,kind)=>`<button type="button" class="forum-like" data-like="${kind}" data-id="${post.id}" aria-pressed="${!!post.liked}" ${!d.canPost||d.myMemberId===post.member_id?'disabled':''} title="${!d.authenticated?'Sign in to like posts':d.myMemberId===post.member_id?'Likes received on your post':'Like this post'}"><svg class="forum-like-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 10v10H3V10h4Zm0 0 4-8a3 3 0 0 1 3 3v4h5a2 2 0 0 1 2 2.4l-1.4 7A2 2 0 0 1 17.6 20H7"/></svg> <span data-like-label>${post.liked?'Liked':'Like'}</span> <span data-like-count>${post.like_count||0}</span></button>`;
-  const socialFooter=(post,d,kind)=>`<footer class="forum-post-footer"><div>${quoteAndShare(post,d,kind)}</div>${likeButton(post,d,kind)}</footer>`;
+  const socialFooter=(post,d,kind)=>`<footer class="forum-post-footer">${quoteControls(post,d,kind)}${likeButton(post,d,kind)}</footer>`;
   function bindSocial(d){
     const find=(kind,id)=>kind==='topic'?d.topic:d.replies.find(r=>String(r.id)===String(id));
     root.querySelectorAll('[data-like]').forEach(b=>b.onclick=async()=>{b.disabled=true;try{const post=find(b.dataset.like,b.dataset.id),r=await api({},{action:'like',kind:b.dataset.like,id:post.id,liked:!post.liked});Object.assign(post,r);b.setAttribute('aria-pressed',String(r.liked));b.querySelector('[data-like-label]').textContent=r.liked?'Liked':'Like';b.querySelector('[data-like-count]').textContent=r.like_count;root.querySelectorAll('[data-author-stats]').forEach(stats=>{if(stats.dataset.authorStats===post.member_id)stats.querySelector('[data-author-likes]').innerHTML=stat('likes',r.likes_received,'likes received');});}catch(e){$('forum-error').textContent=e.message;}finally{b.disabled=false;}});
-    root.querySelectorAll('[data-quote]').forEach(b=>b.onclick=()=>{const post=find(b.dataset.quote,b.dataset.id),input=$('reply-form')?.querySelector('[name=body]');if(!input)return;const quote='> ['+post.author.replace(/[\[\]\r\n]/g,' ')+' wrote:](/forums/topic/'+d.topic.id+(b.dataset.quote==='reply'?'?reply='+post.id:'')+')\n'+post.body.split('\n').map(line=>'> '+line).join('\n')+'\n\n';if(input.value.length+quote.length+2>input.maxLength){$('forum-error').textContent='This quote is too long for the reply. Please shorten your draft first.';return;}input.value+=(input.value?'\n\n':'')+quote;input.dispatchEvent(new Event('input',{bubbles:true}));input.scrollIntoView({block:'center',behavior:'smooth'});input.focus();input.setSelectionRange(input.value.length,input.value.length);});
-    root.querySelectorAll('[data-share]').forEach(b=>b.onclick=async()=>{const url=postUrl(b.dataset.share,b.dataset.id,d.topic.id);try{if(navigator.share)await navigator.share({title:d.topic.title,url});else if(navigator.clipboard){await navigator.clipboard.writeText(url);b.textContent='Link copied';}else window.prompt('Copy this post link',url);}catch(e){if(e.name!=='AbortError')window.prompt('Copy this post link',url);}});
+    root.querySelectorAll('[data-report]').forEach(b=>b.onclick=()=>openReport(b));
+    root.querySelectorAll('[data-share]').forEach(b=>b.onclick=async()=>{const url=newsPage&&b.dataset.share==='topic'?location.origin+'/news/'+d.topic.id:postUrl(b.dataset.share,b.dataset.id,d.topic.id);try{if(navigator.share)await navigator.share({title:d.topic.title,url});else if(navigator.clipboard){await navigator.clipboard.writeText(url);b.textContent='Link copied';}else window.prompt('Copy this post link',url);}catch(e){if(e.name!=='AbortError')window.prompt('Copy this post link',url);}});
+  }
+  function openReport(button){
+    const trigger=button.closest('details').querySelector('summary');
+    const dialog=document.createElement('dialog');
+    dialog.className='forum-report-dialog';
+    dialog.setAttribute('aria-labelledby','report-title');
+    dialog.innerHTML=`<form>
+      <header><h2 id="report-title">Report post</h2><button type="button" data-close aria-label="Close report">×</button></header>
+      <div class="forum-report-fields"><label for="report-message">Message <span>(optional)</span></label>
+        <textarea id="report-message" name="message" rows="3" maxlength="1000" placeholder="What should staff know about this post?"></textarea>
+        <p data-status class="issue-error" role="alert" tabindex="-1"></p></div>
+      <footer><button type="submit">Submit report</button></footer></form>`;
+    root.append(dialog);
+    const form=dialog.querySelector('form');
+    dialog.querySelector('[data-close]').onclick=()=>dialog.close();
+    dialog.onclose=()=>{dialog.remove();if(trigger.isConnected)trigger.focus();};
+    dialog.onclick=e=>{if(e.target===dialog)dialog.close();};
+    bindPost(form,f=>({action:'report',kind:button.dataset.report,id:button.dataset.id,message:f.message}),()=>{
+      dialog.querySelector('.forum-report-fields').innerHTML='<p role="status">Your report was sent to the moderation team.</p>';
+      const done=document.createElement('button');
+      done.type='button';done.textContent='Done';done.onclick=()=>dialog.close();
+      form.querySelector('footer').replaceChildren(done);done.focus();
+    });
+    dialog.showModal();
   }
   function bindDeletes(d){root.querySelectorAll('[data-delete]').forEach(button=>button.onclick=async()=>{
     const kind=button.dataset.delete;
@@ -263,11 +297,12 @@
       </div>
       <div class="news-comment-actions">
         ${likeButton(r,d,'reply')}
-        ${postActions(r,d,'reply',quoteAndShare(r,d,'reply'))}
+        ${postActions(r,d,'reply')}
       </div>
       <div class="news-comment-body">
         <div class="forum-rich">${rich(r.body)}</div>
         <div data-edited-note>${editedNote(r,'reply')}</div>
+        ${quoteControls(r,d,'reply')}
       </div>
     </article>`;
   }
@@ -275,8 +310,7 @@
   const canReply=d=>canWrite(d)&&(!d.topic.locked||d.isAdmin)&&!d.topic.hidden;
   function discussionHtml(d,params){
     const t=d.topic;
-    const heading=`<h2 id="discussion-heading">${newsPage?'Comments':'Replies'} <span class="issue-badge">${t.reply_count}</span></h2>`;
-    const empty=newsPage?'No comments yet.':'No replies yet.';
+    const heading=newsPage?`<h2 id="discussion-heading">Comments <span class="issue-badge">${t.reply_count}</span></h2>`:'';
     let composer='';
     if(canReply(d)){
       const label=newsPage?'Add a comment':'Add a reply';
@@ -284,9 +318,11 @@
         <div class="forum-reply-avatar" aria-hidden="true">${window.DragonIssueMedia.avatar(d.replyAuthor?.author,d.replyAuthor?.avatar_url)}</div>
         <div class="forum-reply-field">
           <svg class="forum-reply-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-9 8.5 10 10 0 0 1-4.5-1L3 20.5l1.4-4.3A8 8 0 0 1 3 11.5a9 9 0 0 1 18 0Z"/></svg>
+          <div class="forum-quoted-posts forum-rich"></div>
           <textarea id="reply-body" placeholder="Reply to this topic…" aria-label="${label}" name="body" minlength="2" maxlength="10000" rows="8" required></textarea>
         </div>
         ${status}
+        <div class="forum-multiquote-tray" hidden><button type="button" data-insert-quotes>Quote selected posts</button><button type="button" data-clear-quotes aria-label="Clear quote selection">×</button></div>
         <div class="forum-reply-actions">
           <label class="forum-reply-follow"><input type="checkbox" role="switch" id="reply-follow" ${t.following?'checked':''}>Follow topic</label>
           <button type="submit" class="forum-reply-submit" disabled>${newsPage?'Post Comment':'Submit Reply'}</button>
@@ -296,7 +332,7 @@
       composer=`<p class="issue-note">${t.hidden?'This discussion is hidden.':t.locked?'This discussion is locked.':note(d)}</p>`;
     }
     return `${heading}
-      <div id="forum-replies">${d.replies.map(r=>replyHtml(r,d)).join('')||`<p class="discussion-empty">${empty}</p>`}</div>
+      <div id="forum-replies">${d.replies.map(r=>replyHtml(r,d)).join('')||(newsPage?'<p class="discussion-empty">No comments yet.</p>':'')}</div>
       <button type="button" id="more-replies" ${d.hasMore?'':'hidden'}>${newsPage?'Load more comments':'Load more replies'}</button>
       ${composer}`;
   }
@@ -305,7 +341,7 @@
     const replyLabel=newsPage?'Reply':'Reply to this topic';
     root.innerHTML=`${newsPage?`<nav class="forum-breadcrumbs" aria-label="Discussion navigation">${back()}<span aria-hidden="true">/</span><a href="${newsPage?'/forums/topic/'+t.id:'#list?category='+t.category_id}">${newsPage?'View in Announcements':esc(t.category_name)}</a></nav>`:forumNavigation(d,{id:t.category_id,name:t.category_name},t.title)}<header class="forum-topic-heading"><div class="forum-topic-title"><h2 class="forum-topic-name">${esc(t.title)}</h2><div class="issue-meta">${flags(t)}</div></div><div class="forum-topic-details"><div class="forum-topic-byline">${window.DragonIssueMedia.avatar(t.author,t.avatar_url,t.avatar_color)}<div class="forum-topic-author-info"><span class="forum-topic-author-line"><a href="/forums/#member/${encodeURIComponent(t.member_id)}">${esc(t.author)}</a></span><span class="forum-topic-date"><time datetime="${esc(t.created_at)}">${date(t.created_at)}</time> in <a href="/forums/#list?category=${t.category_id}">${esc(t.category_name)}</a></span></div></div></div></header>
       <div class="forum-topic-reply-row">
-        <div class="forum-topic-shortcuts"><button type="button" data-share="topic" data-id="${t.id}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/></svg><span>Share</span></button><button type="button" id="follow-topic" aria-pressed="${!!t.following}" ${!d.canPost||t.hidden?'disabled':''} title="${d.authenticated?'See new replies in your followed topics':'Sign in to follow this topic'}"><span data-follow-label>${t.following?'Following':'Follow'}</span><span class="forum-follow-count">${t.follower_count||0}</span></button></div>
+        <div class="forum-topic-shortcuts"><button type="button" id="follow-topic" aria-pressed="${!!t.following}" ${!d.canPost||t.hidden?'disabled':''} title="${d.authenticated?'See new replies in your followed topics':'Sign in to follow this topic'}"><span data-follow-label>${t.following?'Following':'Follow'}</span><span class="forum-follow-count">${t.follower_count||0}</span></button></div>
         ${canReply(d)?`<button type="button" class="forum-reply-shortcut" id="jump-to-reply">${replyLabel}</button>`:''}</div>
       ${postHtml(t,d,'topic')}${discussionHtml(d,params)}`;
     if(!newsPage)bindForumSearch(d,t.category_id);
@@ -340,6 +376,70 @@
     if(top)top.onclick=()=>setFollowing(!topic.following);
     if(toggle)toggle.onchange=()=>setFollowing(toggle.checked);
   }
+  function bindQuoting(form,d,updateSubmit){
+    const selected=new Map(), included=new Map();
+    const input=form.elements.body, tray=form.querySelector('.forum-multiquote-tray');
+    const insert=tray.querySelector('[data-insert-quotes]'), cards=form.querySelector('.forum-quoted-posts');
+    const status=form.querySelector('[data-status]');
+    const message=(draft=input.value)=>[...included.values(),draft].filter(Boolean).join('\n\n');
+    function updateSelection(){
+      tray.hidden=!selected.size;
+      insert.textContent='Quote '+selected.size+' '+(selected.size===1?'post':'posts');
+      root.querySelectorAll('[data-multiquote]').forEach(b=>{
+        const active=selected.has(b.dataset.multiquote+'-'+b.dataset.id);
+        b.setAttribute('aria-pressed',String(active));b.textContent=active?'✓':'+';
+      });
+    }
+    function paintCards(){
+      cards.innerHTML=[...included].map(([key,source])=>`<div class="forum-quoted-post">${rich(source)}
+        <button type="button" data-remove-quote="${key}" aria-label="Remove quote">×</button></div>`).join('');
+      input.required=!included.size;input.minLength=included.size?0:2;
+      updateSubmit();
+    }
+    function add(posts){
+      if(input.readOnly||form.dataset.busy)return;
+      const additions=new Map();
+      for(const [key,{post,kind}] of posts){
+        if(included.has(key))continue;
+        const url=postUrl(kind,post.id,d.topic.id).slice(location.origin.length);
+        const name=post.author.replace(/[\[\]\r\n]/g,' ');
+        const header='> [On '+date(post.created_at)+', '+name+' wrote:]('+url+')';
+        additions.set(key,header+'\n'+post.body.split(/\r\n?|\n/).map(line=>'> '+line).join('\n'));
+      }
+      const combined=[...included.values(),...additions.values(),input.value].filter(Boolean).join('\n\n');
+      if(included.size+additions.size>10 || combined.length>input.maxLength){
+        const alert=$('forum-error');
+        alert.textContent=included.size+additions.size>10?'Quote up to 10 posts per reply.':'These quotes exceed the reply length limit. Select fewer posts or shorten your draft.';
+        alert.focus();return;
+      }
+      for(const [key,source] of additions)included.set(key,source);
+      for(const key of posts.keys())selected.delete(key);
+      $('forum-error').textContent='';status.textContent='';
+      updateSelection();paintCards();input.focus();input.scrollIntoView({block:'center'});
+    }
+    function bindButtons(){
+      root.querySelectorAll('[data-quote],[data-multiquote]').forEach(b=>b.onclick=()=>{
+        const kind=b.dataset.quote||b.dataset.multiquote;
+        const post=kind==='topic'?d.topic:d.replies.find(r=>String(r.id)===b.dataset.id);
+        const key=kind+'-'+post.id;
+        if(b.hasAttribute('data-quote')){add(new Map([[key,{post,kind}]]));return;}
+        if(selected.has(key))selected.delete(key);else selected.set(key,{post,kind});
+        updateSelection();
+      });
+      updateSelection();
+    }
+    insert.onclick=()=>add(selected);
+    tray.querySelector('[data-clear-quotes]').onclick=()=>{
+      const first=root.querySelector('[data-multiquote][aria-pressed=true]');
+      selected.clear();updateSelection();first?.focus();
+    };
+    cards.onclick=e=>{
+      const b=e.target.closest('[data-remove-quote]');if(!b||form.dataset.busy)return;
+      included.delete(b.dataset.removeQuote);paintCards();input.focus();
+    };
+    form.addEventListener('reset',()=>{selected.clear();included.clear();updateSelection();paintCards();});
+    return {message,bindButtons};
+  }
   function bindDiscussion(d,params){
     const t=d.topic,route=version;
     const form=$('reply-form');
@@ -348,15 +448,20 @@
     bindTopicFollow(t);
     const body=form?.elements.body;
     const send=form?.querySelector('[type="submit"]');
+    let quoting;
     const updateSubmit=()=>{
-      if(send)send.disabled=body.readOnly||!!form.dataset.busy||body.value.trim().length<body.minLength;
+      if(!send)return;
+      const message=quoting.message();
+      body.setCustomValidity(message.length>body.maxLength?'Shorten your reply or remove a quote.':'');
+      send.disabled=body.readOnly||!!form.dataset.busy||message.trim().length<2||!body.validity.valid;
     };
     if(form){
+      quoting=bindQuoting(form,d,updateSubmit);
       form.addEventListener('input',updateSubmit);
       updateSubmit();
     }
     function bindActions(){
-      bindModeration();bindDeletes(d);bindEdits(d);bindSocial(d);
+      bindModeration();bindDeletes(d);bindEdits(d);bindSocial(d);quoting?.bindButtons();
     }
     bindActions();
     async function appendReplies(){
@@ -371,7 +476,7 @@
       }
       d.hasMore=page.hasMore;
       more.hidden=!page.hasMore;
-      $('discussion-heading').querySelector('.issue-badge').textContent=page.topic.reply_count;
+      if(newsPage)$('discussion-heading').querySelector('.issue-badge').textContent=page.topic.reply_count;
     }
     // A tab may have been away while someone posted on the other surface.
     // Append only unseen replies so an in-progress draft stays intact.
@@ -392,7 +497,7 @@
         if(route===version){$('forum-error').textContent=e.message;$('forum-error').focus();}
       }
     };
-    bindPost(form,f=>({...f,action:'reply',id:t.id}),async result=>{
+    bindPost(form,f=>({...f,body:quoting.message(f.body),action:'reply',id:t.id}),async result=>{
       if(route!==version)return;
       const message=document.createElement('p');
       message.className='issue-note';message.setAttribute('role','status');
@@ -425,7 +530,7 @@
     const target=params.get('reply');
     if(target)$('reply-'+target)?.scrollIntoView({block:'center'});
     else if(params.has('comments')){
-      const heading=$('discussion-heading');
+      const heading=newsPage?$('discussion-heading'):(replies.firstElementChild||form||replies);
       heading.tabIndex=-1;heading.focus({preventScroll:true});heading.scrollIntoView({block:'start'});
     }
   }
@@ -531,6 +636,7 @@
             if(!displayedArticle || fields.some(field=>displayedArticle[field]!==data.topic[field])){
               renderNewsArticle(root,data.topic,{rich,date,esc,back,releaseLink});
             }else document.title=data.topic.title+' | News | Dragon Ball OCG';
+            root.querySelector('.story-detail').insertAdjacentHTML('beforeend',`<div class="story-post-tools">${quoteControls(data.topic,data,'topic')}${postActions(data.topic,data,'topic',{editing:false})}</div>`);
             root.insertAdjacentHTML('beforeend',`<section class="story-discussion" aria-labelledby="discussion-heading">${discussionHtml(data,params)}</section>`);
             bindDiscussion(data,params);
             return;

@@ -1,3 +1,4 @@
+import { canReviewReports, reportPage, reportPost, unreadReports, readReport } from './forum-reports.js';
 import { unreadMessages, messageView, sendMessage } from './forum-messages.js';
 import { recordTopicView } from './topic-views.js';
 import { ANNOUNCEMENTS_ID, importLegacyNews } from './forum-news.js';
@@ -34,7 +35,12 @@ export const onRequestGet = context => forumHandle(context,false,async({db,sessi
   const legacyId=isNews?await importLegacyNews(db):null;
   const me=await selfMember(db,session);
   if(view==='messages'){if(!session)throw new IssueError('Sign in to view messages.',401);return reply(await messageView(db,me,q));}
-  if(view==='alerts'){if(!session)throw new IssueError('Sign in to view alerts.',401);return reply({messages:await unreadMessages(db,me),notifications:await unreadNotifications(db,me)});}
+  const staff=canReviewReports(session,me);
+  if(view==='reports'){
+    if(!staff)throw new IssueError('Staff access required.',403);
+    return reply(await reportPage(db,session.id,q.has('before')?id(q.get('before')):null));
+  }
+  if(view==='alerts'){if(!session)throw new IssueError('Sign in to view alerts.',401);return reply({messages:await unreadMessages(db,me),notifications:(await unreadNotifications(db,me))+(staff?await unreadReports(db,session.id):0)});}
   if(view==='mentionMembers'){
     if(!session)throw new IssueError('Sign in to mention a member.',401);
     const members=(await db.prepare(`SELECT ${memberSelect} FROM forum_members m LEFT JOIN account_preferences p ON p.user_id=m.user_id LEFT JOIN account_avatars a ON a.user_id=m.user_id WHERE m.banned=0 AND instr(lower(COALESCE(NULLIF(p.display_name,''),m.author)),lower(?))>0 ORDER BY lower(COALESCE(NULLIF(p.display_name,''),m.author)),m.id LIMIT 8`).bind((q.get('q')||'').trim().slice(0,80)).all()).results;
@@ -42,8 +48,13 @@ export const onRequestGet = context => forumHandle(context,false,async({db,sessi
   }
   if(view==='notifications'){
     if(!session)throw new IssueError('Sign in to view your notifications.',401);
-    if(q.get('summary')==='1')return reply({unreadCount:await unreadNotifications(db,me)});
-    return reply(await notifications(db,me,q.has('cursor')?id(q.get('cursor')):null));
+    if(q.get('summary')==='1')return reply({unreadCount:(await unreadNotifications(db,me))+(staff?await unreadReports(db,session.id):0)});
+    const inbox=await notifications(db,me,q.has('cursor')?id(q.get('cursor')):null);
+    if(staff){
+      inbox.unreadReports=await unreadReports(db,session.id);
+      inbox.unreadCount+=inbox.unreadReports;
+    }
+    return reply(inbox);
   }
   const common={authenticated:!!session,isAdmin:admin,myMemberId:me?.id||null,canPost:!!session&&(!me?.banned||admin),announcementsCategoryId:ANNOUNCEMENTS_ID,postingOpen:!!(await db.prepare('SELECT posting_open FROM forum_settings WHERE id=1').first()).posting_open,sections:await sections(db)};
   if(view==='news'||view==='latestNews'){
@@ -127,6 +138,17 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
     await limitForumWrites(db,session.id,'writes',120,60);
     if(action==='topicEdit'||action==='replyEdit')await limitForumWrites(db,session.id,'edits',20,600);
   }
+  if(action==='report'){
+    const member=await ensureMember(db,session,context.env);
+    await limitForumWrites(db,session.id,'reports',20,3600);
+    await reportPost(db,member,id(data.id),data);
+    return reply({ok:true});
+  }
+  if(action==='reportRead'){
+    if(!canReviewReports(session,await selfMember(db,session)))throw new IssueError('Staff access required.',403);
+    await readReport(db,session.id,id(data.id));
+    return reply({ok:true});
+  }
   if(action==='messageSend'||action==='messagesRead'){
     const member=await ensureMember(db,session,context.env,data.profileId);
     if(member.banned)throw new IssueError('Messaging is disabled for this account.',403);
@@ -139,13 +161,19 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
     if(!all&&(!Array.isArray(data.ids)||!data.ids.length||data.ids.length>100))throw new IssueError('Choose up to 100 notifications to mark as read.');
     const ids=all?[]:[...new Set(data.ids.map(value=>id(value)))];
     const member=await selfMember(db,session);
+    const writes=[];
     if(member){
       const now=new Date().toISOString(),chunks=all?[[]]:[ids.slice(0,90),ids.slice(90)].filter(chunk=>chunk.length);
       // D1 permits 100 bound parameters per statement, including timestamp/owner.
-      await db.batch(chunks.map(chunk=>db.prepare(`UPDATE forum_notifications SET read_at=? WHERE recipient_id=? AND read_at IS NULL ${all?'':`AND id IN (${chunk.map(()=>'?').join(',')})`}`).bind(now,member.id,...chunk)));
+      for(const chunk of chunks)writes.push(db.prepare(`UPDATE forum_notifications SET read_at=? WHERE recipient_id=? AND read_at IS NULL ${all?'':`AND id IN (${chunk.map(()=>'?').join(',')})`}`).bind(now,member.id,...chunk));
     }
-    return reply({unreadCount:await unreadNotifications(db,member)});
+    if(all&&canReviewReports(session,member)){
+      writes.push(db.prepare('INSERT OR IGNORE INTO forum_report_reads(report_id,user_id) SELECT id,? FROM forum_reports').bind(session.id));
+    }
+    if(writes.length)await db.batch(writes);
+    return reply({unreadCount:(await unreadNotifications(db,member))+(canReviewReports(session,member)?await unreadReports(db,session.id):0)});
   }
+
   if(action==='categoryFollow'){
     if(typeof data.following!=='boolean')throw new IssueError('Invalid follow setting.');
     const categoryId=id(data.id),target=await db.prepare('SELECT id FROM forum_categories WHERE id=?').bind(categoryId).first();
