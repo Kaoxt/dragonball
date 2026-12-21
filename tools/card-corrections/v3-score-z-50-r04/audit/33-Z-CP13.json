@@ -1,0 +1,107 @@
+{
+  "id": "capsule-corp-power-pack-1-cp13-ginyu-force",
+  "number": "CP13",
+  "svg_sha256": "d3ff8e3017c05a0c1547218238ee8ee71903b51b3e2762334baa52102e8fcd5e",
+  "art_sha256": "e5372f8a72342f001fb03b5aedfeee96b725419954d8be19f812f12874843c5b",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      14.0,
+      146.00000000000006,
+      575.3722102231822,
+      705.9999999999999
+    ],
+    "source": [
+      1132,
+      1389
+    ],
+    "scale": 0.5082793376529877
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Prevent 2 stages of damage from each",
+      "baseline": 1049.3,
+      "width": 753.65175,
+      "icon_inline": true
+    },
+    {
+      "text": "physical or energy attack against you.",
+      "baseline": 1108.3,
+      "width": 681.3450000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If you declared an Orange Tokui-Waza, your",
+      "baseline": 1167.3,
+      "width": 775.768,
+      "icon_inline": false
+    },
+    {
+      "text": "energy attacks deal +1 life card of damage.",
+      "baseline": 1226.3,
+      "width": 764.2529999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.507,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      221.208,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.507,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.022399999999834108,
+    "center_error": 0.002399999999852298,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0f5bf8474cdfbafebc5ed536888a7601cc23737f8f147055769ff2b9106d4fc1",
+      "sha256": "c60d52d2027cd139ce6c1480658f11a0d81b6238448f5c95ace7666f34ca330c",
+      "bytes": 1650522,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "03545de1f4d51a370b65359d4a7e1eb35888a931dff72da96759d52f4ae62efc",
+      "sha256": "47740356c09ebf1784b74cd841d79433ef112572763e31feba6d7bfc2d52f7e7",
+      "bytes": 5190178,
+      "native_png_pixel_match": true
+    }
+  }
+}

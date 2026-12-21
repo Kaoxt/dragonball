@@ -1,0 +1,67 @@
+{
+  "id": "androids-redemption-r5-android-17",
+  "number": "R5",
+  "svg_sha256": "e513a9e543bb26da67b015bcaee7654bf741894f8c1e5f75bf94474df09e9043",
+  "art_sha256": "b98d20923b58d27ce39486c916819ceb2a7dd3d0c857a4ff9310987f9237e4f2",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      14.0,
+      146.0,
+      497.6024096385542,
+      706.0
+    ],
+    "source": [
+      1053,
+      1494
+    ],
+    "scale": 0.4725568942436412
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Search your Life Deck or discard",
+      "baseline": 1049.3,
+      "width": 727.307,
+      "icon_inline": false
+    },
+    {
+      "text": "pile for \"The Car\" and put it into play.",
+      "baseline": 1108.3,
+      "width": 658.3150000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2d66124ec00d862676c389c2024d311915d06ef33e7f48e8afb1249a021f8b56",
+      "sha256": "0e724d27c5c2c1bff69b00886b382918fb32797c336fb9d53ac4389605c29579",
+      "bytes": 2200886,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "75c3d9cf37b60fd1c319728c997f84c54aa37c790887b0614d69bd51c0f1da6d",
+      "sha256": "2078c17e00c61f39103b035fc928cc7b0fda5ffeabf691be8fc3854865d04e04",
+      "bytes": 7225168,
+      "native_png_pixel_match": true
+    }
+  }
+}

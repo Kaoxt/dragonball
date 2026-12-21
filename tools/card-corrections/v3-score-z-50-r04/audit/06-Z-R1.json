@@ -1,0 +1,107 @@
+{
+  "id": "androids-redemption-r1-tien-the-swift",
+  "number": "R1",
+  "svg_sha256": "69679dbd2066f9e84635ca281476c77df26efdc6872b39dcde92ef292dc61ea3",
+  "art_sha256": "847c3e626be5dcad9350a0fb1104203221aa65dfb41349a1c33eb92a4cdfb298",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      165.0737951807229,
+      146.0,
+      497.6024096385542,
+      706.0
+    ],
+    "source": [
+      1053,
+      1494
+    ],
+    "scale": 0.4725568942436412
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT stages. Your",
+      "baseline": 1049.3,
+      "width": 792.3881555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "opponent skips their next Attacker Attacks phase.",
+      "baseline": 1108.3,
+      "width": 893.809,
+      "icon_inline": false
+    },
+    {
+      "text": "During your next Attacker Attacks phase, perform",
+      "baseline": 1167.3,
+      "width": 887.292,
+      "icon_inline": false
+    },
+    {
+      "text": "another physical attack. If you cannot, pass.",
+      "baseline": 1226.3,
+      "width": 791.35,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      133.492,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      188.038,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      133.492,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cd9048fa0cfed6dbed64e3d11405743cedbd8492ef23035b106333dca430cd7e",
+      "sha256": "0a911c37ae907fb3f97fce31c0901b11810da9c8abce404c6ce00eca8514bc72",
+      "bytes": 2151414,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a7cc319ffc0830406b02101b247d6eb733a928e3fa7a073aa03209bc4c40efaf",
+      "sha256": "24a6f7a0d65cdbdeae5ba99f05dc93c0b43d65349223453eaa4612b8e9d8f460",
+      "bytes": 6908832,
+      "native_png_pixel_match": true
+    }
+  }
+}

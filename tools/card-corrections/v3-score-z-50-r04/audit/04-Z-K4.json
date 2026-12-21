@@ -1,0 +1,101 @@
+{
+  "id": "z-judge-k4-gohan-s-power-hit",
+  "number": "K4",
+  "svg_sha256": "93d879ada8f5c8697e1e2f74dd673185870e365b8e28e15806cecf45a20f16bd",
+  "art_sha256": "2b3b4fa4ee729e6f3c056dcc69f21c077125a6e6eef7fc71ea61d3af0f70e6af",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14,
+      146.0,
+      995.4867424242425,
+      706.0
+    ],
+    "source": [
+      1489,
+      1056
+    ],
+    "scale": 0.6685606060606061
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Focused physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 912.6831555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Raise your anger 1 level. Physical Combat cards",
+      "baseline": 1108.3,
+      "width": 844.0740000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "cannot stop this attack. Banish after use.",
+      "baseline": 1167.3,
+      "width": 735.1470000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "F",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      73.9424,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      128.538,
+      1015.0,
+      17.934,
+      34.3
+    ],
+    "new_visible_bounds": [
+      73.9424,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "4235e85c8338a9b04dc3dfdb21802b7a1adb48d142412a8135f128352618be3b",
+      "sha256": "59c6b6a41e460d2886e5061d383ad224e8ceb4b1b5d5ef6c311c27fb237a685d",
+      "bytes": 1341450,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "17024f333ac5a4aaea119c21f02866449c4493d5f1259bd373115796036b2452",
+      "sha256": "fdf02d9a54d4303d1df054e8c82c807f0c53c77529423538cc0559254a2eb7b1",
+      "bytes": 3855020,
+      "native_png_pixel_match": true
+    }
+  }
+}

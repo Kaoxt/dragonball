@@ -1,0 +1,113 @@
+{
+  "id": "capsule-corp-power-pack-1-cp3-king-kai",
+  "number": "CP3",
+  "svg_sha256": "a8c736993bea6094ce4e3859068d8dd49f15ebe004ff3d28531ca4bcfd506b1c",
+  "art_sha256": "8358343a62d3ba6e817c65f119bb62919ae71ce6865c12710ebdcd778e50659c",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      71.84387254901961,
+      146.0,
+      585.5134350036311,
+      706.0
+    ],
+    "source": [
+      1142,
+      1377
+    ],
+    "scale": 0.5127087872185911
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 life cards. HIT: You may look at the",
+      "baseline": 1108.3,
+      "width": 818.8390000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "top 3 cards of your Life Deck, put 1 in your hand",
+      "baseline": 1167.3,
+      "width": 842.6039999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "and return the rest to the top. If you declared a",
+      "baseline": 1226.3,
+      "width": 833.784,
+      "icon_inline": false
+    },
+    {
+      "text": "Black Tokui-Waza, you may look at 5 instead.",
+      "baseline": 1285.3,
+      "width": 804.6779999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.515,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.11,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.515,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8ca09f5519b794460e887c0e495e1f9aa01501229759d64c80e1f14dd1665b8d",
+      "sha256": "f6443a67841f9d454d4ba2124b932b6f5ad1d7b79f94d54fc2fbb79aa39a0770",
+      "bytes": 1475002,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "060bb0e92d5306b51ce43b32c002b6860ba683aa4b478db935f2acd2790ff851",
+      "sha256": "f9a8083597cb4820b4f32e85b74d4829b5e1c53384279db367265046623108ce",
+      "bytes": 4702792,
+      "native_png_pixel_match": true
+    }
+  }
+}

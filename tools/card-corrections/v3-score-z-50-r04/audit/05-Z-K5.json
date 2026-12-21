@@ -1,0 +1,113 @@
+{
+  "id": "z-judge-k5-trunks-speedy-flight",
+  "number": "K5",
+  "svg_sha256": "b81773d1ac801c26ae30cc64785f508a992210c6d9a31151c5b23198537394bf",
+  "art_sha256": "f48b355d621ca1c0098b6f5960aad22f9b5d37e7b1fc1cf4aa1fb999d70c5dfe",
+  "placement": {
+    "window": [
+      14,
+      146,
+      1033,
+      706
+    ],
+    "art": [
+      14.0,
+      241.8210784313726,
+      1033.0,
+      610.1789215686274
+    ],
+    "source": [
+      1632,
+      964
+    ],
+    "scale": 0.6329656862745098
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +4 stages.",
+      "baseline": 1049.3,
+      "width": 754.9031555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "Empower 2. Lower your opponent's anger 2 levels.",
+      "baseline": 1108.3,
+      "width": 891.3099999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "If Trunks or Kid Trunks uses this, put a",
+      "baseline": 1167.3,
+      "width": 689.0380000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "Trunks or Kid Trunks Named card from your",
+      "baseline": 1226.3,
+      "width": 781.7950000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "discard pile into your hand. Banish after use.",
+      "baseline": 1285.3,
+      "width": 795.4659999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      152.832,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      207.379,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      152.832,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 0,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "989468e29997f82ed10027ff88745ff9ba10c3456f392d5412d8c815623c39a3",
+      "sha256": "ca9f07ba893a30155c698fe7f24501abcd8ea7d9dbffa62bc256c3e1ec4c9967",
+      "bytes": 1426468,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "371d45c09caa4be5b6ea80090b8be8f7e2aece2de39f50462a0d3fcf085b235a",
+      "sha256": "532e4a02dcf1b871e574e82c68af5e7ae2e5292f35631cb717285c68be38017d",
+      "bytes": 4234112,
+      "native_png_pixel_match": true
+    }
+  }
+}

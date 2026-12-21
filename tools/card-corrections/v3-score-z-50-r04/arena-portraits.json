@@ -1,0 +1,65 @@
+[
+  {
+    "character": "Bardock",
+    "fromCard": "capsule-corp-power-pack-2-cp23-bardock",
+    "source": "input/Artwork/43-Z-CP23.png",
+    "sourceSHA256": "f0a70bb7b3b1dd4c2fdb8df22b5173ae270d2debe9e88e373360292c8a62a945",
+    "native": "portraits/bardock.svg",
+    "path": "public/arena/portraits/bardock.webp",
+    "sha256": "57f467bcd6024c5e54a470603b044dfb90856341ad273cb9c19e12c6dc4b4495"
+  },
+  {
+    "character": "Future Gohan",
+    "fromCard": "capsule-corp-power-pack-1-cp12-future-gohan",
+    "source": "input/Artwork/32-Z-CP12.png",
+    "sourceSHA256": "fa65b7ed4925796ab5b0bd86f1dea4e2f21ad2ce6aa5347502ef3e5a01fd645b",
+    "native": "portraits/future-gohan.svg",
+    "path": "public/arena/portraits/future-gohan.webp",
+    "sha256": "72ff2b13877c14b2434bcd6d9949fcdba9180f6ed1abd8d48bb2ab9fd085750a"
+  },
+  {
+    "character": "Ginyu Force",
+    "fromCard": "capsule-corp-power-pack-1-cp15-ginyu-force",
+    "source": "input/Artwork/35-Z-CP15.png",
+    "sourceSHA256": "7a6239493deb450416716e0e2d4e5e67c6c0f3b3f68fffb005eaac8138968cb8",
+    "native": "portraits/ginyu-force.svg",
+    "path": "public/arena/portraits/ginyu-force.webp",
+    "sha256": "d10f3094bd39f5eea2d8cb49c7be52670f7cfae3a7db9fd41f2dd7b7948ce0fd"
+  },
+  {
+    "character": "Lord Slug",
+    "fromCard": "capsule-corp-power-pack-1-cp4-lord-slug",
+    "source": "input/Artwork/24-Z-CP4.png",
+    "sourceSHA256": "89216896bd350524841bcfdfc17648da728b5e33f848824d10b36a654e18ee5a",
+    "native": "portraits/lord-slug.svg",
+    "path": "public/arena/portraits/lord-slug.webp",
+    "sha256": "7bd44b95a25f3621a83f406b3d02fc4ef1431f8e3eed4e5383ef51f14de51b25"
+  },
+  {
+    "character": "Bubbles",
+    "fromCard": "capsule-corp-power-pack-2-cp18-bubbles",
+    "source": "input/Artwork/38-Z-CP18.png",
+    "sourceSHA256": "b2868310d5d43ae5bf6dd6d24ef468364bb04b6c6260173d0727370a0b63d2c7",
+    "native": "portraits/bubbles.svg",
+    "path": "public/arena/portraits/bubbles.webp",
+    "sha256": "1044ea46cd029ff54561d1ceee6ea3011503d24380bdb5e07a12cbdfc3d931c3"
+  },
+  {
+    "character": "Mighty Mask",
+    "fromCard": "capsule-corp-power-pack-2-cp20-mighty-mask",
+    "source": "input/Artwork/40-Z-CP20.png",
+    "sourceSHA256": "283a9057e247d46364b56abaf16ed54f67e88cef1841cb1c8c4321d2ff762664",
+    "native": "portraits/mighty-mask.svg",
+    "path": "public/arena/portraits/mighty-mask.webp",
+    "sha256": "ba4e704eed9a13413e91255dfe59e9b92e76a7f416977313f94c4b4e0ac50e28"
+  },
+  {
+    "character": "Meta-Cooler",
+    "fromCard": "capsule-corp-power-pack-2-cp25-meta-cooler",
+    "source": "input/Artwork/45-Z-CP25.png",
+    "sourceSHA256": "28c730adc17d4e72d6402c5123b8140dda12dae44015a4dec2ace97f6d5ee868",
+    "native": "portraits/meta-cooler.svg",
+    "path": "public/arena/portraits/meta-cooler.webp",
+    "sha256": "401e39aa74aa7bdd4830376bf847b89228526995fd2ab827cc9188448cf023af"
+  }
+]

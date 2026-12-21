@@ -1,0 +1,101 @@
+{
+  "id": "capsule-corp-power-pack-2-cp20-mighty-mask",
+  "number": "CP20",
+  "svg_sha256": "993136ad695dc50887f44d82e141b1cd5a78078c5d8bb5292fc56efb4c04a34f",
+  "art_sha256": "283a9057e247d46364b56abaf16ed54f67e88cef1841cb1c8c4321d2ff762664",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      99.69462599854756,
+      146.0,
+      585.5134350036311,
+      706.0
+    ],
+    "source": [
+      1142,
+      1377
+    ],
+    "scale": 0.5127087872185911
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your physical attacks deal +2 stages. While",
+      "baseline": 1049.3,
+      "width": 838.1767499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "the top card of your discard pile is a Red Style",
+      "baseline": 1108.3,
+      "width": 815.8009999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "card, all your attacks deal +2 life cards of damage.",
+      "baseline": 1167.3,
+      "width": 902.384,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      111.073,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      177.843,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      111.073,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ce9c3142b7433f3d1e6a3e8783b5a77822e21dd3db2ab09a3e922f85686d32ac",
+      "sha256": "515b3cb727b6cf81e2583e9e03f9d0500a114c9a5abbfcc8f7ee8b6982440994",
+      "bytes": 1622616,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "9db430d07ce24fb7638039b7ad8736ffff3bfb065c38ff6017a8e58ec391b62f",
+      "sha256": "15f81a05041a83786fd4f46bc870e24ef92bb2904877a18f524b61bf037efd72",
+      "bytes": 5064648,
+      "native_png_pixel_match": true
+    }
+  }
+}

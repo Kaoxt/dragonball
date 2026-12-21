@@ -78,6 +78,7 @@ test('eligible reviewed Hi-Techs render with each compatible printed Backer', ()
 test('the combined export audit verifies every reviewed finish, size and editable source', () => {
   const output = execFileSync(process.env.ARTWORK_PYTHON || 'python3',
     ['tools/deployment/check-artwork-batch.py','--reviewed-exports',directory,
+      '--before', 'tools/card-corrections/v3-score-z-50-r04/integration-files.json',
       '--before', 'tools/card-corrections/v3-score-z-78/integration-files.json',
       '--before', 'tools/card-corrections/v3-score-op60-r2/integration-files.json',
       '--before', 'tools/card-corrections/v3-score-z-gt-83/integration-files.json',

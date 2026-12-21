@@ -1,0 +1,107 @@
+{
+  "id": "capsule-corp-power-pack-1-cp11-future-gohan",
+  "number": "CP11",
+  "svg_sha256": "2a0d9add7104c6258dbc19b6d4e5c1f63885dc360be2a6f374bd7619a8428ec1",
+  "art_sha256": "2590e424eda379a8e39c30bcacfc9ba21b91117a043a22d1531b5441f4733d8a",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      132.47998220640568,
+      146.0,
+      562.7900355871886,
+      706.0
+    ],
+    "source": [
+      1120,
+      1405
+    ],
+    "scale": 0.502491103202847
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your physical attacks deal +2 stages. Each",
+      "baseline": 1049.3,
+      "width": 826.6617499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "turn, if the first card you draw with your Mastery",
+      "baseline": 1108.3,
+      "width": 863.87,
+      "icon_inline": false
+    },
+    {
+      "text": "is a Saiyan Style card, you may reveal it to draw",
+      "baseline": 1167.3,
+      "width": 851.571,
+      "icon_inline": false
+    },
+    {
+      "text": "1 additional card. Resolve your Mastery as usual.",
+      "baseline": 1226.3,
+      "width": 860.685,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      117.002,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      183.772,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      117.002,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "649440aa483664a62f9af3b1fda848aaf6e1aac4e3c9f91d4e5b6efdf166205c",
+      "sha256": "a0fafa3802644efa1e13fde0333e1432168aeefe0e7719048d3cb9726dd1344d",
+      "bytes": 1606172,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "309f8d6c9cd56a68e8cfb1f8009dc531b1e947b620cfdefb233cf28d4bd4f5d8",
+      "sha256": "c50ea7b96d7902265247ac68980c540b3c770ab973bc7e466e526ac49ac28804",
+      "bytes": 5086814,
+      "native_png_pixel_match": true
+    }
+  }
+}

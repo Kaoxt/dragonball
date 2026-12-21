@@ -1,0 +1,113 @@
+{
+  "id": "capsule-corp-power-pack-2-cp24-bardock",
+  "number": "CP24",
+  "svg_sha256": "75afe69edf195c521752ac6fb2a60b7a14cd3ffd1e216f6c5670d7340d2e331b",
+  "art_sha256": "1d5d96a77dfc8d45e20cb5015758280d47bc433a5282b1d7e30212630f7624d9",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      14.0,
+      145.99999999999994,
+      587.392,
+      706.0000000000001
+    ],
+    "source": [
+      1144,
+      1375
+    ],
+    "scale": 0.5134545454545455
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your opponent plays with their hand face up.",
+      "baseline": 1049.3,
+      "width": 860.86375,
+      "icon_inline": true
+    },
+    {
+      "text": "During your first Attacker Attacks phase",
+      "baseline": 1108.3,
+      "width": 719.369,
+      "icon_inline": false
+    },
+    {
+      "text": "each Combat, 1 of your Allies may take over",
+      "baseline": 1167.3,
+      "width": 772.632,
+      "icon_inline": false
+    },
+    {
+      "text": "Combat for Bardock. No other Ally may do",
+      "baseline": 1226.3,
+      "width": 740.3899999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "so unless Bardock is at 0 or 1 stage above 0.",
+      "baseline": 1285.3,
+      "width": 784.2449999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      99.8521,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      166.622,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      99.8521,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "eec0277dcfc04904c6e7dca8f877e65b7d8d8d9cf3105d2ffd60e1fcef0fb04a",
+      "sha256": "6f493219c1d08ac5fa277abe21c280e7fb9d4df31c6ee98d5eafcee2a83c4965",
+      "bytes": 1615688,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "67960e9b05192bf55d1145739209785a4c43d778203283e1218ee032fad5ba7e",
+      "sha256": "36406ee313056a137b98613231e57b9e9fe6b5cfd4a80076686cc8b4b96ca105",
+      "bytes": 5058106,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "androids-redemption-r4-android-16-the-machine",
+  "number": "R4",
+  "svg_sha256": "137aac5b8daba3e7baefa4b615367b7c1ffdc0523319d7de5298f8de111db380",
+  "art_sha256": "a1a7e6531cfa3030d630b33734a1b4a59b5205949fa1735458169c516dee2925",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      165.0737951807229,
+      146.0,
+      497.6024096385542,
+      706.0
+    ],
+    "source": [
+      1053,
+      1494
+    ],
+    "scale": 0.4725568942436412
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Whenever your opponent stops one of",
+      "baseline": 1049.3,
+      "width": 739.73575,
+      "icon_inline": true
+    },
+    {
+      "text": "your physical attacks, their MP loses 2 stages.",
+      "baseline": 1108.3,
+      "width": 822.906,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      160.147,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      226.72,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      160.147,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "df5b146807715807184453cf8a64b66248dc18353a7914496e4564710a85bc7e",
+      "sha256": "4bfaaa6d3cf9b60ea5d0f49cc4b04e3b775c605826cd115e6f0f5aff5699c03c",
+      "bytes": 1989556,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4b7acbeff1db737845d4e24bf7f8f0bd8425fa0c44e9d948c695bdd2e0a995f4",
+      "sha256": "dd6363799739e70458df006191aa819fce2c64f18a35cc5d35ad514491e06261",
+      "bytes": 6384320,
+      "native_png_pixel_match": true
+    }
+  }
+}

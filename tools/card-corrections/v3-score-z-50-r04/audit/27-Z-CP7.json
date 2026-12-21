@@ -1,0 +1,79 @@
+{
+  "id": "capsule-corp-power-pack-1-cp7-master-roshi",
+  "number": "CP7",
+  "svg_sha256": "b45b97d0df0a126b7b00f9be01bd75ee48c14de852fa35b6c5f72f7b269800dd",
+  "art_sha256": "b95315118f6c91b09bfff17205fa35f0f8d4e2a216adbacd4e1868c733b72fe2",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      59.71955555555556,
+      146.0,
+      609.2518518518518,
+      706.0
+    ],
+    "source": [
+      1165,
+      1350
+    ],
+    "scale": 0.522962962962963
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: When entering Combat, look at the",
+      "baseline": 1049.3,
+      "width": 759.402,
+      "icon_inline": false
+    },
+    {
+      "text": "top 6 cards of your Life Deck and return",
+      "baseline": 1108.3,
+      "width": 707.5110000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "them in any order. If you declared a Red",
+      "baseline": 1167.3,
+      "width": 707.462,
+      "icon_inline": false
+    },
+    {
+      "text": "Tokui-Waza, raise your anger 2 levels.",
+      "baseline": 1226.3,
+      "width": 680.463,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "7f6f99f53efbb160f18d3c14c383ccbeef209f77a4c666c644c9fc4c219a1e9a",
+      "sha256": "21fb9696f05ee87fa2309bf579f16286a49784c5104e424fcc74e31a8aa69223",
+      "bytes": 1575268,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "abf6d80d6dae9d46a6c0fb45f59c2b4381b5c788222fc24e7d73ab18a503832e",
+      "sha256": "d56f64c0a3d43fd223361c86e878e12c6f111180a0a7f0c4eee9186bda08c4d4",
+      "bytes": 4851056,
+      "native_png_pixel_match": true
+    }
+  }
+}

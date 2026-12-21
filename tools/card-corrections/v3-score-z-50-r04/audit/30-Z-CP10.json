@@ -1,0 +1,107 @@
+{
+  "id": "capsule-corp-power-pack-1-cp10-future-gohan",
+  "number": "CP10",
+  "svg_sha256": "f1418ad624b4194daec0d1b0468c7de1654a468a76ecfcd767e4d283ff640b3f",
+  "art_sha256": "fa08f80719b89189c6ebf74eb5e8ea67146f21eac5cbae9d747057d879d5f263",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      103.99169319022946,
+      146.0,
+      608.2783123612139,
+      706.0
+    ],
+    "source": [
+      1164,
+      1351
+    ],
+    "scale": 0.5225758697261288
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Defense Shield: Stop the first unstopped",
+      "baseline": 1049.3,
+      "width": 779.7687500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "physical attack against you each Combat. If you",
+      "baseline": 1108.3,
+      "width": 852.502,
+      "icon_inline": false
+    },
+    {
+      "text": "declared a Saiyan Tokui-Waza, you may have up",
+      "baseline": 1167.3,
+      "width": 856.6669999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "to 2 copies of any Saiyan Style Drill in play at once.",
+      "baseline": 1226.3,
+      "width": 901.3059999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "D",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      140.547,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      208.296,
+      1015.0,
+      19.306,
+      34.3
+    ],
+    "new_visible_bounds": [
+      140.547,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f10d75c8bb06d0b8f5ab7b650643a671ca34a1602b3a8b443d8e77e6c5948011",
+      "sha256": "8fdfecfee4a4e79f2b6dc2d9d8554e83a8df448b0222b13bae61886538595484",
+      "bytes": 1598502,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "652dda0e58c11f702ff02ced8abcebbbb12d45d864696bdf2a9b7a0c500b5541",
+      "sha256": "ca9265567893f2e6e7d45cff47e61cb60dfce99328c5a9501026f3c2252e1f36",
+      "bytes": 5056482,
+      "native_png_pixel_match": true
+    }
+  }
+}

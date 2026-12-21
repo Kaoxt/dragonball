@@ -1,0 +1,101 @@
+{
+  "id": "z-judge-k2-king-kai",
+  "number": "K2",
+  "svg_sha256": "bbed902fd48fc83957a74d2077e89510d6a31f506a8ab53e44a64a37ee6cf65f",
+  "art_sha256": "ef8090a635e2735cf64e862ccc460536ca47bbc9bd75692749988dc6f4ac0c62",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      14.0,
+      204.8565279770445,
+      799.75,
+      647.1434720229555
+    ],
+    "source": [
+      1394,
+      1128
+    ],
+    "scale": 0.5737087517934003
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +2 stages.",
+      "baseline": 1049.3,
+      "width": 752.6491555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "If you declared a Black Tokui-Waza, you may",
+      "baseline": 1108.3,
+      "width": 796.0539999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "use this power to stop an energy attack instead.",
+      "baseline": 1167.3,
+      "width": 858.921,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.959,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.506,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.959,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a2aa5eec237fa6c0e9e63ac11453dddcf43a7f506deddee71483ba6f3527e028",
+      "sha256": "42fc06110e227a3ae6defa00a3d4ab3b533eab44d4f58b99803daf8ce454b503",
+      "bytes": 1236654,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c8cc6c41a3674bd749164e082ae74074ea659bf0b7af176f26c81d266c42210c",
+      "sha256": "a58912880068ea8ce7237377c1c9cd7e1981c3f9330d95ffb4f1b1526b8bce05",
+      "bytes": 3882004,
+      "native_png_pixel_match": true
+    }
+  }
+}

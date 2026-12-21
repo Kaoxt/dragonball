@@ -1,0 +1,101 @@
+{
+  "id": "z-judge-k3-king-kai",
+  "number": "K3",
+  "svg_sha256": "f93e3940c8ada704a29708058b94a999220c8d96417ecd0a13f93d519af06c5f",
+  "art_sha256": "78c2be492f0d4de279005523b72d6cfb4364483ed2f5d20b59c517fd440dab6c",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      130.35186671575843,
+      146.0,
+      602.5434462444772,
+      706.0
+    ],
+    "source": [
+      1159,
+      1358
+    ],
+    "scale": 0.5198821796759941
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your first energy attack each Combat costs 2",
+      "baseline": 1049.3,
+      "width": 871.64375,
+      "icon_inline": true
+    },
+    {
+      "text": "fewer stages. If you declared a Black Tokui-Waza,",
+      "baseline": 1108.3,
+      "width": 889.7420000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "your energy attacks deal +2 life cards of damage.",
+      "baseline": 1167.3,
+      "width": 881.951,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      94.0946,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      160.864,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      94.0946,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0b37f3dd89c3a22155a4c755ce18d632086725fa1b5ed59034536e373fbe891f",
+      "sha256": "4cdbc9fde947ba2e54f028130859a996e7db3a534391bc1f9ea12d0b4445a8d9",
+      "bytes": 1214190,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ad86b01425ef76f340b024f12d594e7d0ae457392a28aa9bd090760270b024b4",
+      "sha256": "0f136ff70911c5d2cf6e67e887387f2da7c2b7fc15b0060a85229aedef034a32",
+      "bytes": 3823538,
+      "native_png_pixel_match": true
+    }
+  }
+}

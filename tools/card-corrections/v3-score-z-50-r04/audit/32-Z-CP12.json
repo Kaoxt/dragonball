@@ -1,0 +1,107 @@
+{
+  "id": "capsule-corp-power-pack-1-cp12-future-gohan",
+  "number": "CP12",
+  "svg_sha256": "48604d3cd6d63c9992eb6d208492437819cf9c6346e948e1fcc156b054a18db2",
+  "art_sha256": "fa65b7ed4925796ab5b0bd86f1dea4e2f21ad2ce6aa5347502ef3e5a01fd645b",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      14.0,
+      146.0,
+      550.8788732394366,
+      706.0
+    ],
+    "source": [
+      1108,
+      1420
+    ],
+    "scale": 0.4971830985915493
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your attacks deal +2 stages. If you",
+      "baseline": 1049.3,
+      "width": 681.47475,
+      "icon_inline": true
+    },
+    {
+      "text": "declared a Saiyan Tokui-Waza, draw a card",
+      "baseline": 1108.3,
+      "width": 768.81,
+      "icon_inline": false
+    },
+    {
+      "text": "when entering Combat and damage from your",
+      "baseline": 1167.3,
+      "width": 810.901,
+      "icon_inline": false
+    },
+    {
+      "text": "successful attacks cannot be prevented.",
+      "baseline": 1226.3,
+      "width": 726.1800000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      189.694,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      256.463,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      189.694,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0f625da502b8b7c6ebba446f0a5217386cca0cc05bc6cb959f9816e60590a76f",
+      "sha256": "f10640e1ba36dfc28d4dcd69ed12d4e9e2fd4246d531df26399ba4028d551bfa",
+      "bytes": 1571262,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "4ad2f355152dee72e9df14db9079cf7174ef026dbe5357d55047f764efd8b899",
+      "sha256": "2d42759fbff40c56624e811ff55fed613c072ecbd2e49cafccf191e3c7172933",
+      "bytes": 4717098,
+      "native_png_pixel_match": true
+    }
+  }
+}

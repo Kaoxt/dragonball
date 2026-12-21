@@ -1,0 +1,101 @@
+{
+  "id": "androids-redemption-r2-krillin-the-hero",
+  "number": "R2",
+  "svg_sha256": "d761c835cb8de0e9baf5432a5a962de1d63826bf0b8be36f0497304c439c120e",
+  "art_sha256": "0670cb9dac469e03e536ad7ce71b1d5152f994539a9b06e76338d8f64c9e28a5",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      165.0737951807229,
+      146.0,
+      497.6024096385542,
+      706.0
+    ],
+    "source": [
+      1053,
+      1494
+    ],
+    "scale": 0.4725568942436412
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages.",
+      "baseline": 1049.3,
+      "width": 613.5381555438594,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 life cards. You may",
+      "baseline": 1108.3,
+      "width": 539.2450000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "use this power twice per Combat.",
+      "baseline": 1167.3,
+      "width": 593.586,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      223.515,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      278.11,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      223.515,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "0db7bb2541e3d55e5deeb0921b9eb5d7281d12c49df4ac69b58e54588f6a0760",
+      "sha256": "3a8ede5318711ff11fc5ba4df56f6917007a0a1d3e9667f8b453c2177cdf2404",
+      "bytes": 2191250,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "722488ced149caf05217d20c1caac3c9cb2f51e5fb4f6b4eb440c052a4daf23d",
+      "sha256": "b113023155438693791366c55ef2510f3c03639f6b4214ec0fa2620f13c8bccb",
+      "bytes": 7106724,
+      "native_png_pixel_match": true
+    }
+  }
+}

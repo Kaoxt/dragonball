@@ -1,0 +1,101 @@
+{
+  "id": "androids-redemption-r17-android-19-refreshed",
+  "number": "R17",
+  "svg_sha256": "9945fb3d54620fa98c62eeca84ec7e760ef57ce7e1f9610527698b9a8cd8ea09",
+  "art_sha256": "711a120e9e9eb832a2ad51e2f3d46240bb94599659b82b2fbdb974d0201f910f",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      209.35147601476012,
+      145.99999999999994,
+      604.3985239852399,
+      706.0000000000001
+    ],
+    "source": [
+      1160,
+      1355
+    ],
+    "scale": 0.5210332103321034
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "For each life card of damage",
+      "baseline": 1049.3,
+      "width": 574.7037500000001,
+      "icon_inline": true
+    },
+    {
+      "text": "Android 19 deals with a successful",
+      "baseline": 1108.3,
+      "width": 608.972,
+      "icon_inline": false
+    },
+    {
+      "text": "energy attack, Android 19 gains 1 stage.",
+      "baseline": 1167.3,
+      "width": 700.504,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "F",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      242.81,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      310.559,
+      1015.0,
+      17.934,
+      34.3
+    ],
+    "new_visible_bounds": [
+      242.81,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "aa3e31ad5b4eb0f2f5e05f4fc6f1aad553fe508064f1110358680c8ebe90a75c",
+      "sha256": "bd7bd33bcb8041cef0e0660947c9fb0fb6e54c1931902088b76a8524e4f719a4",
+      "bytes": 1537452,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "09da86a7ab4480703bb2fdb0b39de3fcb4eb95454403f532d0968a6333d377d4",
+      "sha256": "b5d0749c29a1130e13dffbd1c3da53c0db465137fab76b6392c25bd70384ccbe",
+      "bytes": 4764512,
+      "native_png_pixel_match": true
+    }
+  }
+}

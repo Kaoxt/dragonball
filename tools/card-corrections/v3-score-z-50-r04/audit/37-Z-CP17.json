@@ -1,0 +1,107 @@
+{
+  "id": "capsule-corp-power-pack-2-cp17-bubbles",
+  "number": "CP17",
+  "svg_sha256": "150fb3aee0d90d8d500660a1838341271711ab69de268ffa2455043a2c6c951c",
+  "art_sha256": "bb1dc4c613cf19423b1d522db1cb097ae958519aeb5aa03d00898954b30aa691",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      93.40850146198832,
+      146.0,
+      593.4941520467836,
+      706.0
+    ],
+    "source": [
+      1150,
+      1368
+    ],
+    "scale": 0.5160818713450293
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Tuff Enuff only. Speediness. Whenever",
+      "baseline": 1049.3,
+      "width": 753.40175,
+      "icon_inline": true
+    },
+    {
+      "text": "you hit with a Tuff Enuff only card, choose",
+      "baseline": 1108.3,
+      "width": 750.5820000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "3 Tuff Enuff only cards in your discard",
+      "baseline": 1167.3,
+      "width": 680.316,
+      "icon_inline": false
+    },
+    {
+      "text": "pile and shuffle them into your Life Deck.",
+      "baseline": 1226.3,
+      "width": 729.0219999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "S",
+    "capital_glyph_index": 14,
+    "previous_visible_bounds": [
+      437.964,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      504.881,
+      1014.61,
+      19.257,
+      35.084
+    ],
+    "new_visible_bounds": [
+      437.964,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.005100000000084037,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "b52e969aad2767beca2379413f05f59d8dc35980ddaf9ed1e61f91b47a453023",
+      "sha256": "434215e4af724d2de14f1a7e97868e7c8da0f65d6832da0ed599c1bf8f29f43d",
+      "bytes": 1501048,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ffd0d63f30fdff00c0b9f0c0206feb71b413f37e6a9d45297a8279b09020c9ae",
+      "sha256": "5570752d45136ead9e6f39f20948c5efe3d544625138a983c2642e5ff80b2172",
+      "bytes": 4860230,
+      "native_png_pixel_match": true
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "capsule-corp-power-pack-2-cp22-bardock",
+  "number": "CP22",
+  "svg_sha256": "6430d0f346ec9711995c43cd2182d3fedb8d2c7d00bed059c8a9acaacca03c9c",
+  "art_sha256": "c76b63e14462d8d2267a7822eafca5da8567e42dc06fc5bf30c475228fb7c9ad",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      14.0,
+      146.0,
+      584.1522842639595,
+      706.0
+    ],
+    "source": [
+      1141,
+      1379
+    ],
+    "scale": 0.5119651921682379
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your opponent plays with their hand face up.",
+      "baseline": 1049.3,
+      "width": 860.86375,
+      "icon_inline": true
+    },
+    {
+      "text": "Once per Combat during your Attacker",
+      "baseline": 1108.3,
+      "width": 679.777,
+      "icon_inline": false
+    },
+    {
+      "text": "Attacks phase, if you have an Ally in play,",
+      "baseline": 1167.3,
+      "width": 735.8820000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "you may discard a card from your hand to",
+      "baseline": 1226.3,
+      "width": 743.2810000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "draw a card and raise your anger 1 level.",
+      "baseline": 1285.3,
+      "width": 718.3890000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      99.8521,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      166.622,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      99.8521,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8e16691f7da98e351a1a232f4bf7510efd1ef012fe43f7641508eab77bb715c1",
+      "sha256": "c2b2566d73d8f20257822c20cd36629daab83d477bd3de3be124575c8c2221f5",
+      "bytes": 1564714,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e8102869b6a17831643f1f1db33a49bc6eaa607dc723bb597bf8b877fc8ed17b",
+      "sha256": "73e0a3e5cc49e33c58f28c81ead607fd436fe748df1ec1926584b3d803e39c09",
+      "bytes": 4728648,
+      "native_png_pixel_match": true
+    }
+  }
+}

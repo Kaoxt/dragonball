@@ -1,0 +1,79 @@
+{
+  "id": "androids-redemption-r7-android-18",
+  "number": "R7",
+  "svg_sha256": "d1284289f1610e11457a98bb0244e2d977c35eb5d53f56379687b30bf5f7c13f",
+  "art_sha256": "13475830f8be4d0feaebc7e7003f8b5ac65573e4abefede6971d3b645fd3b791",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      14.0,
+      146.0,
+      497.6024096385542,
+      706.0
+    ],
+    "source": [
+      1053,
+      1494
+    ],
+    "scale": 0.4725568942436412
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Choose 1 Ally in play, or up to 2 if you",
+      "baseline": 1049.3,
+      "width": 799.9249999999998,
+      "icon_inline": false
+    },
+    {
+      "text": "have \"The Car\" in play. For the rest of Combat,",
+      "baseline": 1108.3,
+      "width": 822.9549999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "your opponent cannot redirect damage to",
+      "baseline": 1167.3,
+      "width": 738.675,
+      "icon_inline": false
+    },
+    {
+      "text": "those Allies and they cannot take over Combat.",
+      "baseline": 1226.3,
+      "width": 837.067,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "57862be0558b037c5b4fd82cbc4aa6ab8543a6d85ea5a202ab72105b3a8dbcbb",
+      "sha256": "063204506e55c0e86eae35a9c57aa8a305b50a4d7498d0953e3d76656effffbf",
+      "bytes": 2213736,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "1db72bc6edfd9fee6e8a0b7acc00f4c3b1715395cb6652ee78e0dfc444d3ca69",
+      "sha256": "01429d950a313840d12dcc0515e678d254680e0f2fea5c0fa948f421d4d2bebe",
+      "bytes": 7219888,
+      "native_png_pixel_match": true
+    }
+  }
+}

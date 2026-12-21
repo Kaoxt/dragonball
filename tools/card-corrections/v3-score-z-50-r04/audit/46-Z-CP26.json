@@ -1,0 +1,113 @@
+{
+  "id": "capsule-corp-power-pack-2-cp26-meta-cooler",
+  "number": "CP26",
+  "svg_sha256": "3f16e06ae7ff430830b31ab789529fd05919d295f5bbd70a58e73a067fcee699",
+  "art_sha256": "8587c1658b4f391596868623497aedb3e76759c7da7ea4a96ffae534c56013df",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      106.02635869565215,
+      146.0,
+      583.2173913043479,
+      706.0
+    ],
+    "source": [
+      1140,
+      1380
+    ],
+    "scale": 0.5115942028985507
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When your Drill increases the stage",
+      "baseline": 1049.3,
+      "width": 695.63575,
+      "icon_inline": true
+    },
+    {
+      "text": "or life card damage of your attack, add",
+      "baseline": 1108.3,
+      "width": 693.154,
+      "icon_inline": false
+    },
+    {
+      "text": "2 to that increase. When you perform a",
+      "baseline": 1167.3,
+      "width": 693.2030000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "physical attack with a Blue Style card on",
+      "baseline": 1226.3,
+      "width": 720.9860000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "top of your discard pile, gain 3 stages.",
+      "baseline": 1285.3,
+      "width": 678.8950000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      182.344,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      248.917,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      182.344,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bb34ae8ae4f98a5f63c2a04e5ec6d96eeae6a12097aa7d0b8b0a5ebf1a19875a",
+      "sha256": "f1f04ba9956a2da698bb599d0b2359177c05c2533c2581caa0c5f3538a4a6f95",
+      "bytes": 1451474,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "214c9ee6cf799cfaeb101fe3d17644f20d288b084af22406a29d5998ac22610f",
+      "sha256": "335e212b53b7b2cbe7528a545c660cac06f2ae7fde7e98680b133ba81b747ba2",
+      "bytes": 4603228,
+      "native_png_pixel_match": true
+    }
+  }
+}

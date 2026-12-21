@@ -1,0 +1,95 @@
+{
+  "id": "capsule-corp-power-pack-1-cp15-ginyu-force",
+  "number": "CP15",
+  "svg_sha256": "22028fe80ce8e6a9cc39b35ff96a0df752fd071def569ad98c8465c5043dac4b",
+  "art_sha256": "7a6239493deb450416716e0e2d4e5e67c6c0f3b3f68fffb005eaac8138968cb8",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      187.70269623484367,
+      146.0,
+      452.34460753031266,
+      706.0
+    ],
+    "source": [
+      1004,
+      1567
+    ],
+    "scale": 0.4505424377791959
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your physical attacks",
+      "baseline": 1049.3,
+      "width": 452.39975000000004,
+      "icon_inline": true
+    },
+    {
+      "text": "deal +4 stages of damage.",
+      "baseline": 1108.3,
+      "width": 467.85200000000003,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      303.717,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      370.486,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      303.717,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "f3bb1c401b96232a1dea59915d0f65b6cd3fecf41406e44aa6f89dc89a5a2074",
+      "sha256": "5d02c5bd7713ca5a25c171e04999e1bf8840769a2eaeb1ec49fded38f5ebfa3a",
+      "bytes": 1497608,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f04e8bd32e79d8cb8fc6af0fbc9f6346678b5f69dc9571cf4bd3eeffd8bc9c3c",
+      "sha256": "6a4acefaa279f9a7cbd52a352077572802da4417a81fb321b46bb8de8a9d409b",
+      "bytes": 4823384,
+      "native_png_pixel_match": true
+    }
+  }
+}

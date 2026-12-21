@@ -2,6 +2,12 @@
 // Index 0 is zero; index 1 is the first printed power stage above zero.
 // Practice placeholders deliberately use the chart of their displayed artwork.
 const charts = {
+  "z-judge-k1-king-kai": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
+  "z-judge-k2-king-kai": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
+  "z-judge-k3-king-kai": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
+  "capsule-corp-power-pack-1-cp1-king-kai": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
+  "capsule-corp-power-pack-1-cp2-king-kai": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
+  "capsule-corp-power-pack-1-cp3-king-kai": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
   "capsule-corp-power-pack-2-cp31-king-kai-the-mentor": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
   "colossal-redemption-cr1-mr-popo": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],
   "colossal-redemption-cr2-mr-popo": [0, "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z", "Z"],

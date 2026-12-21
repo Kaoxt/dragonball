@@ -1,0 +1,101 @@
+{
+  "id": "androids-redemption-r16-android-18-the-survivor",
+  "number": "R16",
+  "svg_sha256": "fa635d958f13cb3e3e891cc689d627d8120f190d780f17e9322a19f64c1c21cb",
+  "art_sha256": "f39bccc6fe7f3df9ae77fd319f1e20c5104f8fc8ecc2a470a59fafd887edfc00",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      218.87005856515373,
+      145.99999999999994,
+      594.8799414348463,
+      706.0000000000001
+    ],
+    "source": [
+      1151,
+      1366
+    ],
+    "scale": 0.5168374816983895
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 1 stage.",
+      "baseline": 1049.3,
+      "width": 585.8041555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 5 life cards. If \"The Car\" is in play,",
+      "baseline": 1108.3,
+      "width": 768.9079999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "you may perform this attack twice per Combat.",
+      "baseline": 1167.3,
+      "width": 838.684,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      237.382,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      291.977,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      237.382,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cc3c2a2bbf85e2a0521997a4577a46258a2e8e909aab0d516d87f82b9048e8b8",
+      "sha256": "e6ee6a6795a428bf850ed188cd00068ef62475ecb1f07f8c987b4801bcb66097",
+      "bytes": 1633734,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "44635defc5360153d6e0467ac98c2d0db893a2b8db4e3ee602d11cb90a605c37",
+      "sha256": "eb7ca4fa253cf8bf2067d1eb50a0381eb12d893faab640ab47bcce1d84287cdb",
+      "bytes": 5052426,
+      "native_png_pixel_match": true
+    }
+  }
+}

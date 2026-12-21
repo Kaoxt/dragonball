@@ -1,0 +1,113 @@
+{
+  "id": "capsule-corp-power-pack-2-cp25-meta-cooler",
+  "number": "CP25",
+  "svg_sha256": "ee9f15c2f44376f1462df7255453db76dc03c73b4f158294328bf517ddf418f2",
+  "art_sha256": "28c730adc17d4e72d6402c5123b8140dda12dae44015a4dec2ace97f6d5ee868",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      116.83355119825706,
+      146.0,
+      585.5134350036311,
+      706.0
+    ],
+    "source": [
+      1142,
+      1377
+    ],
+    "scale": 0.5127087872185911
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When a Drill, Event, Physical Combat or",
+      "baseline": 1049.3,
+      "width": 759.2377499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "Energy Combat card boosts your attack's stage",
+      "baseline": 1108.3,
+      "width": 841.1340000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "or life card damage, add 1 to that bonus. If a Blue",
+      "baseline": 1167.3,
+      "width": 865.193,
+      "icon_inline": false
+    },
+    {
+      "text": "Style card tops your discard pile, your opponent's",
+      "baseline": 1226.3,
+      "width": 879.4520000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "card effects cannot remove your Drills from play.",
+      "baseline": 1285.3,
+      "width": 876.267,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      150.067,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      216.641,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      150.067,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "67155cb04f420582b40893f1ac4aae69eca835ec74b39df10372b0d4b901ec76",
+      "sha256": "0e73afbac30cf2f5114c94f3d07b49976f554673e9ffc3631216efd86bc36cd8",
+      "bytes": 1400748,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "ec4ba6ce14113087413004db2c5c1cd0f79cb0ece0b1bce38af7714c3c807561",
+      "sha256": "bbb764239e0340a267ca7c201ae63c29a5d302b77d82a09cc9325778b2bfe42c",
+      "bytes": 4450870,
+      "native_png_pixel_match": true
+    }
+  }
+}

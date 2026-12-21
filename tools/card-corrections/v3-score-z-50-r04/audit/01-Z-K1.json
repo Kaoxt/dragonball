@@ -1,0 +1,107 @@
+{
+  "id": "z-judge-k1-king-kai",
+  "number": "K1",
+  "svg_sha256": "c1a6ed0cbee430a292d30fa9215c1bb2d57d73bad17a9cd0fa8d185d89b47d9b",
+  "art_sha256": "ce897803ed714348586c8593a9a9929a8cf4cd6f44bc7d673ac9d93e4915fde9",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      14.0,
+      146.1514981273408,
+      799.75,
+      705.6970037453184
+    ],
+    "source": [
+      1335,
+      1178
+    ],
+    "scale": 0.599063670411985
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 1 stage.",
+      "baseline": 1049.3,
+      "width": 585.8041555438593,
+      "icon_inline": true
+    },
+    {
+      "text": "DAMAGE: 4 life cards. HIT: If you declared",
+      "baseline": 1108.3,
+      "width": 733.3340000000002,
+      "icon_inline": false
+    },
+    {
+      "text": "a Black Tokui-Waza, your opponent",
+      "baseline": 1167.3,
+      "width": 627.788,
+      "icon_inline": false
+    },
+    {
+      "text": "discards a card from their hand.",
+      "baseline": 1226.3,
+      "width": 573.1040000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      237.382,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      291.977,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      237.382,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "69bb777d5194946ca8e61c0d0cee6e27448230ae996489b5eb095dccd71f0546",
+      "sha256": "a893b17716fa0bf59f930324c3c768f721b55e2ab32ada7a3905aa9d1a49477f",
+      "bytes": 1283788,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "e80bf0c3846f55f9788b16aab61629d802b086b25e3f453b1104992bde903cc6",
+      "sha256": "3456ee82eadacb891b14753e8d0666e2e4810144e44ded5152f3345ec3331587",
+      "bytes": 3960758,
+      "native_png_pixel_match": true
+    }
+  }
+}

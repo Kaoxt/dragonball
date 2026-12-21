@@ -1,0 +1,107 @@
+{
+  "id": "capsule-corp-power-pack-1-cp9-master-roshi",
+  "number": "CP9",
+  "svg_sha256": "4ec04f0a6c0e81d46443e3644d40047338685b1e47f691b322b483db21d75f61",
+  "art_sha256": "fcf37c3a8c307b85a4b284deb6c6801c2ed32a9713618d87dccc3ab7a4fb3226",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      14.0,
+      146.0,
+      742.3679476696648,
+      706.0
+    ],
+    "source": [
+      1286,
+      1223
+    ],
+    "scale": 0.5772690106295993
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "During your Power Up Step, your Allies gain",
+      "baseline": 1049.3,
+      "width": 829.16075,
+      "icon_inline": true
+    },
+    {
+      "text": "1 extra stage. If you declared a Red Tokui-Waza,",
+      "baseline": 1108.3,
+      "width": 852.7470000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "they gain 2 extra stages instead and their attacks",
+      "baseline": 1167.3,
+      "width": 886.018,
+      "icon_inline": false
+    },
+    {
+      "text": "deal +1 life card, even when they control Combat.",
+      "baseline": 1226.3,
+      "width": 869.7499999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "D",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      115.753,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      183.502,
+      1015.0,
+      19.306,
+      34.3
+    ],
+    "new_visible_bounds": [
+      115.753,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "d5aef17dbd1e938bfeb6f1e5e732d70ddf82e7637d774c8a939fe806ace751d2",
+      "sha256": "d7d50db272a33b2b714b7df7b45a1c65d047b2c527e5e375e35da7e834f02024",
+      "bytes": 1630958,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "3634777ae34ef47a273ce14111c2ccc3767829929e2f4347505be7ba784ec307",
+      "sha256": "ffa06a3e70a24dd1cbee0a85b9c14d4be71751f8e592a266f3126f47bb6ccef1",
+      "bytes": 4937296,
+      "native_png_pixel_match": true
+    }
+  }
+}

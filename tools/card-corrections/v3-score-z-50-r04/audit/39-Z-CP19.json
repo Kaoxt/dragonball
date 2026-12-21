@@ -1,0 +1,107 @@
+{
+  "id": "capsule-corp-power-pack-2-cp19-mighty-mask",
+  "number": "CP19",
+  "svg_sha256": "cadd15c2767462f924746170b31eed3ff6f69ff359b508c1149bae419d908f87",
+  "art_sha256": "65e6b6536c3fd3a3b97ba1476a245b8577818c04b0a76451cd743e0db5ece171",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      14.0,
+      145.99999999999994,
+      587.392,
+      706.0000000000001
+    ],
+    "source": [
+      1144,
+      1375
+    ],
+    "scale": 0.5134545454545455
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +3 stages.",
+      "baseline": 1049.3,
+      "width": 752.5511555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If the top card of your discard pile is a Red",
+      "baseline": 1108.3,
+      "width": 753.326,
+      "icon_inline": false
+    },
+    {
+      "text": "Style card, this attack is focused, raise your",
+      "baseline": 1167.3,
+      "width": 784.8820000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "anger 1 level and Mighty Mask gains 4 stages.",
+      "baseline": 1226.3,
+      "width": 802.424,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      154.008,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.555,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      154.008,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "2e167d342589ece9f90a8ab09fa13843e4ed89870fcf9964b76a9fb4d6e0658b",
+      "sha256": "5e993f503dd0d1cae60d2d50f45ae44e01549b40a24d253fa6a0bb0da03e77c7",
+      "bytes": 1537646,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "b5e3cb9f7a916e34cc1bbd75583ea434a5fed113aa363a8722cc60558cdeb68f",
+      "sha256": "9c032c5f1bdecd0ef54024b5c76ac82344a4f9ca6227bf3edc2efad646d3a5ef",
+      "bytes": 4884932,
+      "native_png_pixel_match": true
+    }
+  }
+}

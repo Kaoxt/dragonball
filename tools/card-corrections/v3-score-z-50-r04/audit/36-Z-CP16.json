@@ -1,0 +1,107 @@
+{
+  "id": "capsule-corp-power-pack-2-cp16-bubbles",
+  "number": "CP16",
+  "svg_sha256": "da24eef7a1192e0e7d4d28176eb4ce9e87d94064e4c36bd8f608f3dea6b7bcba",
+  "art_sha256": "beaeb888f9d51863ecc43fb26f4870693bb06e60304b470c37bdb5faf2fc83a2",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      66.61849053168245,
+      146.0,
+      589.2760378732702,
+      706.0
+    ],
+    "source": [
+      1146,
+      1373
+    ],
+    "scale": 0.5142024763292061
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Tuff Enuff only. When you hit with a Tuff Enuff",
+      "baseline": 1049.3,
+      "width": 887.3677499999999,
+      "icon_inline": true
+    },
+    {
+      "text": "only card, name a card other than a Dragon Ball.",
+      "baseline": 1108.3,
+      "width": 854.0699999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Your opponent searches their Life Deck",
+      "baseline": 1167.3,
+      "width": 701.974,
+      "icon_inline": false
+    },
+    {
+      "text": "for 1 copy of that card and discards it.",
+      "baseline": 1226.3,
+      "width": 674.583,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 14,
+    "previous_visible_bounds": [
+      371.31,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      437.883,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      371.31,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "cd892dd333bdfee6d72569be0b998ebd57fad6623e27f1617b31545151afbbcc",
+      "sha256": "902dec215df021853ba0b21fa579be274b65f1c05dc8df7232aaf9bbb4a65b33",
+      "bytes": 1622928,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a40de4ae63a10f5c5823b97d5f42dd3110eba6101a8fbfac71b1ab99c8f8ca16",
+      "sha256": "7a33c270a7f1cb8bc914c6282ec33e382f6caa82071059889856d78d1b9aea6e",
+      "bytes": 5172392,
+      "native_png_pixel_match": true
+    }
+  }
+}

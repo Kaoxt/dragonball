@@ -1,0 +1,107 @@
+{
+  "id": "capsule-corp-power-pack-1-cp2-king-kai",
+  "number": "CP2",
+  "svg_sha256": "e28223cfda58381c499d6128d207f772e36b9a0dff2d6c5a40aa20362ecb6104",
+  "art_sha256": "8c212462a1fcdc831f9ea744fba88aaaf08e115c5454dc2d4b1cd1fa4147fded",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      14.0,
+      146.0,
+      586.452034883721,
+      706.0
+    ],
+    "source": [
+      1143,
+      1376
+    ],
+    "scale": 0.5130813953488372
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Energy attack costing 2 stages, or 0 if you",
+      "baseline": 1049.3,
+      "width": 801.5021555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "have 3 or more anger. DAMAGE: 4 life cards.",
+      "baseline": 1108.3,
+      "width": 777.091,
+      "icon_inline": false
+    },
+    {
+      "text": "If you declared a Black Tokui-Waza,",
+      "baseline": 1167.3,
+      "width": 636.51,
+      "icon_inline": false
+    },
+    {
+      "text": "you may stop a physical attack instead.",
+      "baseline": 1226.3,
+      "width": 706.0410000000002,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "E",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      129.68,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      184.275,
+      1015.0,
+      17.983,
+      34.3
+    ],
+    "new_visible_bounds": [
+      129.68,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": 0,
+    "center_error": 0.0,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "985681af1ab59aa057eb5e4b1ad57697466e01cf7a29a96fc83432907b68bf09",
+      "sha256": "38967b7aa2c6bb924efdb689d3f24c78c1ebb8670092a8d0dbc912d61257586f",
+      "bytes": 1281082,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "42faec0e953b1188f662c7b0e9b6f061f3fefae41f4639c3adc361c9bd10aeb3",
+      "sha256": "889a9fda288bb4f4b6d9b0d84c414b5e2e91da3aa05582e371e2a906b8aa23fb",
+      "bytes": 3986854,
+      "native_png_pixel_match": true
+    }
+  }
+}

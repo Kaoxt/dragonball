@@ -1,0 +1,67 @@
+{
+  "id": "capsule-corp-power-pack-1-cp4-lord-slug",
+  "number": "CP4",
+  "svg_sha256": "aef50edda2f440452681f57db46b66e40a79e2758a47542a15d8fb80a0187082",
+  "art_sha256": "89216896bd350524841bcfdfc17648da728b5e33f848824d10b36a654e18ee5a",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      43.85130519480519,
+      146.0,
+      468.06883116883114,
+      706.0
+    ],
+    "source": [
+      1021,
+      1540
+    ],
+    "scale": 0.4584415584415584
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 2
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: If you control 3 or more Dragon Balls",
+      "baseline": 1049.3,
+      "width": 795.809,
+      "icon_inline": false
+    },
+    {
+      "text": "of the same set, advance 1 personality level.",
+      "baseline": 1108.3,
+      "width": 786.597,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "28258354a96810f65939aaa37855a3620c368d38e6c6001a54990d0bc01987b3",
+      "sha256": "d1ef9f4adee91529430fb4c24cd81b3040481d21c0d50a94296ed33ea8005f31",
+      "bytes": 1481512,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "df37ee654191b72085cbbce9d55880100479947101fcc57640f772e0b6fad930",
+      "sha256": "c43b31b4de892062145fcc19687523a372bcc67eac11b325648cf7167b49062a",
+      "bytes": 4712844,
+      "native_png_pixel_match": true
+    }
+  }
+}

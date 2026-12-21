@@ -1,0 +1,113 @@
+{
+  "id": "capsule-corp-power-pack-1-cp6-lord-slug",
+  "number": "CP6",
+  "svg_sha256": "833a1a4af3816fa9b46b98bc23640074c81a1f9c4519fc345e396369a0663c96",
+  "art_sha256": "d7cabc06193f7ad1820e23c666e4c5996d1c779b3bb0f6c3a284d2d4bb87eb03",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      26.261193265007318,
+      145.99999999999994,
+      595.3967789165447,
+      706.0000000000001
+    ],
+    "source": [
+      1152,
+      1366
+    ],
+    "scale": 0.5168374816983895
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "When a card tells you to put cards back",
+      "baseline": 1049.3,
+      "width": 768.10675,
+      "icon_inline": true
+    },
+    {
+      "text": "into your Life Deck, you may put twice as many",
+      "baseline": 1108.3,
+      "width": 838.096,
+      "icon_inline": false
+    },
+    {
+      "text": "back instead. Concentration Drill does not",
+      "baseline": 1167.3,
+      "width": 743.575,
+      "icon_inline": false
+    },
+    {
+      "text": "affect this power. If you declared a Namekian",
+      "baseline": 1226.3,
+      "width": 810.999,
+      "icon_inline": false
+    },
+    {
+      "text": "Tokui-Waza, your attacks deal +2 stages.",
+      "baseline": 1285.3,
+      "width": 734.9509999999999,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "W",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      145.937,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      212.51,
+      1015.0,
+      31.7651,
+      34.3
+    ],
+    "new_visible_bounds": [
+      145.937,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "38f291f7ec4d9146b565e8eb69a7d57fc98d65fce7fc8914958720bd66271b26",
+      "sha256": "56e236343ad484ced135314369ddc7089ca48b943f3615d8e74a3222d2a97dca",
+      "bytes": 1478838,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "dc1f9aa26cd4ed28d491ec399863c160d2930d28c140feb8bbc1bb760e40a103",
+      "sha256": "8ffa2fe422f7cdef4689cd6dd3d1600c000f66eecd158c79b046eee196a129f7",
+      "bytes": 4616782,
+      "native_png_pixel_match": true
+    }
+  }
+}

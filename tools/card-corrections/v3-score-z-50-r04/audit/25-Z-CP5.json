@@ -1,0 +1,107 @@
+{
+  "id": "capsule-corp-power-pack-1-cp5-lord-slug",
+  "number": "CP5",
+  "svg_sha256": "3e3c855ede1e446c9d69c2dd2aa3e27bfd42d9633813c0e367b8e51ac5c3a229",
+  "art_sha256": "1ebbd127caca9e9e19dbc9e644f251ed94f2a01295e651fbb775ffd83fe62ebc",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      14.0,
+      146.00000000000006,
+      575.3722102231822,
+      705.9999999999999
+    ],
+    "source": [
+      1132,
+      1389
+    ],
+    "scale": 0.5082793376529877
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +2 stages.",
+      "baseline": 1049.3,
+      "width": 752.6491555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "Gain 1 stage per life card of damage dealt. If you",
+      "baseline": 1108.3,
+      "width": 853.9229999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "declared a Tokui-Waza, you may instead shuffle",
+      "baseline": 1167.3,
+      "width": 854.609,
+      "icon_inline": false
+    },
+    {
+      "text": "1 card from your discard pile into your Life Deck.",
+      "baseline": 1226.3,
+      "width": 861.2730000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.959,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.506,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.959,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "1dcfa4c830d2306ec63d851b7e7f662bf1d874a9ababfd73057533cee14a2914",
+      "sha256": "03a4f66849ca62f8e7868dfee71b54cc0b7405d9e27abeb4d92dcc9b9b582cb4",
+      "bytes": 1559022,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "8fba0eddd92a755eee444b37c3d100dc77d1195bb6f97c17be6190ae48bca1d8",
+      "sha256": "786c2c9ad9c9e4b914e8caa8b1fe7025e7814136be5a01eef41861c094e17015",
+      "bytes": 4851428,
+      "native_png_pixel_match": true
+    }
+  }
+}

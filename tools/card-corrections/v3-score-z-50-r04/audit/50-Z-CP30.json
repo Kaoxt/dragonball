@@ -1,0 +1,107 @@
+{
+  "id": "capsule-corp-power-pack-2-cp30-krillin",
+  "number": "CP30",
+  "svg_sha256": "8191541d3efccbda3efe4d9929eac51f3cd307b7020e855c6541435e47ebf078",
+  "art_sha256": "ce5af206b7997826b5b31e304582007ac0bd5ad9d795a3919b5076e079d2ffeb",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      14.0,
+      145.99999999999994,
+      594.8799414348463,
+      706.0000000000001
+    ],
+    "source": [
+      1151,
+      1366
+    ],
+    "scale": 0.5168374816983895
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Discard your Krillin Named cards that banish",
+      "baseline": 1049.3,
+      "width": 858.31575,
+      "icon_inline": true
+    },
+    {
+      "text": "themselves after use instead of banishing them.",
+      "baseline": 1108.3,
+      "width": 858.039,
+      "icon_inline": false
+    },
+    {
+      "text": "Krillin Named cards in your Life Deck",
+      "baseline": 1167.3,
+      "width": 655.1790000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "without Endurance gain Endurance 2.",
+      "baseline": 1226.3,
+      "width": 661.1080000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "D",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      101.175,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      168.925,
+      1015.0,
+      19.306,
+      34.3
+    ],
+    "new_visible_bounds": [
+      101.175,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "8e44749c71b2378ab29f2b7ca13fad5a1ddc404852138a0f490b7c9f662ce66e",
+      "sha256": "06f0eb5be9fece5b7c96fb0aee85ef0c27b82ce0f312df6517e5c8a15d3ba23c",
+      "bytes": 1433328,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "c4b89c7a0f61bc5b80b2d1f9b3fc5264e4d28b9b4e93a92b9ef5fce6b2a43009",
+      "sha256": "0bcda14413f2b06e29281086313689c530efee34c43f87b4d521b3bbad4dca7c",
+      "bytes": 4472426,
+      "native_png_pixel_match": true
+    }
+  }
+}

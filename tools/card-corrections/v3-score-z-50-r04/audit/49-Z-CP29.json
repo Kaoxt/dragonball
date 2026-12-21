@@ -1,0 +1,113 @@
+{
+  "id": "capsule-corp-power-pack-2-cp29-frieza",
+  "number": "CP29",
+  "svg_sha256": "84f02ef3baa212e91479664019b5e4d5e278e4fa3c179715529f9138e4274b18",
+  "art_sha256": "ccaa49a4606613a8e0838069741c35aea2f4daffc92266ae943a78f974846773",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      123.19916787264833,
+      146.0,
+      581.3516642547033,
+      706.0
+    ],
+    "source": [
+      1138,
+      1382
+    ],
+    "scale": 0.5108538350217077
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 5
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Attacks you perform with Frieza Named",
+      "baseline": 1049.3,
+      "width": 769.67475,
+      "icon_inline": true
+    },
+    {
+      "text": "cards are focused and deal +2 stages.",
+      "baseline": 1108.3,
+      "width": 675.8080000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "During the Rejuvenation Step, if you put a Frieza",
+      "baseline": 1167.3,
+      "width": 851.2769999999999,
+      "icon_inline": false
+    },
+    {
+      "text": "Named card into your Life Deck, shuffle the bottom",
+      "baseline": 1226.3,
+      "width": 906.108,
+      "icon_inline": false
+    },
+    {
+      "text": "card of your discard pile into your Life Deck.",
+      "baseline": 1285.3,
+      "width": 788.606,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "A",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      145.594,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      211.846,
+      1015.0,
+      22.3226,
+      34.3
+    ],
+    "new_visible_bounds": [
+      145.594,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "41dc402234163ac78ec00ad5877ad1260b883567655ac5a14adc15c829434113",
+      "sha256": "eeb7e48f7ec722679191402eb4f08b7f31c70d06a29b2aaf9f9e0167304654e5",
+      "bytes": 1549506,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "cb3e525478ec99d01d7b636355c4fb2fddb14673ff20a73df76a2d0684943fbd",
+      "sha256": "b0dc54fbc0ba3a03c55ceb6926129400ae78ee28cbe3f9da4337e609e0289281",
+      "bytes": 4790906,
+      "native_png_pixel_match": true
+    }
+  }
+}

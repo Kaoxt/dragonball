@@ -1,0 +1,73 @@
+{
+  "id": "androids-redemption-r18-android-20-the-mastermind",
+  "number": "R18",
+  "svg_sha256": "c7cc694db90ab9a55219e3c92bbfa7414edb7f194ff5425574da3d72a6143b3a",
+  "art_sha256": "8af3a93a7e831290cc28d97d13411eef55425464d63cf93c13b58c1040696e84",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      110.50378854625546,
+      146.0,
+      598.7004405286344,
+      706.0
+    ],
+    "source": [
+      1155,
+      1362
+    ],
+    "scale": 0.5183553597650514
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Your opponent discards the top",
+      "baseline": 1049.3,
+      "width": 705.159,
+      "icon_inline": false
+    },
+    {
+      "text": "card of their Life Deck for each Personality",
+      "baseline": 1108.3,
+      "width": 765.4290000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "in play with \"Android\" in the title.",
+      "baseline": 1167.3,
+      "width": 586.383,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "bbb847406cf8bc87c4225b2a59812176f89cfdbc94c2bd05fe8dc7e2671754d0",
+      "sha256": "6cc447e5cb24875c2dc4adef534519f06618a2d273da6f3daea9d293d7f00b92",
+      "bytes": 1498982,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "a498cabb5b15715275193e1b6618dd355b7744f52aacff4509d429592e56791f",
+      "sha256": "e7efa671f11acef5df0e9275781b78955cd74f2151079b28726f2bc168f75d5f",
+      "bytes": 4623486,
+      "native_png_pixel_match": true
+    }
+  }
+}

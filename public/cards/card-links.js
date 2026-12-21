@@ -59,7 +59,9 @@ export const subsetCollections = {
   "Miscellaneous Z Promos": {"group": "promos-subsets", "category": "Miscellaneous Z Promos"},
   "Scoring Zone": {"group": "promos-subsets", "category": "Scoring Zone"},
   "Spring 2002 Redemption": {"group": "promos-subsets", "category": "Spring 2002 Redemption"},
-  "Tapkar Redemption": {"group": "promos-subsets", "category": "Tapkar Redemption"}
+  "Tapkar Redemption": {"group": "promos-subsets", "category": "Tapkar Redemption"},
+  "Androids Redemption": {"group": "promos-subsets", "category": "Androids Redemption"},
+  "Capsule Corp Power Pack 1": {"group": "promos-subsets", "category": "Capsule Corp Power Pack 1"}
 };
 const promoReleaseOrder = new Map(Object.keys(subsetCollections).map((name, index) => [name, index]));
 // Main numbered checklists, including starter/Hi-Tech cards. Promos and

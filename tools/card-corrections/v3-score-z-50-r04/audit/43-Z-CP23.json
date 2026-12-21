@@ -1,0 +1,107 @@
+{
+  "id": "capsule-corp-power-pack-2-cp23-bardock",
+  "number": "CP23",
+  "svg_sha256": "47cf9c135da11d4ae55a7fcbb8e6642a89977aa8ba7b67cadc21bb53d08b59f2",
+  "art_sha256": "f0a70bb7b3b1dd4c2fdb8df22b5173ae270d2debe9e88e373360292c8a62a945",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      14.0,
+      146.0,
+      590.650619985412,
+      706.0
+    ],
+    "source": [
+      1147,
+      1371
+    ],
+    "scale": 0.5149525893508388
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Your opponent plays with their hand face up.",
+      "baseline": 1049.3,
+      "width": 860.86375,
+      "icon_inline": true
+    },
+    {
+      "text": "When 1 of your Allies leaves play, you",
+      "baseline": 1108.3,
+      "width": 660.03,
+      "icon_inline": false
+    },
+    {
+      "text": "may shuffle that Ally into your Life Deck.",
+      "baseline": 1167.3,
+      "width": 721.329,
+      "icon_inline": false
+    },
+    {
+      "text": "Afterward, raise your anger 1 level.",
+      "baseline": 1226.3,
+      "width": 620.83,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "Y",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      99.8521,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      166.622,
+      1015.0,
+      20.8642,
+      34.251
+    ],
+    "new_visible_bounds": [
+      99.8521,
+      1022.48,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": -0.021399999999857755,
+    "center_error": 0.001399999999875945,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "ee88dbdb7a7871ceef53d6a12194ffaf19a5a8c2dbe891948910923e918fb5de",
+      "sha256": "1e9df6ffd0228196470e8fcb1445e81845b7b53324828597518c8053a7cbd052",
+      "bytes": 1536742,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "888e0812eb9ded25e06a1eacc5b2b38a2eec42ea5570b7d8734ae2c83add6b6c",
+      "sha256": "c9ab38590ce2552ef26f05e48faee0e0aafd4f1cfb9cc43f7f774c299faa1e8f",
+      "bytes": 4651628,
+      "native_png_pixel_match": true
+    }
+  }
+}

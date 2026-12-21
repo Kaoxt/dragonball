@@ -1,0 +1,101 @@
+{
+  "id": "androids-redemption-r8-android-18-the-model",
+  "number": "R8",
+  "svg_sha256": "4ff7806735619a0bcd072b9b9a5d58b31d9c05b7dc8d94383764a959218fd7a2",
+  "art_sha256": "2b69a136e9c21334722c2218f282946247a9b964e0b6e5bd7bcd63bee7cf99d2",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      81.9832078313253,
+      146.0,
+      497.6024096385542,
+      706.0
+    ],
+    "source": [
+      1053,
+      1494
+    ],
+    "scale": 0.4725568942436412
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: AT +5 stages.",
+      "baseline": 1049.3,
+      "width": 752.6981555438591,
+      "icon_inline": true
+    },
+    {
+      "text": "If \"The Car\" is in play, you may",
+      "baseline": 1108.3,
+      "width": 543.6550000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "use this power twice per Combat.",
+      "baseline": 1167.3,
+      "width": 593.586,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      153.935,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      208.481,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      153.935,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "58329f41943be163f7f012a0ee02492b1d88931b88f31f2657e448b349a1ae63",
+      "sha256": "78160bb8be007420197bdc18125f847a9b10841f2ad13d63dde3a70b6135f442",
+      "bytes": 2257166,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "f6783e80b79b4310a000fd5da5909f735b149f45ca17e99263afa8957406cfc2",
+      "sha256": "a74eb669179225e48009c2a35a75324013486eca76912c2737d472a3ac1d98f8",
+      "bytes": 7408400,
+      "native_png_pixel_match": true
+    }
+  }
+}

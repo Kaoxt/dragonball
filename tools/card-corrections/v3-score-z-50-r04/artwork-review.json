@@ -1,0 +1,2161 @@
+{
+  "scope": "Original print, supplied art, V3 display and 2x download. Both lossless WebP decodes match their native render.",
+  "cards": [
+    {
+      "id": "z-judge-k1-king-kai",
+      "number": "K1",
+      "title": "King Kai",
+      "input": "01-Z-K1",
+      "release": "JUDGE / VOLUNTEER",
+      "illustration_sha256": "ce897803ed714348586c8593a9a9929a8cf4cd6f44bc7d673ac9d93e4915fde9",
+      "reference": "input/Prints/01-Z-K1.jpg",
+      "observations": "King Kai’s small smile and upward gaze are clear under the level marker. The Judge roundel sits below the art.",
+      "eye_revision": null,
+      "source_window": [
+        32,
+        230,
+        300,
+        466
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          146.1514981273408,
+          799.75,
+          705.6970037453184
+        ],
+        "source": [
+          1335,
+          1178
+        ],
+        "scale": 0.599063670411985
+      },
+      "rules": [
+        "Use the Z stage rules when comparing power ratings."
+      ],
+      "outputs": {
+        "image": "a893b17716fa0bf59f930324c3c768f721b55e2ab32ada7a3905aa9d1a49477f",
+        "download": "3456ee82eadacb891b14753e8d0666e2e4810144e44ded5152f3345ec3331587"
+      }
+    },
+    {
+      "id": "z-judge-k2-king-kai",
+      "number": "K2",
+      "title": "King Kai",
+      "input": "02-Z-K2",
+      "release": "JUDGE / VOLUNTEER",
+      "illustration_sha256": "ef8090a635e2735cf64e862ccc460536ca47bbc9bd75692749988dc6f4ac0c62",
+      "reference": "input/Prints/02-Z-K2.jpg",
+      "observations": "The narrow center of the mouth and the raised collar remain visible. The two antenna tips continue into the space above the print.",
+      "eye_revision": null,
+      "source_window": [
+        37,
+        215,
+        346,
+        465
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          204.8565279770445,
+          799.75,
+          647.1434720229555
+        ],
+        "source": [
+          1394,
+          1128
+        ],
+        "scale": 0.5737087517934003
+      },
+      "rules": [
+        "Use the Z stage rules when comparing power ratings."
+      ],
+      "outputs": {
+        "image": "42fc06110e227a3ae6defa00a3d4ab3b533eab44d4f58b99803daf8ce454b503",
+        "download": "a58912880068ea8ce7237377c1c9cd7e1981c3f9330d95ffb4f1b1526b8bce05"
+      }
+    },
+    {
+      "id": "z-judge-k3-king-kai",
+      "number": "K3",
+      "title": "King Kai",
+      "input": "03-Z-K3",
+      "release": "JUDGE / VOLUNTEER",
+      "illustration_sha256": "78c2be492f0d4de279005523b72d6cfb4364483ed2f5d20b59c517fd440dab6c",
+      "reference": "input/Prints/03-Z-K3.jpg",
+      "observations": "The profile, teeth and clenched fist distinguish level 3. The outer lines follow the direction of the sleeve.",
+      "eye_revision": null,
+      "source_window": [
+        33,
+        193,
+        289,
+        493
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          130.35186671575843,
+          146.0,
+          602.5434462444772,
+          706.0
+        ],
+        "source": [
+          1159,
+          1358
+        ],
+        "scale": 0.5198821796759941
+      },
+      "rules": [
+        "Use the Z stage rules when comparing power ratings."
+      ],
+      "outputs": {
+        "image": "4cdbc9fde947ba2e54f028130859a996e7db3a534391bc1f9ea12d0b4445a8d9",
+        "download": "0f136ff70911c5d2cf6e67e887387f2da7c2b7fc15b0060a85229aedef034a32"
+      }
+    },
+    {
+      "id": "z-judge-k4-gohan-s-power-hit",
+      "number": "K4",
+      "title": "Gohan's Power Hit",
+      "input": "04-Z-K4",
+      "release": "JUDGE / VOLUNTEER",
+      "illustration_sha256": "2b3b4fa4ee729e6f3c056dcc69f21c077125a6e6eef7fc71ea61d3af0f70e6af",
+      "reference": "input/Prints/04-Z-K4.jpg",
+      "observations": "Gohan’s raised fist and the glove pressed into Vegeta’s cheek read separately. The wider combat window keeps both figures.",
+      "eye_revision": null,
+      "source_window": [
+        35,
+        56,
+        255,
+        212
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14,
+          146.0,
+          995.4867424242425,
+          706.0
+        ],
+        "source": [
+          1489,
+          1056
+        ],
+        "scale": 0.6685606060606061
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "59c6b6a41e460d2886e5061d383ad224e8ceb4b1b5d5ef6c311c27fb237a685d",
+        "download": "fdf02d9a54d4303d1df054e8c82c807f0c53c77529423538cc0559254a2eb7b1"
+      }
+    },
+    {
+      "id": "z-judge-k5-trunks-speedy-flight",
+      "number": "K5",
+      "title": "Trunks' Speedy Flight",
+      "input": "05-Z-K5",
+      "release": "JUDGE / VOLUNTEER",
+      "illustration_sha256": "f48b355d621ca1c0098b6f5960aad22f9b5d37e7b1fc1cf4aa1fb999d70c5dfe",
+      "reference": "input/Prints/05-Z-K5.jpg",
+      "observations": "The overhead angle preserves Trunks’ hair and both hands. The upper edge follows the flight streaks visible through the foil.",
+      "eye_revision": null,
+      "source_window": [
+        60,
+        98,
+        351,
+        270
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          1033,
+          706
+        ],
+        "art": [
+          14.0,
+          241.8210784313726,
+          1033.0,
+          610.1789215686274
+        ],
+        "source": [
+          1632,
+          964
+        ],
+        "scale": 0.6329656862745098
+      },
+      "rules": [
+        "Empower is optional and replaces subsequent text when used."
+      ],
+      "outputs": {
+        "image": "ca9f07ba893a30155c698fe7f24501abcd8ea7d9dbffa62bc256c3e1ec4c9967",
+        "download": "532e4a02dcf1b871e574e82c68af5e7ae2e5292f35631cb717285c68be38017d"
+      }
+    },
+    {
+      "id": "androids-redemption-r1-tien-the-swift",
+      "number": "R1",
+      "title": "Tien, the Swift",
+      "input": "06-Z-R1",
+      "release": "ANDROIDS REDEMPTION",
+      "illustration_sha256": "847c3e626be5dcad9350a0fb1104203221aa65dfb41349a1c33eb92a4cdfb298",
+      "reference": "input/Prints/06-Z-R1.jpg",
+      "observations": "Tien stands front-on against teal Pikkon paint without a second portrait. The chart includes 220,000.",
+      "eye_revision": null,
+      "source_window": [
+        0,
+        0,
+        210,
+        298
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          165.0737951807229,
+          146.0,
+          497.6024096385542,
+          706.0
+        ],
+        "source": [
+          1053,
+          1494
+        ],
+        "scale": 0.4725568942436412
+      },
+      "rules": [
+        "Pass if the required follow-up physical attack cannot be performed."
+      ],
+      "outputs": {
+        "image": "0a911c37ae907fb3f97fce31c0901b11810da9c8abce404c6ce00eca8514bc72",
+        "download": "24a6f7a0d65cdbdeae5ba99f05dc93c0b43d65349223453eaa4612b8e9d8f460"
+      }
+    },
+    {
+      "id": "androids-redemption-r2-krillin-the-hero",
+      "number": "R2",
+      "title": "Krillin, the Hero",
+      "input": "07-Z-R2",
+      "release": "ANDROIDS REDEMPTION",
+      "illustration_sha256": "0670cb9dac469e03e536ad7ce71b1d5152f994539a9b06e76338d8f64c9e28a5",
+      "reference": "input/Prints/07-Z-R2.jpg",
+      "observations": "Krillin’s fists sit at belt height. The orange and black paint surrounds one figure and the power-up rating is 3.",
+      "eye_revision": null,
+      "source_window": [
+        0,
+        0,
+        210,
+        298
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          165.0737951807229,
+          146.0,
+          497.6024096385542,
+          706.0
+        ],
+        "source": [
+          1053,
+          1494
+        ],
+        "scale": 0.4725568942436412
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "3a8ede5318711ff11fc5ba4df56f6917007a0a1d3e9667f8b453c2177cdf2404",
+        "download": "b113023155438693791366c55ef2510f3c03639f6b4214ec0fa2620f13c8bccb"
+      }
+    },
+    {
+      "id": "androids-redemption-r3-android-16",
+      "number": "R3",
+      "title": "Android 16",
+      "input": "08-Z-R3",
+      "release": "ANDROIDS REDEMPTION",
+      "illustration_sha256": "aa76274e962a9b481d8f7d86afaa0de485f53b65339caaa5037a2507576a2ccd",
+      "reference": "input/Prints/08-Z-R3.jpg",
+      "observations": "The Red Ribbon mark stays on the chest. The broad green shoulder and dark undersuit continue at the left edge.",
+      "eye_revision": null,
+      "source_window": [
+        0,
+        0,
+        210,
+        298
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          113.86464859437753,
+          146.0,
+          497.12985274431054,
+          706.0
+        ],
+        "source": [
+          1052,
+          1494
+        ],
+        "scale": 0.4725568942436412
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "f1e9177f4f06b63d657d5c1bd1f71e3643850a0119486d7123d01270c34f375e",
+        "download": "186b72cbf2d50a0157463593ba1a76edcda4bac6eed1979962e4e36b732be31f"
+      }
+    },
+    {
+      "id": "androids-redemption-r4-android-16-the-machine",
+      "number": "R4",
+      "title": "Android 16, the Machine",
+      "input": "09-Z-R4",
+      "release": "ANDROIDS REDEMPTION",
+      "illustration_sha256": "a1a7e6531cfa3030d630b33734a1b4a59b5205949fa1735458169c516dee2925",
+      "reference": "input/Prints/09-Z-R4.jpg",
+      "observations": "The blue iris matches R3 beneath the orange brow. The raised shoulder is clear of the chart.",
+      "eye_revision": "Android 16 has blue eyes to match R3 and R14.",
+      "source_window": [
+        0,
+        0,
+        210,
+        298
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          165.0737951807229,
+          146.0,
+          497.6024096385542,
+          706.0
+        ],
+        "source": [
+          1053,
+          1494
+        ],
+        "scale": 0.4725568942436412
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "4bfaaa6d3cf9b60ea5d0f49cc4b04e3b775c605826cd115e6f0f5aff5699c03c",
+        "download": "dd6363799739e70458df006191aa819fce2c64f18a35cc5d35ad514491e06261"
+      }
+    },
+    {
+      "id": "androids-redemption-r5-android-17",
+      "number": "R5",
+      "title": "Android 17",
+      "input": "10-Z-R5",
+      "release": "ANDROIDS REDEMPTION",
+      "illustration_sha256": "b98d20923b58d27ce39486c916819ceb2a7dd3d0c857a4ff9310987f9237e4f2",
+      "reference": "input/Prints/10-Z-R5.jpg",
+      "observations": "Android 17’s left sleeve meets the frame and the open hand at right remains visible against the paint.",
+      "eye_revision": null,
+      "source_window": [
+        0,
+        0,
+        210,
+        298
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          146.0,
+          497.6024096385542,
+          706.0
+        ],
+        "source": [
+          1053,
+          1494
+        ],
+        "scale": 0.4725568942436412
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "0e724d27c5c2c1bff69b00886b382918fb32797c336fb9d53ac4389605c29579",
+        "download": "2078c17e00c61f39103b035fc928cc7b0fda5ffeabf691be8fc3854865d04e04"
+      }
+    },
+    {
+      "id": "androids-redemption-r6-android-17-the-leader",
+      "number": "R6",
+      "title": "Android 17, the Leader",
+      "input": "11-Z-R6",
+      "release": "ANDROIDS REDEMPTION",
+      "illustration_sha256": "67f8b71fd8af0437ad9d98d0d651447ff2867cf0d87599a769e965e4b13a96af",
+      "reference": "input/Prints/11-Z-R6.jpg",
+      "observations": "Both forearms read independently across the diagonal pose. The rear area contains only paint.",
+      "eye_revision": null,
+      "source_window": [
+        0,
+        0,
+        210,
+        298
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          165.0737951807229,
+          146.0,
+          497.6024096385542,
+          706.0
+        ],
+        "source": [
+          1053,
+          1494
+        ],
+        "scale": 0.4725568942436412
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "5750768c35547e7efbbae4b64fff1e85ed6116e52f7b1f0fc59e5ca3f8b6444e",
+        "download": "e41adaa8f7cb5dd0248bcae407e9daf9d2c74b84672e72b0d6258aca6206945a"
+      }
+    },
+    {
+      "id": "androids-redemption-r7-android-18",
+      "number": "R7",
+      "title": "Android 18",
+      "input": "12-Z-R7",
+      "release": "ANDROIDS REDEMPTION",
+      "illustration_sha256": "13475830f8be4d0feaebc7e7003f8b5ac65573e4abefede6971d3b645fd3b791",
+      "reference": "input/Prints/12-Z-R7.jpg",
+      "observations": "Android 18 braces herself on one arm. The raised knee and dark boot keep the seated silhouette.",
+      "eye_revision": null,
+      "source_window": [
+        0,
+        0,
+        210,
+        298
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          146.0,
+          497.6024096385542,
+          706.0
+        ],
+        "source": [
+          1053,
+          1494
+        ],
+        "scale": 0.4725568942436412
+      },
+      "rules": [
+        "The restriction lasts for the rest of this Combat."
+      ],
+      "outputs": {
+        "image": "063204506e55c0e86eae35a9c57aa8a305b50a4d7498d0953e3d76656effffbf",
+        "download": "01429d950a313840d12dcc0515e678d254680e0f2fea5c0fa948f421d4d2bebe"
+      }
+    },
+    {
+      "id": "androids-redemption-r8-android-18-the-model",
+      "number": "R8",
+      "title": "Android 18, the Model",
+      "input": "13-Z-R8",
+      "release": "ANDROIDS REDEMPTION",
+      "illustration_sha256": "2b69a136e9c21334722c2218f282946247a9b964e0b6e5bd7bcd63bee7cf99d2",
+      "reference": "input/Prints/13-Z-R8.jpg",
+      "observations": "The overhead hair, pleated orange skirt and outstretched arm remain distinct against the blue and yellow strokes.",
+      "eye_revision": null,
+      "source_window": [
+        0,
+        0,
+        210,
+        298
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          81.9832078313253,
+          146.0,
+          497.6024096385542,
+          706.0
+        ],
+        "source": [
+          1053,
+          1494
+        ],
+        "scale": 0.4725568942436412
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "78160bb8be007420197bdc18125f847a9b10841f2ad13d63dde3a70b6135f442",
+        "download": "a74eb669179225e48009c2a35a75324013486eca76912c2737d472a3ac1d98f8"
+      }
+    },
+    {
+      "id": "androids-redemption-r9-cell-stage-one",
+      "number": "R9",
+      "title": "Cell, Stage One",
+      "input": "14-Z-R9",
+      "release": "ANDROIDS REDEMPTION",
+      "illustration_sha256": "c4468ebe3581672a65192dccb0929f4f75cf30ecdec7875421d19c280cbd5d93",
+      "reference": "input/Prints/14-Z-R9.jpg",
+      "observations": "Cell stands upright with his arms at his sides. The crest and chest retain the printed proportions.",
+      "eye_revision": null,
+      "source_window": [
+        0,
+        0,
+        210,
+        298
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          115.21944277108435,
+          146.0,
+          497.6024096385542,
+          706.0
+        ],
+        "source": [
+          1053,
+          1494
+        ],
+        "scale": 0.4725568942436412
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "1b7525f70ee10bfe3c3bb66204dc099f0b1ac9b32661ddaa18ac45e4c6d5a10c",
+        "download": "317db43f1189b3d43ae404a0109d35f157137051a985dc89e8ca950cddae46d6"
+      }
+    },
+    {
+      "id": "androids-redemption-r10-cell",
+      "number": "R10",
+      "title": "Cell",
+      "input": "15-Z-R10",
+      "release": "ANDROIDS REDEMPTION",
+      "illustration_sha256": "840a47a31d4e095ec74f9eea29531e6664ceee0b7c55bb37ace569d4ab6da50c",
+      "reference": "input/Prints/15-Z-R10.jpg",
+      "observations": "The reaching claws stay clear of the purple wings. The chart shows twelve rows including zero.",
+      "eye_revision": null,
+      "source_window": [
+        0,
+        0,
+        211,
+        296
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          162.13964646464646,
+          146.0,
+          503.4707070707071,
+          706.0
+        ],
+        "source": [
+          1059,
+          1485
+        ],
+        "scale": 0.4754208754208754
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "4ee1022ab8f206c5c0cc2c4d70bf42617f539b62ae64df9a35d2fa4cff479be9",
+        "download": "4d61c7bf75c42ba2747a9146abd8ec50c8bcad2acf6d2611a3ec59df7e2a218e"
+      }
+    },
+    {
+      "id": "androids-redemption-r14-android-16-the-warrior",
+      "number": "R14",
+      "title": "Android 16, the Warrior",
+      "input": "16-Z-R14",
+      "release": "ANDROIDS REDEMPTION",
+      "illustration_sha256": "f5001d9d8e1d998b9b289631f53b29e25ac138e6f3881cf2264d2c3b4f3dbd12",
+      "reference": "input/Prints/16-Z-R14.jpg",
+      "observations": "Android 16’s blue eyes, red eyebrows and slight smile match the approved close-up. The curved light remains behind the shoulder.",
+      "eye_revision": null,
+      "source_window": [
+        47,
+        80,
+        279,
+        359
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          111.68467999999999,
+          145.99999999999994,
+          587.392,
+          706.0000000000001
+        ],
+        "source": [
+          1144,
+          1375
+        ],
+        "scale": 0.5134545454545455
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "c07dc1b43d30de8eeb8f81453bbfbc4eaea9bcbf64743774fc3fc3972b37e675",
+        "download": "415d2ed9f172ee7a61b22932e14d0f93cae31093bdc205c87ae3cd29852ab9bd"
+      }
+    },
+    {
+      "id": "androids-redemption-r15-android-17-the-energized",
+      "number": "R15",
+      "title": "Android 17, the Energized",
+      "input": "17-Z-R15",
+      "release": "ANDROIDS REDEMPTION",
+      "illustration_sha256": "48fbb23649defe7bd45e0694eaee2c62d09a7e0439ec8633bb89ffec27534579",
+      "reference": "input/Prints/17-Z-R15.jpg",
+      "observations": "The downward gaze has pale blue irises. The trailing orange scarf remains separate from the Red Ribbon patch.",
+      "eye_revision": "Pale blue irises follow the eye color on R5 and R6.",
+      "source_window": [
+        44,
+        80,
+        280,
+        357
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          164.27209131075105,
+          146.0,
+          602.0235640648012,
+          706.0
+        ],
+        "source": [
+          1158,
+          1358
+        ],
+        "scale": 0.5198821796759941
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "23b206219f158da679751ef100a8bf70f7e31371fb0c1bdfbac8216fec134379",
+        "download": "b0ed2dc97f4bad385922b62dc6282e7bffaf2604bc85b553e09e9ae29c1934a7"
+      }
+    },
+    {
+      "id": "androids-redemption-r16-android-18-the-survivor",
+      "number": "R16",
+      "title": "Android 18, the Survivor",
+      "input": "18-Z-R16",
+      "release": "ANDROIDS REDEMPTION",
+      "illustration_sha256": "f39bccc6fe7f3df9ae77fd319f1e20c5104f8fc8ecc2a470a59fafd887edfc00",
+      "reference": "input/Prints/18-Z-R16.jpg",
+      "observations": "Blonde strands cross the eye over the white sclera and blue iris. The necklace clears the dark sleeve.",
+      "eye_revision": "Android 18 has blue irises and visible whites under her original lashes. The hair crosses the same eye.",
+      "source_window": [
+        47,
+        81,
+        280,
+        357
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          218.87005856515373,
+          145.99999999999994,
+          594.8799414348463,
+          706.0000000000001
+        ],
+        "source": [
+          1151,
+          1366
+        ],
+        "scale": 0.5168374816983895
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "e6ee6a6795a428bf850ed188cd00068ef62475ecb1f07f8c987b4801bcb66097",
+        "download": "eb7ca4fa253cf8bf2067d1eb50a0381eb12d893faab640ab47bcce1d84287cdb"
+      }
+    },
+    {
+      "id": "androids-redemption-r17-android-19-refreshed",
+      "number": "R17",
+      "title": "Android 19, Refreshed",
+      "input": "19-Z-R17",
+      "release": "ANDROIDS REDEMPTION",
+      "illustration_sha256": "711a120e9e9eb832a2ad51e2f3d46240bb94599659b82b2fbdb974d0201f910f",
+      "reference": "input/Prints/19-Z-R17.jpg",
+      "observations": "The light blue irises are visible inside the heavy outlines. The figure at Android 19’s shoulder stays at the frame edge.",
+      "eye_revision": "Android 19 has blue irises inside his dark eye outlines. The print obscures the color.",
+      "source_window": [
+        44,
+        81,
+        281,
+        358
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          209.35147601476012,
+          145.99999999999994,
+          604.3985239852399,
+          706.0000000000001
+        ],
+        "source": [
+          1160,
+          1355
+        ],
+        "scale": 0.5210332103321034
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "bd7bd33bcb8041cef0e0660947c9fb0fb6e54c1931902088b76a8524e4f719a4",
+        "download": "b5d0749c29a1130e13dffbd1c3da53c0db465137fab76b6392c25bd70384ccbe"
+      }
+    },
+    {
+      "id": "androids-redemption-r18-android-20-the-mastermind",
+      "number": "R18",
+      "title": "Android 20, the Mastermind",
+      "input": "20-Z-R18",
+      "release": "ANDROIDS REDEMPTION",
+      "illustration_sha256": "8af3a93a7e831290cc28d97d13411eef55425464d63cf93c13b58c1040696e84",
+      "reference": "input/Prints/20-Z-R18.jpg",
+      "observations": "The dark setting retains the curved light. Android 20’s blue irises and Red Ribbon hat are distinct.",
+      "eye_revision": "Android 20 has visible blue irises and pupils. The dark print leaves their color uncertain.",
+      "source_window": [
+        45,
+        81,
+        280,
+        358
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          110.50378854625546,
+          146.0,
+          598.7004405286344,
+          706.0
+        ],
+        "source": [
+          1155,
+          1362
+        ],
+        "scale": 0.5183553597650514
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "6cc447e5cb24875c2dc4adef534519f06618a2d273da6f3daea9d293d7f00b92",
+        "download": "e7efa671f11acef5df0e9275781b78955cd74f2151079b28726f2bc168f75d5f"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-1-cp1-king-kai",
+      "number": "CP1",
+      "title": "King Kai",
+      "input": "21-Z-CP1",
+      "release": "CAPSULE CORP POWER PACK 1",
+      "illustration_sha256": "8afc4cb69107e44edae6e8a1b627aa023096e4599298f0292e8de04f19b866b8",
+      "reference": "input/Prints/21-Z-CP1.jpg",
+      "observations": "The foreground King Kai sits low and right of his enlarged lavender portrait. The stage column keeps the Z values.",
+      "eye_revision": null,
+      "source_window": [
+        63,
+        81,
+        513,
+        630
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          146.0,
+          579.0729241877257,
+          706.0
+        ],
+        "source": [
+          1136,
+          1385
+        ],
+        "scale": 0.5097472924187726
+      },
+      "rules": [
+        "Use the Z stage rules when comparing power ratings.",
+        "A displayed Z disables Double Power."
+      ],
+      "outputs": {
+        "image": "3613b2ace327921a15accf8a7218bc6e1bdaeed0bd9251f829c4944b47d51540",
+        "download": "7b30e0e832e680ecef2504528b19e1712f0d8d97ef5a1c31157d6d94bec057a2"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-1-cp2-king-kai",
+      "number": "CP2",
+      "title": "King Kai",
+      "input": "22-Z-CP2",
+      "release": "CAPSULE CORP POWER PACK 1",
+      "illustration_sha256": "8c212462a1fcdc831f9ea744fba88aaaf08e115c5454dc2d4b1cd1fa4147fded",
+      "reference": "input/Prints/22-Z-CP2.jpg",
+      "observations": "The overlapping hands remain distinct below the face. The larger portrait stays behind the foreground collar.",
+      "eye_revision": null,
+      "source_window": [
+        61,
+        84,
+        518,
+        633
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          146.0,
+          586.452034883721,
+          706.0
+        ],
+        "source": [
+          1143,
+          1376
+        ],
+        "scale": 0.5130813953488372
+      },
+      "rules": [
+        "Use the Z stage rules when comparing power ratings.",
+        "A displayed Z disables Double Power."
+      ],
+      "outputs": {
+        "image": "38967b7aa2c6bb924efdb689d3f24c78c1ebb8670092a8d0dbc912d61257586f",
+        "download": "889a9fda288bb4f4b6d9b0d84c414b5e2e91da3aa05582e371e2a906b8aa23fb"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-1-cp3-king-kai",
+      "number": "CP3",
+      "title": "King Kai",
+      "input": "23-Z-CP3",
+      "release": "CAPSULE CORP POWER PACK 1",
+      "illustration_sha256": "8358343a62d3ba6e817c65f119bb62919ae71ce6865c12710ebdcd778e50659c",
+      "reference": "input/Prints/23-Z-CP3.jpg",
+      "observations": "The broad red mouth and hands at the waist separate the third portrait from the first two.",
+      "eye_revision": null,
+      "source_window": [
+        62,
+        78,
+        516,
+        626
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          71.84387254901961,
+          146.0,
+          585.5134350036311,
+          706.0
+        ],
+        "source": [
+          1142,
+          1377
+        ],
+        "scale": 0.5127087872185911
+      },
+      "rules": [
+        "Use the Z stage rules when comparing power ratings.",
+        "A displayed Z disables Double Power."
+      ],
+      "outputs": {
+        "image": "f6443a67841f9d454d4ba2124b932b6f5ad1d7b79f94d54fc2fbb79aa39a0770",
+        "download": "f9a8083597cb4820b4f32e85b74d4829b5e1c53384279db367265046623108ce"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-1-cp4-lord-slug",
+      "number": "CP4",
+      "title": "Lord Slug",
+      "input": "24-Z-CP4",
+      "release": "CAPSULE CORP POWER PACK 1",
+      "illustration_sha256": "89216896bd350524841bcfdfc17648da728b5e33f848824d10b36a654e18ee5a",
+      "reference": "input/Prints/24-Z-CP4.jpg",
+      "observations": "Lord Slug’s helmet and orange scarf sit over the backdrop face. The gold shoulder continues to a finished edge.",
+      "eye_revision": null,
+      "source_window": [
+        62,
+        86,
+        511,
+        765
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          43.85130519480519,
+          146.0,
+          468.06883116883114,
+          706.0
+        ],
+        "source": [
+          1021,
+          1540
+        ],
+        "scale": 0.4584415584415584
+      },
+      "rules": [
+        "Three or more Dragon Balls of the same set qualify."
+      ],
+      "outputs": {
+        "image": "d1ef9f4adee91529430fb4c24cd81b3040481d21c0d50a94296ed33ea8005f31",
+        "download": "c43b31b4de892062145fcc19687523a372bcc67eac11b325648cf7167b49062a"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-1-cp5-lord-slug",
+      "number": "CP5",
+      "title": "Lord Slug",
+      "input": "25-Z-CP5",
+      "release": "CAPSULE CORP POWER PACK 1",
+      "illustration_sha256": "1ebbd127caca9e9e19dbc9e644f251ed94f2a01295e651fbb775ffd83fe62ebc",
+      "reference": "input/Prints/25-Z-CP5.jpg",
+      "observations": "The forward lean, clenched teeth and near fist remain readable. The tunic meets the bent leg below the chest jewel.",
+      "eye_revision": null,
+      "source_window": [
+        62,
+        81,
+        512,
+        633
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          146.00000000000006,
+          575.3722102231822,
+          705.9999999999999
+        ],
+        "source": [
+          1132,
+          1389
+        ],
+        "scale": 0.5082793376529877
+      },
+      "rules": [
+        "The replacement shuffles one card regardless of damage dealt."
+      ],
+      "outputs": {
+        "image": "03a4f66849ca62f8e7868dfee71b54cc0b7405d9e27abeb4d92dcc9b9b582cb4",
+        "download": "786c2c9ad9c9e4b914e8caa8b1fe7025e7814136be5a01eef41861c094e17015"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-1-cp6-lord-slug",
+      "number": "CP6",
+      "title": "Lord Slug",
+      "input": "26-Z-CP6",
+      "release": "CAPSULE CORP POWER PACK 1",
+      "illustration_sha256": "d7cabc06193f7ad1820e23c666e4c5996d1c779b3bb0f6c3a284d2d4bb87eb03",
+      "reference": "input/Prints/26-Z-CP6.jpg",
+      "observations": "The narrow eye highlights are visible in the hood shadow. The lower cloak follows the outline of the shoulder.",
+      "eye_revision": null,
+      "source_window": [
+        65,
+        83,
+        514,
+        615
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          26.261193265007318,
+          145.99999999999994,
+          595.3967789165447,
+          706.0000000000001
+        ],
+        "source": [
+          1152,
+          1366
+        ],
+        "scale": 0.5168374816983895
+      },
+      "rules": [
+        "Twice as many instead. Concentration Drill does not increase that count.",
+        "Concentration Drill changes placement, not quantity."
+      ],
+      "outputs": {
+        "image": "56e236343ad484ced135314369ddc7089ca48b943f3615d8e74a3222d2a97dca",
+        "download": "8ffa2fe422f7cdef4689cd6dd3d1600c000f66eecd158c79b046eee196a129f7"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-1-cp7-master-roshi",
+      "number": "CP7",
+      "title": "Master Roshi",
+      "input": "27-Z-CP7",
+      "release": "CAPSULE CORP POWER PACK 1",
+      "illustration_sha256": "b95315118f6c91b09bfff17205fa35f0f8d4e2a216adbacd4e1868c733b72fe2",
+      "reference": "input/Prints/27-Z-CP7.jpg",
+      "observations": "Roshi’s fingers sit beside his head and the white cuff crosses the foreground. The effect uses the Expanded six-card ruling.",
+      "eye_revision": null,
+      "source_window": [
+        45,
+        60,
+        284,
+        337
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          59.71955555555556,
+          146.0,
+          609.2518518518518,
+          706.0
+        ],
+        "source": [
+          1165,
+          1350
+        ],
+        "scale": 0.522962962962963
+      },
+      "rules": [
+        "Use an entering Combat power and check the top 6 cards.",
+        "Cards with Roshi in the title are Named for Master Roshi."
+      ],
+      "outputs": {
+        "image": "21fb9696f05ee87fa2309bf579f16286a49784c5104e424fcc74e31a8aa69223",
+        "download": "d56f64c0a3d43fd223361c86e878e12c6f111180a0a7f0c4eee9186bda08c4d4"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-1-cp8-master-roshi",
+      "number": "CP8",
+      "title": "Master Roshi",
+      "input": "28-Z-CP8",
+      "release": "CAPSULE CORP POWER PACK 1",
+      "illustration_sha256": "050c73ac874b6824e43bdd9ad268c4aa849906bc03388b5cf19a1c1473222535",
+      "reference": "input/Prints/28-Z-CP8.jpg",
+      "observations": "The curved fingers, palm and sleeve remain together in the wider window. The type stays below the hand.",
+      "eye_revision": null,
+      "source_window": [
+        44,
+        56,
+        321,
+        333
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          107.75,
+          146.0,
+          706.0,
+          706.0
+        ],
+        "source": [
+          1254,
+          1254
+        ],
+        "scale": 0.5629984051036683
+      },
+      "rules": [
+        "Cards with Roshi in the title are Named for Master Roshi."
+      ],
+      "outputs": {
+        "image": "b67d040fe23b6ca2c808c2da20c2b64d24a0750ce62c7732e5fc3af6dcee7861",
+        "download": "7d20f54eb3d6ff7902b623feff87a4bd68795cc460631ef11425fa94ec730e9f"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-1-cp9-master-roshi",
+      "number": "CP9",
+      "title": "Master Roshi",
+      "input": "29-Z-CP9",
+      "release": "CAPSULE CORP POWER PACK 1",
+      "illustration_sha256": "fcf37c3a8c307b85a4b284deb6c6801c2ed32a9713618d87dccc3ab7a4fb3226",
+      "reference": "input/Prints/29-Z-CP9.jpg",
+      "observations": "The large open palm is in front of Roshi’s glasses and beard. The rightmost fingertips remain visible.",
+      "eye_revision": null,
+      "source_window": [
+        40,
+        62,
+        327,
+        335
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          146.0,
+          742.3679476696648,
+          706.0
+        ],
+        "source": [
+          1286,
+          1223
+        ],
+        "scale": 0.5772690106295993
+      },
+      "rules": [
+        "The extra damage persists when an Ally controls Combat.",
+        "Cards with Roshi in the title are Named for Master Roshi."
+      ],
+      "outputs": {
+        "image": "d7d50db272a33b2b714b7df7b45a1c65d047b2c527e5e375e35da7e834f02024",
+        "download": "ffa06a3e70a24dd1cbee0a85b9c14d4be71751f8e592a266f3126f47bb6ccef1"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-1-cp10-future-gohan",
+      "number": "CP10",
+      "title": "Future Gohan",
+      "input": "30-Z-CP10",
+      "release": "CAPSULE CORP POWER PACK 1",
+      "illustration_sha256": "fa08f80719b89189c6ebf74eb5e8ea67146f21eac5cbae9d747057d879d5f263",
+      "reference": "input/Prints/30-Z-CP10.jpg",
+      "observations": "The front fist stays to the left of Gohan. The rear portrait remains in the gray sky.",
+      "eye_revision": null,
+      "source_window": [
+        41,
+        63,
+        276,
+        336
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          103.99169319022946,
+          146.0,
+          608.2783123612139,
+          706.0
+        ],
+        "source": [
+          1164,
+          1351
+        ],
+        "scale": 0.5225758697261288
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "8fdfecfee4a4e79f2b6dc2d9d8554e83a8df448b0222b13bae61886538595484",
+        "download": "ca9265567893f2e6e7d45cff47e61cb60dfce99328c5a9501026f3c2252e1f36"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-1-cp11-future-gohan",
+      "number": "CP11",
+      "title": "Future Gohan",
+      "input": "31-Z-CP11",
+      "release": "CAPSULE CORP POWER PACK 1",
+      "illustration_sha256": "2590e424eda379a8e39c30bcacfc9ba21b91117a043a22d1531b5441f4733d8a",
+      "reference": "input/Prints/31-Z-CP11.jpg",
+      "observations": "Gohan’s sash sweeps left of his planted feet. The right fist clears the chart.",
+      "eye_revision": null,
+      "source_window": [
+        26,
+        37,
+        245,
+        312
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          132.47998220640568,
+          146.0,
+          562.7900355871886,
+          706.0
+        ],
+        "source": [
+          1120,
+          1405
+        ],
+        "scale": 0.502491103202847
+      },
+      "rules": [
+        "Draw the additional card and resolve the Mastery as usual."
+      ],
+      "outputs": {
+        "image": "a0fafa3802644efa1e13fde0333e1432168aeefe0e7719048d3cb9726dd1344d",
+        "download": "c50ea7b96d7902265247ac68980c540b3c770ab973bc7e466e526ac49ac28804"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-1-cp12-future-gohan",
+      "number": "CP12",
+      "title": "Future Gohan",
+      "input": "32-Z-CP12",
+      "release": "CAPSULE CORP POWER PACK 1",
+      "illustration_sha256": "fa65b7ed4925796ab5b0bd86f1dea4e2f21ad2ce6aa5347502ef3e5a01fd645b",
+      "reference": "input/Prints/32-Z-CP12.jpg",
+      "observations": "The red-gold hair and low forearm preserve the steep angle. Smoke stays beneath the dark sleeve.",
+      "eye_revision": null,
+      "source_window": [
+        28,
+        37,
+        241,
+        310
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          146.0,
+          550.8788732394366,
+          706.0
+        ],
+        "source": [
+          1108,
+          1420
+        ],
+        "scale": 0.4971830985915493
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "f10640e1ba36dfc28d4dcd69ed12d4e9e2fd4246d531df26399ba4028d551bfa",
+        "download": "2d42759fbff40c56624e811ff55fed613c072ecbd2e49cafccf191e3c7172933"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-1-cp13-ginyu-force",
+      "number": "CP13",
+      "title": "Ginyu Force",
+      "input": "33-Z-CP13",
+      "release": "CAPSULE CORP POWER PACK 1",
+      "illustration_sha256": "e5372f8a72342f001fb03b5aedfeee96b725419954d8be19f812f12874843c5b",
+      "reference": "input/Prints/33-Z-CP13.jpg",
+      "observations": "Guldo has one pupil in each eye. His raised hand and Jeice remain visible in front of the taller figures.",
+      "eye_revision": "Guldo has one pupil in each of his four eyes. The extra dot on the outer rim is gone.",
+      "source_window": [
+        25,
+        36,
+        250,
+        312
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          146.00000000000006,
+          575.3722102231822,
+          705.9999999999999
+        ],
+        "source": [
+          1132,
+          1389
+        ],
+        "scale": 0.5082793376529877
+      },
+      "rules": [
+        "Apply the Ginyu Force Ally and Named card restrictions."
+      ],
+      "outputs": {
+        "image": "c60d52d2027cd139ce6c1480658f11a0d81b6238448f5c95ace7666f34ca330c",
+        "download": "47740356c09ebf1784b74cd841d79433ef112572763e31feba6d7bfc2d52f7e7"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-1-cp14-ginyu-force",
+      "number": "CP14",
+      "title": "Ginyu Force",
+      "input": "34-Z-CP14",
+      "release": "CAPSULE CORP POWER PACK 1",
+      "illustration_sha256": "b4ee5fa61df832e8bab99b74dd822fd192fc4da264b75fc29405fc85c2413585",
+      "reference": "input/Prints/34-Z-CP14.jpg",
+      "observations": "Jeice’s grin sits low at left. The crossed arms and shoulder plates remain distinct in front of Burter.",
+      "eye_revision": null,
+      "source_window": [
+        24,
+        36,
+        249,
+        313
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          146.0,
+          574.0373831775701,
+          706.0
+        ],
+        "source": [
+          1131,
+          1391
+        ],
+        "scale": 0.507548526240115
+      },
+      "rules": [
+        "Apply the Ginyu Force Ally and Named card restrictions."
+      ],
+      "outputs": {
+        "image": "38c5a18d012b428bc0420fd56d7aecbc5343321b5807929701864c4661708537",
+        "download": "15992e14d716ca4f513d852b79a885cb84c565bd2e3bf6ab79d33fde922a0d1c"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-1-cp15-ginyu-force",
+      "number": "CP15",
+      "title": "Ginyu Force",
+      "input": "35-Z-CP15",
+      "release": "CAPSULE CORP POWER PACK 1",
+      "illustration_sha256": "7a6239493deb450416716e0e2d4e5e67c6c0f3b3f68fffb005eaac8138968cb8",
+      "reference": "input/Prints/35-Z-CP15.jpg",
+      "observations": "All five figures remain in the lineup. Guldo has four pupils and Burter retains red eyes.",
+      "eye_revision": "Guldo has four pupils. The small eye colors follow CP13 and CP14. Burter keeps his red eyes.",
+      "source_window": [
+        0,
+        0,
+        245,
+        383
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          187.70269623484367,
+          146.0,
+          452.34460753031266,
+          706.0
+        ],
+        "source": [
+          1004,
+          1567
+        ],
+        "scale": 0.4505424377791959
+      },
+      "rules": [
+        "Apply the Ginyu Force Ally and Named card restrictions."
+      ],
+      "outputs": {
+        "image": "5d02c5bd7713ca5a25c171e04999e1bf8840769a2eaeb1ec49fded38f5ebfa3a",
+        "download": "6a4acefaa279f9a7cbd52a352077572802da4417a81fb321b46bb8de8a9d409b"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-cp16-bubbles",
+      "number": "CP16",
+      "title": "Bubbles",
+      "input": "36-Z-CP16",
+      "release": "CAPSULE CORP POWER PACK 2",
+      "illustration_sha256": "beaeb888f9d51863ecc43fb26f4870693bb06e60304b470c37bdb5faf2fc83a2",
+      "reference": "input/Prints/36-Z-CP16.jpg",
+      "observations": "Bubbles runs with his eyes closed and foot raised. His arms stay separate from the grass.",
+      "eye_revision": null,
+      "source_window": [
+        61,
+        81,
+        517,
+        628
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          66.61849053168245,
+          146.0,
+          589.2760378732702,
+          706.0
+        ],
+        "source": [
+          1146,
+          1373
+        ],
+        "scale": 0.5142024763292061
+      },
+      "rules": [
+        "Tuff Enuff only physical attacks use base 3 except Final Physical Attacks."
+      ],
+      "outputs": {
+        "image": "902dec215df021853ba0b21fa579be274b65f1c05dc8df7232aaf9bbb4a65b33",
+        "download": "7a33c270a7f1cb8bc914c6282ec33e382f6caa82071059889856d78d1b9aea6e"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-cp17-bubbles",
+      "number": "CP17",
+      "title": "Bubbles",
+      "input": "37-Z-CP17",
+      "release": "CAPSULE CORP POWER PACK 2",
+      "illustration_sha256": "bb1dc4c613cf19423b1d522db1cb097ae958519aeb5aa03d00898954b30aa691",
+      "reference": "input/Prints/37-Z-CP17.jpg",
+      "observations": "The upturned palms sit below the distant figures and tree. The dome remains in view on the left.",
+      "eye_revision": null,
+      "source_window": [
+        62,
+        81,
+        519,
+        625
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          93.40850146198832,
+          146.0,
+          593.4941520467836,
+          706.0
+        ],
+        "source": [
+          1150,
+          1368
+        ],
+        "scale": 0.5160818713450293
+      },
+      "rules": [
+        "Tuff Enuff only physical attacks use base 3 except Final Physical Attacks."
+      ],
+      "outputs": {
+        "image": "434215e4af724d2de14f1a7e97868e7c8da0f65d6832da0ed599c1bf8f29f43d",
+        "download": "5570752d45136ead9e6f39f20948c5efe3d544625138a983c2642e5ff80b2172"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-cp18-bubbles",
+      "number": "CP18",
+      "title": "Bubbles",
+      "input": "38-Z-CP18",
+      "release": "CAPSULE CORP POWER PACK 2",
+      "illustration_sha256": "b2868310d5d43ae5bf6dd6d24ef468364bb04b6c6260173d0727370a0b63d2c7",
+      "reference": "input/Prints/38-Z-CP18.jpg",
+      "observations": "The peeled banana reads clearly against the dark fur. The doorway and yellow wall meet behind Bubbles.",
+      "eye_revision": null,
+      "source_window": [
+        61,
+        82,
+        515,
+        624
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          146.00000000000006,
+          591.5970802919708,
+          705.9999999999999
+        ],
+        "source": [
+          1148,
+          1370
+        ],
+        "scale": 0.5153284671532846
+      },
+      "rules": [
+        "Tuff Enuff only physical attacks use base 3 except Final Physical Attacks."
+      ],
+      "outputs": {
+        "image": "ee2898ba250ebb95896c92822820d6d675d026e076b88f0fb5c396d22e57cda8",
+        "download": "76bb282fbae6757bc5ce902246e04152a24a3cea1878b7ff863bbe8c7b74a768"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-cp19-mighty-mask",
+      "number": "CP19",
+      "title": "Mighty Mask",
+      "input": "39-Z-CP19",
+      "release": "CAPSULE CORP POWER PACK 2",
+      "illustration_sha256": "65e6b6536c3fd3a3b97ba1476a245b8577818c04b0a76451cd743e0db5ece171",
+      "reference": "input/Prints/39-Z-CP19.jpg",
+      "observations": "Mighty Mask’s pupils sit close to the nose without an outer oval. Both fists clear the radiating stripes.",
+      "eye_revision": "Mighty Mask keeps the two pupils near his nose. The stray oval in the outer corner is gone.",
+      "source_window": [
+        65,
+        82,
+        519,
+        628
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          145.99999999999994,
+          587.392,
+          706.0000000000001
+        ],
+        "source": [
+          1144,
+          1375
+        ],
+        "scale": 0.5134545454545455
+      },
+      "rules": [
+        "Apply Mighty Mask Ally, Named card, personality and fusion rules."
+      ],
+      "outputs": {
+        "image": "5e993f503dd0d1cae60d2d50f45ae44e01549b40a24d253fa6a0bb0da03e77c7",
+        "download": "9c032c5f1bdecd0ef54024b5c76ac82344a4f9ca6227bf3edc2efad646d3a5ef"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-cp20-mighty-mask",
+      "number": "CP20",
+      "title": "Mighty Mask",
+      "input": "40-Z-CP20",
+      "release": "CAPSULE CORP POWER PACK 2",
+      "illustration_sha256": "283a9057e247d46364b56abaf16ed54f67e88cef1841cb1c8c4321d2ff762664",
+      "reference": "input/Prints/40-Z-CP20.jpg",
+      "observations": "The extended glove and tiny pair of shoes remain visible against the white tunic.",
+      "eye_revision": null,
+      "source_window": [
+        59,
+        82,
+        511,
+        627
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          99.69462599854756,
+          146.0,
+          585.5134350036311,
+          706.0
+        ],
+        "source": [
+          1142,
+          1377
+        ],
+        "scale": 0.5127087872185911
+      },
+      "rules": [
+        "Apply Mighty Mask Ally, Named card, personality and fusion rules."
+      ],
+      "outputs": {
+        "image": "515b3cb727b6cf81e2583e9e03f9d0500a114c9a5abbfcc8f7ee8b6982440994",
+        "download": "15f81a05041a83786fd4f46bc870e24ef92bb2904877a18f524b61bf037efd72"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-cp21-mighty-mask",
+      "number": "CP21",
+      "title": "Mighty Mask",
+      "input": "41-Z-CP21",
+      "release": "CAPSULE CORP POWER PACK 2",
+      "illustration_sha256": "41b5266bf3be74bef62c71d1479dc19667f81d262e160b9ab436960ced60912c",
+      "reference": "input/Prints/41-Z-CP21.jpg",
+      "observations": "The raised boot balances the tilted figure. The protruding hand remains distinct from the tunic folds. The right margin continues the empty arena floor.",
+      "eye_revision": null,
+      "source_window": [
+        62,
+        86,
+        516,
+        624
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          145.99999999999994,
+          595.3967789165447,
+          706.0000000000001
+        ],
+        "source": [
+          1152,
+          1366
+        ],
+        "scale": 0.5168374816983895
+      },
+      "rules": [
+        "Apply Mighty Mask Ally, Named card, personality and fusion rules."
+      ],
+      "outputs": {
+        "image": "cb254d4dc5d467f402c9bf5d0ce3573f6a7bcd0912c58013c07416ca3c308981",
+        "download": "f0c3749db64cb62902db8c84d035f31bad4f928b04de49274a669c5f44ad5f3c"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-cp22-bardock",
+      "number": "CP22",
+      "title": "Bardock",
+      "input": "42-Z-CP22",
+      "release": "CAPSULE CORP POWER PACK 2",
+      "illustration_sha256": "c76b63e14462d8d2267a7822eafca5da8567e42dc06fc5bf30c475228fb7c9ad",
+      "reference": "input/Prints/42-Z-CP22.jpg",
+      "observations": "The lower eyes line up with the face, including the pupil beneath the green scouter. The pale light streaks cross the armor.",
+      "eye_revision": "The lower pair of pupils follows the print, including the eye behind Bardock’s green scouter.",
+      "source_window": [
+        64,
+        80,
+        515,
+        625
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          146.0,
+          584.1522842639595,
+          706.0
+        ],
+        "source": [
+          1141,
+          1379
+        ],
+        "scale": 0.5119651921682379
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "c2b2566d73d8f20257822c20cd36629daab83d477bd3de3be124575c8c2221f5",
+        "download": "73e0a3e5cc49e33c58f28c81ead607fd436fe748df1ec1926584b3d803e39c09"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-cp23-bardock",
+      "number": "CP23",
+      "title": "Bardock",
+      "input": "43-Z-CP23",
+      "release": "CAPSULE CORP POWER PACK 2",
+      "illustration_sha256": "f0a70bb7b3b1dd4c2fdb8df22b5173ae270d2debe9e88e373360292c8a62a945",
+      "reference": "input/Prints/43-Z-CP23.jpg",
+      "observations": "The cheek scar and green scouter read separately below the red headband.",
+      "eye_revision": null,
+      "source_window": [
+        61,
+        82,
+        516,
+        626
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          146.0,
+          590.650619985412,
+          706.0
+        ],
+        "source": [
+          1147,
+          1371
+        ],
+        "scale": 0.5149525893508388
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "1e9df6ffd0228196470e8fcb1445e81845b7b53324828597518c8053a7cbd052",
+        "download": "c9ab38590ce2552ef26f05e48faee0e0aafd4f1cfb9cc43f7f774c299faa1e8f"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-cp24-bardock",
+      "number": "CP24",
+      "title": "Bardock",
+      "input": "44-Z-CP24",
+      "release": "CAPSULE CORP POWER PACK 2",
+      "illustration_sha256": "1d5d96a77dfc8d45e20cb5015758280d47bc433a5282b1d7e30212630f7624d9",
+      "reference": "input/Prints/44-Z-CP24.jpg",
+      "observations": "Bardock’s extended fingers sit in front of the chest. The face remains visible behind the hand.",
+      "eye_revision": null,
+      "source_window": [
+        60,
+        81,
+        515,
+        628
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          145.99999999999994,
+          587.392,
+          706.0000000000001
+        ],
+        "source": [
+          1144,
+          1375
+        ],
+        "scale": 0.5134545454545455
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "6f493219c1d08ac5fa277abe21c280e7fb9d4df31c6ee98d5eafcee2a83c4965",
+        "download": "36406ee313056a137b98613231e57b9e9fe6b5cfd4a80076686cc8b4b96ca105"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-cp25-meta-cooler",
+      "number": "CP25",
+      "title": "Meta-Cooler",
+      "input": "45-Z-CP25",
+      "release": "CAPSULE CORP POWER PACK 2",
+      "illustration_sha256": "28c730adc17d4e72d6402c5123b8140dda12dae44015a4dec2ace97f6d5ee868",
+      "reference": "input/Prints/45-Z-CP25.jpg",
+      "observations": "The paired red eyes sit low under the teal armor. The light diagonal background clears the face.",
+      "eye_revision": null,
+      "source_window": [
+        62,
+        82,
+        514,
+        628
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          116.83355119825706,
+          146.0,
+          585.5134350036311,
+          706.0
+        ],
+        "source": [
+          1142,
+          1377
+        ],
+        "scale": 0.5127087872185911
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "0e73afbac30cf2f5114c94f3d07b49976f554673e9ffc3631216efd86bc36cd8",
+        "download": "bbb764239e0340a267ca7c201ae63c29a5d302b77d82a09cc9325778b2bfe42c"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-cp26-meta-cooler",
+      "number": "CP26",
+      "title": "Meta-Cooler",
+      "input": "46-Z-CP26",
+      "release": "CAPSULE CORP POWER PACK 2",
+      "illustration_sha256": "8587c1658b4f391596868623497aedb3e76759c7da7ea4a96ffae534c56013df",
+      "reference": "input/Prints/46-Z-CP26.jpg",
+      "observations": "The low view puts Meta-Cooler’s armor in front of the sky. The tail curves to the right edge. The body and highlights continue to the rail.",
+      "eye_revision": null,
+      "source_window": [
+        63,
+        82,
+        514,
+        628
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          106.02635869565215,
+          146.0,
+          583.2173913043479,
+          706.0
+        ],
+        "source": [
+          1140,
+          1380
+        ],
+        "scale": 0.5115942028985507
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "f1f04ba9956a2da698bb599d0b2359177c05c2533c2581caa0c5f3538a4a6f95",
+        "download": "335e212b53b7b2cbe7528a545c660cac06f2ae7fde7e98680b133ba81b747ba2"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-cp27-meta-cooler",
+      "number": "CP27",
+      "title": "Meta-Cooler",
+      "input": "47-Z-CP27",
+      "release": "CAPSULE CORP POWER PACK 2",
+      "illustration_sha256": "86a46da3c6c3370f1766f56b23838ce88a48ca64684d38febe5a685699dcd87f",
+      "reference": "input/Prints/47-Z-CP27.jpg",
+      "observations": "The damaged face and dark cables stand out from the cracked stone. The scan obscures the finer wiring.",
+      "eye_revision": null,
+      "source_window": [
+        61,
+        81,
+        515,
+        627
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          145.99999999999994,
+          587.392,
+          706.0000000000001
+        ],
+        "source": [
+          1144,
+          1375
+        ],
+        "scale": 0.5134545454545455
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "318e1f1d89177869b727b43323584c4a0acb7e78e697d833f400fe4cc6d59dbc",
+        "download": "80a09ea8b5d38fa534180d0b03679e95d52a63953f53481afc9190182daabda2"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-cp28-android-17",
+      "number": "CP28",
+      "title": "Android 17",
+      "input": "48-Z-CP28",
+      "release": "CAPSULE CORP POWER PACK 2",
+      "illustration_sha256": "d1f2ea1553b0fdd0c8ec7367e2303579572c4b87649d543e9f897a2ab98e6b2a",
+      "reference": "input/Prints/48-Z-CP28.jpg",
+      "observations": "Pale blue irises and the white inner corner remain distinct beneath the crossing strand. The foreground fist stays low.",
+      "eye_revision": "Pale blue irises match the other Android 17 portraits. The inner corner of the eye is white.",
+      "source_window": [
+        62,
+        82,
+        513,
+        628
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          146.0,
+          583.2173913043479,
+          706.0
+        ],
+        "source": [
+          1140,
+          1380
+        ],
+        "scale": 0.5115942028985507
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "6f9d3ceb10e77c1ddd6611c6e2aae1378dabead39b424c1d7a755fc8ac7433f7",
+        "download": "e7fac72575d95736b53ef4c33a40ef72a896d74942c39dee4bc0d315567c1f33"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-cp29-frieza",
+      "number": "CP29",
+      "title": "Frieza",
+      "input": "49-Z-CP29",
+      "release": "CAPSULE CORP POWER PACK 2",
+      "illustration_sha256": "ccaa49a4606613a8e0838069741c35aea2f4daffc92266ae943a78f974846773",
+      "reference": "input/Prints/49-Z-CP29.jpg",
+      "observations": "Frieza reaches over the rock ledge with the tail visible at right. The dark sky surrounds one figure.",
+      "eye_revision": null,
+      "source_window": [
+        63,
+        82,
+        512,
+        628
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          123.19916787264833,
+          146.0,
+          581.3516642547033,
+          706.0
+        ],
+        "source": [
+          1138,
+          1382
+        ],
+        "scale": 0.5108538350217077
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "eeb7e48f7ec722679191402eb4f08b7f31c70d06a29b2aaf9f9e0167304654e5",
+        "download": "b0dc54fbc0ba3a03c55ceb6926129400ae78ee28cbe3f9da4337e609e0289281"
+      }
+    },
+    {
+      "id": "capsule-corp-power-pack-2-cp30-krillin",
+      "number": "CP30",
+      "title": "Krillin",
+      "input": "50-Z-CP30",
+      "release": "CAPSULE CORP POWER PACK 2",
+      "illustration_sha256": "ce5af206b7997826b5b31e304582007ac0bd5ad9d795a3919b5076e079d2ffeb",
+      "reference": "input/Prints/50-Z-CP30.jpg",
+      "observations": "Krillin’s eyes stay closed as he punches. The purple sash passes between the fist and the flying fragments.",
+      "eye_revision": null,
+      "source_window": [
+        56,
+        79,
+        515,
+        624
+      ],
+      "native_placement": {
+        "window": [
+          14,
+          146,
+          799.75,
+          706
+        ],
+        "art": [
+          14.0,
+          145.99999999999994,
+          594.8799414348463,
+          706.0000000000001
+        ],
+        "source": [
+          1151,
+          1366
+        ],
+        "scale": 0.5168374816983895
+      },
+      "rules": [
+        "No card-specific change found."
+      ],
+      "outputs": {
+        "image": "06f0eb5be9fece5b7c96fb0aee85ef0c27b82ce0f312df6517e5c8a15d3ba23c",
+        "download": "0bcda14413f2b06e29281086313689c530efee34c43f87b4d521b3bbad4dca7c"
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "androids-redemption-r3-android-16",
+  "number": "R3",
+  "svg_sha256": "60e81fd90aae767c428618ace388d939ff3a92a39c2e77b9eb540cb4f2f4b6d7",
+  "art_sha256": "aa76274e962a9b481d8f7d86afaa0de485f53b65339caaa5037a2507576a2ccd",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      113.86464859437753,
+      146.0,
+      497.12985274431054,
+      706.0
+    ],
+    "source": [
+      1052,
+      1494
+    ],
+    "scale": 0.4725568942436412
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "If you skip the Combat Step on your",
+      "baseline": 1049.3,
+      "width": 695.19475,
+      "icon_inline": true
+    },
+    {
+      "text": "turn, lower your opponent's anger 2",
+      "baseline": 1108.3,
+      "width": 631.855,
+      "icon_inline": false
+    },
+    {
+      "text": "levels during your Rejuvenation Step.",
+      "baseline": 1167.3,
+      "width": 660.2260000000001,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "infinity_without_colon",
+    "first_capital": "I",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      182.089,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "capital_visible_bounds": [
+      249.839,
+      1015.0,
+      6.909,
+      34.3
+    ],
+    "new_visible_bounds": [
+      182.089,
+      1022.5,
+      41.8031,
+      19.2938
+    ],
+    "vertical_shift": 0,
+    "center_error": -0.003100000000131331,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": true
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "e4d099f40cc9ca7b3776c567eb1f648f7a5426d70411846b86e73fc5a43d8911",
+      "sha256": "f1e9177f4f06b63d657d5c1bd1f71e3643850a0119486d7123d01270c34f375e",
+      "bytes": 2032296,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "acb7f60aeca4d86dcc4625fa3da71e77409994ba3d32976e53ea65b9171c0dee",
+      "sha256": "186b72cbf2d50a0157463593ba1a76edcda4bac6eed1979962e4e36b732be31f",
+      "bytes": 6686566,
+      "native_png_pixel_match": true
+    }
+  }
+}

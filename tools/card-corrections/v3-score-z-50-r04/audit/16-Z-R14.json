@@ -1,0 +1,79 @@
+{
+  "id": "androids-redemption-r14-android-16-the-warrior",
+  "number": "R14",
+  "svg_sha256": "86630b0b218e55c8e5d95bd3deed1244832b8f44103ebfb97354aec94413dfcd",
+  "art_sha256": "f5001d9d8e1d998b9b289631f53b29e25ac138e6f3881cf2264d2c3b4f3dbd12",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      111.68467999999999,
+      145.99999999999994,
+      587.392,
+      706.0000000000001
+    ],
+    "source": [
+      1144,
+      1375
+    ],
+    "scale": 0.5134545454545455
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 4
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "POWER: Reveal the top card of your Life Deck.",
+      "baseline": 1049.3,
+      "width": 814.4780000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "If it can perform a physical attack, you may",
+      "baseline": 1108.3,
+      "width": 775.1800000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "immediately perform it from your Life Deck for +3",
+      "baseline": 1167.3,
+      "width": 882.882,
+      "icon_inline": false
+    },
+    {
+      "text": "stages of damage. Otherwise, discard the card.",
+      "baseline": 1226.3,
+      "width": 839.027,
+      "icon_inline": false
+    }
+  ],
+  "icon": null,
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "a0d4d85ea36dd8f1b4ed6e307d54c91354cb953e930ac833d0d383f2a77f2bb1",
+      "sha256": "c07dc1b43d30de8eeb8f81453bbfbc4eaea9bcbf64743774fc3fc3972b37e675",
+      "bytes": 1446710,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "d34fd9347190d0eb650087fd912d814ba8019e78398a5667a17b4d9670860865",
+      "sha256": "415d2ed9f172ee7a61b22932e14d0f93cae31093bdc205c87ae3cd29852ab9bd",
+      "bytes": 4641746,
+      "native_png_pixel_match": true
+    }
+  }
+}

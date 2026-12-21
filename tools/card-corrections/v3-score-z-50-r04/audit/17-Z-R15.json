@@ -1,0 +1,101 @@
+{
+  "id": "androids-redemption-r15-android-17-the-energized",
+  "number": "R15",
+  "svg_sha256": "145cd0abd71ea71bd03c7580109dac36a1148de253023866b0704c0e7e230a63",
+  "art_sha256": "48fbb23649defe7bd45e0694eaee2c62d09a7e0439ec8633bb89ffec27534579",
+  "placement": {
+    "window": [
+      14,
+      146,
+      799.75,
+      706
+    ],
+    "art": [
+      164.27209131075105,
+      146.0,
+      602.0235640648012,
+      706.0
+    ],
+    "source": [
+      1158,
+      1358
+    ],
+    "scale": 0.5198821796759941
+  },
+  "v3": {
+    "revision": "2026-11-01-fixed-native-text-components",
+    "native_outlined_text": true,
+    "fixed_category_svg_matches": true,
+    "visible_ink_anchors_verified": true,
+    "rules_rows": 3
+  },
+  "rule_scale": 1,
+  "rules": [
+    {
+      "text": "Physical attack. DAMAGE: 6 life cards.",
+      "baseline": 1049.3,
+      "width": 723.2001555438592,
+      "icon_inline": true
+    },
+    {
+      "text": "If \"The Car\" is in play, this attack",
+      "baseline": 1108.3,
+      "width": 586.2850000000001,
+      "icon_inline": false
+    },
+    {
+      "text": "deals +3 stages of damage.",
+      "baseline": 1167.3,
+      "width": 485.68800000000005,
+      "icon_inline": false
+    }
+  ],
+  "icon": {
+    "icon": "power-icon",
+    "line": "rules-line-1",
+    "measured_symbol": "whole_icon",
+    "first_capital": "P",
+    "capital_glyph_index": 0,
+    "previous_visible_bounds": [
+      168.684,
+      1015.0,
+      40.4392,
+      34.3
+    ],
+    "capital_visible_bounds": [
+      223.23,
+      1014.95,
+      19.698,
+      34.349
+    ],
+    "new_visible_bounds": [
+      168.684,
+      1014.97,
+      40.4392,
+      34.3
+    ],
+    "vertical_shift": -0.02549999999996544,
+    "center_error": -0.004500000000007276,
+    "shape_size_and_horizontal_position_preserved": true,
+    "colon_and_text_unchanged": false
+  },
+  "stage_count": 11,
+  "exports": {
+    "image": {
+      "width": 1060,
+      "height": 1484,
+      "decoded_rgb_sha256": "15c203afe56d565bae7d0479f8b645f2e0ad6d4a93fe664733d2bd8522171cb9",
+      "sha256": "23b206219f158da679751ef100a8bf70f7e31371fb0c1bdfbac8216fec134379",
+      "bytes": 1365174,
+      "native_png_pixel_match": true
+    },
+    "download": {
+      "width": 2120,
+      "height": 2968,
+      "decoded_rgb_sha256": "db26760185a0299c6cab1ca340572b5bbda2d6e3cd68eb79b76fdaa0788b2ec7",
+      "sha256": "b0ed2dc97f4bad385922b62dc6282e7bffaf2604bc85b553e09e9ae29c1934a7",
+      "bytes": 4392046,
+      "native_png_pixel_match": true
+    }
+  }
+}
