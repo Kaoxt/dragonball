@@ -473,7 +473,6 @@ html[data-theme=light] .forum-shell .forum-page-links a[aria-current=page]{backg
 .forum-quote-controls [aria-pressed=true] .quote-plus {display:none}
 .forum-topic-intro-body {padding:0 20px 16px}
 [data-topic-intro] .forum-topic-details {font-size:14px;color:var(--issue-muted)}
-.news-comment-body .forum-quote-controls {margin-top:8px}
 .forum-shell .forum-multiquote-tray:not([hidden]) {
   position:fixed;z-index:30;inset:auto max(14px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) auto;
   display:flex;align-items:stretch;overflow:hidden;border-radius:8px;background:#bd1237;

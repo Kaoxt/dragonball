@@ -52,6 +52,7 @@ test('an article and its forum topic read and write the same replies',async({pag
   await page.setViewportSize({width:390,height:844});
   await page.goto('/news/4');
   const comments=page.locator('.story-discussion');
+  const quoteTools=page.locator('[data-quote],[data-multiquote],.forum-multiquote-tray,.forum-quoted-posts,button[aria-label="Quote"]');
   await expect(comments.getByRole('link',{name:'Sign in'})).toBeVisible();
   await expect(comments.locator('textarea')).toHaveCount(0);
 
@@ -92,6 +93,7 @@ test('an article and its forum topic read and write the same replies',async({pag
   await expect(field).toHaveCSS('border-top-color',focusedBorder);
   await expect(comments.getByRole('button',{name:'Bold',exact:true})).toBeVisible();
   await expect(comments.getByRole('button',{name:/choose files/i})).toBeVisible();
+  await expect(quoteTools).toHaveCount(0);
   await expect(comments.getByRole('button',{name:'Post Comment'})).toBeDisabled();
   await follow.check();
   await expect(follow).toBeEnabled();
@@ -113,6 +115,7 @@ test('an article and its forum topic read and write the same replies',async({pag
   await expect(comments.getByRole('link',{name:'View in Forums'})).toHaveCount(0);
   await expect(comments.locator('.news-comment-info time')).toHaveCSS('color','rgb(189, 189, 189)');
   await expect(comments.locator('.forum-post-author,.forum-post-footer,.forum-author-stats')).toHaveCount(0);
+  await expect(quoteTools).toHaveCount(0);
   await comments.locator('.news-comment summary').click();
   await expect(comments.getByRole('button',{name:'Share this post',exact:true})).toBeVisible();
   await page.goto('/forums/topic/4?comments=1');
@@ -144,26 +147,8 @@ test('an article and its forum topic read and write the same replies',async({pag
   await expect(page.locator('#discussion-heading')).toBeFocused();
   expect(await comments.evaluate(el=>getComputedStyle(el).backgroundImage)).toBe(await page.locator('.story-detail').evaluate(el=>getComputedStyle(el).backgroundImage));
   const firstComment=comments.locator('.news-comment').first();
-  const lastComment=comments.locator('.news-comment').last();
-  const choose=post=>post.getByRole('button',{name:/Select post by/});
-  await choose(firstComment).click();
-  await choose(lastComment).click();
-  await expect(choose(firstComment)).toHaveAttribute('aria-pressed','true');
-  await expect(body).toHaveAttribute('placeholder','Reply to this topic…');
-  await comments.getByRole('button',{name:'Quote 2 posts',exact:true}).click();
-  await expect(body).toBeFocused();
-  const quotes=comments.locator('.forum-quoted-post');
-  await expect(quotes).toHaveCount(2);
-  await expect(quotes.first()).toContainText('Posted from News');
-  await expect(quotes.last()).toContainText('Posted from Forums');
-  await expect(quotes.first().getByRole('link',{name:/wrote:/})).toHaveAttribute('href','/forums/topic/4?reply=1');
-  await expect(field).toHaveCSS('border-top-color',focusedBorder);
+  await expect(quoteTools).toHaveCount(0);
   await body.fill('My response');
-  await quotes.first().getByRole('button',{name:'Remove quote'}).click();
-  await expect(quotes).toHaveCount(1);
-  await firstComment.getByRole('button',{name:'Quote',exact:true}).click();
-  await expect(quotes).toHaveCount(2);
-  await expect(body).toHaveValue('My response');
   await firstComment.locator('summary').click();
   await firstComment.getByRole('button',{name:'Report',exact:true}).click();
   const report=page.getByRole('dialog',{name:'Report',exact:true});
@@ -177,12 +162,66 @@ test('an article and its forum topic read and write the same replies',async({pag
   await comments.getByRole('button',{name:'Post Comment'}).click();
   const sent=comments.locator('.news-comment').last();
   await expect(sent).toContainText('My response');
-  await expect(sent.locator('blockquote')).toHaveCount(2);
-  await expect(sent.locator('blockquote').first()).toContainText('Posted from Forums');
-  await expect(quotes).toHaveCount(0);
+  await expect(sent.locator('blockquote')).toHaveCount(0);
+  await expect(quoteTools).toHaveCount(0);
   await page.goBack();
   await expect(page.locator('a.latest-story[href="/news/4"] img')).toBeVisible();
   expect(replies).toHaveLength(3);
+
+  await page.goto('/forums/topic/4');
+  const firstPost=page.locator('#reply-1');
+  const secondPost=page.locator('#reply-2');
+  const reply=page.getByRole('textbox',{name:'Add a reply'});
+  const choose=post=>post.getByRole('button',{name:/Select post by/});
+  await choose(firstPost).click();
+  await choose(secondPost).click();
+  await expect(choose(firstPost)).toHaveAttribute('aria-pressed','true');
+  await expect(reply).toHaveAttribute('placeholder','Reply to this topic…');
+  await page.getByRole('button',{name:'Quote 2 posts',exact:true}).click();
+  await expect(reply).toBeFocused();
+  const quotes=page.locator('.forum-quoted-post');
+  await expect(quotes).toHaveCount(2);
+  await expect(quotes.first()).toContainText('Posted from News');
+  await expect(quotes.last()).toContainText('Posted from Forums');
+  await expect(quotes.first().getByRole('link',{name:/wrote:/})).toHaveAttribute('href','/forums/topic/4?reply=1');
+  await expect(page.locator('.forum-reply-field')).toHaveCSS('border-top-color',focusedBorder);
+  await reply.fill('Quoted from Forums');
+  await quotes.first().getByRole('button',{name:'Remove quote'}).click();
+  await expect(quotes).toHaveCount(1);
+  await firstPost.getByRole('button',{name:'Quote',exact:true}).click();
+  await expect(quotes).toHaveCount(2);
+  await expect(reply).toHaveValue('Quoted from Forums');
+  await expect(page.locator('.forum-editor-tools').getByRole('button',{name:'Quote',exact:true})).toBeVisible();
+  await page.getByRole('button',{name:'Submit Reply'}).click();
+  const forumReply=page.locator('#reply-4');
+  await expect(forumReply).toContainText('Quoted from Forums');
+  await expect(forumReply.locator('blockquote')).toHaveCount(2);
+  await expect(forumReply.locator('blockquote').first()).toContainText('Posted from Forums');
+  await expect(quotes).toHaveCount(0);
+});
+
+test('the home carousel scrolls through only the five newest stories and More News keeps older stories',async({page})=>{
+  const articles=Array.from({length:6},(_,i)=>({id:10-i,title:'Story '+(10-i),author:'Editor',body:'New post'}));
+  await page.route('**/api/auth/session',route=>route.fulfill({json:{user:null}}));
+  await page.route('**/api/forum?*',route=>route.fulfill({json:{articles,page:1,hasMore:false}}));
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:844});
+    await page.goto('/');
+    const track=page.locator('.latest-track');
+    await expect(track.locator('a.latest-story h3')).toHaveText(articles.slice(0,5).map(t=>t.title));
+    const next=page.getByRole('button',{name:'Next story'});
+    await expect(next).toBeEnabled();
+    await expect(page.getByRole('button',{name:'Previous story'})).toBeDisabled();
+    for(let i=0;i<(width===390?4:2);i++){
+      const left=await track.evaluate(el=>el.scrollLeft);
+      await next.click();
+      await expect.poll(()=>track.evaluate(el=>el.scrollLeft)).toBeGreaterThan(left);
+    }
+    await expect(next).toBeDisabled();
+    await expect(track.locator('.latest-feature').last()).toBeInViewport({ratio:0.95});
+    await page.getByRole('link',{name:'More News'}).click();
+    await expect(page.locator('.latest-archive-grid h3')).toHaveText(articles.map(t=>t.title));
+  }
 });
 
 test('staff can open an unread post report from Notifications',async({page})=>{

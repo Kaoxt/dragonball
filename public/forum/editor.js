@@ -390,6 +390,7 @@
       editor.append(preview);
       const items = [['Bold', '**', '**'], ['Italic', '*', '*'], ['Underline', '++', '++'], ['Link', '[', '](https://example.com)'], ['Quote', '> ', ''], ['Bulleted list', '- ', ''], ['Numbered list', '1. ', ''], ['Code', '`', '`']];
       items.forEach(([name, before, after]) => {
+        if (name === 'Quote' && input.closest('[data-news="true"]')) return;
         const button = document.createElement('button');
         button.type = 'button';
         button.innerHTML = icon(name);
