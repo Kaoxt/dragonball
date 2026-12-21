@@ -163,7 +163,8 @@ function bindCarousel(carousel, signal) {
   measure();
 }
 
-export function fillLatestStories(track, articles, helpers) {
+export function fillLatestStories(track, feed, helpers) {
+  const articles = feed.slice(0, 5);
   const previous = [...track.querySelectorAll('a.latest-story')].map(link=>feedArticles.get(link));
   if (articles.length && articles.length === previous.length && articles.every((article,index) =>
     previous[index] && ['id','body','title','created_at','author','reply_count'].every(key=>article[key] === previous[index][key]))) return;

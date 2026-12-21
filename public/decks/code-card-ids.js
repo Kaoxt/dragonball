@@ -2774,5 +2774,12 @@ export const codeCardIds = [
   "capsule-corp-power-pack-2-cp27-meta-cooler",
   "capsule-corp-power-pack-2-cp28-android-17",
   "capsule-corp-power-pack-2-cp29-frieza",
-  "capsule-corp-power-pack-2-cp30-krillin"
+  "capsule-corp-power-pack-2-cp30-krillin",
+  "funimation-video-promos-f5-blue-energy-eruption-drill",
+  "funimation-video-promos-f6-regeneration-drill",
+  "lost-episodes-l0-6-orange-henchman-blast",
+  "lost-episodes-l0-7-black-knock-out",
+  "lost-episodes-l0-8-blue-surprised-blasts",
+  "lost-episodes-l0-9-red-cancan",
+  "lost-episodes-l0-10-saiyan-flipping-kick"
 ];
