@@ -1,4 +1,13 @@
 import {test, expect} from '@playwright/test';
+import {readFileSync} from 'node:fs';
+import {topicPage} from '../src/community/topic-page.js';
+
+const forumShell = readFileSync(new URL('../public/forums/index.html', import.meta.url), 'utf8');
+async function serveForumTopic(route, topic) {
+  const response = await topicPage(new Request(route.request().url()),
+    {fetch: async () => new Response(forumShell)}, async () => topic);
+  return route.fulfill({contentType:'text/html',status:response.status,body:await response.text()});
+}
 
 // Serve both detail routes from their normal shells with one shared topic.
 test('an article and its forum topic read and write the same replies',async({page})=>{
@@ -9,7 +18,7 @@ test('an article and its forum topic read and write the same replies',async({pag
   const replies=[], reports=[];
   let signedIn=false,following=false;
   await page.route('**/news/4*',route=>route.fulfill({path:'public/index.html'}));
-  await page.route('**/forums/topic/4*',route=>route.fulfill({path:'public/forums/index.html'}));
+  await page.route('**/forums/topic/4*',route=>serveForumTopic(route,topic));
   await page.route('**/api/auth/session',route=>route.fulfill({json:{user:null}}));
   await page.route('**/api/forum**',route=>{
     const request=route.request();
@@ -52,8 +61,16 @@ test('an article and its forum topic read and write the same replies',async({pag
   await expect(page.locator('#discussion-heading')).toBeHidden();
   await expect(page.getByText('No replies yet.')).toHaveCount(0);
   const original=page.locator('#topic-4');
+  for (const selector of ['[data-quote]','[data-multiquote]']) {
+    const control=original.locator(selector);
+    await expect(control).toHaveCSS('min-height','44px');
+    await expect(control).toHaveCSS('border-top-width','0px');
+    await expect(control).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
+  }
+  await expect(original.locator('[data-multiquote] svg')).toBeVisible();
   await original.locator('summary').click();
   await original.getByRole('button',{name:'Report',exact:true}).click();
+  await expect(page.getByRole('dialog').getByRole('button',{name:'Submit Report'})).toHaveCSS('background-color','rgb(189, 18, 55)');
   await page.getByRole('dialog').press('Escape');
   await expect(original.locator('summary')).toBeFocused();
   await page.goto('/');
@@ -149,7 +166,8 @@ test('an article and its forum topic read and write the same replies',async({pag
   await expect(body).toHaveValue('My response');
   await firstComment.locator('summary').click();
   await firstComment.getByRole('button',{name:'Report',exact:true}).click();
-  const report=page.getByRole('dialog',{name:'Report post'});
+  const report=page.getByRole('dialog',{name:'Report',exact:true});
+  await expect(report.getByRole('textbox')).toHaveAttribute('placeholder','Optionally enter a message with your report.');
   await report.getByRole('textbox').fill('Please review this post.');
   await report.getByRole('button',{name:'Submit report'}).click();
   await expect(report.getByRole('status')).toContainText('Your report was sent');
@@ -185,4 +203,37 @@ test('staff can open an unread post report from Notifications',async({page})=>{
   await page.getByRole('link',{name:'Tournament rules'}).click();
   await expect(page).toHaveURL(/\/forums\/topic\/4\?reply=3$/);
   expect(reads).toEqual([{action:'reportRead',id:18}]);
+});
+
+test('reloading a direct topic renders the discussion while the account menu is stalled',async({page})=>{
+  const topic={id:2,author:'Kaoxt',member_id:'member',created_at:'2026-10-09T12:00:00Z',
+    title:'Test for forum view',body:'Testing',category_id:1,category_name:'General Discussion'};
+  await page.route('**/forums/topic/2*',route=>serveForumTopic(route,topic));
+  await page.route('**/api/forum?*',route=>route.fulfill({json:{topic,replies:[],categories:[],sections:[],postingOpen:true}}));
+  let resume;
+  const held=new Promise(resolve=>{resume=resolve;});
+  await page.route('**/account/nav.js*',async route=>{await held;await route.abort().catch(()=>{});});
+  try {
+    await page.goto('/forums/topic/2',{waitUntil:'commit'});
+    await expect(page.locator('#topic-2')).toContainText('Testing');
+    await page.reload({waitUntil:'commit'});
+    await expect(page.locator('#topic-2')).toContainText('Testing');
+    await expect(page.locator('.forum-topic-name')).toHaveCSS('text-transform','none');
+    await expect(page.locator('[data-topic-intro]')).toHaveCount(0);
+  } finally {resume();}
+});
+
+test('a direct topic keeps its regular title and retry link if the forum script fails to arrive',async({page})=>{
+  const topic={id:2,title:'Test for forum view',body:'Opening post',category_id:1,
+    category_name:'General Discussion',author:'Kaoxt',member_id:'member',created_at:'2026-10-09T12:00:00Z'};
+  await page.route('**/forums/topic/2*',route=>serveForumTopic(route,topic));
+  await page.route('**/forum/boot.js*',route=>route.abort());
+  await page.route('**/api/forum?*',route=>route.fulfill({json:{topic,replies:[],categories:[],sections:[]}}));
+  await page.goto('/forums/topic/2?comments=1');
+  await expect(page.locator('[data-topic-intro] .forum-topic-name')).toHaveCSS('text-transform','none');
+  await expect(page.locator('.forum-topic-intro-body')).toHaveText('Opening post');
+  await page.unroute('**/forum/boot.js*');
+  await page.getByRole('link',{name:'Retry loading'}).click();
+  await expect(page.locator('#topic-2')).toContainText('Opening post');
+  await expect(page).toHaveURL(/\/forums\/topic\/2\?comments=1$/);
 });

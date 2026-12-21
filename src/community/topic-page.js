@@ -1,4 +1,4 @@
-import { esc, topicPreview } from '../../public/forum/format.js';
+import { esc, render, topicPreview } from '../../public/forum/format.js';
 import { ANNOUNCEMENTS_ID } from './forum-news.js';
 
 // Link previews must use only public fields, even when a signed-in moderator opens the link.
@@ -34,7 +34,16 @@ export async function topicPage(request, assets, lookup) {
   if (topic) {
     const {description,head} = topicPreview(topic,url.origin,url.pathname);
     meta = head;
-    intro = `<article data-topic-intro class="${news?'story-detail':'forum-topic-heading'}"><h1 class="${news?'story-headline':'forum-topic-name'}">${esc(topic.title)}</h1><p>${esc(description)}</p></article>`;
+    if (news) {
+      intro = `<article data-topic-intro class="story-detail"><h1 class="story-headline">${esc(topic.title)}</h1><p>${esc(description)}</p></article>`;
+    } else {
+      const retry = '/forums/#topic/'+match[2]+url.search;
+      intro = `<article data-topic-intro class="forum-topic-heading">
+        <div class="forum-topic-title"><h2 class="forum-topic-name">${esc(topic.title)}</h2></div>
+        <div class="forum-rich forum-topic-intro-body">${render(topic.body)}</div>
+        <div class="forum-topic-details"><span role="status">Loading discussion…</span><a data-topic-retry href="${esc(retry)}">Retry loading</a></div>
+      </article>`;
+    }
   }
   let html = (await shell.text()).replace(/<title>[^<]*<\/title>/,()=>`<title>${esc(title)}</title>`)
     .replace(/<meta name="description"[^>]*>/,'').replace('</head>',()=>meta+'</head>');
