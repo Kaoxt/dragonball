@@ -96,7 +96,13 @@
     });
   }
   root.addEventListener('focusin',event=>{
-    if(event.target.matches('textarea[name="body"]'))openEditor(event.target.form);
+    const input=event.target;
+    if(!input.matches('textarea[name="body"]'))return;
+    if(input.form?.classList.contains('is-compact')){
+      input.form.classList.remove('is-compact');
+      input.removeAttribute('placeholder');
+    }
+    openEditor(input.form);
   });
   const removable=(post,d)=>d.isAdmin;
   const deleteButton=(post,d,kind)=>removable(post,d)?`<button type="button" class="forum-delete" data-delete="${kind}" data-id="${post.id}">Delete</button>`:'';
@@ -274,9 +280,12 @@
     let composer='';
     if(canReply(d)){
       const label=newsPage?'Add a comment':'Add a reply';
-      composer=`<form id="reply-form" class="issue-form forum-reply-form" aria-label="${newsPage?'Comment editor':'Reply editor'}">
+      composer=`<form id="reply-form" class="issue-form forum-reply-form is-compact" aria-label="${newsPage?'Comment editor':'Reply editor'}">
         <div class="forum-reply-avatar" aria-hidden="true">${window.DragonIssueMedia.avatar(d.replyAuthor?.author,d.replyAuthor?.avatar_url)}</div>
-        <div class="forum-reply-field"><textarea id="reply-body" aria-label="${label}" name="body" minlength="2" maxlength="10000" rows="8" required></textarea></div>
+        <div class="forum-reply-field">
+          <svg class="forum-reply-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-9 8.5 10 10 0 0 1-4.5-1L3 20.5l1.4-4.3A8 8 0 0 1 3 11.5a9 9 0 0 1 18 0Z"/></svg>
+          <textarea id="reply-body" placeholder="Reply to this topic…" aria-label="${label}" name="body" minlength="2" maxlength="10000" rows="8" required></textarea>
+        </div>
         ${status}
         <div class="forum-reply-actions">
           <label class="forum-reply-follow"><input type="checkbox" role="switch" id="reply-follow" ${t.following?'checked':''}>Follow topic</label>
@@ -293,7 +302,7 @@
   }
   function topicView(d,params){
     const t=d.topic;document.title=t.title+(newsPage?' | News':' | Forums')+' | Dragon Ball OCG';
-    const replyLabel=newsPage?'Reply':'Reply to this Topic';
+    const replyLabel=newsPage?'Reply':'Reply to this topic';
     root.innerHTML=`${newsPage?`<nav class="forum-breadcrumbs" aria-label="Discussion navigation">${back()}<span aria-hidden="true">/</span><a href="${newsPage?'/forums/topic/'+t.id:'#list?category='+t.category_id}">${newsPage?'View in Announcements':esc(t.category_name)}</a></nav>`:forumNavigation(d,{id:t.category_id,name:t.category_name},t.title)}<header class="forum-topic-heading"><div class="forum-topic-title"><h2 class="forum-topic-name">${esc(t.title)}</h2><div class="issue-meta">${flags(t)}</div></div><div class="forum-topic-details"><div class="forum-topic-byline">${window.DragonIssueMedia.avatar(t.author,t.avatar_url,t.avatar_color)}<div class="forum-topic-author-info"><span class="forum-topic-author-line"><a href="/forums/#member/${encodeURIComponent(t.member_id)}">${esc(t.author)}</a></span><span class="forum-topic-date"><time datetime="${esc(t.created_at)}">${date(t.created_at)}</time> in <a href="/forums/#list?category=${t.category_id}">${esc(t.category_name)}</a></span></div></div></div></header>
       <div class="forum-topic-reply-row">
         <div class="forum-topic-shortcuts"><button type="button" data-share="topic" data-id="${t.id}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/></svg><span>Share</span></button><button type="button" id="follow-topic" aria-pressed="${!!t.following}" ${!d.canPost||t.hidden?'disabled':''} title="${d.authenticated?'See new replies in your followed topics':'Sign in to follow this topic'}"><span data-follow-label>${t.following?'Following':'Follow'}</span><span class="forum-follow-count">${t.follower_count||0}</span></button></div>
@@ -345,7 +354,6 @@
     if(form){
       form.addEventListener('input',updateSubmit);
       updateSubmit();
-      openEditor(form);
     }
     function bindActions(){
       bindModeration();bindDeletes(d);bindEdits(d);bindSocial(d);
