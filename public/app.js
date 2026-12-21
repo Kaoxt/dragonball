@@ -306,7 +306,7 @@ function cardHTML(c, owner, zone, onMat = false) {
   const orientation = landscape ? ` data-orientation="${onMat ? 'landscape' : 'sideways'}"` : '';
   const scouter = !hidden && (zone === 'mp' && game?.players[owner]?.personalities[game.players[owner].level-1]?.uid === c.uid || zone === 'allies' && onMat) ? scouterHTML(c, zone === 'mp' ? game.players[owner].stages : c.stages) : '';
   const position = onMat && Number.isFinite(Number(c.position?.x)) && Number.isFinite(Number(c.position?.y)) ? ` data-x="${esc(c.position.x)}" data-y="${esc(c.position.y)}"` : '';
-  return `<button class="card ${available ? 'is-available' : ''} ${response ? 'can-defend' : canAttack ? 'can-attack' : ''} ${c.rested ? 'rested' : ''} ${selected === key ? 'selected' : ''} ${hidden ? 'back' : ''} ${c.image && !hidden ? 'has-image' : ''}" data-card="${esc(key)}"${orientation}${position} ${mine && !['mp','mastery','sensei'].includes(zone) ? 'data-movable="true"' : ''} title="${esc(hidden ? 'Face-down card' : c.name)}" aria-label="${esc(hidden ? 'Face-down card' : c.name + hint)}">${response ? `<span class="hand-defense-label">${response}</span>` : ''}${hidden ? '' : `${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer">` : ''}<strong>${esc(c.name)}</strong><small>${esc(c.id)}${c.faceDown ? ' · Face down' : ''}${c.rested ? ' · Used' : ''}${zone === 'allies' ? `<br>Stages: ${c.stages}` : ''}</small>${scouter}${zone === 'allies' && onMat ? `<span class="ally-stage-counter" aria-label="${c.stages} stages above zero">${powerIcon}<b>${c.stages}</b></span>` : ''}${c.image&&(c.faceDown||c.rested)?`<span class="card-state">${c.faceDown?'Face down':''}${c.rested?' · Used':''}</span>`:''}`}</button>`;
+  return `<button class="card ${available ? 'is-available' : ''} ${response ? 'can-defend' : canAttack ? 'can-attack' : ''} ${c.rested ? 'rested' : ''} ${selected === key ? 'selected' : ''} ${hidden ? 'back' : ''} ${c.image && !hidden ? 'has-image' : ''}" data-card="${esc(key)}"${orientation}${position} ${mine && !['mp','mastery','sensei'].includes(zone) ? 'data-movable="true"' : ''} ${canAttack ? 'aria-keyshortcuts="Shift+Enter" aria-description="Press Shift+Enter to play this attack."' : ''} title="${esc(hidden ? 'Face-down card' : c.name)}" aria-label="${esc(hidden ? 'Face-down card' : c.name + hint)}">${response ? `<span class="hand-defense-label">${response}</span>` : ''}${hidden ? '' : `${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer">` : ''}<strong>${esc(c.name)}</strong><small>${esc(c.id)}${c.faceDown ? ' · Face down' : ''}${c.rested ? ' · Used' : ''}${zone === 'allies' ? `<br>Stages: ${c.stages}` : ''}</small>${scouter}${zone === 'allies' && onMat ? `<span class="ally-stage-counter" aria-label="${c.stages} stages above zero">${powerIcon}<b>${c.stages}</b></span>` : ''}${c.image&&(c.faceDown||c.rested)?`<span class="card-state">${c.faceDown?'Face down':''}${c.rested?' · Used':''}</span>`:''}`}</button>`;
 }
 function zoneHTML(p, owner, zone) {
   const data = p.zones[zone], hidden = !Array.isArray(data), count = hidden ? data.count : data.length;
@@ -615,8 +615,19 @@ function openArenaCard(key) {
   highlightSelectedCard();
   if (getSelected() && !$('card-zoom').open) $('card-zoom').showModal();
 }
-// The inspector and drag target send the same explicit choice. Looking at a
-// card, scrolling the hand, or opening the defense picker never submits it.
+// Keyboard alternative to dragging a highlighted attack. Enter alone still inspects.
+$('hand').addEventListener('keydown', event => {
+  if (event.key !== 'Enter' || !event.shiftKey || !event.target.matches('.can-attack')) return;
+  event.preventDefault();
+  if (event.repeat || dragging || powerChoices.discardId()) return;
+  const [owner, zone, uid] = event.target.dataset.card.split(':');
+  const card = game.players[seat].zones.hand.find(c => c.uid === uid);
+  if (+owner !== seat || zone !== 'hand' || !card || !game.attackPreviews?.[uid]) return;
+  const choice = combatAction(card, zone);
+  if (choice?.action.type === 'attack' && !choice.reason) send(choice.action);
+});
+
+// Inspecting a card, scrolling the hand or opening the defense picker never submits it.
 function combatAction(card, zone) {
   if (game.status !== 'playing') return null;
   const attack = game.pendingAttack;
@@ -656,10 +667,13 @@ function renderInspector() {
   }
   const {owner, zone, c} = s, mine = owner === seat, hidden = c.faceDown && !mine;
   const tableCard = zone === 'mastery' || zone === 'sensei';
-  dialog.classList.toggle('table-card-preview', tableCard || zone === 'mp' || zone === 'allies');
+  const isCurrent = zone !== 'mp' || game.players[owner].personalities[game.players[owner].level-1]?.uid === c.uid;
+  const combat = !tableCard && mine && isCurrent ? combatAction(c, zone) : null;
+  // A dual-purpose card must still offer its defense when responding to an attack.
+  const handAttack = zone === 'hand' && mine && combat?.action.type !== 'respond' && attackPower(c, zone);
+  dialog.classList.toggle('table-card-preview', !!handAttack || tableCard || zone === 'mp' || zone === 'allies');
   dialog.ariaLabel = hidden ? 'Face-down card' : c.name;
   const fixed = zone === 'mp' || tableCard;
-  const isCurrent = zone !== 'mp' || game.players[owner].personalities[game.players[owner].level-1]?.uid === c.uid;
   const scouter = $('card-zoom-scouter');
   if(scouter)scouter.innerHTML=!hidden&&isCurrent&&(zone==='mp'||zone==='allies')?scouterHTML(c,zone==='mp'?game.players[owner].stages:c.stages):'';
   const image = $('card-zoom-image');
@@ -676,8 +690,15 @@ function renderInspector() {
     renderTableCardActions(owner, zone, c);
     return;
   }
+  if (handAttack) {
+    // Legal attacks have a board-adjusted forecast. Outside that window,
+    // distinguish the printed amount from a prediction of actual damage.
+    const damage = combat?.preview || (handAttack.damage ? 'Printed damage · ' + handAttack.damage : 'Damage depends on card effects');
+    $('inspect').hidden = false;
+    $('inspect').innerHTML = `<p class="attack-damage-preview" role="status">${esc(damage)}</p>`;
+    return;
+  }
   const plan = mine && game.status === 'playing' ? cardPlayPlan(c) : null;
-  const combat = mine && isCurrent && combatAction(c, zone);
   const handRestriction = zone === 'hand' ? handAttackRestriction(game,c) : '';
   const quick = !handRestriction && !game.pendingAttack && plan && (zone === 'hand' || plan.resolve && ['noncombat','combat'].includes(zone));
   const target = zone === 'hand' ? plan?.to : plan?.afterUse;
@@ -791,6 +812,7 @@ function scheduleDrag(d) {
 
 function cancelCardDrag({returnToHand = false} = {}) {
  const d = dragging;
+ if (d?.holdTimer) clearTimeout(d.holdTimer);
  if (d?.frame) cancelAnimationFrame(d.frame);
  if (dragging?.browsing || dragging?.ghost) suppressClick=true;
  if (d?.hand) arenaHand.clearPreview();
@@ -848,7 +870,7 @@ function insidePlayTarget(d,x,y) {
 }
 document.addEventListener('dragstart',e=>{if(e.target.closest('[data-card]'))e.preventDefault();});
 document.addEventListener('contextmenu', e => {
- if (dragging?.touchHand && dragging.hand.contains(e.target)) e.preventDefault();
+ if (e.target.closest('#hand [data-card]') && (dragging?.touchHand || suppressClick)) e.preventDefault();
 });
 document.addEventListener('pointerdown',e=>{
  if(e.isPrimary===false || dragging)return;
@@ -866,14 +888,29 @@ document.addEventListener('pointerdown',e=>{
  const play=!blockedHandPlay && handCard && game.status==='playing' ? discardId || cardPlayPlan(handCard) : null;
  const combat=handCard && combatAction(handCard, from);
 
- dragging={key:c.dataset.card,startX:e.clientX,startY:e.clientY,startTime:e.timeStamp,card:c,pointer:e.pointerId,play,combat,discardId,
+ const d={key:c.dataset.card,startX:e.clientX,startY:e.clientY,card:c,pointer:e.pointerId,play,combat,discardId,
   viewportWidth:innerWidth,landscape:innerWidth>innerHeight,
   hand,canMove:canMove && !blockedHandPlay && !(hand && game.pendingPower && !discardId),touchHand,scrub:touchHand && hand.hasAttribute('data-hand-fits'),startScroll:hand?.scrollLeft};
+ dragging = d;
+ if (hand && handCard) {
+  d.holdTimer = setTimeout(() => {
+   if (dragging !== d || !c.isConnected) return;
+   // Consume the gesture before opening the modal so release cannot play or discard.
+   suppressClick = true;
+   cancelCardDrag();
+   openArenaCard(d.key);
+  }, 300);
+ }
 });
 document.addEventListener('pointermove',e=>{
  const d=dragging;if(!d||e.pointerId!==d.pointer)return;
  const dx=e.clientX-d.startX,dy=e.clientY-d.startY;
  if(!d.ghost&&!d.browsing&&Math.hypot(dx,dy)<7)return;
+ if (d.holdTimer) {
+  clearTimeout(d.holdTimer);
+  d.holdTimer = null;
+  suppressClick = true;
+ }
  if(d.hand&&!d.ghost&&(d.browsing||Math.abs(dx)>=(d.touchHand ? 1 : 1.2)*Math.abs(dy))){
   d.browsing=true;
   if(d.scrub){
@@ -918,8 +955,6 @@ document.addEventListener('pointerup',e=>{
  const table=target?.closest('[data-table]'), z=target?.closest('[data-zone]');
  const rect=table?.getBoundingClientRect();
  const plays = d.play && insidePlayTarget(d,e.clientX,e.clientY);
- // A stationary hold is a preview. Only a quick tap should open the inspector.
- if(d.hand && e.timeStamp - d.startTime >= 300) suppressClick=true;
  cancelCardDrag({returnToHand:!!d.play && !plays});
  if(!d.ghost || d.browsing)return;
  const [owner,from,uid]=d.key.split(':');if(+owner!==seat)return;

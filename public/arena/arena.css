@@ -455,6 +455,11 @@ body.arena-table-page #card-zoom.table-card-preview {
 .table-card-preview .arena-card-info .inspect-actions {display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0}
 .table-card-preview .inspect-actions button {min-height:44px;max-width:100%;margin:0}
 .table-card-preview .attack-damage-preview {flex-basis:100%}
+.table-card-preview #inspect > .attack-damage-preview {
+  margin:0;text-wrap:balance;overflow-wrap:anywhere;
+  font:700 clamp(16px,4.5vw,22px)/1.25 var(--font-ui,sans-serif);
+  color:#fff;text-shadow:0 2px 4px #000,0 0 10px #000;
+}
 
 
 /* A play moves one existing card image with compositor-only transform and opacity. */
