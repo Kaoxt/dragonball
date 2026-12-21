@@ -726,3 +726,40 @@ test('public link previews exclude hidden topics, restrict news to announcements
  db.prepare('UPDATE forum_topics SET hidden=1 WHERE id=?').bind(post.id).run();
  assert.equal(publicTopic(db,post.id,false),null);assert.equal(publicTopic(db,post.id,true),null);
 });
+
+test('post reports are private staff alerts with an optional message and individual read state', async()=>{
+ const f=await fixture();
+ for(const user of ['owner','reader','helper','author'])await f.register(user);
+ await f.auth('owner','claim-owner',{code:'test-owner-code'});
+ const setRole=role=>f.env.DB.prepare('UPDATE auth_accounts SET role=? WHERE username=?').bind(role,'helper').run();
+ setRole('moderator');
+ const id=(await f.forum('author',topic)).data.id;
+ const reply=(await f.forum('author',{action:'reply',id,body:'A reply'})).data.id;
+ const report={action:'report',kind:'reply',id:reply,message:'Please review this reply.'};
+ const before=await f.forum(null,report);assert.equal(before.status,401);
+ assert.equal((await f.forum('reader',report)).status,200);
+ assert.equal((await f.forum('reader',report)).status,200);
+ assert.equal((await f.forum('reader',{action:'report',kind:'topic',id})).status,200);
+ for(const who of ['owner','helper']){
+   const alerts=await f.forum(who,null,{view:'alerts'});assert.equal(alerts.data.notifications,2);
+   const list=(await f.forum(who,null,{view:'reports'})).data.reports;
+   assert.equal(list.length,2);assert.equal(list[0].message,'');
+   assert.equal(list[1].message,report.message);assert.equal(list[1].reporter,'reader');assert.equal(list[1].topic_id,id);assert.equal(list[1].reply_id,reply);
+ }
+ for(const who of ['reader','author',null])assert.equal((await f.forum(who,null,{view:'reports'})).status,403);
+ const rid=(await f.forum('owner',null,{view:'reports'})).data.reports[0].id;
+ assert.equal((await f.forum('reader',{action:'reportRead',id:rid})).status,403);
+ assert.equal((await f.forum('owner',{action:'reportRead',id:rid})).status,200);
+ assert.equal((await f.forum('owner',null,{view:'notifications'})).data.unreadReports,1);
+ assert.equal((await f.forum('owner',null,{view:'notifications',summary:1})).data.unreadCount,1);
+ assert.equal((await f.forum('owner',{action:'notificationsRead',all:true})).status,200);
+ assert.equal((await f.forum('owner',null,{view:'alerts'})).data.notifications,0);
+ assert.equal((await f.forum('helper',null,{view:'alerts'})).data.notifications,2);
+ setRole('member');
+ assert.equal((await f.forum('helper',null,{view:'reports'})).status,403);
+ assert.equal((await f.forum('helper',null,{view:'alerts'})).data.notifications,0);
+ f.env.DB.prepare('UPDATE forum_replies SET hidden=1 WHERE id=?').bind(reply).run();
+ assert.equal((await f.forum('author',report)).status,404);
+ assert.equal((await f.forum('owner',{action:'topicDelete',id})).status,200);
+ assert.deepEqual((await f.forum('owner',null,{view:'reports'})).data.reports,[]);
+});

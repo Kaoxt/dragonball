@@ -6,7 +6,7 @@ test('an article and its forum topic read and write the same replies',async({pag
   const topic={...author,id:4,title:'Saiyan Saga',body:'A new look.',category_id:4,category_name:'Announcements'};
   const imagePath='/api/forum/images/7bb505ce-46ce-4aae-a031-31e7e7767310';
   const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAFElEQVR4nGNUUNFigAEmBiSAmwMAFnYAdlMKo1IAAAAASUVORK5CYII=','base64');
-  const replies=[];
+  const replies=[], reports=[];
   let signedIn=false,following=false;
   await page.route('**/news/4*',route=>route.fulfill({path:'public/index.html'}));
   await page.route('**/forums/topic/4*',route=>route.fulfill({path:'public/forums/index.html'}));
@@ -18,6 +18,7 @@ test('an article and its forum topic read and write the same replies',async({pag
     if(url.pathname===imagePath)return route.fulfill({contentType:'image/png',body:png});
     if(request.method()==='POST'){
       const post=request.postDataJSON();
+      if(post.action==='report'){reports.push(post);return route.fulfill({json:{ok:true}});}
       if(post.action==='follow'){
         following=post.following;
         return route.fulfill({json:{following,follower_count:Number(following)}});
@@ -46,6 +47,15 @@ test('an article and its forum topic read and write the same replies',async({pag
   await expect(comments.locator('textarea')).toHaveCount(0);
 
   signedIn=true;
+  await page.goto('/forums/topic/4');
+  await expect(page.locator('#reply-form')).toBeVisible();
+  await expect(page.locator('#discussion-heading')).toBeHidden();
+  await expect(page.getByText('No replies yet.')).toHaveCount(0);
+  const original=page.locator('#topic-4');
+  await original.locator('summary').click();
+  await original.getByRole('button',{name:'Report',exact:true}).click();
+  await page.getByRole('dialog').press('Escape');
+  await expect(original.locator('summary')).toBeFocused();
   await page.goto('/');
   await page.locator('a.latest-story[href="/news/4"]').click();
   const follow=page.getByRole('switch',{name:'Follow topic'});
@@ -87,7 +97,7 @@ test('an article and its forum topic read and write the same replies',async({pag
   await expect(comments.locator('.news-comment-info time')).toHaveCSS('color','rgb(189, 189, 189)');
   await expect(comments.locator('.forum-post-author,.forum-post-footer,.forum-author-stats')).toHaveCount(0);
   await comments.locator('.news-comment summary').click();
-  await expect(comments.getByRole('button',{name:'Share',exact:true})).toBeVisible();
+  await expect(comments.getByRole('button',{name:'Share this post',exact:true})).toBeVisible();
   await page.goto('/forums/topic/4?comments=1');
   await expect(page.locator('#forum-replies .forum-post-meta')).toHaveCSS('color','rgb(189, 189, 189)');
   await expect(page.locator('#forum-replies .forum-post-author')).toBeVisible();
@@ -117,12 +127,62 @@ test('an article and its forum topic read and write the same replies',async({pag
   await expect(page.locator('#discussion-heading')).toBeFocused();
   expect(await comments.evaluate(el=>getComputedStyle(el).backgroundImage)).toBe(await page.locator('.story-detail').evaluate(el=>getComputedStyle(el).backgroundImage));
   const firstComment=comments.locator('.news-comment').first();
-  await firstComment.locator('summary').click();
-  await firstComment.getByRole('button',{name:'Quote',exact:true}).click();
+  const lastComment=comments.locator('.news-comment').last();
+  const choose=post=>post.getByRole('button',{name:/Select post by/});
+  await choose(firstComment).click();
+  await choose(lastComment).click();
+  await expect(choose(firstComment)).toHaveAttribute('aria-pressed','true');
+  await expect(body).toHaveAttribute('placeholder','Reply to this topic…');
+  await comments.getByRole('button',{name:'Quote 2 posts',exact:true}).click();
   await expect(body).toBeFocused();
-  await expect(body).toHaveValue(/> Posted from News/);
+  const quotes=comments.locator('.forum-quoted-post');
+  await expect(quotes).toHaveCount(2);
+  await expect(quotes.first()).toContainText('Posted from News');
+  await expect(quotes.last()).toContainText('Posted from Forums');
+  await expect(quotes.first().getByRole('link',{name:/wrote:/})).toHaveAttribute('href','/forums/topic/4?reply=1');
   await expect(field).toHaveCSS('border-top-color',focusedBorder);
+  await body.fill('My response');
+  await quotes.first().getByRole('button',{name:'Remove quote'}).click();
+  await expect(quotes).toHaveCount(1);
+  await firstComment.getByRole('button',{name:'Quote',exact:true}).click();
+  await expect(quotes).toHaveCount(2);
+  await expect(body).toHaveValue('My response');
+  await firstComment.locator('summary').click();
+  await firstComment.getByRole('button',{name:'Report',exact:true}).click();
+  const report=page.getByRole('dialog',{name:'Report post'});
+  await report.getByRole('textbox').fill('Please review this post.');
+  await report.getByRole('button',{name:'Submit report'}).click();
+  await expect(report.getByRole('status')).toContainText('Your report was sent');
+  await report.getByRole('button',{name:'Done'}).click();
+  expect(reports).toEqual([{action:'report',kind:'reply',id:'1',message:'Please review this post.'}]);
+  await expect(body).toHaveValue('My response');
+  await comments.getByRole('button',{name:'Post Comment'}).click();
+  const sent=comments.locator('.news-comment').last();
+  await expect(sent).toContainText('My response');
+  await expect(sent.locator('blockquote')).toHaveCount(2);
+  await expect(sent.locator('blockquote').first()).toContainText('Posted from Forums');
+  await expect(quotes).toHaveCount(0);
   await page.goBack();
   await expect(page.locator('a.latest-story[href="/news/4"] img')).toBeVisible();
-  expect(replies).toHaveLength(2);
+  expect(replies).toHaveLength(3);
+});
+
+test('staff can open an unread post report from Notifications',async({page})=>{
+  const report={id:18,topic_id:4,reply_id:3,reporter:'Reader',title:'Tournament rules',message:'Please check the reply.',created_at:'2026-10-08T12:00:00Z',unread:1};
+  const reads=[];
+  await page.route('**/api/auth/session',route=>route.fulfill({json:{user:null}}));
+  await page.route('**/api/forum**',route=>{
+    const req=route.request(),view=new URL(req.url()).searchParams.get('view');
+    if(req.method()==='POST'){reads.push(req.postDataJSON());return route.fulfill({json:{ok:true}});}
+    if(view==='notifications')return route.fulfill({json:{notifications:[],unreadCount:1,unreadReports:1}});
+    if(view==='reports')return route.fulfill({json:{reports:[report],next:null}});
+    return route.fulfill({json:{categories:[],sections:[],topics:[]}});
+  });
+  await page.route('**/forums/topic/4?reply=3',route=>route.fulfill({body:'Reported reply',contentType:'text/html'}));
+  await page.goto('/forums/#notifications');
+  await page.getByRole('link',{name:'Reported posts · 1 unread'}).click();
+  await expect(page.getByText('Please check the reply.')).toBeVisible();
+  await page.getByRole('link',{name:'Tournament rules'}).click();
+  await expect(page).toHaveURL(/\/forums\/topic\/4\?reply=3$/);
+  expect(reads).toEqual([{action:'reportRead',id:18}]);
 });
