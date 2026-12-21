@@ -150,8 +150,9 @@ test('the turn lights the acting player’s panel and long usernames fit both si
   }
   const hand=await page.locator('.opponent-hand-backs').boundingBox(),hud=await badges.first().boundingBox();
   expect(hand.y>=hud.y+hud.height-1 || hand.x+hand.width<=hud.x+1).toBe(true);
-  const fan=await page.locator('#hand').boundingBox(), mat=await page.locator('.shared-playmat').boundingBox();
-  expect(Math.abs(fan.y+fan.height-mat.y-mat.height)).toBeLessThan(16);
+  const fan=await page.locator('#hand').boundingBox(), self=await badges.last().boundingBox();
+  const portrait=await badges.last().locator('.character-avatar').boundingBox();
+  expect(fan.x>=self.x+self.width || fan.y+fan.height<=Math.min(self.y,portrait.y)+1).toBe(true);
   expect(await page.locator('.player-field:not(.opponent) .player-meta').evaluate(el=>Number(getComputedStyle(el).zIndex)))
    .toBeGreaterThan(await page.locator('.player-hand').evaluate(el=>Number(getComputedStyle(el).zIndex)));
   if(width===390 || width===960) await page.locator('.shared-playmat').screenshot({path:testInfo.outputPath(`turn-panel-${width}.png`),animations:'disabled'});

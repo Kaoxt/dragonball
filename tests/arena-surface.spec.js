@@ -26,11 +26,11 @@ for(const width of [390,1440])test(`only the current navigation link is underlin
   await expect.poll(underlines).toEqual(['Cards']);
 });
 
-for(const viewport of [{width:320,height:740},{width:390,height:844},{width:844,height:390},{width:1440,height:900}])
+for(const viewport of [{width:320,height:740},{width:390,height:844},{width:440,height:858},{width:844,height:390},{width:1440,height:900}])
 test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,async({page},testInfo)=>{
   await page.setViewportSize(viewport);
   await page.goto('/arena/');await page.locator('#practice').click();
-  await page.clock.install({time:new Date('2026-12-09T12:00:00Z')});await page.clock.pauseAt(new Date('2026-12-09T12:00:00Z'));
+  await page.clock.install({time:new Date('2026-12-09T11:59:00Z')});await page.clock.pauseAt(new Date('2026-12-09T12:00:00Z'));
   await page.locator('#start-practice-match').click();await page.clock.runFor(700);
   const intro=page.locator('#arena-matchup');await expect(intro).toBeVisible();
   const introBounds = await intro.boundingBox(), matBounds = await page.locator('.shared-playmat').boundingBox();
@@ -44,10 +44,13 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
     expect(await avatar.evaluate(el=>getComputedStyle(el,'::after').content)).toBe('none');
   }
   await intro.screenshot({path:testInfo.outputPath(`matchup-brush-${viewport.width}.png`),animations:'disabled'});
-  for(const name of await intro.locator('.matchup-banner strong').all()){
-    await expect(name).toHaveCSS('text-transform','uppercase');
-    await expect(name).toHaveCSS('font-family',/Lalezar/);
-    expect(await name.innerText()).toBe((await name.textContent()).toUpperCase());
+  for(const [i,name] of (await intro.locator('.matchup-banner strong').all()).entries()){
+    const barName=page.locator('.player-badge .player-name').nth(i);
+    await expect(name).toHaveCSS('text-transform','none');
+    expect(await name.innerText()).toBe(i===0?'Computer':'Kaoxt');
+    const type=el=>{const s=getComputedStyle(el);return [s.fontFamily,s.fontWeight,s.fontStyle,s.letterSpacing]};
+    expect(await name.evaluate(type)).toEqual(await barName.evaluate(type));
+    await expect(name).toHaveCSS('font-family',/Arena Display/);
     await expect(name).toHaveCSS('color','rgb(255, 255, 255)');
     expect(await name.evaluate(el=>Math.abs(el.clientHeight-parseFloat(getComputedStyle(el).lineHeight)))).toBeLessThan(1);
   }
@@ -80,10 +83,17 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
     await expect(badge.locator('.hand-count-icon')).toBeVisible();
     await expect(badge.locator('.anger-readout')).toHaveText(/^\d+$/);
     const b=await badge.boundingBox(),stats=await badge.locator('.badge-stats').boundingBox();
+    expect(b.height).toBeLessThanOrEqual(viewport.width<=440?35:43);
+    expect(await badge.locator('.player-name').evaluate(el=>parseFloat(getComputedStyle(el).fontSize))).toBeLessThanOrEqual(viewport.width<=440?13:17);
     expect(stats.x-b.x).toBeGreaterThanOrEqual(11);
     expect(b.x+b.width-stats.x-stats.width).toBeGreaterThanOrEqual(11);
     const rim=await mat.evaluate(el=>parseFloat(getComputedStyle(el,'::after').bottom));
     const opponent=await badge.evaluate(el=>el.closest('.player-field').classList.contains('opponent'));
+    if(!opponent){
+      const portrait=await badge.locator('.character-avatar').boundingBox();
+      expect(h.x>=b.x+b.width || h.y+h.height<=Math.min(b.y,portrait.y)+1).toBe(true);
+      if(viewport.width===440) expect(h.x).toBeGreaterThan(b.x+b.width);
+    }
     const frame=await mat.boundingBox();
     const horizontal=opponent?frame.x+frame.width-b.x-b.width:b.x-frame.x;
     const vertical=opponent?b.y-frame.y:frame.y+frame.height-b.y-b.height;
@@ -163,7 +173,9 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
   let box=await beginDrag(),handBox=await hand.boundingBox();
   expect(box.y+box.height).toBeLessThanOrEqual(handBox.y-12);
   expect(box.width).toBeLessThanOrEqual(620.1);expect(box.height).toBeLessThanOrEqual(340.1);
-  expect(box.width).toBeGreaterThanOrEqual(Math.min(620,handBox.width)-1);
+  const handRow=await page.locator('.player-hand').boundingBox();
+  expect(box.width).toBeGreaterThanOrEqual(Math.min(620,handRow.width)-1);
+  expect(Math.abs(box.x+box.width/2-handRow.x-handRow.width/2)).toBeLessThan(1);
   expect(box.height).toBeGreaterThan(viewport.height>420?190:120);
   expect(box.x).toBeGreaterThanOrEqual(16);expect(box.x+box.width).toBeLessThanOrEqual(viewport.width-15);
   await expect(target).toHaveText('Play Here');await expect(target.locator('svg')).toBeVisible();
@@ -257,6 +269,72 @@ test('Sensei setup offers an explicit swap or skip and preserves Piccolo choices
   await dialog.getByRole('button',{name:'Swap Selected Cards',exact:true}).click();
   const chosen=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players[0]);
   expect(chosen.zones.senseiDeck.some(c=>c.uid===uid)).toBe(true);
+});
+
+test('Playtest loads two independent My Decks and keeps the computer deck through refresh',async({page})=>{
+  await page.setViewportSize({width:390,height:844});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  const {playtestDeck}=await import('../public/practice-deck.js');
+  const mine={...playtestDeck(),id:'mine',name:'Goku Red',senseiDeck:[]};
+  const opponent={...playtestDeck(true),id:'cpu',name:'Vegeta Red',advancement:'discard',senseiDeck:[{id:'frieza-013-empowerment'}]};
+  opponent.cards[0].qty=2;
+  await page.route('**/api/decks',r=>r.fulfill({json:{data:{active:'mine',decks:[mine,opponent]}}}));
+  await page.goto('/arena/');
+  const own=page.locator('#lobby-deck'),cpu=page.getByRole('combobox',{name:'Computer deck',exact:true});
+  await expect(cpu).toHaveValue('@practice');
+  await own.selectOption('mine');
+  await expect(cpu.locator('optgroup[label="My Decks"] option')).toHaveText(['Goku Red','Vegeta Red']);
+  await cpu.selectOption('cpu');
+  await expect(page.locator('#computer-deck-status')).toContainText('49 Life Deck cards');
+  await page.evaluate(()=>window.dispatchEvent(new Event('focus')));
+  await expect(page.locator('#lobby-deck-status')).toContainText('Choose a saved deck');
+  await expect(own).toHaveValue('mine');
+  await expect(cpu).toHaveValue('cpu');
+  await page.locator('#practice').click();
+  await expect(page.locator('#start-practice-match')).toBeVisible();
+  const game=()=>page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game);
+  const loaded=await game();
+  expect(loaded.computerSeat).toBe(1);
+  expect(loaded.players.map(p=>p.zones.deck.length)).toEqual([50,49]);
+  expect(loaded.players.map(p=>p.advancement)).toEqual(['anger','discard']);
+  expect(loaded.players[1].alignment).toBe('villain');
+  expect(loaded.players[1].zones.deck.map(c=>c.id).sort()).toEqual(opponent.cards.flatMap(c=>Array(c.qty||1).fill(c.id)).sort());
+  await page.reload();
+  await page.locator('#start-practice-match').click();
+  await expect(page.locator('#turn-bar .phase-name')).toHaveText('Planning');
+  const playing=await game();
+  expect(playing.players[1].zones.senseiDeck.map(c=>c.id)).toEqual(['frieza-013-empowerment']);
+  expect(playing.players[1].zones.deck).toEqual(loaded.players[1].zones.deck);
+});
+
+test('guest Playtest rejects incomplete opponent decks and supports a mirror match',async({page})=>{
+  await page.route('**/api/decks',r=>r.fulfill({status:401,json:{error:'Sign in required'}}));
+  await page.goto('/arena/');
+  const saved=await page.evaluate(async()=>{
+    const {playtestDeck}=await import('/practice-deck.js');
+    const deck={...playtestDeck(),id:'goku',name:'Goku',senseiDeck:[{id:'frieza-013-empowerment'}]};
+    const raw=JSON.stringify({active:'goku',decks:[deck,{...deck,id:'draft',name:'Draft',personalities:[null]}]});
+    localStorage.setItem('score-builder-v1',raw);
+    return raw;
+  });
+  await page.reload();
+  await page.locator('#lobby-deck').selectOption('goku');
+  const cpu=page.locator('#computer-deck');
+  await cpu.selectOption('draft');
+  await page.locator('#practice').click();
+  await expect(page.locator('#lobby')).toBeVisible();
+  await expect(cpu).toHaveAttribute('aria-invalid','true');
+  await expect(page.locator('#computer-deck-status')).toContainText('Main Personality');
+  await cpu.selectOption('goku');
+  await expect(cpu).not.toHaveAttribute('aria-invalid','true');
+  await page.locator('#practice').click();
+  await page.getByRole('button',{name:'Choose Sensei Cards'}).click();
+  await page.getByRole('button',{name:'Skip Swaps & Start'}).click();
+  const game=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game);
+  expect(game.status).toBe('playing');
+  expect(game.players.map(p=>p.personalities[0].id)).toEqual(['saiyan-158-goku','saiyan-158-goku']);
+  expect(game.players[0].personalities[0].uid).not.toBe(game.players[1].personalities[0].uid);
+  expect(await page.evaluate(()=>localStorage.getItem('score-builder-v1'))).toBe(saved);
 });
 
 test('lobby selects a saved deck before setup; menu contains settings instead of table controls',async({page})=>{

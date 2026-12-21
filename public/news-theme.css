@@ -3,11 +3,6 @@
   font-family:"M PLUS 1 Heading";font-style:normal;font-weight:900;font-display:swap;
   src:url('/assets/fonts/mplus-1-black.woff2') format('woff2');
 }
-@font-face {
-  font-family:'Lalezar';src:url('/arena/lalezar.woff2') format('woff2');
-  font-weight:400;font-style:normal;font-display:swap;
-  size-adjust:119%;ascent-override:73%;descent-override:19%;line-gap-override:0%;
-}
 @media screen {
   html[data-site-variant=v3] {
     --site-header-texture:linear-gradient(105deg,#050507f0,#0d0e10e8),url('/assets/legends-x-background.webp') center/cover;
@@ -317,7 +312,7 @@
   html[data-site-variant=v3] .arena-table-page .shared-playmat {
     --mat-gutter:clamp(14px,3vw,48px);--emblem-height:clamp(35px,11cqw,108px);
     --rim:clamp(7px,.9vw,13px);--mat-inner-radius:clamp(8px,1.3vw,17px);
-    --badge-height:clamp(44px,5.3cqw,52px);--portrait-height:clamp(59px,6.8cqw,72px);
+    --badge-height:clamp(34px,4.2cqw,42px);--portrait-height:clamp(59px,6.8cqw,72px);
     container-type:inline-size;border-radius:clamp(16px,2.3vw,30px);
     padding:0 var(--mat-gutter) calc(var(--rim) + 2px);
   }
@@ -355,7 +350,6 @@
     pointer-events:none;
   }
   html[data-site-variant=v3] .shared-playmat>.player-hand {isolation:isolate;margin-top:0;padding-top:0}
-  html[data-site-variant=v3] .shared-playmat>.player-hand::before {content:none}
   html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-dock {
     --dock-gap:clamp(7px,2.5cqw,24px);
     --dock-card:min(88px,calc((100cqw - 5 * var(--dock-gap)) / 6.3));
@@ -390,19 +384,36 @@
     }
     html[data-site-variant=v3] .arena-table-page #hand {scroll-margin-block-end:max(6px,env(safe-area-inset-bottom,0px))}
   }
+  /* Keep the fan on the rim beside the badge. A wider hand wraps above
+     the portrait and can use the entire playmat for horizontal scrolling. */
   html[data-site-variant=v3] .shared-playmat>.player-hand {
-    position:relative;height:max(var(--hand-peek),var(--self-panel-height,0px));z-index:3;pointer-events:none;
+    --overlap:.16;
+    --fan-space:calc(var(--fan-card-width) * (1 + (max(3,var(--hand-count,0)) - 1) * (1 - var(--overlap))) + 10px);
+    --badge-space:min(100%,var(--self-panel-width,0px) + var(--rim) - var(--mat-gutter) + 8px);
+    position:relative;display:flex;flex-wrap:wrap-reverse;align-items:flex-end;
+    min-height:var(--hand-peek);z-index:3;pointer-events:none;
+  }
+  html[data-site-variant=v3] .shared-playmat>.player-hand::before {
+    content:"";position:static;background:none;flex:0 0 var(--badge-space);
+    height:max(var(--portrait-height),var(--self-panel-height,0px));
+  }
+  /* Balance the left badge whenever there is enough room to center the fan. */
+  html[data-site-variant=v3] .shared-playmat>.player-hand::after {
+    content:"";flex:0 0 clamp(0px,100% - var(--badge-space) - var(--fan-space),var(--badge-space));
+  }
+  @container (max-width:380px) {
+    html[data-site-variant=v3] .shared-playmat>.player-hand:not(:has(.hand-slot:nth-child(4))) {--overlap:.34}
   }
   html[data-site-variant=v3] .shared-playmat>.player-hand:has([data-hand-preview]) {z-index:5}
-  html[data-site-variant=v3] .arena-table-page #hand:has(.hand-slot) {
-    --hand-width:var(--fan-card-width);position:absolute;inset:auto 0 0;
+  html[data-site-variant=v3] .arena-table-page .player-hand #hand {
+    --hand-width:var(--fan-card-width);flex:1 0 min(100%,var(--fan-space));min-width:0;
     align-items:flex-start;height:var(--hand-peek);min-height:0;padding:4px 0 0;pointer-events:auto;
   }
   html[data-site-variant=v3] .arena-table-page #hand[data-hand-preview]:has(.hand-slot) {
-    height:calc(var(--hand-peek) + var(--hand-headroom));padding-top:calc(4px + var(--hand-headroom));
+    margin-top:calc(-1 * var(--hand-headroom));height:calc(var(--hand-peek) + var(--hand-headroom));padding-top:calc(4px + var(--hand-headroom));
   }
   html[data-site-variant=v3] #hand .hand-slot {height:var(--hand-peek)}
-  html[data-site-variant=v3] #hand .hand-slot+.hand-slot {margin-inline-start:calc(var(--hand-width)*-.16)}
+  html[data-site-variant=v3] #hand .hand-slot+.hand-slot {margin-inline-start:calc(var(--hand-width) * -1 * var(--overlap))}
   html[data-site-variant=v3] #hand .hand-slot>.card {
     height:calc(var(--hand-width) * 1.37);transform-origin:50% 40%;pointer-events:auto;overflow:hidden;
   }
@@ -484,8 +495,8 @@
   }
   html[data-site-variant=v3] .shared-playmat .player-meta .player-badge {
     box-sizing:border-box;width:max-content;max-width:calc(100cqw + 2 * (var(--mat-gutter) - var(--rim)));
-    min-width:min(100cqw,clamp(222px,35cqw,350px));min-height:var(--badge-height);overflow:visible;
-    padding:3px clamp(17px,2.3cqw,25px);gap:clamp(10px,2cqw,22px);
+    min-width:min(100cqw,clamp(180px,30cqw,320px));min-height:var(--badge-height);overflow:visible;
+    padding:2px clamp(12px,2cqw,22px);gap:clamp(6px,1.6cqw,18px);
     background:var(--striped-panel);border:solid rgb(255 255 255 / 9%);
     border-width:1px 1px 0 0;border-radius:0 0 0 var(--mat-inner-radius);
     clip-path:none;
@@ -505,19 +516,24 @@
   html[data-site-variant=v3] .shared-playmat .player-badge button {pointer-events:auto}
   html[data-site-variant=v3] .shared-playmat .player-badge:has([data-edit-power]) {min-height:50px}
   html[data-site-variant=v3] .shared-playmat .player-badge .character-avatar {
-    align-self:flex-end;width:clamp(74px,8cqw,88px);height:var(--portrait-height);
-    margin-top:calc(var(--badge-height) - var(--portrait-height) - 7px);
+    align-self:flex-end;width:clamp(68px,8cqw,88px);height:var(--portrait-height);
+    margin-top:calc(var(--badge-height) - var(--portrait-height) - 5px);
   }
   html[data-site-variant=v3] .shared-playmat .opponent .player-badge .character-avatar {
-    align-self:flex-start;margin-top:0;margin-bottom:calc(var(--badge-height) - var(--portrait-height) - 7px);
+    align-self:flex-start;margin-top:0;margin-bottom:calc(var(--badge-height) - var(--portrait-height) - 5px);
   }
   html[data-site-variant=v3] .shared-playmat .badge-details {
-    display:flex;flex:1 1 auto;min-width:0;align-items:center;flex-wrap:wrap;gap:3px clamp(10px,2cqw,22px);
+    display:flex;flex:1 1 auto;min-width:0;align-items:center;flex-wrap:wrap;gap:3px clamp(6px,1.6cqw,18px);
   }
   html[data-site-variant=v3] .shared-playmat .opponent .badge-details {flex-direction:row-reverse}
   html[data-site-variant=v3] .shared-playmat .player-badge .character-caption {flex:1 1 auto;max-width:none}
+  html[data-site-variant=v3] .shared-playmat .player-badge .player-name,
+  html[data-site-variant=v3] #arena-matchup .matchup-banner>strong {
+    font-family:'Arena Display',sans-serif;font-weight:700;font-style:italic;
+    text-transform:none;letter-spacing:normal;
+  }
   html[data-site-variant=v3] .shared-playmat .player-badge .player-name {
-    box-sizing:border-box;padding-inline:.08em .16em;font-size:clamp(16px,1.8vw,21px);line-height:1.15;
+    box-sizing:border-box;padding-inline:.08em .16em;font-size:clamp(13px,1.45vw,17px);line-height:1.1;
     white-space:normal;overflow-wrap:anywhere;overflow:visible;text-overflow:clip;
   }
   html[data-site-variant=v3] .shared-playmat .player-meta .mp-readout {margin-top:0}
@@ -561,8 +577,8 @@
     html[data-site-variant=v3] .shared-playmat .opponent-hand-backs {margin-inline:auto}
   }
   @container (max-width:580px) {
-    html[data-site-variant=v3] .shared-playmat .player-meta .player-badge {gap:10px;padding-inline:16px}
-    html[data-site-variant=v3] .shared-playmat .player-badge .badge-stats {gap:9px}
+    html[data-site-variant=v3] .shared-playmat .player-badge .badge-stats {gap:6px}
+    html[data-site-variant=v3] .shared-playmat .player-badge :is(.hand-size,.anger-readout) {gap:3px}
     html[data-site-variant=v3] .shared-playmat .player-meta .power-readout:has([data-edit-power]) {
       display:grid;grid-template-columns:auto auto;
     }
@@ -572,6 +588,12 @@
     width:min(100%,224px);min-height:44px;margin-inline:auto;display:flex;align-items:center;
     justify-content:center;gap:8px;text-align:center;
   }
+  html[data-site-variant=v3] .arena-table-page .lobby-panel {min-width:0}
+  html[data-site-variant=v3] .arena-table-page .computer-deck-picker {margin:14px 0 12px;padding:0;border:0}
+  .computer-deck-picker #computer-deck-status {margin:6px 0 0;font-size:12px;line-height:1.4}
+  #computer-deck[aria-invalid=true] {border-color:#ff5268}
+  #computer-deck[aria-invalid=true]:focus {outline-color:#ff5268}
+  .computer-deck-picker:has([aria-invalid=true]) #computer-deck-status {color:#ff9caf}
   /* The Legends reference crops the brush past both edges of a halftone field. */
   html[data-site-variant=v3] #arena-matchup {
     position:fixed;inset:auto;margin:0;max-width:none;max-height:none;padding:0;overflow:hidden;
@@ -601,11 +623,9 @@
   html[data-site-variant=v3] #arena-matchup .character-avatar::before,
   html[data-site-variant=v3] #arena-matchup .character-avatar::after {content:none}
   html[data-site-variant=v3] #arena-matchup .matchup-banner>strong {
-    grid-area:1/1;align-self:end;justify-self:start;width:max-content;max-width:112%;margin:0;
-    font:400 clamp(12px,min(7cqw,55cqw / var(--matchup-name-length,1),15cqh),70px)/1.07 'Lalezar',sans-serif;
-    letter-spacing:.22em;text-transform:uppercase;
+    grid-area:1/1;align-self:end;justify-self:start;width:max-content;max-width:100%;margin:0;
+    font-size:clamp(12px,min(7cqw,55cqw / var(--matchup-name-length,1),15cqh),70px);line-height:1.1;
     color:#fff;-webkit-text-stroke:.055em #101115;paint-order:stroke fill;text-shadow:.025em .04em #101115;
-    transform:scaleX(.91) skewX(-12deg);transform-origin:left bottom;
   }
   html[data-site-variant=v3] #arena-matchup .matchup-banner>span {
     grid-area:2/1;align-self:start;justify-self:start;max-width:100%;width:auto;margin:5px 0 0;color:#fff;
