@@ -273,6 +273,25 @@
     .latest-carousel button:disabled {pointer-events:none}
   }
   .latest-all-news {justify-self:center;margin-top:calc(clamp(10px,1.8vw,20px) + 3px)}
+  html[data-site-variant=v3] .home-page .latest-all-news:any-link {
+    position:relative;isolation:isolate;
+    display:inline-flex;align-items:center;justify-content:center;gap:.625em;
+    width:min(43vw,clamp(12rem,20.2vw,19rem));min-width:min(9.25rem,100%);
+    min-height:48px;padding:10px;white-space:nowrap;
+    color:#fff;filter:drop-shadow(3px 3px 0 #800a21);
+    font:900 1rem/1.25 "M PLUS 1 Heading",var(--font-ui),sans-serif;
+    text-align:center;text-decoration:none;text-shadow:none;text-transform:uppercase;
+  }
+  /* Cut only the red face so the hit area and keyboard outline stay rectangular. */
+  .latest-all-news::before {
+    content:"";position:absolute;inset:0;z-index:-1;background:var(--news-red);
+    clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px);
+  }
+  .latest-all-news::after {
+    content:"";flex:none;width:.5em;height:.75em;background:currentColor;
+    clip-path:polygon(25% 0,100% 50%,25% 100%,0 83.33%,50% 50%,0 16.67%);
+  }
+  .latest-all-news:focus-visible {outline:2px solid currentColor;outline-offset:4px}
   .latest-arena {
     position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);
     align-items:center;gap:clamp(10px,2vw,28px);overflow:hidden;margin:38px auto 0;
@@ -297,14 +316,6 @@
     border-radius:2.8%;box-shadow:2px 5px 0 #17171a,3px 9px 0 #09090b,5px 15px 18px #000a;
     transform:perspective(90rem) rotateY(-6deg) rotateZ(1deg) skewX(-6deg) scale(.96,.84);
   }
-  html[data-site-variant=v3] .home-page .news-action-link:any-link {
-    display:inline-flex;align-items:center;justify-content:center;
-    max-width:100%;min-height:48px;padding:12px min(20px,5vw);
-    border-radius:var(--action-radius);background:var(--news-red);color:#fff;
-    font:600 1rem/1.5 var(--font-ui),sans-serif;
-    text-align:center;text-decoration:none;text-shadow:none;text-transform:none;
-  }
-  html[data-site-variant=v3] .home-page .news-action-link:any-link:focus-visible {outline:2px solid currentColor;outline-offset:-4px}
   /* Anchor the readouts to opposite corners of the playing surface, above the two hands. */
   @media (min-width:1001px) {
     html[data-site-variant=v3] .arena-table-page .workspace {grid-template-columns:minmax(0,1fr) clamp(230px,20vw,320px)}
