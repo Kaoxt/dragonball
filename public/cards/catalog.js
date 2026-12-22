@@ -16863,8 +16863,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-191-goku-earth-s-hero-eye-background-no-silhouette.webp?v=11880c1feea2",
-    "downloadImage": "/assets/cards/downloads/cell-191-goku-earth-s-hero-eye-background-no-silhouette.webp?v=81024e92735c"
+    "image": "/assets/cards/cell-191-goku-earth-s-hero-eye-background-no-silhouette.webp?v=96be08210ab6",
+    "downloadImage": "/assets/cards/downloads/cell-191-goku-earth-s-hero-eye-background-no-silhouette.webp?v=f69417b4223c"
   },
   {
     "id": "cell-192-gohan-super-saiyan",
@@ -16897,8 +16897,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-192-gohan-super-saiyan-eye-background-no-silhouette.webp?v=42e35a93f697",
-    "downloadImage": "/assets/cards/downloads/cell-192-gohan-super-saiyan-eye-background-no-silhouette.webp?v=0e1d19b29ecd"
+    "image": "/assets/cards/cell-192-gohan-super-saiyan-eye-background-no-silhouette.webp?v=94ff0bccbb92",
+    "downloadImage": "/assets/cards/downloads/cell-192-gohan-super-saiyan-eye-background-no-silhouette.webp?v=d1ff4c9e417c"
   },
   {
     "id": "cell-193-vegeta-the-last-prince",
@@ -16967,8 +16967,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-194-piccolo-earth-s-protector-eye-background-no-silhouette.webp?v=2ed0b6469be6",
-    "downloadImage": "/assets/cards/downloads/cell-194-piccolo-earth-s-protector-eye-background-no-silhouette.webp?v=6f731ef78aa7"
+    "image": "/assets/cards/cell-194-piccolo-earth-s-protector-eye-background-no-silhouette.webp?v=8bd92f1b7575",
+    "downloadImage": "/assets/cards/downloads/cell-194-piccolo-earth-s-protector-eye-background-no-silhouette.webp?v=f2cd525f9611"
   },
   {
     "id": "cell-195-trunks-time-s-hero",
@@ -17002,8 +17002,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-195-trunks-time-s-hero-eye-background-no-silhouette.webp?v=ebfc3d835936",
-    "downloadImage": "/assets/cards/downloads/cell-195-trunks-time-s-hero-eye-background-no-silhouette.webp?v=27c6977df5c7"
+    "image": "/assets/cards/cell-195-trunks-time-s-hero-eye-background-no-silhouette.webp?v=7bb736f40a55",
+    "downloadImage": "/assets/cards/downloads/cell-195-trunks-time-s-hero-eye-background-no-silhouette.webp?v=a50a0085bd5e"
   },
   {
     "id": "cell-196-android-16-the-fighter",
@@ -17068,8 +17068,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-197-android-17-the-destroyer-eye-background-no-silhouette.webp?v=aca516cee579",
-    "downloadImage": "/assets/cards/downloads/cell-197-android-17-the-destroyer-eye-background-no-silhouette.webp?v=65b11e48e417"
+    "image": "/assets/cards/cell-197-android-17-the-destroyer-eye-background-no-silhouette.webp?v=bc2c9df9d90b",
+    "downloadImage": "/assets/cards/downloads/cell-197-android-17-the-destroyer-eye-background-no-silhouette.webp?v=debee016255c"
   },
   {
     "id": "cell-198-android-18-the-smart-one",
@@ -17101,8 +17101,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-198-android-18-the-smart-one-eye-background-no-silhouette.webp?v=2fe81fcf9d26",
-    "downloadImage": "/assets/cards/downloads/cell-198-android-18-the-smart-one-eye-background-no-silhouette.webp?v=f1ef04f81763"
+    "image": "/assets/cards/cell-198-android-18-the-smart-one-eye-background-no-silhouette.webp?v=7b4b5d50dc86",
+    "downloadImage": "/assets/cards/downloads/cell-198-android-18-the-smart-one-eye-background-no-silhouette.webp?v=bdce55055c99"
   },
   {
     "id": "cell-199-android-20-the-destructor",
@@ -17169,8 +17169,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-200-cell-the-perfect-warrior-eye-background-no-silhouette.webp?v=6defcb884912",
-    "downloadImage": "/assets/cards/downloads/cell-200-cell-the-perfect-warrior-eye-background-no-silhouette.webp?v=6c0934540731"
+    "image": "/assets/cards/cell-200-cell-the-perfect-warrior-eye-background-no-silhouette.webp?v=e3c5bbdac42d",
+    "downloadImage": "/assets/cards/downloads/cell-200-cell-the-perfect-warrior-eye-background-no-silhouette.webp?v=21bc5f766b6f"
   },
   {
     "id": "cell-games-001-black-explosion",
@@ -17186,8 +17186,8 @@ export const catalog = [
     "rules": "ENDURANCE 2. Energy attack costing 2 stages. DAMAGE: 4 life cards. HIT: Discard 1 of your opponent's Allies in play.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-001-black-explosion.webp?v=92c0116ca85d",
-    "downloadImage": "/assets/cards/downloads/cell-games-001-black-explosion.webp?v=516e566217b7"
+    "image": "/assets/cards/cell-games-001-black-explosion.webp?v=6e7a61d728fb",
+    "downloadImage": "/assets/cards/downloads/cell-games-001-black-explosion.webp?v=57f1c3a51dbb"
   },
   {
     "id": "cell-games-002-black-fist-lock",
@@ -17475,8 +17475,8 @@ export const catalog = [
     "rules": "ENDURANCE 3. Physical attack. DAMAGE: AT +3 stages. You may banish up to 5 cards from your discard pile.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-018-red-drop-kick.webp?v=827a3db6adbc",
-    "downloadImage": "/assets/cards/downloads/cell-games-018-red-drop-kick.webp?v=6338ce019940"
+    "image": "/assets/cards/cell-games-018-red-drop-kick.webp?v=5a94631e39c9",
+    "downloadImage": "/assets/cards/downloads/cell-games-018-red-drop-kick.webp?v=80e1d6a8c178"
   },
   {
     "id": "cell-games-019-red-duck",
@@ -17560,8 +17560,8 @@ export const catalog = [
     "rules": "ENDURANCE 3. Physical attack. DAMAGE: AT stages. HIT: Search your Life Deck for an Ally matching your Main Personality's level. Put it in play at its highest stage.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-023-saiyan-ally-strike.webp?v=359ec8de9843",
-    "downloadImage": "/assets/cards/downloads/cell-games-023-saiyan-ally-strike.webp?v=1e4174fb8de9"
+    "image": "/assets/cards/cell-games-023-saiyan-ally-strike.webp?v=1ff2097298bf",
+    "downloadImage": "/assets/cards/downloads/cell-games-023-saiyan-ally-strike.webp?v=5ebd5ad742af"
   },
   {
     "id": "cell-games-024-saiyan-blocking-technique",
@@ -17951,8 +17951,8 @@ export const catalog = [
     "rules": "ENDURANCE 2. POWER: Once per Combat, after dealing 5 or more life cards of damage, discard 1 card from your hand to raise your Main Personality to their highest stage.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-046-blue-recovery-drill.webp?v=4a480346d03a",
-    "downloadImage": "/assets/cards/downloads/cell-games-046-blue-recovery-drill.webp?v=5efc71a502f0"
+    "image": "/assets/cards/cell-games-046-blue-recovery-drill.webp?v=2164469b5af2",
+    "downloadImage": "/assets/cards/downloads/cell-games-046-blue-recovery-drill.webp?v=80c96b8f79ff"
   },
   {
     "id": "cell-games-047-blue-pivot-kick",
@@ -18274,8 +18274,8 @@ export const catalog = [
     "rules": "Focused energy attack costing 2 stages. DAMAGE: 5 life cards. HIT: Choose up to 4 cards in your discard pile. Banish 2 of them. Shuffle the rest into your Life Deck.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-065-namekian-quick-blast.webp?v=d28679d3c7de",
-    "downloadImage": "/assets/cards/downloads/cell-games-065-namekian-quick-blast.webp?v=6c6c3296a0aa"
+    "image": "/assets/cards/cell-games-065-namekian-quick-blast.webp?v=22ed7d353c54",
+    "downloadImage": "/assets/cards/downloads/cell-games-065-namekian-quick-blast.webp?v=94f11d4a8707"
   },
   {
     "id": "cell-games-066-namekian-ready-drill",
@@ -21277,8 +21277,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-131-goku-the-kings-pupil.webp?v=d0826bf4744d",
-    "downloadImage": "/assets/cards/downloads/world-games-131-goku-the-kings-pupil.webp?v=9d0318867496"
+    "image": "/assets/cards/world-games-131-goku-the-kings-pupil.webp?v=00787f9df818",
+    "downloadImage": "/assets/cards/downloads/world-games-131-goku-the-kings-pupil.webp?v=45c5bd612e5b"
   },
   {
     "id": "world-games-132-grand-kai",
@@ -22247,8 +22247,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-165-vegeta-no-silhouette.webp?v=1c0a3148b317",
-    "downloadImage": "/assets/cards/downloads/world-games-165-vegeta-no-silhouette.webp?v=5d3fa5414313"
+    "image": "/assets/cards/world-games-165-vegeta-no-silhouette.webp?v=fb01c0e32ee8",
+    "downloadImage": "/assets/cards/downloads/world-games-165-vegeta-no-silhouette.webp?v=25fa1c76c463"
   },
   {
     "id": "world-games-166-gohan-the-great-saiyaman",
@@ -22382,8 +22382,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-169-gohan-no-silhouette.webp?v=88fcd870bb77",
-    "downloadImage": "/assets/cards/downloads/world-games-169-gohan-no-silhouette.webp?v=01456022040c"
+    "image": "/assets/cards/world-games-169-gohan-no-silhouette.webp?v=222679a950cf",
+    "downloadImage": "/assets/cards/downloads/world-games-169-gohan-no-silhouette.webp?v=bf86c8d56a0a"
   },
   {
     "id": "world-games-170-goku-the-warrior",
@@ -22649,8 +22649,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-177-goten-no-silhouette.webp?v=0ca2f0fc93bc",
-    "downloadImage": "/assets/cards/downloads/world-games-177-goten-no-silhouette.webp?v=0b461dbe587c"
+    "image": "/assets/cards/world-games-177-goten-no-silhouette.webp?v=04784b450eb8",
+    "downloadImage": "/assets/cards/downloads/world-games-177-goten-no-silhouette.webp?v=a3ae2109378e"
   },
   {
     "id": "world-games-178-kid-trunks-the-junior-champion",
@@ -22781,8 +22781,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-181-kid-trunks-no-silhouette.webp?v=5d833e821dd5",
-    "downloadImage": "/assets/cards/downloads/world-games-181-kid-trunks-no-silhouette.webp?v=63a564435c5b"
+    "image": "/assets/cards/world-games-181-kid-trunks-no-silhouette.webp?v=e59dc96962f7",
+    "downloadImage": "/assets/cards/downloads/world-games-181-kid-trunks-no-silhouette.webp?v=aafca89549c3"
   },
   {
     "id": "world-games-182-maraikoh-the-vicious",
@@ -22916,8 +22916,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/world-games-185-maraikoh-no-silhouette.webp?v=904830ca11c4",
-    "downloadImage": "/assets/cards/downloads/world-games-185-maraikoh-no-silhouette.webp?v=4dc8a91aabf6"
+    "image": "/assets/cards/world-games-185-maraikoh-no-silhouette.webp?v=517e2869c85b",
+    "downloadImage": "/assets/cards/downloads/world-games-185-maraikoh-no-silhouette.webp?v=ba4a5e78274b"
   },
   {
     "id": "world-games-186-olibu-the-mythical-hero",
@@ -23420,8 +23420,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-200-videl-the-determined.webp?v=63804a0f720e",
-    "downloadImage": "/assets/cards/downloads/world-games-200-videl-the-determined.webp?v=492bbda86822"
+    "image": "/assets/cards/world-games-200-videl-the-determined.webp?v=2362113f5f17",
+    "downloadImage": "/assets/cards/downloads/world-games-200-videl-the-determined.webp?v=d768ff8fdd99"
   },
   {
     "id": "cell-games-101-the-power-of-the-dragon",
@@ -23881,8 +23881,8 @@ export const catalog = [
       72500
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-games-122-chiaotzu.webp?v=da7a7ef34f6d",
-    "downloadImage": "/assets/cards/downloads/cell-games-122-chiaotzu.webp?v=7d5ca5de5813"
+    "image": "/assets/cards/cell-games-122-chiaotzu.webp?v=6ca00278cb6f",
+    "downloadImage": "/assets/cards/downloads/cell-games-122-chiaotzu.webp?v=a5433011585e"
   },
   {
     "id": "cell-games-123-dragons-victory",
@@ -24472,8 +24472,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-174-trunks-the-quick.webp?v=24ae8c740677",
-    "downloadImage": "/assets/cards/downloads/cell-174-trunks-the-quick.webp?v=0bb811f3ceed"
+    "image": "/assets/cards/cell-174-trunks-the-quick.webp?v=baeac0d4d9af",
+    "downloadImage": "/assets/cards/downloads/cell-174-trunks-the-quick.webp?v=f7d38333164f"
   },
   {
     "id": "cell-175-trunks-the-mighty",
@@ -24639,8 +24639,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-179-android-17.webp?v=8a4fe69ebe0a",
-    "downloadImage": "/assets/cards/downloads/cell-179-android-17.webp?v=1fb423d084ac"
+    "image": "/assets/cards/cell-179-android-17.webp?v=86838bbcdf25",
+    "downloadImage": "/assets/cards/downloads/cell-179-android-17.webp?v=9519037967e0"
   },
   {
     "id": "cell-180-android-17-the-leader",
@@ -25312,8 +25312,8 @@ export const catalog = [
     "templateVersion": 3,
     "subset": "Babidi Saga preview distributed with World Games",
     "sourceNumber": "Preview 2",
-    "image": "/assets/cards/world-games-pr2-righteous-strike.webp?v=d391fd920627",
-    "downloadImage": "/assets/cards/downloads/world-games-pr2-righteous-strike.webp?v=56fd07ec759a"
+    "image": "/assets/cards/world-games-pr2-righteous-strike.webp?v=8909c5f2aad9",
+    "downloadImage": "/assets/cards/downloads/world-games-pr2-righteous-strike.webp?v=a032788d9ad4"
   },
   {
     "id": "world-games-pr3-evils-true-face",
@@ -26318,8 +26318,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-014-heroic-shoulder-slam.webp?v=f514166612db",
-    "downloadImage": "/assets/cards/downloads/babidi-014-heroic-shoulder-slam.webp?v=4bd553a74de4"
+    "image": "/assets/cards/babidi-014-heroic-shoulder-slam.webp?v=a41ee2d525d2",
+    "downloadImage": "/assets/cards/downloads/babidi-014-heroic-shoulder-slam.webp?v=e115558f043c"
   },
   {
     "id": "babidi-015-majin-death-focus",
@@ -26386,8 +26386,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-018-orange-elbow-smash.webp?v=aef50b8d64c9",
-    "downloadImage": "/assets/cards/downloads/babidi-018-orange-elbow-smash.webp?v=26eaf8efd890"
+    "image": "/assets/cards/babidi-018-orange-elbow-smash.webp?v=8eb3bab9ca7d",
+    "downloadImage": "/assets/cards/downloads/babidi-018-orange-elbow-smash.webp?v=6b2e0c8f3a1c"
   },
   {
     "id": "babidi-019-orange-firebreath",
