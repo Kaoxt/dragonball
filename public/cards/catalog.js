@@ -40648,8 +40648,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/burger-king-02-gohans-anger.webp?v=0c534d10ebe7",
-    "downloadImage": "/assets/cards/downloads/burger-king-02-gohans-anger.webp?v=a68840a85cb4",
+    "image": "/assets/cards/burger-king-02-gohans-anger.webp?v=17bd29226344",
+    "downloadImage": "/assets/cards/downloads/burger-king-02-gohans-anger.webp?v=51aeee5097ae",
     "rarityStars": 2
   },
   {
@@ -42428,8 +42428,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/broly-movie-promos-b1-broly-the-gentle-art-review.webp?v=556459806ffa",
-    "downloadImage": "/assets/cards/downloads/broly-movie-promos-b1-broly-the-gentle-art-review.webp?v=367480b95c05",
+    "image": "/assets/cards/broly-movie-promos-b1-broly-the-gentle-art-review.webp?v=65e3ed274fbf",
+    "downloadImage": "/assets/cards/downloads/broly-movie-promos-b1-broly-the-gentle-art-review.webp?v=e2569a734e9c",
     "level": 1,
     "pur": 2,
     "alignment": "Villain",
@@ -79509,8 +79509,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=76b519c2c048",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=811dbfc834c1",
+    "image": "/assets/cards/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=82a3eafa353c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-074-saiyan-aerial-slide-art-review.webp?v=9b11b371d5d6",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -82343,8 +82343,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-130-omega-shenron-dragon-ball-hungry.webp?v=c1e021164b9c",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-130-omega-shenron-dragon-ball-hungry.webp?v=337bfbad4709",
+    "image": "/assets/cards/shadow-dragon-130-omega-shenron-dragon-ball-hungry.webp?v=fa76b858e75c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-130-omega-shenron-dragon-ball-hungry.webp?v=04daf79b4731",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -95526,8 +95526,8 @@ export const catalog = [
       "card_specific_clarifications": []
     },
     "subset": "Villain Invasion",
-    "image": "/assets/cards/shadow-dragon-vi4-captain-ginyu-the-bigwig.webp?v=5d1e639e43dc",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi4-captain-ginyu-the-bigwig.webp?v=c32e623276d2"
+    "image": "/assets/cards/shadow-dragon-vi4-captain-ginyu-the-bigwig.webp?v=b3aca2c3cadd",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi4-captain-ginyu-the-bigwig.webp?v=1310175313ad"
   },
   {
     "id": "shadow-dragon-vi5-dodoria",
@@ -95832,8 +95832,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-001-a-meeting-of-the-minds.webp?v=8bf6ef16d8c2",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-001-a-meeting-of-the-minds.webp?v=578bc14fcbbd",
+    "image": "/assets/cards/lost-episodes-001-a-meeting-of-the-minds.webp?v=7767fbf040f8",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-001-a-meeting-of-the-minds.webp?v=f245688512aa",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -96487,8 +96487,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-018-dazzle-the-public.webp?v=219d3764525f",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-018-dazzle-the-public.webp?v=01f0a1dc7bf8",
+    "image": "/assets/cards/lost-episodes-018-dazzle-the-public.webp?v=2cf02f525f33",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-018-dazzle-the-public.webp?v=714d122e3545",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -97460,8 +97460,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-037-red-aggravated-bite.webp?v=e24cf5ff42cd",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-037-red-aggravated-bite.webp?v=9485257e4bbc",
+    "image": "/assets/cards/lost-episodes-037-red-aggravated-bite.webp?v=17e0e1735aff",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-037-red-aggravated-bite.webp?v=5c4637f0713e",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -98111,8 +98111,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-051-saiyan-youth-aggression.webp?v=6fcfa02014ac",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-051-saiyan-youth-aggression.webp?v=45da97be0aad",
+    "image": "/assets/cards/lost-episodes-051-saiyan-youth-aggression.webp?v=cd9ccfb37a42",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-051-saiyan-youth-aggression.webp?v=ea9f12798902",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -99418,8 +99418,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-073-gokus-elbow-guard.webp?v=674f2fe317af",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-073-gokus-elbow-guard.webp?v=ade98b8a8e1a",
+    "image": "/assets/cards/lost-episodes-073-gokus-elbow-guard.webp?v=987b93dcff90",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-073-gokus-elbow-guard.webp?v=ca2816f12ae6",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -99925,8 +99925,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-083-orange-desperation-beam.webp?v=6c97abf9df49",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-083-orange-desperation-beam.webp?v=67a586f1d808",
+    "image": "/assets/cards/lost-episodes-083-orange-desperation-beam.webp?v=e90d4481cae2",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-083-orange-desperation-beam.webp?v=429b7ebdf3c0",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -100129,8 +100129,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-090-red-entranced-drill.webp?v=74c9577bf8fc",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-090-red-entranced-drill.webp?v=b15a07e17d21",
+    "image": "/assets/cards/lost-episodes-090-red-entranced-drill.webp?v=57556e99dd99",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-090-red-entranced-drill.webp?v=02d58d62dc1d",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -100339,8 +100339,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-097-saiyan-spying-drill.webp?v=c1f7e7301d90",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-097-saiyan-spying-drill.webp?v=bd07ce804d7b",
+    "image": "/assets/cards/lost-episodes-097-saiyan-spying-drill.webp?v=225cb4f75988",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-097-saiyan-spying-drill.webp?v=2178ef12e0fc",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -101113,8 +101113,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-118-don-para-para.webp?v=433d321bfdb8",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-118-don-para-para.webp?v=e85bd4e8df2c",
+    "image": "/assets/cards/lost-episodes-118-don-para-para.webp?v=4537bb241436",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-118-don-para-para.webp?v=6e99f5060057",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -117037,8 +117037,8 @@ export const catalog = [
       1500000
     ],
     "foilProfile": "brushed-v3",
-    "image": "/assets/cards/androids-redemption-r6-android-17-the-leader.webp?v=5750768c3554",
-    "downloadImage": "/assets/cards/downloads/androids-redemption-r6-android-17-the-leader.webp?v=e41adaa8f7cb"
+    "image": "/assets/cards/androids-redemption-r6-android-17-the-leader.webp?v=d843380f69f6",
+    "downloadImage": "/assets/cards/downloads/androids-redemption-r6-android-17-the-leader.webp?v=4c83a17965a3"
   },
   {
     "id": "androids-redemption-r7-android-18",
@@ -117100,8 +117100,8 @@ export const catalog = [
       1060000
     ],
     "foilProfile": "brushed-v3",
-    "image": "/assets/cards/androids-redemption-r7-android-18.webp?v=063204506e55",
-    "downloadImage": "/assets/cards/downloads/androids-redemption-r7-android-18.webp?v=01429d950a31"
+    "image": "/assets/cards/androids-redemption-r7-android-18.webp?v=9e05c8be0d02",
+    "downloadImage": "/assets/cards/downloads/androids-redemption-r7-android-18.webp?v=3e0328789677"
   },
   {
     "id": "androids-redemption-r8-android-18-the-model",
@@ -117359,8 +117359,8 @@ export const catalog = [
       3590000,
       3600000
     ],
-    "image": "/assets/cards/androids-redemption-r14-android-16-the-warrior.webp?v=1b178b82d505",
-    "downloadImage": "/assets/cards/downloads/androids-redemption-r14-android-16-the-warrior.webp?v=36e94427d00c"
+    "image": "/assets/cards/androids-redemption-r14-android-16-the-warrior.webp?v=8d9cf364b227",
+    "downloadImage": "/assets/cards/downloads/androids-redemption-r14-android-16-the-warrior.webp?v=c6b1fbdf6857"
   },
   {
     "id": "androids-redemption-r15-android-17-the-energized",
@@ -117423,8 +117423,8 @@ export const catalog = [
       2480000,
       2500000
     ],
-    "image": "/assets/cards/androids-redemption-r15-android-17-the-energized.webp?v=23b206219f15",
-    "downloadImage": "/assets/cards/downloads/androids-redemption-r15-android-17-the-energized.webp?v=b0ed2dc97f4b"
+    "image": "/assets/cards/androids-redemption-r15-android-17-the-energized.webp?v=2c37ed4a955d",
+    "downloadImage": "/assets/cards/downloads/androids-redemption-r15-android-17-the-energized.webp?v=09cca94a4218"
   },
   {
     "id": "androids-redemption-r16-android-18-the-survivor",
@@ -117487,8 +117487,8 @@ export const catalog = [
       2040000,
       2045000
     ],
-    "image": "/assets/cards/androids-redemption-r16-android-18-the-survivor.webp?v=e6ee6a6795a4",
-    "downloadImage": "/assets/cards/downloads/androids-redemption-r16-android-18-the-survivor.webp?v=eb7ca4fa253c"
+    "image": "/assets/cards/androids-redemption-r16-android-18-the-survivor.webp?v=d247b8897622",
+    "downloadImage": "/assets/cards/downloads/androids-redemption-r16-android-18-the-survivor.webp?v=4452dc07992f"
   },
   {
     "id": "androids-redemption-r17-android-19-refreshed",
@@ -117607,8 +117607,8 @@ export const catalog = [
       1350000,
       1400000
     ],
-    "image": "/assets/cards/androids-redemption-r18-android-20-the-mastermind.webp?v=2b83dfc4cb81",
-    "downloadImage": "/assets/cards/downloads/androids-redemption-r18-android-20-the-mastermind.webp?v=cd4c83478f1b"
+    "image": "/assets/cards/androids-redemption-r18-android-20-the-mastermind.webp?v=7ac9532d7529",
+    "downloadImage": "/assets/cards/downloads/androids-redemption-r18-android-20-the-mastermind.webp?v=04978bd2619c"
   },
   {
     "id": "capsule-corp-power-pack-1-cp1-king-kai",
@@ -117677,8 +117677,8 @@ export const catalog = [
       "Z",
       "Z"
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-1-cp1-king-kai.webp?v=3613b2ace327",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp1-king-kai.webp?v=7b30e0e832e6"
+    "image": "/assets/cards/capsule-corp-power-pack-1-cp1-king-kai.webp?v=62a9c573d965",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp1-king-kai.webp?v=c243b8e38175"
   },
   {
     "id": "capsule-corp-power-pack-1-cp2-king-kai",
@@ -117811,8 +117811,8 @@ export const catalog = [
       "Z",
       "Z"
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-1-cp3-king-kai.webp?v=f6443a67841f",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp3-king-kai.webp?v=f9a8083597cb"
+    "image": "/assets/cards/capsule-corp-power-pack-1-cp3-king-kai.webp?v=a3ff729a0179",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp3-king-kai.webp?v=fdc99105a8a0"
   },
   {
     "id": "capsule-corp-power-pack-1-cp4-lord-slug",
@@ -117873,8 +117873,8 @@ export const catalog = [
       180000,
       190000
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-1-cp4-lord-slug.webp?v=d1ef9f4adee9",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp4-lord-slug.webp?v=c43b31b4de89"
+    "image": "/assets/cards/capsule-corp-power-pack-1-cp4-lord-slug.webp?v=a4284ec5e513",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp4-lord-slug.webp?v=449c2fbdb87b"
   },
   {
     "id": "capsule-corp-power-pack-1-cp5-lord-slug",
@@ -118005,8 +118005,8 @@ export const catalog = [
       850000,
       900000
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-1-cp6-lord-slug.webp?v=56e236343ad4",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp6-lord-slug.webp?v=8ffa2fe422f7"
+    "image": "/assets/cards/capsule-corp-power-pack-1-cp6-lord-slug.webp?v=769ca518e1f3",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp6-lord-slug.webp?v=d4c934d337f4"
   },
   {
     "id": "capsule-corp-power-pack-1-cp7-master-roshi",
@@ -118068,8 +118068,8 @@ export const catalog = [
       180,
       190
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-1-cp7-master-roshi.webp?v=21fb9696f05e",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp7-master-roshi.webp?v=d56f64c0a3d4"
+    "image": "/assets/cards/capsule-corp-power-pack-1-cp7-master-roshi.webp?v=c0d68f07d6c6",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp7-master-roshi.webp?v=851c6e0a1084"
   },
   {
     "id": "capsule-corp-power-pack-1-cp8-master-roshi",
