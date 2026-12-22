@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
@@ -152,7 +153,7 @@ test('all 52 lossless exports retain the supplied hashes, cache revisions and di
       const download = item.path.startsWith('downloads/');
       const url = '/assets/cards/' + (download ? 'downloads/' : '') + card.id + '.webp';
       assert.equal(card[download ? 'downloadImage' : 'image'], url + '?v=' + item.sha256.slice(0, 12));
-      const bytes = readFileSync('public' + url);
+      const bytes = beforeArtworkQC('public' + url);
       assert.equal(hash(bytes), item.sha256, item.path);
       assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
       assert.equal(bytes[20], 47);
@@ -173,7 +174,7 @@ test('all 247 supplied files including 26 original scans retain their exact byte
     const path = relative.startsWith('display/') ? 'public/assets/cards/' + relative.slice(8)
       : relative.startsWith('downloads/') ? 'public/assets/cards/' + relative
       : release.sourceRoot + '/' + relative;
-    const bytes = readFileSync(path);
+    const bytes = beforeArtworkQC(path);
     assert.equal(hash(bytes), item.sha256, path);
     assert.equal(bytes.length, item.bytes, path);
   }

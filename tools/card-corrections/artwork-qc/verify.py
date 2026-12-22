@@ -56,6 +56,11 @@ def main():
         'tests/buu-open-portraits.test.js',
         'tests/card-freestyle-stroke-weight.test.js',
         'tests/card-v3-cell-games-p5.test.js',
+        'tests/card-physical-promos-05.test.js',
+        'tests/card-score-unreleased-7-r02.test.js',
+        'tests/card-v3-cell-promos.test.js',
+        'tests/gt-hi-tech-artwork-61.test.js',
+        'tests/personality-gatefold-artwork.test.js',
         'tools/card-corrections/artwork-qc/verify.py'
     },'Incomplete revision-reader history')
     for name,row in current.items():

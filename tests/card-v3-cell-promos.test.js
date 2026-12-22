@@ -1,3 +1,5 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
+import {catalog as liveCatalog} from '../public/cards/catalog.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -34,7 +36,7 @@ test('Cell promos extend the set to 210 without changing previous cards or perma
 
 test('all supplied source files and twenty lossless exports retain the package hashes and dimensions',()=>{
  const manifest=read('package/manifest.json');
- for(const f of manifest.files)assert.equal(hash(fs.readFileSync(f.path)),f.sha256,f.path);
+ for(const f of manifest.files)assert.equal(hash(beforeArtworkQC(f.path)),f.sha256,f.path);
  assert.equal(audit.length,10);
  for(const row of audit){
   const card=cards.find(c=>c.id===row.id),svg=fs.readFileSync(row.native_source_path,'utf8');
@@ -45,7 +47,7 @@ test('all supplied source files and twenty lossless exports retain the package h
   }
   assert.equal(row.rarity_stars,2);
   for(const e of row.exports){
-   const bytes=fs.readFileSync(e.path);
+   const bytes=beforeArtworkQC(e.path);
    assert.equal(hash(bytes),e.sha256);assert.equal(bytes.toString('ascii',0,4),'RIFF');
    assert.equal(bytes.toString('ascii',8,12),'WEBP');assert.equal(bytes.toString('ascii',12,16),'VP8L');
    assert.equal(bytes[20],0x2f);const bits=bytes.readUInt32LE(21);
@@ -76,7 +78,10 @@ test('all ten case-normalized promo routes resolve to their approved social prev
   assert.equal(cardPath(c),'/cards/cell-saga/'+c.number.toLowerCase());
   assert.equal(cardFromPath('/cards/cell-saga/'+c.number,catalog),c);
   const response=await cardPage(new Request('https://dragonballocg.com'+cardPath(c)),assets);
-  assert.equal(response.status,200);assert.ok((await response.text()).includes(c.image));
+  const live=liveCatalog.find(card=>card.id===c.id);
+  assert.equal(live.image.split('?')[0],c.image.split('?')[0]);
+  assert.equal(response.status,200);
+  assert.ok((await response.text()).includes('property="og:image" content="https://dragonballocg.com'+live.image+'"'));
  }
 });
 

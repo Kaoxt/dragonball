@@ -1,11 +1,13 @@
+import {cardViewImage} from '../public/cards/card-view.js';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {previousCatalog} from './helpers/pre-buu-hi-tech-powers.js';
+import {beforeBuuHiTechPowers, previousCatalog} from './helpers/pre-buu-hi-tech-powers.js';
 import {catalog as previous} from './helpers/pre-portrait-gatefold.js';
 import {finishForImage} from '../public/card-surface.js';
 import release from '../tools/card-corrections/portrait-gatefold-20261212/verification.json' with {type: 'json'};
+import {catalog as liveCatalog} from '../public/cards/catalog.js';
 const catalog = previousCatalog();
 
 test('the portrait release changes only the reviewed images at both resolutions', () => {
@@ -18,7 +20,20 @@ test('the portrait release changes only the reviewed images at both resolutions'
     const revised = {...card};
     for (const file of patch.files) {
       assert.equal(file.before, card[file.field]);
-      const bytes = readFileSync(file.path);
+      const bytes = beforeBuuHiTechPowers(file.path);
+      const current = liveCatalog.find(entry => entry.id === card.id);
+      const [url, revision] = current[file.field].split('?v=');
+      const served = readFileSync('public' + url);
+      if ('public' + url !== file.path) {
+        assert.equal(cardViewImage(file.after, 'modern', 'https://dragonballocg.com'), current[file.field]);
+      }
+      const digest = createHash('sha256').update(served).digest('hex');
+      assert.equal(revision, digest.slice(0,12));
+      assert.equal(served.toString('ascii', 8, 16), 'WEBPVP8L');
+      const dimensions = served.readUInt32LE(21);
+      const scale = /download/i.test(file.field) ? 2 : 1;
+      assert.deepEqual([(dimensions & 16383) + 1, ((dimensions >>> 14) & 16383) + 1],
+        [current.width * scale, current.height * scale]);
       assert.equal(createHash('sha256').update(bytes).digest('hex'), file.sha256);
       const size = bytes.readUInt32LE(21);
       assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');

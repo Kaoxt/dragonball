@@ -6,8 +6,9 @@ import {catalog, previousArray as beforeEmblem} from './helpers/pre-shadow-drago
 const codeCardIds = beforeEmblem('public/decks/code-card-ids.js');
 import {cardPath, catalogRoute} from '../public/cards/card-links.js';
 import {finishDownload} from '../public/cards/finish-download.js';
-import {gtBackers} from '../public/cards/gt-backers.js';
-import {renderGTComposite} from '../src/gt-composite.js';
+import {catalog as liveCatalog} from '../public/cards/catalog.js';
+import {createBackerSystem, gtBackers, GT_RENDERER_VERSION} from '../public/cards/gt-backers.js';
+import {gtCompositeRequest, renderGTComposite} from '../src/gt-composite.js';
 import {powerChart} from '../public/personality-power.js';
 import {catalog as previous, previousArray} from './helpers/pre-gt-hi-tech-artwork-61.js';
 
@@ -49,30 +50,69 @@ test('61 reviewed fronts update only approved image fields and append 25 stable 
   assert.deepEqual(powerChart({id:promo.id}),promo.powerStages.toReversed());
 });
 
-test('eligible reviewed Hi-Techs render with each compatible printed Backer', () => {
-  const hiTechs = records.map(row => byId.get(row.id)).filter(card => card.rarity === 'Hi-Tech');
+// The resolver looks up both IDs in its own catalog. Keep the historical
+// expectations pinned to their approved fronts and exercise production separately.
+async function checkComposites(cards, system) {
+  const current = cards === liveCatalog;
+  const index = new Map(cards.map(card => [card.id,card]));
+  const hiTechs = records.map(row => index.get(row.id)).filter(card => card.rarity === 'Hi-Tech');
   assert.equal(hiTechs.length,52);
   assert.deepEqual(hiTechs.filter(card => !card.gtHiTech).map(card => card.id),['baby-f1-broly']);
   const fronts = hiTechs.filter(card => card.gtHiTech);
-  const backers = catalog.filter(card => card.gtBacker);
+  const backers = cards.filter(card => card.gtBacker);
   for (const card of fronts) {
     assert.equal(powerChart(card),null,card.id);
     let count = 0;
     for (const backer of backers) {
       const tokui = backer.gtBacker.style || '';
-      if (!gtBackers.eligible(card,backer,tokui)) continue;
-      const resolved = gtBackers.resolve(card,backer,tokui);
+      if (!system.eligible(card,backer,tokui)) continue;
+      const resolved = system.resolve(card,backer,tokui);
       assert.equal(resolved.card.id,card.id);
+      assert.equal(resolved.card,card);
+      assert.equal(resolved.backer,backer);
       assert.deepEqual(powerChart({...card,backerId:backer.id,powerLevels:resolved.powerLevels}),resolved.powerLevels);
-      assert.match(renderGTComposite(resolved,'data:image/webp;base64,AAAA'),/<svg/);
       for (const [download,asset] of [[false,card.image],[true,card.downloadImage]]) {
-        const url = new URL(gtBackers.imageURL(card,backer,tokui,download),'https://dragonballocg.com');
-        assert.ok(url.searchParams.get('v').endsWith('.' + asset.split('?v=')[1]));
+        const size = download ? 'download' : 'display';
+        const label = [current ? 'current' : 'reviewed',card.id,backer.id,size].join(' ');
+        const svg = renderGTComposite(resolved,'data:image/webp;base64,AAAA',download);
+        assert.match(svg,/<svg/,label);
+        assert.match(svg,download ? /<svg [^>]*width="2120" height="2968"/ : /<svg [^>]*width="1060" height="1484"/,label);
+        const url = new URL(system.imageURL(card,backer,tokui,download),'https://dragonballocg.com');
+        assert.equal(url.pathname,'/api/cards/gt-composite',label);
+        assert.equal(url.searchParams.get('hiTech'),card.id,label);
+        assert.equal(url.searchParams.get('backer'),backer.id,label);
+        assert.equal(url.searchParams.get('tokui'),tokui,label);
+        assert.equal(url.searchParams.get('size'),size,label);
+        const revision = asset.split('?v=')[1];
+        assert.ok(revision,label);
+        assert.ok(url.searchParams.get('v').endsWith('.' + revision),label);
+        assert.equal(url.searchParams.get('v'),
+          [GT_RENDERER_VERSION,card.gtHiTech.revision,backer.gtBacker.revision,revision].join('.'),label);
+
+        // For each current front, pass both sizes through the real request handler
+        // with its default resolver. Only the image byte fetch is substituted.
+        if (current && count === 0) {
+          let requested;
+          const response = await gtCompositeRequest(new Request(url), {
+            loadAsset: request => {
+              requested = request.url;
+              return new Response(new Uint8Array(3),{headers:{'Content-Type':'image/webp'}});
+            }
+          });
+          assert.equal(requested,new URL(asset,url.origin).href,label);
+          assert.equal(response.status,200,label);
+          assert.equal(await response.text(),svg,label);
+        }
       }
       count++;
     }
     assert.ok(count,card.id + ' has no compatible Backer');
   }
+}
+
+test('eligible reviewed Hi-Techs render with each compatible printed Backer', async () => {
+  await checkComposites(catalog,createBackerSystem(catalog));
+  await checkComposites(liveCatalog,gtBackers);
 });
 
 test('the combined export audit verifies every reviewed finish, size and editable source', () => {

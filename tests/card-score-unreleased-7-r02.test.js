@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {previousCatalog} from './helpers/pre-solid-starbursts.js';
+import {beforeSolid, previousCatalog} from './helpers/pre-solid-starbursts.js';
+import {catalog as liveCatalog} from '../public/cards/catalog.js';
 const catalog = previousCatalog();
 import {cardPath, PROMOTIONAL_SET} from '../public/cards/card-links.js';
 import {GT_PROMOTIONAL_SET, promoDirectory} from '../public/cards/promo-collections.js';
@@ -61,7 +62,13 @@ test('R02 preserves the rules, masters and both lossless exports with edits conf
     assert.equal(audit.rules.map(line => line.text).join(' '), c.rules);
     for (const [field,key,scale] of [['image','image',1], ['downloadImage','download',2]]) {
       const asset = assets.find(a => a.id === c.id && a.field === field);
-      const data = readFileSync(asset.path);
+      // The supplied R02 hashes belong to the same release as the pinned catalog.
+      const data = beforeSolid(asset.path);
+      const served = readFileSync(asset.path);
+      const current = liveCatalog.find(card => card.id === c.id);
+      assert.equal('public' + current[field], asset.path + '?v=' + sha(served).slice(0,12));
+      assert.equal(served.toString('ascii',8,16), 'WEBPVP8L');
+      assert.equal(served.readUInt32LE(21) & 0x0fffffff, data.readUInt32LE(21) & 0x0fffffff);
       assert.equal(data.toString('ascii',8,16), 'WEBPVP8L');
       const packed = data.readUInt32LE(21);
       assert.deepEqual([(packed & 16383)+1, ((packed >>> 14)&16383)+1], [1060*scale,1484*scale]);
