@@ -354,14 +354,14 @@
     "before_file": "tools/card-corrections/artwork-qc/batches/A/before/public/cards/catalog.js.gz",
     "before_encoding": "gzip",
     "before_sha256": "c0c2b1539dce77f29b8d0137a06752277f9c4a6732e6a57eb8d960e88629e6ce",
-    "after_sha256": "e5b95ea188f990b59c2106e5443fd9f10fb0bf41cbcc79f2af0f1b7b74336626"
+    "after_sha256": "ad8d151d3743f871fffd844aaeb66e2bb6d146dd1fbd222220a3eca82e4ff8e8"
   },
   {
     "path": "public/ultra-rare-profiles.js",
     "before_file": "tools/card-corrections/artwork-qc/batches/A/before/public/ultra-rare-profiles.js",
     "before_encoding": "raw",
     "before_sha256": "a4419812e229c038389bd18d55faaee17d3e9e9cfa201a124fb1ccf6ee20c453",
-    "after_sha256": "acb546888888c8e661735e7015b1ccec931c4aea196e9ecb19d4aa0bf51a4fc2"
+    "after_sha256": "b51bc2d3d40f0aa7442a445eda1cc46f7fd30e2d430c40991362b4503c72c166"
   },
   {
     "path": "tests/helpers/pre-solid-starbursts.js",
@@ -12920,5 +12920,383 @@
     "before_encoding": "raw",
     "before_sha256": "e17c92fa5d7c6ab3a9d2abc5e3b129bfb48ed0e297fd2b4af199b3d7ba8672e5",
     "after_sha256": "09cadd4ee30257b52d7e80e2f326706c4831bff396499ae26e38fe76813e06ef"
+  },
+  {
+    "path": "public/assets/cards/downloads/saiyan-019-saiyan-full-spin-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/saiyan-019-saiyan-full-spin-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7eef526c1a04371246a340fb70845133ea805cbcdd4cf092beaae804d4189243",
+    "after_sha256": "a421e136c12ce28136795e175ab93acc0680c1c102c9706c0aec5a22663136fc"
+  },
+  {
+    "path": "public/assets/cards/saiyan-019-saiyan-full-spin-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/saiyan-019-saiyan-full-spin-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "32897c6f8ee4394e685ae92006191da5209c7b3276c8d61e512aadba52eac41e",
+    "after_sha256": "f5d880ff1b51832b733df605edd1c6e0aa77231590fcc15aedb61a27da013137"
+  },
+  {
+    "path": "public/assets/cards/classic/downloads/saiyan-019-saiyan-full-spin-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/classic/downloads/saiyan-019-saiyan-full-spin-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e8c0cf324d13a4c2c82425f2d42b49bb8375389c38a7ad3f21a029d0eea67237",
+    "after_sha256": "e9e82018c5fdbf9b534e24e423612b0a59b201370778fc8cf6aed15efe6524f6"
+  },
+  {
+    "path": "public/assets/cards/classic/saiyan-019-saiyan-full-spin-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/classic/saiyan-019-saiyan-full-spin-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "609da20a6c30d54029ea3026c365831966265320dd722f99d5bca4e543722f29",
+    "after_sha256": "9886c646a71c022227ee7bfd136fa49b5e09a2096086cb78a2bf49ceae0e1ce4"
+  },
+  {
+    "path": "public/assets/cards/downloads/saiyan-029-yajirobes-physical-attack.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/saiyan-029-yajirobes-physical-attack.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f3fcf927ca605660f2e7f49cdabc1ee53cc21cfeef282fd47ca4fd1c919042f7",
+    "after_sha256": "91c27642c6be9b0a227e430cee36e457a16bb15269371d2edd9041898e5a50c3"
+  },
+  {
+    "path": "public/assets/cards/saiyan-029-yajirobes-physical-attack.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/saiyan-029-yajirobes-physical-attack.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3723d8d8903aec03ff6874c6fd7c8a3e1a1670b10a13d11ae3dd240e460621c4",
+    "after_sha256": "e775b8fea4b534276f7634d63f34582700c6f1081e86b18eeb21f9ac446f6e0f"
+  },
+  {
+    "path": "public/assets/cards/classic/downloads/saiyan-029-yajirobes-physical-attack.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/classic/downloads/saiyan-029-yajirobes-physical-attack.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d102782ad130a2b760c035b0fc03c390bc8774d759a3a059fd7bde6eaefa5b9e",
+    "after_sha256": "15d6b42877ca68a9c62a8f35c596f6f46eaeb869aa397938e5ff85d6be8cd15e"
+  },
+  {
+    "path": "public/assets/cards/classic/saiyan-029-yajirobes-physical-attack.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/classic/saiyan-029-yajirobes-physical-attack.webp",
+    "before_encoding": "raw",
+    "before_sha256": "fd97fbedae1015f0cb351b7d4a2bc7aa61aa6dcdc6e9fb62b9bb8c757d2ea757",
+    "after_sha256": "94fb0498d70081c0a1fe32a97e3c23040568fd2679a76e5492aef0819baeb021"
+  },
+  {
+    "path": "public/assets/cards/downloads/saiyan-066-black-knife-hand-strike.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/saiyan-066-black-knife-hand-strike.webp",
+    "before_encoding": "raw",
+    "before_sha256": "67061f51e3bd4a3c85c3927cff8a278ca21f062a8f0159d4c49b0096fa016360",
+    "after_sha256": "fdcf00db675a7847a5bd194c9642822dac8bdb066e9d96d9bd74231162fce5e0"
+  },
+  {
+    "path": "public/assets/cards/saiyan-066-black-knife-hand-strike.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/saiyan-066-black-knife-hand-strike.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8e80cf9c08517268a625fc426f64e0418a7c58525731ff96ce115888cabec36b",
+    "after_sha256": "c7a502b4a1213a253604001d14053495fba710f9d82b02d3117b90d9bff8912c"
+  },
+  {
+    "path": "public/assets/cards/downloads/saiyan-139-red-wrist-control-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/saiyan-139-red-wrist-control-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0c2115cf2f700b498285966caaea3b622675068cc5bd58806e48fe09430c82f9",
+    "after_sha256": "45a5f06d89a7039263211996e00d2a126b535f5f8467dd5fb2b9e8396657e041"
+  },
+  {
+    "path": "public/assets/cards/saiyan-139-red-wrist-control-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/saiyan-139-red-wrist-control-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "119a1999b3794da5a07137395321b9b7a1f861acdc70fdbb90731a4244f5c847",
+    "after_sha256": "0d6198a826213c8d70d5aaa69155cdfb3d1fffdacef5f7c8440f68d3797975a3"
+  },
+  {
+    "path": "public/assets/cards/downloads/saiyan-159-goku.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/saiyan-159-goku.webp",
+    "before_encoding": "raw",
+    "before_sha256": "14072add1ab9c37308f616c1206939a385bfe3c913e68059200b0fbac658b8b8",
+    "after_sha256": "04f846ef6bcfa0101647ee7fa11ca76091ea0309d6e4ffc8ef7c46dcc843f2d4"
+  },
+  {
+    "path": "public/assets/cards/saiyan-159-goku.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/saiyan-159-goku.webp",
+    "before_encoding": "raw",
+    "before_sha256": "45e7830ace3cf1406c8b158e7c64176032268871d64d47ea06d19004723d4a98",
+    "after_sha256": "c2818a610083842b5c70ca009f0a9883b0d30ba74f7c39177a564d3a69c5f334"
+  },
+  {
+    "path": "public/assets/cards/downloads/saiyan-165-gohan.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/saiyan-165-gohan.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6c802dc35661160d552ed0fd23ece18878a7e501bc816913099d221c33cc7a50",
+    "after_sha256": "a44cefdfad4cb5924f185f104ac12e7315f3e3b7647d2a7c7dd6d4a28ccf93f4"
+  },
+  {
+    "path": "public/assets/cards/saiyan-165-gohan.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/saiyan-165-gohan.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d292e262b9c4b40d9dfb6b5c86ae4b9598279884843ad9461f96c80ecea82add",
+    "after_sha256": "8bd583e37454871563f8be0404be43478572c51debe2620630a07293a66c8826"
+  },
+  {
+    "path": "public/assets/cards/downloads/saiyan-167-krillin.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/saiyan-167-krillin.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d0881fb4a172c259843a151c2f3ee59436d218ba6abb34062791aeb39edc8ac4",
+    "after_sha256": "f0265a4948fa4453ea0cf9672e60c7a087c03eab95334f608fd69c9cec143aa6"
+  },
+  {
+    "path": "public/assets/cards/saiyan-167-krillin.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/saiyan-167-krillin.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e3922ed41724529db4511212020c19bdb037cdb5c7e0f1cfacf0df72f8f03ebc",
+    "after_sha256": "97a2175b6424dcf86e24fde63d6e47ce9b93370a9e4ce0afb8454f7933c9b3ef"
+  },
+  {
+    "path": "public/assets/cards/downloads/saiyan-179-goku-lvl-1-ht-no-silhouette.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/saiyan-179-goku-lvl-1-ht-no-silhouette.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f3a4f73daa9294d3b68f291054e0a371fe6acce49fb863800c0b745af3155ee3",
+    "after_sha256": "32823ec8d51e3ff03c63d6f4f6c81a1ee00e026beed8677eba02d110f85bc58e"
+  },
+  {
+    "path": "public/assets/cards/saiyan-179-goku-lvl-1-ht-no-silhouette.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/saiyan-179-goku-lvl-1-ht-no-silhouette.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e3ec5a4381500ee94d423c5dab2ea3916625b8cec44a3eb37ec7fc82addee94e",
+    "after_sha256": "0f014d55940a1d182ee98773282fc971cd56eaddc55e6e1d8148635cd1aea546"
+  },
+  {
+    "path": "public/assets/cards/downloads/saiyan-230-chiaotzus-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/saiyan-230-chiaotzus-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a0cb95de6cb7a14211ab626951b863fbaf5c854f37ffa27b4fd9bff7e0e5585d",
+    "after_sha256": "f1c3877e3b2f7bc89d204bb211d27f195e784d83ca7c5c5ec01f1c9ab9e4454f"
+  },
+  {
+    "path": "public/assets/cards/saiyan-230-chiaotzus-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/saiyan-230-chiaotzus-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5194a92ae7388752b2c6c706fa8719d80095f491ae9a39b6895388142cf08750",
+    "after_sha256": "f59ea870f74b8505980ac6a5bf579827fa63a4e148c940a940a893eb58145fc6"
+  },
+  {
+    "path": "public/assets/cards/downloads/saiyan-248-gokus-plan.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/saiyan-248-gokus-plan.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ed5071ca3e3a4f1ce6ce178bb08785187c8093a5bccadd445d6008ac2c0ad7b6",
+    "after_sha256": "b00130fffd6e596913dd8a41b4907105eb517679af384d03bc173452189edcfb"
+  },
+  {
+    "path": "public/assets/cards/saiyan-248-gokus-plan.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/saiyan-248-gokus-plan.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6970d7090dd72cfa9ca9b886a9a1bb273b46291265df9941367a474f65ebacbd",
+    "after_sha256": "0b508bfae8431d827ecc5acb3d774c3a584451a7ae86138139a01d75ecfbbf33"
+  },
+  {
+    "path": "public/assets/cards/downloads/saiyan-0P5-gohan-silver-variant.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/saiyan-0P5-gohan-silver-variant.webp",
+    "before_encoding": "raw",
+    "before_sha256": "43c0f713565c50da42e68183b4b4e8aa1ff23f837ef0569f5476d31dc65c9499",
+    "after_sha256": "1839130c3bd717523cefc6e3156552db3d3d501f1cfd44844d2c900837bd1a35"
+  },
+  {
+    "path": "public/assets/cards/saiyan-0P5-gohan-silver-variant.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/saiyan-0P5-gohan-silver-variant.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b13bf117b82f3351e42e7b60a9c333f3e7004dec00ed7b36f4ad085d5ba34c39",
+    "after_sha256": "1846ef4633a02e66c0e86f9b803f81c0460d3caca8981f0ca003ac25abfc7a4b"
+  },
+  {
+    "path": "public/assets/cards/downloads/frieza-041-chi-chi.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/frieza-041-chi-chi.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7eedb49439907ecc0b12c801168090023b3e67b2b255ac6d9cd6b86f38006b93",
+    "after_sha256": "0e9d0eccb08b0d849425b77fba72d28f2ea007686755278f373c4b2cc4df6eab"
+  },
+  {
+    "path": "public/assets/cards/frieza-041-chi-chi.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/frieza-041-chi-chi.webp",
+    "before_encoding": "raw",
+    "before_sha256": "731297d6f6ae0b2e073e341e199f924223d123f9df7dd1b6e3df1e8019707507",
+    "after_sha256": "fcee4f95a17199267cb0aa22aa2b5186e27367c21660a3d5d67bba48608da994"
+  },
+  {
+    "path": "public/assets/cards/downloads/frieza-043-chiaotzu.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/frieza-043-chiaotzu.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f607830e7df81795bdf654a33e45a2739cf88039d61c5035cf78df4019d3e476",
+    "after_sha256": "64b8ccf6cabb7c9861ed2973307fefa82a5afb469bff4d6398d49b97b4674cdc"
+  },
+  {
+    "path": "public/assets/cards/frieza-043-chiaotzu.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/frieza-043-chiaotzu.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8483006b94c574287ea842f3a1d9c49b1b578f3e4c771562dee27630dedd983d",
+    "after_sha256": "ecfe8e889fe5ad8f4731267f5855e97b975ccbb4b2127eedc711e285613996da"
+  },
+  {
+    "path": "public/assets/cards/downloads/frieza-068-black-zarbon-transformation-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/frieza-068-black-zarbon-transformation-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "9e70c5e83483be93093cde9cedabde215cc8aeaf0558ebcc10d8336b6c81fdf3",
+    "after_sha256": "2b8ef3aa6edc688bca69db31ed3cbd91356575b6d6c3e3f0e32ceeeda354a467"
+  },
+  {
+    "path": "public/assets/cards/frieza-068-black-zarbon-transformation-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/frieza-068-black-zarbon-transformation-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e0ed40c9177a406651cc113ca68394c6e707bda1cbe6179b7af763f34fe300a9",
+    "after_sha256": "9fc346c24b65ede446fe4e5a7eebcff08b8912e2e21958a5c74bf39e40adf46f"
+  },
+  {
+    "path": "public/assets/cards/downloads/frieza-073-red-implosion-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/frieza-073-red-implosion-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6c6958bdcd6fe4cb2d77aaac64dfb79b2691d3c973a6ebe45f0c710a068eaf9a",
+    "after_sha256": "55e49d5d1f2cadcb3b985a7e4d34d8071e63b338f95cba8c91e901c176ce8faf"
+  },
+  {
+    "path": "public/assets/cards/frieza-073-red-implosion-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/frieza-073-red-implosion-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "2de550cb012c34c06507fe134d2091a426cca1253b1b716cb59d325b90cce654",
+    "after_sha256": "bf0ec742df101cc9d9e3ae3ac6ec32efb1039f925ba3fa4f3157478bc1b9b738"
+  },
+  {
+    "path": "public/assets/cards/downloads/frieza-122-focusing-is-everything.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/frieza-122-focusing-is-everything.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1c94e9c06d195b79285fb4986a98d90882d9bd6415ff3f083af86343c9d83bd8",
+    "after_sha256": "3cfbeaa14b43dedbef61d00a6aaf8789284951e52f9c3b5bbb2dc42bdaa2f80c"
+  },
+  {
+    "path": "public/assets/cards/frieza-122-focusing-is-everything.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/frieza-122-focusing-is-everything.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0783310a5417d31d79784bc54c3abfb3741002a1f14b85ae5fcbba7db5f7b587",
+    "after_sha256": "c4eaf0063072e6148a334671418b3c2b2c9947d4d3bc426cc797004c7f10162f"
+  },
+  {
+    "path": "public/assets/cards/downloads/frieza-p6-the-last-wish.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/frieza-p6-the-last-wish.webp",
+    "before_encoding": "raw",
+    "before_sha256": "072883406cc4beaacbd6223808a50db6cfec1a018549c5879484a40bfd911c25",
+    "after_sha256": "bbdf51b6cd442e270b635c0b06ad5debc7c7283d03f6e1158049f1369b83707c"
+  },
+  {
+    "path": "public/assets/cards/frieza-p6-the-last-wish.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/frieza-p6-the-last-wish.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b67d615bccc7f6a269b27e4a6c2fd9c84d2a26830e32c7dd49dfe0cd981c5359",
+    "after_sha256": "121c0c21ce4dc1f92edb03e77664eac70abbc3acff5e25d4fac80dc04023a534"
+  },
+  {
+    "path": "public/assets/cards/downloads/trunks-saga-previews-03-no-really-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/trunks-saga-previews-03-no-really-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d01906b6452896a8519134ade1d39c818210b71b744040c23564523dbfa4a9f9",
+    "after_sha256": "95e40228707a094f6e9f0d5427f3d03292f14be74c39e385c29746349868873b"
+  },
+  {
+    "path": "public/assets/cards/trunks-saga-previews-03-no-really-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/trunks-saga-previews-03-no-really-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "fdc0fb773044c4f129a3b157a5cec1b61ead78c912040163e942b0fed4f6ef39",
+    "after_sha256": "356836d1989f05f5632fc7f7a242e4c2ced9bcd0777034fae64dfe15c7e84bff"
+  },
+  {
+    "path": "public/assets/cards/downloads/trunks-005-krillins-kamehameha-outburst.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/trunks-005-krillins-kamehameha-outburst.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0d93ae746265063d2564ff2e7f01cbcc66c4c0ca046f1fb7b1e3f11539fb5335",
+    "after_sha256": "524898f163e292587badd9ed125a8757b9b59bb0e017e7f70a37e4f4ab350183"
+  },
+  {
+    "path": "public/assets/cards/trunks-005-krillins-kamehameha-outburst.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/trunks-005-krillins-kamehameha-outburst.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f2f0e1ac02139c62583eb0167afd7f883a84d712ffed2f04a4fcd425a9ff3322",
+    "after_sha256": "976b9fecd6fd579dea58bf0388e456f61a69f8b545966cb0b3d61df35a9741ae"
+  },
+  {
+    "path": "public/assets/cards/downloads/trunks-012-blue-stomach-eruption.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/trunks-012-blue-stomach-eruption.webp",
+    "before_encoding": "raw",
+    "before_sha256": "932070c8c6f2d95d36d3911407e73816cdeb5912fbd5a913951e6bd72b74c8e1",
+    "after_sha256": "f93947356c2193e7abdb79846fe3760e291a8e2deb05b4f16be58e0fbed6a398"
+  },
+  {
+    "path": "public/assets/cards/trunks-012-blue-stomach-eruption.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/trunks-012-blue-stomach-eruption.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c021429d75d8b7d00c3c90479627b5249694a32119fb787154f11ab40b0576a3",
+    "after_sha256": "fe2cfe057c893901635ac535a08869c5b9c740547385f1bfea1a39cfd336af62"
+  },
+  {
+    "path": "public/assets/cards/downloads/trunks-036-frieza-s-finger-tip-energy-blast.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/trunks-036-frieza-s-finger-tip-energy-blast.webp",
+    "before_encoding": "raw",
+    "before_sha256": "2ba0f3e50be9dbe97ad5f5b6c7b5b85f52f7e912a1b195d2709ee004a609c622",
+    "after_sha256": "f8f726621765b1c267d7e0c5d157ef3aaf6261b30350716448e9d05f32038f85"
+  },
+  {
+    "path": "public/assets/cards/trunks-036-frieza-s-finger-tip-energy-blast.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/trunks-036-frieza-s-finger-tip-energy-blast.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5671a3d2425ddcdc1023b0f146bd77cab7bbd1f30203fedee4be9ae94a101988",
+    "after_sha256": "864beec8061d6e98a192e6f2d64b47f156f2503fea1fd90d1a18fe77aea63c00"
+  },
+  {
+    "path": "public/assets/cards/downloads/trunks-045-black-head-strike.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/trunks-045-black-head-strike.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b190b2efd5110782919cac4d34a76786e5ebbbb6509c755b4c420b488c4396f7",
+    "after_sha256": "fe295e4d3fda925481cb6fd0807fa43f9dde51f95863a2098e2a1a552a881a2f"
+  },
+  {
+    "path": "public/assets/cards/trunks-045-black-head-strike.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/trunks-045-black-head-strike.webp",
+    "before_encoding": "raw",
+    "before_sha256": "179bdd93f2b000f2ece5311ae235efcd9ac29fdb1a69fcf1703b237a5769671a",
+    "after_sha256": "771ba517cd45e15aee91d718f6361e9f929698ed164a40e8c6ff9242887b00ee"
+  },
+  {
+    "path": "public/assets/cards/downloads/trunks-058-scorning-aura-shot.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/trunks-058-scorning-aura-shot.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3699aac4757bf861c144c3ed52ca6b1170ebca0e71370d154226ce3a00396b01",
+    "after_sha256": "4eee3833f65ef1c80792d0f447d4ae607d35e9f8520de47850e526149a9309e4"
+  },
+  {
+    "path": "public/assets/cards/trunks-058-scorning-aura-shot.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/trunks-058-scorning-aura-shot.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1c7de12fa80eb5c1954885dd5f2f8c1f938d5fd64fb637a3f462c2cf0f9cfd37",
+    "after_sha256": "851b4c18287517c91ebac550a4969520cccc520c9c473a6e178ab25bd6d6b946"
+  },
+  {
+    "path": "public/assets/cards/downloads/trunks-070-orange-resistance.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/trunks-070-orange-resistance.webp",
+    "before_encoding": "raw",
+    "before_sha256": "46e26cb5a6dac6863876ea294c6c866dd77bd9968f468210bfaefca0f2e6ed97",
+    "after_sha256": "495be5060d047844b9d57443ba1c752a6e4ba795f98bf55d3955ef3c9f6d81d1"
+  },
+  {
+    "path": "public/assets/cards/trunks-070-orange-resistance.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/trunks-070-orange-resistance.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d1e38fc7abacd77fc7f84b85007a5b98b4756751ef5197739901c80c50357297",
+    "after_sha256": "05a42497697bf8dcf5aef52aa3040d63b90538ebf203334cd4688c99533b103e"
+  },
+  {
+    "path": "public/assets/cards/downloads/trunks-071-orange-special-beam-cannon-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/downloads/trunks-071-orange-special-beam-cannon-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3c1301a80f56a7ff7773f0b57cf0040eeb567ca77d0e32b6f428939805444f30",
+    "after_sha256": "c4d79dc3a41a7a6f5be43ea5cf174764124d11b7fd047f21ca08e7f1d8d24fe9"
+  },
+  {
+    "path": "public/assets/cards/trunks-071-orange-special-beam-cannon-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AL/before/public/assets/cards/trunks-071-orange-special-beam-cannon-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ef55d479eeee6fb390e4ae2a09f315cbed907b7636240ef8bab933051e96d0ca",
+    "after_sha256": "1d83bc8954844d2a35e8c7adbb58ee09765e0838e8af714b7940362c444a0331"
   }
 ]

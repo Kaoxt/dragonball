@@ -1,6 +1,6 @@
 const artworkRevisions = {
   "saiyan-247-gokus-truce": "/assets/cards/saiyan-247-gokus-truce.webp?v=57252bfb0615",
-  "saiyan-248-gokus-plan": "/assets/cards/saiyan-248-gokus-plan.webp?v=6970d7090dd7",
+  "saiyan-248-gokus-plan": "/assets/cards/saiyan-248-gokus-plan.webp?v=0b508bfae843",
   "saiyan-249-medic-kit": "/assets/cards/saiyan-249-medic-kit.webp?v=5de4932ccc80",
   "saiyan-250-chiaotzus-physical-defense": "/assets/cards/saiyan-250-chiaotzus-physical-defense.webp?v=375067ce09e3",
   "frieza-124-frieza-the-master": "/assets/cards/frieza-124-frieza-the-master.webp?v=740400df5f05",
