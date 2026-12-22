@@ -682,11 +682,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-046-goku-anger-attack.webp?v=53f552011ade",
+    "image": "/assets/cards/saiyan-046-goku-anger-attack.webp?v=5031c0d4e191",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-commons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-046-goku-anger-attack.webp?v=88fb045782a3",
+    "downloadImage": "/assets/cards/downloads/saiyan-046-goku-anger-attack.webp?v=55860908be8d",
     "templateVersion": 3
   },
   {
@@ -1534,11 +1534,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-102-raditz-honor-duel.webp?v=b06ac4244bf5",
+    "image": "/assets/cards/saiyan-102-raditz-honor-duel.webp?v=a0eb730fac86",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-102-raditz-honor-duel.webp?v=b09b8598dce7",
+    "downloadImage": "/assets/cards/downloads/saiyan-102-raditz-honor-duel.webp?v=7eb91aa501a5",
     "templateVersion": 3
   },
   {
@@ -1737,11 +1737,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-115-yamchas-energy-attack.webp?v=13d8869e2ae2",
+    "image": "/assets/cards/saiyan-115-yamchas-energy-attack.webp?v=fe4f7fb6420d",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-115-yamchas-energy-attack.webp?v=63f492bd4a50",
+    "downloadImage": "/assets/cards/downloads/saiyan-115-yamchas-energy-attack.webp?v=04e4f9168aad",
     "templateVersion": 3
   },
   {
@@ -4893,8 +4893,8 @@ export const catalog = [
       52000,
       0
     ],
-    "image": "/assets/cards/frieza-046-guldo.webp?v=ab8efca16c8d",
-    "downloadImage": "/assets/cards/downloads/frieza-046-guldo.webp?v=58b0d864840a",
+    "image": "/assets/cards/frieza-046-guldo.webp?v=4467044d1acc",
+    "downloadImage": "/assets/cards/downloads/frieza-046-guldo.webp?v=63c30015ecf0",
     "templateVersion": 3
   },
   {
@@ -4926,8 +4926,8 @@ export const catalog = [
       80000,
       0
     ],
-    "image": "/assets/cards/frieza-047-guldo.webp?v=868e8bc3f1c4",
-    "downloadImage": "/assets/cards/downloads/frieza-047-guldo.webp?v=50074258d794",
+    "image": "/assets/cards/frieza-047-guldo.webp?v=bd2536f7f32a",
+    "downloadImage": "/assets/cards/downloads/frieza-047-guldo.webp?v=487eba25ae11",
     "templateVersion": 3
   },
   {
@@ -6545,8 +6545,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/P5_93060d42-a428-48b5-95f1-7e56bbf29a74.png?v=1756072719",
     "rarity": "Promo",
     "rules": "(Limit 1 per deck.) Stop an energy attack. Stop all energy attacks for the rest of this Combat.",
-    "image": "/assets/cards/frieza-p5-frieza-s-force-bubble.webp?v=486dddfbd57a",
-    "downloadImage": "/assets/cards/downloads/frieza-p5-frieza-s-force-bubble.webp?v=79834b842c54",
+    "image": "/assets/cards/frieza-p5-frieza-s-force-bubble.webp?v=ee93cf8a65c6",
+    "downloadImage": "/assets/cards/downloads/frieza-p5-frieza-s-force-bubble.webp?v=073bde98497a",
     "templateVersion": 3
   },
   {
@@ -7203,11 +7203,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-033-garlic-jr-s-black-water-mist.webp?v=4a42cc2b7062",
+    "image": "/assets/cards/trunks-033-garlic-jr-s-black-water-mist.webp?v=5962fc064a1c",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-33",
-    "downloadImage": "/assets/cards/downloads/trunks-033-garlic-jr-s-black-water-mist.webp?v=4bd354bfe0dc",
+    "downloadImage": "/assets/cards/downloads/trunks-033-garlic-jr-s-black-water-mist.webp?v=ae3a3a0a2c2a",
     "rules": "POWER: Banish 1 of your opponent's Allies. If it is banished, raise your anger 2 levels.",
     "rarity": "Common",
     "templateVersion": 3
@@ -11426,8 +11426,8 @@ export const catalog = [
     "style": "Blue",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-014-blue-foot-smash.webp?v=f3486201195d",
-    "downloadImage": "/assets/cards/downloads/android-014-blue-foot-smash.webp?v=4ba90e9fa486",
+    "image": "/assets/cards/android-014-blue-foot-smash.webp?v=0a1231bfd8b9",
+    "downloadImage": "/assets/cards/downloads/android-014-blue-foot-smash.webp?v=1e42a7d9f037",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-14",
@@ -12854,8 +12854,8 @@ export const catalog = [
     "style": "Black",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-098-black-scout-maneuver.webp?v=a02e07f7fc15",
-    "downloadImage": "/assets/cards/downloads/android-098-black-scout-maneuver.webp?v=a7cd1f544dd5",
+    "image": "/assets/cards/android-098-black-scout-maneuver.webp?v=d75549d40566",
+    "downloadImage": "/assets/cards/downloads/android-098-black-scout-maneuver.webp?v=bd302c64d534",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-98",
@@ -17662,8 +17662,8 @@ export const catalog = [
     "rules": "Focused energy attack costing 2 stages. DAMAGE: 3 life cards. HIT: Draw a card.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-029-saiyan-triple-blast.webp?v=e1faf783ef46",
-    "downloadImage": "/assets/cards/downloads/cell-games-029-saiyan-triple-blast.webp?v=2338c1ca08bf"
+    "image": "/assets/cards/cell-games-029-saiyan-triple-blast.webp?v=e1b20d55412f",
+    "downloadImage": "/assets/cards/downloads/cell-games-029-saiyan-triple-blast.webp?v=2d362d9a3bf1"
   },
   {
     "id": "cell-games-030-strength-training",
@@ -17730,8 +17730,8 @@ export const catalog = [
     "rules": "ENDURANCE 3. Energy attack costing 2 stages. DAMAGE: 4 life cards. If you declared a Tokui-Waza and the attacking personality is at 0 stages, deal +2 life cards and +2 stages of damage.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-033-black-blasting-beam.webp?v=4330d82d6303",
-    "downloadImage": "/assets/cards/downloads/cell-games-033-black-blasting-beam.webp?v=600c90dfda0d"
+    "image": "/assets/cards/cell-games-033-black-blasting-beam.webp?v=32b7b290e0d4",
+    "downloadImage": "/assets/cards/downloads/cell-games-033-black-blasting-beam.webp?v=e9e34727b30d"
   },
   {
     "id": "cell-games-034-black-double-attack-drill",
@@ -18155,8 +18155,8 @@ export const catalog = [
     "rules": "(Limit 1 per deck.) Physical attack. DAMAGE: AT stages. Put the bottom card of your discard pile into your hand. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-058-cells-backslap.webp?v=c21f2ff01d61",
-    "downloadImage": "/assets/cards/downloads/cell-games-058-cells-backslap.webp?v=ca4fdfc61c10"
+    "image": "/assets/cards/cell-games-058-cells-backslap.webp?v=06ac3af9dfb2",
+    "downloadImage": "/assets/cards/downloads/cell-games-058-cells-backslap.webp?v=e33c77e2dbe8"
   },
   {
     "id": "cell-games-059-namekian-restoration",
@@ -19037,8 +19037,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT +5 stages. If you declared a Tokui Waza and your Main Personality is Pikkon, you may instead stop a physical attack. Raise your anger 1 level.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-008-blue-fire-kick.webp?v=687c0fd51c01",
-    "downloadImage": "/assets/cards/downloads/world-games-008-blue-fire-kick.webp?v=9ebbb9b6523e"
+    "image": "/assets/cards/world-games-008-blue-fire-kick.webp?v=aa38db9075eb",
+    "downloadImage": "/assets/cards/downloads/world-games-008-blue-fire-kick.webp?v=941993a351d2"
   },
   {
     "id": "world-games-009-blue-flying-kick",
@@ -21007,8 +21007,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-122-chapuchai.webp?v=b44c4729486f",
-    "downloadImage": "/assets/cards/downloads/world-games-122-chapuchai.webp?v=c16a4b8b6155"
+    "image": "/assets/cards/world-games-122-chapuchai.webp?v=8b3af2dae170",
+    "downloadImage": "/assets/cards/downloads/world-games-122-chapuchai.webp?v=f597243b3432"
   },
   {
     "id": "world-games-123-chapuchai-the-tiny",
@@ -24738,8 +24738,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-182-android-18.webp?v=01cad5db1268",
-    "downloadImage": "/assets/cards/downloads/cell-182-android-18.webp?v=b8ccdb8724dc"
+    "image": "/assets/cards/cell-182-android-18.webp?v=fe731242abb3",
+    "downloadImage": "/assets/cards/downloads/cell-182-android-18.webp?v=6b36cfb57ec6"
   },
   {
     "id": "cell-183-android-18-the-model",
@@ -25388,8 +25388,8 @@ export const catalog = [
     "templateVersion": 3,
     "subset": "Babidi Saga preview distributed with World Games",
     "sourceNumber": "Preview 6",
-    "image": "/assets/cards/world-games-pr6-supreme-kai.webp?v=cfe1491e795c",
-    "downloadImage": "/assets/cards/downloads/world-games-pr6-supreme-kai.webp?v=5e35c735a053",
+    "image": "/assets/cards/world-games-pr6-supreme-kai.webp?v=966fd042eea7",
+    "downloadImage": "/assets/cards/downloads/world-games-pr6-supreme-kai.webp?v=62306e8c9a2b",
     "level": 1,
     "pur": 1,
     "alignment": "Hero",
@@ -36394,8 +36394,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-076-red-rapid-energy.webp?v=ade06d60d023",
-    "downloadImage": "/assets/cards/downloads/fusion-076-red-rapid-energy.webp?v=47d2fce04c2f"
+    "image": "/assets/cards/fusion-076-red-rapid-energy.webp?v=97d3513277c6",
+    "downloadImage": "/assets/cards/downloads/fusion-076-red-rapid-energy.webp?v=3da2cfb58652"
   },
   {
     "id": "fusion-077-red-repeating-flares",
@@ -37549,8 +37549,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Fusion Saga Promos",
-    "image": "/assets/cards/fusion-p4-human-extinction-attack.webp?v=19073161e12b",
-    "downloadImage": "/assets/cards/downloads/fusion-p4-human-extinction-attack.webp?v=5f0fff453dd1"
+    "image": "/assets/cards/fusion-p4-human-extinction-attack.webp?v=43c47a93266c",
+    "downloadImage": "/assets/cards/downloads/fusion-p4-human-extinction-attack.webp?v=ecac1f9e9798"
   },
   {
     "id": "fusion-p5-locked-on",
@@ -38325,8 +38325,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-035-black-bicycle-kick.webp?v=a86ca1ead68f",
-    "downloadImage": "/assets/cards/downloads/kid-buu-035-black-bicycle-kick.webp?v=27147a089e0a"
+    "image": "/assets/cards/kid-buu-035-black-bicycle-kick.webp?v=ba378341f57a",
+    "downloadImage": "/assets/cards/downloads/kid-buu-035-black-bicycle-kick.webp?v=e57376328e9f"
   },
   {
     "id": "kid-buu-036-black-buffer-block",
@@ -41023,8 +41023,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/x-promos-04-body-slam.webp?v=730a7e3e5d50",
-    "downloadImage": "/assets/cards/downloads/x-promos-04-body-slam.webp?v=7ca5602b9202",
+    "image": "/assets/cards/x-promos-04-body-slam.webp?v=50820c09585a",
+    "downloadImage": "/assets/cards/downloads/x-promos-04-body-slam.webp?v=7d6c7bdf909b",
     "rarityStars": 2
   },
   {
@@ -47617,8 +47617,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-018-black-flight.webp?v=1318edbbcf70",
-    "downloadImage": "/assets/cards/downloads/baby-018-black-flight.webp?v=56f024ca8319",
+    "image": "/assets/cards/baby-018-black-flight.webp?v=b4d558ce4a34",
+    "downloadImage": "/assets/cards/downloads/baby-018-black-flight.webp?v=893463338d8d",
     "starburst": true
   },
   {
@@ -49818,8 +49818,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-067-red-blindside.webp?v=e74ee742a7ba",
-    "downloadImage": "/assets/cards/downloads/baby-067-red-blindside.webp?v=6e7c12be175c"
+    "image": "/assets/cards/baby-067-red-blindside.webp?v=42515751663a",
+    "downloadImage": "/assets/cards/downloads/baby-067-red-blindside.webp?v=81e900e6c503"
   },
   {
     "id": "baby-068-red-crash",
@@ -68422,8 +68422,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/super-17-016-blue-arm-breaker.webp?v=aecacdccb34a",
-    "downloadImage": "/assets/cards/downloads/super-17-016-blue-arm-breaker.webp?v=0803a7ddac48",
+    "image": "/assets/cards/super-17-016-blue-arm-breaker.webp?v=4c8cc0851a72",
+    "downloadImage": "/assets/cards/downloads/super-17-016-blue-arm-breaker.webp?v=20959cb8bf9f",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -69076,8 +69076,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/super-17-027-nightmares.webp?v=bd216a6dd24f",
-    "downloadImage": "/assets/cards/downloads/super-17-027-nightmares.webp?v=5bb55798b251",
+    "image": "/assets/cards/super-17-027-nightmares.webp?v=e03159d8b1ea",
+    "downloadImage": "/assets/cards/downloads/super-17-027-nightmares.webp?v=0216746b6520",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -118888,8 +118888,8 @@ export const catalog = [
       1790000,
       1850000
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-2-cp20-mighty-mask.webp?v=515b3cb727b6",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-cp20-mighty-mask.webp?v=15f81a05041a"
+    "image": "/assets/cards/capsule-corp-power-pack-2-cp20-mighty-mask.webp?v=f91ce83477fb",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-cp20-mighty-mask.webp?v=b82ca4bf2ddf"
   },
   {
     "id": "capsule-corp-power-pack-2-cp21-mighty-mask",
