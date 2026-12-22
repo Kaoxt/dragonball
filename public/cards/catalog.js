@@ -26979,8 +26979,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rules": "After your successful attack, you may place the bottom card of your discard pile facedown under this Drill. During your Power Up Step, you may discard cards under it to raise your MP 1 stage per card discarded.",
     "templateVersion": 3,
-    "image": "/assets/cards/babidi-052-energy-storage-drill.webp?v=4d6a1856aa76",
-    "downloadImage": "/assets/cards/downloads/babidi-052-energy-storage-drill.webp?v=4cbd92d2d805"
+    "image": "/assets/cards/babidi-052-energy-storage-drill.webp?v=2a1f160f481c",
+    "downloadImage": "/assets/cards/downloads/babidi-052-energy-storage-drill.webp?v=fd4ba2d52753"
   },
   {
     "id": "babidi-053-gokus-berserk",
@@ -27333,8 +27333,8 @@ export const catalog = [
       345000,
       350000
     ],
-    "image": "/assets/cards/babidi-066-majin-pui-pui-the-henchman.webp?v=8f7817c0c303",
-    "downloadImage": "/assets/cards/downloads/babidi-066-majin-pui-pui-the-henchman.webp?v=4a547579cad0"
+    "image": "/assets/cards/babidi-066-majin-pui-pui-the-henchman.webp?v=a50066992d6f",
+    "downloadImage": "/assets/cards/downloads/babidi-066-majin-pui-pui-the-henchman.webp?v=f59ef4a48a7d"
   },
   {
     "id": "babidi-067-majin-babidi",
@@ -31890,8 +31890,8 @@ export const catalog = [
     "crd": "Use the Rejuvenation Step in place of the printed Discard Step.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-096-red-joker-drill.webp?v=74aec419449e",
-    "downloadImage": "/assets/cards/downloads/majin-buu-096-red-joker-drill.webp?v=f2405b276186"
+    "image": "/assets/cards/majin-buu-096-red-joker-drill.webp?v=3c108970887f",
+    "downloadImage": "/assets/cards/downloads/majin-buu-096-red-joker-drill.webp?v=56ebfbfe4cef"
   },
   {
     "id": "majin-buu-097-red-overhead-crush",
@@ -32009,8 +32009,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-103-saiyan-gambit.webp?v=62090c2c4dc7",
-    "downloadImage": "/assets/cards/downloads/majin-buu-103-saiyan-gambit.webp?v=1e7bbf59d1f6"
+    "image": "/assets/cards/majin-buu-103-saiyan-gambit.webp?v=328afe875130",
+    "downloadImage": "/assets/cards/downloads/majin-buu-103-saiyan-gambit.webp?v=cad7bfa774d8"
   },
   {
     "id": "majin-buu-104-saiyan-hurricane-kick",
@@ -32129,8 +32129,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1484,
     "height": 1060,
-    "image": "/assets/cards/majin-buu-110-the-other-world.webp?v=8c778ca32147",
-    "downloadImage": "/assets/cards/downloads/majin-buu-110-the-other-world.webp?v=2f60dc1bb76b"
+    "image": "/assets/cards/majin-buu-110-the-other-world.webp?v=e1eede4c92d6",
+    "downloadImage": "/assets/cards/downloads/majin-buu-110-the-other-world.webp?v=21d8146b4e50"
   },
   {
     "id": "majin-buu-111-vegeta-s-sacrifice",
@@ -32431,8 +32431,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-125-black-royal-flush-drill.webp?v=f25136061370",
-    "downloadImage": "/assets/cards/downloads/majin-buu-125-black-royal-flush-drill.webp?v=a7ef7012cea8"
+    "image": "/assets/cards/majin-buu-125-black-royal-flush-drill.webp?v=17cb7bd41a64",
+    "downloadImage": "/assets/cards/downloads/majin-buu-125-black-royal-flush-drill.webp?v=4abe703b2274"
   },
   {
     "id": "majin-buu-126-black-style-mastery",
@@ -33350,8 +33350,8 @@ export const catalog = [
       1870000,
       0
     ],
-    "image": "/assets/cards/majin-buu-165-gohan-no-silhouette-opened.webp?v=2a7b2d414697",
-    "downloadImage": "/assets/cards/downloads/majin-buu-165-gohan-no-silhouette-opened.webp?v=a769020ef3e1"
+    "image": "/assets/cards/majin-buu-165-gohan-no-silhouette-opened.webp?v=b141c5055c28",
+    "downloadImage": "/assets/cards/downloads/majin-buu-165-gohan-no-silhouette-opened.webp?v=c585aee86d48"
   },
   {
     "id": "majin-buu-166-kid-trunks",
@@ -33669,8 +33669,8 @@ export const catalog = [
       590000,
       0
     ],
-    "image": "/assets/cards/majin-buu-174-goten-no-silhouette.webp?v=73627e9fe8f1",
-    "downloadImage": "/assets/cards/downloads/majin-buu-174-goten-no-silhouette.webp?v=6b2bd1ee0d5e"
+    "image": "/assets/cards/majin-buu-174-goten-no-silhouette.webp?v=2043208c4b1e",
+    "downloadImage": "/assets/cards/downloads/majin-buu-174-goten-no-silhouette.webp?v=7edf54e70a32"
   },
   {
     "id": "majin-buu-176-piccolo",
@@ -33942,8 +33942,8 @@ export const catalog = [
       2010000,
       0
     ],
-    "image": "/assets/cards/majin-buu-183-majin-dabura-no-silhouette.webp?v=13cd5baadce3",
-    "downloadImage": "/assets/cards/downloads/majin-buu-183-majin-dabura-no-silhouette.webp?v=d4069ded4173"
+    "image": "/assets/cards/majin-buu-183-majin-dabura-no-silhouette.webp?v=8f9015e322c0",
+    "downloadImage": "/assets/cards/downloads/majin-buu-183-majin-dabura-no-silhouette.webp?v=1f179cc99021"
   },
   {
     "id": "majin-buu-184-majin-babidi",
@@ -34886,8 +34886,8 @@ export const catalog = [
     "height": 1484,
     "promoCategory": "Majin Buu Saga Promos",
     "originalHeadshotCharacter": "Majin Buu",
-    "image": "/assets/cards/majin-buu-p10-majin-buus-smooch.webp?v=99ff3df2671a",
-    "downloadImage": "/assets/cards/downloads/majin-buu-p10-majin-buus-smooch.webp?v=1dadd31b3f98"
+    "image": "/assets/cards/majin-buu-p10-majin-buus-smooch.webp?v=1f3b62b317f8",
+    "downloadImage": "/assets/cards/downloads/majin-buu-p10-majin-buus-smooch.webp?v=1ea73dce80a7"
   },
   {
     "id": "majin-buu-201-earth-dragon-ball-3",
@@ -34942,8 +34942,8 @@ export const catalog = [
       2170000,
       0
     ],
-    "image": "/assets/cards/majin-buu-160-goku-no-silhouette-opened.webp?v=93ff305b660a",
-    "downloadImage": "/assets/cards/downloads/majin-buu-160-goku-no-silhouette-opened.webp?v=a28a59d0246d"
+    "image": "/assets/cards/majin-buu-160-goku-no-silhouette-opened.webp?v=023817ab24ed",
+    "downloadImage": "/assets/cards/downloads/majin-buu-160-goku-no-silhouette-opened.webp?v=7168311e5c86"
   },
   {
     "id": "majin-buu-116-goku-super-saiyan-ascended",
@@ -35013,8 +35013,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-001-black-high-kick.webp?v=67b96e4dc1b9",
-    "downloadImage": "/assets/cards/downloads/fusion-001-black-high-kick.webp?v=9ef00d9cf659"
+    "image": "/assets/cards/fusion-001-black-high-kick.webp?v=962dd458ad51",
+    "downloadImage": "/assets/cards/downloads/fusion-001-black-high-kick.webp?v=429514be0ccc"
   },
   {
     "id": "fusion-002-black-jaw-hammer",
@@ -35390,8 +35390,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-022-saiyan-spindletop-punch.webp?v=9471f392efe2",
-    "downloadImage": "/assets/cards/downloads/fusion-022-saiyan-spindletop-punch.webp?v=bc778c4869ba"
+    "image": "/assets/cards/fusion-022-saiyan-spindletop-punch.webp?v=0674cafd7df3",
+    "downloadImage": "/assets/cards/downloads/fusion-022-saiyan-spindletop-punch.webp?v=ee6e82a6fa6f"
   },
   {
     "id": "fusion-023-taking-cover",
@@ -35498,8 +35498,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-028-vegito-s-charged-blast.webp?v=0bc1b1bb6083",
-    "downloadImage": "/assets/cards/downloads/fusion-028-vegito-s-charged-blast.webp?v=fff9331b939b"
+    "image": "/assets/cards/fusion-028-vegito-s-charged-blast.webp?v=c260ca9701d8",
+    "downloadImage": "/assets/cards/downloads/fusion-028-vegito-s-charged-blast.webp?v=b4fd9f16e086"
   },
   {
     "id": "fusion-029-vegito-s-drop-kick",
@@ -35714,8 +35714,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-040-black-spin-kick.webp?v=de9e1c4b9e69",
-    "downloadImage": "/assets/cards/downloads/fusion-040-black-spin-kick.webp?v=6023152bb23b"
+    "image": "/assets/cards/fusion-040-black-spin-kick.webp?v=b27bef1c6fab",
+    "downloadImage": "/assets/cards/downloads/fusion-040-black-spin-kick.webp?v=40e7a4aa7e7b"
   },
   {
     "id": "fusion-041-blue-beatdown",
@@ -36124,8 +36124,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1484,
     "height": 1060,
-    "image": "/assets/cards/fusion-061-majin-buus-stomach.webp?v=58c84bc63338",
-    "downloadImage": "/assets/cards/downloads/fusion-061-majin-buus-stomach.webp?v=f4828701628a"
+    "image": "/assets/cards/fusion-061-majin-buus-stomach.webp?v=ab1dfa29cb80",
+    "downloadImage": "/assets/cards/downloads/fusion-061-majin-buus-stomach.webp?v=f6345fd36655"
   },
   {
     "id": "fusion-062-majin-static-orb",
@@ -37209,8 +37209,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-113-orange-reflex.webp?v=904d5e977fa9",
-    "downloadImage": "/assets/cards/downloads/fusion-113-orange-reflex.webp?v=a8c005c2a27d"
+    "image": "/assets/cards/fusion-113-orange-reflex.webp?v=afdffc17b678",
+    "downloadImage": "/assets/cards/downloads/fusion-113-orange-reflex.webp?v=3095927b18b0"
   },
   {
     "id": "fusion-114-potara-earrings",
@@ -37299,8 +37299,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-118-red-whiplash.webp?v=24e9ed4fdc63",
-    "downloadImage": "/assets/cards/downloads/fusion-118-red-whiplash.webp?v=76735f1ea8a3"
+    "image": "/assets/cards/fusion-118-red-whiplash.webp?v=8344e8dea25b",
+    "downloadImage": "/assets/cards/downloads/fusion-118-red-whiplash.webp?v=d54fe12c893e"
   },
   {
     "id": "fusion-119-saiyan-overcharged-blast",
@@ -38415,8 +38415,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-040-blue-deviation-drill.webp?v=be53d585274c",
-    "downloadImage": "/assets/cards/downloads/kid-buu-040-blue-deviation-drill.webp?v=5a422d3aae57"
+    "image": "/assets/cards/kid-buu-040-blue-deviation-drill.webp?v=6b56d8f846c3",
+    "downloadImage": "/assets/cards/downloads/kid-buu-040-blue-deviation-drill.webp?v=3762b7180367"
   },
   {
     "id": "kid-buu-041-blue-dikaio-blast",
@@ -39197,8 +39197,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "You cannot choose Personality cards out of your opponent's Sensei Deck. You cannot choose a card whose requirements you cannot fulfill.",
-    "image": "/assets/cards/kid-buu-076-red-power-slam.webp?v=4b557639b783",
-    "downloadImage": "/assets/cards/downloads/kid-buu-076-red-power-slam.webp?v=82caf58eddac"
+    "image": "/assets/cards/kid-buu-076-red-power-slam.webp?v=3fb64de96dc6",
+    "downloadImage": "/assets/cards/downloads/kid-buu-076-red-power-slam.webp?v=e7f491a8e7c4"
   },
   {
     "id": "kid-buu-077-red-sword-cleave",
@@ -40027,8 +40027,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-113-red-hunger-drill.webp?v=a239fd93d331",
-    "downloadImage": "/assets/cards/downloads/kid-buu-113-red-hunger-drill.webp?v=941634b6ad7a"
+    "image": "/assets/cards/kid-buu-113-red-hunger-drill.webp?v=0116a2bbce33",
+    "downloadImage": "/assets/cards/downloads/kid-buu-113-red-hunger-drill.webp?v=76493d3d8c0b"
   },
   {
     "id": "kid-buu-114-red-left-bolt",
@@ -41534,8 +41534,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-saga-previews-04-watching-from-afar.webp?v=0f0afb3ae3c6",
-    "downloadImage": "/assets/cards/downloads/fusion-saga-previews-04-watching-from-afar.webp?v=2a1f55af14c4",
+    "image": "/assets/cards/fusion-saga-previews-04-watching-from-afar.webp?v=e4849e53ef48",
+    "downloadImage": "/assets/cards/downloads/fusion-saga-previews-04-watching-from-afar.webp?v=f3a8ff92ec11",
     "rarityStars": 3
   },
   {
@@ -47785,8 +47785,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-023-black-robot-wallop.webp?v=d5975b1713e0",
-    "downloadImage": "/assets/cards/downloads/baby-023-black-robot-wallop.webp?v=f1a822c2779d"
+    "image": "/assets/cards/baby-023-black-robot-wallop.webp?v=4a94ca8c2e44",
+    "downloadImage": "/assets/cards/downloads/baby-023-black-robot-wallop.webp?v=fb509209e0d4"
   },
   {
     "id": "baby-024-black-star-dragon-ball-1",
@@ -48738,8 +48738,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-045-goku-to-the-rescue.webp?v=8703af77ca30",
-    "downloadImage": "/assets/cards/downloads/baby-045-goku-to-the-rescue.webp?v=a407e27314b5"
+    "image": "/assets/cards/baby-045-goku-to-the-rescue.webp?v=c0daed5c53aa",
+    "downloadImage": "/assets/cards/downloads/baby-045-goku-to-the-rescue.webp?v=5c261a50c9ee"
   },
   {
     "id": "baby-046-goku-s-chin-break",
@@ -49053,8 +49053,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-048-hidden-power-level.webp?v=012352822b17",
-    "downloadImage": "/assets/cards/downloads/baby-048-hidden-power-level.webp?v=a752a9c6959f"
+    "image": "/assets/cards/baby-048-hidden-power-level.webp?v=83c72e389b58",
+    "downloadImage": "/assets/cards/downloads/baby-048-hidden-power-level.webp?v=84aafc084a78"
   },
   {
     "id": "baby-049-inner-strength-drill",
