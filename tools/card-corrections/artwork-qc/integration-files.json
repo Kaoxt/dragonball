@@ -354,7 +354,7 @@
     "before_file": "tools/card-corrections/artwork-qc/batches/A/before/public/cards/catalog.js.gz",
     "before_encoding": "gzip",
     "before_sha256": "c0c2b1539dce77f29b8d0137a06752277f9c4a6732e6a57eb8d960e88629e6ce",
-    "after_sha256": "a612015c933da528be41264fb333a528b0eb86883a8b322b1e89a035198fd5e3"
+    "after_sha256": "0fe8b559298bd6047d0751d1e0f0c11821996d59a452e1c33fdb3f353b8c93d5"
   },
   {
     "path": "public/ultra-rare-profiles.js",
@@ -8321,5 +8321,355 @@
     "before_encoding": "raw",
     "before_sha256": "4ee1022ab8f206c5c0cc2c4d70bf42617f539b62ae64df9a35d2fa4cff479be9",
     "after_sha256": "946236db4802ca800a746aa79869b1aef4dfcc08f141b056369a5841ab4fc9f7"
+  },
+  {
+    "path": "public/assets/cards/downloads/burger-king-03-krillins-trick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/burger-king-03-krillins-trick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0c27c3ffb5810b2ae20db682cfafd21c7d95565e84e3309dcdbd3ab7a503c1e1",
+    "after_sha256": "b5112c00c44c38a5ef65a2b3908f1d51016443c1cc60abecb9c2f2c5e9afd5b7"
+  },
+  {
+    "path": "public/assets/cards/burger-king-03-krillins-trick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/burger-king-03-krillins-trick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3d40d98a3d62afd16bf287ea6ccc5ab9116bbbc7e83e2478dc4d84a9266c5260",
+    "after_sha256": "144b884324ba812648b1ce0b489ccd7a841ece4f3e9af9f3b7c822b0dc5c85d9"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-saga-wrapper-redemptions-03-cells-choke-hold.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/cell-saga-wrapper-redemptions-03-cells-choke-hold.webp",
+    "before_encoding": "raw",
+    "before_sha256": "766c1299e63aeffe247f139f086a5ab7d6d2e38e318c596da9c916cc2106dd43",
+    "after_sha256": "1030ae0d6eceb7f148fc2798b24602f317d96f0b2e7fdcf3fbf4207e204b033f"
+  },
+  {
+    "path": "public/assets/cards/cell-saga-wrapper-redemptions-03-cells-choke-hold.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/cell-saga-wrapper-redemptions-03-cells-choke-hold.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ee61d27d23e595ccc1b0f7c61c80f2a5909e0fa6a38c9e579ce39ad881060a4b",
+    "after_sha256": "54ee9328cca1e60861f30dc1701baa6e445c97ed4a6cfd4a8acffc99ec8ea097"
+  },
+  {
+    "path": "public/assets/cards/downloads/collectors-club-cc2-cell-s-aerial-maneuvers.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/collectors-club-cc2-cell-s-aerial-maneuvers.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a9d2ffd1653dd0cadb68431433c66f0470e637ad5048bc9da660b2be88fe62bc",
+    "after_sha256": "b5c5f2fa1e762d1d51f925801862d93aedd87df523920963fed86f494d1bd4a0"
+  },
+  {
+    "path": "public/assets/cards/collectors-club-cc2-cell-s-aerial-maneuvers.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/collectors-club-cc2-cell-s-aerial-maneuvers.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3f72712337fd6aae3c073184f4291fa61284f16788914d1ced236c46b6bedf07",
+    "after_sha256": "aec26de04851b037a12e0cdcf6588c4497b4606016148ef7655f117698f93e4c"
+  },
+  {
+    "path": "public/assets/cards/downloads/collectors-club-cc4-impressive-power.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/collectors-club-cc4-impressive-power.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a4bb2775652ea56f5f988375e69d5d186187bd900ed4a008d812646d788b8109",
+    "after_sha256": "27818956e89d2a015ddc987071a974a6ba8ebbe5a04c4d2fc34cc021c438c8f4"
+  },
+  {
+    "path": "public/assets/cards/collectors-club-cc4-impressive-power.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/collectors-club-cc4-impressive-power.webp",
+    "before_encoding": "raw",
+    "before_sha256": "637e31c72aeff9b64b41615f51acd7567909091861ac9c72741b4b2a7f9a7a50",
+    "after_sha256": "12c47aaf0ce07932c6abd7bbf74a9ca6f351c4504971407e4df07d7837cf61f2"
+  },
+  {
+    "path": "public/assets/cards/downloads/collectors-club-cc7-unbelievable-strength.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/collectors-club-cc7-unbelievable-strength.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1a3bf34f3c302aa678e7e020ae5c2fe17931b00b7c5a2b274862e179ea8e6246",
+    "after_sha256": "d60f50759766424ba5570869d2076308efec8863f90adb325e98673d9e8da047"
+  },
+  {
+    "path": "public/assets/cards/collectors-club-cc7-unbelievable-strength.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/collectors-club-cc7-unbelievable-strength.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a8b82eeb718209d295c164d938cce9b9a27b407e3d72f0bfd12752e3c5f62319",
+    "after_sha256": "0f6d148182aa59dd670c6dbf432277d053ba541b1978ca3acf7ae1c916be380e"
+  },
+  {
+    "path": "public/assets/cards/downloads/collectors-club-cc8-namekian-sky-beam.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/collectors-club-cc8-namekian-sky-beam.webp",
+    "before_encoding": "raw",
+    "before_sha256": "26567da44ff4afa1a78a0964fbf8ebfa438b08ac8b03cebfb3f93ef5683f6a05",
+    "after_sha256": "3b52899897ffeed029784e20d65dd38d9aa034bcf83fdb2daa6e14df6453338c"
+  },
+  {
+    "path": "public/assets/cards/collectors-club-cc8-namekian-sky-beam.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/collectors-club-cc8-namekian-sky-beam.webp",
+    "before_encoding": "raw",
+    "before_sha256": "dd6910fc7ed68f8b76713314c4d462e52b906f287eba0eb6bf738b346a67abcc",
+    "after_sha256": "7c79854a7e0ecd3a0a0f5278455fbab85a441faa0bf9cfa38c3c8b1e26029bd5"
+  },
+  {
+    "path": "public/assets/cards/downloads/colossal-redemption-cr5-feverish.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/colossal-redemption-cr5-feverish.webp",
+    "before_encoding": "raw",
+    "before_sha256": "54f1a1f4c7f32e475d6ee3f3c98956b9a8d42ff9a92cbcda9d9510195525068a",
+    "after_sha256": "3c681f211653a581b8286a4e63a8f1d535aeec35f951b01c681865cb6badbe5a"
+  },
+  {
+    "path": "public/assets/cards/colossal-redemption-cr5-feverish.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/colossal-redemption-cr5-feverish.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a4222f20a7dda8b5d16d08fe27e38de8002b5d427cdf1a4c08881a22edc66718",
+    "after_sha256": "4fd455995a5e2154e7e360313ba5e29abceb821b32c4cf85cd2ed691814737c0"
+  },
+  {
+    "path": "public/assets/cards/downloads/funimation-video-promos-f3-orange-conversion-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/funimation-video-promos-f3-orange-conversion-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "446f5762cbc39bd175db26289251c09cf291ecfb0bc812a19d0ad888ac4fae8e",
+    "after_sha256": "ce30f0a6e05603be5da4740dcb3d5128ae5af5a75c3197a4ca4cbf9af188f975"
+  },
+  {
+    "path": "public/assets/cards/funimation-video-promos-f3-orange-conversion-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/funimation-video-promos-f3-orange-conversion-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8ee3fd423e3b0466ee2bfce045254dbcd47b8ca50fb0cf52916319cea30d81fd",
+    "after_sha256": "fe18d4f524c6edd834a0bd7961c6c841897b1c702c183968e2c86e28a92fbcc6"
+  },
+  {
+    "path": "public/assets/cards/downloads/funimation-video-promos-f4-black-stomach-breaker.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/funimation-video-promos-f4-black-stomach-breaker.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ba1550910c86e98d1ce455fbeff2802c732558e904e41ad7cee51b9bfc3a19b8",
+    "after_sha256": "632aaa8163298422e77ae207d9a448d394b4a12ea9b01774ac9c4332b9d64c69"
+  },
+  {
+    "path": "public/assets/cards/funimation-video-promos-f4-black-stomach-breaker.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/funimation-video-promos-f4-black-stomach-breaker.webp",
+    "before_encoding": "raw",
+    "before_sha256": "81d77211cafde357b6508875d3aa277777e4124deec3fe07af58779ca275051a",
+    "after_sha256": "87883bb0706686cc89e63158ded77885b94266b61240174cd4e2377e3b58c051"
+  },
+  {
+    "path": "public/assets/cards/downloads/funimation-video-promos-f6-regeneration-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/funimation-video-promos-f6-regeneration-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4fc52c3ee7668ec82fcb63a614b591b5c2c7761b03776a79731b944e35b9f48e",
+    "after_sha256": "77320731add030d5102df78d674d9f691549dfafcb30adfec99d9da78a6cfa08"
+  },
+  {
+    "path": "public/assets/cards/funimation-video-promos-f6-regeneration-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/funimation-video-promos-f6-regeneration-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "80c3c6da5be56e727f19dd4a9275be8547a3f31509724d8142b8ffb7d4cc583e",
+    "after_sha256": "51cc810b584f4302a0daacc4548aacc0dbd91b21fe714fc4505ae6b45273c0f8"
+  },
+  {
+    "path": "public/assets/cards/downloads/irwin-toys-ir2-super-saiyan-gohan.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/irwin-toys-ir2-super-saiyan-gohan.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7061fbdf09a6f9579faca59dd08d459932f070e9d2c91dfa9abec15ea68a91f0",
+    "after_sha256": "df991c4073a57e9e38e9c52e322e64354d00685ea41a8349b103a43492ae9ada"
+  },
+  {
+    "path": "public/assets/cards/irwin-toys-ir2-super-saiyan-gohan.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/irwin-toys-ir2-super-saiyan-gohan.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0f6372145f5f4e38894136e1509dc7bb2ddd38f956dd4bff8828f468849cef55",
+    "after_sha256": "b4b4e5cfd488ecd6acd56d138b650ddec775c595471643d9e382326f8b8f61f0"
+  },
+  {
+    "path": "public/assets/cards/downloads/irwin-toys-ir9-excitement.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/irwin-toys-ir9-excitement.webp",
+    "before_encoding": "raw",
+    "before_sha256": "fd38472a2a576e1b4c20a651ccc6f9c9a22c07eb864d82f363ff7eeb368e368d",
+    "after_sha256": "edef1294c4afb3d52a30e646559abaf2d22f9f89370ca5e8d3f376093ab03310"
+  },
+  {
+    "path": "public/assets/cards/irwin-toys-ir9-excitement.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/irwin-toys-ir9-excitement.webp",
+    "before_encoding": "raw",
+    "before_sha256": "eff95e0a712b83a15419bf8a90464ff43c4965aedb6f3da02bf3ae67b03238ad",
+    "after_sha256": "5a691b1ed7ce7bd8ecf3ab20ed3d6d58104d0ab68b40366b0b2256f2aa3ae35d"
+  },
+  {
+    "path": "public/assets/cards/downloads/irwin-toys-ir15-z-warriors-band-together.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/irwin-toys-ir15-z-warriors-band-together.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4bf6bce74db936cdc3fe0733e6ed67f8a3c8f848a502cd20cecba1fe259def47",
+    "after_sha256": "9ec028e2f75ec1ce5707bc5c1c621f439994dbecdf724351555d436a5d75ce2a"
+  },
+  {
+    "path": "public/assets/cards/irwin-toys-ir15-z-warriors-band-together.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/irwin-toys-ir15-z-warriors-band-together.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1df4805cd014251c4061e13c0479f9c41dc8189d995c6563768c5731c988aa90",
+    "after_sha256": "591f27a866492d9752d483d98d0e578207c82559566f4e44b82f69bb99d3d020"
+  },
+  {
+    "path": "public/assets/cards/downloads/z-judge-k5-trunks-speedy-flight.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/z-judge-k5-trunks-speedy-flight.webp",
+    "before_encoding": "raw",
+    "before_sha256": "532e4a02dcf1b871e574e82c68af5e7ae2e5292f35631cb717285c68be38017d",
+    "after_sha256": "49362aa9f82a0247307c2bbf58234cbefbec15bd5ca6c3ef2e452ba7cac1a30e"
+  },
+  {
+    "path": "public/assets/cards/z-judge-k5-trunks-speedy-flight.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/z-judge-k5-trunks-speedy-flight.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ca9f07ba893a30155c698fe7f24501abcd8ea7d9dbffa62bc256c3e1ec4c9967",
+    "after_sha256": "df5f2b6e91e0b87a602a92cbe056f4e727b665ee757458fc3136acef7f990db9"
+  },
+  {
+    "path": "public/assets/cards/downloads/kraft-k9-overhead-squeal.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/kraft-k9-overhead-squeal.webp",
+    "before_encoding": "raw",
+    "before_sha256": "09f4a75c8b5563e6353c06f7b37779ed4ff10e5d9c074d1d0e99f1bfa7951705",
+    "after_sha256": "4d470d18d9ed97b513d35f4691f5cbce9accb30873f70c523f0286bfeffe0251"
+  },
+  {
+    "path": "public/assets/cards/kraft-k9-overhead-squeal.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/kraft-k9-overhead-squeal.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6a7f4c8a11b50eadfb2b0a26f58f28434f7a594dc314240b13a89d77b8985bb8",
+    "after_sha256": "424c259c7ca39c6c19fa3322a158556860061f05bb0f845a4dbbaca4ef8e328e"
+  },
+  {
+    "path": "public/assets/cards/downloads/league-l5-8-staggering-super-slap.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/league-l5-8-staggering-super-slap.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0c4c54d07bda8bc41fd1568acd302f1c34f5d40c9fa806f9aeaeb828fa3492dc",
+    "after_sha256": "59c7961ae7dd8e111c3cbdc4408c7ba2758c63ac188baf90430da826f6e19874"
+  },
+  {
+    "path": "public/assets/cards/league-l5-8-staggering-super-slap.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/league-l5-8-staggering-super-slap.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1c02747665dcb0298d8df2bea9f114098643de785bd35b2b60fbf4f8fa9163b9",
+    "after_sha256": "58dd2f80d2c67e7041d2354dc3d123570c6cc47424966b070a0b721cac47f8dc"
+  },
+  {
+    "path": "public/assets/cards/downloads/league-l6-1-vegeta-s-percussion-concussion.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/league-l6-1-vegeta-s-percussion-concussion.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c527e82197b0359e187378c1b7aa50e0b007e5bd4e13e660d88898ce1529f076",
+    "after_sha256": "d96d6052c2d901a62fbfc69207b5d7788cdc16f6380578752f93feab7cc1a919"
+  },
+  {
+    "path": "public/assets/cards/league-l6-1-vegeta-s-percussion-concussion.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/league-l6-1-vegeta-s-percussion-concussion.webp",
+    "before_encoding": "raw",
+    "before_sha256": "11691ad307f4722ccd53c797832d5fc2f7cb8c8de6d1fbd97c5eb14781802149",
+    "after_sha256": "7acbb629da8534e7b39012b275b363b25bd4a9b51898f827a6cfc1dfde03c738"
+  },
+  {
+    "path": "public/assets/cards/downloads/miscellaneous-z-promos-k1-king-cold-the-mighty.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/miscellaneous-z-promos-k1-king-cold-the-mighty.webp",
+    "before_encoding": "raw",
+    "before_sha256": "37e1f0e6d04f8b6d95edbb91a22dad370fc6892a335c17c8dc15c7c858afb17b",
+    "after_sha256": "23e096818edff8aabc1fe6f367abd6a5ddb5405d61df1e2f78942e98bc60e097"
+  },
+  {
+    "path": "public/assets/cards/miscellaneous-z-promos-k1-king-cold-the-mighty.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/miscellaneous-z-promos-k1-king-cold-the-mighty.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4d874880093de74ea3d5ac73b8253dca9e9fc7f3354fa50aab9a958deb22ed41",
+    "after_sha256": "b425def7287dd5f6ed8f5b8765a3071f47340877207bc7fc1a62e8860d37514c"
+  },
+  {
+    "path": "public/assets/cards/downloads/movie7-m04-android-15.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/movie7-m04-android-15.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7c135c9b7c68eadc679c9e83f0a519669e8e83ce3e78a759d6063a723922ac8c",
+    "after_sha256": "e29e6f083987165a589ee460c6d6fb9fc9aed26b9c8676ae12f16bd5e7710f09"
+  },
+  {
+    "path": "public/assets/cards/movie7-m04-android-15.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/movie7-m04-android-15.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c44e0287297a6fa3ace6c17f86f1ec41d110d88ba1ad9edca306478a33ccce8e",
+    "after_sha256": "017d59f78856bb023beaf4c790c8c44d1017d1fd00d6016ed167df9ea2633d36"
+  },
+  {
+    "path": "public/assets/cards/downloads/movie7-m07-android-14.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/movie7-m07-android-14.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e2baa7e14b103dd97ed3ba04ed2a20c613e8b9e3b6bb151e6c30e16e74da5bfa",
+    "after_sha256": "81909ba8836f097fcf32d04fd2253aacda8962894a74a563ac7b05165a5c78a6"
+  },
+  {
+    "path": "public/assets/cards/movie7-m07-android-14.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/movie7-m07-android-14.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5783d8bb8b5f72b85a151444ca321301562a70d0d77d047d7828216562593998",
+    "after_sha256": "b6879d182cad17722e22c1fc78d08d1db81901445c62dcbad49647ade40fae14"
+  },
+  {
+    "path": "public/assets/cards/downloads/movie7-m21-red-android-13-s-rapid-blasts.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/movie7-m21-red-android-13-s-rapid-blasts.webp",
+    "before_encoding": "raw",
+    "before_sha256": "de46bbd0b5eb84deeb9411d4c0b9796302f43b586925ab9cfc3773cbf57f772a",
+    "after_sha256": "82292e3b40972d6dfa2778c96bce2b0f2af24eb03938fe59836b0c4b26399ff3"
+  },
+  {
+    "path": "public/assets/cards/movie7-m21-red-android-13-s-rapid-blasts.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/movie7-m21-red-android-13-s-rapid-blasts.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0c341c473ca49cace68fb93cab9f62b3ad543e5c94e3838a7ba662661c2d9226",
+    "after_sha256": "4e9e85707234d8c82023ac7dc5ddc872c36fd173c6bf59eb8d1ebb9e1f6ed191"
+  },
+  {
+    "path": "public/assets/cards/downloads/movie7-m24-trunks-swordplay-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/movie7-m24-trunks-swordplay-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "52b8e37e425e72ebe033e0b4f4eb235b0c49d42063468b877c14efbb745a20b6",
+    "after_sha256": "2b1bce0f6fd0b9262013944c1e50f0fafee77d6acb34bd0f29b1a2e7ede97cb5"
+  },
+  {
+    "path": "public/assets/cards/movie7-m24-trunks-swordplay-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/movie7-m24-trunks-swordplay-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1b491b80aa5af30aa2feb3c99c40e34d5a207ea8608966a995c08bd4b38a061d",
+    "after_sha256": "b14c4055d97d978c56e3dfb014e90b2178825249f7264cfa7a087c86a7f13f0f"
+  },
+  {
+    "path": "public/assets/cards/downloads/movie7-m25-android-18-s-drop-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/movie7-m25-android-18-s-drop-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e470f5d64dac1c437cb605e56ac0f8dcf2e5244d5ea053de78731b4f1ab20161",
+    "after_sha256": "0e4a03e71f480af9527f90c5aade8bb176be1608d5640e360cff023b37d627a1"
+  },
+  {
+    "path": "public/assets/cards/movie7-m25-android-18-s-drop-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/movie7-m25-android-18-s-drop-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a57e225f573e4075028936ca697284a59270c829e5e92cf2c3b27286d5c5377a",
+    "after_sha256": "0713c9cc5fbb4eb44e989eacac6139218e7cb7cf51ff0c57f91d36b2a88584a9"
+  },
+  {
+    "path": "public/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ac17d432327cf225311f736598beea46d1e12b91dfec7f999707f5c90fbd9bcc",
+    "after_sha256": "da712d820faa0985ad10581ad32d0053cbabd798d66920a3b114e0aba0d937b6"
+  },
+  {
+    "path": "public/assets/cards/movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline.webp",
+    "before_encoding": "raw",
+    "before_sha256": "52ea611eaefd13a106b5f8e44afbd18387109331d5e22ecc884847e136bc56ac",
+    "after_sha256": "f10da7fee3bb94a84f45cb84f941b2f9b381ecec76ba04a0ba709b3f266aec65"
+  },
+  {
+    "path": "public/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-031-paragus-art-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-031-paragus-art-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7e7a8d8d2a040064fbea663bf2bdc94a2a7bc6f5f3ca51524058a053adbfe7bc",
+    "after_sha256": "c9905ca738af4052369814bc9540d757892a79b93a3890da26e197e536532436"
+  },
+  {
+    "path": "public/assets/cards/movie-8-broly-the-legendary-super-saiyan-031-paragus-art-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/movie-8-broly-the-legendary-super-saiyan-031-paragus-art-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c61ae355c2e74825d29d23015a194036ecd50e8f04c2ff0b5d42f305b19d97b0",
+    "after_sha256": "a95d85a458fc19e0a2502e3d3f2d4fcaca54f5c3796bf06b9c5c0c75856adf9d"
   }
 ]

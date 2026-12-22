@@ -28392,8 +28392,8 @@ export const catalog = [
       1290000,
       1300000
     ],
-    "image": "/assets/cards/movie7-m04-android-15.webp?v=c44e0287297a",
-    "downloadImage": "/assets/cards/downloads/movie7-m04-android-15.webp?v=7c135c9b7c68"
+    "image": "/assets/cards/movie7-m04-android-15.webp?v=017d59f78856",
+    "downloadImage": "/assets/cards/downloads/movie7-m04-android-15.webp?v=e29e6f083987"
   },
   {
     "id": "movie7-m05-android-15",
@@ -28533,8 +28533,8 @@ export const catalog = [
       1390000,
       1400000
     ],
-    "image": "/assets/cards/movie7-m07-android-14.webp?v=5783d8bb8b5f",
-    "downloadImage": "/assets/cards/downloads/movie7-m07-android-14.webp?v=e2baa7e14b10"
+    "image": "/assets/cards/movie7-m07-android-14.webp?v=b6879d182cad",
+    "downloadImage": "/assets/cards/downloads/movie7-m07-android-14.webp?v=81909ba8836f"
   },
   {
     "id": "movie7-m08-super-android-13-s-destruction-bomb",
@@ -28843,8 +28843,8 @@ export const catalog = [
     "rules": "Energy attack costing 2 stages. DAMAGE: 4 life cards. If your \"Android\" MP performs this and all your personalities are \"Android\", deal +1 life card per personality you control (maximum +12). Raise your anger 1 level.",
     "templateVersion": 3,
     "crd": "No card-specific correction found in the supplied Expanded CRD. General energy default: cost 2 stages and 4 life cards when omitted. Non-Combat includes Setups and Drills.",
-    "image": "/assets/cards/movie7-m21-red-android-13-s-rapid-blasts.webp?v=0c341c473ca4",
-    "downloadImage": "/assets/cards/downloads/movie7-m21-red-android-13-s-rapid-blasts.webp?v=de46bbd0b5eb"
+    "image": "/assets/cards/movie7-m21-red-android-13-s-rapid-blasts.webp?v=4e9e85707234",
+    "downloadImage": "/assets/cards/downloads/movie7-m21-red-android-13-s-rapid-blasts.webp?v=82292e3b4097"
   },
   {
     "id": "movie7-m22-heroic-final-strike",
@@ -28926,8 +28926,8 @@ export const catalog = [
     "rules": "Your attacks with \"Sword\" in the title do +2 life cards. If you have Trunks in play, his PUR is +1.",
     "templateVersion": 3,
     "crd": "No card-specific correction found in the supplied Expanded CRD. General energy default: cost 2 stages and 4 life cards when omitted. Non-Combat includes Setups and Drills.",
-    "image": "/assets/cards/movie7-m24-trunks-swordplay-drill.webp?v=1b491b80aa5a",
-    "downloadImage": "/assets/cards/downloads/movie7-m24-trunks-swordplay-drill.webp?v=52b8e37e425e"
+    "image": "/assets/cards/movie7-m24-trunks-swordplay-drill.webp?v=b14c4055d97d",
+    "downloadImage": "/assets/cards/downloads/movie7-m24-trunks-swordplay-drill.webp?v=2b1bce0f6fd0"
   },
   {
     "id": "movie7-m25-android-18-s-drop-kick",
@@ -28944,8 +28944,8 @@ export const catalog = [
     "rules": "Android 18 only. Physical attack. DAMAGE: AT +5 stages. If you have a Defense Shield in play and none of yours were used this Combat, this stays in play for 1 more use this Combat. Banish after use.",
     "templateVersion": 3,
     "crd": "No card-specific correction found in the supplied Expanded CRD. General energy default: cost 2 stages and 4 life cards when omitted. Non-Combat includes Setups and Drills.",
-    "image": "/assets/cards/movie7-m25-android-18-s-drop-kick.webp?v=a57e225f573e",
-    "downloadImage": "/assets/cards/downloads/movie7-m25-android-18-s-drop-kick.webp?v=e470f5d64dac"
+    "image": "/assets/cards/movie7-m25-android-18-s-drop-kick.webp?v=0713c9cc5fbb",
+    "downloadImage": "/assets/cards/downloads/movie7-m25-android-18-s-drop-kick.webp?v=0e4a03e71f48"
   },
   {
     "id": "movie7-m26-android-16-s-grapple",
@@ -40670,8 +40670,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/burger-king-03-krillins-trick.webp?v=3d40d98a3d62",
-    "downloadImage": "/assets/cards/downloads/burger-king-03-krillins-trick.webp?v=0c27c3ffb581",
+    "image": "/assets/cards/burger-king-03-krillins-trick.webp?v=144b884324ba",
+    "downloadImage": "/assets/cards/downloads/burger-king-03-krillins-trick.webp?v=b5112c00c44c",
     "rarityStars": 2
   },
   {
@@ -40913,8 +40913,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/cell-saga-wrapper-redemptions-03-cells-choke-hold.webp?v=ee61d27d23e5",
-    "downloadImage": "/assets/cards/downloads/cell-saga-wrapper-redemptions-03-cells-choke-hold.webp?v=766c1299e63a",
+    "image": "/assets/cards/cell-saga-wrapper-redemptions-03-cells-choke-hold.webp?v=54ee9328cca1",
+    "downloadImage": "/assets/cards/downloads/cell-saga-wrapper-redemptions-03-cells-choke-hold.webp?v=1030ae0d6ece",
     "rarityStars": 2
   },
   {
@@ -43632,8 +43632,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline.webp?v=52ea611eaefd",
-    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline.webp?v=ac17d432327c"
+    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline.webp?v=f10da7fee3bb",
+    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline.webp?v=da712d820faa"
   },
   {
     "id": "movie-8-broly-the-legendary-super-saiyan-015-saiyan-enraged",
@@ -44038,8 +44038,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-031-paragus-art-review.webp?v=c61ae355c2e7",
-    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-031-paragus-art-review.webp?v=7e7a8d8d2a04",
+    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-031-paragus-art-review.webp?v=a95d85a458fc",
+    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-031-paragus-art-review.webp?v=c9905ca738af",
     "level": 1,
     "pur": 1,
     "alignment": "Villain",
@@ -45312,8 +45312,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/irwin-toys-ir9-excitement.webp?v=eff95e0a712b",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir9-excitement.webp?v=fd38472a2a57"
+    "image": "/assets/cards/irwin-toys-ir9-excitement.webp?v=5a691b1ed7ce",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir9-excitement.webp?v=edef1294c4af"
   },
   {
     "id": "irwin-toys-ir10-strike-a-pose",
@@ -45450,8 +45450,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/irwin-toys-ir15-z-warriors-band-together.webp?v=1df4805cd014",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir15-z-warriors-band-together.webp?v=4bf6bce74db9",
+    "image": "/assets/cards/irwin-toys-ir15-z-warriors-band-together.webp?v=591f27a86649",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir15-z-warriors-band-together.webp?v=9ec028e2f75e",
     "deckLimit": 1
   },
   {
@@ -109622,8 +109622,8 @@ export const catalog = [
     "permittedFormats": [
       "Tuff Enuff"
     ],
-    "image": "/assets/cards/league-l5-8-staggering-super-slap.webp?v=1c02747665dc",
-    "downloadImage": "/assets/cards/downloads/league-l5-8-staggering-super-slap.webp?v=0c4c54d07bda",
+    "image": "/assets/cards/league-l5-8-staggering-super-slap.webp?v=58dd2f80d2c6",
+    "downloadImage": "/assets/cards/downloads/league-l5-8-staggering-super-slap.webp?v=59c7961ae7dd",
     "game": "Dragon Ball Z"
   },
   {
@@ -109672,8 +109672,8 @@ export const catalog = [
     "permittedFormats": [
       "Tuff Enuff"
     ],
-    "image": "/assets/cards/league-l6-1-vegeta-s-percussion-concussion.webp?v=11691ad307f4",
-    "downloadImage": "/assets/cards/downloads/league-l6-1-vegeta-s-percussion-concussion.webp?v=c527e82197b0",
+    "image": "/assets/cards/league-l6-1-vegeta-s-percussion-concussion.webp?v=7acbb629da85",
+    "downloadImage": "/assets/cards/downloads/league-l6-1-vegeta-s-percussion-concussion.webp?v=d96d6052c2d9",
     "game": "Dragon Ball Z"
   },
   {
@@ -113862,8 +113862,8 @@ export const catalog = [
         "modifier": 0
       }
     },
-    "image": "/assets/cards/collectors-club-cc2-cell-s-aerial-maneuvers.webp?v=3f72712337fd",
-    "downloadImage": "/assets/cards/downloads/collectors-club-cc2-cell-s-aerial-maneuvers.webp?v=a9d2ffd1653d"
+    "image": "/assets/cards/collectors-club-cc2-cell-s-aerial-maneuvers.webp?v=aec26de04851",
+    "downloadImage": "/assets/cards/downloads/collectors-club-cc2-cell-s-aerial-maneuvers.webp?v=b5c5f2fa1e76"
   },
   {
     "id": "collectors-club-cc3-homework-time",
@@ -113922,8 +113922,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/collectors-club-cc4-impressive-power.webp?v=637e31c72aef",
-    "downloadImage": "/assets/cards/downloads/collectors-club-cc4-impressive-power.webp?v=a4bb2775652e"
+    "image": "/assets/cards/collectors-club-cc4-impressive-power.webp?v=12c47aaf0ce0",
+    "downloadImage": "/assets/cards/downloads/collectors-club-cc4-impressive-power.webp?v=27818956e89d"
   },
   {
     "id": "collectors-club-cc5-piccolo-s-multiform",
@@ -114018,8 +114018,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/collectors-club-cc7-unbelievable-strength.webp?v=a8b82eeb7182",
-    "downloadImage": "/assets/cards/downloads/collectors-club-cc7-unbelievable-strength.webp?v=1a3bf34f3c30"
+    "image": "/assets/cards/collectors-club-cc7-unbelievable-strength.webp?v=0f6d148182aa",
+    "downloadImage": "/assets/cards/downloads/collectors-club-cc7-unbelievable-strength.webp?v=d60f50759766"
   },
   {
     "id": "collectors-club-cc8-namekian-sky-beam",
@@ -114055,8 +114055,8 @@ export const catalog = [
         "value": 2
       }
     },
-    "image": "/assets/cards/collectors-club-cc8-namekian-sky-beam.webp?v=dd6910fc7ed6",
-    "downloadImage": "/assets/cards/downloads/collectors-club-cc8-namekian-sky-beam.webp?v=26567da44ff4"
+    "image": "/assets/cards/collectors-club-cc8-namekian-sky-beam.webp?v=7c79854a7e0e",
+    "downloadImage": "/assets/cards/downloads/collectors-club-cc8-namekian-sky-beam.webp?v=3b52899897ff"
   },
   {
     "id": "collectors-club-cc9-ki-charged-palm-block",
@@ -114455,8 +114455,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/colossal-redemption-cr5-feverish.webp?v=a4222f20a7dd",
-    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr5-feverish.webp?v=54f1a1f4c7f3"
+    "image": "/assets/cards/colossal-redemption-cr5-feverish.webp?v=4fd455995a5e",
+    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr5-feverish.webp?v=3c681f211653"
   },
   {
     "id": "colossal-redemption-cr6-frieza-s-daunting-bombardment",
@@ -114758,8 +114758,8 @@ export const catalog = [
       "life_cards": 4,
       "stages": null
     },
-    "image": "/assets/cards/funimation-video-promos-f3-orange-conversion-drill.webp?v=8ee3fd423e3b",
-    "downloadImage": "/assets/cards/downloads/funimation-video-promos-f3-orange-conversion-drill.webp?v=446f5762cbc3"
+    "image": "/assets/cards/funimation-video-promos-f3-orange-conversion-drill.webp?v=fe18d4f524c6",
+    "downloadImage": "/assets/cards/downloads/funimation-video-promos-f3-orange-conversion-drill.webp?v=ce30f0a6e056"
   },
   {
     "id": "funimation-video-promos-f4-black-stomach-breaker",
@@ -114795,8 +114795,8 @@ export const catalog = [
         "modifier": 3
       }
     },
-    "image": "/assets/cards/funimation-video-promos-f4-black-stomach-breaker.webp?v=81d77211cafd",
-    "downloadImage": "/assets/cards/downloads/funimation-video-promos-f4-black-stomach-breaker.webp?v=ba1550910c86"
+    "image": "/assets/cards/funimation-video-promos-f4-black-stomach-breaker.webp?v=87883bb07066",
+    "downloadImage": "/assets/cards/downloads/funimation-video-promos-f4-black-stomach-breaker.webp?v=632aaa816329"
   },
   {
     "id": "frieza-redemption-p12-frieza",
@@ -115327,8 +115327,8 @@ export const catalog = [
       1025000,
       1100000
     ],
-    "image": "/assets/cards/irwin-toys-ir2-super-saiyan-gohan.webp?v=0f6372145f5f",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir2-super-saiyan-gohan.webp?v=7061fbdf09a6"
+    "image": "/assets/cards/irwin-toys-ir2-super-saiyan-gohan.webp?v=b4b4e5cfd488",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir2-super-saiyan-gohan.webp?v=df991c4073a5"
   },
   {
     "id": "kraft-k1-gohan-s-kamehameha",
@@ -115627,8 +115627,8 @@ export const catalog = [
         "value": 7
       }
     },
-    "image": "/assets/cards/kraft-k9-overhead-squeal.webp?v=6a7f4c8a11b5",
-    "downloadImage": "/assets/cards/downloads/kraft-k9-overhead-squeal.webp?v=09f4a75c8b55"
+    "image": "/assets/cards/kraft-k9-overhead-squeal.webp?v=424c259c7ca3",
+    "downloadImage": "/assets/cards/downloads/kraft-k9-overhead-squeal.webp?v=4d470d18d9ed"
   },
   {
     "id": "kraft-k10-gohan-released",
@@ -115857,8 +115857,8 @@ export const catalog = [
       1200000,
       1400000
     ],
-    "image": "/assets/cards/miscellaneous-z-promos-k1-king-cold-the-mighty.webp?v=4d874880093d",
-    "downloadImage": "/assets/cards/downloads/miscellaneous-z-promos-k1-king-cold-the-mighty.webp?v=37e1f0e6d04f"
+    "image": "/assets/cards/miscellaneous-z-promos-k1-king-cold-the-mighty.webp?v=b425def7287d",
+    "downloadImage": "/assets/cards/downloads/miscellaneous-z-promos-k1-king-cold-the-mighty.webp?v=23e096818edf"
   },
   {
     "id": "miscellaneous-z-promos-sj1-goku-the-mighty",
@@ -116654,8 +116654,8 @@ export const catalog = [
       }
     },
     "banishAfterUse": true,
-    "image": "/assets/cards/z-judge-k5-trunks-speedy-flight.webp?v=ca9f07ba893a",
-    "downloadImage": "/assets/cards/downloads/z-judge-k5-trunks-speedy-flight.webp?v=532e4a02dcf1"
+    "image": "/assets/cards/z-judge-k5-trunks-speedy-flight.webp?v=df5f2b6e91e0",
+    "downloadImage": "/assets/cards/downloads/z-judge-k5-trunks-speedy-flight.webp?v=49362aa9f82a"
   },
   {
     "id": "androids-redemption-r1-tien-the-swift",
@@ -119552,8 +119552,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/funimation-video-promos-f6-regeneration-drill.webp?v=80c3c6da5be5",
-    "downloadImage": "/assets/cards/downloads/funimation-video-promos-f6-regeneration-drill.webp?v=4fc52c3ee766"
+    "image": "/assets/cards/funimation-video-promos-f6-regeneration-drill.webp?v=51cc810b584f",
+    "downloadImage": "/assets/cards/downloads/funimation-video-promos-f6-regeneration-drill.webp?v=77320731add0"
   },
   {
     "id": "lost-episodes-l0-6-orange-henchman-blast",
