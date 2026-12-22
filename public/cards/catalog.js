@@ -15648,8 +15648,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-105",
     "rules": "Physical attack. DAMAGE: AT stages. HIT: Raise your Main Personality to its highest stage. Banish after use.",
     "rarity": "Uncommon",
-    "image": "/assets/cards/cell-105-namekian-power-up.webp?v=fb2eff1b4e12",
-    "downloadImage": "/assets/cards/downloads/cell-105-namekian-power-up.webp?v=3edee2279cb0",
+    "image": "/assets/cards/cell-105-namekian-power-up.webp?v=5745c7cad577",
+    "downloadImage": "/assets/cards/downloads/cell-105-namekian-power-up.webp?v=723d30a3ad27",
     "templateVersion": 3
   },
   {
@@ -17441,8 +17441,8 @@ export const catalog = [
     "rules": "ENDURANCE 3. POWER: Use immediately before an energy attack. Pay none of its costs; it deals +2 life cards of damage. This does not use your Attacker Attacks action.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-016-power-boost.webp?v=8c94b06cb618",
-    "downloadImage": "/assets/cards/downloads/cell-games-016-power-boost.webp?v=bf1d7930aedf"
+    "image": "/assets/cards/cell-games-016-power-boost.webp?v=792a202f4b03",
+    "downloadImage": "/assets/cards/downloads/cell-games-016-power-boost.webp?v=01b424db29a2"
   },
   {
     "id": "cell-games-017-red-anger-rising",
@@ -18087,8 +18087,8 @@ export const catalog = [
     "rules": "ENDURANCE 2. Physical attack. DAMAGE: AT stages. Lower your opponent's anger 2 levels. Place the top 2 cards of your discard pile on the bottom of your Life Deck.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-054-cells-swift-strike.webp?v=01d7c10dd421",
-    "downloadImage": "/assets/cards/downloads/cell-games-054-cells-swift-strike.webp?v=10df9d2b0108"
+    "image": "/assets/cards/cell-games-054-cells-swift-strike.webp?v=6aceb7f20169",
+    "downloadImage": "/assets/cards/downloads/cell-games-054-cells-swift-strike.webp?v=f87fee4bb238"
   },
   {
     "id": "cell-games-055-energy-rush",
@@ -18121,8 +18121,8 @@ export const catalog = [
     "rules": "ENDURANCE 1. Villains only. POWER: Every Hero loses 3 stages. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-056-everyone-is-attacked.webp?v=dfda95b7346c",
-    "downloadImage": "/assets/cards/downloads/cell-games-056-everyone-is-attacked.webp?v=1fb8038f18bd"
+    "image": "/assets/cards/cell-games-056-everyone-is-attacked.webp?v=4d5712596af5",
+    "downloadImage": "/assets/cards/downloads/cell-games-056-everyone-is-attacked.webp?v=1d8bc3ff29d4"
   },
   {
     "id": "cell-games-057-fighting-in-cover",
@@ -20533,8 +20533,8 @@ export const catalog = [
     "rules": "Once per Combat, immediately after you deal life-card damage with a Red Style energy attack, place the bottom 2 cards of your discard pile at the bottom of your Life Deck.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-096-red-energy-drill.webp?v=4ac20de9bc7f",
-    "downloadImage": "/assets/cards/downloads/world-games-096-red-energy-drill.webp?v=41f388819632"
+    "image": "/assets/cards/world-games-096-red-energy-drill.webp?v=a0073c8cbf21",
+    "downloadImage": "/assets/cards/downloads/world-games-096-red-energy-drill.webp?v=58d9d5c45dd5"
   },
   {
     "id": "world-games-097-red-energy-focus",
@@ -23556,8 +23556,8 @@ export const catalog = [
     "rules": "POWER: You cannot win by Most Powerful Personality Victory for the remainder of the game. Raise your anger 6 levels. Raise your opponent's anger 6 levels.",
     "rarity": "Rare",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-108-aura-clash.webp?v=40e4cde86cf6",
-    "downloadImage": "/assets/cards/downloads/cell-games-108-aura-clash.webp?v=d87232e76fb5"
+    "image": "/assets/cards/cell-games-108-aura-clash.webp?v=a3428313d0f4",
+    "downloadImage": "/assets/cards/downloads/cell-games-108-aura-clash.webp?v=f2934c3e321d"
   },
   {
     "id": "cell-games-109-group-attack",
@@ -26130,8 +26130,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-003-black-palm-reversal.webp?v=dece714435bc",
-    "downloadImage": "/assets/cards/downloads/babidi-003-black-palm-reversal.webp?v=8241e5e17b74"
+    "image": "/assets/cards/babidi-003-black-palm-reversal.webp?v=e118847aad69",
+    "downloadImage": "/assets/cards/downloads/babidi-003-black-palm-reversal.webp?v=244a92b23b0e"
   },
   {
     "id": "babidi-004-black-personal-smack",
@@ -26216,8 +26216,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-008-blue-reflexes.webp?v=5a5b70c1e13b",
-    "downloadImage": "/assets/cards/downloads/babidi-008-blue-reflexes.webp?v=8af50b9c698a"
+    "image": "/assets/cards/babidi-008-blue-reflexes.webp?v=e7a3883a3961",
+    "downloadImage": "/assets/cards/downloads/babidi-008-blue-reflexes.webp?v=664ea383de97"
   },
   {
     "id": "babidi-009-blue-shifting-maneuver",
@@ -26540,8 +26540,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-027-saiyan-energy-rupture.webp?v=fea471981b5f",
-    "downloadImage": "/assets/cards/downloads/babidi-027-saiyan-energy-rupture.webp?v=a8054ca19dbe"
+    "image": "/assets/cards/babidi-027-saiyan-energy-rupture.webp?v=b68148429f71",
+    "downloadImage": "/assets/cards/downloads/babidi-027-saiyan-energy-rupture.webp?v=b123c6833bbf"
   },
   {
     "id": "babidi-028-saiyan-might",
@@ -35480,8 +35480,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-027-up-close-and-personal.webp?v=58abc98fc00c",
-    "downloadImage": "/assets/cards/downloads/fusion-027-up-close-and-personal.webp?v=9c5f4ef02d1d"
+    "image": "/assets/cards/fusion-027-up-close-and-personal.webp?v=ff063605e3e6",
+    "downloadImage": "/assets/cards/downloads/fusion-027-up-close-and-personal.webp?v=9df14b80f514"
   },
   {
     "id": "fusion-028-vegito-s-charged-blast",
@@ -39936,8 +39936,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-108-orange-head-mash.webp?v=90dffd8ee806",
-    "downloadImage": "/assets/cards/downloads/kid-buu-108-orange-head-mash.webp?v=0869fa06681c"
+    "image": "/assets/cards/kid-buu-108-orange-head-mash.webp?v=39b8b4522e0f",
+    "downloadImage": "/assets/cards/downloads/kid-buu-108-orange-head-mash.webp?v=86378ae9076f"
   },
   {
     "id": "kid-buu-109-orange-intense-power",
@@ -40935,8 +40935,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/cell-saga-wrapper-redemptions-04-peekaboo.webp?v=463d3d7a12ff",
-    "downloadImage": "/assets/cards/downloads/cell-saga-wrapper-redemptions-04-peekaboo.webp?v=420a42d829c0",
+    "image": "/assets/cards/cell-saga-wrapper-redemptions-04-peekaboo.webp?v=bc27326e5ca6",
+    "downloadImage": "/assets/cards/downloads/cell-saga-wrapper-redemptions-04-peekaboo.webp?v=bb98a1e66b4f",
     "rarityStars": 2
   },
   {
@@ -41402,8 +41402,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/cell-saga-previews-04-cells-defense.webp?v=c81d72b2cf71",
-    "downloadImage": "/assets/cards/downloads/cell-saga-previews-04-cells-defense.webp?v=7184321df0e9",
+    "image": "/assets/cards/cell-saga-previews-04-cells-defense.webp?v=28c7b8a03de1",
+    "downloadImage": "/assets/cards/downloads/cell-saga-previews-04-cells-defense.webp?v=3c6536760a61",
     "rarityStars": 3
   },
   {
@@ -42968,8 +42968,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/infogrames-game-boy-inf1-red-overbearing-attack.webp?v=3551d02c8da2",
-    "downloadImage": "/assets/cards/downloads/infogrames-game-boy-inf1-red-overbearing-attack.webp?v=a4debec4885b"
+    "image": "/assets/cards/infogrames-game-boy-inf1-red-overbearing-attack.webp?v=e913a13e8d54",
+    "downloadImage": "/assets/cards/downloads/infogrames-game-boy-inf1-red-overbearing-attack.webp?v=cfb11cf9a17e"
   },
   {
     "id": "irwin-toys-ir3-play-fighting",
@@ -48564,8 +48564,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-043-flying-blades.webp?v=dfd27e73f568",
-    "downloadImage": "/assets/cards/downloads/baby-043-flying-blades.webp?v=f8bceadf939e"
+    "image": "/assets/cards/baby-043-flying-blades.webp?v=dec956eef01b",
+    "downloadImage": "/assets/cards/downloads/baby-043-flying-blades.webp?v=c62a54bdb8f3"
   },
   {
     "id": "baby-044-general-rilldo-s-rocket-punch",
@@ -64762,8 +64762,8 @@ export const catalog = [
       "life_cards": 9,
       "stages": null
     },
-    "image": "/assets/cards/baby-m7-blue-accelerated-volley.webp?v=9c3b43c00ce0",
-    "downloadImage": "/assets/cards/downloads/baby-m7-blue-accelerated-volley.webp?v=da646c839854",
+    "image": "/assets/cards/baby-m7-blue-accelerated-volley.webp?v=88a0f31f6412",
+    "downloadImage": "/assets/cards/downloads/baby-m7-blue-accelerated-volley.webp?v=dc734004268d",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22631_carte.jpg"
   },
@@ -65641,8 +65641,8 @@ export const catalog = [
       }
     },
     "restriction": "Saiyan Heritage only.",
-    "image": "/assets/cards/baby-m31-saiyan-handstand-kick.webp?v=869512024f3d",
-    "downloadImage": "/assets/cards/downloads/baby-m31-saiyan-handstand-kick.webp?v=f98cb01a7184",
+    "image": "/assets/cards/baby-m31-saiyan-handstand-kick.webp?v=417559efb4bd",
+    "downloadImage": "/assets/cards/downloads/baby-m31-saiyan-handstand-kick.webp?v=c56e8815842a",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22668_carte.jpg"
   },
@@ -79624,8 +79624,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-078-saiyan-gallic-gun.webp?v=b4aba9fc8000",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-078-saiyan-gallic-gun.webp?v=319c9195f775",
+    "image": "/assets/cards/shadow-dragon-078-saiyan-gallic-gun.webp?v=9269e77c487e",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-078-saiyan-gallic-gun.webp?v=539020dfc8b5",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -80408,8 +80408,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-096-black-round-throw.webp?v=56191a94d684",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-096-black-round-throw.webp?v=efd931a355de",
+    "image": "/assets/cards/shadow-dragon-096-black-round-throw.webp?v=7c39239341e1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-096-black-round-throw.webp?v=6fffe3f0006c",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -84825,8 +84825,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-184-blue-mad-dash.webp?v=07a782f19a73",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-184-blue-mad-dash.webp?v=a41e83b6705f",
+    "image": "/assets/cards/shadow-dragon-184-blue-mad-dash.webp?v=baba17e06aef",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-184-blue-mad-dash.webp?v=e06d71bf97d5",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -98051,8 +98051,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-049-saiyan-pans-left-salvo.webp?v=eb43e29e3eb8",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-049-saiyan-pans-left-salvo.webp?v=007640862f0b",
+    "image": "/assets/cards/lost-episodes-049-saiyan-pans-left-salvo.webp?v=a90ab0e8672c",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-049-saiyan-pans-left-salvo.webp?v=902209279722",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -104522,8 +104522,8 @@ export const catalog = [
     "rarity": "Promo",
     "rarityStars": 2,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-vi24-saibaimen-the-nutty.webp?v=9f8fbe295316",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi24-saibaimen-the-nutty.webp?v=bde6db7f67e8",
+    "image": "/assets/cards/shadow-dragon-vi24-saibaimen-the-nutty.webp?v=86c4bc6a0fa0",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi24-saibaimen-the-nutty.webp?v=c0c5642971df",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -110699,8 +110699,8 @@ export const catalog = [
     "rarity": "Promo",
     "rarityStars": 2,
     "status": "Ready",
-    "image": "/assets/cards/super-17-op27-dual-shock-drill.webp?v=4101a9585449",
-    "downloadImage": "/assets/cards/downloads/super-17-op27-dual-shock-drill.webp?v=d51f626a7a2a",
+    "image": "/assets/cards/super-17-op27-dual-shock-drill.webp?v=e2b334bbe12d",
+    "downloadImage": "/assets/cards/downloads/super-17-op27-dual-shock-drill.webp?v=64ea47f9100a",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -111245,8 +111245,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/shadow-dragon-b5-omega-shenron-s-evil-drill.webp?v=15e000f78f2f",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-b5-omega-shenron-s-evil-drill.webp?v=b194f33b4102"
+    "image": "/assets/cards/shadow-dragon-b5-omega-shenron-s-evil-drill.webp?v=24eab4d402f9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-b5-omega-shenron-s-evil-drill.webp?v=2905a0dda7d9"
   },
   {
     "id": "shadow-dragon-b6-pan-s-aggression",
@@ -116277,8 +116277,8 @@ export const catalog = [
     },
     "banishAfterUse": true,
     "sourceTitle": "Krillin's Overhead Smash",
-    "image": "/assets/cards/tapkar-redemption-tr1-krillin-s-overhead-smack.webp?v=296cd691b57e",
-    "downloadImage": "/assets/cards/downloads/tapkar-redemption-tr1-krillin-s-overhead-smack.webp?v=e2ad627e4f5d"
+    "image": "/assets/cards/tapkar-redemption-tr1-krillin-s-overhead-smack.webp?v=a61744507c75",
+    "downloadImage": "/assets/cards/downloads/tapkar-redemption-tr1-krillin-s-overhead-smack.webp?v=2ec6d6fe262f"
   },
   {
     "id": "tapkar-redemption-tr2-vegeta-s-energy-thrust",
