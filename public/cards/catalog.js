@@ -32465,8 +32465,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-127-blue-electrical-gunk.webp?v=1eff01acf353",
-    "downloadImage": "/assets/cards/downloads/majin-buu-127-blue-electrical-gunk.webp?v=e098a6e32466"
+    "image": "/assets/cards/majin-buu-127-blue-electrical-gunk.webp?v=72fb8c5071b4",
+    "downloadImage": "/assets/cards/downloads/majin-buu-127-blue-electrical-gunk.webp?v=5b97b1bd4154"
   },
   {
     "id": "majin-buu-128-blue-style-mastery",
@@ -32995,8 +32995,8 @@ export const catalog = [
       5200000,
       0
     ],
-    "image": "/assets/cards/majin-buu-154-gotenks-no-silhouette.webp?v=40f86fa81902",
-    "downloadImage": "/assets/cards/downloads/majin-buu-154-gotenks-no-silhouette.webp?v=ec8e8ce25769"
+    "image": "/assets/cards/majin-buu-154-gotenks-no-silhouette.webp?v=0c858a95f405",
+    "downloadImage": "/assets/cards/downloads/majin-buu-154-gotenks-no-silhouette.webp?v=3c309dd81f14"
   },
   {
     "id": "majin-buu-155-gotenks-super-saiyan",
@@ -33029,8 +33029,8 @@ export const catalog = [
       7100000,
       0
     ],
-    "image": "/assets/cards/majin-buu-155-gotenks-super-saiyan-no-silhouette.webp?v=54d51bd6fffa",
-    "downloadImage": "/assets/cards/downloads/majin-buu-155-gotenks-super-saiyan-no-silhouette.webp?v=466a710ef350"
+    "image": "/assets/cards/majin-buu-155-gotenks-super-saiyan-no-silhouette.webp?v=25477f50fafe",
+    "downloadImage": "/assets/cards/downloads/majin-buu-155-gotenks-super-saiyan-no-silhouette.webp?v=578636a0ea4c"
   },
   {
     "id": "majin-buu-156-goku",
@@ -33491,8 +33491,8 @@ export const catalog = [
       640000,
       0
     ],
-    "image": "/assets/cards/majin-buu-169-kid-trunks-no-silhouette.webp?v=d19b81270926",
-    "downloadImage": "/assets/cards/downloads/majin-buu-169-kid-trunks-no-silhouette.webp?v=05e71a069748"
+    "image": "/assets/cards/majin-buu-169-kid-trunks-no-silhouette.webp?v=827abe43521c",
+    "downloadImage": "/assets/cards/downloads/majin-buu-169-kid-trunks-no-silhouette.webp?v=0bd7042f55ed"
   },
   {
     "id": "majin-buu-170-kid-trunks",
@@ -33529,8 +33529,8 @@ export const catalog = [
       930000,
       0
     ],
-    "image": "/assets/cards/majin-buu-170-kid-trunks-no-silhouette-opened.webp?v=0715002d8bc8",
-    "downloadImage": "/assets/cards/downloads/majin-buu-170-kid-trunks-no-silhouette-opened.webp?v=9bdb6e687187"
+    "image": "/assets/cards/majin-buu-170-kid-trunks-no-silhouette-opened.webp?v=2698d9c55ce3",
+    "downloadImage": "/assets/cards/downloads/majin-buu-170-kid-trunks-no-silhouette-opened.webp?v=949cb4439559"
   },
   {
     "id": "majin-buu-171-goten",
@@ -33806,8 +33806,8 @@ export const catalog = [
       800000,
       0
     ],
-    "image": "/assets/cards/majin-buu-179-piccolo-no-silhouette.webp?v=82dc9914a18b",
-    "downloadImage": "/assets/cards/downloads/majin-buu-179-piccolo-no-silhouette.webp?v=ae46d009fd42"
+    "image": "/assets/cards/majin-buu-179-piccolo-no-silhouette.webp?v=b06b80eff018",
+    "downloadImage": "/assets/cards/downloads/majin-buu-179-piccolo-no-silhouette.webp?v=dbf6523bd12a"
   },
   {
     "id": "majin-buu-180-majin-dabura",
@@ -34120,8 +34120,8 @@ export const catalog = [
       365000,
       0
     ],
-    "image": "/assets/cards/majin-buu-188-majin-babidi-no-silhouette-opened.webp?v=c419daa55f7c",
-    "downloadImage": "/assets/cards/downloads/majin-buu-188-majin-babidi-no-silhouette-opened.webp?v=6ab8c11a5341"
+    "image": "/assets/cards/majin-buu-188-majin-babidi-no-silhouette-opened.webp?v=0cd1ddbf30c2",
+    "downloadImage": "/assets/cards/downloads/majin-buu-188-majin-babidi-no-silhouette-opened.webp?v=ae1c8423f515"
   },
   {
     "id": "majin-buu-189-majin-vegeta",
@@ -34260,8 +34260,8 @@ export const catalog = [
       1325000,
       0
     ],
-    "image": "/assets/cards/majin-buu-192-majin-vegeta-no-silhouette.webp?v=8d234ce7f3e4",
-    "downloadImage": "/assets/cards/downloads/majin-buu-192-majin-vegeta-no-silhouette.webp?v=7b321e4373cc"
+    "image": "/assets/cards/majin-buu-192-majin-vegeta-no-silhouette.webp?v=999833eafa96",
+    "downloadImage": "/assets/cards/downloads/majin-buu-192-majin-vegeta-no-silhouette.webp?v=7fbbd070b824"
   },
   {
     "id": "majin-buu-193-majin-vegeta",
@@ -34298,8 +34298,8 @@ export const catalog = [
       2100000,
       0
     ],
-    "image": "/assets/cards/majin-buu-193-majin-vegeta-no-silhouette-opened.webp?v=e0fa4a4e7cc5",
-    "downloadImage": "/assets/cards/downloads/majin-buu-193-majin-vegeta-no-silhouette-opened.webp?v=a56be91f7850"
+    "image": "/assets/cards/majin-buu-193-majin-vegeta-no-silhouette-opened.webp?v=2123a4e91028",
+    "downloadImage": "/assets/cards/downloads/majin-buu-193-majin-vegeta-no-silhouette-opened.webp?v=627f4cde286d"
   },
   {
     "id": "majin-buu-194-majin-buu",
@@ -34438,8 +34438,8 @@ export const catalog = [
       2645000,
       0
     ],
-    "image": "/assets/cards/majin-buu-197-majin-buu-no-silhouette-powers.webp?v=e74d70e140c9",
-    "downloadImage": "/assets/cards/downloads/majin-buu-197-majin-buu-no-silhouette-powers.webp?v=40701eea3fd6"
+    "image": "/assets/cards/majin-buu-197-majin-buu-no-silhouette-powers.webp?v=4641e57e721e",
+    "downloadImage": "/assets/cards/downloads/majin-buu-197-majin-buu-no-silhouette-powers.webp?v=c67ee184bbbd"
   },
   {
     "id": "majin-buu-198-majin-buu",
@@ -34476,8 +34476,8 @@ export const catalog = [
       4065000,
       0
     ],
-    "image": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review-powers-opened.webp?v=27d4e8a2e2bb",
-    "downloadImage": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review-powers-opened.webp?v=06a2d343b802"
+    "image": "/assets/cards/majin-buu-198-majin-buu-no-silhouette-art-review-powers-opened.webp?v=8376bb61b1ee",
+    "downloadImage": "/assets/cards/downloads/majin-buu-198-majin-buu-no-silhouette-art-review-powers-opened.webp?v=7afc77b6d75c"
   },
   {
     "id": "majin-buu-199-majin-buu",
@@ -34514,8 +34514,8 @@ export const catalog = [
       2645000,
       0
     ],
-    "image": "/assets/cards/majin-buu-199-majin-buu-no-silhouette-powers.webp?v=16d43dd30325",
-    "downloadImage": "/assets/cards/downloads/majin-buu-199-majin-buu-no-silhouette-powers.webp?v=b00cf013812e"
+    "image": "/assets/cards/majin-buu-199-majin-buu-no-silhouette-powers.webp?v=b1506eef0ae5",
+    "downloadImage": "/assets/cards/downloads/majin-buu-199-majin-buu-no-silhouette-powers.webp?v=d9f29c5ef568"
   },
   {
     "id": "majin-buu-200-majin-buu",
@@ -35516,8 +35516,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-029-vegito-s-drop-kick.webp?v=5da548784890",
-    "downloadImage": "/assets/cards/downloads/fusion-029-vegito-s-drop-kick.webp?v=93d77a31e382"
+    "image": "/assets/cards/fusion-029-vegito-s-drop-kick.webp?v=bef2bd133418",
+    "downloadImage": "/assets/cards/downloads/fusion-029-vegito-s-drop-kick.webp?v=d7d3f587ca78"
   },
   {
     "id": "fusion-030-vegito-s-leg-catch",
@@ -35606,8 +35606,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-034-black-big-bang.webp?v=73de2a44ec5f",
-    "downloadImage": "/assets/cards/downloads/fusion-034-black-big-bang.webp?v=5d5e90f6ff3f"
+    "image": "/assets/cards/fusion-034-black-big-bang.webp?v=ffaa4f796051",
+    "downloadImage": "/assets/cards/downloads/fusion-034-black-big-bang.webp?v=ff512c6fe731"
   },
   {
     "id": "fusion-035-black-dark-energy",
@@ -35858,8 +35858,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-048-blue-weaving.webp?v=285cebd4dbc4",
-    "downloadImage": "/assets/cards/downloads/fusion-048-blue-weaving.webp?v=1ba72cb1f805"
+    "image": "/assets/cards/fusion-048-blue-weaving.webp?v=d6d509412a3b",
+    "downloadImage": "/assets/cards/downloads/fusion-048-blue-weaving.webp?v=1209dcf133c1"
   },
   {
     "id": "fusion-049-boomstick",
@@ -36448,8 +36448,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-079-redeemed.webp?v=edacafe905e3",
-    "downloadImage": "/assets/cards/downloads/fusion-079-redeemed.webp?v=975765f51de0"
+    "image": "/assets/cards/fusion-079-redeemed.webp?v=3a82465f1412",
+    "downloadImage": "/assets/cards/downloads/fusion-079-redeemed.webp?v=838d8d00ebf4"
   },
   {
     "id": "fusion-080-saiyan-blitz",
@@ -36612,8 +36612,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "Only a higher Constant Power not already accessible may be chosen; no repeat of the same selected level this Combat; the effect does not stack upon reaching the chosen level.",
-    "image": "/assets/cards/fusion-089-unlocked-potential.webp?v=776b78d01da9",
-    "downloadImage": "/assets/cards/downloads/fusion-089-unlocked-potential.webp?v=037cc7228f12"
+    "image": "/assets/cards/fusion-089-unlocked-potential.webp?v=93f780b37360",
+    "downloadImage": "/assets/cards/downloads/fusion-089-unlocked-potential.webp?v=b1dfca055600"
   },
   {
     "id": "fusion-090-orange-charge-kick",
@@ -37281,8 +37281,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-117-red-mouth-cannon.webp?v=6412d73438f3",
-    "downloadImage": "/assets/cards/downloads/fusion-117-red-mouth-cannon.webp?v=c34be2b5373e"
+    "image": "/assets/cards/fusion-117-red-mouth-cannon.webp?v=ffdb5d765cd5",
+    "downloadImage": "/assets/cards/downloads/fusion-117-red-mouth-cannon.webp?v=c47eb5e1f544"
   },
   {
     "id": "fusion-118-red-whiplash",
@@ -38021,8 +38021,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-019-orange-arm-break.webp?v=efbf7a271b99",
-    "downloadImage": "/assets/cards/downloads/kid-buu-019-orange-arm-break.webp?v=37024ba7355e"
+    "image": "/assets/cards/kid-buu-019-orange-arm-break.webp?v=35129f5782d5",
+    "downloadImage": "/assets/cards/downloads/kid-buu-019-orange-arm-break.webp?v=cd9bfcef07cf"
   },
   {
     "id": "kid-buu-020-orange-discharge-drill",
@@ -38927,8 +38927,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-062-orange-gutter-swipe.webp?v=27867e066d44",
-    "downloadImage": "/assets/cards/downloads/kid-buu-062-orange-gutter-swipe.webp?v=6cce92586de8"
+    "image": "/assets/cards/kid-buu-062-orange-gutter-swipe.webp?v=35cb6a6cd3d9",
+    "downloadImage": "/assets/cards/downloads/kid-buu-062-orange-gutter-swipe.webp?v=0650d1516ef9"
   },
   {
     "id": "kid-buu-063-orange-might",
@@ -40063,8 +40063,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-115-red-voltage-missile.webp?v=cb45de1910be",
-    "downloadImage": "/assets/cards/downloads/kid-buu-115-red-voltage-missile.webp?v=d6315d3a4679"
+    "image": "/assets/cards/kid-buu-115-red-voltage-missile.webp?v=09beb1e5cca5",
+    "downloadImage": "/assets/cards/downloads/kid-buu-115-red-voltage-missile.webp?v=62781ee2f0eb"
   },
   {
     "id": "kid-buu-116-saiyan-acute-rapid-slam",
@@ -46993,8 +46993,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-009-orange-close-guard.webp?v=f5d44c7e5c5c",
-    "downloadImage": "/assets/cards/downloads/baby-009-orange-close-guard.webp?v=536c1fb240c9",
+    "image": "/assets/cards/baby-009-orange-close-guard.webp?v=cbe6db010507",
+    "downloadImage": "/assets/cards/downloads/baby-009-orange-close-guard.webp?v=a5293360c80c",
     "starburst": true
   },
   {
@@ -47482,8 +47482,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-014-black-buffer.webp?v=6ef30fc942d4",
-    "downloadImage": "/assets/cards/downloads/baby-014-black-buffer.webp?v=ea31f0c6550c",
+    "image": "/assets/cards/baby-014-black-buffer.webp?v=db6f6e06f95b",
+    "downloadImage": "/assets/cards/downloads/baby-014-black-buffer.webp?v=450716e2a7b8",
     "starburst": true
   },
   {
@@ -48089,8 +48089,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-032-blue-forced-impact.webp?v=ba8f2340327e",
-    "downloadImage": "/assets/cards/downloads/baby-032-blue-forced-impact.webp?v=d7b5cd782248"
+    "image": "/assets/cards/baby-032-blue-forced-impact.webp?v=320d209cecd0",
+    "downloadImage": "/assets/cards/downloads/baby-032-blue-forced-impact.webp?v=64324f1b5f04"
   },
   {
     "id": "baby-033-blue-full-defense",
@@ -48326,8 +48326,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-039-blue-resistance.webp?v=6b28fa165722",
-    "downloadImage": "/assets/cards/downloads/baby-039-blue-resistance.webp?v=db977cc4bfae"
+    "image": "/assets/cards/baby-039-blue-resistance.webp?v=596cac140960",
+    "downloadImage": "/assets/cards/downloads/baby-039-blue-resistance.webp?v=b90f36df9cdf"
   },
   {
     "id": "baby-040-elevation",
