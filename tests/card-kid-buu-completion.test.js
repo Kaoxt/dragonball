@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
@@ -102,7 +103,7 @@ test('all 82 finished card images retain the original lossless bytes, size and c
     for (const [field,directory,scale] of [['image','/assets/cards/',1],['downloadImage','/assets/cards/downloads/',2]]) {
       const filename = directory + row.id + '.webp';
       assert.equal(card[field], filename + '?v=' + row[field].slice(0,12));
-      const image = readFileSync('public' + filename);
+      const image = beforeArtworkQC('public' + filename);
       assert.equal(beforeKidBuuLogoHash(image),row[field],filename);
       assert.equal(image.toString('ascii',8,16),'WEBPVP8L');
       assert.equal(image[20],47);

@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -78,9 +79,9 @@ test('League source scans, V3 masters, rule lines and 80 public lossless images 
       assert.ok(item.lossless_verified);
       assert.equal(asset.sha256, item.sha256);
       assert.equal(asset.sha256, sums.get(item.path));
-      assert.equal(hash(asset.destination), asset.sha256);
+      assert.equal(createHash('sha256').update(beforeArtworkQC(asset.destination)).digest('hex'), asset.sha256);
       assert.equal('public' + c[i ? 'downloadImage' : 'image'], asset.destination + '?v=' + item.sha256.slice(0,12));
-      const bytes = readFileSync(asset.destination);
+      const bytes = beforeArtworkQC(asset.destination);
       assert.equal(bytes.toString('ascii',8,16), 'WEBPVP8L');
       const packed = bytes.readUInt32LE(21);
       assert.deepEqual([(packed & 16383) + 1, ((packed >>> 14) & 16383) + 1], [1060*scale,1484*scale]);

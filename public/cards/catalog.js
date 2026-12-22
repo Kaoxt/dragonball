@@ -16757,8 +16757,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-limited-foil-158",
     "rules": "Limit 2 per deck. POWER: Banish all Allies in play. Banish after use.",
     "rarity": "Ultra Rare",
-    "image": "/assets/cards/cell-158-cell-s-presence.webp?v=15f4a9a147bd",
-    "downloadImage": "/assets/cards/downloads/cell-158-cell-s-presence.webp?v=ccc9521bc964",
+    "image": "/assets/cards/cell-158-cell-s-presence.webp?v=ef15bfbd2a00",
+    "downloadImage": "/assets/cards/downloads/cell-158-cell-s-presence.webp?v=f43946ea6fce",
     "templateVersion": 3
   },
   {
@@ -23835,8 +23835,8 @@ export const catalog = [
     "rules": "Limit 0 per deck. Physical attack. DAMAGE: AT stages. Your opponent draws 5 cards. HIT: If you did not declare a Tokui-Waza, you win the game.",
     "rarity": "Rare",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-121-cosmic-backlash.webp?v=ac4c1662e1d5",
-    "downloadImage": "/assets/cards/downloads/cell-games-121-cosmic-backlash.webp?v=da31f00844d5"
+    "image": "/assets/cards/cell-games-121-cosmic-backlash.webp?v=e7eb1e88b4da",
+    "downloadImage": "/assets/cards/downloads/cell-games-121-cosmic-backlash.webp?v=9a1b277b6eea"
   },
   {
     "id": "cell-games-122-chiaotzu",
@@ -24870,8 +24870,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-186-android-20-the-doctor.webp?v=0407593e27dd",
-    "downloadImage": "/assets/cards/downloads/cell-186-android-20-the-doctor.webp?v=24a3e6fa6cfb"
+    "image": "/assets/cards/cell-186-android-20-the-doctor.webp?v=2d9beec197a5",
+    "downloadImage": "/assets/cards/downloads/cell-186-android-20-the-doctor.webp?v=2201c6fe9610"
   },
   {
     "id": "cell-187-android-20-the-schemer",
@@ -30764,8 +30764,8 @@ export const catalog = [
     "crd": "No card-specific erratum found in supplied Expanded CRD.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-p3-goku-s-energy-clash.webp?v=ca9b947ce3ff",
-    "downloadImage": "/assets/cards/downloads/babidi-p3-goku-s-energy-clash.webp?v=67f1d159a0f2"
+    "image": "/assets/cards/babidi-p3-goku-s-energy-clash.webp?v=c34484963b19",
+    "downloadImage": "/assets/cards/downloads/babidi-p3-goku-s-energy-clash.webp?v=a3666acb6f18"
   },
   {
     "id": "babidi-p4-goku-s-energy-explosion",
@@ -32839,8 +32839,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-148-supreme-kai-s-ki-push.webp?v=0108326f939b",
-    "downloadImage": "/assets/cards/downloads/majin-buu-148-supreme-kai-s-ki-push.webp?v=5b6ef3a06b5e"
+    "image": "/assets/cards/majin-buu-148-supreme-kai-s-ki-push.webp?v=56708ebbcb08",
+    "downloadImage": "/assets/cards/downloads/majin-buu-148-supreme-kai-s-ki-push.webp?v=a60ecac87e3d"
   },
   {
     "id": "majin-buu-149-the-fusion-dance",
@@ -35534,8 +35534,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-030-vegito-s-leg-catch.webp?v=44b97636fae9",
-    "downloadImage": "/assets/cards/downloads/fusion-030-vegito-s-leg-catch.webp?v=c87c46f0d4cb"
+    "image": "/assets/cards/fusion-030-vegito-s-leg-catch.webp?v=70dea74b3d03",
+    "downloadImage": "/assets/cards/downloads/fusion-030-vegito-s-leg-catch.webp?v=3b1aa50550b3"
   },
   {
     "id": "fusion-031-vegito-s-uppercut",
@@ -39955,8 +39955,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "Expanded CRD Restricted list adds Limit 1 per deck. Orange Intense Power erratum adds Remove from game after use, modernized as Banish after use.",
-    "image": "/assets/cards/kid-buu-109-orange-intense-power.webp?v=cfa3b18cbb76",
-    "downloadImage": "/assets/cards/downloads/kid-buu-109-orange-intense-power.webp?v=8e937b293423"
+    "image": "/assets/cards/kid-buu-109-orange-intense-power.webp?v=aba6b8cd8225",
+    "downloadImage": "/assets/cards/downloads/kid-buu-109-orange-intense-power.webp?v=a78c7a547093"
   },
   {
     "id": "kid-buu-110-orange-ki-assailment",
@@ -40117,8 +40117,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-118-saiyan-handstand.webp?v=a368813e7ce0",
-    "downloadImage": "/assets/cards/downloads/kid-buu-118-saiyan-handstand.webp?v=39ddbe25fc70"
+    "image": "/assets/cards/kid-buu-118-saiyan-handstand.webp?v=019e65880bce",
+    "downloadImage": "/assets/cards/downloads/kid-buu-118-saiyan-handstand.webp?v=fe69c278f748"
   },
   {
     "id": "kid-buu-119-saiyan-lurch",
@@ -41995,8 +41995,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/tuff-enuff-tf11-bubbles-drill.webp?v=9865e811550d",
-    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf11-bubbles-drill.webp?v=e1f8cf9a14f8",
+    "image": "/assets/cards/tuff-enuff-tf11-bubbles-drill.webp?v=3512fbb8105a",
+    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf11-bubbles-drill.webp?v=58b82b52c5f6",
     "deckLimit": 1,
     "formatRestriction": "Tuff Enuff only"
   },
@@ -42249,8 +42249,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/tuff-enuff-tf22-tien-and-yamcha-strike.webp?v=a9307d2bdf20",
-    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf22-tien-and-yamcha-strike.webp?v=476d38a02637",
+    "image": "/assets/cards/tuff-enuff-tf22-tien-and-yamcha-strike.webp?v=b062a37d6920",
+    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf22-tien-and-yamcha-strike.webp?v=b2ecca3bbab8",
     "formatRestriction": "Tuff Enuff only"
   },
   {
@@ -49175,8 +49175,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-052-orange-distortion.webp?v=4036f80750db",
-    "downloadImage": "/assets/cards/downloads/baby-052-orange-distortion.webp?v=cd10df38bc39"
+    "image": "/assets/cards/baby-052-orange-distortion.webp?v=f6a52e012543",
+    "downloadImage": "/assets/cards/downloads/baby-052-orange-distortion.webp?v=6cf3a5de4dd9"
   },
   {
     "id": "baby-053-orange-dogfight",
@@ -52033,8 +52033,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-111-black-rising-knee.webp?v=40d6d113e468",
-    "downloadImage": "/assets/cards/downloads/baby-111-black-rising-knee.webp?v=cd879385f0fa",
+    "image": "/assets/cards/baby-111-black-rising-knee.webp?v=0faa51f992a3",
+    "downloadImage": "/assets/cards/downloads/baby-111-black-rising-knee.webp?v=0629204f0359",
     "attackPanel": {
       "life_cards": null,
       "stages": {
@@ -54586,8 +54586,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-164-saiyan-planet-explosion.webp?v=763395402b83",
-    "downloadImage": "/assets/cards/downloads/baby-164-saiyan-planet-explosion.webp?v=050dff4fd82a",
+    "image": "/assets/cards/baby-164-saiyan-planet-explosion.webp?v=72b15a9087c8",
+    "downloadImage": "/assets/cards/downloads/baby-164-saiyan-planet-explosion.webp?v=658b3542b240",
     "restriction": "Saiyan Heritage only.",
     "starburst": true
   },
@@ -55527,8 +55527,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-179-black-coolness-drill.webp?v=c2f17ac4b46e",
-    "downloadImage": "/assets/cards/downloads/baby-179-black-coolness-drill.webp?v=c7c562dd3cfa"
+    "image": "/assets/cards/baby-179-black-coolness-drill.webp?v=6ad44847168a",
+    "downloadImage": "/assets/cards/downloads/baby-179-black-coolness-drill.webp?v=c0cfe81f5e46"
   },
   {
     "id": "baby-180-black-geezer-patrol",
@@ -57135,8 +57135,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-215-orange-escaping-drill.webp?v=0dab4058fe12",
-    "downloadImage": "/assets/cards/downloads/baby-215-orange-escaping-drill.webp?v=0763055543d6",
+    "image": "/assets/cards/baby-215-orange-escaping-drill.webp?v=fe8ea3a1969c",
+    "downloadImage": "/assets/cards/downloads/baby-215-orange-escaping-drill.webp?v=f07a9e384c05",
     "starburst": true
   },
   {
@@ -57560,8 +57560,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-227-red-personal-vendetta.webp?v=62d3c8481be6",
-    "downloadImage": "/assets/cards/downloads/baby-227-red-personal-vendetta.webp?v=dcb72fb12505",
+    "image": "/assets/cards/baby-227-red-personal-vendetta.webp?v=80870c6a3fbf",
+    "downloadImage": "/assets/cards/downloads/baby-227-red-personal-vendetta.webp?v=d29f4b11d660",
     "attackPanel": {
       "life_cards": 7,
       "stages": null
@@ -57733,8 +57733,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-233-saiyan-jump-kick.webp?v=0bb121b30e26",
-    "downloadImage": "/assets/cards/downloads/baby-233-saiyan-jump-kick.webp?v=a92db64d19dc",
+    "image": "/assets/cards/baby-233-saiyan-jump-kick.webp?v=7f408fdd772c",
+    "downloadImage": "/assets/cards/downloads/baby-233-saiyan-jump-kick.webp?v=dd6b4002a079",
     "restriction": "Saiyan Heritage only.",
     "attackPanel": {
       "life_cards": null,
@@ -78738,8 +78738,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-054-orange-hurricane-kick.webp?v=9e442e7584fd",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-054-orange-hurricane-kick.webp?v=4219543d44f0",
+    "image": "/assets/cards/shadow-dragon-054-orange-hurricane-kick.webp?v=38e681ede7f9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-054-orange-hurricane-kick.webp?v=63c3a9c6a88c",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -81769,8 +81769,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-122-haze-shenron-the-desecrator.webp?v=4957254420f5",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-122-haze-shenron-the-desecrator.webp?v=57f10ca95a5c",
+    "image": "/assets/cards/shadow-dragon-122-haze-shenron-the-desecrator.webp?v=273d62a7dfe5",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-122-haze-shenron-the-desecrator.webp?v=a7915319ee9f",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -83336,8 +83336,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-148-red-kamehameha-crash.webp?v=a024fac9ce78",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-148-red-kamehameha-crash.webp?v=aca820fbf10f",
+    "image": "/assets/cards/shadow-dragon-148-red-kamehameha-crash.webp?v=3cf83a835721",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-148-red-kamehameha-crash.webp?v=8d09a345c547",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -83729,8 +83729,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-157-saiyan-charging-shock.webp?v=973a1d9274d3",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-157-saiyan-charging-shock.webp?v=aa68ccb78fbe",
+    "image": "/assets/cards/shadow-dragon-157-saiyan-charging-shock.webp?v=70b692ba635a",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-157-saiyan-charging-shock.webp?v=3177a9eb1688",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -83921,8 +83921,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-163-saiyan-transformation-technique.webp?v=44dc6bc4f4e9",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-163-saiyan-transformation-technique.webp?v=58133a0e8e72",
+    "image": "/assets/cards/shadow-dragon-163-saiyan-transformation-technique.webp?v=8a237451f7d7",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-163-saiyan-transformation-technique.webp?v=18a2e5c49cf7",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -86139,8 +86139,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-209-orange-posture-drill.webp?v=4eea6f481a75",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-209-orange-posture-drill.webp?v=be7d963600f6",
+    "image": "/assets/cards/shadow-dragon-209-orange-posture-drill.webp?v=ba763217b40f",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-209-orange-posture-drill.webp?v=07dad63080bc",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -108019,8 +108019,8 @@ export const catalog = [
     "crdReview": {
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/gt-league-l3-3-dogfight-maneuvers.webp?v=6d2b96a3d4c0",
-    "downloadImage": "/assets/cards/downloads/gt-league-l3-3-dogfight-maneuvers.webp?v=a33071aad88c"
+    "image": "/assets/cards/gt-league-l3-3-dogfight-maneuvers.webp?v=5554820379f5",
+    "downloadImage": "/assets/cards/downloads/gt-league-l3-3-dogfight-maneuvers.webp?v=e9d5c41deb3a"
   },
   {
     "id": "gt-league-l3-4-gliding-over-kicking-upbraid",
@@ -108313,8 +108313,8 @@ export const catalog = [
     "crdReview": {
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/gt-league-l4-4-zero-gravity.webp?v=2682d21f2175",
-    "downloadImage": "/assets/cards/downloads/gt-league-l4-4-zero-gravity.webp?v=32e2c77ce24b"
+    "image": "/assets/cards/gt-league-l4-4-zero-gravity.webp?v=854e8fe0ca84",
+    "downloadImage": "/assets/cards/downloads/gt-league-l4-4-zero-gravity.webp?v=6d0bbafb644a"
   },
   {
     "id": "gt-league-l4-5-run-giru-run",
