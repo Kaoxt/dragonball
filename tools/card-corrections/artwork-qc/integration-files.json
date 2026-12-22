@@ -354,7 +354,7 @@
     "before_file": "tools/card-corrections/artwork-qc/batches/A/before/public/cards/catalog.js.gz",
     "before_encoding": "gzip",
     "before_sha256": "c0c2b1539dce77f29b8d0137a06752277f9c4a6732e6a57eb8d960e88629e6ce",
-    "after_sha256": "d3cf41834bdc2ee81a9fc8bba498dba87fe8c17179172b1b5e83095132d559c7"
+    "after_sha256": "3e271d7ab714c71bc16a65dbd9951cf5b2ab449e4bd56d941988dc4dbd5f57b3"
   },
   {
     "path": "public/ultra-rare-profiles.js",
@@ -13662,5 +13662,355 @@
     "before_encoding": "raw",
     "before_sha256": "8283a6dbda4e3ceb03eff90ea770fcf1dc6c8dd5be441f14f7d494035505bee3",
     "after_sha256": "f3ddab3ed4182264a029d3521ed61f9346b6b3deb9c00e5d0b61ecc38cb7e791"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-107-orange-gaze.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-107-orange-gaze.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5a9e1b55dece05eafa3ae8ae442b70c231bc0e02c04994b4a135ced31902b3dc",
+    "after_sha256": "516a9299edea826e98d729dbf1ea20542e3a056caaadc34c5ed1fa4b8d7c2eac"
+  },
+  {
+    "path": "public/assets/cards/cell-107-orange-gaze.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-107-orange-gaze.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6f6d9c67e7a893e65ca72deccb22c59470bc5af22ff91ff50c7359f811b5fe4d",
+    "after_sha256": "81747e036ee4a71bad51566ac339d8ef8c34df0c8e0fdadeb9e691d3b25eadad"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-112-namekian-dash-attack.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-112-namekian-dash-attack.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c12d15521144df9581c623203c0d21ac650fed37d0cacf3acb75d2ed19d1c25f",
+    "after_sha256": "339679ecd1751b8e45327a12ae0cfc7eebba2f074302715b903a946484df442b"
+  },
+  {
+    "path": "public/assets/cards/cell-112-namekian-dash-attack.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-112-namekian-dash-attack.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b02690e7c9bec37dd6889e7395af15e4ac133b750fba6916ffecfa07f7dc84a7",
+    "after_sha256": "992314357a6cd99da3df9290591ef1255626c57a782c0e90f865b6b5f28d5733"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-120-krillin-unleashed.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-120-krillin-unleashed.webp",
+    "before_encoding": "raw",
+    "before_sha256": "88d7d83da2f1637850d3d30b2b1e461c70021d3a7a125279602740fefd848562",
+    "after_sha256": "7f24531e25637f2a8fb10b939c344280317cf15752bc50d24a342a8327c90849"
+  },
+  {
+    "path": "public/assets/cards/cell-120-krillin-unleashed.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-120-krillin-unleashed.webp",
+    "before_encoding": "raw",
+    "before_sha256": "22de737abb8a7223b04f07425b6f84c03004fa52884da497cb49366b57168c2d",
+    "after_sha256": "9dd6ae74977953570a8e02286cba569385a34bffbf543505fb65b77dfb8ef5bb"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-133-android-18.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-133-android-18.webp",
+    "before_encoding": "raw",
+    "before_sha256": "73bfbb6cf3be22837ed4552331677e602cb91f3ea8152ce84d3a1da8b2d9571e",
+    "after_sha256": "cd7dbe993cf22896f34021dfdd08fdee1601ad1127bc5ecd6a74950be4d9f63f"
+  },
+  {
+    "path": "public/assets/cards/cell-133-android-18.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-133-android-18.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f90bd073f681fe3f549777aa32eaa6f950a7f6bfff693e30df6175ff887bf50e",
+    "after_sha256": "48b59de0c63913e16685826d2ed22ae4b121ce41af292f4faa36d29f3f4382b8"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-151-namekian-fist-smash.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-151-namekian-fist-smash.webp",
+    "before_encoding": "raw",
+    "before_sha256": "50a9c4d3109fcf91ae694f94b71f7eda35c2bdcf076467dce84f9d8218e6b1f2",
+    "after_sha256": "57fe5dce9dc989b522429eb8f0405b8c1860e661d01cb99fc016e3fa65a8c525"
+  },
+  {
+    "path": "public/assets/cards/cell-151-namekian-fist-smash.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-151-namekian-fist-smash.webp",
+    "before_encoding": "raw",
+    "before_sha256": "2bfebe7262d4eb27244866e74a619d604e2a2d72277307939a5319a785c97e9a",
+    "after_sha256": "3542623fab99b2b31e96ac280ce523b2cf2e637372797ff31c14768a1dc003ca"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-164-gohan-the-champion.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-164-gohan-the-champion.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3e860242a6899936655e644af9d9ee193fbd07708eaf90d0b2572f389b9a538f",
+    "after_sha256": "e68266b1cd79f9f5a650fa3ad3f0eb2b21fbfa64e61b9720d029bcd72189e0e5"
+  },
+  {
+    "path": "public/assets/cards/cell-164-gohan-the-champion.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-164-gohan-the-champion.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e11b1c5703f136a96f239d0c9193a0b0239ee87797dd6865697302a01d92a99a",
+    "after_sha256": "fea3e5f0bab64903f40cff705875da41011f47bbec6013c59564c4636fe02967"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-175-trunks-the-mighty.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-175-trunks-the-mighty.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6df21bd30aba21f2e2ae56a26aa2ef6afc83697ca9ccb8262b0e96454dd9b6ed",
+    "after_sha256": "cb906628ed0ab8b17a915eafa42c5a5135c25d5d55bde5d8d65c1d4bb6d72053"
+  },
+  {
+    "path": "public/assets/cards/cell-175-trunks-the-mighty.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-175-trunks-the-mighty.webp",
+    "before_encoding": "raw",
+    "before_sha256": "30b6d8fc0504a31ef9d6c18aa9ca81aed0250e863d72bd4b0c953f97d3943498",
+    "after_sha256": "4f5b3541eeede1cd9ea93128a11df93a4c0c657de846233cb5f0f51034f1008b"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-183-android-18-the-model.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-183-android-18-the-model.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ba66d5051a3f7861d9900c856d1232a28cec95931b774cdc1d247a1d70b3fddc",
+    "after_sha256": "82a63dfd960c2b0d1bbaebb3f269537cd03f19eca0d0654dd1a9a7c0e48d6a9c"
+  },
+  {
+    "path": "public/assets/cards/cell-183-android-18-the-model.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-183-android-18-the-model.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c3d788bac495361134cfde53a085deede691b4cbc2499eacebd9262d2a48bff7",
+    "after_sha256": "a897cb6c163507ba07e39fe17e5c0375413c3f9e2bae7a08bd21f77c932ba3c4"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-p9-looking-good.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-p9-looking-good.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4c1ada926eb86eb3734794d3ecd925616e85afc6c8bb11411b663a202a210240",
+    "after_sha256": "f4f1c6ea949af2a21da08b306233dbed176ce3e243fb2bd00c9302ea83782b65"
+  },
+  {
+    "path": "public/assets/cards/cell-p9-looking-good.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-p9-looking-good.webp",
+    "before_encoding": "raw",
+    "before_sha256": "bcdfdddad50f9f24c14fc29df313f714c15a356e59449ccd3d5dc6aba87b9e3e",
+    "after_sha256": "d2ade30c1171a63e51f754f5ac8bb1c1d708c4971f34d2c0d2516055ae8ee0e5"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-006-deadly-attack.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-games-006-deadly-attack.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1a0fc67e314131753e12bd26817f06e6314a39b82f76778372b43460451421b1",
+    "after_sha256": "7f2512447172e1e1cd562251b0f8f934585d364c3502271411a7c7753b5ff79a"
+  },
+  {
+    "path": "public/assets/cards/cell-games-006-deadly-attack.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-games-006-deadly-attack.webp",
+    "before_encoding": "raw",
+    "before_sha256": "642992c8baa30ae16c9102f3ba7702c141c37667cb12e82178e933f430bf1d20",
+    "after_sha256": "b163bef67fbd8b28a2b46c7c200ef852d80f449f80045bd89fb44d62c0798a59"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-011-namekian-fist-dodge.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-games-011-namekian-fist-dodge.webp",
+    "before_encoding": "raw",
+    "before_sha256": "dcf6731bb2d66808fba56402676cf72eb202dc105c418c2e1afb462df45ce5a7",
+    "after_sha256": "75a6a095d9909c9726c884a08137bfeddd56c4e414b0977085dda5fbb0e8a18b"
+  },
+  {
+    "path": "public/assets/cards/cell-games-011-namekian-fist-dodge.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-games-011-namekian-fist-dodge.webp",
+    "before_encoding": "raw",
+    "before_sha256": "35237e8c00affe5af88a88511fb7d1692cee7f9ec91db15ec6626b20413110e8",
+    "after_sha256": "ac29212003243a60e185f24622a7554d553f011f4d9e6018545e6b7bb54e4f5d"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-020-red-fist-lunge.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-games-020-red-fist-lunge.webp",
+    "before_encoding": "raw",
+    "before_sha256": "915cdf18d386c2da461c527509be599e75a5bcd0f430cc3fe212e02cccaa2842",
+    "after_sha256": "640c173bce4a9381c82d20d463bd6084a3bb2c2e0c2763703d4eb8abbafbc309"
+  },
+  {
+    "path": "public/assets/cards/cell-games-020-red-fist-lunge.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-games-020-red-fist-lunge.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d59aadfeceb041b2618821f8b3bf90011ea7db2eefac9dd895a8ea2a6f83ad03",
+    "after_sha256": "88d0c1ba6a221f7501bae5ede27cd9947a103b8c2ca688aeccbafe5678b219da"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-030-strength-training.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-games-030-strength-training.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0dd02a88e9e6b4b8f4e67997a1419b0e503043d312d2c27a0e985221c1b6b604",
+    "after_sha256": "923b35aa1b02245fe094a5a1185def5904633cc0724f29b4ada82b3c43138eb7"
+  },
+  {
+    "path": "public/assets/cards/cell-games-030-strength-training.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-games-030-strength-training.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5ea36c8d33cf45057d749b34d8cf7259c5db61d5018f02c413b5e0da0aad7ed9",
+    "after_sha256": "9fc33fc2f77ef9b68a8cdd04e930449cc95a2c3cfd3ec031110d8857f213d901"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-036-black-face-slap.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-games-036-black-face-slap.webp",
+    "before_encoding": "raw",
+    "before_sha256": "fed3c221c901bd09d639034e60d888f24cfe71517b55fa72c4c243ae67027923",
+    "after_sha256": "46b8e113fd4314d1d4163196fdabc35bd5fb0cd533ffc0df1b6528bed3598fca"
+  },
+  {
+    "path": "public/assets/cards/cell-games-036-black-face-slap.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-games-036-black-face-slap.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0cf1f512fe85f2535b4a14adb7b9ba40eb79b6b74c888dd196406d83e2a9c62e",
+    "after_sha256": "17018b301ac9df7f051b5cfb8c0c8734d9c51f8e26245a430b8b7395809c98aa"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-043-blue-energy-arrow.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-games-043-blue-energy-arrow.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7c4c41675e233ef3bd49eac981a4774676468fa6e799dedc4a2bb9ecf8f988c1",
+    "after_sha256": "92eeafa05d3ff2ddcdf9c4f1e87c244d995f3fa5e2d14ceea6a65a8473630381"
+  },
+  {
+    "path": "public/assets/cards/cell-games-043-blue-energy-arrow.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-games-043-blue-energy-arrow.webp",
+    "before_encoding": "raw",
+    "before_sha256": "03b438d0f890d5a94c11af6044d4b8a3ffbb62c6ee95cd42da6077542fc89d60",
+    "after_sha256": "aafb1cdefb21ae887a1d047c3839eb14b8d73765caf994ba884514e79f3db059"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-102-megaton-bull-crusher.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-games-102-megaton-bull-crusher.webp",
+    "before_encoding": "raw",
+    "before_sha256": "22f75f8f46e3c2491562477a1ae0f1313bff7b4aded880f8d050b342bb3fb747",
+    "after_sha256": "eba04b9982d7b7c007fc3fe777cc8b57a8400f5325fc03d6f757b6d40911c47a"
+  },
+  {
+    "path": "public/assets/cards/cell-games-102-megaton-bull-crusher.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-games-102-megaton-bull-crusher.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7b3ecfd171024184cdc5c97e9bf6f346f312c2489e3cd1a3c9c969b37f30af6b",
+    "after_sha256": "a20914bc223732599f81ac64757e9f4937141c7d6e076b9cf43617a8db442591"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-115-cell-jr-1.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-games-115-cell-jr-1.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b49753694379ed310e10efb5b09f7777ef69db3e99ba444d9c1352346b3bf4c3",
+    "after_sha256": "b0728b22f99a8af1d0e662418cefc60a18fc6bbca2e153a25befd445b7f820f8"
+  },
+  {
+    "path": "public/assets/cards/cell-games-115-cell-jr-1.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-games-115-cell-jr-1.webp",
+    "before_encoding": "raw",
+    "before_sha256": "332b433dd30b58ec3632c9a71200cc2965c54a15b238d6891c6142bfab324a14",
+    "after_sha256": "c8c0c0531fe20aecf6a917c3c07b808b46a8cb6dd798f1fd58a14e40b471726a"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-p1-cell-jr-s-flight.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-games-p1-cell-jr-s-flight.webp",
+    "before_encoding": "raw",
+    "before_sha256": "faf35acf28d87bbfce198d7e449ce34ca3c9b4b3051090fd47efa817ce13c394",
+    "after_sha256": "9311057f0bcdb14c6b7d233907fa1cc90d21a0eb46e0a30ff13a465a2092d42c"
+  },
+  {
+    "path": "public/assets/cards/cell-games-p1-cell-jr-s-flight.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-games-p1-cell-jr-s-flight.webp",
+    "before_encoding": "raw",
+    "before_sha256": "43a8566e88115d0de491ab98a6afe4d248084a06e5a61eaa3003bd032d76db9b",
+    "after_sha256": "622969c2d8acd2b0c0ed2795a227cc4ea42f4c31c5160b20797807ebb91ad5e6"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-pr5-brothers-in-training.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/cell-games-pr5-brothers-in-training.webp",
+    "before_encoding": "raw",
+    "before_sha256": "cb95c94537e123ce89e522bd216b2bdd143e427bb4f8e160f742e060e8cc9538",
+    "after_sha256": "1bebf76d364d1cc4efd2d25999fcdfe08d33cda864652083dfdc72ee77267cf8"
+  },
+  {
+    "path": "public/assets/cards/cell-games-pr5-brothers-in-training.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/cell-games-pr5-brothers-in-training.webp",
+    "before_encoding": "raw",
+    "before_sha256": "48aff30c5202985d9bdadcd826b249b04f246350c82cea5a1f1ab3babf841387",
+    "after_sha256": "4c6be673c878e156ac36229fe3932c3e4ee2d6c09eb7a4cf038d416b0745484d"
+  },
+  {
+    "path": "public/assets/cards/downloads/world-games-010-blue-forearm-block.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/world-games-010-blue-forearm-block.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c9af84fca6519b32ae40e0dc113fac5aef91f1c7199e80a2f54e74a91a4cd88b",
+    "after_sha256": "71aeadbf7bae01326b9c8dafc90a7f2075cf63ae72a4090b0cfc82e829354062"
+  },
+  {
+    "path": "public/assets/cards/world-games-010-blue-forearm-block.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/world-games-010-blue-forearm-block.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0d3aea580e5c1fc47c20f0b5d89f3685c08e40313c5a8f608bc02d87f592fca7",
+    "after_sha256": "137f5788bf49d6f43e6f83b7333c613ed4bd0c33b69a523fe23e71c732d81651"
+  },
+  {
+    "path": "public/assets/cards/downloads/world-games-013-blue-thunder-flash.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/world-games-013-blue-thunder-flash.webp",
+    "before_encoding": "raw",
+    "before_sha256": "14ea32dc4da83080877223d3695bcf2523aa3feab0f27c5d9cc7d1bbbd534336",
+    "after_sha256": "b01be1096fbbfd9921edfb3591471cdb69a4aa5dbb3e360dbd41a7cb6b781a85"
+  },
+  {
+    "path": "public/assets/cards/world-games-013-blue-thunder-flash.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/world-games-013-blue-thunder-flash.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1157ae49841c3a7ef637df8d7ee35bf9da2d12d554aead77cc5db221644d1730",
+    "after_sha256": "444c384b37c6e91e30432b92e3f546319ff5330bc46d623d1a86179cd6c8c7f0"
+  },
+  {
+    "path": "public/assets/cards/downloads/world-games-020-namekian-surprise-attack.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/world-games-020-namekian-surprise-attack.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e7ccd10b3cc1b718938fddec29fa9217106ca5333b20043466209f9d0390e506",
+    "after_sha256": "3b67d083545eaccef5316766f6f059aa54879f5c09c0e09ae57f6073fe7288ed"
+  },
+  {
+    "path": "public/assets/cards/world-games-020-namekian-surprise-attack.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/world-games-020-namekian-surprise-attack.webp",
+    "before_encoding": "raw",
+    "before_sha256": "46170d2313447f249f2e195ce4344f6f339bdf80b5a5ffefe0a90fd571656a71",
+    "after_sha256": "f980970de172fe67c008c2a75f9e5f2ec31abc3e70dd173b9a09b08f0a813f20"
+  },
+  {
+    "path": "public/assets/cards/downloads/world-games-027-red-energy-defensive-stance.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/world-games-027-red-energy-defensive-stance.webp",
+    "before_encoding": "raw",
+    "before_sha256": "9ca2f11156f2b32bc087fce68cb8b511fbec24149bd4263763c343fae106ca18",
+    "after_sha256": "447dfeab04233fb01f8265bc1693235e7ecb5a4d6d603a109d3fddfe8da944ef"
+  },
+  {
+    "path": "public/assets/cards/world-games-027-red-energy-defensive-stance.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/world-games-027-red-energy-defensive-stance.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a60ef53dd494be54343ed1d8f4009b23a38ab139d6522a080116d41e70099840",
+    "after_sha256": "c2eafe7589a0f8a85f5bee76e5086ae967e3c7e5b4598985218c3edc6ad34795"
+  },
+  {
+    "path": "public/assets/cards/downloads/world-games-048-black-videl-s-power-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/world-games-048-black-videl-s-power-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0f05186fe9dc0ea2f246fce229052870ba3ab809eb34b6ec18215075d62c361d",
+    "after_sha256": "49180014d3e529cdc374958cca31e0deb5bde78e237027b26b9f91a170d83fe3"
+  },
+  {
+    "path": "public/assets/cards/world-games-048-black-videl-s-power-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/world-games-048-black-videl-s-power-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "991ea1f94e5858b4eb056cefdac18514975b14e6bb84d5eb4c6101b0afa666f3",
+    "after_sha256": "d67a2928dcdde10dfd0348173a3656365703c5414b3da5f618201535e78b8d98"
+  },
+  {
+    "path": "public/assets/cards/downloads/world-games-049-blue-back-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/downloads/world-games-049-blue-back-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "88f1b543fc6a8231bbd00576ad707f88f5d742d31bea80b50c78e72d977cb7cb",
+    "after_sha256": "1afe9f77eef4af785795b4d54e630b3df40db35797f758390c6a78b45dc8ba33"
+  },
+  {
+    "path": "public/assets/cards/world-games-049-blue-back-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AN/before/public/assets/cards/world-games-049-blue-back-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "de46118b43ded415b7fa81f31b216955685e1146a9db6a96b121188af7f8b999",
+    "after_sha256": "a618d54db4c4323d78ab0605226b4061a55c188abce91f7c70c663c75c48ac7d"
   }
 ]

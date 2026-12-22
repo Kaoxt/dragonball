@@ -15682,8 +15682,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-107",
     "rules": "Stops a physical attack. Place this card on the bottom of your Life Deck after use.",
     "rarity": "Uncommon",
-    "image": "/assets/cards/cell-107-orange-gaze.webp?v=6f6d9c67e7a8",
-    "downloadImage": "/assets/cards/downloads/cell-107-orange-gaze.webp?v=5a9e1b55dece",
+    "image": "/assets/cards/cell-107-orange-gaze.webp?v=81747e036ee4",
+    "downloadImage": "/assets/cards/downloads/cell-107-orange-gaze.webp?v=516a9299edea",
     "templateVersion": 3
   },
   {
@@ -15783,8 +15783,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-112",
     "rules": "Physical attack. DAMAGE: 3 life cards, or 8 life cards if Piccolo and Nail are in play. Banish after use.",
     "rarity": "Rare",
-    "image": "/assets/cards/cell-112-namekian-dash-attack.webp?v=b02690e7c9be",
-    "downloadImage": "/assets/cards/downloads/cell-112-namekian-dash-attack.webp?v=c12d15521144",
+    "image": "/assets/cards/cell-112-namekian-dash-attack.webp?v=992314357a6c",
+    "downloadImage": "/assets/cards/downloads/cell-112-namekian-dash-attack.webp?v=339679ecd175",
     "templateVersion": 3
   },
   {
@@ -15935,8 +15935,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-120",
     "rules": "Energy attack costing 2 stages. DAMAGE: 4 life cards. HIT: Draw a card.",
     "rarity": "Rare",
-    "image": "/assets/cards/cell-120-krillin-unleashed.webp?v=22de737abb8a",
-    "downloadImage": "/assets/cards/downloads/cell-120-krillin-unleashed.webp?v=88d7d83da2f1",
+    "image": "/assets/cards/cell-120-krillin-unleashed.webp?v=9dd6ae749779",
+    "downloadImage": "/assets/cards/downloads/cell-120-krillin-unleashed.webp?v=7f24531e2563",
     "templateVersion": 3
   },
   {
@@ -16192,8 +16192,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-133",
     "rules": "Physical attack. DAMAGE: AT +6 stages. Lower your opponent's anger 3 levels. If \"The Car\" is in play, this attack also deals 5 life cards of damage.",
     "rarity": "Rare",
-    "image": "/assets/cards/cell-133-android-18.webp?v=f90bd073f681",
-    "downloadImage": "/assets/cards/downloads/cell-133-android-18.webp?v=73bfbb6cf3be",
+    "image": "/assets/cards/cell-133-android-18.webp?v=48b59de0c639",
+    "downloadImage": "/assets/cards/downloads/cell-133-android-18.webp?v=cd7dbe993cf2",
     "alignment": "Villain",
     "level": 4,
     "pur": 3,
@@ -16620,8 +16620,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-151",
     "rules": "Physical attack. DAMAGE: AT +3 stages. If you declared a Toku-Waza, for each life card of damage dealt, place a card from your discard pile on the bottom of your Life Deck. Banish after use.",
     "rarity": "Rare",
-    "image": "/assets/cards/cell-151-namekian-fist-smash.webp?v=2bfebe7262d4",
-    "downloadImage": "/assets/cards/downloads/cell-151-namekian-fist-smash.webp?v=50a9c4d3109f",
+    "image": "/assets/cards/cell-151-namekian-fist-smash.webp?v=3542623fab99",
+    "downloadImage": "/assets/cards/downloads/cell-151-namekian-fist-smash.webp?v=57fe5dce9dc9",
     "templateVersion": 3
   },
   {
@@ -17271,8 +17271,8 @@ export const catalog = [
     "rules": "ENDURANCE 2. POWER: Stop a physical attack. For the rest of Combat, your opponent cannot use Ally powers, redirect damage to Allies, or have Allies take over Combat.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-006-deadly-attack.webp?v=642992c8baa3",
-    "downloadImage": "/assets/cards/downloads/cell-games-006-deadly-attack.webp?v=1a0fc67e3141"
+    "image": "/assets/cards/cell-games-006-deadly-attack.webp?v=b163bef67fbd",
+    "downloadImage": "/assets/cards/downloads/cell-games-006-deadly-attack.webp?v=7f2512447172"
   },
   {
     "id": "cell-games-007-flashback",
@@ -17356,8 +17356,8 @@ export const catalog = [
     "rules": "ENDURANCE 3. Namekian Heritage only. Physical attack. DAMAGE: AT stages. Or, stop a physical attack.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-011-namekian-fist-dodge.webp?v=35237e8c00af",
-    "downloadImage": "/assets/cards/downloads/cell-games-011-namekian-fist-dodge.webp?v=dcf6731bb2d6"
+    "image": "/assets/cards/cell-games-011-namekian-fist-dodge.webp?v=ac2921200324",
+    "downloadImage": "/assets/cards/downloads/cell-games-011-namekian-fist-dodge.webp?v=75a6a095d990"
   },
   {
     "id": "cell-games-012-namekian-flying-kick",
@@ -17509,8 +17509,8 @@ export const catalog = [
     "rules": "ENDURANCE 2. Physical attack. DAMAGE: AT stages. HIT: Raise your anger 1 level and lower your opponent's anger 2 levels.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-020-red-fist-lunge.webp?v=d59aadfeceb0",
-    "downloadImage": "/assets/cards/downloads/cell-games-020-red-fist-lunge.webp?v=915cdf18d386"
+    "image": "/assets/cards/cell-games-020-red-fist-lunge.webp?v=88d0c1ba6a22",
+    "downloadImage": "/assets/cards/downloads/cell-games-020-red-fist-lunge.webp?v=640c173bce4a"
   },
   {
     "id": "cell-games-021-red-flying-attack",
@@ -17679,8 +17679,8 @@ export const catalog = [
     "rules": "POWER: If your Main Personality's power rating exceeds your opponent's, they discard their Life Deck's top 3 cards. Otherwise, raise your Main Personality to its highest stage. Banish after use.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-030-strength-training.webp?v=5ea36c8d33cf",
-    "downloadImage": "/assets/cards/downloads/cell-games-030-strength-training.webp?v=0dd02a88e9e6"
+    "image": "/assets/cards/cell-games-030-strength-training.webp?v=9fc33fc2f77e",
+    "downloadImage": "/assets/cards/downloads/cell-games-030-strength-training.webp?v=923b35aa1b02"
   },
   {
     "id": "cell-games-031-time-to-party",
@@ -17781,8 +17781,8 @@ export const catalog = [
     "rules": "Focused physical attack. DAMAGE: AT +2 stages. HIT: Choose 1 random card from your opponent's hand; they discard it.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-036-black-face-slap.webp?v=0cf1f512fe85",
-    "downloadImage": "/assets/cards/downloads/cell-games-036-black-face-slap.webp?v=fed3c221c901"
+    "image": "/assets/cards/cell-games-036-black-face-slap.webp?v=17018b301ac9",
+    "downloadImage": "/assets/cards/downloads/cell-games-036-black-face-slap.webp?v=46b8e113fd43"
   },
   {
     "id": "cell-games-037-black-recovery",
@@ -17900,8 +17900,8 @@ export const catalog = [
     "rules": "Focused energy attack costing 2 stages. DAMAGE: 3 life cards. HIT: Banish the top 10 cards of your opponent's discard pile.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-043-blue-energy-arrow.webp?v=03b438d0f890",
-    "downloadImage": "/assets/cards/downloads/cell-games-043-blue-energy-arrow.webp?v=7c4c41675e23"
+    "image": "/assets/cards/cell-games-043-blue-energy-arrow.webp?v=aafb1cdefb21",
+    "downloadImage": "/assets/cards/downloads/cell-games-043-blue-energy-arrow.webp?v=92eeafa05d3f"
   },
   {
     "id": "cell-games-044-blue-energy-blast",
@@ -19071,8 +19071,8 @@ export const catalog = [
     "rules": "Stops a physical attack. Also stops a physical attack your opponent performs during their next 'Attacker Attacks' phase. Raise your anger 1 level.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-010-blue-forearm-block.webp?v=0d3aea580e5c",
-    "downloadImage": "/assets/cards/downloads/world-games-010-blue-forearm-block.webp?v=c9af84fca651"
+    "image": "/assets/cards/world-games-010-blue-forearm-block.webp?v=137f5788bf49",
+    "downloadImage": "/assets/cards/downloads/world-games-010-blue-forearm-block.webp?v=71aeadbf7bae"
   },
   {
     "id": "world-games-011-blue-right-power-strike",
@@ -19122,8 +19122,8 @@ export const catalog = [
     "rules": "Sensei Deck. Energy attack costing 2 stages. DAMAGE: 5 life cards. If you declared a Tokui Waza and your opponent declared a Red Tokui Waza, raise your anger 2 levels.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-013-blue-thunder-flash.webp?v=1157ae49841c",
-    "downloadImage": "/assets/cards/downloads/world-games-013-blue-thunder-flash.webp?v=14ea32dc4da8"
+    "image": "/assets/cards/world-games-013-blue-thunder-flash.webp?v=444c384b37c6",
+    "downloadImage": "/assets/cards/downloads/world-games-013-blue-thunder-flash.webp?v=b01be1096fbb"
   },
   {
     "id": "world-games-014-goten-s-focused-blast",
@@ -19241,8 +19241,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT +3 stages. HIT: If you declared a Tokui Waza, banish a Setup or Drill in play.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-020-namekian-surprise-attack.webp?v=46170d231344",
-    "downloadImage": "/assets/cards/downloads/world-games-020-namekian-surprise-attack.webp?v=e7ccd10b3cc1"
+    "image": "/assets/cards/world-games-020-namekian-surprise-attack.webp?v=f980970de172",
+    "downloadImage": "/assets/cards/downloads/world-games-020-namekian-surprise-attack.webp?v=3b67d083545e"
   },
   {
     "id": "world-games-021-namekian-throw",
@@ -19360,8 +19360,8 @@ export const catalog = [
     "rules": "ENDURANCE 2. Stops an energy attack. Raise your anger 1 level.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-027-red-energy-defensive-stance.webp?v=a60ef53dd494",
-    "downloadImage": "/assets/cards/downloads/world-games-027-red-energy-defensive-stance.webp?v=9ca2f11156f2"
+    "image": "/assets/cards/world-games-027-red-energy-defensive-stance.webp?v=c2eafe7589a0",
+    "downloadImage": "/assets/cards/downloads/world-games-027-red-energy-defensive-stance.webp?v=447dfeab0423"
   },
   {
     "id": "world-games-028-red-flying-kick",
@@ -19717,8 +19717,8 @@ export const catalog = [
     "rules": "Sensei Deck. Physical attack. DAMAGE: AT +4 stages. If performed against a Majin, discard 1 of your opponent's Drills in play and raise your anger 1 level.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-048-black-videl-s-power-kick.webp?v=991ea1f94e58",
-    "downloadImage": "/assets/cards/downloads/world-games-048-black-videl-s-power-kick.webp?v=0f05186fe9dc"
+    "image": "/assets/cards/world-games-048-black-videl-s-power-kick.webp?v=d67a2928dcdd",
+    "downloadImage": "/assets/cards/downloads/world-games-048-black-videl-s-power-kick.webp?v=49180014d3e5"
   },
   {
     "id": "world-games-049-blue-back-kick",
@@ -19734,8 +19734,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT +3 stages. Raise your anger 1 level. HIT: Stops all energy attacks for the rest of Combat.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-049-blue-back-kick.webp?v=de46118b43de",
-    "downloadImage": "/assets/cards/downloads/world-games-049-blue-back-kick.webp?v=88f1b543fc6a"
+    "image": "/assets/cards/world-games-049-blue-back-kick.webp?v=a618d54db4c4",
+    "downloadImage": "/assets/cards/downloads/world-games-049-blue-back-kick.webp?v=1afe9f77eef4"
   },
   {
     "id": "world-games-050-blue-energy-transformation",
@@ -23454,8 +23454,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT +X stages. X is the number of Common cards in your discard pile, to a maximum of 10.",
     "rarity": "Rare",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-102-megaton-bull-crusher.webp?v=7b3ecfd17102",
-    "downloadImage": "/assets/cards/downloads/cell-games-102-megaton-bull-crusher.webp?v=22f75f8f46e3"
+    "image": "/assets/cards/cell-games-102-megaton-bull-crusher.webp?v=a20914bc2237",
+    "downloadImage": "/assets/cards/downloads/cell-games-102-megaton-bull-crusher.webp?v=eba04b9982d7"
   },
   {
     "id": "cell-games-103-orange-energy-smash",
@@ -23733,8 +23733,8 @@ export const catalog = [
       3000000
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-games-115-cell-jr-1.webp?v=332b433dd30b",
-    "downloadImage": "/assets/cards/downloads/cell-games-115-cell-jr-1.webp?v=b49753694379"
+    "image": "/assets/cards/cell-games-115-cell-jr-1.webp?v=c8c0c0531fe2",
+    "downloadImage": "/assets/cards/downloads/cell-games-115-cell-jr-1.webp?v=b0728b22f99a"
   },
   {
     "id": "cell-games-116-gokus-dragon-ball-quest",
@@ -24133,8 +24133,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-164-gohan-the-champion.webp?v=e11b1c5703f1",
-    "downloadImage": "/assets/cards/downloads/cell-164-gohan-the-champion.webp?v=3e860242a689"
+    "image": "/assets/cards/cell-164-gohan-the-champion.webp?v=fea3e5f0bab6",
+    "downloadImage": "/assets/cards/downloads/cell-164-gohan-the-champion.webp?v=e68266b1cd79"
   },
   {
     "id": "cell-165-gohan-the-swift",
@@ -24507,8 +24507,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-175-trunks-the-mighty.webp?v=30b6d8fc0504",
-    "downloadImage": "/assets/cards/downloads/cell-175-trunks-the-mighty.webp?v=6df21bd30aba"
+    "image": "/assets/cards/cell-175-trunks-the-mighty.webp?v=4f5b3541eeed",
+    "downloadImage": "/assets/cards/downloads/cell-175-trunks-the-mighty.webp?v=cb906628ed0a"
   },
   {
     "id": "cell-176-android-16",
@@ -24771,8 +24771,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-183-android-18-the-model.webp?v=c3d788bac495",
-    "downloadImage": "/assets/cards/downloads/cell-183-android-18-the-model.webp?v=ba66d5051a3f"
+    "image": "/assets/cards/cell-183-android-18-the-model.webp?v=a897cb6c1635",
+    "downloadImage": "/assets/cards/downloads/cell-183-android-18-the-model.webp?v=82a63dfd960c"
   },
   {
     "id": "cell-184-android-18-the-machine",
@@ -25625,8 +25625,8 @@ export const catalog = [
     "rarity": "Promo",
     "rules": "Android 18 only. POWER: Search your Life Deck for 2 Allies and put them into play at their highest stage.",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-p9-looking-good.webp?v=bcdfdddad50f",
-    "downloadImage": "/assets/cards/downloads/cell-p9-looking-good.webp?v=4c1ada926eb8"
+    "image": "/assets/cards/cell-p9-looking-good.webp?v=d2ade30c1171",
+    "downloadImage": "/assets/cards/downloads/cell-p9-looking-good.webp?v=f4f1c6ea949a"
   },
   {
     "id": "cell-p10-piccolos-fist-block",
@@ -25775,8 +25775,8 @@ export const catalog = [
     "rarity": "Promo",
     "rules": "(Limit 1 per deck.) Physical attack. DAMAGE: AT +2 stages and +1 life card per Cell Jr. you have in play.",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-p1-cell-jr-s-flight.webp?v=43a8566e8811",
-    "downloadImage": "/assets/cards/downloads/cell-games-p1-cell-jr-s-flight.webp?v=faf35acf28d8"
+    "image": "/assets/cards/cell-games-p1-cell-jr-s-flight.webp?v=622969c2d8ac",
+    "downloadImage": "/assets/cards/downloads/cell-games-p1-cell-jr-s-flight.webp?v=9311057f0bcd"
   },
   {
     "id": "cell-games-p2-a-father-struggles",
@@ -26022,8 +26022,8 @@ export const catalog = [
     "rarity": "Promo",
     "rules": "Endurance 3. POWER: Search your Life Deck for a Drill and place it in play.",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-pr5-brothers-in-training.webp?v=48aff30c5202",
-    "downloadImage": "/assets/cards/downloads/cell-games-pr5-brothers-in-training.webp?v=cb95c94537e1"
+    "image": "/assets/cards/cell-games-pr5-brothers-in-training.webp?v=4c6be673c878",
+    "downloadImage": "/assets/cards/downloads/cell-games-pr5-brothers-in-training.webp?v=1bebf76d364d"
   },
   {
     "id": "cell-games-pr6-chi-chi-on-the-attack",
