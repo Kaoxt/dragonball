@@ -1339,11 +1339,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-089-dream-chamber-training.webp?v=fbbec8137239",
+    "image": "/assets/cards/saiyan-089-dream-chamber-training.webp?v=e43a24302de6",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-089-dream-chamber-training.webp?v=1a7c35d87bd1",
+    "downloadImage": "/assets/cards/downloads/saiyan-089-dream-chamber-training.webp?v=aad2b093b310",
     "templateVersion": 3
   },
   {
@@ -1707,11 +1707,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-113-krillins-energy-attack.webp?v=20848aa8b326",
+    "image": "/assets/cards/saiyan-113-krillins-energy-attack.webp?v=637608b9837c",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-113-krillins-energy-attack.webp?v=f5138d8cc31b",
+    "downloadImage": "/assets/cards/downloads/saiyan-113-krillins-energy-attack.webp?v=d4e51da0820c",
     "templateVersion": 3
   },
   {
@@ -7713,11 +7713,11 @@ export const catalog = [
     "style": "Red",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-063-red-shattering-leap.webp?v=25d03b56687d",
+    "image": "/assets/cards/trunks-063-red-shattering-leap.webp?v=03dd35c63869",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-63",
-    "downloadImage": "/assets/cards/downloads/trunks-063-red-shattering-leap.webp?v=d48fdfdfb8cb",
+    "downloadImage": "/assets/cards/downloads/trunks-063-red-shattering-leap.webp?v=fb3cecb6f818",
     "rules": "Physical attack. DAMAGE: AT +4 stages. Keep this card in play to use 1 more time this Combat. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3
@@ -9516,11 +9516,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-154-krillin.webp?v=77d51115a5dc",
+    "image": "/assets/cards/trunks-154-krillin.webp?v=f09b45510a91",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-154",
-    "downloadImage": "/assets/cards/downloads/trunks-154-krillin.webp?v=ac8a0d262388",
+    "downloadImage": "/assets/cards/downloads/trunks-154-krillin.webp?v=a757b625b77d",
     "rules": "Energy attack costing 2 stages. DAMAGE: 4 life cards. Lower your opponent's anger 1 level. Raise your anger 1 level.",
     "rarity": "Rare",
     "level": 1,
@@ -13575,8 +13575,8 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-p06-krillin-is-ready.webp?v=432e6037a8f9",
-    "downloadImage": "/assets/cards/downloads/android-p06-krillin-is-ready.webp?v=be66491eeac0",
+    "image": "/assets/cards/android-p06-krillin-is-ready.webp?v=46fd8f55c26f",
+    "downloadImage": "/assets/cards/downloads/android-p06-krillin-is-ready.webp?v=701f05b2b091",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-promo-p6",
@@ -14646,8 +14646,8 @@ export const catalog = [
     "style": "Namekian",
     "set": "Cell Saga",
     "status": "Ready",
-    "image": "/assets/cards/cell-058-namekian-rock-crush.webp?v=e99bdffe38d8",
-    "downloadImage": "/assets/cards/downloads/cell-058-namekian-rock-crush.webp?v=a06bb1521897",
+    "image": "/assets/cards/cell-058-namekian-rock-crush.webp?v=eb65d9d196b3",
+    "downloadImage": "/assets/cards/downloads/cell-058-namekian-rock-crush.webp?v=36506031ce9c",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-58",
@@ -14719,8 +14719,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-62",
     "rules": "Stops a physical attack. Banish the top 10 cards of your opponent's discard pile. Raise your anger 1 level.",
     "rarity": "Uncommon",
-    "image": "/assets/cards/cell-062-red-dodge.webp?v=e824da11f29b",
-    "downloadImage": "/assets/cards/downloads/cell-062-red-dodge.webp?v=56c71c39c61f",
+    "image": "/assets/cards/cell-062-red-dodge.webp?v=efa6d611819e",
+    "downloadImage": "/assets/cards/downloads/cell-062-red-dodge.webp?v=5721b6a9208d",
     "templateVersion": 3
   },
   {
@@ -18540,11 +18540,11 @@ export const catalog = [
     "style": "Red",
     "set": "Cell Games Saga",
     "status": "Ready",
-    "image": "/assets/cards/cell-games-081-red-energy-gathering-drill.webp?v=9a3f676ddea1",
+    "image": "/assets/cards/cell-games-081-red-energy-gathering-drill.webp?v=c0a12990be6f",
     "width": 1060,
     "height": 1484,
     "source": "https://retrotcg.net/games/dragon-ball-z-ccg-tcg/cell-games-saga/252888",
-    "downloadImage": "/assets/cards/downloads/cell-games-081-red-energy-gathering-drill.webp?v=e477da2e19c9",
+    "downloadImage": "/assets/cards/downloads/cell-games-081-red-energy-gathering-drill.webp?v=3902bf27f195",
     "rules": "Defense Shield: Stops the first unstopped energy attack against you each Combat.",
     "rarity": "Uncommon",
     "templateVersion": 3
@@ -18597,8 +18597,8 @@ export const catalog = [
     "rules": "Focused physical attack. DAMAGE: AT +1 stage. HIT: Raise your anger 2 levels.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-084-red-overhand-slash.webp?v=5979f6ae5a45",
-    "downloadImage": "/assets/cards/downloads/cell-games-084-red-overhand-slash.webp?v=b5231b683e9e"
+    "image": "/assets/cards/cell-games-084-red-overhand-slash.webp?v=f5d2cbbd74ab",
+    "downloadImage": "/assets/cards/downloads/cell-games-084-red-overhand-slash.webp?v=d9e2ae3092ec"
   },
   {
     "id": "cell-games-085-red-power-punch",
@@ -20600,8 +20600,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-099-krillin-the-father.webp?v=7f9c1f7efdb5",
-    "downloadImage": "/assets/cards/downloads/world-games-099-krillin-the-father.webp?v=3329a5f9b545"
+    "image": "/assets/cards/world-games-099-krillin-the-father.webp?v=044f19e9134c",
+    "downloadImage": "/assets/cards/downloads/world-games-099-krillin-the-father.webp?v=dcd8993e2df8"
   },
   {
     "id": "world-games-100-red-light-jab",
@@ -25718,8 +25718,8 @@ export const catalog = [
     "rarity": "Promo",
     "rules": "Villains only. POWER: If Cell is anywhere in play, search your Life Deck for 3 Allies and place them in play at 5 stages above 0.",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-pr4-theyre-all-there.webp?v=ef60a67d69bb",
-    "downloadImage": "/assets/cards/downloads/cell-pr4-theyre-all-there.webp?v=598db98c7c86"
+    "image": "/assets/cards/cell-pr4-theyre-all-there.webp?v=15acfb55104e",
+    "downloadImage": "/assets/cards/downloads/cell-pr4-theyre-all-there.webp?v=c6e0f24c31d5"
   },
   {
     "id": "cell-pr5-heroes-battleground",
@@ -29304,8 +29304,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "legality": "not_banned_in_checked_crd",
-    "image": "/assets/cards/majin-buu-011-energy-gathering.webp?v=144684832f83",
-    "downloadImage": "/assets/cards/downloads/majin-buu-011-energy-gathering.webp?v=bd9632ac0f76"
+    "image": "/assets/cards/majin-buu-011-energy-gathering.webp?v=74d5d7438663",
+    "downloadImage": "/assets/cards/downloads/majin-buu-011-energy-gathering.webp?v=b8753841d991"
   },
   {
     "id": "majin-buu-012-focused-sword-strike",
@@ -29682,8 +29682,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "legality": "not_banned_in_checked_crd",
-    "image": "/assets/cards/majin-buu-033-saiyan-hand-swipe.webp?v=090100f30dcc",
-    "downloadImage": "/assets/cards/downloads/majin-buu-033-saiyan-hand-swipe.webp?v=e35494e79c7c"
+    "image": "/assets/cards/majin-buu-033-saiyan-hand-swipe.webp?v=69115560ab16",
+    "downloadImage": "/assets/cards/downloads/majin-buu-033-saiyan-hand-swipe.webp?v=4fd7d335712e"
   },
   {
     "id": "majin-buu-034-saiyan-snap-kick",
@@ -38821,8 +38821,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-057-majin-buu-s-backstabbing-kick.webp?v=f091e7f67a1e",
-    "downloadImage": "/assets/cards/downloads/kid-buu-057-majin-buu-s-backstabbing-kick.webp?v=aae5fc917e71"
+    "image": "/assets/cards/kid-buu-057-majin-buu-s-backstabbing-kick.webp?v=810ebb342795",
+    "downloadImage": "/assets/cards/downloads/kid-buu-057-majin-buu-s-backstabbing-kick.webp?v=6e608b586130"
   },
   {
     "id": "kid-buu-058-majin-dabura-the-redeemed",
@@ -41742,8 +41742,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-saga-previews-06-devastation-drill.webp?v=b66eceafd42f",
-    "downloadImage": "/assets/cards/downloads/kid-buu-saga-previews-06-devastation-drill.webp?v=031d75a9bed5",
+    "image": "/assets/cards/kid-buu-saga-previews-06-devastation-drill.webp?v=cb38e4df6279",
+    "downloadImage": "/assets/cards/downloads/kid-buu-saga-previews-06-devastation-drill.webp?v=c85f0b20db5a",
     "rarityStars": 5
   },
   {
@@ -46858,8 +46858,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-005-saiyan-soaring-swerve.webp?v=79cd561d5cc3",
-    "downloadImage": "/assets/cards/downloads/baby-005-saiyan-soaring-swerve.webp?v=13b4e390430f",
+    "image": "/assets/cards/baby-005-saiyan-soaring-swerve.webp?v=5026d3324c6d",
+    "downloadImage": "/assets/cards/downloads/baby-005-saiyan-soaring-swerve.webp?v=d6b65f260146",
     "starburst": true
   },
   {
@@ -49488,8 +49488,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-063-orange-wrist-interception.webp?v=918eb1de9e59",
-    "downloadImage": "/assets/cards/downloads/baby-063-orange-wrist-interception.webp?v=5f67a337c6ee",
+    "image": "/assets/cards/baby-063-orange-wrist-interception.webp?v=f9db62aad4a8",
+    "downloadImage": "/assets/cards/downloads/baby-063-orange-wrist-interception.webp?v=280626143185",
     "starburst": true
   },
   {
@@ -54430,8 +54430,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-159-road-rage.webp?v=282afd0f1358",
-    "downloadImage": "/assets/cards/downloads/baby-159-road-rage.webp?v=27b6fb979ab4"
+    "image": "/assets/cards/baby-159-road-rage.webp?v=7fe6a543860d",
+    "downloadImage": "/assets/cards/downloads/baby-159-road-rage.webp?v=5ee25a5f2995"
   },
   {
     "id": "baby-160-saiyan-agile-swerve",
@@ -80351,8 +80351,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-094-black-brace.webp?v=d53883b6c949",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-094-black-brace.webp?v=e5f2e28e25d8",
+    "image": "/assets/cards/shadow-dragon-094-black-brace.webp?v=a69cf71a9920",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-094-black-brace.webp?v=a62a769c791e",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -83977,8 +83977,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-165-vegeta-super-saiyan-4.webp?v=fb7adfec3e18",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-165-vegeta-super-saiyan-4.webp?v=2f94ee751b6d",
+    "image": "/assets/cards/shadow-dragon-165-vegeta-super-saiyan-4.webp?v=0cde5b481b23",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-165-vegeta-super-saiyan-4.webp?v=c4e1b8e20b7e",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -101011,8 +101011,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-116-blue-trunks-energy-discharge.webp?v=77cbfa3c5f60",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-116-blue-trunks-energy-discharge.webp?v=861b2e35f0c7",
+    "image": "/assets/cards/lost-episodes-116-blue-trunks-energy-discharge.webp?v=47a7b3799e5d",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-116-blue-trunks-energy-discharge.webp?v=cdd8a0f67f5b",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -105070,8 +105070,8 @@ export const catalog = [
     "rarity": "Promo",
     "rarityStars": 2,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-op41-what-the-heck.webp?v=2e1800fa0973",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-op41-what-the-heck.webp?v=4047839ccfc7",
+    "image": "/assets/cards/shadow-dragon-op41-what-the-heck.webp?v=642617e4df3c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-op41-what-the-heck.webp?v=3c6fe3a1e2c0",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -108698,8 +108698,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "Use the seven personalities listed in the Expanded CRD and ignore your MP's level when placing the card.",
-    "image": "/assets/cards/league-l2-line-up.webp?v=c81b8e450906",
-    "downloadImage": "/assets/cards/downloads/league-l2-line-up.webp?v=200ba0db7196",
+    "image": "/assets/cards/league-l2-line-up.webp?v=48c6290168ef",
+    "downloadImage": "/assets/cards/downloads/league-l2-line-up.webp?v=3c193a3b026c",
     "game": "Dragon Ball Z"
   },
   {
@@ -109787,8 +109787,8 @@ export const catalog = [
     ],
     "crd": "End Combat. The extra card can be kept during this turn's Rejuvenation Step.",
     "endurance": 2,
-    "image": "/assets/cards/league-l6-5-gone-fishin.webp?v=193ecc2668c8",
-    "downloadImage": "/assets/cards/downloads/league-l6-5-gone-fishin.webp?v=b8ff99f8488d",
+    "image": "/assets/cards/league-l6-5-gone-fishin.webp?v=4448b9eb51d7",
+    "downloadImage": "/assets/cards/downloads/league-l6-5-gone-fishin.webp?v=44228b6851d0",
     "game": "Dragon Ball Z"
   },
   {
@@ -110254,8 +110254,8 @@ export const catalog = [
     "rarity": "Promo",
     "rarityStars": 2,
     "status": "Ready",
-    "image": "/assets/cards/super-17-p2-pan-s-stomach-puncture.webp?v=466b79483825",
-    "downloadImage": "/assets/cards/downloads/super-17-p2-pan-s-stomach-puncture.webp?v=d0cac764e41b",
+    "image": "/assets/cards/super-17-p2-pan-s-stomach-puncture.webp?v=f34ddd71f3b6",
+    "downloadImage": "/assets/cards/downloads/super-17-p2-pan-s-stomach-puncture.webp?v=b71d47ed3b39",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,

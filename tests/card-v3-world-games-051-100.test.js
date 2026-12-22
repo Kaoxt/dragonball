@@ -1,3 +1,4 @@
+import {beforeArtworkQC,preQCCatalog} from './helpers/pre-artwork-qc.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -12,6 +13,7 @@ import {powerChart} from '../public/personality-power.js';
 const base='tools/card-corrections/v3-world-games-051-100/';
 const read=p=>JSON.parse(fs.readFileSync(base+p,'utf8'));
 const release=read('release.json'),audit=read('audit.json'),data=read('cards.json');
+const historicalCards=preQCCatalog();
 const cards=catalog.filter(c=>c.set==='World Games Saga'&&Number(c.number)>=51&&Number(c.number)<=100);
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const expected=Array.from({length:50},(_,i)=>i+51);
@@ -27,10 +29,10 @@ test('all 50 ready cards are added without changing the existing catalog entries
 
 test('all native sources, shared assets and 100 actual exports match reviewed hashes',()=>{
  for(const row of audit){
-  const c=cards.find(c=>c.id===row.id);assert.ok(c);
+  const c=historicalCards.find(c=>c.id===row.id);assert.ok(c);
   for(const a of [{path:row.native_source_path,sha256:row.native_source_sha256},...row.assets])assert.equal(hash(fs.readFileSync(a.path)),a.sha256,a.path);
   for(const e of row.exports){
-   const bytes=fs.readFileSync(e.path);assert.equal(hash(bytes),e.after_sha256);assert.equal(bytes.toString('ascii',0,4),'RIFF');assert.equal(bytes.toString('ascii',8,12),'WEBP');
+   const bytes=beforeArtworkQC(e.path);assert.equal(hash(bytes),e.after_sha256);assert.equal(bytes.toString('ascii',0,4),'RIFF');assert.equal(bytes.toString('ascii',8,12),'WEBP');
    assert.equal(c[e.field],e.path.replace(/^public/,'')+'?v='+e.after_sha256.slice(0,12));assert.deepEqual(e.size,[c.width*(e.field==='image'?1:2),c.height*(e.field==='image'?1:2)]);
   }
  }

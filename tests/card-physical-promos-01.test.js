@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
@@ -93,7 +94,7 @@ test('all 100 display and download files match the original lossless exports', (
     for (const [field, dir, scale] of [['image', '', 1], ['downloadImage', 'downloads/', 2]]) {
       const path = '/assets/cards/' + dir + card.id + '.webp';
       assert.equal(card[field], path + '?v=' + row[field].slice(0, 12));
-      const bytes = readFileSync('public' + path);
+      const bytes = beforeArtworkQC('public' + path);
       assert.equal(beforeKidBuuLogoHash(bytes), row[field], path);
       assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
       assert.equal(bytes[20], 47);

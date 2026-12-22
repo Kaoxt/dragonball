@@ -1,3 +1,5 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
+import {catalog as currentQCCatalog} from '../public/cards/catalog.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -44,7 +46,7 @@ test('all new native sources, linked artwork and 44 lossless exports have verifi
   }
   const land=card.type==='Battleground';
   for(const e of row.exports){
-   const bytes=fs.readFileSync(e.path);assert.equal(hash(bytes),e.sha256,e.path);
+   const bytes=beforeArtworkQC(e.path);assert.equal(hash(bytes),e.sha256,e.path);
    assert.equal(bytes.toString('ascii',0,4),'RIFF');assert.equal(bytes.toString('ascii',8,12),'WEBP');
    assert.equal(bytes.toString('ascii',12,16),'VP8L');assert.equal(bytes[20],0x2f);
    const bits=bytes.readUInt32LE(21),size=[(bits&0x3fff)+1,((bits>>>14)&0x3fff)+1];
@@ -74,7 +76,7 @@ test('new routes resolve with either case of the card number and the correct soc
  for(const card of cards){
   const url=cardPath(card);assert.equal(cardFromPath(url.slice(0,url.lastIndexOf('/')+1)+card.number,catalog),card);
   const response=await cardPage(new Request('https://dragonballocg.com'+url),assets);
-  assert.equal(response.status,200);assert.ok((await response.text()).includes(card.image));
+  assert.equal(response.status,200);assert.ok((await response.text()).includes(currentQCCatalog.find(c=>c.id===card.id).image));
  }
 });
 
