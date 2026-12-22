@@ -354,7 +354,7 @@
     "before_file": "tools/card-corrections/artwork-qc/batches/A/before/public/cards/catalog.js.gz",
     "before_encoding": "gzip",
     "before_sha256": "c0c2b1539dce77f29b8d0137a06752277f9c4a6732e6a57eb8d960e88629e6ce",
-    "after_sha256": "164eba516428286973a8b78dbfab2dbab103a1f4c7a3a565144e60745c6b120b"
+    "after_sha256": "f94cbf45f94debf555f01396916a01af09ccccd041470afdf4a2bed167848e95"
   },
   {
     "path": "public/ultra-rare-profiles.js",
@@ -14712,5 +14712,355 @@
     "before_encoding": "raw",
     "before_sha256": "e1fcf642b588953413d2c12bedc6f73d8720b2a504c90ac3114c3948d61f3652",
     "after_sha256": "57278f7ee1cbae007bce57bcc79eb27aff24e4b1bebdfe90b3e7b3890e428dc1"
+  },
+  {
+    "path": "public/assets/cards/downloads/fusion-p9-orange-power-point.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/fusion-p9-orange-power-point.webp",
+    "before_encoding": "raw",
+    "before_sha256": "08577a6f89bdb50f2630c3b80832ac35c9366335662610dd68d3207a5f14321a",
+    "after_sha256": "900059c8f7c54027dd3e677102f27505ef98e9d218ef1cee444706ab731b65f0"
+  },
+  {
+    "path": "public/assets/cards/fusion-p9-orange-power-point.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/fusion-p9-orange-power-point.webp",
+    "before_encoding": "raw",
+    "before_sha256": "32a2c2d3be394de21baa9ebf03498a79ac4eaadeb96163fad0e105a58f0e288a",
+    "after_sha256": "0c39e4481d4abe620bdee0adedbdf0aa03063ddac8f15b6b16fc71bd2f6fb020"
+  },
+  {
+    "path": "public/assets/cards/downloads/kid-buu-012-blue-stretch-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/kid-buu-012-blue-stretch-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "aee0b0e230d8af8ea4f796779f0a41c1563084edce57b1726b3c0b4ad1e80de2",
+    "after_sha256": "353c4225564269783f9ea8d4713a5cb28237c30eab025549ba9ad3f7e3aef108"
+  },
+  {
+    "path": "public/assets/cards/kid-buu-012-blue-stretch-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/kid-buu-012-blue-stretch-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "34ab7ff13a18d0836705fac5c5f97f36ce6cc431343a403bedab484e005748e8",
+    "after_sha256": "e33b54a5b09d3e9c74830de4b062a25fc4888371887208be1c486cf56c2bcd77"
+  },
+  {
+    "path": "public/assets/cards/downloads/kid-buu-030-stupendous-strike.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/kid-buu-030-stupendous-strike.webp",
+    "before_encoding": "raw",
+    "before_sha256": "668e86db717895a34db38e5145f2e5c3895c17a9ffa86e1ca1c54604a3ceb3b4",
+    "after_sha256": "70a1d59a5dba50ca7f30d575879814e1110759011c44080c97c5372074949a3f"
+  },
+  {
+    "path": "public/assets/cards/kid-buu-030-stupendous-strike.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/kid-buu-030-stupendous-strike.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0118a19241e46adfe5baadc37e631225a37c58dec00a02da96877bc34cd55360",
+    "after_sha256": "d75240165db68208939400bfcfea71cd71fad5344b32d2e138726eb97ab6f223"
+  },
+  {
+    "path": "public/assets/cards/downloads/kid-buu-042-blue-face-crunch.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/kid-buu-042-blue-face-crunch.webp",
+    "before_encoding": "raw",
+    "before_sha256": "486c128200c80f77e72f8f7e9a07b09958f23eed05642ceafa4c26981afc1b21",
+    "after_sha256": "9cd141248bd9bb45d4faadb2e87672b607a6d04f245ccd851109b6becb99a4c1"
+  },
+  {
+    "path": "public/assets/cards/kid-buu-042-blue-face-crunch.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/kid-buu-042-blue-face-crunch.webp",
+    "before_encoding": "raw",
+    "before_sha256": "9720958d66179c5ecd53b6dd50eadd443ad211f8a066ad65e9dd968edaab33c6",
+    "after_sha256": "98b6963445992d8664600f92be3da395d475a9b1a66ed75e8b1ec2ae1f34ca88"
+  },
+  {
+    "path": "public/assets/cards/downloads/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f9c9cadfd5c73842a740cfbeefe4f5b60639d145566baffc4ee0214384c49d47",
+    "after_sha256": "e4bd16a42a4517bfc0bef5488034cc35d0c232c17b5d9e9067d12efbdd1b25f7"
+  },
+  {
+    "path": "public/assets/cards/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ab2a7fb9a738138f92b2cd4939ea3420a05957246c81f36fed29da740d5aebe0",
+    "after_sha256": "b2ccfe7e8ec65c9d604d8fed88d5595e6ef64426a56b6fe17d83d908d75ce7e5"
+  },
+  {
+    "path": "public/assets/cards/downloads/kid-buu-061-orange-carnage.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/kid-buu-061-orange-carnage.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ca326d26057ec7c721bfef2aadebf78cdbc4bba6d41740c977bd6be8b244928d",
+    "after_sha256": "a228de08b3a3808ec5f830a0f79c5121031806f727a2fc3f2c3aea9aa7fc99ed"
+  },
+  {
+    "path": "public/assets/cards/kid-buu-061-orange-carnage.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/kid-buu-061-orange-carnage.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6fac333ac55353cf402ad1c38df232ce0da2ae18e145acf2c9bb6b87482abcac",
+    "after_sha256": "47293e5cd4e04aea1225c765820a48c36e7c91c8f3dec80515acadc85eab0512"
+  },
+  {
+    "path": "public/assets/cards/downloads/kid-buu-072-red-aerial-force.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/kid-buu-072-red-aerial-force.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ee09903f64ed13127490e9e31514747b6078489b40f9a513c90e35e1995842b2",
+    "after_sha256": "5e68f57014cb60cdf106f41f097fdd54d21927dcb919cd2937d05487d06f0089"
+  },
+  {
+    "path": "public/assets/cards/kid-buu-072-red-aerial-force.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/kid-buu-072-red-aerial-force.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f72fa7a01c09feafc14a0339d44c28cac7d1b188da4e2192d656f1c8622cdcc5",
+    "after_sha256": "82badfa924b9d64c88df1cc19ef4f1e5b3a4a6c5b55ab80e9687c8624d59fa29"
+  },
+  {
+    "path": "public/assets/cards/downloads/kid-buu-087-uub-the-quick-learner.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/kid-buu-087-uub-the-quick-learner.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ada6e0b7d3bc9a59ef6b6e4e953e6a80da4ed15ca46b732803b7b800ac39ce45",
+    "after_sha256": "288a315563e7320c6754a6090806aba3d4ca274546abae11c0d5e77a90293327"
+  },
+  {
+    "path": "public/assets/cards/kid-buu-087-uub-the-quick-learner.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/kid-buu-087-uub-the-quick-learner.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d8a7212e6bfc3bfe0ab3f388170ce6dba5429d76b640a3eff97aedacbe2e1075",
+    "after_sha256": "5c63c845bf58c421f413cc888033fb338f59f1cb9339530aeb744e33a0d0d4f2"
+  },
+  {
+    "path": "public/assets/cards/downloads/kid-buu-090-welcome-home-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/kid-buu-090-welcome-home-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d1c9f68a13dc424f63008200d83e8411de6073cdbfe893fd999b7b4e76920e8e",
+    "after_sha256": "afafdf4a57c43ea02e4c1306ba2b0a5e4cd02a9e9bbeab0fc4aefa6a5a6fd113"
+  },
+  {
+    "path": "public/assets/cards/kid-buu-090-welcome-home-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/kid-buu-090-welcome-home-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "af8d779871ca9da9cf410ab1ea3c9e9b4002c640a5e5d756af7cf23e37beff1b",
+    "after_sha256": "17c0b46ffba607e8b6bd12e5b7251eed879ff7f96771e860085bd7a4f08bb262"
+  },
+  {
+    "path": "public/assets/cards/downloads/kid-buu-099-blue-reverse.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/kid-buu-099-blue-reverse.webp",
+    "before_encoding": "raw",
+    "before_sha256": "77dc05155ff51615a96dfcae2225123bd67f8c729d4cd731b981634565b90eac",
+    "after_sha256": "e404cacd4493f43545498c14c2586c7c42fbc42ef0b4b2720279add7e406aa82"
+  },
+  {
+    "path": "public/assets/cards/kid-buu-099-blue-reverse.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/kid-buu-099-blue-reverse.webp",
+    "before_encoding": "raw",
+    "before_sha256": "12cd8fbc6347c2257214f3103dc8780b8d8c32e41e77b129986d5371487ee1a4",
+    "after_sha256": "812303fbad863a729e845049489a199baeb527a1b6b4aa07f08b88dca4d2c404"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-002-goku-s-finger-throw.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/baby-002-goku-s-finger-throw.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1f2615e336e85c8be1c78ce37ee66f39f244d2fd3f5b995e4835c0d3f375f7e5",
+    "after_sha256": "9040a9a67ace430ff3b6efec3ae7b58120749c7f423ef1e4902d8d8fbcd6c32c"
+  },
+  {
+    "path": "public/assets/cards/baby-002-goku-s-finger-throw.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/baby-002-goku-s-finger-throw.webp",
+    "before_encoding": "raw",
+    "before_sha256": "2f955fcf3a6b9f9fed3848878b81a1f7f00cd0cc2d277facb12bb6e1624c7db4",
+    "after_sha256": "3c943a5185c3d531b5b220e5b71c35aaa4cf3f97f2f37eb609fb6df80ceed706"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-008-blue-concentrated-blast.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/baby-008-blue-concentrated-blast.webp",
+    "before_encoding": "raw",
+    "before_sha256": "237465192e8e1e6f530b5a56afa7bf1d9f9e210969e3cdea5c7888b2f6276b2d",
+    "after_sha256": "8b420982963dc184f0fab9b471657249bc190bade4389145f79bf447ec7aa013"
+  },
+  {
+    "path": "public/assets/cards/baby-008-blue-concentrated-blast.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/baby-008-blue-concentrated-blast.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c4fbcc6b4607b2d4bd688b6ff1bee2cdb17625a1e54e24eff47bb1f6dfdcc71b",
+    "after_sha256": "24525822719632aab1ec6fe9606b01aa4f1029bcac703f2f161f0d533248747a"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-010-baby-vegeta-s-immobile-defense.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/baby-010-baby-vegeta-s-immobile-defense.webp",
+    "before_encoding": "raw",
+    "before_sha256": "93f91769dfcf2bef6217d6f2f39387eb4bb8a7d0f279e903a23f1d55737bbbc7",
+    "after_sha256": "f78b176d5d5f24e68de0885da9eeee2e2c2eb8eaddf501373af2c24d690a2736"
+  },
+  {
+    "path": "public/assets/cards/baby-010-baby-vegeta-s-immobile-defense.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/baby-010-baby-vegeta-s-immobile-defense.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8ecc6b8a5162e1c7e13031b56732ef840c53c91ed6cddc2eb064c3a4a58c6501",
+    "after_sha256": "adbb91d37f40fc86d7d7e9213d7987082ec5f9d662ccf007701bb3fd4105db02"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-011-baby-vegeta-s-viciousness.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/baby-011-baby-vegeta-s-viciousness.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6cf3e3d156f3f94a45b5c00ed52d065e1f1bab0bd387a47b8b1fe8570b036305",
+    "after_sha256": "310aeed9cf6adee68cff7e4ae15bd0894d97aa462dfcc77f5a9d724f55d64df8"
+  },
+  {
+    "path": "public/assets/cards/baby-011-baby-vegeta-s-viciousness.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/baby-011-baby-vegeta-s-viciousness.webp",
+    "before_encoding": "raw",
+    "before_sha256": "25b350f7f1dd6f4b2ff6db69c05af788f89fbfb1083e8e3c06e8db3f847c16aa",
+    "after_sha256": "6cdc751ee49f906d4bfba9efa4dcda8b02aee360da21561f211cbfbc6872d04c"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-031-blue-fallback.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/baby-031-blue-fallback.webp",
+    "before_encoding": "raw",
+    "before_sha256": "797699800352b58e7ea1ee497c72ec17f6ce891efe1bf8ce52cdab35adeb17ef",
+    "after_sha256": "e61022a7e52dc1234324441a30471ea84eadec45d4a3a73f4c7884e160c3c49f"
+  },
+  {
+    "path": "public/assets/cards/baby-031-blue-fallback.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/baby-031-blue-fallback.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8f63cc07dbf2d568b9a8234fbe81cd3e1716171ba24760c1f16bcfc73a448569",
+    "after_sha256": "291887a4b34d1d52a93548263d9ee27617fa5a77d196834ea0439e4b68533b29"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-035-blue-hand-clasp.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/baby-035-blue-hand-clasp.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c96d317a6c8b9d21d462cde65ac31fdc0a2623dab6e28c5b4ed0c86c36f03b09",
+    "after_sha256": "cdbe2048bb629834d1b247a00390d4087b4c8cdca42e48496fe5d574e53339a8"
+  },
+  {
+    "path": "public/assets/cards/baby-035-blue-hand-clasp.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/baby-035-blue-hand-clasp.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e3a1a25760f863530f03a10f96f290ef403f4df63a8d4e308ed23e7b93342ab6",
+    "after_sha256": "87d1a0c6740b9c2f19bdcff09a86cc275fbecc19a1f1e4c1802c8789fff2ce87"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-036-blue-ki-burst.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/baby-036-blue-ki-burst.webp",
+    "before_encoding": "raw",
+    "before_sha256": "fed30682aed89ff4dc53c1d68c782779054833989e1bf8cbf4b092cf27934102",
+    "after_sha256": "ca331f3f661c9a9f07eef675f01acf4d4736103542225c191ba9366f6abe38f3"
+  },
+  {
+    "path": "public/assets/cards/baby-036-blue-ki-burst.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/baby-036-blue-ki-burst.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5f9aa1572f2eea43ee332320b6ef35e9ec1d3bec888a49232a427645119531a4",
+    "after_sha256": "1af1f2ff7cda4648db616c1ba4c7d0469d733f16e3317a3e840959728181c780"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-040-elevation.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/baby-040-elevation.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3d7bb634826ff53dfb592f546002adfa7829f9980ccbcd65cb7472673232a3c4",
+    "after_sha256": "9cd6689a4683e1f26fb2f77cbdd34ae3c53ed29c091b7071b00485b9cf89a75d"
+  },
+  {
+    "path": "public/assets/cards/baby-040-elevation.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/baby-040-elevation.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1d0c1716abf90c202fa725b5d2099570091960a1f245758b9c159fed6f848ffc",
+    "after_sha256": "91545751c45c442cc7b82cd140a944ee66987d96512329070dd4aa74507e4689"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-044-general-rilldo-s-rocket-punch.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/baby-044-general-rilldo-s-rocket-punch.webp",
+    "before_encoding": "raw",
+    "before_sha256": "49b721b26a8a2de6a25e435f58d9151fd88779c18b60279e9758040071d5ab5a",
+    "after_sha256": "19f9a41116fa5af966f7577c82829949631d988a2350f788c5b4162b2458edc7"
+  },
+  {
+    "path": "public/assets/cards/baby-044-general-rilldo-s-rocket-punch.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/baby-044-general-rilldo-s-rocket-punch.webp",
+    "before_encoding": "raw",
+    "before_sha256": "507f1f8c5ea7cbc1e800833d95467485539f83e965dc37040a3d618ee3aad16e",
+    "after_sha256": "d58980e6c2f5ce56ef900210e60b87673fd891b504891f6a6a0d9ce7e6ff0b27"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-046-goku-s-chin-break.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/baby-046-goku-s-chin-break.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a20379e2dc2b58eacbf9e4c7d8bf9196c320a542a84d59305adf3185e1e4cf52",
+    "after_sha256": "91a3184d85293361e0938f1ef235fe4234328c5af47ddd30adfb98541f4a046a"
+  },
+  {
+    "path": "public/assets/cards/baby-046-goku-s-chin-break.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/baby-046-goku-s-chin-break.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0c7abda67e89dcfea076515bd9fd59bea1d62659a833184b82b9e575ab948ade",
+    "after_sha256": "a606ed918cf4e4e9718a0c58da58a8ad1fda140a659b1b14706d6c7f63b540b8"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-059-orange-scolding.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/baby-059-orange-scolding.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7c2b048fdb52ea90b0cd47aa3dd547ba5f5767c5a41880f22911ed7ea5da3292",
+    "after_sha256": "da908453d8f1b8112e1f5337619de43ba74543bde86b3220347408da4a326f3d"
+  },
+  {
+    "path": "public/assets/cards/baby-059-orange-scolding.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/baby-059-orange-scolding.webp",
+    "before_encoding": "raw",
+    "before_sha256": "9b7af06e8b1dba83092943f10bb7ab9ebb11c1287af837a913984223cf668b72",
+    "after_sha256": "bf747b520bc29fbb046dd3559db2c22e61810cb2f6f6c128117f510609000e6c"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-060-orange-soaring-evasion.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/baby-060-orange-soaring-evasion.webp",
+    "before_encoding": "raw",
+    "before_sha256": "07f98e8f026fdca4c36c1763e283b57b6b697b34c14ffb9046583f29265bd2fe",
+    "after_sha256": "c1f5758ac87984f1946979ec99077f86e9ccb438324110b2919d3a7195424b1b"
+  },
+  {
+    "path": "public/assets/cards/baby-060-orange-soaring-evasion.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/baby-060-orange-soaring-evasion.webp",
+    "before_encoding": "raw",
+    "before_sha256": "953846e59534f816449ce05c42ab670e981d1ea2e24f18c0b3e5e515dfe5ca15",
+    "after_sha256": "f3edf5ecc3420fc71346f08a75b1a34672e245568d9b6946aa19f4de2cb85fd2"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-069-red-crippler.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/baby-069-red-crippler.webp",
+    "before_encoding": "raw",
+    "before_sha256": "dc795cc78c42df45ecda9d7b58cf390d9fa6bddbd29af1652581cc1d1f06c716",
+    "after_sha256": "e3a8deeebce19c912eb7f6a8668d782a4b023f4801eae6289df6ae3b1c4af9b9"
+  },
+  {
+    "path": "public/assets/cards/baby-069-red-crippler.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/baby-069-red-crippler.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f9a0572c57d7244ef982b1887e10f596600ba9d3c6645515bdabce88d2ccd940",
+    "after_sha256": "4292bc2cf09f19c6b6a8241369164b8a38c3005e34b22b03dcee85ec8cf0cd02"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-071-red-erratic-flutter.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/baby-071-red-erratic-flutter.webp",
+    "before_encoding": "raw",
+    "before_sha256": "fd44bd9a15d56e04bdb3f7805982ed67c75a1597842bb8d747f3a19ebbafc049",
+    "after_sha256": "8c4b03c343be91bc4323cd78914ded09fa11fe858950b4ff7bf947fc5139705f"
+  },
+  {
+    "path": "public/assets/cards/baby-071-red-erratic-flutter.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/baby-071-red-erratic-flutter.webp",
+    "before_encoding": "raw",
+    "before_sha256": "18cad93c910b12638b9aa7785bca0c78294b5fd1548361a9eced58201ff895fa",
+    "after_sha256": "240a4ad085fecf111cfa78fab802d54ef6bbdc1b70c3d9032aa85c9a4a1195ea"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-072-red-headbutt.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/downloads/baby-072-red-headbutt.webp",
+    "before_encoding": "raw",
+    "before_sha256": "339948bcb7f24cd13e9b0862ea7a1c0d69082105ee7147283e9299ad760e69f9",
+    "after_sha256": "c0f23f43e57d85da8dafd51b8992a09a1581c2077931a22bbb32c3a292e1d6b3"
+  },
+  {
+    "path": "public/assets/cards/baby-072-red-headbutt.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AQ/before/public/assets/cards/baby-072-red-headbutt.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6dee2f773dab0ca7d46bba624378aa4ce534cd775f979dd95e35ecf2262ca4ca",
+    "after_sha256": "96501dd3e3e3198bdd9bfacbae02e8e1873aac894af04fdf2560dd2715afeef7"
   }
 ]

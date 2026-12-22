@@ -37660,8 +37660,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Fusion Saga Promos",
-    "image": "/assets/cards/fusion-p9-orange-power-point.webp?v=32a2c2d3be39",
-    "downloadImage": "/assets/cards/downloads/fusion-p9-orange-power-point.webp?v=08577a6f89bd"
+    "image": "/assets/cards/fusion-p9-orange-power-point.webp?v=0c39e4481d4a",
+    "downloadImage": "/assets/cards/downloads/fusion-p9-orange-power-point.webp?v=900059c8f7c5"
   },
   {
     "id": "fusion-p10-taking-a-break",
@@ -37895,8 +37895,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-012-blue-stretch-kick.webp?v=34ab7ff13a18",
-    "downloadImage": "/assets/cards/downloads/kid-buu-012-blue-stretch-kick.webp?v=aee0b0e230d8"
+    "image": "/assets/cards/kid-buu-012-blue-stretch-kick.webp?v=e33b54a5b09d",
+    "downloadImage": "/assets/cards/downloads/kid-buu-012-blue-stretch-kick.webp?v=353c42255642"
   },
   {
     "id": "kid-buu-013-fierce-left-kick",
@@ -38219,8 +38219,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-030-stupendous-strike.webp?v=0118a19241e4",
-    "downloadImage": "/assets/cards/downloads/kid-buu-030-stupendous-strike.webp?v=668e86db7178"
+    "image": "/assets/cards/kid-buu-030-stupendous-strike.webp?v=d75240165db6",
+    "downloadImage": "/assets/cards/downloads/kid-buu-030-stupendous-strike.webp?v=70a1d59a5dba"
   },
   {
     "id": "kid-buu-031-the-help-of-earth",
@@ -38451,8 +38451,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-042-blue-face-crunch.webp?v=9720958d6617",
-    "downloadImage": "/assets/cards/downloads/kid-buu-042-blue-face-crunch.webp?v=486c128200c8"
+    "image": "/assets/cards/kid-buu-042-blue-face-crunch.webp?v=98b696344599",
+    "downloadImage": "/assets/cards/downloads/kid-buu-042-blue-face-crunch.webp?v=9cd141248bd9"
   },
   {
     "id": "kid-buu-043-blue-impulse",
@@ -38873,8 +38873,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp?v=ab2a7fb9a738",
-    "downloadImage": "/assets/cards/downloads/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp?v=f9c9cadfd5c7"
+    "image": "/assets/cards/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp?v=b2ccfe7e8ec6",
+    "downloadImage": "/assets/cards/downloads/kid-buu-059-massacre-of-the-billions-and-millions-of-bountiful-mini-bitty-maliciously-baneful-majin-buus.webp?v=e4bd16a42a45"
   },
   {
     "id": "kid-buu-060-masterful-moves",
@@ -38909,8 +38909,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-061-orange-carnage.webp?v=6fac333ac553",
-    "downloadImage": "/assets/cards/downloads/kid-buu-061-orange-carnage.webp?v=ca326d26057e"
+    "image": "/assets/cards/kid-buu-061-orange-carnage.webp?v=47293e5cd4e0",
+    "downloadImage": "/assets/cards/downloads/kid-buu-061-orange-carnage.webp?v=a228de08b3a3"
   },
   {
     "id": "kid-buu-062-orange-gutter-swipe",
@@ -39124,8 +39124,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-072-red-aerial-force.webp?v=f72fa7a01c09",
-    "downloadImage": "/assets/cards/downloads/kid-buu-072-red-aerial-force.webp?v=ee09903f64ed"
+    "image": "/assets/cards/kid-buu-072-red-aerial-force.webp?v=82badfa924b9",
+    "downloadImage": "/assets/cards/downloads/kid-buu-072-red-aerial-force.webp?v=5e68f57014cb"
   },
   {
     "id": "kid-buu-073-red-annihilation",
@@ -39428,8 +39428,8 @@ export const catalog = [
       1200000,
       0
     ],
-    "image": "/assets/cards/kid-buu-087-uub-the-quick-learner.webp?v=d8a7212e6bfc",
-    "downloadImage": "/assets/cards/downloads/kid-buu-087-uub-the-quick-learner.webp?v=ada6e0b7d3bc"
+    "image": "/assets/cards/kid-buu-087-uub-the-quick-learner.webp?v=5c63c845bf58",
+    "downloadImage": "/assets/cards/downloads/kid-buu-087-uub-the-quick-learner.webp?v=288a315563e7"
   },
   {
     "id": "kid-buu-088-vegeta-s-temper",
@@ -39498,8 +39498,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-090-welcome-home-drill.webp?v=af8d779871ca",
-    "downloadImage": "/assets/cards/downloads/kid-buu-090-welcome-home-drill.webp?v=d1c9f68a13dc"
+    "image": "/assets/cards/kid-buu-090-welcome-home-drill.webp?v=17c0b46ffba6",
+    "downloadImage": "/assets/cards/downloads/kid-buu-090-welcome-home-drill.webp?v=afafdf4a57c4"
   },
   {
     "id": "kid-buu-091-yajirobe-retired",
@@ -39693,8 +39693,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-099-blue-reverse.webp?v=12cd8fbc6347",
-    "downloadImage": "/assets/cards/downloads/kid-buu-099-blue-reverse.webp?v=77dc05155ff5"
+    "image": "/assets/cards/kid-buu-099-blue-reverse.webp?v=812303fbad86",
+    "downloadImage": "/assets/cards/downloads/kid-buu-099-blue-reverse.webp?v=e404cacd4493"
   },
   {
     "id": "kid-buu-100-fond-memories",
@@ -46758,8 +46758,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-002-goku-s-finger-throw.webp?v=2f955fcf3a6b",
-    "downloadImage": "/assets/cards/downloads/baby-002-goku-s-finger-throw.webp?v=1f2615e336e8"
+    "image": "/assets/cards/baby-002-goku-s-finger-throw.webp?v=3c943a5185c3",
+    "downloadImage": "/assets/cards/downloads/baby-002-goku-s-finger-throw.webp?v=9040a9a67ace"
   },
   {
     "id": "baby-003-saiyan-lift",
@@ -46960,8 +46960,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-008-blue-concentrated-blast.webp?v=c4fbcc6b4607",
-    "downloadImage": "/assets/cards/downloads/baby-008-blue-concentrated-blast.webp?v=237465192e8e"
+    "image": "/assets/cards/baby-008-blue-concentrated-blast.webp?v=245258227196",
+    "downloadImage": "/assets/cards/downloads/baby-008-blue-concentrated-blast.webp?v=8b420982963d"
   },
   {
     "id": "baby-009-orange-close-guard",
@@ -47027,8 +47027,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-010-baby-vegeta-s-immobile-defense.webp?v=8ecc6b8a5162",
-    "downloadImage": "/assets/cards/downloads/baby-010-baby-vegeta-s-immobile-defense.webp?v=93f91769dfcf",
+    "image": "/assets/cards/baby-010-baby-vegeta-s-immobile-defense.webp?v=adbb91d37f40",
+    "downloadImage": "/assets/cards/downloads/baby-010-baby-vegeta-s-immobile-defense.webp?v=f78b176d5d5f",
     "gtBacker": {
       "verified": true,
       "characters": [
@@ -47166,8 +47166,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-011-baby-vegeta-s-viciousness.webp?v=25b350f7f1dd",
-    "downloadImage": "/assets/cards/downloads/baby-011-baby-vegeta-s-viciousness.webp?v=6cf3e3d156f3",
+    "image": "/assets/cards/baby-011-baby-vegeta-s-viciousness.webp?v=6cdc751ee49f",
+    "downloadImage": "/assets/cards/downloads/baby-011-baby-vegeta-s-viciousness.webp?v=310aeed9cf6a",
     "gtBacker": {
       "verified": true,
       "characters": [
@@ -48055,8 +48055,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-031-blue-fallback.webp?v=8f63cc07dbf2",
-    "downloadImage": "/assets/cards/downloads/baby-031-blue-fallback.webp?v=797699800352",
+    "image": "/assets/cards/baby-031-blue-fallback.webp?v=291887a4b34d",
+    "downloadImage": "/assets/cards/downloads/baby-031-blue-fallback.webp?v=e61022a7e52d",
     "starburst": true
   },
   {
@@ -48190,8 +48190,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-035-blue-hand-clasp.webp?v=e3a1a25760f8",
-    "downloadImage": "/assets/cards/downloads/baby-035-blue-hand-clasp.webp?v=c96d317a6c8b",
+    "image": "/assets/cards/baby-035-blue-hand-clasp.webp?v=87d1a0c6740b",
+    "downloadImage": "/assets/cards/downloads/baby-035-blue-hand-clasp.webp?v=cdbe2048bb62",
     "starburst": true
   },
   {
@@ -48224,8 +48224,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-036-blue-ki-burst.webp?v=5f9aa1572f2e",
-    "downloadImage": "/assets/cards/downloads/baby-036-blue-ki-burst.webp?v=fed30682aed8",
+    "image": "/assets/cards/baby-036-blue-ki-burst.webp?v=1af1f2ff7cda",
+    "downloadImage": "/assets/cards/downloads/baby-036-blue-ki-burst.webp?v=ca331f3f661c",
     "starburst": true
   },
   {
@@ -48359,8 +48359,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-040-elevation.webp?v=1d0c1716abf9",
-    "downloadImage": "/assets/cards/downloads/baby-040-elevation.webp?v=3d7bb634826f",
+    "image": "/assets/cards/baby-040-elevation.webp?v=91545751c45c",
+    "downloadImage": "/assets/cards/downloads/baby-040-elevation.webp?v=9cd6689a4683",
     "starburst": true
   },
   {
@@ -48597,8 +48597,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-044-general-rilldo-s-rocket-punch.webp?v=507f1f8c5ea7",
-    "downloadImage": "/assets/cards/downloads/baby-044-general-rilldo-s-rocket-punch.webp?v=49b721b26a8a",
+    "image": "/assets/cards/baby-044-general-rilldo-s-rocket-punch.webp?v=d58980e6c2f5",
+    "downloadImage": "/assets/cards/downloads/baby-044-general-rilldo-s-rocket-punch.webp?v=19f9a41116fa",
     "gtBacker": {
       "verified": true,
       "characters": [
@@ -48771,8 +48771,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-046-goku-s-chin-break.webp?v=0c7abda67e89",
-    "downloadImage": "/assets/cards/downloads/baby-046-goku-s-chin-break.webp?v=a20379e2dc2b",
+    "image": "/assets/cards/baby-046-goku-s-chin-break.webp?v=a606ed918cf4",
+    "downloadImage": "/assets/cards/downloads/baby-046-goku-s-chin-break.webp?v=91a3184d8529",
     "gtBacker": {
       "verified": true,
       "characters": [
@@ -49375,8 +49375,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-059-orange-scolding.webp?v=9b7af06e8b1d",
-    "downloadImage": "/assets/cards/downloads/baby-059-orange-scolding.webp?v=7c2b048fdb52"
+    "image": "/assets/cards/baby-059-orange-scolding.webp?v=bf747b520bc2",
+    "downloadImage": "/assets/cards/downloads/baby-059-orange-scolding.webp?v=da908453d8f1"
   },
   {
     "id": "baby-060-orange-soaring-evasion",
@@ -49403,8 +49403,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-060-orange-soaring-evasion.webp?v=953846e59534",
-    "downloadImage": "/assets/cards/downloads/baby-060-orange-soaring-evasion.webp?v=07f98e8f026f",
+    "image": "/assets/cards/baby-060-orange-soaring-evasion.webp?v=f3edf5ecc342",
+    "downloadImage": "/assets/cards/downloads/baby-060-orange-soaring-evasion.webp?v=c1f5758ac879",
     "starburst": true
   },
   {
@@ -49874,8 +49874,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-069-red-crippler.webp?v=f9a0572c57d7",
-    "downloadImage": "/assets/cards/downloads/baby-069-red-crippler.webp?v=dc795cc78c42"
+    "image": "/assets/cards/baby-069-red-crippler.webp?v=4292bc2cf09f",
+    "downloadImage": "/assets/cards/downloads/baby-069-red-crippler.webp?v=e3a8deeebce1"
   },
   {
     "id": "baby-070-red-earth-shatter",
@@ -49930,8 +49930,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-071-red-erratic-flutter.webp?v=18cad93c910b",
-    "downloadImage": "/assets/cards/downloads/baby-071-red-erratic-flutter.webp?v=fd44bd9a15d5",
+    "image": "/assets/cards/baby-071-red-erratic-flutter.webp?v=240a4ad085fe",
+    "downloadImage": "/assets/cards/downloads/baby-071-red-erratic-flutter.webp?v=8c4b03c343be",
     "starburst": true
   },
   {
@@ -49959,8 +49959,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-072-red-headbutt.webp?v=6dee2f773dab",
-    "downloadImage": "/assets/cards/downloads/baby-072-red-headbutt.webp?v=339948bcb7f2",
+    "image": "/assets/cards/baby-072-red-headbutt.webp?v=96501dd3e3e3",
+    "downloadImage": "/assets/cards/downloads/baby-072-red-headbutt.webp?v=c0f23f43e57d",
     "starburst": true
   },
   {
