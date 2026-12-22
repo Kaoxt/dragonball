@@ -20567,8 +20567,8 @@ export const catalog = [
     "rules": "Sensei Deck. Energy attack costing 2 stages. DAMAGE: 3 life cards for each Dragon Ball your opponent controls. If your opponent declared a Blue Tokui Waza, this is a focused energy attack.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-098-red-heat-seeking-blast.webp?v=385c4bb7f474",
-    "downloadImage": "/assets/cards/downloads/world-games-098-red-heat-seeking-blast.webp?v=f1d5e927fa87"
+    "image": "/assets/cards/world-games-098-red-heat-seeking-blast.webp?v=7cf293d19668",
+    "downloadImage": "/assets/cards/downloads/world-games-098-red-heat-seeking-blast.webp?v=ffd6b3f52d18"
   },
   {
     "id": "world-games-099-krillin-the-father",
@@ -22848,8 +22848,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/world-games-183-maraikoh-the-strong.webp?v=71f3aaacc293",
-    "downloadImage": "/assets/cards/downloads/world-games-183-maraikoh-the-strong.webp?v=b814413d8fe7"
+    "image": "/assets/cards/world-games-183-maraikoh-the-strong.webp?v=26a197e70f57",
+    "downloadImage": "/assets/cards/downloads/world-games-183-maraikoh-the-strong.webp?v=a349739f732d"
   },
   {
     "id": "world-games-184-maraikoh-the-mighty",
@@ -23288,8 +23288,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-196-piccolo-the-former-guardian.webp?v=d277b6a6a461",
-    "downloadImage": "/assets/cards/downloads/world-games-196-piccolo-the-former-guardian.webp?v=d2a7c6127d95"
+    "image": "/assets/cards/world-games-196-piccolo-the-former-guardian.webp?v=5a5af498b08d",
+    "downloadImage": "/assets/cards/downloads/world-games-196-piccolo-the-former-guardian.webp?v=5acb32ce299c"
   },
   {
     "id": "world-games-197-piccolo",
@@ -26335,8 +26335,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-015-majin-death-focus.webp?v=770b69a7f717",
-    "downloadImage": "/assets/cards/downloads/babidi-015-majin-death-focus.webp?v=3be0fd945f04"
+    "image": "/assets/cards/babidi-015-majin-death-focus.webp?v=8610812c3e8c",
+    "downloadImage": "/assets/cards/downloads/babidi-015-majin-death-focus.webp?v=c1240d4f0b89"
   },
   {
     "id": "babidi-016-orange-crushing-kick",
@@ -27013,8 +27013,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rules": "When entering Combat as the defender, you may search your Life Deck for a card with “Left” in its title and place it in your hand.",
     "templateVersion": 3,
-    "image": "/assets/cards/babidi-054-gokus-shifted-balance-drill.webp?v=3a25b254655d",
-    "downloadImage": "/assets/cards/downloads/babidi-054-gokus-shifted-balance-drill.webp?v=e0f943c69e85"
+    "image": "/assets/cards/babidi-054-gokus-shifted-balance-drill.webp?v=541efedaacdb",
+    "downloadImage": "/assets/cards/downloads/babidi-054-gokus-shifted-balance-drill.webp?v=3c1d106377b2"
   },
   {
     "id": "babidi-055-gotens-flying-drill",
@@ -27763,8 +27763,8 @@ export const catalog = [
       2800000,
       3000000
     ],
-    "image": "/assets/cards/babidi-081-majin-dabura-king-of-fighting.webp?v=630b30358210",
-    "downloadImage": "/assets/cards/downloads/babidi-081-majin-dabura-king-of-fighting.webp?v=1781d5570fe6"
+    "image": "/assets/cards/babidi-081-majin-dabura-king-of-fighting.webp?v=e616e557c1be",
+    "downloadImage": "/assets/cards/downloads/babidi-081-majin-dabura-king-of-fighting.webp?v=f2a93c1c588b"
   },
   {
     "id": "babidi-082-red-air-kick",
@@ -29160,8 +29160,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "legality": "not_banned_in_checked_crd",
-    "image": "/assets/cards/majin-buu-003-black-arm-stretch.webp?v=c8599948487e",
-    "downloadImage": "/assets/cards/downloads/majin-buu-003-black-arm-stretch.webp?v=1b22a5473cc5"
+    "image": "/assets/cards/majin-buu-003-black-arm-stretch.webp?v=c6233ec8b5a5",
+    "downloadImage": "/assets/cards/downloads/majin-buu-003-black-arm-stretch.webp?v=88744007cb79"
   },
   {
     "id": "majin-buu-004-black-head-crush",
@@ -29196,8 +29196,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "legality": "not_banned_in_checked_crd",
-    "image": "/assets/cards/majin-buu-005-black-floating-popo-defense.webp?v=487ee38d3bac",
-    "downloadImage": "/assets/cards/downloads/majin-buu-005-black-floating-popo-defense.webp?v=119456842a47"
+    "image": "/assets/cards/majin-buu-005-black-floating-popo-defense.webp?v=c21a4845933a",
+    "downloadImage": "/assets/cards/downloads/majin-buu-005-black-floating-popo-defense.webp?v=75787c3c7904"
   },
   {
     "id": "majin-buu-006-black-diving-energy-drop",
@@ -29538,8 +29538,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "legality": "not_banned_in_checked_crd",
-    "image": "/assets/cards/majin-buu-024-orange-energy-guard.webp?v=5e5307ebf724",
-    "downloadImage": "/assets/cards/downloads/majin-buu-024-orange-energy-guard.webp?v=85a05bcb62ab"
+    "image": "/assets/cards/majin-buu-024-orange-energy-guard.webp?v=8845e3ec4974",
+    "downloadImage": "/assets/cards/downloads/majin-buu-024-orange-energy-guard.webp?v=4948d781b1aa"
   },
   {
     "id": "majin-buu-025-orange-spy-drill",
@@ -29718,8 +29718,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "legality": "not_banned_in_checked_crd",
-    "image": "/assets/cards/majin-buu-035-saiyan-direct-strike.webp?v=e461f0e6a33b",
-    "downloadImage": "/assets/cards/downloads/majin-buu-035-saiyan-direct-strike.webp?v=f43e6a7e1652"
+    "image": "/assets/cards/majin-buu-035-saiyan-direct-strike.webp?v=429c8146cf27",
+    "downloadImage": "/assets/cards/downloads/majin-buu-035-saiyan-direct-strike.webp?v=c61c7fdcd865"
   },
   {
     "id": "majin-buu-036-underwater-kick",
@@ -29860,8 +29860,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "legality": "not_banned_in_checked_crd",
-    "image": "/assets/cards/majin-buu-042-black-face-smash.webp?v=2aa728ecc539",
-    "downloadImage": "/assets/cards/downloads/majin-buu-042-black-face-smash.webp?v=87cf01b6300d"
+    "image": "/assets/cards/majin-buu-042-black-face-smash.webp?v=341e025b62cd",
+    "downloadImage": "/assets/cards/downloads/majin-buu-042-black-face-smash.webp?v=56acf85dcd88"
   },
   {
     "id": "majin-buu-043-black-gambit",
@@ -29896,8 +29896,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "legality": "not_banned_in_checked_crd",
-    "image": "/assets/cards/majin-buu-044-black-gravity-drop.webp?v=bca1ae01f266",
-    "downloadImage": "/assets/cards/downloads/majin-buu-044-black-gravity-drop.webp?v=746406a08616"
+    "image": "/assets/cards/majin-buu-044-black-gravity-drop.webp?v=e0f79364d92d",
+    "downloadImage": "/assets/cards/downloads/majin-buu-044-black-gravity-drop.webp?v=6d76231021e7"
   },
   {
     "id": "majin-buu-045-black-heroic-side-kick",
@@ -29988,8 +29988,8 @@ export const catalog = [
     "legality": "banned",
     "banned": true,
     "banReason": "Expanded CRD: Black Weakness Drill (Buu Saga #49) is Banned.",
-    "image": "/assets/cards/majin-buu-049-black-weakness-drill.webp?v=a6ccb1aa162c",
-    "downloadImage": "/assets/cards/downloads/majin-buu-049-black-weakness-drill.webp?v=ff49704b5e4a"
+    "image": "/assets/cards/majin-buu-049-black-weakness-drill.webp?v=2687c5c994b5",
+    "downloadImage": "/assets/cards/downloads/majin-buu-049-black-weakness-drill.webp?v=512f88ae7e6b"
   },
   {
     "id": "majin-buu-050-blue-devastation",
@@ -30342,8 +30342,8 @@ export const catalog = [
     "crd": "No card-specific erratum found in supplied Expanded CRD.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-111-blue-trapped-strike.webp?v=72fbc081f428",
-    "downloadImage": "/assets/cards/downloads/babidi-111-blue-trapped-strike.webp?v=c0e38791fecd"
+    "image": "/assets/cards/babidi-111-blue-trapped-strike.webp?v=ca49dfa0b1ba",
+    "downloadImage": "/assets/cards/downloads/babidi-111-blue-trapped-strike.webp?v=824ec7aed06b"
   },
   {
     "id": "babidi-112-heroic-sword-catch",
@@ -30510,8 +30510,8 @@ export const catalog = [
     "crd": "No card-specific erratum found in supplied Expanded CRD.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-117-red-meditation-drill.webp?v=e557982f94de",
-    "downloadImage": "/assets/cards/downloads/babidi-117-red-meditation-drill.webp?v=74ac5190c243"
+    "image": "/assets/cards/babidi-117-red-meditation-drill.webp?v=5e416a58d297",
+    "downloadImage": "/assets/cards/downloads/babidi-117-red-meditation-drill.webp?v=04c8825031d9"
   },
   {
     "id": "babidi-118-red-sniping-shot",
@@ -30546,8 +30546,8 @@ export const catalog = [
     "crd": "Restricted List: gains Limit 1 per deck.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-119-risky-maneuver.webp?v=f3706b990607",
-    "downloadImage": "/assets/cards/downloads/babidi-119-risky-maneuver.webp?v=e37500d19910"
+    "image": "/assets/cards/babidi-119-risky-maneuver.webp?v=b8862ec594f4",
+    "downloadImage": "/assets/cards/downloads/babidi-119-risky-maneuver.webp?v=a5e14a4acc7d"
   },
   {
     "id": "babidi-120-saiyan-headshot",
@@ -30848,8 +30848,8 @@ export const catalog = [
     "crd": "No card-specific erratum found in supplied Expanded CRD.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-p6-majin-strength-maneuver.webp?v=18952bfc445b",
-    "downloadImage": "/assets/cards/downloads/babidi-p6-majin-strength-maneuver.webp?v=89f93aa5349b"
+    "image": "/assets/cards/babidi-p6-majin-strength-maneuver.webp?v=bb2c57b7fed2",
+    "downloadImage": "/assets/cards/downloads/babidi-p6-majin-strength-maneuver.webp?v=ab0a629c4314"
   },
   {
     "id": "babidi-p7-master-roshi-s-makeshift-background",
@@ -31122,8 +31122,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-052-blue-draining-blast.webp?v=1c1716939e81",
-    "downloadImage": "/assets/cards/downloads/majin-buu-052-blue-draining-blast.webp?v=73e3653031dc"
+    "image": "/assets/cards/majin-buu-052-blue-draining-blast.webp?v=c52bd0654901",
+    "downloadImage": "/assets/cards/downloads/majin-buu-052-blue-draining-blast.webp?v=e453e7ed9f14"
   },
   {
     "id": "majin-buu-053-blue-energy-cannon",
@@ -31565,8 +31565,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-077-majin-head-blow.webp?v=80f5fc7c0ea1",
-    "downloadImage": "/assets/cards/downloads/majin-buu-077-majin-head-blow.webp?v=357fa3de38e0"
+    "image": "/assets/cards/majin-buu-077-majin-head-blow.webp?v=04a04349d724",
+    "downloadImage": "/assets/cards/downloads/majin-buu-077-majin-head-blow.webp?v=9234fd8d8b5c"
   },
   {
     "id": "majin-buu-078-namekian-gambit",
@@ -31650,8 +31650,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-082-orange-face-breaker.webp?v=8e8b9425e390",
-    "downloadImage": "/assets/cards/downloads/majin-buu-082-orange-face-breaker.webp?v=bf722b497d64"
+    "image": "/assets/cards/majin-buu-082-orange-face-breaker.webp?v=1843f7824026",
+    "downloadImage": "/assets/cards/downloads/majin-buu-082-orange-face-breaker.webp?v=cdfab1451abc"
   },
   {
     "id": "majin-buu-083-orange-face-crunch",
@@ -31667,8 +31667,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-083-orange-face-crunch.webp?v=5978ebbf88b1",
-    "downloadImage": "/assets/cards/downloads/majin-buu-083-orange-face-crunch.webp?v=13e64d75ce19"
+    "image": "/assets/cards/majin-buu-083-orange-face-crunch.webp?v=4c00e391ce50",
+    "downloadImage": "/assets/cards/downloads/majin-buu-083-orange-face-crunch.webp?v=f5a7beae614e"
   },
   {
     "id": "majin-buu-084-orange-flight",
@@ -31804,8 +31804,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-091-physical-defense-drill.webp?v=b71a7ab7bf48",
-    "downloadImage": "/assets/cards/downloads/majin-buu-091-physical-defense-drill.webp?v=78bbf09430c3"
+    "image": "/assets/cards/majin-buu-091-physical-defense-drill.webp?v=d344adcd8483",
+    "downloadImage": "/assets/cards/downloads/majin-buu-091-physical-defense-drill.webp?v=fa322c9b1edb"
   },
   {
     "id": "majin-buu-092-red-arm-swipe",
@@ -32044,8 +32044,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-105-saiyan-ki-ball.webp?v=8ef2d40d39f8",
-    "downloadImage": "/assets/cards/downloads/majin-buu-105-saiyan-ki-ball.webp?v=caa9e1855f90"
+    "image": "/assets/cards/majin-buu-105-saiyan-ki-ball.webp?v=1962b780a6b3",
+    "downloadImage": "/assets/cards/downloads/majin-buu-105-saiyan-ki-ball.webp?v=dfd535d30a44"
   },
   {
     "id": "majin-buu-106-saiyan-onslaught",
@@ -32078,8 +32078,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-107-saiyan-overwhelming-drill.webp?v=e75eae61f456",
-    "downloadImage": "/assets/cards/downloads/majin-buu-107-saiyan-overwhelming-drill.webp?v=60e2d78731e8"
+    "image": "/assets/cards/majin-buu-107-saiyan-overwhelming-drill.webp?v=f639b1001479",
+    "downloadImage": "/assets/cards/downloads/majin-buu-107-saiyan-overwhelming-drill.webp?v=de2d7d3f4fa6"
   },
   {
     "id": "majin-buu-108-saiyan-power-beam",
@@ -32414,8 +32414,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-124-black-right-kick.webp?v=2708ee043108",
-    "downloadImage": "/assets/cards/downloads/majin-buu-124-black-right-kick.webp?v=b9555e65a1bd"
+    "image": "/assets/cards/majin-buu-124-black-right-kick.webp?v=4425e9564fc5",
+    "downloadImage": "/assets/cards/downloads/majin-buu-124-black-right-kick.webp?v=302e64b6d7ef"
   },
   {
     "id": "majin-buu-125-black-royal-flush-drill",

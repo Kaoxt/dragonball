@@ -354,7 +354,7 @@
     "before_file": "tools/card-corrections/artwork-qc/batches/A/before/public/cards/catalog.js.gz",
     "before_encoding": "gzip",
     "before_sha256": "c0c2b1539dce77f29b8d0137a06752277f9c4a6732e6a57eb8d960e88629e6ce",
-    "after_sha256": "4fd3d477b45c1aa2e6d21f5ffd44fb4b72bdb43650569a212fc8d2c392ee0929"
+    "after_sha256": "bf63f3ea26bd6cbaf34a695625a6a82ed5c1e607acb8d411e79c555d1033b10b"
   },
   {
     "path": "public/ultra-rare-profiles.js",
@@ -6921,5 +6921,355 @@
     "before_encoding": "raw",
     "before_sha256": "8f4f928208fd8cfba7028343d6894a88762467282fc2e309cad26b63f6a012c9",
     "after_sha256": "63651401d34edea5ce10473b4f341bee8a78e93fba629e000651f52e86cb4bb1"
+  },
+  {
+    "path": "public/assets/cards/downloads/world-games-098-red-heat-seeking-blast.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/world-games-098-red-heat-seeking-blast.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f1d5e927fa87c84b28791deb01e8c05bb8c6b3baef2e7310807deb4c4bf1dafd",
+    "after_sha256": "ffd6b3f52d184ddf791d1d67733f270481643d4c8c4409b5c34a8bdf2d43d2d1"
+  },
+  {
+    "path": "public/assets/cards/world-games-098-red-heat-seeking-blast.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/world-games-098-red-heat-seeking-blast.webp",
+    "before_encoding": "raw",
+    "before_sha256": "385c4bb7f474a2d1dc156945b2b2ac02838ab437dadeb85348d8c8b1feeb935f",
+    "after_sha256": "7cf293d1966830dd5aafc215b368d5daf0e67bc21b8f8d9e9a068fc455e867c1"
+  },
+  {
+    "path": "public/assets/cards/downloads/world-games-183-maraikoh-the-strong.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/world-games-183-maraikoh-the-strong.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b814413d8fe72e15c34bd3c264ffb94bc31009e72fe94c2da58e34ac0d09c64d",
+    "after_sha256": "a349739f732d274cfe3330f283b1a49a7c41b3e40e47bc1733e7c286e9ee2fca"
+  },
+  {
+    "path": "public/assets/cards/world-games-183-maraikoh-the-strong.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/world-games-183-maraikoh-the-strong.webp",
+    "before_encoding": "raw",
+    "before_sha256": "71f3aaacc293308ec9e76e5f2061e8c6f4676aecc5a60b4641820cab71628756",
+    "after_sha256": "26a197e70f57d3ff08d6061ae1e56d953358f4a915d870a1417f98d108cf6419"
+  },
+  {
+    "path": "public/assets/cards/downloads/world-games-196-piccolo-the-former-guardian.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/world-games-196-piccolo-the-former-guardian.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d2a7c6127d95c07454f43135f96a0f42c7ef736c4392e99d4864d4d9e90b9630",
+    "after_sha256": "5acb32ce299cb82327e53af436904378f094f354c85aff9910c92a29a742b1e2"
+  },
+  {
+    "path": "public/assets/cards/world-games-196-piccolo-the-former-guardian.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/world-games-196-piccolo-the-former-guardian.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d277b6a6a4615a331eec36873020cf6cadc99997ac696bdc88ee561ac5ce4d4a",
+    "after_sha256": "5a5af498b08dc665a294f5088dc2c50c18dbf46cbbf7963700145d4cab4ff867"
+  },
+  {
+    "path": "public/assets/cards/downloads/babidi-015-majin-death-focus.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/babidi-015-majin-death-focus.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3be0fd945f04c4689ecde10c4a7c24e9d78162f644f5bec813d32fdb4e92e364",
+    "after_sha256": "c1240d4f0b89fb04333b2c3732ac3431865c6dbc7a9155eac5dfdec835f29cd8"
+  },
+  {
+    "path": "public/assets/cards/babidi-015-majin-death-focus.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/babidi-015-majin-death-focus.webp",
+    "before_encoding": "raw",
+    "before_sha256": "770b69a7f717470f28664c73fc235ca6f455b830682d98cc4f607b2ee26e5bc1",
+    "after_sha256": "8610812c3e8c92e272b29713fe7dce45354c962d480a3bccda833e89822616fc"
+  },
+  {
+    "path": "public/assets/cards/downloads/babidi-054-gokus-shifted-balance-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/babidi-054-gokus-shifted-balance-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e0f943c69e8556744c69217725ea44fa1bda1d7c04ec20e388db01b83b94943c",
+    "after_sha256": "3c1d106377b275c8fba600f84f48cefc70abcc31ab2a8a1753dc99a3c3450624"
+  },
+  {
+    "path": "public/assets/cards/babidi-054-gokus-shifted-balance-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/babidi-054-gokus-shifted-balance-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3a25b254655d6504ab5ccdf083304d46a839e734147c88120e4ff84e8444be9c",
+    "after_sha256": "541efedaacdb5b909920cb0b261b398039db725913338658a9375e0c44d94dc5"
+  },
+  {
+    "path": "public/assets/cards/downloads/babidi-081-majin-dabura-king-of-fighting.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/babidi-081-majin-dabura-king-of-fighting.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1781d5570fe672454b9fd414d77ccd63f1bdf11a7aaed8470f941652b201f034",
+    "after_sha256": "f2a93c1c588b7aec9eb7aca46bf145079e79e3e03fb648735490f1a68fd64b69"
+  },
+  {
+    "path": "public/assets/cards/babidi-081-majin-dabura-king-of-fighting.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/babidi-081-majin-dabura-king-of-fighting.webp",
+    "before_encoding": "raw",
+    "before_sha256": "630b30358210246f636c7e6228550f7bc774c33a7735c08a8a00234469cb3ffe",
+    "after_sha256": "e616e557c1be5cb630892d1498c4f4ec0211c750f191787645728fa6cb9b2786"
+  },
+  {
+    "path": "public/assets/cards/downloads/babidi-111-blue-trapped-strike.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/babidi-111-blue-trapped-strike.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c0e38791fecd3c6946448b8667d49b3ceeae513aa339d70a5824579cf164c2d9",
+    "after_sha256": "824ec7aed06bdad9984dd4d6bfbc04d38a7866eeee6066c989e3b054ee0ec351"
+  },
+  {
+    "path": "public/assets/cards/babidi-111-blue-trapped-strike.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/babidi-111-blue-trapped-strike.webp",
+    "before_encoding": "raw",
+    "before_sha256": "72fbc081f4281c84e5e2bc967e75a654923921b137265990c82e783a866c69b1",
+    "after_sha256": "ca49dfa0b1ba80e8078a3e5b051df40b9b57dd5ba9e9365966e4c08d24734971"
+  },
+  {
+    "path": "public/assets/cards/downloads/babidi-117-red-meditation-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/babidi-117-red-meditation-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "74ac5190c243515b0335e88d2b261a382f7e0a4227171ce1cb74768b88d234dc",
+    "after_sha256": "04c8825031d99e749a4b599ff782292e1996836f45782a6e0efa1bb5db762885"
+  },
+  {
+    "path": "public/assets/cards/babidi-117-red-meditation-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/babidi-117-red-meditation-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e557982f94de185aea79111d9b24081ebc110b828c1e6eed0b9667b0ea085d0d",
+    "after_sha256": "5e416a58d2977ad5fae83b6e6082763d2432809521e219bbf3f809244127c905"
+  },
+  {
+    "path": "public/assets/cards/downloads/babidi-119-risky-maneuver.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/babidi-119-risky-maneuver.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e37500d19910479b9a6d2b2f7490edfa69e1a30a2ab5d28b85185e6878378e88",
+    "after_sha256": "a5e14a4acc7d1fe2953fbd355cddac5b60a04d9a49253aa125650a4d07f7b62e"
+  },
+  {
+    "path": "public/assets/cards/babidi-119-risky-maneuver.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/babidi-119-risky-maneuver.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f3706b99060773714ab357fb3b3767cad556d21ab6e91fb536afa3442f4b04dc",
+    "after_sha256": "b8862ec594f4e7f66e43e8d8be73c8ba65c5f849a8a40c9f15888dde3fc3fd29"
+  },
+  {
+    "path": "public/assets/cards/downloads/babidi-p6-majin-strength-maneuver.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/babidi-p6-majin-strength-maneuver.webp",
+    "before_encoding": "raw",
+    "before_sha256": "89f93aa5349bd11a52f1e9f23190dadc47db2f83fca9cbb94fed8c4e62805515",
+    "after_sha256": "ab0a629c43148fdde9f7b16bbf7ca8494bf13c2ac29c6c3526139beaa3da90f7"
+  },
+  {
+    "path": "public/assets/cards/babidi-p6-majin-strength-maneuver.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/babidi-p6-majin-strength-maneuver.webp",
+    "before_encoding": "raw",
+    "before_sha256": "18952bfc445bc1e6f40af0f1e2478262093cb1856116e5a88564e2d6930d5dae",
+    "after_sha256": "bb2c57b7fed2087864a3a7b50c409b70f161c8aaa9eb6f945bf487a5dd502b8c"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-003-black-arm-stretch.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/majin-buu-003-black-arm-stretch.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1b22a5473cc5c13e0e8e8c2a0d143e8d73569da0bd3c5419898804cea58a4404",
+    "after_sha256": "88744007cb79265e3d6c37a4ecd10aca3b65ad9b3dd2b78ea8214fae3f6eaafd"
+  },
+  {
+    "path": "public/assets/cards/majin-buu-003-black-arm-stretch.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/majin-buu-003-black-arm-stretch.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c8599948487eaaf9d002a0cbd5da4c3ab97c4f165156e9791dbfb781b4ee4096",
+    "after_sha256": "c6233ec8b5a52f6efa013addb57124bd9a8258e586a36ddf000190e4bd68e3f7"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-005-black-floating-popo-defense.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/majin-buu-005-black-floating-popo-defense.webp",
+    "before_encoding": "raw",
+    "before_sha256": "119456842a47b113688300d023a51811d1e9374fe4d3c5b56f33d9989ad68b42",
+    "after_sha256": "75787c3c790407c0809f3ef11a1f325591d28fba49d540ee04d56f62aa48e552"
+  },
+  {
+    "path": "public/assets/cards/majin-buu-005-black-floating-popo-defense.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/majin-buu-005-black-floating-popo-defense.webp",
+    "before_encoding": "raw",
+    "before_sha256": "487ee38d3bac74c988d4c190a329935084caac0dac5c7fb40aa559ef663403a8",
+    "after_sha256": "c21a4845933a6844c71c836c10cbfa688679853e2ce3a953e5cd7926866d2bd2"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-024-orange-energy-guard.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/majin-buu-024-orange-energy-guard.webp",
+    "before_encoding": "raw",
+    "before_sha256": "85a05bcb62aba984a4d32b657ae2b2ebcaad61e287d3a6707ff70a64d22ffbc6",
+    "after_sha256": "4948d781b1aab5ac5e4a67295dba54c616c8d71dd3667908f562ee969abbc7bc"
+  },
+  {
+    "path": "public/assets/cards/majin-buu-024-orange-energy-guard.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/majin-buu-024-orange-energy-guard.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5e5307ebf72424fea17066c1b89eaf53e5fcdd6637b02657856e86c25a4292a5",
+    "after_sha256": "8845e3ec4974720d3c3dce99584e2251245c208092dc4fef0ec9a62335bdc501"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-035-saiyan-direct-strike.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/majin-buu-035-saiyan-direct-strike.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f43e6a7e16524c0cbc642083914691738f5915fde7d70d1d1c4e69bc3b5c4cc7",
+    "after_sha256": "c61c7fdcd86536b947bec9dcae37ba4d0d2f0ff768eaab3e662691b236c8a147"
+  },
+  {
+    "path": "public/assets/cards/majin-buu-035-saiyan-direct-strike.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/majin-buu-035-saiyan-direct-strike.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e461f0e6a33b3babd331e70b530f8082616ab21499865e86651b785fb7283187",
+    "after_sha256": "429c8146cf279cbbaf6c8db2ae3cd4c31498722db750ebf6c94e68bde8838c95"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-042-black-face-smash.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/majin-buu-042-black-face-smash.webp",
+    "before_encoding": "raw",
+    "before_sha256": "87cf01b6300de407278ee3b22887d0b71829cd9f404e4ff74351629f0aaae197",
+    "after_sha256": "56acf85dcd8875b30d0ef0196ad6b32d9142333bd9d69d024b06cf5cbe645076"
+  },
+  {
+    "path": "public/assets/cards/majin-buu-042-black-face-smash.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/majin-buu-042-black-face-smash.webp",
+    "before_encoding": "raw",
+    "before_sha256": "2aa728ecc5394313dab5b93cf9e09067397424642c278aaa82dc1b9569b0d156",
+    "after_sha256": "341e025b62cde79d5fcd81e06f4e6c8520ac3c71e9387b1df38450e7d017e6de"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-044-black-gravity-drop.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/majin-buu-044-black-gravity-drop.webp",
+    "before_encoding": "raw",
+    "before_sha256": "746406a08616780a3abbfae685ad8b051e7a7ac902a6cc3b39d4fbade3942837",
+    "after_sha256": "6d76231021e792d70c2cb7026ff3e14fc0b633a1e6936eb5d6715458c25d6be8"
+  },
+  {
+    "path": "public/assets/cards/majin-buu-044-black-gravity-drop.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/majin-buu-044-black-gravity-drop.webp",
+    "before_encoding": "raw",
+    "before_sha256": "bca1ae01f266ddefb230d2637f67a62d7e80fc4d0b51b59ac47a9a031b6f0fb9",
+    "after_sha256": "e0f79364d92da65553af3f86fdea3d189bcf6848629925fec578786668752871"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-049-black-weakness-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/majin-buu-049-black-weakness-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ff49704b5e4a58255c0e202275a059d2a504c42e361060a1e813db6cef3bfaa2",
+    "after_sha256": "512f88ae7e6b67297aa4203d423e8f7e40939b5017a372262be62790293b233c"
+  },
+  {
+    "path": "public/assets/cards/majin-buu-049-black-weakness-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/majin-buu-049-black-weakness-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a6ccb1aa162ce6bde5478488270487759a79763c125a13eeeb37513c29a0b4cd",
+    "after_sha256": "2687c5c994b5c175feae26cf44c9a49c39878264b3944220542901e415afa5f8"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-052-blue-draining-blast.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/majin-buu-052-blue-draining-blast.webp",
+    "before_encoding": "raw",
+    "before_sha256": "73e3653031dc2bb80fc3eee4ee37c625b1062b042263b5b3016f76edf1a4c9b4",
+    "after_sha256": "e453e7ed9f14b92191d92b97c8e6efbda3ccde9a8c3895dfb0962a40635bb4d2"
+  },
+  {
+    "path": "public/assets/cards/majin-buu-052-blue-draining-blast.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/majin-buu-052-blue-draining-blast.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1c1716939e816a01a2b3600a637a45330e883e95626882b025020a2f86072a76",
+    "after_sha256": "c52bd0654901d593c707bd5098053907fecb00391e9dbd61ab208243cf152b2b"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-077-majin-head-blow.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/majin-buu-077-majin-head-blow.webp",
+    "before_encoding": "raw",
+    "before_sha256": "357fa3de38e0d0f239af8e1d20e2b64e0cd8ddc46946152cc20f52978e7762b8",
+    "after_sha256": "9234fd8d8b5c005f5887e26d3adf3f3a9235d58dea834671cdfbdadb44b119cd"
+  },
+  {
+    "path": "public/assets/cards/majin-buu-077-majin-head-blow.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/majin-buu-077-majin-head-blow.webp",
+    "before_encoding": "raw",
+    "before_sha256": "80f5fc7c0ea1e41d95952c8ecdf434366b731dce8a8ac9cbc0741d181661471d",
+    "after_sha256": "04a04349d724dd7dd11743c4e7ccf53fd19293a2a002f17de358bbd03cde37b3"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-082-orange-face-breaker.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/majin-buu-082-orange-face-breaker.webp",
+    "before_encoding": "raw",
+    "before_sha256": "bf722b497d64658b2b5547b58300b41b646b1ff10fd02df7dfa5ea74e78f30e9",
+    "after_sha256": "cdfab1451abc47cf8593ab2e6d3b531650ca2dccd209a34dc5f59962e30b7c79"
+  },
+  {
+    "path": "public/assets/cards/majin-buu-082-orange-face-breaker.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/majin-buu-082-orange-face-breaker.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8e8b9425e390eac28dd749ebee9552a7b44d7388993217320b8f3203daf52a3b",
+    "after_sha256": "1843f7824026142c69fd807951820717d99a54651414efa388b77fa10866a8e8"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-083-orange-face-crunch.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/majin-buu-083-orange-face-crunch.webp",
+    "before_encoding": "raw",
+    "before_sha256": "13e64d75ce194d1cbd57542242e86f4eda1432416f3886d8330bdd9198cde687",
+    "after_sha256": "f5a7beae614e35dcf51320be2664777beebbc5751756e75cf3786190bf89d5c5"
+  },
+  {
+    "path": "public/assets/cards/majin-buu-083-orange-face-crunch.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/majin-buu-083-orange-face-crunch.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5978ebbf88b10e1497ba9d6cd2b83851069c85298a25171dd2148356ef7c558c",
+    "after_sha256": "4c00e391ce50fb36ee0adf5d84375711ffcf788f0c86665f1e2989d6e2540037"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-091-physical-defense-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/majin-buu-091-physical-defense-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "78bbf09430c36dc3339d788469e247251ced8fec9711609040cb829370445dde",
+    "after_sha256": "fa322c9b1edbd23a495804cf27fec2d6ae33a2b2eea04e9ba93ab93652c5c8f6"
+  },
+  {
+    "path": "public/assets/cards/majin-buu-091-physical-defense-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/majin-buu-091-physical-defense-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b71a7ab7bf48934abc7e2974efffb0a5d16a18756496ed1200febf8cd0d5e701",
+    "after_sha256": "d344adcd8483ce12f815f01948eb63cd674558ac90f8794a45b8e541a90fa5b7"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-105-saiyan-ki-ball.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/majin-buu-105-saiyan-ki-ball.webp",
+    "before_encoding": "raw",
+    "before_sha256": "caa9e1855f902881e1abe1609fcc1b03147de58bbe1f1ca95aaefd65278a6480",
+    "after_sha256": "dfd535d30a44f498981b295ccc378fb872da639f20bb525fcb89143f43a60f53"
+  },
+  {
+    "path": "public/assets/cards/majin-buu-105-saiyan-ki-ball.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/majin-buu-105-saiyan-ki-ball.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8ef2d40d39f88eb436301ee3cff5d31d9616bd032af10b286debd8021a180660",
+    "after_sha256": "1962b780a6b3667a1deb381dd2109ec62a2693f44bf33c0c8217c9ae5edf97bf"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-107-saiyan-overwhelming-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/majin-buu-107-saiyan-overwhelming-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "60e2d78731e89b8a947df80b8f510cfd84378afda380ace52618712272a7a17c",
+    "after_sha256": "de2d7d3f4fa68fc73607a5ee5a62548f7022328989f432ab113fc035eec28bff"
+  },
+  {
+    "path": "public/assets/cards/majin-buu-107-saiyan-overwhelming-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/majin-buu-107-saiyan-overwhelming-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e75eae61f45691c1e53baa24184858d890fc1fc8a054ba9e78277128bacb67e9",
+    "after_sha256": "f639b1001479a6e99a099e3adb7dd87fbfc39c0e690b7d8e3fc38bcc6f326d3f"
+  },
+  {
+    "path": "public/assets/cards/downloads/majin-buu-124-black-right-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/downloads/majin-buu-124-black-right-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b9555e65a1bd66e556349a7b4bdedc17aa07b9f1d92338402c5f4cc9a3e4e9d8",
+    "after_sha256": "302e64b6d7efd1dbf3c2f4305553e45251db4605596164ccec55b06f967c8f13"
+  },
+  {
+    "path": "public/assets/cards/majin-buu-124-black-right-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/T/before/public/assets/cards/majin-buu-124-black-right-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "2708ee043108df7028233a0d040a9e260b11d2a3b2121b90201f5888a4404887",
+    "after_sha256": "4425e9564fc5d54439bcea5f6ca7ebb750ebd8e80d8e3467a09bbb875bac2db4"
   }
 ]
