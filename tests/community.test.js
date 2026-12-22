@@ -727,6 +727,23 @@ test('public link previews exclude hidden topics, restrict news to announcements
  assert.equal(publicTopic(db,post.id,false),null);assert.equal(publicTopic(db,post.id,true),null);
 });
 
+test('forum role badges reflect the current author role without granting admin access', async()=>{
+ const f=await fixture();
+ await f.register('helper');
+ const setRole=role=>f.env.DB.prepare('UPDATE auth_accounts SET role=? WHERE username=?').bind(role,'helper').run();
+ const id=(await f.forum('helper',topic)).data.id;
+ await f.forum('helper',{action:'reply',id,body:'Another post'});
+ for(const [role,label] of [['moderator','Moderator'],['member','Member'],['admin','Administrator']]){
+   setRole(role);
+   const data=(await f.forum(null,null,{view:'topic',id})).data;
+   assert.equal(data.topic.member_group,label);
+   assert.equal(data.replies[0].member_group,label);
+   const profile=await f.forum(null,null,{view:'member',id:data.topic.member_id});
+   assert.equal(profile.data.member.member_group,label);
+   assert.equal((await f.forum('helper',null,{view:'admin'})).status,role==='admin'?200:403);
+ }
+});
+
 test('post reports are private staff alerts with an optional message and individual read state', async()=>{
  const f=await fixture();
  for(const user of ['owner','reader','helper','author'])await f.register(user);
