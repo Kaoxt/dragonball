@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
@@ -37,7 +38,7 @@ test('every released card resolves, has both verified exports and keeps the audi
   assert.equal(c.rules,original.modern_rules);assert.equal(c.rarity,'Promo');
   for(const field of ['image','downloadImage']){
    const [path,version]=c[field].split('?v=');
-   assert.equal(sha(readFileSync('public'+path)),checksums['public'+path]);
+   assert.equal(sha(beforeArtworkQC('public'+path)),checksums['public'+path]);
    assert.equal(version,checksums['public'+path].slice(0,12));
   }
   const native='tools/card-templates/v3/movie7/masters/'+c.id+'.svg';

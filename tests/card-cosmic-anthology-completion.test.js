@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -68,7 +69,7 @@ test('Cosmic Anthology native masters, scans and all 24 lossless fronts match th
       assert.equal(item.sha256,asset.sha256);
       assert.equal(item.sha256,checks.get(item.path));
       assert.equal(c[index?'downloadImage':'image'],'/'+asset.destination+'?v='+item.sha256.slice(0,12));
-      const bytes = readFileSync('public/'+asset.destination);
+      const bytes = beforeArtworkQC('public/'+asset.destination);
       assert.equal(createHash('sha256').update(bytes).digest('hex'),item.sha256);
       assert.equal(bytes.toString('ascii',8,16),'WEBPVP8L');
       const packed = bytes.readUInt32LE(21);

@@ -25832,8 +25832,8 @@ export const catalog = [
     "rarity": "Promo",
     "rules": "Physical attack. DAMAGE: AT stages. HIT: Shuffle all Drills in play into their owners' Life Decks. Banish after use.",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-p4-yamchas-revenge.webp?v=170032f8f0a0",
-    "downloadImage": "/assets/cards/downloads/cell-games-p4-yamchas-revenge.webp?v=416bda043446"
+    "image": "/assets/cards/cell-games-p4-yamchas-revenge.webp?v=08dc8bd19f13",
+    "downloadImage": "/assets/cards/downloads/cell-games-p4-yamchas-revenge.webp?v=e843b8cafd10"
   },
   {
     "id": "cell-games-p6-vegeta-at-full-power",
@@ -26233,8 +26233,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-009-blue-shifting-maneuver.webp?v=0c256d1de5bc",
-    "downloadImage": "/assets/cards/downloads/babidi-009-blue-shifting-maneuver.webp?v=f004650efcdc"
+    "image": "/assets/cards/babidi-009-blue-shifting-maneuver.webp?v=6b7f06257b6c",
+    "downloadImage": "/assets/cards/downloads/babidi-009-blue-shifting-maneuver.webp?v=840f4ec0192b"
   },
   {
     "id": "babidi-010-blue-speediness",
@@ -26420,8 +26420,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-020-orange-right-punch.webp?v=f1ac10abab6b",
-    "downloadImage": "/assets/cards/downloads/babidi-020-orange-right-punch.webp?v=8ecd7ff8d69b"
+    "image": "/assets/cards/babidi-020-orange-right-punch.webp?v=a2d08225d3b5",
+    "downloadImage": "/assets/cards/downloads/babidi-020-orange-right-punch.webp?v=e48514dfc643"
   },
   {
     "id": "babidi-021-red-forearm-block",
@@ -26523,8 +26523,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-026-saiyan-duck.webp?v=57f4a0f55388",
-    "downloadImage": "/assets/cards/downloads/babidi-026-saiyan-duck.webp?v=f17ce489db2e"
+    "image": "/assets/cards/babidi-026-saiyan-duck.webp?v=bdd81d602abd",
+    "downloadImage": "/assets/cards/downloads/babidi-026-saiyan-duck.webp?v=36d8c3848216"
   },
   {
     "id": "babidi-027-saiyan-energy-rupture",
@@ -27815,8 +27815,8 @@ export const catalog = [
     "rules": "Sensei Deck. When you discard an Ally in play with a card effect, draw a card and discard 1 additional Ally, if possible.",
     "templateVersion": 3,
     "crd": "An Ally must actually be discarded to draw from this Drill. Expanded CRD: Splash Damage Drill (Babidi Saga #84), reversal of prior ruling.",
-    "image": "/assets/cards/babidi-084-splash-damage-drill.webp?v=5f4df1949b6e",
-    "downloadImage": "/assets/cards/downloads/babidi-084-splash-damage-drill.webp?v=daaa21943902"
+    "image": "/assets/cards/babidi-084-splash-damage-drill.webp?v=1b2996f76cd4",
+    "downloadImage": "/assets/cards/downloads/babidi-084-splash-damage-drill.webp?v=b8df55701316"
   },
   {
     "id": "babidi-085-surprising-strength-drill",
@@ -28659,8 +28659,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT +2 stages, or AT +5 stages against Goku. If Android 14 performs this, it stays in play for 1 more use this Combat. Banish after use.",
     "templateVersion": 3,
     "crd": "No card-specific correction found in the supplied Expanded CRD. General energy default: cost 2 stages and 4 life cards when omitted. Non-Combat includes Setups and Drills.",
-    "image": "/assets/cards/movie7-m14-android-14-s-power-kick.webp?v=82c696682f58",
-    "downloadImage": "/assets/cards/downloads/movie7-m14-android-14-s-power-kick.webp?v=c7620adef51a"
+    "image": "/assets/cards/movie7-m14-android-14-s-power-kick.webp?v=87f45b1b26b4",
+    "downloadImage": "/assets/cards/downloads/movie7-m14-android-14-s-power-kick.webp?v=3e267f2a5bb7"
   },
   {
     "id": "movie7-m15-gohan",
@@ -29034,8 +29034,8 @@ export const catalog = [
     "rules": "Endurance 2. Energy attack costing 2 stages. DAMAGE: 5 life cards. With 2+ \"Android\" personalities in play, raise your anger 1 level and shuffle this into your Life Deck after use.",
     "templateVersion": 3,
     "crd": "No card-specific correction found in the supplied Expanded CRD. General energy default: cost 2 stages and 4 life cards when omitted. Non-Combat includes Setups and Drills.",
-    "image": "/assets/cards/movie7-m30-android-18-s-palm-blast.webp?v=a5ea50ff7392",
-    "downloadImage": "/assets/cards/downloads/movie7-m30-android-18-s-palm-blast.webp?v=8658230a813c"
+    "image": "/assets/cards/movie7-m30-android-18-s-palm-blast.webp?v=2518c99597e0",
+    "downloadImage": "/assets/cards/downloads/movie7-m30-android-18-s-palm-blast.webp?v=0c6eb5319913"
   },
   {
     "id": "movie7-m31-android-19-s-dodge",
@@ -29610,8 +29610,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "legality": "not_banned_in_checked_crd",
-    "image": "/assets/cards/majin-buu-028-red-fist-catch.webp?v=fe81276981d2",
-    "downloadImage": "/assets/cards/downloads/majin-buu-028-red-fist-catch.webp?v=a1b8f6ead128"
+    "image": "/assets/cards/majin-buu-028-red-fist-catch.webp?v=8d9a8ef49fe9",
+    "downloadImage": "/assets/cards/downloads/majin-buu-028-red-fist-catch.webp?v=4e47bef6d75f"
   },
   {
     "id": "majin-buu-029-red-passive-block",
@@ -30240,8 +30240,8 @@ export const catalog = [
     "crd": "No card-specific erratum found in supplied Expanded CRD.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-107-orange-backstab.webp?v=949e9ea51468",
-    "downloadImage": "/assets/cards/downloads/babidi-107-orange-backstab.webp?v=66d5b10577dd"
+    "image": "/assets/cards/babidi-107-orange-backstab.webp?v=4e98c8c2fb37",
+    "downloadImage": "/assets/cards/downloads/babidi-107-orange-backstab.webp?v=db148997dcf1"
   },
   {
     "id": "babidi-108-red-face-slap",
@@ -31907,8 +31907,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-097-red-overhead-crush.webp?v=5b9524986b80",
-    "downloadImage": "/assets/cards/downloads/majin-buu-097-red-overhead-crush.webp?v=0e715e1ebda5"
+    "image": "/assets/cards/majin-buu-097-red-overhead-crush.webp?v=079d2e9d0e52",
+    "downloadImage": "/assets/cards/downloads/majin-buu-097-red-overhead-crush.webp?v=42e9f1210d03"
   },
   {
     "id": "majin-buu-098-red-pressure-technique",
@@ -32027,8 +32027,8 @@ export const catalog = [
     "crd": "Only the first use can discard a hand card to retain this card for another use.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-104-saiyan-hurricane-kick.webp?v=b75df2e501da",
-    "downloadImage": "/assets/cards/downloads/majin-buu-104-saiyan-hurricane-kick.webp?v=cdc02406508a"
+    "image": "/assets/cards/majin-buu-104-saiyan-hurricane-kick.webp?v=779014a7d83d",
+    "downloadImage": "/assets/cards/downloads/majin-buu-104-saiyan-hurricane-kick.webp?v=c60f4734db1a"
   },
   {
     "id": "majin-buu-105-saiyan-ki-ball",
@@ -35588,8 +35588,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-033-apocalyptic-battle.webp?v=0aed1806879a",
-    "downloadImage": "/assets/cards/downloads/fusion-033-apocalyptic-battle.webp?v=c578940fa58e"
+    "image": "/assets/cards/fusion-033-apocalyptic-battle.webp?v=764aabe23e59",
+    "downloadImage": "/assets/cards/downloads/fusion-033-apocalyptic-battle.webp?v=df8b2eb38d0d"
   },
   {
     "id": "fusion-034-black-big-bang",
@@ -36539,8 +36539,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-085-saiyan-perfect-defense.webp?v=58f08cf03285",
-    "downloadImage": "/assets/cards/downloads/fusion-085-saiyan-perfect-defense.webp?v=5c3a60140195"
+    "image": "/assets/cards/fusion-085-saiyan-perfect-defense.webp?v=e81afc7bf35d",
+    "downloadImage": "/assets/cards/downloads/fusion-085-saiyan-perfect-defense.webp?v=222ebb38e9da"
   },
   {
     "id": "fusion-086-saiyan-push",
@@ -36593,8 +36593,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-088-sneaky-tricks.webp?v=70a913540ce0",
-    "downloadImage": "/assets/cards/downloads/fusion-088-sneaky-tricks.webp?v=e65bbebd8cde"
+    "image": "/assets/cards/fusion-088-sneaky-tricks.webp?v=d33c05ad9c22",
+    "downloadImage": "/assets/cards/downloads/fusion-088-sneaky-tricks.webp?v=091269545303"
   },
   {
     "id": "fusion-089-unlocked-potential",
@@ -37587,8 +37587,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Fusion Saga Promos",
-    "image": "/assets/cards/fusion-p6-orange-blitzkrieg.webp?v=125ca40ed13d",
-    "downloadImage": "/assets/cards/downloads/fusion-p6-orange-blitzkrieg.webp?v=7326d3086978"
+    "image": "/assets/cards/fusion-p6-orange-blitzkrieg.webp?v=b1c05accd93f",
+    "downloadImage": "/assets/cards/downloads/fusion-p6-orange-blitzkrieg.webp?v=0c29e8a6d817"
   },
   {
     "id": "fusion-p7-vegeta-the-celestial",
@@ -39270,8 +39270,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-080-saiyan-desperation.webp?v=d99c9687cd91",
-    "downloadImage": "/assets/cards/downloads/kid-buu-080-saiyan-desperation.webp?v=2969d38488af"
+    "image": "/assets/cards/kid-buu-080-saiyan-desperation.webp?v=c948e401f3ef",
+    "downloadImage": "/assets/cards/downloads/kid-buu-080-saiyan-desperation.webp?v=28d468697a2e"
   },
   {
     "id": "kid-buu-081-saiyan-energy-bullet",
@@ -42042,8 +42042,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/tuff-enuff-tf13-orange-energy-stance.webp?v=9cdbac30d443",
-    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf13-orange-energy-stance.webp?v=987e5d2c4c3a",
+    "image": "/assets/cards/tuff-enuff-tf13-orange-energy-stance.webp?v=80d8917d31da",
+    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf13-orange-energy-stance.webp?v=f79d77eca455",
     "formatRestriction": "Tuff Enuff only"
   },
   {
@@ -42946,8 +42946,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/infogrames-game-boy-gb9-taunting-drill.webp?v=ee91ded17efa",
-    "downloadImage": "/assets/cards/downloads/infogrames-game-boy-gb9-taunting-drill.webp?v=a3a2c0d06521"
+    "image": "/assets/cards/infogrames-game-boy-gb9-taunting-drill.webp?v=2a63df42744b",
+    "downloadImage": "/assets/cards/downloads/infogrames-game-boy-gb9-taunting-drill.webp?v=0ceb4041b973"
   },
   {
     "id": "infogrames-game-boy-inf1-red-overbearing-attack",
@@ -45334,8 +45334,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/irwin-toys-ir10-strike-a-pose.webp?v=2230f7108be2",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir10-strike-a-pose.webp?v=c551daf8f5ee"
+    "image": "/assets/cards/irwin-toys-ir10-strike-a-pose.webp?v=48e968e428b2",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir10-strike-a-pose.webp?v=94887c54bf8c"
   },
   {
     "id": "irwin-toys-ir11-babidis-evil-plans",
@@ -47651,8 +47651,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-019-black-full-force-impact.webp?v=0c841ccf7299",
-    "downloadImage": "/assets/cards/downloads/baby-019-black-full-force-impact.webp?v=5ef884bfce94"
+    "image": "/assets/cards/baby-019-black-full-force-impact.webp?v=418ac792d920",
+    "downloadImage": "/assets/cards/downloads/baby-019-black-full-force-impact.webp?v=3c3a9e248441"
   },
   {
     "id": "baby-020-black-laser-beams",
@@ -48156,8 +48156,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-034-blue-gliding-shirk.webp?v=0476c35943a9",
-    "downloadImage": "/assets/cards/downloads/baby-034-blue-gliding-shirk.webp?v=2dc9cc0cb12d",
+    "image": "/assets/cards/baby-034-blue-gliding-shirk.webp?v=1258f75a2137",
+    "downloadImage": "/assets/cards/downloads/baby-034-blue-gliding-shirk.webp?v=55c06cfba0af",
     "starburst": true
   },
   {
@@ -49789,8 +49789,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-066-red-aerial-glide.webp?v=d75614bb69f7",
-    "downloadImage": "/assets/cards/downloads/baby-066-red-aerial-glide.webp?v=8569e288aaa9",
+    "image": "/assets/cards/baby-066-red-aerial-glide.webp?v=06dff4641ad3",
+    "downloadImage": "/assets/cards/downloads/baby-066-red-aerial-glide.webp?v=bb13fc942ebc",
     "starburst": true
   },
   {
@@ -103357,8 +103357,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-preview-4-saiyan-double-barrel-blast.webp?v=ea0d565be7da",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-preview-4-saiyan-double-barrel-blast.webp?v=e6b2593a507c",
+    "image": "/assets/cards/lost-episodes-preview-4-saiyan-double-barrel-blast.webp?v=e92696376f0b",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-preview-4-saiyan-double-barrel-blast.webp?v=de4f89133f6c",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -105206,8 +105206,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-pre2-munching-drill.webp?v=d6edd733c139",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-pre2-munching-drill.webp?v=daa8b15e6a31",
+    "image": "/assets/cards/shadow-dragon-pre2-munching-drill.webp?v=4709756c330c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-pre2-munching-drill.webp?v=086d46e4db93",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -107250,8 +107250,8 @@ export const catalog = [
     "height": 1484,
     "senseiDeckOnly": true,
     "deckLimitUnlessBlackTokuiWaza": 2,
-    "image": "/assets/cards/cosmic-anthology-ca36-black-scout-maneuver.webp?v=e8b6043a2e7e",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca36-black-scout-maneuver.webp?v=11b842892721"
+    "image": "/assets/cards/cosmic-anthology-ca36-black-scout-maneuver.webp?v=a38907896c9f",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca36-black-scout-maneuver.webp?v=16de27c47fbf"
   },
   {
     "id": "league-l4-3-goku-s-jump-kick",
