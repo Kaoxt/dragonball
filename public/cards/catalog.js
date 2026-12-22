@@ -82050,8 +82050,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-126-majuub-the-fighter-art-review.webp?v=55125733b04c",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-126-majuub-the-fighter-art-review.webp?v=52c6a584c371",
+    "image": "/assets/cards/shadow-dragon-126-majuub-the-fighter-art-review.webp?v=3048785fab06",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-126-majuub-the-fighter-art-review.webp?v=6b96ddbd1f1a",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -82420,8 +82420,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-131-orange-blurred-kamehameha.webp?v=e92f57f14aa5",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-131-orange-blurred-kamehameha.webp?v=1b29a9bf1985",
+    "image": "/assets/cards/shadow-dragon-131-orange-blurred-kamehameha.webp?v=ec5a0e69aa86",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-131-orange-blurred-kamehameha.webp?v=e2d1da9734f5",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -83301,8 +83301,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-147-red-hasty-slam.webp?v=223cb81bee6b",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-147-red-hasty-slam.webp?v=55cd82355d31",
+    "image": "/assets/cards/shadow-dragon-147-red-hasty-slam.webp?v=0f5508b8ee2d",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-147-red-hasty-slam.webp?v=cc0ceb31c4fe",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -83667,8 +83667,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-155-red-uncontrollable-salvo.webp?v=1139555503d5",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-155-red-uncontrollable-salvo.webp?v=d030a4219c97",
+    "image": "/assets/cards/shadow-dragon-155-red-uncontrollable-salvo.webp?v=51a9de5a3474",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-155-red-uncontrollable-salvo.webp?v=f2c8ec21bc82",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -84382,8 +84382,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-173-black-rapid-aggression.webp?v=4b492b716797",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-173-black-rapid-aggression.webp?v=902521401c4d",
+    "image": "/assets/cards/shadow-dragon-173-black-rapid-aggression.webp?v=2fed7f8a997e",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-173-black-rapid-aggression.webp?v=4e88aa4f4458",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -86269,8 +86269,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-212-pans-chasing-drill.webp?v=b620e48b239a",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-212-pans-chasing-drill.webp?v=8bd80a801c50",
+    "image": "/assets/cards/shadow-dragon-212-pans-chasing-drill.webp?v=95752c83c6f6",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-212-pans-chasing-drill.webp?v=e09557072b5c",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -86958,8 +86958,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-227-saiyan-launched-attack.webp?v=dbde49cb2bf1",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-227-saiyan-launched-attack.webp?v=89b829a476d6",
+    "image": "/assets/cards/shadow-dragon-227-saiyan-launched-attack.webp?v=83bb07c2f2c9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-227-saiyan-launched-attack.webp?v=dc7b9b7f0cf9",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -94576,8 +94576,8 @@ export const catalog = [
         "modifier": 6
       }
     },
-    "image": "/assets/cards/shadow-dragon-259-omega-shenron-pure-evil.webp?v=7e2e9fc402f3",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-259-omega-shenron-pure-evil.webp?v=30e3d5793d46"
+    "image": "/assets/cards/shadow-dragon-259-omega-shenron-pure-evil.webp?v=a64e4e99e1c0",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-259-omega-shenron-pure-evil.webp?v=a9ea84be3f9e"
   },
   {
     "id": "shadow-dragon-260-pan",
@@ -95242,8 +95242,8 @@ export const catalog = [
         "modifier": 5
       }
     },
-    "image": "/assets/cards/shadow-dragon-268-vegeta-golden-oozaru.webp?v=dd77b72e71f2",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-268-vegeta-golden-oozaru.webp?v=06650e977796"
+    "image": "/assets/cards/shadow-dragon-268-vegeta-golden-oozaru.webp?v=2186800b39c1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-268-vegeta-golden-oozaru.webp?v=465c2ffe260a"
   },
   {
     "id": "shadow-dragon-vi1-captain-ginyu",
@@ -95455,8 +95455,8 @@ export const catalog = [
       "card_specific_clarifications": []
     },
     "subset": "Villain Invasion",
-    "image": "/assets/cards/shadow-dragon-vi3-captain-ginyu-the-head-honcho.webp?v=077ab9826fb8",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi3-captain-ginyu-the-head-honcho.webp?v=31d8c00662c7"
+    "image": "/assets/cards/shadow-dragon-vi3-captain-ginyu-the-head-honcho.webp?v=77c0e81c9926",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi3-captain-ginyu-the-head-honcho.webp?v=d522abaef21f"
   },
   {
     "id": "shadow-dragon-vi4-captain-ginyu-the-bigwig",
@@ -95676,8 +95676,8 @@ export const catalog = [
       "life_cards": null,
       "stages": 10
     },
-    "image": "/assets/cards/shadow-dragon-vi6-dodoria-the-bulging.webp?v=19d13e0eaad1",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi6-dodoria-the-bulging.webp?v=7d34b5102403"
+    "image": "/assets/cards/shadow-dragon-vi6-dodoria-the-bulging.webp?v=978a0b5a4b4e",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi6-dodoria-the-bulging.webp?v=62b6949b405a"
   },
   {
     "id": "shadow-dragon-vi7-dodoria-the-bulky",
@@ -95917,8 +95917,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-004-black-bracing-drill.webp?v=6d25ceec62d8",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-004-black-bracing-drill.webp?v=0c09ce0f9f8a",
+    "image": "/assets/cards/lost-episodes-004-black-bracing-drill.webp?v=4b7c21484b06",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-004-black-bracing-drill.webp?v=768a6b3a8cb0",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -96324,8 +96324,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-014-blue-overhead-block.webp?v=8354d02b96f4",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-014-blue-overhead-block.webp?v=5a188b1a5452",
+    "image": "/assets/cards/lost-episodes-014-blue-overhead-block.webp?v=01a559856e3b",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-014-blue-overhead-block.webp?v=05c8075abac6",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -97822,8 +97822,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-045-saiyan-amazement.webp?v=c6e9ba30380c",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-045-saiyan-amazement.webp?v=8f9bef45e8ed",
+    "image": "/assets/cards/lost-episodes-045-saiyan-amazement.webp?v=db258eeb42b6",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-045-saiyan-amazement.webp?v=144352ad81f5",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -100311,8 +100311,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-096-saiyan-silent-drill.webp?v=94b135de1052",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-096-saiyan-silent-drill.webp?v=a96966c2db09",
+    "image": "/assets/cards/lost-episodes-096-saiyan-silent-drill.webp?v=27c2ea30fa51",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-096-saiyan-silent-drill.webp?v=87c26b4b5773",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -100898,8 +100898,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-112-blue-energy-deflection.webp?v=c6051dc6fb4b",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-112-blue-energy-deflection.webp?v=52e293c11972",
+    "image": "/assets/cards/lost-episodes-112-blue-energy-deflection.webp?v=cbf03129120c",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-112-blue-energy-deflection.webp?v=8c13b6e2aed0",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -103431,8 +103431,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-preview-6-blue-hercules-intervention.webp?v=5017cae2c627",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-preview-6-blue-hercules-intervention.webp?v=2899bf554e76",
+    "image": "/assets/cards/lost-episodes-preview-6-blue-hercules-intervention.webp?v=c1eb2db90513",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-preview-6-blue-hercules-intervention.webp?v=f63201bd09f7",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -111215,8 +111215,8 @@ export const catalog = [
       "life_cards": 5,
       "stages": null
     },
-    "image": "/assets/cards/shadow-dragon-b4-vegeta-ss4-s-tri-blast.webp?v=dcfba7674a63",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-b4-vegeta-ss4-s-tri-blast.webp?v=2bab6b611582"
+    "image": "/assets/cards/shadow-dragon-b4-vegeta-ss4-s-tri-blast.webp?v=9289c1feccd9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-b4-vegeta-ss4-s-tri-blast.webp?v=0af4ff4b9330"
   },
   {
     "id": "shadow-dragon-b5-omega-shenron-s-evil-drill",
@@ -112477,8 +112477,8 @@ export const catalog = [
         "modifier": 6
       }
     },
-    "image": "/assets/cards/lost-episodes-op53-goku-s-right-driving-kick.webp?v=d86e4ae8cc85",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-op53-goku-s-right-driving-kick.webp?v=71059b474cbc"
+    "image": "/assets/cards/lost-episodes-op53-goku-s-right-driving-kick.webp?v=f589685e92b9",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-op53-goku-s-right-driving-kick.webp?v=511319a4d5b4"
   },
   {
     "id": "lost-episodes-op54-nap-time",
@@ -112678,8 +112678,8 @@ export const catalog = [
       "card_specific_clarifications": []
     },
     "restriction": "Villains only.",
-    "image": "/assets/cards/lost-episodes-op58-villainous-roar.webp?v=d584e3f1cf45",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-op58-villainous-roar.webp?v=7edd570ca234"
+    "image": "/assets/cards/lost-episodes-op58-villainous-roar.webp?v=8c6e00e9eae8",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-op58-villainous-roar.webp?v=c17b6f9633ae"
   },
   {
     "id": "lost-episodes-op59-luud-s-eye-lasers",
@@ -112713,8 +112713,8 @@ export const catalog = [
       "stages": null
     },
     "banishAfterUse": true,
-    "image": "/assets/cards/lost-episodes-op59-luud-s-eye-lasers.webp?v=0ddcc9fea205",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-op59-luud-s-eye-lasers.webp?v=751a4e8a9e34"
+    "image": "/assets/cards/lost-episodes-op59-luud-s-eye-lasers.webp?v=689982e33399",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-op59-luud-s-eye-lasers.webp?v=4a3b92ad6e57"
   },
   {
     "id": "lost-episodes-op60-feeding-the-youngins",
@@ -113232,8 +113232,8 @@ export const catalog = [
       9200,
       9500
     ],
-    "image": "/assets/cards/shadow-dragon-vi18-nappa-bald-saiyan.webp?v=62b2e5fb17f1",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi18-nappa-bald-saiyan.webp?v=3730a46904d5"
+    "image": "/assets/cards/shadow-dragon-vi18-nappa-bald-saiyan.webp?v=56454639b55b",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi18-nappa-bald-saiyan.webp?v=29265e9b91ef"
   },
   {
     "id": "z-judge-j1-fatherly-advice",
@@ -116911,8 +116911,8 @@ export const catalog = [
       2900000
     ],
     "foilProfile": "brushed-v3",
-    "image": "/assets/cards/androids-redemption-r4-android-16-the-machine.webp?v=4bfaaa6d3cf9",
-    "downloadImage": "/assets/cards/downloads/androids-redemption-r4-android-16-the-machine.webp?v=dd6363799739"
+    "image": "/assets/cards/androids-redemption-r4-android-16-the-machine.webp?v=b2f333d95ffe",
+    "downloadImage": "/assets/cards/downloads/androids-redemption-r4-android-16-the-machine.webp?v=36fde1956e15"
   },
   {
     "id": "androids-redemption-r5-android-17",
@@ -117168,8 +117168,8 @@ export const catalog = [
       1170000
     ],
     "foilProfile": "brushed-v3",
-    "image": "/assets/cards/androids-redemption-r8-android-18-the-model.webp?v=78160bb8be00",
-    "downloadImage": "/assets/cards/downloads/androids-redemption-r8-android-18-the-model.webp?v=a74eb6691792"
+    "image": "/assets/cards/androids-redemption-r8-android-18-the-model.webp?v=79ca599ecbfc",
+    "downloadImage": "/assets/cards/downloads/androids-redemption-r8-android-18-the-model.webp?v=f69e556d7b29"
   },
   {
     "id": "androids-redemption-r9-cell-stage-one",
@@ -117299,8 +117299,8 @@ export const catalog = [
       2000000
     ],
     "foilProfile": "brushed-v3",
-    "image": "/assets/cards/androids-redemption-r10-cell.webp?v=4ee1022ab8f2",
-    "downloadImage": "/assets/cards/downloads/androids-redemption-r10-cell.webp?v=4d61c7bf75c4"
+    "image": "/assets/cards/androids-redemption-r10-cell.webp?v=946236db4802",
+    "downloadImage": "/assets/cards/downloads/androids-redemption-r10-cell.webp?v=282544b7608b"
   },
   {
     "id": "androids-redemption-r14-android-16-the-warrior",
