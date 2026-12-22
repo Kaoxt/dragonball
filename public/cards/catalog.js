@@ -1489,11 +1489,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-099-blazing-anger.webp?v=be78f1be3bb2",
+    "image": "/assets/cards/saiyan-099-blazing-anger.webp?v=0d76cb1af193",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-099-blazing-anger.webp?v=b3bda1ee2a43",
+    "downloadImage": "/assets/cards/downloads/saiyan-099-blazing-anger.webp?v=a3b801276307",
     "templateVersion": 3
   },
   {
@@ -2722,11 +2722,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-178-nappa.webp?v=041feb00688a",
+    "image": "/assets/cards/saiyan-178-nappa.webp?v=576192a3e458",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-starter/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-178-nappa.webp?v=8e366241f388",
+    "downloadImage": "/assets/cards/downloads/saiyan-178-nappa.webp?v=a174ad01c312",
     "templateVersion": 3,
     "level": 3,
     "pur": 4
@@ -3037,11 +3037,11 @@ export const catalog = [
     "style": "Saiyan",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-198-saiyan-appraisal-manuever.webp?v=7d1f70415dba",
+    "image": "/assets/cards/saiyan-198-saiyan-appraisal-manuever.webp?v=c7c858f9847e",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-rares/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-198-saiyan-appraisal-manuever.webp?v=1ce059bf39f2",
+    "downloadImage": "/assets/cards/downloads/saiyan-198-saiyan-appraisal-manuever.webp?v=b89e232550e5",
     "templateVersion": 3
   },
   {
@@ -3592,9 +3592,9 @@ export const catalog = [
     "style": "Black",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-235-black-shadow-drill.webp?v=e4ca5341f8c1",
+    "image": "/assets/cards/saiyan-235-black-shadow-drill.webp?v=a7f6dffbd6a5",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-rares/",
-    "downloadImage": "/assets/cards/downloads/saiyan-235-black-shadow-drill.webp?v=f10708776dd1",
+    "downloadImage": "/assets/cards/downloads/saiyan-235-black-shadow-drill.webp?v=0993d1a0c900",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3
@@ -4099,11 +4099,11 @@ export const catalog = [
     "style": "Saiyan",
     "set": "Frieza Saga",
     "status": "Ready",
-    "image": "/assets/cards/frieza-009-saiyan-rapture.webp?v=ab62958dcad6",
+    "image": "/assets/cards/frieza-009-saiyan-rapture.webp?v=998f7330b503",
     "width": 1060,
     "height": 1484,
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/9_77b9089f-9349-49e4-8dea-1a1297e22f96.png?v=1584310487",
-    "downloadImage": "/assets/cards/downloads/frieza-009-saiyan-rapture.webp?v=d2c71fd88ab3",
+    "downloadImage": "/assets/cards/downloads/frieza-009-saiyan-rapture.webp?v=807c700c003a",
     "rarity": "Common",
     "rules": "Saiyan Heritage only. Energy attack costing 2 stages. DAMAGE: 4 life cards.",
     "templateVersion": 3
@@ -5350,8 +5350,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/71_b2aea1b7-80d3-405d-b0cd-961645f33a4a.png?v=1584310596",
     "rarity": "Uncommon",
     "rules": "(Limit 1 per deck.) Physical attacks against you deal -2 stages of damage, to a minimum of 0.",
-    "image": "/assets/cards/frieza-071-orange-leg-drill.webp?v=5aa860f573fe",
-    "downloadImage": "/assets/cards/downloads/frieza-071-orange-leg-drill.webp?v=443d62eb7089",
+    "image": "/assets/cards/frieza-071-orange-leg-drill.webp?v=fd21520a40a3",
+    "downloadImage": "/assets/cards/downloads/frieza-071-orange-leg-drill.webp?v=d251a4b21a3e",
     "templateVersion": 3
   },
   {
@@ -5771,8 +5771,8 @@ export const catalog = [
       20000,
       0
     ],
-    "image": "/assets/cards/frieza-092-raditz-restored.webp?v=240035df965c",
-    "downloadImage": "/assets/cards/downloads/frieza-092-raditz-restored.webp?v=f61e202d9803",
+    "image": "/assets/cards/frieza-092-raditz-restored.webp?v=18db83819c8c",
+    "downloadImage": "/assets/cards/downloads/frieza-092-raditz-restored.webp?v=67487d378d78",
     "templateVersion": 3
   },
   {
@@ -20668,8 +20668,8 @@ export const catalog = [
     "rules": "Sensei Deck only. POWER: After your successful energy attack, attach this to your opponent's Main Personality. They cannot use Setups or Drills while attached. Banish this when they perform a successful attack.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-103-red-trap.webp?v=b023a7201a48",
-    "downloadImage": "/assets/cards/downloads/world-games-103-red-trap.webp?v=736f4a058d40"
+    "image": "/assets/cards/world-games-103-red-trap.webp?v=596aa7fb1b34",
+    "downloadImage": "/assets/cards/downloads/world-games-103-red-trap.webp?v=ebf3e3539e12"
   },
   {
     "id": "world-games-104-red-videls-elbow-smash",
@@ -28060,8 +28060,8 @@ export const catalog = [
     "rarity": "Rare",
     "rules": "Sensei Deck. Energy attack costing 2 stages. DAMAGE: 6 life cards. Put 2 cards from your discard pile atop your Life Deck. Stops an energy attack next opposing attack phase. Banish after use.",
     "templateVersion": 3,
-    "image": "/assets/cards/babidi-096-blue-energy-dive.webp?v=67e0e7e42152",
-    "downloadImage": "/assets/cards/downloads/babidi-096-blue-energy-dive.webp?v=e350dc06ce61"
+    "image": "/assets/cards/babidi-096-blue-energy-dive.webp?v=185450b6e156",
+    "downloadImage": "/assets/cards/downloads/babidi-096-blue-energy-dive.webp?v=15cb0199d96d"
   },
   {
     "id": "babidi-097-daughters-joy",
@@ -30528,8 +30528,8 @@ export const catalog = [
     "crd": "No card-specific erratum found in supplied Expanded CRD.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-118-red-sniping-shot.webp?v=b56dd5fbf60f",
-    "downloadImage": "/assets/cards/downloads/babidi-118-red-sniping-shot.webp?v=23f5aaec17e7"
+    "image": "/assets/cards/babidi-118-red-sniping-shot.webp?v=a74c47e84ca9",
+    "downloadImage": "/assets/cards/downloads/babidi-118-red-sniping-shot.webp?v=8319d0465a04"
   },
   {
     "id": "babidi-119-risky-maneuver",
@@ -41811,8 +41811,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/tuff-enuff-tf3-namekian-smackdown.webp?v=c4cc3efcc8ab",
-    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf3-namekian-smackdown.webp?v=53e4ade80e2f",
+    "image": "/assets/cards/tuff-enuff-tf3-namekian-smackdown.webp?v=4cf49a7e31a1",
+    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf3-namekian-smackdown.webp?v=52a43b1f525b",
     "formatRestriction": "Tuff Enuff only"
   },
   {
@@ -41880,8 +41880,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/tuff-enuff-tf6-saiyan-smackdown.webp?v=3af95bc73bb6",
-    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf6-saiyan-smackdown.webp?v=7a2dc7d7b6f5",
+    "image": "/assets/cards/tuff-enuff-tf6-saiyan-smackdown.webp?v=2b00dc534e66",
+    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf6-saiyan-smackdown.webp?v=16429b00f062",
     "formatRestriction": "Tuff Enuff only"
   },
   {
@@ -42924,8 +42924,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/infogrames-game-boy-gb8-warriors-clash.webp?v=0b22802b2093",
-    "downloadImage": "/assets/cards/downloads/infogrames-game-boy-gb8-warriors-clash.webp?v=cbb65d943221"
+    "image": "/assets/cards/infogrames-game-boy-gb8-warriors-clash.webp?v=51f2e4d36082",
+    "downloadImage": "/assets/cards/downloads/infogrames-game-boy-gb8-warriors-clash.webp?v=7bfe4a224735"
   },
   {
     "id": "infogrames-game-boy-gb9-taunting-drill",
@@ -43477,8 +43477,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill.webp?v=981d990f65ef",
-    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill.webp?v=0c87f081ff3b"
+    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill.webp?v=dadddc1ee75d",
+    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill.webp?v=4c4a2e642570"
   },
   {
     "id": "movie-8-broly-the-legendary-super-saiyan-008-brolys-might",
@@ -45114,8 +45114,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-9-bojack-unbound-031-gohans-obliteration.webp?v=d72da892d8ce",
-    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-031-gohans-obliteration.webp?v=c743ec705d2e"
+    "image": "/assets/cards/movie-9-bojack-unbound-031-gohans-obliteration.webp?v=29bf8d98d67c",
+    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-031-gohans-obliteration.webp?v=06c8bf72571c"
   },
   {
     "id": "movie-9-bojack-unbound-032-power-overwhelming",
@@ -45136,8 +45136,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-9-bojack-unbound-032-power-overwhelming.webp?v=107539811ccb",
-    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-032-power-overwhelming.webp?v=c80f9de87c46"
+    "image": "/assets/cards/movie-9-bojack-unbound-032-power-overwhelming.webp?v=c8e803f64481",
+    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-032-power-overwhelming.webp?v=6377d9c21667"
   },
   {
     "id": "movie-9-bojack-unbound-033-bojacks-extreme-assailment",
@@ -45246,8 +45246,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/cosmic-anthology-ca24-coolers-surprise-attack.webp?v=3194e0a3ca0f",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca24-coolers-surprise-attack.webp?v=485f4f857c5a"
+    "image": "/assets/cards/cosmic-anthology-ca24-coolers-surprise-attack.webp?v=8b2be9ab792b",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca24-coolers-surprise-attack.webp?v=32507193784e"
   },
   {
     "id": "cosmic-anthology-ca25-returning-the-favor",
@@ -47448,8 +47448,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-013-black-agile-reaction.webp?v=2d64b3e16847",
-    "downloadImage": "/assets/cards/downloads/baby-013-black-agile-reaction.webp?v=8764c67f3d4d",
+    "image": "/assets/cards/baby-013-black-agile-reaction.webp?v=9f38c99aaea5",
+    "downloadImage": "/assets/cards/downloads/baby-013-black-agile-reaction.webp?v=830d2bc598ed",
     "starburst": true
   },
   {
@@ -49432,8 +49432,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-061-orange-stomach-slam.webp?v=51816646ec6a",
-    "downloadImage": "/assets/cards/downloads/baby-061-orange-stomach-slam.webp?v=5c1ed18971a7"
+    "image": "/assets/cards/baby-061-orange-stomach-slam.webp?v=eb1096a1e360",
+    "downloadImage": "/assets/cards/downloads/baby-061-orange-stomach-slam.webp?v=724bf1f04aa9"
   },
   {
     "id": "baby-062-orange-warm-up-drill",
@@ -56108,8 +56108,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-198-blue-trap-drill.webp?v=bfa26851946e",
-    "downloadImage": "/assets/cards/downloads/baby-198-blue-trap-drill.webp?v=0b97b5774a9f"
+    "image": "/assets/cards/baby-198-blue-trap-drill.webp?v=0ec1f38e998f",
+    "downloadImage": "/assets/cards/downloads/baby-198-blue-trap-drill.webp?v=efa8bf508bad"
   },
   {
     "id": "baby-199-champions-of-earth",
@@ -64819,8 +64819,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "designOrigin": "Score GT printed rules adapted to Dragon Ball OCG wording.",
-    "image": "/assets/cards/baby-m9-blue-careen-art-review.webp?v=135a9800b656",
-    "downloadImage": "/assets/cards/downloads/baby-m9-blue-careen-art-review.webp?v=0e775fe5cf24",
+    "image": "/assets/cards/baby-m9-blue-careen-art-review.webp?v=986890da3364",
+    "downloadImage": "/assets/cards/downloads/baby-m9-blue-careen-art-review.webp?v=00ebc45651c3",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22636_carte.jpg",
     "starburst": true
@@ -65518,8 +65518,8 @@ export const catalog = [
         "value": 9
       }
     },
-    "image": "/assets/cards/baby-m27-red-throwdown-art-review.webp?v=16902a5458de",
-    "downloadImage": "/assets/cards/downloads/baby-m27-red-throwdown-art-review.webp?v=a4f84bacccbe",
+    "image": "/assets/cards/baby-m27-red-throwdown-art-review.webp?v=5eac4d455983",
+    "downloadImage": "/assets/cards/downloads/baby-m27-red-throwdown-art-review.webp?v=078895b78bb9",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22664_carte.jpg"
   },
@@ -84538,8 +84538,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-178-blue-blurred-images-drill.webp?v=87b999d42d20",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-178-blue-blurred-images-drill.webp?v=14f55772afc3",
+    "image": "/assets/cards/shadow-dragon-178-blue-blurred-images-drill.webp?v=997bca2963af",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-178-blue-blurred-images-drill.webp?v=bbe547900c68",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -109215,8 +109215,8 @@ export const catalog = [
       "League",
       "Tuff Enuff"
     ],
-    "image": "/assets/cards/league-l4-1-smokin-barrels.webp?v=4ea554695d9d",
-    "downloadImage": "/assets/cards/downloads/league-l4-1-smokin-barrels.webp?v=8ef5e58795f3",
+    "image": "/assets/cards/league-l4-1-smokin-barrels.webp?v=8fb2a75ecbaf",
+    "downloadImage": "/assets/cards/downloads/league-l4-1-smokin-barrels.webp?v=c9b5b76ef1bf",
     "game": "Dragon Ball Z"
   },
   {
@@ -112329,8 +112329,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/lost-episodes-op50-jolt-of-electricity.webp?v=922cc34e154f",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-op50-jolt-of-electricity.webp?v=c746575d99d2"
+    "image": "/assets/cards/lost-episodes-op50-jolt-of-electricity.webp?v=fc2d2a8df334",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-op50-jolt-of-electricity.webp?v=88f6c57a9742"
   },
   {
     "id": "lost-episodes-op51-dr-myuu",
