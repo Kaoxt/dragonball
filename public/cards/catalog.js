@@ -5622,8 +5622,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/87_7ba0e50c-d954-4ed0-8d0c-1f8f5bdc25c2.png?v=1584310622",
     "rarity": "Uncommon",
     "rules": "(Limit 1 per deck.) POWER: Search your Life Deck for 1 Event and put it into your hand.",
-    "image": "/assets/cards/frieza-087-krillin-s-concentration.webp?v=ff93e623f9b4",
-    "downloadImage": "/assets/cards/downloads/frieza-087-krillin-s-concentration.webp?v=356e68d6ba6d",
+    "image": "/assets/cards/frieza-087-krillin-s-concentration.webp?v=2f28d6f707c5",
+    "downloadImage": "/assets/cards/downloads/frieza-087-krillin-s-concentration.webp?v=63ed4f886ddb",
     "templateVersion": 3
   },
   {
@@ -7543,11 +7543,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-053-captain-ginyu-moves-to-attack.webp?v=850dffeee60a",
+    "image": "/assets/cards/trunks-053-captain-ginyu-moves-to-attack.webp?v=4765f9428402",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-53",
-    "downloadImage": "/assets/cards/downloads/trunks-053-captain-ginyu-moves-to-attack.webp?v=416a97346a94",
+    "downloadImage": "/assets/cards/downloads/trunks-053-captain-ginyu-moves-to-attack.webp?v=1ece7f809aca",
     "rules": "Physical attack. DAMAGE: AT stages and 3 life cards. Raise your anger 1 level. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3
@@ -7696,11 +7696,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-062-burter-s-power-stance.webp?v=2083dd083396",
+    "image": "/assets/cards/trunks-062-burter-s-power-stance.webp?v=b9dbce40e1d6",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-62",
-    "downloadImage": "/assets/cards/downloads/trunks-062-burter-s-power-stance.webp?v=eb3a67201802",
+    "downloadImage": "/assets/cards/downloads/trunks-062-burter-s-power-stance.webp?v=cdd3482fa968",
     "rules": "POWER: Raise any Villain Main Personality to its highest power stage. Set all of that Main Personality's Allies to 5 stages above 0. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3
@@ -8806,11 +8806,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-116-guru-fades.webp?v=26aa520b1d5b",
+    "image": "/assets/cards/trunks-116-guru-fades.webp?v=020b0d091d68",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-116",
-    "downloadImage": "/assets/cards/downloads/trunks-116-guru-fades.webp?v=40456834acf6",
+    "downloadImage": "/assets/cards/downloads/trunks-116-guru-fades.webp?v=b0ea0c87b29f",
     "rules": "POWER: Banish all Namek Dragon Balls in play and in all players' Life Decks.",
     "rarity": "Rare",
     "templateVersion": 3
@@ -9333,11 +9333,11 @@ export const catalog = [
     "style": "Namekian",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-147-namekian-style-mastery.webp?v=5fc6fa9f6fda",
+    "image": "/assets/cards/trunks-147-namekian-style-mastery.webp?v=4a301a0fe31b",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-147",
-    "downloadImage": "/assets/cards/downloads/trunks-147-namekian-style-mastery.webp?v=b02710c688bd",
+    "downloadImage": "/assets/cards/downloads/trunks-147-namekian-style-mastery.webp?v=d4cac78b017b",
     "rules": "When entering Combat, you may draw the bottom card of your discard pile. If it is a Namekian Style card, raise your Main Personality to its highest stage.",
     "rarity": "Rare",
     "templateVersion": 3
@@ -11528,8 +11528,8 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-020-gokus-right-knee-smash.webp?v=5e1f3d493912",
-    "downloadImage": "/assets/cards/downloads/android-020-gokus-right-knee-smash.webp?v=75d3dcddf4c5",
+    "image": "/assets/cards/android-020-gokus-right-knee-smash.webp?v=27ac01ce3459",
+    "downloadImage": "/assets/cards/downloads/android-020-gokus-right-knee-smash.webp?v=ecf0468eadb7",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-20",
@@ -11987,8 +11987,8 @@ export const catalog = [
     "style": "Black",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-047-black-gut-wrench.webp?v=849baaacceab",
-    "downloadImage": "/assets/cards/downloads/android-047-black-gut-wrench.webp?v=11aedd218beb",
+    "image": "/assets/cards/android-047-black-gut-wrench.webp?v=15ff6f557b34",
+    "downloadImage": "/assets/cards/downloads/android-047-black-gut-wrench.webp?v=249d3da7ce85",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-47",
@@ -12939,8 +12939,8 @@ export const catalog = [
     "style": "Namekian",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-103-namekian-teamwork.webp?v=2cef34721196",
-    "downloadImage": "/assets/cards/downloads/android-103-namekian-teamwork.webp?v=9df32677bf8c",
+    "image": "/assets/cards/android-103-namekian-teamwork.webp?v=0f8573889ef5",
+    "downloadImage": "/assets/cards/downloads/android-103-namekian-teamwork.webp?v=518770406963",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-103",
@@ -13796,8 +13796,8 @@ export const catalog = [
     "style": "Black",
     "set": "Cell Saga",
     "status": "Ready",
-    "image": "/assets/cards/cell-008-black-fatality.webp?v=115f073c6dcb",
-    "downloadImage": "/assets/cards/downloads/cell-008-black-fatality.webp?v=18dfdde9f946",
+    "image": "/assets/cards/cell-008-black-fatality.webp?v=7147c1be13a1",
+    "downloadImage": "/assets/cards/downloads/cell-008-black-fatality.webp?v=3ce6a26a08e8",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-8",
@@ -19258,8 +19258,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT stages. You may discard any number of cards from your hand. For every 2 discarded, look at your opponent's hand and choose a card. Discard the chosen cards.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-021-namekian-throw.webp?v=ac7fabd1c648",
-    "downloadImage": "/assets/cards/downloads/world-games-021-namekian-throw.webp?v=0dfe3827ede7"
+    "image": "/assets/cards/world-games-021-namekian-throw.webp?v=de7d578564a1",
+    "downloadImage": "/assets/cards/downloads/world-games-021-namekian-throw.webp?v=2edc1e563bdf"
   },
   {
     "id": "world-games-022-orange-flying-drop-kick",
@@ -20091,8 +20091,8 @@ export const catalog = [
     "rules": "Energy attack costing 1 stage. DAMAGE: 5 life cards. HIT: Shuffle the top card of your discard pile into your Life Deck.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-070-namekian-final-flash.webp?v=62cf361504f8",
-    "downloadImage": "/assets/cards/downloads/world-games-070-namekian-final-flash.webp?v=b52e55765477"
+    "image": "/assets/cards/world-games-070-namekian-final-flash.webp?v=a7ec94c429ac",
+    "downloadImage": "/assets/cards/downloads/world-games-070-namekian-final-flash.webp?v=286dc9a734e8"
   },
   {
     "id": "world-games-071-namekian-flight",
@@ -20125,8 +20125,8 @@ export const catalog = [
     "rules": "Focused energy attack costing 2 stages. DAMAGE: 5 life cards. Lower your opponent's anger 2 levels.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-072-namekian-focused-blast.webp?v=3996510074fd",
-    "downloadImage": "/assets/cards/downloads/world-games-072-namekian-focused-blast.webp?v=5a5a1a8f37d1"
+    "image": "/assets/cards/world-games-072-namekian-focused-blast.webp?v=8f51343f1be6",
+    "downloadImage": "/assets/cards/downloads/world-games-072-namekian-focused-blast.webp?v=3e11d1d53c67"
   },
   {
     "id": "world-games-073-namekian-focused-jab",
@@ -20244,8 +20244,8 @@ export const catalog = [
     "rules": "Sensei Deck only. Physical attack. DAMAGE: AT +5 stages. HIT: Place the bottom 3 cards of your discard pile at the bottom of your Life Deck. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-079-namekian-swift-strike.webp?v=d45c2779558e",
-    "downloadImage": "/assets/cards/downloads/world-games-079-namekian-swift-strike.webp?v=cd8f5a740f84"
+    "image": "/assets/cards/world-games-079-namekian-swift-strike.webp?v=aea3e65a1e2e",
+    "downloadImage": "/assets/cards/downloads/world-games-079-namekian-swift-strike.webp?v=401d7e6d8472"
   },
   {
     "id": "world-games-080-namekian-tornado-attack",
@@ -21777,8 +21777,8 @@ export const catalog = [
     "rarity": "Rare",
     "templateVersion": 3,
     "senseiDeckSize": 5,
-    "image": "/assets/cards/world-games-149-south-kai-sensei.webp?v=73a4b993fbe1",
-    "downloadImage": "/assets/cards/downloads/world-games-149-south-kai-sensei.webp?v=0761d67460b4"
+    "image": "/assets/cards/world-games-149-south-kai-sensei.webp?v=d770a41bc3d8",
+    "downloadImage": "/assets/cards/downloads/world-games-149-south-kai-sensei.webp?v=d7605e590d87"
   },
   {
     "id": "world-games-150-tapkar",
@@ -22517,8 +22517,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-173-goku-no-silhouette.webp?v=c182cc41bca3",
-    "downloadImage": "/assets/cards/downloads/world-games-173-goku-no-silhouette.webp?v=8b6b4c81c16c"
+    "image": "/assets/cards/world-games-173-goku-no-silhouette.webp?v=46dcfbf24f80",
+    "downloadImage": "/assets/cards/downloads/world-games-173-goku-no-silhouette.webp?v=79ac229b1df3"
   },
   {
     "id": "world-games-174-goten-the-playful",
@@ -23084,8 +23084,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-190-pikkon-the-silent.webp?v=0611672e0857",
-    "downloadImage": "/assets/cards/downloads/world-games-190-pikkon-the-silent.webp?v=5e15223a3676"
+    "image": "/assets/cards/world-games-190-pikkon-the-silent.webp?v=569ee782aba7",
+    "downloadImage": "/assets/cards/downloads/world-games-190-pikkon-the-silent.webp?v=4b0794b32469"
   },
   {
     "id": "world-games-191-pikkon-the-serious",
@@ -26267,8 +26267,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-011-combo.webp?v=88e7d3e06009",
-    "downloadImage": "/assets/cards/downloads/babidi-011-combo.webp?v=65513ca64b64"
+    "image": "/assets/cards/babidi-011-combo.webp?v=b08f379dd130",
+    "downloadImage": "/assets/cards/downloads/babidi-011-combo.webp?v=65a1be78c9e5"
   },
   {
     "id": "babidi-012-entering-the-arena",
@@ -26847,8 +26847,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-046-blue-torso-strike.webp?v=98d6794b2eeb",
-    "downloadImage": "/assets/cards/downloads/babidi-046-blue-torso-strike.webp?v=a7332464a9e2"
+    "image": "/assets/cards/babidi-046-blue-torso-strike.webp?v=b9b9b6cb8ac3",
+    "downloadImage": "/assets/cards/downloads/babidi-046-blue-torso-strike.webp?v=0fd0c1a44057"
   },
   {
     "id": "babidi-047-majin-vegeta",
@@ -40373,8 +40373,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Kid Buu Saga Promos",
-    "image": "/assets/cards/kid-buu-p5-sudden-impact.webp?v=fde5c642effd",
-    "downloadImage": "/assets/cards/downloads/kid-buu-p5-sudden-impact.webp?v=ad06794d4ac2"
+    "image": "/assets/cards/kid-buu-p5-sudden-impact.webp?v=1ae000d6db43",
+    "downloadImage": "/assets/cards/downloads/kid-buu-p5-sudden-impact.webp?v=69aca80ca923"
   },
   {
     "id": "kid-buu-p6-hercule-s-amazing-techniques",
@@ -42157,8 +42157,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/tuff-enuff-tf18-black-energy-stance.webp?v=8031794ab80c",
-    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf18-black-energy-stance.webp?v=c52c2adc5548",
+    "image": "/assets/cards/tuff-enuff-tf18-black-energy-stance.webp?v=eb94d640fc86",
+    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf18-black-energy-stance.webp?v=dbfd2a5eaa83",
     "formatRestriction": "Tuff Enuff only"
   },
   {
@@ -45852,8 +45852,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/irwin-toys-ir33-gohans-nimbus-cloud.webp?v=6aa0c6850f96",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir33-gohans-nimbus-cloud.webp?v=537b832ad7d8",
+    "image": "/assets/cards/irwin-toys-ir33-gohans-nimbus-cloud.webp?v=44e971c8420f",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir33-gohans-nimbus-cloud.webp?v=05304ea0c7a9",
     "conditionalDeckLimit": {
       "limit": 1,
       "unlessMainPersonality": "Gohan"
@@ -51471,8 +51471,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-103-baby-vegeta-s-flaming-death-ball.webp?v=b698e0f33080",
-    "downloadImage": "/assets/cards/downloads/baby-103-baby-vegeta-s-flaming-death-ball.webp?v=c8d600f0465d",
+    "image": "/assets/cards/baby-103-baby-vegeta-s-flaming-death-ball.webp?v=4df7c8909bc8",
+    "downloadImage": "/assets/cards/downloads/baby-103-baby-vegeta-s-flaming-death-ball.webp?v=7698b2ecd7a5",
     "attackPanel": {
       "life_cards": 5,
       "stages": null
@@ -59068,8 +59068,8 @@ export const catalog = [
       1350000,
       1400000
     ],
-    "image": "/assets/cards/baby-261-dr-myuu.webp?v=d857755fa72f",
-    "downloadImage": "/assets/cards/downloads/baby-261-dr-myuu.webp?v=224ddf3bb608",
+    "image": "/assets/cards/baby-261-dr-myuu.webp?v=cd09c9ad84b2",
+    "downloadImage": "/assets/cards/downloads/baby-261-dr-myuu.webp?v=37941f137baf",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-261_Dr._Myuu_Lv._2.jpg?v=1781351784"
   },
   {
@@ -76618,8 +76618,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-025-blue-rabbit-jump.webp?v=bd897d3d7ff8",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-025-blue-rabbit-jump.webp?v=7283126c72ac",
+    "image": "/assets/cards/shadow-dragon-025-blue-rabbit-jump.webp?v=f1e95c03ff59",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-025-blue-rabbit-jump.webp?v=3052d9d1b503",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -83006,8 +83006,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-144-red-cooking-drill.webp?v=87d6e66f1b7c",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-144-red-cooking-drill.webp?v=4000cc9c2343",
+    "image": "/assets/cards/shadow-dragon-144-red-cooking-drill.webp?v=49c18054c767",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-144-red-cooking-drill.webp?v=57e73b862e02",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
