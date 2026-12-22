@@ -2307,11 +2307,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-153-goku-energy-blast.webp?v=03d18aa8f1d0",
+    "image": "/assets/cards/saiyan-153-goku-energy-blast.webp?v=80e4abbf8e16",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-153-goku-energy-blast.webp?v=0747761fc22d",
+    "downloadImage": "/assets/cards/downloads/saiyan-153-goku-energy-blast.webp?v=1a2e23880d40",
     "templateVersion": 3
   },
   {
@@ -4116,11 +4116,11 @@ export const catalog = [
     "style": "Saiyan",
     "set": "Frieza Saga",
     "status": "Ready",
-    "image": "/assets/cards/frieza-010-saiyan-concussion-punch.webp?v=8e2ccac6bbdb",
+    "image": "/assets/cards/frieza-010-saiyan-concussion-punch.webp?v=ab5fbc9b285f",
     "width": 1060,
     "height": 1484,
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/10_8f11eb9c-dcba-453c-a80a-215196b99462.png?v=1584310489",
-    "downloadImage": "/assets/cards/downloads/frieza-010-saiyan-concussion-punch.webp?v=ac7fb0fd0ab7",
+    "downloadImage": "/assets/cards/downloads/frieza-010-saiyan-concussion-punch.webp?v=04fa296ea0f6",
     "rarity": "Common",
     "rules": "Saiyan Heritage only. Energy attack costing 2 stages. DAMAGE: 5 life cards. Lower your opponent's anger 2 levels.",
     "templateVersion": 3
@@ -4354,11 +4354,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Frieza Saga",
     "status": "Ready",
-    "image": "/assets/cards/frieza-024-straining-blocking-move.webp?v=db0f576e4ae7",
+    "image": "/assets/cards/frieza-024-straining-blocking-move.webp?v=62e3bc49f2be",
     "width": 1060,
     "height": 1484,
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/24_21c940b2-d3fa-4996-bbee-e6b07bc4a5a5.png?v=1584310521",
-    "downloadImage": "/assets/cards/downloads/frieza-024-straining-blocking-move.webp?v=b6a56a275609",
+    "downloadImage": "/assets/cards/downloads/frieza-024-straining-blocking-move.webp?v=ae25d857b46e",
     "rarity": "Common",
     "rules": "Energy attack costing X life cards, where X is 1-7. DAMAGE: X life cards.",
     "templateVersion": 3
@@ -7135,11 +7135,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-029-vinegars-revenge.webp?v=5dc903940ad0",
+    "image": "/assets/cards/trunks-029-vinegars-revenge.webp?v=0ffc52044c93",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-29",
-    "downloadImage": "/assets/cards/downloads/trunks-029-vinegars-revenge.webp?v=d6b38c2699eb",
+    "downloadImage": "/assets/cards/downloads/trunks-029-vinegars-revenge.webp?v=74d942eb26fa",
     "rules": "POWER: Choose an opponent. They cannot gain stages until the start of your next turn. Banish after use.",
     "rarity": "Common",
     "templateVersion": 3
@@ -8070,11 +8070,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-084-trunks-energy-sphere.webp?v=c44a9ad0e19f",
+    "image": "/assets/cards/trunks-084-trunks-energy-sphere.webp?v=9227ce59bdf1",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-84",
-    "downloadImage": "/assets/cards/downloads/trunks-084-trunks-energy-sphere.webp?v=f5136633efe7",
+    "downloadImage": "/assets/cards/downloads/trunks-084-trunks-energy-sphere.webp?v=a4a836475f24",
     "rules": "POWER: Use when your opponent plays an Event, before its costs or effects. Negate that Event and discard it.",
     "rarity": "Uncommon",
     "templateVersion": 3
@@ -9632,11 +9632,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-158-villains-true-power.webp?v=fb163e31750c",
+    "image": "/assets/cards/trunks-158-villains-true-power.webp?v=8f5c70862329",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-foil-158",
-    "downloadImage": "/assets/cards/downloads/trunks-158-villains-true-power.webp?v=fb15b329614a",
+    "downloadImage": "/assets/cards/downloads/trunks-158-villains-true-power.webp?v=48a570a4cad4",
     "rules": "Villains only. Play as your first attack card in Combat. Energy attack costing 2 stages. DAMAGE: 10 life cards.",
     "rarity": "Ultra Rare",
     "templateVersion": 3
@@ -9814,11 +9814,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-164-goku-the-leader.webp?v=1729df40665d",
+    "image": "/assets/cards/trunks-164-goku-the-leader.webp?v=556e7dd9582d",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-164",
-    "downloadImage": "/assets/cards/downloads/trunks-164-goku-the-leader.webp?v=7651fbc23344",
+    "downloadImage": "/assets/cards/downloads/trunks-164-goku-the-leader.webp?v=80c17705f1c6",
     "rules": "POWER: Use during your Attack Phase. At Combat's end, if you defended and took no damage from your opponent, you may search your Life Deck for an Ally and play it at 3 stages above 0.",
     "rarity": "Starter",
     "level": 1,
@@ -11409,8 +11409,8 @@ export const catalog = [
     "style": "Blue",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-013-blue-defensive-flight.webp?v=daa46b7dcff0",
-    "downloadImage": "/assets/cards/downloads/android-013-blue-defensive-flight.webp?v=a506df2a2418",
+    "image": "/assets/cards/android-013-blue-defensive-flight.webp?v=4e6eff1d2bc2",
+    "downloadImage": "/assets/cards/downloads/android-013-blue-defensive-flight.webp?v=33378ff1c8ad",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-13",
@@ -11630,8 +11630,8 @@ export const catalog = [
     "style": "Namekian",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-026-namekian-wrist-grab.webp?v=544fc69f71a7",
-    "downloadImage": "/assets/cards/downloads/android-026-namekian-wrist-grab.webp?v=7746b4957ff2",
+    "image": "/assets/cards/android-026-namekian-wrist-grab.webp?v=f03f45d0077d",
+    "downloadImage": "/assets/cards/downloads/android-026-namekian-wrist-grab.webp?v=b364272d897e",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-26",
@@ -11970,8 +11970,8 @@ export const catalog = [
     "style": "Black",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-046-black-energy-assault.webp?v=7031bacd8493",
-    "downloadImage": "/assets/cards/downloads/android-046-black-energy-assault.webp?v=b1754f774292",
+    "image": "/assets/cards/android-046-black-energy-assault.webp?v=90235caff4be",
+    "downloadImage": "/assets/cards/downloads/android-046-black-energy-assault.webp?v=45539558eeb6",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-46",
@@ -12480,8 +12480,8 @@ export const catalog = [
     "style": "Saiyan",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-076-saiyan-flying-tackle.webp?v=41f4505b878d",
-    "downloadImage": "/assets/cards/downloads/android-076-saiyan-flying-tackle.webp?v=23b6c6635d7e",
+    "image": "/assets/cards/android-076-saiyan-flying-tackle.webp?v=99e2baf4d1a0",
+    "downloadImage": "/assets/cards/downloads/android-076-saiyan-flying-tackle.webp?v=9c8b9f7e239f",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-76",
@@ -15042,8 +15042,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-81",
     "rules": "All of your physical attacks deal +2 stages of damage for the rest of Combat.",
     "rarity": "Uncommon",
-    "image": "/assets/cards/cell-081-grappling-stance.webp?v=f10a8117c780",
-    "downloadImage": "/assets/cards/downloads/cell-081-grappling-stance.webp?v=8bb01c1fabd6",
+    "image": "/assets/cards/cell-081-grappling-stance.webp?v=79559bee8c2d",
+    "downloadImage": "/assets/cards/downloads/cell-081-grappling-stance.webp?v=d4907d1556f0",
     "templateVersion": 3
   },
   {
@@ -19632,8 +19632,8 @@ export const catalog = [
     "rules": "Sensei Deck. Stops a physical attack. If you declared a Tokui Waza and your opponent declared an Orange Tokui Waza, discard 2 Setups and/or Drills in play.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-043-black-fist-catch.webp?v=6eaff7d2db0d",
-    "downloadImage": "/assets/cards/downloads/world-games-043-black-fist-catch.webp?v=d8eab0c6f1e0"
+    "image": "/assets/cards/world-games-043-black-fist-catch.webp?v=cdb14eb96bd9",
+    "downloadImage": "/assets/cards/downloads/world-games-043-black-fist-catch.webp?v=474559630341"
   },
   {
     "id": "world-games-044-black-majin-blast",
@@ -19904,8 +19904,8 @@ export const catalog = [
     "rules": "(Limit 1 per deck.) Sensei Deck only. Attacks against Majin deal +1 stage of damage. Your successful physical attacks banish the bottom card of your opponent's Life Deck before dealing damage.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-059-hero-s-drill.webp?v=a8af689c0991",
-    "downloadImage": "/assets/cards/downloads/world-games-059-hero-s-drill.webp?v=7494b6ac7cba"
+    "image": "/assets/cards/world-games-059-hero-s-drill.webp?v=b8b1bfeaad59",
+    "downloadImage": "/assets/cards/downloads/world-games-059-hero-s-drill.webp?v=3952294c5168"
   },
   {
     "id": "world-games-060-jackie-chun-s-energy-attack",
@@ -19972,8 +19972,8 @@ export const catalog = [
     "rules": "Majin only. POWER: Choose one of your opponent's Personalities in play. That Personality loses 5 stages. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-063-majin-display-of-power.webp?v=ab649bdc726c",
-    "downloadImage": "/assets/cards/downloads/world-games-063-majin-display-of-power.webp?v=e8fe33d3b412"
+    "image": "/assets/cards/world-games-063-majin-display-of-power.webp?v=ce20fa235626",
+    "downloadImage": "/assets/cards/downloads/world-games-063-majin-display-of-power.webp?v=04b92a61456e"
   },
   {
     "id": "world-games-064-majin-knee-strike",
@@ -20006,8 +20006,8 @@ export const catalog = [
     "rules": "Majin only. Physical attack. DAMAGE: 0 stages. If performed against Videl, this is a focused physical attack. Raise your anger 1 level. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-065-majin-overwhelming-attack.webp?v=9628aea3ba70",
-    "downloadImage": "/assets/cards/downloads/world-games-065-majin-overwhelming-attack.webp?v=c9c42f6fe28d"
+    "image": "/assets/cards/world-games-065-majin-overwhelming-attack.webp?v=47a409753a4f",
+    "downloadImage": "/assets/cards/downloads/world-games-065-majin-overwhelming-attack.webp?v=fdca37f9478f"
   },
   {
     "id": "world-games-066-namekian-combo",
@@ -20685,8 +20685,8 @@ export const catalog = [
     "rules": "Sensei Deck only. Physical attack. DAMAGE: AT +4 stages. Against a Majin, DAMAGE: AT +6 stages instead, and lower your opponent's anger 1 level.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-104-red-videls-elbow-smash.webp?v=7268239d8f14",
-    "downloadImage": "/assets/cards/downloads/world-games-104-red-videls-elbow-smash.webp?v=6be6451396e7"
+    "image": "/assets/cards/world-games-104-red-videls-elbow-smash.webp?v=b93167658a88",
+    "downloadImage": "/assets/cards/downloads/world-games-104-red-videls-elbow-smash.webp?v=c68fcf8317b2"
   },
   {
     "id": "world-games-105-saiyan-discharge",
@@ -23186,8 +23186,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-193-pikkon-no-silhouette.webp?v=bea73f166e99",
-    "downloadImage": "/assets/cards/downloads/world-games-193-pikkon-no-silhouette.webp?v=f16592dabda2"
+    "image": "/assets/cards/world-games-193-pikkon-no-silhouette.webp?v=199fe2136392",
+    "downloadImage": "/assets/cards/downloads/world-games-193-pikkon-no-silhouette.webp?v=97a8d0e0394d"
   },
   {
     "id": "world-games-194-piccolo-majunior",
@@ -24903,8 +24903,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-187-android-20-the-schemer.webp?v=f5d4ead707b0",
-    "downloadImage": "/assets/cards/downloads/cell-187-android-20-the-schemer.webp?v=8970e43a4ae5"
+    "image": "/assets/cards/cell-187-android-20-the-schemer.webp?v=0abc4c776554",
+    "downloadImage": "/assets/cards/downloads/cell-187-android-20-the-schemer.webp?v=fc4edbc2990f"
   },
   {
     "id": "cell-188-cell-stage-one",
@@ -25661,8 +25661,8 @@ export const catalog = [
     "rarity": "Promo",
     "rules": "Use when entering Combat. All of your opponent's Personalities lose 2 stages. Banish after use.",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-pr1-cells-draining.webp?v=f89763ee4410",
-    "downloadImage": "/assets/cards/downloads/cell-pr1-cells-draining.webp?v=49d899e5d677"
+    "image": "/assets/cards/cell-pr1-cells-draining.webp?v=85596a3e4c70",
+    "downloadImage": "/assets/cards/downloads/cell-pr1-cells-draining.webp?v=6ec8d46e2853"
   },
   {
     "id": "cell-pr2-cells-arena",
@@ -26745,8 +26745,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-040-black-reverse-kick.webp?v=5ed65335178f",
-    "downloadImage": "/assets/cards/downloads/babidi-040-black-reverse-kick.webp?v=e54c42adca98"
+    "image": "/assets/cards/babidi-040-black-reverse-kick.webp?v=3e8a02649a29",
+    "downloadImage": "/assets/cards/downloads/babidi-040-black-reverse-kick.webp?v=f58bf949259f"
   },
   {
     "id": "babidi-041-black-surprise-maneuver",
@@ -28043,8 +28043,8 @@ export const catalog = [
     "rarity": "Rare",
     "rules": "Sensei Deck only. Physical attack. DAMAGE: AT +3 stages. Discard an opponent’s Setup, Drill or Ally in play. Unless they discard a card from their hand when you attack, banish an additional Setup, Drill or Ally in play.",
     "templateVersion": 3,
-    "image": "/assets/cards/babidi-095-black-pivot-kick.webp?v=99491b5207b1",
-    "downloadImage": "/assets/cards/downloads/babidi-095-black-pivot-kick.webp?v=6a5b8da65d5e"
+    "image": "/assets/cards/babidi-095-black-pivot-kick.webp?v=25ec400ed155",
+    "downloadImage": "/assets/cards/downloads/babidi-095-black-pivot-kick.webp?v=86213ac9053a"
   },
   {
     "id": "babidi-096-blue-energy-dive",
@@ -28204,8 +28204,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rules": "Energy attack costing 2 stages. DAMAGE: 5 life cards. You may banish “Saiyan Energy Throw” from your discard pile to draw a card and deal +4 stages.",
     "templateVersion": 3,
-    "image": "/assets/cards/babidi-089-saiyan-aura-blast.webp?v=7f07de3b7888",
-    "downloadImage": "/assets/cards/downloads/babidi-089-saiyan-aura-blast.webp?v=8cd80e027fca"
+    "image": "/assets/cards/babidi-089-saiyan-aura-blast.webp?v=ba793d9354c0",
+    "downloadImage": "/assets/cards/downloads/babidi-089-saiyan-aura-blast.webp?v=e66c35bc7e86"
   },
   {
     "id": "movie7-m01-android-13",
@@ -30324,8 +30324,8 @@ export const catalog = [
     "crd": "No card-specific erratum found in supplied Expanded CRD.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-110-majin-quickness.webp?v=7e0f0179c130",
-    "downloadImage": "/assets/cards/downloads/babidi-110-majin-quickness.webp?v=cab82951cc3a"
+    "image": "/assets/cards/babidi-110-majin-quickness.webp?v=e93ecc59b937",
+    "downloadImage": "/assets/cards/downloads/babidi-110-majin-quickness.webp?v=a92fcae1120f"
   },
   {
     "id": "babidi-111-blue-trapped-strike",
@@ -30728,8 +30728,8 @@ export const catalog = [
     "crd": "No card-specific erratum found in supplied Expanded CRD.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-p1-majin-babidi-s-magic.webp?v=2d1e10150263",
-    "downloadImage": "/assets/cards/downloads/babidi-p1-majin-babidi-s-magic.webp?v=8b92fbd1b617"
+    "image": "/assets/cards/babidi-p1-majin-babidi-s-magic.webp?v=5f54f5cc2ca9",
+    "downloadImage": "/assets/cards/downloads/babidi-p1-majin-babidi-s-magic.webp?v=55baae28abc7"
   },
   {
     "id": "babidi-p2-power-through-might",
