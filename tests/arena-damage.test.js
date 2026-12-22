@@ -302,3 +302,281 @@ test('both seats see only the committed pile arrivals, including banishment and 
  act(g,1,{type:'undo'});assert.equal(view(g,0).lastPileMoves,null);
  assert.ok(g.players[1].zones.discard.some(c=>c.uid===uid));
 });
+
+const finalPunch = 'saiyan-006-red-lunge-punch';
+const berserk = 'babidi-053-gokus-berserk';
+function combatTable() {
+  const g = table();
+  for (const p of g.players) {
+    p.mastery = null;
+    p.zones.hand = [copy(finalPunch),copy('frieza-p9-red-blocking-hand')];
+  }
+  g.phase = 'Declare';
+  act(g,0,{type:'phase',combat:true});
+  return g;
+}
+const handAttack = (g, seat=0, type='finalPhysicalAttack') =>
+  ({type, uid:g.players[seat].zones.hand[0]?.uid, expectedVersion:g.version});
+
+test('Final Physical Attack needs a fresh declaration, a hand card and a legal physical Attack Phase', () => {
+  const g = combatTable(), p = g.players[0], before = structuredClone(g);
+  assert.equal(view(g,1).handAttackOption,null);
+  assert.equal(view(g,0).handAttackOption.final,true);
+  assert.ok(view(g,0).players[0].availableCards.includes('hand:'+p.zones.hand[0].uid));
+  assert.throws(()=>act(g,1,handAttack(g,1)),/unavailable/);
+  assert.throws(()=>act(g,0,handAttack(g,0,'berserkAttack')),/unavailable/);
+  assert.throws(()=>act(g,0,{...handAttack(g),uid:g.players[1].zones.hand[0].uid}),/hand/);
+  assert.throws(()=>act(g,0,{...handAttack(g),expectedVersion:0}),/changed/);
+  assert.deepEqual(g,before);
+  p.cardEffects = {uses:{},modifiers:[],forbiddenAttack:'physical',forbiddenSequence:g.combatSequence};
+  assert.equal(view(g,0).handAttackOption,null);
+  assert.throws(()=>act(g,0,handAttack(g)),/prevents physical/);
+  p.cardEffects.forbiddenAttack = 'energy';
+  assert.ok(view(g,0).handAttackOption);
+  g.phase = 'Planning';
+  assert.equal(view(g,0).handAttackOption,null);
+  assert.throws(()=>act(g,0,handAttack(g)));
+  g.phase='Combat';
+  p.zones.hand=[];
+  assert.equal(view(g,0).handAttackOption,null);
+  assert.throws(()=>act(g,0,handAttack(g)));
+});
+
+test('the discard pays only the cost, normal AT modifiers apply, and undo restores the choice', () => {
+  const g = combatTable(), p = g.players[0], cost = p.zones.hand[0] = copy(berserk);
+  p.cardEffects={uses:{},modifiers:[{combat:g.combatId,attackType:'physical',unit:'stages',amount:2,sourceName:'Bonus'}]};
+  const preview = view(g,0).handAttackOption;
+  assert.equal(preview.stages,3);
+  const request = handAttack(g);
+  act(g,0,request);
+  assert.equal(p.zones.discard.at(-1).uid,cost.uid);
+  assert.equal(p.cardEffects.berserkCombat,undefined);
+  assert.equal(g.lastPileMoves.moves[0].uid,cost.uid);
+  assert.notEqual(g.pendingAttack.uid,cost.uid);
+  assert.equal(g.pendingAttack.performerUid,p.personalities[0].uid);
+  assert.equal(view(g,1).pendingAttack.damageEstimate.stages,preview.stages);
+  assert.equal(g.pendingPower,undefined);
+  assert.equal(view(g,0).handAttackOption,null);
+  assert.throws(()=>act(g,1,handAttack(g,1)));
+  act(g,0,{type:'undo'});
+  assert.equal(g.players[0].zones.hand[0].uid,cost.uid);
+  assert.deepEqual(view(g,0).handAttackOption,preview);
+  assert.throws(()=>act(g,0,request));
+  act(g,0,handAttack(g));
+  act(g,1,reply(g,'take'));
+  assert.equal(g.players[1].stages,2);
+  assert.equal(g.combatActor,1);
+  assert.equal(g.combatPasses,0);
+});
+
+test('a blocked Final Physical Attack still locks active defenses and passes until Combat ends', () => {
+  let g = combatTable();
+  act(g,0,handAttack(g));
+  defend(g,'frieza-p9-red-blocking-hand');
+  assert.ok(g.lastDamage.blocked);
+  assert.equal(g.players[1].stages,7, 'Red Blocking Hand still grants two stages');
+  g=JSON.parse(JSON.stringify(g));
+  assert.equal(view(g,1).players[0].finalPhysicalUsed,true);
+  assert.throws(()=>act(g,0,{type:'phase'}),/passes/);
+  const c = g.players[0].zones.hand[0];
+  for (let i=0; i<2; i++) {
+    const hit = copy(finalPunch);
+    g.players[1].zones.hand.push(hit);
+    act(g,1,{type:'attack',from:'hand',uid:hit.uid});
+    assert.equal(g.combatPasses,0);
+    assert.deepEqual(view(g,0).players[0].availableCards,[]);
+    assert.equal(view(g,0).players[0].masteryPower,null);
+    assert.throws(()=>act(g,0,reply(g,'card',{from:'hand',uid:c.uid})),/cannot actively defend/);
+    assert.throws(()=>act(g,0,reply(g,'manual')),/cannot actively defend/);
+    assert.throws(()=>act(g,0,{type:'usePower',from:'mp'}),/cannot actively defend/);
+    act(g,0,reply(g,'take'));
+    assert.equal(g.combatActor,1);
+    assert.equal(g.combatPasses,1);
+    assert.equal(view(g,0).handAttackOption,null);
+  }
+  act(g,1,{type:'passAttack'});
+  assert.equal(g.phase,'Discard');
+  assert.equal(view(g,0).players[0].finalPhysicalUsed,false);
+  g.phase='Declare';
+  act(g,0,{type:'phase',combat:true});
+  assert.ok(view(g,0).handAttackOption?.final);
+});
+
+test('either player can make a final attack, two forced passes end Combat only after the second attack', () => {
+  const g = combatTable();
+  act(g,0,handAttack(g));
+  act(g,1,reply(g,'take'));
+  assert.equal(view(g,1).handAttackOption.final,true);
+  act(g,1,handAttack(g,1));
+  assert.equal(g.phase,'Combat');
+  assert.equal(g.players.every(p=>p.finalPhysicalUsed),true);
+  act(g,0,reply(g,'take'));
+  assert.equal(g.phase,'Discard');
+  assert.equal(g.combatPasses,2);
+  assert.ok(!g.players.some(p=>p.finalPhysicalUsed));
+});
+
+test('a player committed to passing can still use Endurance before passing automatically', () => {
+  const g = combatTable();
+  act(g,0,handAttack(g));
+  act(g,1,reply(g,'take'));
+  const disk = copy('frieza-005-red-energy-disk');
+  g.players[1].zones.hand.push(disk);
+  g.players[0].tokui='Red';
+  g.players[0].mastery=copy('trunks-144-red-style-mastery');
+  g.players[0].zones.deck[0]=copy('cell-games-034-black-double-attack-drill');
+  act(g,1,{type:'attack',from:'hand',uid:disk.uid});
+  act(g,0,reply(g,'take'));
+  assert.ok(g.pendingAttack.endurance);
+  assert.equal(g.combatPasses,0);
+  act(g,0,reply(g,'endurance'));
+  assert.equal(g.lastDamage.prevented,2);
+  assert.equal(g.lastDamage.life,4);
+  assert.equal(g.combatPasses,1);
+  assert.equal(g.combatActor,1);
+});
+
+test('discarding a Dragon Ball for the attack follows duplicate and hidden deck rules', () => {
+  for (const duplicate of [false,true]) {
+    const g = combatTable(),p=g.players[0],ball=copy('trunks-025-namek-dragon-ball-1'),uid=ball.uid;
+    if (duplicate) g.players[1].zones.dragonballs.push(copy(ball.id));
+    p.zones.hand[0]=ball;
+    act(g,0,handAttack(g));
+    assert.equal(p.zones.discard.length,0);
+    assert.equal(p.zones.dragonballs.length,0);
+    if (duplicate) assert.equal(p.zones.removed.at(-1).uid,uid);
+    else {
+      assert.equal(p.zones.deck.at(-1).id,ball.id);
+      assert.notEqual(p.zones.deck.at(-1).uid,uid);
+      assert.ok(!JSON.stringify(view(g,1)).includes(uid));
+    }
+  }
+});
+
+test('playing Goku’s Berserk grants repeatable non-final attacks even when blocked, for one Combat', () => {
+  const g = combatTable();
+  attack(g,berserk);
+  defend(g,'frieza-p9-red-blocking-hand');
+  for (let i=0; i<2; i++) {
+    act(g,1,{type:'passAttack'});
+    assert.equal(view(g,0).handAttackOption.final,false);
+    assert.throws(()=>act(g,0,handAttack(g)),/unavailable/);
+    act(g,0,handAttack(g,0,'berserkAttack'));
+    assert.equal(g.pendingAttack.damage,'AT stages');
+    act(g,1,reply(g,'take'));
+    assert.equal(view(g,0).players[0].finalPhysicalUsed,false);
+    assert.equal(g.combatActor,1);
+  }
+  act(g,1,{type:'passAttack'});
+  act(g,0,{type:'passAttack'});
+  assert.equal(g.phase,'Discard');
+  g.players[0].zones.hand.push(copy(finalPunch));
+  g.phase='Declare';
+  act(g,0,{type:'phase',combat:true});
+  assert.ok(view(g,0).handAttackOption.final);
+});
+
+const punch = 'cell-006-saiyan-right-cross';
+const focused = 'cell-games-009-gohans-strike';
+const shield = 'saiyan-030-fall-7-times-get-up-8-times';
+const drill = 'cell-games-039-black-shifting-drill';
+function play(g, seat, action, id) {
+  const c = copy(id);
+  g.players[seat].zones.hand.push(c);
+  act(g, seat, {...action, uid:c.uid, from:'hand'});
+}
+const take = (g, seat) => act(g, seat, {type:'respond', choice:'take', attackVersion:g.pendingAttack.version});
+test('after a Final Physical Attack the defender still chooses one matching shield, even after reload', () => {
+  let g = combatTable();
+  const setup = copy(shield), physical = copy(drill), energy = copy('cell-games-032-black-anticipation-drill');
+  g.players[0].zones.noncombat.push(setup);
+  g.players[0].zones.drills.push(physical, energy);
+  act(g,0,handAttack(g));
+  take(g,1);
+  play(g, 1, {type:'attack'}, punch);
+  take(g, 0);
+  g = JSON.parse(JSON.stringify(g));
+  const choice = view(g, 0).pendingPower;
+  assert.deepEqual(new Set(choice.options.map(o => o.value)), new Set([setup.uid, physical.uid]));
+  const select = (seat, uid) => act(g, seat, {type:'powerChoice', id:choice.id, values:[uid]});
+  assert.throws(() => select(1, setup.uid));
+  assert.throws(() => select(0, energy.uid));
+  select(0, setup.uid);
+  assert.ok(g.players[0].zones.removed.some(c => c.uid === setup.uid));
+  assert.equal(g.lastDamage.blocked, true);
+  for (const blocked of [true, false]) {
+    assert.equal(g.combatActor, 1);
+    play(g, 1, {type:'attack'}, punch);
+    take(g, 0);
+    assert.equal(g.lastDamage.blocked, blocked, 'the remaining Drill fires just once');
+  }
+  act(g, 1, {type:'passAttack'});
+  assert.equal(g.phase, 'Discard');
+  assert.equal(g.players[0].cardEffects.shieldUses, undefined);
+});
+
+test('focused and unpreventable attacks spend all matching shields and still deal damage', () => {
+  for (const id of [focused, 'babidi-120-saiyan-headshot']) {
+    const g = combatTable(), p = g.players[1], setup = copy(shield);
+    p.zones.noncombat.push(setup);
+    p.zones.drills.push(copy(drill));
+    play(g, 0, {type:'attack'}, id);
+    take(g, 1);
+    assert.ok(g.lastDamage.stages + g.lastDamage.life > 0);
+    assert.ok(p.zones.removed.includes(setup));
+    act(g, 1, {type:'passAttack'});
+    play(g, 0, {type:'attack'}, punch);
+    take(g, 1);
+    assert.equal(g.lastDamage.blocked, false, 'the Drill was spent too');
+  }
+});
+
+test('an earlier floating stop survives a Final Physical Attack and resolves before shields', () => {
+  for (const [id, typed] of [['frieza-030-time-is-a-warriors-tool', false], ['saiyan-028-vegetas-physical-stance', true]]) {
+    const g = combatTable(), p = g.players[1], setup = copy(shield);
+    p.zones.noncombat.push(setup);
+    play(g, 0, {type:'attack'}, punch);
+    play(g, 1, {type:'respond', choice:'card', attackVersion:g.pendingAttack.version}, id);
+    act(g,1,handAttack(g,1));
+    take(g,0);
+    play(g, 0, {type:'attack'}, punch);
+    take(g, 1);
+    assert.equal(g.lastDamage.blocked, true);
+    assert.ok(p.zones.noncombat.includes(setup), 'the shield was not spent');
+    play(g, 0, {type:'attack'}, focused);
+    take(g, 1);
+    assert.equal(g.lastDamage.blocked, typed, 'only the physical-only stop covers Focused');
+    assert.equal(p.zones.noncombat.includes(setup), typed);
+    act(g, 0, {type:'passAttack'});
+    assert.equal(p.cardEffects.floatingStops, undefined);
+  }
+});
+
+test('a controlling Ally performs the final attack at its own power rating', () => {
+  const g = combatTable(), p = g.players[0];
+  const ally = {uid:crypto.randomUUID(),id:'test-ally',name:'Ally',powerLevels:[0,7300000],stages:1};
+  p.stages=0;
+  p.tablePowers={allyControl:{uid:ally.uid,combat:g.combatId}};
+  p.zones.allies.push(ally);
+  const preview=view(g,0).handAttackOption;
+  assert.ok(preview.stages>1);
+  act(g,0,handAttack(g));
+  assert.equal(g.pendingAttack.performerUid,ally.uid);
+  act(g,1,reply(g,'take'));
+  assert.equal(g.lastDamage.stages,preview.stages);
+  assert.equal(g.lastDamage.life,preview.life);
+});
+
+test('manual damage still spends a bypassed shield and advances past the locked seat', () => {
+  const g = combatTable(), setup = copy(shield);
+  act(g,0,handAttack(g));
+  take(g,1);
+  g.players[0].zones.noncombat.push(setup);
+  play(g,1,{type:'attack'},focused);
+  g.pendingAttack.damage='X stages';
+  assert.ok(view(g,0).pendingAttack.damageEstimate.reason);
+  act(g,0,reply(g,'manual'));
+  assert.ok(g.players[0].zones.removed.includes(setup));
+  assert.equal(g.combatActor,1);
+  assert.equal(g.combatPasses,1);
+});

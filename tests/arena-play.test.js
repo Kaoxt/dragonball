@@ -327,6 +327,47 @@ test('computer decisions respect private choices, distinct targets, Endurance an
   assert.deepEqual(computerActions({...v,pendingAttack:{owner:0,damageEstimate:{reason:'Uncharted power'}}},1),[]);
 });
 
+test('computer weighs the risk of a Final Physical Attack and discards its least useful card', () => {
+  const game = computerTable();
+  game.phase='Combat'; game.combatActor=1;
+  give(game,0,'saiyan-006-red-lunge-punch');
+  give(game,1,'frieza-p9-red-blocking-hand');
+  const cost = give(game,1,'frieza-013-empowerment');
+  const v = view(game,1), opponent = v.players[0];
+  const choice = {type:'finalPhysicalAttack',uid:cost.uid,expectedVersion:game.version};
+  const decide = (life,final=true) => computerActions({...v,handAttackOption:{final,stages:0,life}},1)[0];
+  assert.deepEqual(opponent.zones.hand,{count:1});
+  assert.equal(decide(2).type,'passAttack');
+  assert.deepEqual(decide(opponent.zones.deck.count),choice);
+  assert.deepEqual(decide(2,false),{...choice,type:'berserkAttack'});
+  opponent.finalPhysicalUsed = true;
+  assert.equal(decide(0).type,'passAttack');
+  assert.deepEqual(decide(2),choice);
+  const attack = give(game,1,'saiyan-006-red-lunge-punch');
+  const ready = view(game,1);
+  ready.handAttackOption = {final:true,stages:0,life:opponent.zones.deck.count};
+  assert.equal(computerActions(ready,1)[0].uid,attack.uid);
+});
+
+test('after a Final Physical Attack the computer passes and takes hits but can use Endurance', () => {
+  const game = computerTable();
+  game.phase='Combat'; game.combatActor=1;
+  const block = give(game,1,'frieza-p9-red-blocking-hand');
+  give(game,1,'saiyan-006-red-lunge-punch');
+  const v = view(game,1);
+  assert.equal(computerActions(v,1)[0].type,'attack');
+  v.players[1].finalPhysicalUsed=true;
+  assert.deepEqual(computerActions(v,1),[{type:'passAttack'}]);
+  v.pendingAttack = {owner:0,type:'physical',version:17};
+  v.players[1].availableCards=['hand:'+block.uid];
+  v.players[1].finalPhysicalUsed=false;
+  assert.equal(computerActions(v,1)[0].uid,block.uid);
+  v.players[1].finalPhysicalUsed=true;
+  assert.deepEqual(computerActions(v,1),[{type:'respond',attackVersion:17,choice:'take'}]);
+  v.pendingAttack.endurance={value:2};
+  assert.equal(computerActions(v,1)[0].choice,'endurance');
+});
+
 test('computer plays a complete match using seat views and reducer actions', () => {
   const game = computerTable();
   const seen = new Set();
@@ -381,4 +422,26 @@ test('Power Up automatically uses PUR for the active MP and Allies once and pres
   assert.equal(view(g,seat).canAdvanceWithDiscard,true);
   assert.equal(automaticPowerUpAction(view(g,seat),seat),null);
  }
+});
+
+test('Playtest can finish Combat with two real Final Physical Attacks and no handoff', () => {
+  const game=computerTable();
+  game.phase='Combat';
+  game.turn=game.combatActor=0;
+  for (const p of game.players) {
+    p.stages=5;
+    p.mastery=p.sensei=null;
+  }
+  const cost=give(game,0,'frieza-013-empowerment');
+  give(game,1,'frieza-013-empowerment');
+  act(game,0,{type:'finalPhysicalAttack',uid:cost.uid,expectedVersion:game.version});
+  const move = () => computerActions(view(game,1),1)[0];
+  const response=move();
+  assert.equal(response.choice,'take');
+  act(game,1,response);
+  const attack=move();
+  assert.equal(attack.type,'finalPhysicalAttack');
+  act(game,1,attack);
+  act(game,0,reply(game,'take'));
+  assert.equal(game.phase,'Discard');
 });

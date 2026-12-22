@@ -1,8 +1,8 @@
-import { cardData, cardRules, cardName, compileCard } from './card-rules.js';
+import { cardData, cardRules, cardName, compileCard, defenseShieldRule } from './card-rules.js?v=20261221-final-physical';
 import { cardPlayPlan, handAttackRestriction } from './card-play.js?v=20261206-card-effects';
 import { personalityMetadata, personalityCharacter } from './cards/personality-identity.js';
 import {dragonBallEffects, dragonBallKey} from './dragon-ball-effects.js';
-import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261209-availability';
+import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261221-final-physical';
 const require=(ok,message)=>{if(!ok)throw new Error(message);};
 const mp=p=>p.personalities[p.level-1];
 const state=p=>p.cardEffects||(p.cardEffects={uses:{},modifiers:[]});
@@ -322,6 +322,12 @@ export function runCardEffectJob(g,job) {
       const r=pick(g,job,key,'Choose a Dragon Ball to capture.',g.players[1-job.owner].zones.dragonballs);if(r===null)return false;
       if(r[0])captureDragonBall(g,job.owner,r[0],job);
     } else if(op.op==='shuffle')shuffle(g,job.owner);
+    else if(op.op==='berserk')state(p).berserkCombat=g.combatId??g.turnNumber;
+    else if(op.op==='floatingStop'){
+      const stops=state(p).floatingStops||=[];
+      stops.push({combat:g.combatId??g.turnNumber,attackType:op.attackType,name:cardName(job.source),uid:job.source.uid});
+    }
+    else if(op.op==='disableShields')state(g.players[1-job.owner]).shieldsDisabled=g.combatId??g.turnNumber;
     else if(op.op==='forbidAttack'){state(g.players[seat]).nextForbiddenAttack=op.attackType;}
     else if(op.op==='skipAttack'){g.players[seat].tablePowers||={};g.players[seat].tablePowers.skipNextAttack=true;}
     else if(op.op==='endCombat'){g.endCombatAfterAttack=true; if(!g.pendingAttack){g.phase='Discard';delete g.combatActor;delete g.endCombatAfterAttack;}}
@@ -409,6 +415,15 @@ export function cardPhaseTriggers(g,previous) {
         ops:[{op:'move',target:'self',from:'discard',to:'deck',edge:'bottom',bottom:true,amount:1}]}]});
   }
   if(which==='endCombat')for(const owner of [0,1])for(const c of [...g.players[owner].zones.combat])if(compileCard(c).remain)finishCardUse(g,{owner,source:source(c,'combat'),context:{forceCleanup:true}});
+  if(which==='endCombat')for(const p of g.players){
+    delete p.finalPhysicalUsed;
+    if(p.cardEffects){
+      delete p.cardEffects.berserkCombat;
+      delete p.cardEffects.floatingStops;
+      delete p.cardEffects.shieldsDisabled;
+      delete p.cardEffects.shieldUses;
+    }
+  }
   if(which==='entry'){const defender=g.players[1-g.turn];for(const c of defender.zones.dragonballs){const f=defender.cardEffects?.floating?.[c.uid];if(f?.skipCombat){delete f.skipCombat;g.phase='Discard';delete g.combatActor;g.powerQueue=[];delete g.pendingPower;note(g,{owner:1-g.turn,source:source(c,'dragonballs')},'Skipped the declared Combat.');return;}}}
   for(const seat of [g.turn,1-g.turn]) {
     const p=g.players[seat];
@@ -424,6 +439,7 @@ export function cardPhaseTriggers(g,previous) {
   }
 }
 export function supportedConstant(text) {
+  if (defenseShieldRule.test(text)) return true;
   return /^(?:(?:All (?:of )?)?Your (?:successful )?(?:physical |energy )?attacks (?:deal|do) \+\d+ (?:stages?|life cards?) of damage|(?:Your PUR|Your Main Personality's PUR) is \+\d+|Your opponents play with their hands revealed|Reduce damage from an? (?:physical|energy) attack against you (?:to|by) \d+ (?:life cards?|stages?)|Reduce (?:life card|stage) damage from all (?:physical|energy) attacks against you by \d+(?:, to a minimum of 0)?)$/i.test(text);
 }
 export function cardDamageModifiers(g,attack) {

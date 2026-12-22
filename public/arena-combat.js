@@ -1,9 +1,77 @@
 import { combatCardName, combatCardsIn, combatZones, defensePower } from './card-play.js?v=20261206-card-effects';
 
-import { damageLabel } from './attack-damage.js?v=20261210-rules';
+import { damageLabel } from './attack-damage.js?v=20261221-final-physical';
 
 const $ = id => document.getElementById(id);
 const zones = {hand:'Hand', mp:'Main Personality', mastery:'Mastery', noncombat:'Setup', drills:'Drill', allies:'Ally', combat:'In play'};
+
+// Discarding is the cost, never a play of the selected card. Keep the choice
+// private until confirmation and cancel it if the table changes underneath it.
+export function setupHandAttack(send, current, imageFor) {
+  const dialog = $('hand-attack-picker'), options = $('hand-attack-options'), confirm = $('hand-attack-confirm');
+  let pending;
+  function close() {
+    pending = null;
+    dialog.close();
+    options.replaceChildren();
+    confirm.disabled = true;
+    confirm.removeAttribute('aria-description');
+  }
+  function valid() {
+    const {game, seat} = current();
+    return pending && game?.matchId === pending.matchId && seat === pending.seat &&
+      game.version === pending.version && game.handAttackOption?.final === pending.final;
+  }
+  $('hand-attack-cancel').onclick = $('hand-attack-close').onclick = close;
+  dialog.addEventListener('cancel', close);
+  options.onclick = event => {
+    const choice = event.target.closest('[data-discard-uid]');
+    if (!choice || !valid()) return;
+    pending.uid = choice.dataset.discardUid;
+    for (const card of options.children) card.setAttribute('aria-pressed', String(card === choice));
+    confirm.setAttribute('aria-description', 'Discard ' + choice.textContent);
+    confirm.disabled = false;
+  };
+  confirm.onclick = () => {
+    if (!valid() || !pending.uid) return close();
+    const {uid, final, version} = pending;
+    close();
+    send({type:final ? 'finalPhysicalAttack' : 'berserkAttack', uid, expectedVersion:version});
+  };
+  return {
+    close,
+    sync() { if (pending && !valid()) close(); },
+    open() {
+      const {game, seat} = current(), attack = game?.handAttackOption;
+      if (!attack || dialog.open) return;
+      pending = {matchId:game.matchId, seat, version:game.version, final:attack.final};
+      $('hand-attack-title').textContent = attack.label;
+      $('hand-attack-preview').textContent = attack.preview;
+      $('hand-attack-warning').textContent = attack.final
+        ? 'Even if blocked, you’ll pass automatically and can’t defend for the rest of Combat. Endurance and existing effects still apply.'
+        : 'Goku’s Berserk lets you keep attacking and defending after this attack.';
+      options.replaceChildren(...game.players[seat].zones.hand.map(card => {
+        const choice = document.createElement('button'), name = document.createElement('span');
+        choice.type = 'button';
+        choice.dataset.discardUid = card.uid;
+        choice.setAttribute('aria-pressed', 'false');
+        const source = imageFor(card);
+        if (source) {
+          const image = document.createElement('img');
+          image.onerror = () => image.remove();
+          image.alt = ''; image.referrerPolicy = 'no-referrer'; image.src = source; image.draggable = false;
+          choice.append(image);
+        }
+        name.textContent = combatCardName(card);
+        choice.append(name);
+        return choice;
+      }));
+      dialog.showModal();
+      options.firstElementChild?.focus();
+    }
+  };
+}
+
 export function setupCombatResponse(send, switchSeat, imageFor) {
   const tray = $('combat-response'), picker = $('defense-picker'), list = $('defense-options');
   const art = $('combat-response-art');
@@ -13,7 +81,7 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     if (current && defending) send({type:'respond', attackVersion:current.version, choice, ...card});
   }
   function renderOptions() {
-    if (!current || !defending || current.resolution) return;
+    if (!current || !defending || current.resolution || player.finalPhysicalUsed) return;
     const options = combatZones.flatMap(from => combatCardsIn(player, from).flatMap(card => {
       const defense = defensePower(card, from, current,{ignoreFocused:player.blackFocused&&/^Black /.test(combatCardName(card))&&from!=='drills'});
       return defense ? [{card, from, defense}] : [];
@@ -60,8 +128,8 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     list.replaceChildren(...buttons);
     $('defense-empty').hidden = buttons.length > 0;
   }
-  $('choose-defense').onclick = () => { if (current && defending) { renderOptions(); picker.showModal(); } };
-  $('take-hit').onclick = () => respond(current?.damageEstimate?.reason ? 'manual' : 'take');
+  $('choose-defense').onclick = () => { if (current && defending && !player.finalPhysicalUsed && !current.resolution) { renderOptions(); picker.showModal(); } };
+  $('take-hit').onclick = () => respond(!current?.passiveStop && current?.damageEstimate?.reason ? 'manual' : 'take');
   $('use-endurance').onclick = () => respond('endurance');
   $('skip-endurance').onclick = () => respond('skipEndurance');
   $('defense-manual').onclick = () => respond('manual');
@@ -84,7 +152,10 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
       return;
     }
     if (newChoice && defending) {
-      const source = combatCardsIn(game.players[attack.owner], attack.zone).find(c => c.uid === attack.uid);
+      const attacker = game.players[attack.owner];
+      const source = attack.zone === 'rule'
+        ? attacker.zones.allies.find(c => c.uid === attack.performerUid) || attacker.personalities[attacker.level-1]
+        : combatCardsIn(attacker, attack.zone).find(c => c.uid === attack.uid);
       const image = imageFor(source || {id:attack.cardId});
       art.hidden = !image;
       if (image) art.src = image;
@@ -96,15 +167,19 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     const playerName = game.players[1-seat].name;
     const heading = defending ? playerName + ' attacked' : 'Waiting for ' + playerName;
     const estimate = attack.damageEstimate;
+    const label = attack.from === 'rule' ? 'If unblocked' : attack.label;
     const description = attack.resolution
       ? `${attack.endurance?.name} · Endurance ${attack.endurance?.value} · ${attack.resolution.remaining} life cards remaining`
-      : attack.label + (estimate && !estimate.reason ? ' · ' + damageLabel(estimate) : attack.damage ? ' · ' + attack.damage : '');
+      : attack.passiveStop ? 'Stopped by an existing effect'
+      : label + (estimate && !estimate.reason ? ' · ' + damageLabel(estimate) : attack.damage ? ' · ' + attack.damage : '');
     $('combat-response-detail').textContent = description;
+    const detail = estimate?.reason || (estimate?.notes?.length ? 'Automatic: ' + estimate.notes.join(' · ') : '');
     $('combat-response-note').textContent = attack.resolution ? (attack.endurance?.zone === 'removed' ? 'This card is already banished. Choose whether to use its Endurance.' : attack.endurance?.retain ? 'Use this card’s Endurance without banishing it, or continue damage.' : 'Banish this revealed card to prevent damage, or keep it in your discard pile.')
-      : estimate?.reason || (estimate?.notes?.length ? 'Automatic: ' + estimate.notes.join(' · ') : 'Choose a block or take the hit. Damage resolves automatically.');
-    $('choose-defense').hidden = !!attack.resolution;
+      : player.finalPhysicalUsed && defending ? 'You can’t defend after a Final Physical Attack. Endurance and existing effects still apply. ' + detail
+      : detail || (attack.passiveStop ? 'Continue to resolve the effect.' : 'Choose a block or take the hit. Damage resolves automatically.');
+    $('choose-defense').hidden = !!attack.resolution || !!player.finalPhysicalUsed;
     $('take-hit').hidden = !!attack.resolution;
-    $('take-hit').textContent = estimate?.reason ? 'Resolve on the Table' : 'Take the Hit';
+    $('take-hit').textContent = attack.passiveStop ? 'Continue' : estimate?.reason ? 'Resolve on the Table' : 'Take the Hit';
     $('use-endurance').hidden = !attack.resolution;
     $('skip-endurance').hidden = !attack.resolution;
     $('skip-endurance').textContent = attack.endurance?.zone === 'removed' || attack.endurance?.retain ? 'Continue Damage' : 'Keep in Discard';

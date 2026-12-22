@@ -1,16 +1,16 @@
 import {catalog} from './cards/catalog.js';
 import {cardPlayPlan, attackPower, defensePower, combatZones, combatCardsIn} from './card-play.js';
-import {compileCard} from './card-rules.js';
-import {attackPhasePlacement, canPlaceInAttackPhase, validateCardUse, validateCardPlacement, setupUseCost, cardPowerPlan, allyControlPlan} from './card-effects.js?v=20261209-availability';
-import {powerPlan, validateTablePlay, tableAttackRestrictions, controlledPersonality, attackStageCost, blackFocusedDefense} from './table-powers.js?v=20261209-availability';
-import {sameDragonBall} from './attack-damage.js';
+import {compileCard} from './card-rules.js?v=20261221-final-physical';
+import {attackPhasePlacement, canPlaceInAttackPhase, validateCardUse, validateCardPlacement, setupUseCost, cardPowerPlan, allyControlPlan} from './card-effects.js?v=20261221-final-physical';
+import {powerPlan, validateTablePlay, tableAttackRestrictions, controlledPersonality, attackStageCost, blackFocusedDefense} from './table-powers.js?v=20261221-final-physical';
+import {sameDragonBall} from './attack-damage.js?v=20261221-final-physical';
 const byId = new Map(catalog.map(c => [c.id,c]));
 const attempt = check => { try { return check() !== false; } catch { return false; } };
 
 // This view never runs effects, consumes resources, changes Ally control, or
 // exposes an opponent's private cards. Only the viewing seat receives the list.
 export function availableCards(game, seat) {
-  if (game.status !== 'playing' || game.pendingPower || game.autoTurn) return [];
+  if (game.status !== 'playing' || game.pendingPower || game.autoTurn || game.players[seat].finalPhysicalUsed) return [];
   const player = game.players[seat], available = new Set();
   const add = (zone,card) => available.add(`${zone}:${card.uid}`);
   const actor = (game.combatActor ?? game.turn) === seat;

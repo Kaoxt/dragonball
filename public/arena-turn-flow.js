@@ -88,7 +88,8 @@ export function setupCombatNotices(playSound) {
   }
 
   function showAttack(attack) {
-    show('attack', attack.label || 'Attack Played', attack.name, attack.owner);
+    if (attack.from === 'rule') show('attack', attack.name, previous.players[attack.owner].name, attack.owner);
+    else show('attack', attack.label || 'Attack Played', attack.name, attack.owner);
   }
 
   document.addEventListener('visibilitychange', () => { if (document.hidden) clear(true); });

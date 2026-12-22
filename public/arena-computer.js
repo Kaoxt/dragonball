@@ -1,6 +1,6 @@
 import {attackPower, cardPlayPlan, combatCardsIn, defensePower} from './card-play.js';
-import {decisionSeat} from './arena-turn-flow.js?v=20261214-computer';
-import {compileCard} from './card-rules.js';
+import {decisionSeat} from './arena-turn-flow.js?v=20261221-final-physical';
+import {compileCard} from './card-rules.js?v=20261221-final-physical';
 
 const permanentZones = new Set(['allies', 'noncombat', 'drills', 'dragonballs', 'location']);
 
@@ -52,6 +52,22 @@ function damageValue(text = '') {
   return life * 2 + stages;
 }
 
+function discardAttack(game, seat) {
+  const option = game.handAttackOption;
+  if (!option || !(option.stages > 0 || option.life > 0)) return;
+  const hand = game.players[seat].zones.hand, opponent = game.players[1-seat];
+  const lethal = option.life >= opponent.zones.deck.count;
+  // An ordinary pass can be followed by more attacks. Give up defenses only
+  // for a potential win, an empty opposing hand or a committed opponent.
+  if (option.final && !lethal && !opponent.finalPhysicalUsed &&
+      (opponent.zones.hand.count ?? opponent.zones.hand.length) > 0) return;
+  const cost = [...hand].sort((a,b) => keepValue(a) - keepValue(b))[0];
+  if (!cost || !lethal && (cardPlayPlan(cost)?.to === 'dragonballs' ||
+      isBlock(cost) && !opponent.finalPhysicalUsed)) return;
+  return {score:lethal ? 9 : 1, action:{type:option.final ? 'finalPhysicalAttack' : 'berserkAttack',
+    uid:cost.uid, expectedVersion:game.version}};
+}
+
 // The strategy only receives the same seat-filtered view as a connected player.
 // Candidates are ordered by preference. Only a successful reducer action counts as a move.
 export function computerActions(game, seat) {
@@ -68,6 +84,7 @@ export function computerActions(game, seat) {
   if (attack) {
     const respond = (choice, extra) => ({type:'respond', attackVersion:attack.version, choice, ...extra});
     if (attack.endurance) return [respond('endurance')];
+    if (player.finalPhysicalUsed || attack.passiveStop) return attack.damageEstimate?.reason ? [] : [respond('take')];
     const defenses = [];
     for (const {from, card} of options) {
       const defense = defensePower(card, from, attack, {ignoreFocused:player.blackFocused && /^Black /.test(card.name) && from !== 'drills'});
@@ -93,6 +110,7 @@ export function computerActions(game, seat) {
   if (game.phase === 'Power Up' && player.advancement === 'discard')
     return [{type:'ascend'}, step];
   if (game.phase !== 'Combat') return [step];
+  if (player.finalPhysicalUsed) return [{type:'passAttack'}];
 
   const plays = [];
   for (const {from, card} of options) {
@@ -115,5 +133,7 @@ export function computerActions(game, seat) {
     const advances = action.key === 'red-trunks' && player.anger + player.masteryPower.gain >= 5;
     plays.push({score:advances ? 40 : 6, action});
   }
+  const discard = discardAttack(game,seat);
+  if (discard) plays.push(discard);
   return [...plays.sort((a,b) => b.score-a.score).map(p => p.action), {type:'passAttack'}];
 }

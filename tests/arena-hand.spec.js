@@ -168,9 +168,9 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   await expect(page.locator('#turn-bar .phase-name')).toHaveText('Declare');
 });
 
-test('play an attack directly from the hand or use the orange combat Pass', async ({page}) => {
+async function resumeCombat(page, hand, opponent = []) {
   await page.goto('/arena/');
-  await page.evaluate(async () => {
+  await page.evaluate(async hands => {
     const {newGame,addPlayer,act} = await import('/game.js');
     const {practiceDeck} = await import('/practice-deck.js');
     const {catalog} = await import('/cards/catalog.js');
@@ -178,15 +178,21 @@ test('play an attack directly from the hand or use the orange combat Pass', asyn
     addPlayer(game,'a','Goku'); addPlayer(game,'b','Vegeta');
     for (let seat=0;seat<2;seat++) act(game,seat,{type:'load',deck:practiceDeck(Boolean(seat))});
     act(game,0,{type:'start'}); act(game,0,{type:'ready'}); act(game,1,{type:'ready'});
-    game.phase='Combat'; game.combatActor=0;
-    game.players[0].zones.hand=[{...catalog.find(card=>card.id==='frieza-005-red-energy-disk'),uid:crypto.randomUUID()}];
+    game.phase='Combat'; game.turn=game.combatActor=0;
+    for (const [seat,ids] of hands.entries()) {
+      game.players[seat].zones.hand=ids.map(id=>({...catalog.find(card=>card.id===id),uid:crypto.randomUUID()}));
+    }
     sessionStorage.setItem('score-arena-session-v1',JSON.stringify({kind:'practice',game,seat:0,version:1}));
-  });
+  }, [hand,opponent]);
   await page.reload();
-  const commands=page.locator('#turn-bar .turn-commands button');
-  await expect(commands).toHaveCount(1);
-  await expect(commands).toHaveText('Pass');
-  await expect(commands).toHaveCSS('background-color','rgb(243, 102, 43)');
+}
+
+test('play an attack directly from the hand or use the orange combat Pass', async ({page}) => {
+  await resumeCombat(page, ['frieza-005-red-energy-disk']);
+  const commands=page.locator('#turn-bar .turn-commands');
+  await expect(commands.locator('button')).toHaveCount(2);
+  await expect(commands.getByRole('button',{name:'Pass',exact:true})).toHaveCSS('background-color','rgb(243, 102, 43)');
+  await expect(commands.getByRole('button',{name:'Final Physical Attack',exact:true})).toBeEnabled();
   const card=page.locator('#hand .card'), rect=await card.boundingBox();
   const x=rect.x+rect.width/2,y=rect.y+rect.height/3;
   await page.mouse.move(x,y);await page.mouse.down();
@@ -215,6 +221,97 @@ test('play an attack directly from the hand or use the orange combat Pass', asyn
   const drop=await target.boundingBox();
   await page.mouse.move(drop.x+drop.width/2,drop.y+drop.height/2);await page.mouse.up();
   await expect.poll(()=>page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.pendingAttack?.name)).toBe('Red Energy Disk');
+});
+
+test('Final Physical Attack confirms a hand discard and gives up defenses even if blocked', async ({page}) => {
+  const block='frieza-p9-red-blocking-hand', setup='frieza-013-empowerment', punch='saiyan-006-red-lunge-punch';
+  await resumeCombat(page, [block,setup,punch], [block,punch]);
+  const trigger=page.locator('#turn-bar [data-action=finalPhysicalAttack]');
+  const dialog=page.locator('#hand-attack-picker');
+  const choices=dialog.locator('[data-discard-uid]');
+  const confirm=dialog.locator('#hand-attack-confirm');
+  const hand=page.locator('#hand .card');
+  const saved=()=>page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game);
+  await expect(hand).toHaveCount(3);
+  const before=await saved();
+  const cost=before.players[0].zones.hand[1].uid;
+
+  for(const viewport of [{width:1280,height:800},{width:320,height:700}]) {
+    await page.setViewportSize(viewport);
+    await expect(trigger).toBeEnabled();
+    await expect(trigger).toBeInViewport({ratio:1});
+    await trigger.tap();
+    await expect(dialog).toBeVisible();
+    await expect(dialog.locator('#hand-attack-warning')).toContainText(/pass/i);
+    await expect(dialog.locator('#hand-attack-warning')).toContainText(/defen/i);
+    await expect(dialog.locator('#hand-attack-preview')).toContainText('If unblocked');
+    await expect(choices).toHaveCount(3);
+    await expect(confirm).toBeDisabled();
+    await choices.first().tap();
+    await expect(confirm).toBeEnabled();
+    await expect(dialog).toBeInViewport({ratio:1});
+    expect(await dialog.evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);
+    if (viewport.width===320) await dialog.locator('#hand-attack-cancel').tap();
+    else await page.keyboard.press('Escape');
+    await expect(dialog).toBeHidden();
+    expect((await saved()).version).toBe(before.version);
+    await expect(hand).toHaveCount(3);
+  }
+
+  await trigger.tap();
+  await expect(confirm).toBeDisabled();
+  await choices.first().tap();
+  await dialog.locator('[data-discard-uid="'+cost+'"]').tap();
+  await expect(choices.first()).toHaveAttribute('aria-pressed','false');
+  await confirm.tap();
+  await expect(dialog).toBeHidden();
+  await expect(page.locator('#combat-response-name')).toHaveText('Final Physical Attack');
+  await expect(hand).toHaveCount(2);
+  const after=await saved();
+  expect(after.pendingAttack.type).toBe('physical');
+  expect(after.players[0].zones.discard.at(-1).uid).toBe(cost);
+  expect(after.players[0].zones.hand.map(c=>c.id)).toEqual([block,punch]);
+  expect(after.players[0].anger).toBe(before.players[0].anger);
+
+  await page.locator('#combat-switch-seat').click();
+  await page.locator('#choose-defense').click();
+  await page.getByRole('button',{name:/Block with Red Blocking Hand/}).click();
+  await expect(page.locator('#combat-response')).toBeHidden();
+  await expect(trigger).toBeEnabled();
+  await page.locator('#hand .can-attack').press('Shift+Enter');
+  await page.locator('#combat-switch-seat').click();
+  await page.reload();
+  await expect(page.locator('#combat-response-name')).toHaveText('Red Lunge Punch');
+  await expect(page.locator('#choose-defense')).toBeHidden();
+  await expect(page.locator('#hand .can-defend')).toHaveCount(0);
+  await page.locator('#take-hit').click();
+  await expect(page.locator('#turn-bar h2')).toContainText('Vegeta');
+  await expect(trigger).toBeHidden();
+});
+
+test("Goku's Berserk replaces the final attack and keeps defenses available", async ({page}) => {
+  const block='frieza-p9-red-blocking-hand';
+  await resumeCombat(page, ['babidi-053-gokus-berserk','frieza-013-empowerment',block], [block,'saiyan-006-red-lunge-punch']);
+  await page.locator('#hand .can-attack').press('Shift+Enter');
+  await page.locator('#combat-switch-seat').click();
+  await page.locator('#choose-defense').click();
+  await page.getByRole('button',{name:/Block with Red Blocking Hand/}).click();
+  await page.locator('#turn-bar [data-action=passAttack]').click();
+  await page.locator('#battle-log-toggle').click();
+  await page.locator('#arena-settings-tab').click();
+  await page.locator('#switch-seat').click();
+
+  await expect(page.locator('#turn-bar [data-action=finalPhysicalAttack]')).toBeHidden();
+  await page.locator('#turn-bar [data-action=berserkAttack]').click();
+  await expect(page.locator('#hand-attack-warning')).toContainText(/keep attacking and defending/i);
+  await page.locator('#hand-attack-options').getByRole('button',{name:'Empowerment'}).click();
+  await page.locator('#hand-attack-confirm').click();
+  await page.locator('#combat-switch-seat').click();
+  await page.locator('#take-hit').click();
+  await page.locator('#hand .can-attack').press('Shift+Enter');
+  await page.locator('#combat-switch-seat').click();
+  await expect(page.locator('#choose-defense')).toBeEnabled();
+  await expect(page.locator('#hand .can-defend')).toHaveCount(1);
 });
 
 test('the hand marks only legal attacks in red while the player has combat priority', async ({page}) => {

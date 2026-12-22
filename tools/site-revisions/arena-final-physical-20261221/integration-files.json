@@ -1,0 +1,16 @@
+[
+  {
+    "path": "public/arena-availability.js",
+    "before_file": "tools/site-revisions/arena-final-physical-20261221/arena-availability.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "db8956652d3f9dd04bc06ad307948a6e412341aa619867e9f074842f5995adb8",
+    "after_sha256": "f425a940e54d9dc93f49b2d749ea280b09949679469097539e01f6a784113e46"
+  },
+  {
+    "path": "public/table-powers.js",
+    "before_file": "tools/site-revisions/arena-final-physical-20261221/table-powers.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "6efad71949c91ed4789fe8adcd8d9469a9af113f73dfd3cd6fe5382e6de5e307",
+    "after_sha256": "c859adefe74a92b0a8f0e5ae70ceb82b00dbb33c4096ece28045c67db8838c63"
+  }
+]
