@@ -1,0 +1,1562 @@
+[
+  {
+    "index": 2698,
+    "id": "shadow-dragon-154-red-uber-uppercut",
+    "path": "public/assets/cards/downloads/shadow-dragon-154-red-uber-uppercut.webp",
+    "field": "downloadImage",
+    "source": "eb865cde9f8bda9087427ba931b39aa367fbbca08a0c6b30148e52e748cbe260",
+    "final": "b8cb2f4ee64fddf436c3ba882b6b7262ab3cc4f53a71931f68bd0ffe9fb25c5c",
+    "changedPixels": 2850,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2850,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5691570,
+    "originalRGBA": "0aa0d310a3468c1fbe09153288c67497559bf2c21637a084e22351d98e384d36",
+    "correctedRGBA": "86eeb571d8495d2553855f53504fbd00852fe318aa6af2a60ac5dcf8b6c3f93c",
+    "patch": "patches/2698-downloadImage.png",
+    "patchOrigin": [
+      1613,
+      1033
+    ],
+    "patchSHA256": "a363e1b8f6f21e1e6f8dcf17fefa4bdba386e8e33753516f94cffd3f345a1e73",
+    "changedBounds": [
+      1613,
+      1033,
+      1697,
+      1088
+    ]
+  },
+  {
+    "index": 2698,
+    "id": "shadow-dragon-154-red-uber-uppercut",
+    "path": "public/assets/cards/shadow-dragon-154-red-uber-uppercut.webp",
+    "field": "image",
+    "source": "8d3f013f82843c472c44d26387e120580ed1e181aa8e518d2984bd11c97a1e9f",
+    "final": "4a428edf0e5d147325bb8528f0b3d615f2229f57a475bc3116bda9341e294f5d",
+    "changedPixels": 745,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 970,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1731156,
+    "originalRGBA": "809804d37bc281dd3024d721addf56bfb2e588653e68180e5815afefa1eb4bd4",
+    "correctedRGBA": "51e94ba29e65c95f46bd7b8ff8437b6ee30b98b129762db239e349ab71ac5280",
+    "patch": "patches/2698-image.png",
+    "patchOrigin": [
+      806,
+      516
+    ],
+    "patchSHA256": "a325346c35458fb83f7b9f515fa4baaee2d8d9fc082badd0a05efaf86672ba9f",
+    "changedBounds": [
+      806,
+      516,
+      849,
+      544
+    ]
+  },
+  {
+    "index": 2705,
+    "id": "shadow-dragon-161-saiyan-ki-rupture",
+    "path": "public/assets/cards/downloads/shadow-dragon-161-saiyan-ki-rupture.webp",
+    "field": "downloadImage",
+    "source": "d30204680733a4ab736bca23084f8411b2bb4e8e563bd0f322adf1faa849147b",
+    "final": "fbd6a291007fc67832ff11cfe8f01761099815e0e3a45d8b17947abf561fce79",
+    "changedPixels": 38168,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 38168,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5653252,
+    "originalRGBA": "a932b0fb8b96793f4d8c4912d23f2b64e15cfc28c92d3379119f02771a68e9dd",
+    "correctedRGBA": "37752bad81b66a74dca8c4f3767404284f75f7471fe8c70e78df854a27921826",
+    "patch": "patches/2705-downloadImage.png",
+    "patchOrigin": [
+      508,
+      422
+    ],
+    "patchSHA256": "dd95acaed5e0696aedeba3513515c91995b9f30ec2c447315ad4dcb9f3c8f54f",
+    "changedBounds": [
+      508,
+      422,
+      743,
+      766
+    ]
+  },
+  {
+    "index": 2705,
+    "id": "shadow-dragon-161-saiyan-ki-rupture",
+    "path": "public/assets/cards/shadow-dragon-161-saiyan-ki-rupture.webp",
+    "field": "image",
+    "source": "02e5649ec3a87e7d7ce7d98ed9785a02b2c66d2a845f3420cd127e499604181f",
+    "final": "74dadef012ee50b1ffc1bb15396a0956af39c8ce266fd3c0e1c3ce7349c23c4c",
+    "changedPixels": 9804,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 11861,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1815364,
+    "originalRGBA": "4fc4b0e221f8a188714d44f7ad3674a8ecb101d7dba9fcca7ed401b29d7802ce",
+    "correctedRGBA": "667938f37b02e52a7a4bee1b34c05a636a726faebd5c7b24ffeb821aa0c95325",
+    "patch": "patches/2705-image.png",
+    "patchOrigin": [
+      254,
+      211
+    ],
+    "patchSHA256": "75bc8f1eba6fa40136bb35f66b714bb5fc4a8a20da280513878431a8cfcf2164",
+    "changedBounds": [
+      254,
+      211,
+      372,
+      383
+    ]
+  },
+  {
+    "index": 2710,
+    "id": "shadow-dragon-166-vegeta-ss4s-straight-shot",
+    "path": "public/assets/cards/downloads/shadow-dragon-166-vegeta-ss4s-straight-shot.webp",
+    "field": "downloadImage",
+    "source": "5e9968d2663ed2d798d03d6ffe4d69ff2f55655be1678a20f761d7ca99903678",
+    "final": "389bde62963f9f86105f579bc9db851c1da33cf22cd98262f59b7717e1f22346",
+    "changedPixels": 1409,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1409,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4982278,
+    "originalRGBA": "707a3205960b393174b468e1c4f36a7683e018531b46d0933800999215f9c521",
+    "correctedRGBA": "04ea2962ce4adfd17d57f5585a89f1336e08d24a38caeef62e6b2d0808e97a4f",
+    "patch": "patches/2710-downloadImage.png",
+    "patchOrigin": [
+      1038,
+      896
+    ],
+    "patchSHA256": "4e977d6ffaeebd7deb1476aeaa2a8aa704d78fe3faf3bd9a58d7552ef6e1690a",
+    "changedBounds": [
+      1038,
+      896,
+      1218,
+      960
+    ]
+  },
+  {
+    "index": 2710,
+    "id": "shadow-dragon-166-vegeta-ss4s-straight-shot",
+    "path": "public/assets/cards/shadow-dragon-166-vegeta-ss4s-straight-shot.webp",
+    "field": "image",
+    "source": "5f1bea8258c5788c6a7b0eb85eb8d7622f0b4a97ac9cb751305bb9fc28cca69a",
+    "final": "a39a34d359ed082428d64f76615003914da09a7731b7b94171450889bd379c8c",
+    "changedPixels": 374,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 624,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1520844,
+    "originalRGBA": "aa3b9b4b5ee45d11bb8486c188c94a4e53ca1754b06dd87eaf51accfbfa6f2e4",
+    "correctedRGBA": "0d81562e6163679b3164625c4e0fec952e97a3b300dfb8b703de66b71a499f6f",
+    "patch": "patches/2710-image.png",
+    "patchOrigin": [
+      519,
+      448
+    ],
+    "patchSHA256": "63867ea187bc1cd83d4e99d58361b56af516192515ada898ac9ef8792bc42d9f",
+    "changedBounds": [
+      519,
+      448,
+      609,
+      480
+    ]
+  },
+  {
+    "index": 2718,
+    "id": "shadow-dragon-174-black-resourceful-drill",
+    "path": "public/assets/cards/downloads/shadow-dragon-174-black-resourceful-drill.webp",
+    "field": "downloadImage",
+    "source": "f9e74a2ea700f2481687bdf2df561846e08cd94768cc02da330816a61547d1aa",
+    "final": "355621f427f95e19e5ea00cc07e56f944051fe63efb1d0e602d9cc9dea1d447b",
+    "changedPixels": 1324311,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1324311,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5229150,
+    "originalRGBA": "a77a850f0fa70b51edc116c2157673bc6d5da2a04cd9819bfc54df943033716c",
+    "correctedRGBA": "2b65eefc1ab93af4505c33aba46177f8db4234310c8846968ee7da8bdb65c502",
+    "patch": "patches/2718-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "4087e575f71c2421d04fbebab4c40c0018852d9b387cd9a04c06bde70bb2dff1",
+    "changedBounds": [
+      30,
+      292,
+      996,
+      1702
+    ]
+  },
+  {
+    "index": 2718,
+    "id": "shadow-dragon-174-black-resourceful-drill",
+    "path": "public/assets/cards/shadow-dragon-174-black-resourceful-drill.webp",
+    "field": "image",
+    "source": "73e7ab6b1a230ab6387610355a1ec8e5d6dee9800a199a1e46337d4d178d0a26",
+    "final": "56176357b3166d8cb3cb7b3020755ff210b67894421931ffc67214d5a81776ab",
+    "changedPixels": 334378,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 340203,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1523124,
+    "originalRGBA": "6daf95b7bcfd2f27d3bb588b25bc96ad5a81ef8eb1470fbeb004cd9ff7c7f682",
+    "correctedRGBA": "363dbd576a55d2a1ad45ea289a1bf988fac9e192ac309ee15e8c34887607bfe9",
+    "patch": "patches/2718-image.png",
+    "patchOrigin": [
+      14,
+      145
+    ],
+    "patchSHA256": "3a3526dd2db7fbadeec2f5ee9bf4eb6154f25569c77ebff2087995ca35263d51",
+    "changedBounds": [
+      14,
+      145,
+      499,
+      852
+    ]
+  },
+  {
+    "index": 2724,
+    "id": "shadow-dragon-180-blue-buried-boost-drill",
+    "path": "public/assets/cards/downloads/shadow-dragon-180-blue-buried-boost-drill.webp",
+    "field": "downloadImage",
+    "source": "d1f6b36bff097caba44d322c0fe349891ca75e66d8fd4d2a20b6771092bb9f06",
+    "final": "07545ad9f91f466958752a2f42d4a7fd6562a96753c1c599151c81ed652ccbbe",
+    "changedPixels": 5153,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 5153,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5242168,
+    "originalRGBA": "f0560f8864db10c5a4692c454bd89f5d19e454e4b7d49e02810b8d54be2ae5b7",
+    "correctedRGBA": "828d6c21fbde1828fa110658a01b7eb45182a05b310a79acf391fb0544d9b318",
+    "patch": "patches/2724-downloadImage.png",
+    "patchOrigin": [
+      1060,
+      493
+    ],
+    "patchSHA256": "fc7b7d19389e4ba66309b27dd60ebe724500eb10a54ff86fa7cf548f39b56b19",
+    "changedBounds": [
+      1060,
+      493,
+      1546,
+      734
+    ]
+  },
+  {
+    "index": 2724,
+    "id": "shadow-dragon-180-blue-buried-boost-drill",
+    "path": "public/assets/cards/shadow-dragon-180-blue-buried-boost-drill.webp",
+    "field": "image",
+    "source": "6e819f480df398e88f98dcde1dfa542e6ce271db4612567996addc09cb7341b9",
+    "final": "b26c49fee490146b1169ba337ede336f304fd6f23c824863add2a2457fcab26e",
+    "changedPixels": 1350,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1997,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1677506,
+    "originalRGBA": "1ba1e300b9c13fa98730f64c817867664e84be732258fc1ad10ab97d6ed201a5",
+    "correctedRGBA": "b571c0333e5eff4851947ebcfe51cfe41118dfe28785b84111f34cdb7bad2697",
+    "patch": "patches/2724-image.png",
+    "patchOrigin": [
+      530,
+      246
+    ],
+    "patchSHA256": "1602dede2fd11e77345fc182fa3fff678e11cb78efe33d3203d37d8159d3e14d",
+    "changedBounds": [
+      530,
+      246,
+      773,
+      367
+    ]
+  },
+  {
+    "index": 2750,
+    "id": "shadow-dragon-206-orange-defensive-drill",
+    "path": "public/assets/cards/downloads/shadow-dragon-206-orange-defensive-drill.webp",
+    "field": "downloadImage",
+    "source": "cfe0fd90979b69927557dac4dd8facc1cfffa4ee84eff560edc04d56b8e2d404",
+    "final": "6338de27f375526f5bb9fea04a8a02092abf26c1db59b1542f73e74e3331a2a0",
+    "changedPixels": 8023,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 8023,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5174260,
+    "originalRGBA": "7c768274d9397e5c7132140c9d4b5fc41ff099ac6ce66c4e3c2b038d3306c730",
+    "correctedRGBA": "eaf79d855fcf0b7d4b7f8c462f5181a3256de417c7035c26da0e90748c3e7782",
+    "patch": "patches/2750-downloadImage.png",
+    "patchOrigin": [
+      1644,
+      1202
+    ],
+    "patchSHA256": "86c76cbac2f6c9ccd3dc5c51743524ebd0aef025508257e9943c3e0f0b8cc101",
+    "changedBounds": [
+      1644,
+      1202,
+      1738,
+      1461
+    ]
+  },
+  {
+    "index": 2750,
+    "id": "shadow-dragon-206-orange-defensive-drill",
+    "path": "public/assets/cards/shadow-dragon-206-orange-defensive-drill.webp",
+    "field": "image",
+    "source": "c8d3f335c58a026bc9fc0d4452d4a6f11c64269ef8deba8dd77ad18adf7e764b",
+    "final": "34fc3c9f5682a3165418ee7a96d94af251b01404f317c011c16e7d30a40166cd",
+    "changedPixels": 2079,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2747,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1694514,
+    "originalRGBA": "acf3f4161c6438545f0b3387e8fe96d0f4cffc44615a5d23df1ff938127bb927",
+    "correctedRGBA": "e831a3d61137260bb51e6d1fca4419c14b3243ed6dd1ac832972ac908ec8c334",
+    "patch": "patches/2750-image.png",
+    "patchOrigin": [
+      822,
+      601
+    ],
+    "patchSHA256": "02687e604c975459c25ee112276540ca4c7573fa4f72b9d2c0851237c72d291f",
+    "changedBounds": [
+      822,
+      601,
+      869,
+      731
+    ]
+  },
+  {
+    "index": 2754,
+    "id": "shadow-dragon-210-orange-training-drill",
+    "path": "public/assets/cards/downloads/shadow-dragon-210-orange-training-drill.webp",
+    "field": "downloadImage",
+    "source": "a02fe3ad1855c50f22ae9a56cbf6ee1cccd981ee8a7ac5e3ecef1a1c44e9cd29",
+    "final": "40462dd435f8209f0617a03289abf2e90a69982ad800a05f54d811c56a1af654",
+    "changedPixels": 4745,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 4745,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5911366,
+    "originalRGBA": "9aa8d828ac3a9c0054cd06d36038f150d930d27d25e68655f2b6a489d638d696",
+    "correctedRGBA": "c584b249cf063dc0c2a09dffbce7949d7202c180eac864a729ba3ee806e06ea4",
+    "patch": "patches/2754-downloadImage.png",
+    "patchOrigin": [
+      1831,
+      923
+    ],
+    "patchSHA256": "029a7c8ddf89f6085551dda7b7839bcd7d598f0bccadd0c1e6c10cb0bd23072f",
+    "changedBounds": [
+      1831,
+      923,
+      1917,
+      1007
+    ]
+  },
+  {
+    "index": 2754,
+    "id": "shadow-dragon-210-orange-training-drill",
+    "path": "public/assets/cards/shadow-dragon-210-orange-training-drill.webp",
+    "field": "image",
+    "source": "a3eb8dacc6def24d7c52caad928a18db50fea4c7b07459b90f9812d0e2e5e4f6",
+    "final": "25220b679231b299256c3230e14e62a874366329f66c206cb8671088f9bada6d",
+    "changedPixels": 1217,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1506,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1844226,
+    "originalRGBA": "ce731cc44ae0a557dad3139e59789d49a1e117d6fc2a0b9271e5a063e94bb073",
+    "correctedRGBA": "613a3b1f25a0cbf9f8f8995875f1fc3321aec574372d8d88a1d939c712bd3cd4",
+    "patch": "patches/2754-image.png",
+    "patchOrigin": [
+      915,
+      461
+    ],
+    "patchSHA256": "6de5a31d69c13e97703836fc578c74be810b0513e09cfd763f7c309d7cc9a20b",
+    "changedBounds": [
+      915,
+      461,
+      959,
+      504
+    ]
+  },
+  {
+    "index": 2758,
+    "id": "shadow-dragon-214-red-chopstick-fu",
+    "path": "public/assets/cards/downloads/shadow-dragon-214-red-chopstick-fu.webp",
+    "field": "downloadImage",
+    "source": "7d0f81c3b422f866bb776a2ad589ea7c377aca22960e11c4f974661f7fc6e050",
+    "final": "806d3f8022007cbd653d95129dd3d055b2ac9c62e784e696d7dbbd6bd94604db",
+    "changedPixels": 779,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 779,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5100516,
+    "originalRGBA": "af86364fc5acd392a477c5bf9271f0cd5277f5ae322a9e8d34e6ef7270bf6f3c",
+    "correctedRGBA": "0146abb4119cf516e7701a566ae9d501d7f7c041d976dbbc7af2f48697077560",
+    "patch": "patches/2758-downloadImage.png",
+    "patchOrigin": [
+      1608,
+      643
+    ],
+    "patchSHA256": "e20e190cbc8727120a9f0238e1848a601ef926bde98427b1d3b8c3e959031177",
+    "changedBounds": [
+      1608,
+      643,
+      1659,
+      675
+    ]
+  },
+  {
+    "index": 2758,
+    "id": "shadow-dragon-214-red-chopstick-fu",
+    "path": "public/assets/cards/shadow-dragon-214-red-chopstick-fu.webp",
+    "field": "image",
+    "source": "c66f165caceda2985f8b22c9bf7b020c6fb9c6db0a9b7d7e781b579b9b522921",
+    "final": "1becfb9942482f0bb6002f12e80bf61aa62c95e7c6d47ff5a7dd75494baef32f",
+    "changedPixels": 208,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 366,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1629884,
+    "originalRGBA": "122ab99ebfbc434b34320044b146af8252439e10413053d81013e8901859a034",
+    "correctedRGBA": "0bb2a434d6e570da3e36524509a205cddd614f4af97c20fa477da5a938547bfd",
+    "patch": "patches/2758-image.png",
+    "patchOrigin": [
+      804,
+      322
+    ],
+    "patchSHA256": "f0edae4a669d09bfe60343a763d477da4524ce053474be87f4b1e2fe65728e0f",
+    "changedBounds": [
+      804,
+      322,
+      830,
+      338
+    ]
+  },
+  {
+    "index": 2768,
+    "id": "shadow-dragon-224-saiyan-face-attack",
+    "path": "public/assets/cards/downloads/shadow-dragon-224-saiyan-face-attack.webp",
+    "field": "downloadImage",
+    "source": "6e39927ec1a7c3a49744054d5847c3063742f2562ae79c52782cfffa286d4dee",
+    "final": "6f8b79df296163817ff3732d98cc29d86defff8439b8a6d89b703061f35c9721",
+    "changedPixels": 1942,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1942,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5509386,
+    "originalRGBA": "fe173ae4d23f5607372b05db6e1d918d8ff0274f98ddc905351b0c623dfa5fca",
+    "correctedRGBA": "e529c44923a5dfc60c6dc4b4f0649690a4dba30617ed0ccca5b3f9e972310153",
+    "patch": "patches/2768-downloadImage.png",
+    "patchOrigin": [
+      1107,
+      352
+    ],
+    "patchSHA256": "6498d87fa84992a299866ef1db00a73d13c5d4e7a7ba2d1b3bc3a74269649916",
+    "changedBounds": [
+      1107,
+      352,
+      1156,
+      421
+    ]
+  },
+  {
+    "index": 2768,
+    "id": "shadow-dragon-224-saiyan-face-attack",
+    "path": "public/assets/cards/shadow-dragon-224-saiyan-face-attack.webp",
+    "field": "image",
+    "source": "07bf6e842ace4f9a0830b9afac780e1a45f4359e542fc27dd846edc5e4b9b669",
+    "final": "56199ed2219899ed2917c4983174b175c9b1944dbf178676f0708626a237e1a1",
+    "changedPixels": 506,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 719,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1744990,
+    "originalRGBA": "ba38ea50e4453eb16a7f30fc26ef5bcd70162047cbd18fd27ad6a6e07afc360a",
+    "correctedRGBA": "43873bfdad0350862857de2b89167e65899a796a337f897fe77e42af0e493b72",
+    "patch": "patches/2768-image.png",
+    "patchOrigin": [
+      553,
+      176
+    ],
+    "patchSHA256": "3ecb9c22d71e05f6273b774486ea2248e380cf91b487c1f9e8ab7ec9f2a2f06a",
+    "changedBounds": [
+      553,
+      176,
+      578,
+      211
+    ]
+  },
+  {
+    "index": 2780,
+    "id": "shadow-dragon-236-vegetas-battlefield-destruction",
+    "path": "public/assets/cards/downloads/shadow-dragon-236-vegetas-battlefield-destruction.webp",
+    "field": "downloadImage",
+    "source": "c545dbeb99ef58642667f1e08261ccc3d9020d36aa4df90598708f9e36d9f3cf",
+    "final": "9d772e2a355f8015f23acbbbed970ee46bccedb1a03a539e888a3c430204611e",
+    "changedPixels": 4297,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 4297,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4194998,
+    "originalRGBA": "e70eed4742c63b2affc6a4dfd04d67468530feb322dedbf2a19a49d746d7e70e",
+    "correctedRGBA": "427dffa3eb8ac75aa7a262309c0428619a89e8449b319f80679b20243e455073",
+    "patch": "patches/2780-downloadImage.png",
+    "patchOrigin": [
+      194,
+      584
+    ],
+    "patchSHA256": "22eada49f1e70c49e9956b42c245cb9ca4fdd4e110ed9cfa2d697c6c2fe5b580",
+    "changedBounds": [
+      194,
+      584,
+      282,
+      693
+    ]
+  },
+  {
+    "index": 2780,
+    "id": "shadow-dragon-236-vegetas-battlefield-destruction",
+    "path": "public/assets/cards/shadow-dragon-236-vegetas-battlefield-destruction.webp",
+    "field": "image",
+    "source": "b41fd789e942e5fda60034dd9bf0d68d7aab4497262c6175509c750d86a66f0a",
+    "final": "5fd3f8b2500be5fe9eb4be39639bb58e1ce66e336ec3f8faa54760ac8139dc78",
+    "changedPixels": 1115,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1468,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1329184,
+    "originalRGBA": "fc3337003eb09f53d036ee40c42c5ccab06dbf7bbce799db47856cfc387bf82c",
+    "correctedRGBA": "7bd740ccd90665e925121a1a476c658d4c49f157cd3baa3d4d09e6d92045ce26",
+    "patch": "patches/2780-image.png",
+    "patchOrigin": [
+      97,
+      292
+    ],
+    "patchSHA256": "1d13185dbc4e425216f820f187563818560c41562320037acd5f287ca4537cfe",
+    "changedBounds": [
+      97,
+      292,
+      141,
+      347
+    ]
+  },
+  {
+    "index": 2785,
+    "id": "shadow-dragon-241-moment-of-distress",
+    "path": "public/assets/cards/downloads/shadow-dragon-241-moment-of-distress.webp",
+    "field": "downloadImage",
+    "source": "1069d5dda64eb0d7cb44d9e172132fde99ed0dae9a5f106c4119a5982db68c27",
+    "final": "35a522c37042cd65a913fb81ecd9ac647331d0769fbb8c2ad3c6b29874664cf8",
+    "changedPixels": 96013,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 96013,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4618568,
+    "originalRGBA": "df28b0c4a0627731f6090a160734376eb39d0cee3134fc9416028dbe30f878e8",
+    "correctedRGBA": "0536f97a2b67a3bb7d6722ce95b25d6462902165c4ece8202c60eeb7d9368628",
+    "patch": "patches/2785-downloadImage.png",
+    "patchOrigin": [
+      352,
+      1222
+    ],
+    "patchSHA256": "9541697a5cb1d726ccd76b883825441d00a549c5bc4ee1e2b650a8dc963f3cce",
+    "changedBounds": [
+      352,
+      1222,
+      1135,
+      1429
+    ]
+  },
+  {
+    "index": 2785,
+    "id": "shadow-dragon-241-moment-of-distress",
+    "path": "public/assets/cards/shadow-dragon-241-moment-of-distress.webp",
+    "field": "image",
+    "source": "3855bf77b1ae2d37c83f9e4119393e2bed90f286dbde79426c01c98465de060e",
+    "final": "29a764e1a8b9649a633ced67ee9035de0ae3257c116f2deea58dd73f1932b9c2",
+    "changedPixels": 24408,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 26831,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1472370,
+    "originalRGBA": "9a1c302231928f1ff73455cbf4fdba4cc0626b2309ed708e95fe277ab8d6857d",
+    "correctedRGBA": "af9bed9e3a6797e3597eb1d9b102af5043dbefb789d28cb3ea5310822d96f1ce",
+    "patch": "patches/2785-image.png",
+    "patchOrigin": [
+      176,
+      611
+    ],
+    "patchSHA256": "ee19bbceaf7c444f4a5593a6b312786c0208f688f176061e76fcfbdb695e74b0",
+    "changedBounds": [
+      176,
+      611,
+      568,
+      715
+    ]
+  },
+  {
+    "index": "2785foil",
+    "id": "shadow-dragon-241-moment-of-distress",
+    "path": "public/assets/cards/downloads/foil/shadow-dragon-241-moment-of-distress-foil.webp",
+    "field": "foilDownloadImage",
+    "source": "bce842b3307997dc18484001ae4eee40e06b57eed65b59873ce25df08d448aa0",
+    "final": "b598b34b5a5d5272afb6c12df52238f61d181013c203d5632b2550fc066ba000",
+    "changedPixels": 94405,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 94405,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5954752,
+    "originalRGBA": "076c235867ad0f9a9c76af041db19987274fc49be92c6c2a24e5c88e07414db1",
+    "correctedRGBA": "6ebdd3de6d30d043ff819f09aa9d71ffd9b59d12cbd3f161902b4a56605d14dc",
+    "patch": "patches/2785foil-foilDownloadImage.png",
+    "patchOrigin": [
+      352,
+      1223
+    ],
+    "patchSHA256": "a777805b98e79f63f08cd2f764ef933611551a95ad928da13a65067691edf382",
+    "changedBounds": [
+      352,
+      1223,
+      1135,
+      1429
+    ]
+  },
+  {
+    "index": "2785foil",
+    "id": "shadow-dragon-241-moment-of-distress",
+    "path": "public/assets/cards/foil/shadow-dragon-241-moment-of-distress-foil.webp",
+    "field": "foilImage",
+    "source": "31c2195ec82f092e402b9b1e18e3b2ddf60b86ea02558b4ed58d27db9be0f8dd",
+    "final": "9a4fea81c5fc774ea58315b0db99d857d0be2bd1ddc47dceda8058c79eaed37a",
+    "changedPixels": 24146,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 26493,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1903366,
+    "originalRGBA": "84a9c1d701fe4413493ef4e0d78e5930e946d26f60acc1243f8d88e80203f9ae",
+    "correctedRGBA": "37e55d690f8050e40e982eaddb1cc4b34d952e85330b5ec282d6c133574869e6",
+    "patch": "patches/2785foil-foilImage.png",
+    "patchOrigin": [
+      176,
+      611
+    ],
+    "patchSHA256": "162cb2c468ac825b2cbbe1dc5b6bce81e8b0f0a97d59fc43d152d6f1db81f5c3",
+    "changedBounds": [
+      176,
+      611,
+      568,
+      715
+    ]
+  },
+  {
+    "index": 2808,
+    "id": "shadow-dragon-264-trunks-teenager",
+    "path": "public/assets/cards/downloads/shadow-dragon-264-trunks-teenager.webp",
+    "field": "downloadImage",
+    "source": "67880c629ab7af1f1cfb974a88298b5907a890a6512baa0485bad9411be498dc",
+    "final": "a1a5c90d3bb9837d5b999bb7018b9712345fab55e59246e3a98296e09fe6724a",
+    "changedPixels": 375,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 375,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5613014,
+    "originalRGBA": "e893827747af950f33b55f5ea22a508fcefc9ac4773ad82e730c11bd2c9412de",
+    "correctedRGBA": "e63e3f6d9bf09131073014c2f5aa4a64123e7467e84081db206e85a3c2fcff13",
+    "patch": "patches/2808-downloadImage.png",
+    "patchOrigin": [
+      675,
+      772
+    ],
+    "patchSHA256": "b2ec35c8748ded6ec92e3c1a1746325a3a4573694c959af5eb948097450bad17",
+    "changedBounds": [
+      675,
+      772,
+      696,
+      796
+    ]
+  },
+  {
+    "index": 2808,
+    "id": "shadow-dragon-264-trunks-teenager",
+    "path": "public/assets/cards/shadow-dragon-264-trunks-teenager.webp",
+    "field": "image",
+    "source": "b57eac6c0b6ebd8ea9f226466c4c9b9111dc6454ea07a19fe761dbd83e78d36a",
+    "final": "8b89dbd787e77c75fcfebd1741a5c9a7776408eb4706c4eee421b8cd4400e6d8",
+    "changedPixels": 102,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 186,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1702412,
+    "originalRGBA": "39f25c144a78d611752d1ea659fbdb86baf6d1ab530bcab7e6cdee797ace3459",
+    "correctedRGBA": "84e22ef4c56f1abba98cfdfd76daf3570ac06473de253bd68f6ef6e3400a1a69",
+    "patch": "patches/2808-image.png",
+    "patchOrigin": [
+      337,
+      386
+    ],
+    "patchSHA256": "4f03137991e4979361a382532d9da68bd9f9f5905549ad00217a23a2c988aa06",
+    "changedBounds": [
+      337,
+      386,
+      348,
+      398
+    ]
+  },
+  {
+    "index": 2845,
+    "id": "shadow-dragon-b9-rain-of-fish",
+    "path": "public/assets/cards/downloads/shadow-dragon-b9-rain-of-fish.webp",
+    "field": "downloadImage",
+    "source": "3be885be404c74fda9aa40b5e6ea8f50c8e97e5adda49b9b4451267be778e023",
+    "final": "a792951821144d6ed1ca9c179e7978d2cdd933a6f6ebf64dbe25d1bfd83d08eb",
+    "changedPixels": 6520,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 6520,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5144442,
+    "originalRGBA": "65b282092b6d0e3b7052b7c3c2198a3d1669acaa34ab33709d97762bbbc5986a",
+    "correctedRGBA": "d8a04312364c7c1012d7315c87bfe92e144264a5ceb06dc8b8774a00498fe126",
+    "patch": "patches/2845-downloadImage.png",
+    "patchOrigin": [
+      1072,
+      1152
+    ],
+    "patchSHA256": "9c111daa5f91615dc16cddebe1194213f440bb91a5d3bcea08c5f4ed6d832d94",
+    "changedBounds": [
+      1072,
+      1152,
+      1245,
+      1320
+    ]
+  },
+  {
+    "index": 2845,
+    "id": "shadow-dragon-b9-rain-of-fish",
+    "path": "public/assets/cards/shadow-dragon-b9-rain-of-fish.webp",
+    "field": "image",
+    "source": "747dd1578c45a879a45e42437ceca4f096b7ee24b5342f1de9a5d6b389aa0789",
+    "final": "ab9685580b9504c627f150006ebff01b17f532e2000ee3dd0bae17906b36b182",
+    "changedPixels": 1691,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2411,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1494670,
+    "originalRGBA": "392a64b31fa6937af517d9b5813692d833317e15960fdc7512e91e29d7474270",
+    "correctedRGBA": "4b4e34c7bea292427e96431e805e7d42aa5ed4c4dd715de646265af9e7fec7ec",
+    "patch": "patches/2845-image.png",
+    "patchOrigin": [
+      536,
+      576
+    ],
+    "patchSHA256": "b9b0298e5945e7ecea2bf2f77769cb2e2dd88845f00de6e2889d25d2ff581e40",
+    "changedBounds": [
+      536,
+      576,
+      623,
+      660
+    ]
+  },
+  {
+    "index": 2853,
+    "id": "shadow-dragon-l0-2-goku-ss4-s-life-saver",
+    "path": "public/assets/cards/downloads/shadow-dragon-l0-2-goku-ss4-s-life-saver.webp",
+    "field": "downloadImage",
+    "source": "cf14fa2b07d858f2781ab3d4ae125a63332749ce8908838c349588c8a25e186b",
+    "final": "b19f58098999b06a4632b8c9eb1163f257393d538afd7f1e49e1a53cb74f4eaa",
+    "changedPixels": 1317,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1317,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5450594,
+    "originalRGBA": "af81ba833555d76a1a3077a5a8df11a9adfdae1f02d03b4ca07e1ce4d8060961",
+    "correctedRGBA": "0479f6eb52e93cb23e742ee9cd3e22b96c62964ae8bae3f3a23ab21b713c9d2f",
+    "patch": "patches/2853-downloadImage.png",
+    "patchOrigin": [
+      1653,
+      561
+    ],
+    "patchSHA256": "bfce7c5ff25c708c28f14686583dbaa05be703f6ddf1227c6eb8ea9d51cd3bbc",
+    "changedBounds": [
+      1653,
+      561,
+      1896,
+      690
+    ]
+  },
+  {
+    "index": 2853,
+    "id": "shadow-dragon-l0-2-goku-ss4-s-life-saver",
+    "path": "public/assets/cards/shadow-dragon-l0-2-goku-ss4-s-life-saver.webp",
+    "field": "image",
+    "source": "6be851352f921590746039a9d7f96febf16cd9e28c1ca535958c448f09b2eb41",
+    "final": "2e473c54a0652497e03f786df72e60c3ffff57fb64796e29ce80244c81ea8a47",
+    "changedPixels": 365,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 625,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1605040,
+    "originalRGBA": "258256723ee0ebe0e9186b44f1064b1f17b52f1ef3a4dfaeb7c67635bf821967",
+    "correctedRGBA": "85ce5a03c0638658be8d5bd827951f0ed7263a7a21554184606a20ce5f4b56bc",
+    "patch": "patches/2853-image.png",
+    "patchOrigin": [
+      826,
+      280
+    ],
+    "patchSHA256": "45663fc8be7a2bc70503a318311f14f74e57f6b3d920342aee4464a92a993f3d",
+    "changedBounds": [
+      826,
+      280,
+      948,
+      345
+    ]
+  },
+  {
+    "index": 2886,
+    "id": "shadow-dragon-vi8-dodoria-the-brawny",
+    "path": "public/assets/cards/downloads/shadow-dragon-vi8-dodoria-the-brawny.webp",
+    "field": "downloadImage",
+    "source": "496360ace5c0bc95f35215b80b897ef69fab4e1b3fea77dc02e67028ccef0350",
+    "final": "88e173f74d09acd05700fcc754171237f3345117baf69e20c03b68aebca493f0",
+    "changedPixels": 54078,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 54078,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5503634,
+    "originalRGBA": "dfe72f215979372a3f8bcd88bb4fb2d5a64017c451b056f4f52cae26de5e2f59",
+    "correctedRGBA": "caca730b56fa98f517d0ba49fef34a456deccb193b137ca477173dbfce265952",
+    "patch": "patches/2886-downloadImage.png",
+    "patchOrigin": [
+      30,
+      1341
+    ],
+    "patchSHA256": "0dca0f502f85d2ed4a131e1f16674756b1d1a1597a0e702304e61736a40f3ff1",
+    "changedBounds": [
+      30,
+      1341,
+      349,
+      1702
+    ]
+  },
+  {
+    "index": 2886,
+    "id": "shadow-dragon-vi8-dodoria-the-brawny",
+    "path": "public/assets/cards/shadow-dragon-vi8-dodoria-the-brawny.webp",
+    "field": "image",
+    "source": "7a673f6a21643277386533f575b95ebe18ffb97cf5502c67bca1f8640cdcc5b3",
+    "final": "22685a200e9fa3c700773b05f303d101f30449b9ff1bd11a7cb72708b99db49f",
+    "changedPixels": 13996,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 14831,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1672774,
+    "originalRGBA": "ce486393c21308ff7f5bf6fcebfd96305986ffcd7c6b94628bace75d9d26dcfe",
+    "correctedRGBA": "4e4a5fb1f0766c4284c3967750f20a44e1aac8178a4e682fbc9b95b8c06b53e7",
+    "patch": "patches/2886-image.png",
+    "patchOrigin": [
+      13,
+      670
+    ],
+    "patchSHA256": "506545839082c6c110b2503a374a6a6bc2602fca84d3674ad6ec7b27f26d487d",
+    "changedBounds": [
+      13,
+      670,
+      175,
+      853
+    ]
+  },
+  {
+    "index": 2932,
+    "id": "lost-episodes-026-luud",
+    "path": "public/assets/cards/downloads/lost-episodes-026-luud.webp",
+    "field": "downloadImage",
+    "source": "4cc1f80604395d5f5977cd718dd589daf8c16b065828bb8a8184ff18e4d166bd",
+    "final": "c8c9706155edef6023d31c5d52741b5cdf91635dce798fd459ef5ed8dae537a1",
+    "changedPixels": 24581,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 24581,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4364438,
+    "originalRGBA": "9db3528da76ec8bf064356ac5282f9791406cb80c555c929853515a8950ecca1",
+    "correctedRGBA": "fd0b78f8f04f7e0aadcc28a0b79203fb6f2c9df03aeccf66d78df9496150a6fc",
+    "patch": "patches/2932-downloadImage.png",
+    "patchOrigin": [
+      830,
+      1307
+    ],
+    "patchSHA256": "e306076296e5e97879b368c31d283bc8a03acd96824e7bb2575928f7c933e853",
+    "changedBounds": [
+      830,
+      1307,
+      996,
+      1605
+    ]
+  },
+  {
+    "index": 2932,
+    "id": "lost-episodes-026-luud",
+    "path": "public/assets/cards/lost-episodes-026-luud.webp",
+    "field": "image",
+    "source": "4ad9557c58738e6c946c31a82d2d4d804a75e6489e47187a1d96cbc5585bb456",
+    "final": "63399b8ac742e65ab3e6614944f7881fa520baca7bf7785680d6f68848b39172",
+    "changedPixels": 6416,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 7321,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1434172,
+    "originalRGBA": "a93e731abd61bd0033fb06974271efa1679f817e7bd0b215dd0cf99d979b7750",
+    "correctedRGBA": "cbfa7e23116c1ae4e5f599c0ee7d3e9cabcbede0b8a366332c7ee88c8a316fa1",
+    "patch": "patches/2932-image.png",
+    "patchOrigin": [
+      414,
+      652
+    ],
+    "patchSHA256": "e9d6fb169496e44826ce37a2c90c592febc5850b85fee526c59e480b68c20436",
+    "changedBounds": [
+      414,
+      652,
+      499,
+      803
+    ]
+  },
+  {
+    "index": 3004,
+    "id": "lost-episodes-098-saiyan-taunt",
+    "path": "public/assets/cards/downloads/lost-episodes-098-saiyan-taunt.webp",
+    "field": "downloadImage",
+    "source": "7101ecbd9ad725fab90712e1cebd29086abb8180a3817cd86e397fed46dfd794",
+    "final": "2b609eb95fa25f7af6d681343da26bf236ca550f5c8e458863a2b36253a443c3",
+    "changedPixels": 265237,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 265237,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4783238,
+    "originalRGBA": "e5ded388d3f5704c38367e2ccb8fcc43879b2ff829885dc457b656452e2c53bc",
+    "correctedRGBA": "ea9fe178d26b884b9014b0b2a87c18dc46f0d79774d3289239087b12c38657ff",
+    "patch": "patches/3004-downloadImage.png",
+    "patchOrigin": [
+      1600,
+      867
+    ],
+    "patchSHA256": "7a2f1601d18a8ce6c1442e110964989614cc3cd9e83b43f24fb088d0bd3fadc2",
+    "changedBounds": [
+      1600,
+      867,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3004,
+    "id": "lost-episodes-098-saiyan-taunt",
+    "path": "public/assets/cards/lost-episodes-098-saiyan-taunt.webp",
+    "field": "image",
+    "source": "5ebf934720fb757e9262953e092bb195842157f02edf9c90dd7d7f089c48260d",
+    "final": "85bd0b3b9cadf4fdcca54f268d75fc8f79053ddc8db2ef3c18835e8b07f0c69a",
+    "changedPixels": 67549,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 68705,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1669286,
+    "originalRGBA": "39b564048c37681fad5bb1e888c7f391c157d9f5db2a306caa53104b7a2de2a7",
+    "correctedRGBA": "87acdd070932933fd03210a75dec935c6c734dda7fbc923944710a2f62c86e6f",
+    "patch": "patches/3004-image.png",
+    "patchOrigin": [
+      798,
+      432
+    ],
+    "patchSHA256": "c76256974b39cdbdd820a460cad0225cedf95f0b0602e4d05272295c20428280",
+    "changedBounds": [
+      798,
+      432,
+      1047,
+      853
+    ]
+  },
+  {
+    "index": 3008,
+    "id": "lost-episodes-102-wanted-poster-pan",
+    "path": "public/assets/cards/downloads/lost-episodes-102-wanted-poster-pan.webp",
+    "field": "downloadImage",
+    "source": "9a48a03d88bb0e527c490cdd22fc4a90bec4d459437980b5595359386e689e6a",
+    "final": "bf159309b42ed48e121a92bbc2e2c64aaeeafd8e7ce39d0d3ac8e0929e92f644",
+    "changedPixels": 97542,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 97542,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4950560,
+    "originalRGBA": "edc69f6386be2c0089342e1f78e58e81fd1381678b4a7c8ab71b4c265e833cf0",
+    "correctedRGBA": "d38efc60222d27e6c13f64c2bab4aa96a83c73bad6695792ea100c603f4d2430",
+    "patch": "patches/3008-downloadImage.png",
+    "patchOrigin": [
+      880,
+      292
+    ],
+    "patchSHA256": "4ab035e36815061e8901496b5ecb09afd8a34d157616dc7ba542b46eef4f2651",
+    "changedBounds": [
+      880,
+      292,
+      2091,
+      1324
+    ]
+  },
+  {
+    "index": 3008,
+    "id": "lost-episodes-102-wanted-poster-pan",
+    "path": "public/assets/cards/lost-episodes-102-wanted-poster-pan.webp",
+    "field": "image",
+    "source": "4bcd0ed461cee0a00607c55b7e956565bcf94b56db21943b1fa02213bc9c77d3",
+    "final": "0eee0fa818958e47fac2dc3cff4dce1478648f29afecadbfd1fae4d4b544192b",
+    "changedPixels": 24846,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 26691,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1614306,
+    "originalRGBA": "442fbf460ab0032c7470d4a2085785e855fe9046ddef2008ec116b0d26e8ce99",
+    "correctedRGBA": "fa6a25a5d6e2bed8447c094d87d5946ad5a2e12039588f58bf05d864f18c66cd",
+    "patch": "patches/3008-image.png",
+    "patchOrigin": [
+      440,
+      145
+    ],
+    "patchSHA256": "0acae1c6a4eb8c65df504cfa09e47349c5fcf27c74aa53cb31e47dccf7cb8838",
+    "changedBounds": [
+      440,
+      145,
+      1047,
+      663
+    ]
+  },
+  {
+    "index": 3021,
+    "id": "lost-episodes-115-blue-present",
+    "path": "public/assets/cards/downloads/lost-episodes-115-blue-present.webp",
+    "field": "downloadImage",
+    "source": "32996efc97ca2e55b8a479e6c7272189e2c6fbc4c6e33eadfcd750d1d798ceb4",
+    "final": "3eef080a67e720b0fd242e64f2a9f22bd29577fd1e1e7403885ac19769b833b2",
+    "changedPixels": 3302,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 3302,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4887648,
+    "originalRGBA": "5b782a55b1d5c9b614b5ed94ae1f7683b8cea3212b97ba93f808c5075a7634ef",
+    "correctedRGBA": "818ece7761687cebabbcdc0b3019f84b3fa81c0e7d3c6f46b3015e70cc3b32a3",
+    "patch": "patches/3021-downloadImage.png",
+    "patchOrigin": [
+      670,
+      1316
+    ],
+    "patchSHA256": "4c72fba23f4d61cf5ec7ed8171971dd71dfb748e2224a9ca8848f28d9cc9b758",
+    "changedBounds": [
+      670,
+      1316,
+      744,
+      1495
+    ]
+  },
+  {
+    "index": 3021,
+    "id": "lost-episodes-115-blue-present",
+    "path": "public/assets/cards/lost-episodes-115-blue-present.webp",
+    "field": "image",
+    "source": "21368ddfea549306212d8e4f3bfe2ab716463d5aa808eee8aee8bbb34571461b",
+    "final": "fb310bdfe9896b2014ef4ea5255b317c5ebb53d28a248a1b917b5ac81d312827",
+    "changedPixels": 917,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1284,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1711668,
+    "originalRGBA": "017f41549d0cb615e3db216ae735a838f382d505dd933be05e1765090c320dd2",
+    "correctedRGBA": "6c4dd53b598d4c8d114dad7ebd662fe462fa703f4db0db04233dba95837e2b6b",
+    "patch": "patches/3021-image.png",
+    "patchOrigin": [
+      335,
+      656
+    ],
+    "patchSHA256": "a21a6309f4749b06e87550514b694225512073833ce561a60e579d311b7720f6",
+    "changedBounds": [
+      335,
+      656,
+      373,
+      748
+    ]
+  },
+  {
+    "index": 3027,
+    "id": "lost-episodes-121-foreshadowing",
+    "path": "public/assets/cards/downloads/lost-episodes-121-foreshadowing.webp",
+    "field": "downloadImage",
+    "source": "b397d48a98b5c5e1869ffda03970d766a8e89f385e5133612e302211a10d7fb5",
+    "final": "85860523428647f9fcfe8df6cf69b28cec27b2e7c36cdb461c882691b6c08a07",
+    "changedPixels": 856,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 856,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4575794,
+    "originalRGBA": "25d106d3ab8357f4b045665f8881aa3d70da075511493df3a059095bb16689e6",
+    "correctedRGBA": "78893cfd54e38148dd7eaa3a099109e40ba6597f81ce53f2e49ad0ca6847471d",
+    "patch": "patches/3027-downloadImage.png",
+    "patchOrigin": [
+      691,
+      476
+    ],
+    "patchSHA256": "2aff0df86881b5ab088a5b36735117dece74a454cd106ebc0a91fe61926b4273",
+    "changedBounds": [
+      691,
+      476,
+      767,
+      497
+    ]
+  },
+  {
+    "index": 3027,
+    "id": "lost-episodes-121-foreshadowing",
+    "path": "public/assets/cards/lost-episodes-121-foreshadowing.webp",
+    "field": "image",
+    "source": "4c075bfa7f76d8ae7d326a1a431d8af1963e0629adeb64b351e2615b49c35642",
+    "final": "dd02c55d29fbf6d36c127d11aeeefdf3bb1145b17275bd2e940900089fdb143f",
+    "changedPixels": 227,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 405,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1501804,
+    "originalRGBA": "7266e6c5783f057f27f2b695ac30d159b1bdc668e0c17110c23480c1581e9109",
+    "correctedRGBA": "50fe301a66a8c19b37142be94ad3774c8e7147c8ef456639c478dcd5f9719ca0",
+    "patch": "patches/3027-image.png",
+    "patchOrigin": [
+      345,
+      238
+    ],
+    "patchSHA256": "f331f0dfed6b6f3504dd23ea04a65011755be2d0be81b8b3a871228ee14fbf73",
+    "changedBounds": [
+      345,
+      238,
+      384,
+      249
+    ]
+  },
+  {
+    "index": 3050,
+    "id": "lost-episodes-144-saiyan-goodbye",
+    "path": "public/assets/cards/downloads/lost-episodes-144-saiyan-goodbye.webp",
+    "field": "downloadImage",
+    "source": "a64914f11218f6272f429ba0edfd9d188e7ca0d506758911db19db9a03a1cf9f",
+    "final": "9f41350e99344d35d8936539b4a13215a62da02cfdb111336060d58da054a7a2",
+    "changedPixels": 2534,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2534,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5217736,
+    "originalRGBA": "04461bd6f2255be90fb471bfb4cbbd6664989491fdb6f5355b098ccaad8fd98d",
+    "correctedRGBA": "efdc172e683e7721074cc85899100cb203dd3b3de62d68bfc0f232c40d26a82f",
+    "patch": "patches/3050-downloadImage.png",
+    "patchOrigin": [
+      776,
+      1311
+    ],
+    "patchSHA256": "85d8d10ad4701aa9856b9dcc03da5929cd658e656432081700fbd2636af042a9",
+    "changedBounds": [
+      776,
+      1311,
+      852,
+      1362
+    ]
+  },
+  {
+    "index": 3050,
+    "id": "lost-episodes-144-saiyan-goodbye",
+    "path": "public/assets/cards/lost-episodes-144-saiyan-goodbye.webp",
+    "field": "image",
+    "source": "2e4ebc91b7260223ed4f126a608bc787e77491f21d51f916064b39ed33f5e8f0",
+    "final": "d0d71beb9508bf2d87d7cc3ac8d564adce9fa071cfbc19c68c26cc302ff9e15d",
+    "changedPixels": 685,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 869,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1803696,
+    "originalRGBA": "d732f7686f00da9dd91173adfb0ff08422de6b408b504576015cbe07dcaf6549",
+    "correctedRGBA": "79e942ba38a1743c910eacb93daae00b3f46ee10f2af0060709d67835d8ede14",
+    "patch": "patches/3050-image.png",
+    "patchOrigin": [
+      387,
+      656
+    ],
+    "patchSHA256": "ac2edceb59f166309e9f09b19cdbb6146a74d3a273f1b59a516257c0cbb2c447",
+    "changedBounds": [
+      387,
+      656,
+      428,
+      683
+    ]
+  },
+  {
+    "index": 3065,
+    "id": "lost-episodes-l0-10-saiyan-flipping-kick",
+    "path": "public/assets/cards/downloads/lost-episodes-l0-10-saiyan-flipping-kick.webp",
+    "field": "downloadImage",
+    "source": "1025b857df1df082f524d329bf24beea61b7d23a1bc3c17c558fb1a04a5cfbd9",
+    "final": "0319f6a7cb163f33e33bc5cf310dfb234eac5afd7a944ee66810b4238d6f8ff8",
+    "changedPixels": 2770,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2770,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5660436,
+    "originalRGBA": "ae19ecf3a969c5e4f49a28cdbbfd9694b5d90f6ec073916a3c5ed914eafd1ae0",
+    "correctedRGBA": "0465db95970216bc6de6cfc3ece3c6e456c38573534b92e573974d21031c3f18",
+    "patch": "patches/3065-downloadImage.png",
+    "patchOrigin": [
+      961,
+      1367
+    ],
+    "patchSHA256": "f896dd5d0cf6b51cca7f479a82fd1478feca0b51d6bd4451543c4f8997c06763",
+    "changedBounds": [
+      961,
+      1367,
+      1302,
+      1435
+    ]
+  },
+  {
+    "index": 3065,
+    "id": "lost-episodes-l0-10-saiyan-flipping-kick",
+    "path": "public/assets/cards/lost-episodes-l0-10-saiyan-flipping-kick.webp",
+    "field": "image",
+    "source": "2b57b95772bdbb352ed1745cc9494a4a8f524250143ae624b59a5e895e50c27b",
+    "final": "c2408638812c91ca31577e46bde07850dd753e5b1df588526b25cef991ed32b2",
+    "changedPixels": 722,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1033,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1779272,
+    "originalRGBA": "d56368d33fd8bb091f5fe4991201ae43a5c6f76b9c7d8acb8f0391b79781a4e5",
+    "correctedRGBA": "b5c3b3b447f5386f8e41ddb2c85c8fcd7a42b34f7bcec38ce2d7955dd1122a51",
+    "patch": "patches/3065-image.png",
+    "patchOrigin": [
+      480,
+      683
+    ],
+    "patchSHA256": "fd56f6312fb3c0b5a5695478f2723ca0e35ea36b16b99d3ef1dbefed8e6c65c2",
+    "changedBounds": [
+      480,
+      683,
+      651,
+      718
+    ]
+  },
+  {
+    "index": 3069,
+    "id": "lost-episodes-op48-luud-s-impending-doom",
+    "path": "public/assets/cards/downloads/lost-episodes-op48-luud-s-impending-doom.webp",
+    "field": "downloadImage",
+    "source": "7e2e69404fb7124da9641bdd24d2ae27d13afc3cb965ed01c21e3aba15254741",
+    "final": "c41fa38b1c4a17ea3b05b526f5e0e200e09ab865bc6cc7bae356bf6cbe3b687d",
+    "changedPixels": 208491,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 208491,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5151046,
+    "originalRGBA": "d0fa97aeb63dc1c04e5f2c61eec29be9923caeb9240c96a1e9cb943a91bf5851",
+    "correctedRGBA": "c7c0ea10b7a8d7beda1b43750c4d538a0c97ddbae9ac1a058169cec47ab27a78",
+    "patch": "patches/3069-downloadImage.png",
+    "patchOrigin": [
+      60,
+      607
+    ],
+    "patchSHA256": "d5eb8ac9679aad24bc3e14a42d1ddec7564478738a574561d067504906751e3e",
+    "changedBounds": [
+      60,
+      607,
+      701,
+      1244
+    ]
+  },
+  {
+    "index": 3069,
+    "id": "lost-episodes-op48-luud-s-impending-doom",
+    "path": "public/assets/cards/lost-episodes-op48-luud-s-impending-doom.webp",
+    "field": "image",
+    "source": "69131ce27527947f3be2dca73ca71ab6b9e2d52d37dcbcc34d0addeb58e18e2b",
+    "final": "b3d09a9ea66c9da15baad6a46d7738665fbf1abb3e3e9bef4f33213d2e37a9b1",
+    "changedPixels": 54217,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 57381,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1525230,
+    "originalRGBA": "06b73747d0c0b3f39977ac9eb2553875376c0a538171a7c331c622f554008023",
+    "correctedRGBA": "4cf5abc9ea61c1c75dc40bc9628b6a7bd4e8b908b9935c1dbbd402bcc5d00c0b",
+    "patch": "patches/3069-image.png",
+    "patchOrigin": [
+      30,
+      302
+    ],
+    "patchSHA256": "f9b959a9bbc283fdcee447d7b5afe351ba596028968c12fb7f8aa306cef5f1f1",
+    "changedBounds": [
+      30,
+      302,
+      352,
+      622
+    ]
+  },
+  {
+    "index": 3077,
+    "id": "lost-episodes-op56-trunks",
+    "path": "public/assets/cards/downloads/lost-episodes-op56-trunks.webp",
+    "field": "downloadImage",
+    "source": "70e65b6f8da9bb929bce03a26893bfa818ef11ea763fa7a363ea4bf71ac59c26",
+    "final": "30425951588f252977b36b9654c3e33b5ddf5b100e068782d585b43415e11d89",
+    "changedPixels": 8867,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 8867,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5720526,
+    "originalRGBA": "df0c34ecaba2f1b7e581355f4f5fa2bc35a25a09d8ff90bce53fb8ba84ae7310",
+    "correctedRGBA": "d54fa63068da38015a639a0c3385cc74a0f86a7dc693d5420850b043c5344565",
+    "patch": "patches/3077-downloadImage.png",
+    "patchOrigin": [
+      673,
+      682
+    ],
+    "patchSHA256": "11ca5ff3f2f85aff283cac5b49a7251493aab440064a6484d2cdb1d6824e104f",
+    "changedBounds": [
+      673,
+      682,
+      1627,
+      1293
+    ]
+  },
+  {
+    "index": 3077,
+    "id": "lost-episodes-op56-trunks",
+    "path": "public/assets/cards/lost-episodes-op56-trunks.webp",
+    "field": "image",
+    "source": "f28839fdba13be34e3c078e18fbaf8863260d5298dd8b010cdc2a08f6b10bc14",
+    "final": "65e8dc78606996d12b5b57e04d140b5890ae2ed3a7df4ccb3ae6d1915b30955d",
+    "changedPixels": 2307,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 3174,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1775074,
+    "originalRGBA": "e0dff094bbbbef960d68d66466b710d46b630f5ac8531f53ef33af5df994c463",
+    "correctedRGBA": "d283b4192f5118a773957e4f75957a72c5146847f68aea940dedd6085e9046e3",
+    "patch": "patches/3077-image.png",
+    "patchOrigin": [
+      336,
+      341
+    ],
+    "patchSHA256": "d29d232d9b0978a7465082f46be329cfbdbf8dd1260e7d030df9870c5dfd24d1",
+    "changedBounds": [
+      336,
+      341,
+      814,
+      647
+    ]
+  },
+  {
+    "index": 3113,
+    "id": "broly-movie-promos-b3-broly-the-ferocious",
+    "path": "public/assets/cards/downloads/broly-movie-promos-b3-broly-the-ferocious-art-review.webp",
+    "field": "downloadImage",
+    "source": "9a78c26ca01e94b8d95d32ef109a1bb55fce2ee4e4aa678dca1f4d14fab0264c",
+    "final": "8639d9773d48426f33eb65962104b5cab1ae8e071a297ba9f61bfa7de003167a",
+    "changedPixels": 1211,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1211,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5688246,
+    "originalRGBA": "035b95f4c15abcf14f81e298dbaee3e87a4cd140f7f66db97f1e2355b8af9700",
+    "correctedRGBA": "272868f4fa4fe803c38e2fcfbca5fe02500ec30d390e32bfc8eedae793ddaa90",
+    "patch": "patches/3113-downloadImage.png",
+    "patchOrigin": [
+      776,
+      1047
+    ],
+    "patchSHA256": "2c56d50cd95520d4a4816fa4f3f09d0d5640046aa55034c456c24148088fcd1a",
+    "changedBounds": [
+      776,
+      1047,
+      949,
+      1119
+    ]
+  },
+  {
+    "index": 3113,
+    "id": "broly-movie-promos-b3-broly-the-ferocious",
+    "path": "public/assets/cards/broly-movie-promos-b3-broly-the-ferocious-art-review.webp",
+    "field": "image",
+    "source": "c981b5979b072f3b5d73a0ee7a0e0511043691b6aa344af742355dd92e257443",
+    "final": "eae9cc613901cb6c6925f5fdc86f335868043fc68965150abf18dbb3e1dd0de3",
+    "changedPixels": 333,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 536,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1770050,
+    "originalRGBA": "4cdbb55a615048e2a271fed26ce10e4c79188f672720d88a06a932457ba0f6ce",
+    "correctedRGBA": "2de3e9b81d976c1014f6e486d4e20f731c3520671db0bfe4f1833c79353d6f5d",
+    "patch": "patches/3113-image.png",
+    "patchOrigin": [
+      388,
+      523
+    ],
+    "patchSHA256": "76a2c7a0c2d5562713e5369b17bd8db40553daf7af146c889e3e2421149be481",
+    "changedBounds": [
+      388,
+      523,
+      475,
+      560
+    ]
+  }
+]
