@@ -354,14 +354,14 @@
     "before_file": "tools/card-corrections/artwork-qc/batches/A/before/public/cards/catalog.js.gz",
     "before_encoding": "gzip",
     "before_sha256": "c0c2b1539dce77f29b8d0137a06752277f9c4a6732e6a57eb8d960e88629e6ce",
-    "after_sha256": "63c35b4b5ae7adeb5c5e91342ef7663451ddde3b3a22f13aefef8af921862eaf"
+    "after_sha256": "4fd3d477b45c1aa2e6d21f5ffd44fb4b72bdb43650569a212fc8d2c392ee0929"
   },
   {
     "path": "public/ultra-rare-profiles.js",
     "before_file": "tools/card-corrections/artwork-qc/batches/A/before/public/ultra-rare-profiles.js",
     "before_encoding": "raw",
     "before_sha256": "a4419812e229c038389bd18d55faaee17d3e9e9cfa201a124fb1ccf6ee20c453",
-    "after_sha256": "1a06548cc20652676af2618e876435c0b2b70770e061ba15e90e895d75908a1a"
+    "after_sha256": "acb546888888c8e661735e7015b1ccec931c4aea196e9ecb19d4aa0bf51a4fc2"
   },
   {
     "path": "tests/helpers/pre-solid-starbursts.js",
@@ -6571,5 +6571,355 @@
     "before_encoding": "raw",
     "before_sha256": "2d1e101502636309991bdb93c502185909f3ccddbb118233c1b296e60b60b8fa",
     "after_sha256": "5f54f5cc2ca98fb15573efb6172f331d6c11ea698d158a819de5ac2f4f9ac2ef"
+  },
+  {
+    "path": "public/assets/cards/downloads/saiyan-074-black-jump-turn-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/saiyan-074-black-jump-turn-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "2be36b26c606a28bec848f4e8a822f6d8b8b61ae7fa83488eb577aa0d8c07a85",
+    "after_sha256": "c834f43c514831db73e23c0dce3bca276d8383304ae9a75270d268fd9cd61395"
+  },
+  {
+    "path": "public/assets/cards/saiyan-074-black-jump-turn-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/saiyan-074-black-jump-turn-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ceff39e691e60b04b0224f65d47e9203283388e6283df7b3f1d3ddcd0b84a1d3",
+    "after_sha256": "b586ffa8a8fb0c8a2ccc3bce0345688b6abb06ea08506f35f171fc31f0915f9b"
+  },
+  {
+    "path": "public/assets/cards/downloads/saiyan-192-teaching-the-unteachable-forces-observation.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/saiyan-192-teaching-the-unteachable-forces-observation.webp",
+    "before_encoding": "raw",
+    "before_sha256": "32ed4a19872e0c038a8945a900259b6f76c594987a9ca6a48115339f8fb5b0a2",
+    "after_sha256": "e4cb19e73ede17d7151c62662f0b434bf7f0d6356a9cdbcd59c14f7a6062e381"
+  },
+  {
+    "path": "public/assets/cards/saiyan-192-teaching-the-unteachable-forces-observation.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/saiyan-192-teaching-the-unteachable-forces-observation.webp",
+    "before_encoding": "raw",
+    "before_sha256": "84ebe5408fcdc58702d8892cf86c3d7f32ad6e51fbc4db817b85c750bfe51016",
+    "after_sha256": "569cf84588fcc10849e0984116971bac7c4d83761b7b2fcdaf4f28965287d463"
+  },
+  {
+    "path": "public/assets/cards/downloads/frieza-016-tiens-jolting-aura.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/frieza-016-tiens-jolting-aura.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d636ae6da79d4524105c3a37deffb5c5333b16a22beb06c0e922bb9a4d7ffaf6",
+    "after_sha256": "7452604183a5003dea3145ca80272e029a0d69d117aa8f63d98271e9a2d4fc7f"
+  },
+  {
+    "path": "public/assets/cards/frieza-016-tiens-jolting-aura.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/frieza-016-tiens-jolting-aura.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ae3483ff6867fe4dbd0dce5ce64033c6e097515b5683f8ca204a596cfa996f81",
+    "after_sha256": "bd47bf16be106822b3209f00280273dbbfad073cf8c515a52293d4d0e703fdd4"
+  },
+  {
+    "path": "public/assets/cards/downloads/frieza-028-orange-fist-detonation.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/frieza-028-orange-fist-detonation.webp",
+    "before_encoding": "raw",
+    "before_sha256": "dd5df71605dd7f8a9fbf859aa0386a6d9c563f2269a467c6e5e1ca2929a82e1a",
+    "after_sha256": "b788aec4b34953993511453e9edd54c2cbb3151ab5372bc7e83ca26859eabaae"
+  },
+  {
+    "path": "public/assets/cards/frieza-028-orange-fist-detonation.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/frieza-028-orange-fist-detonation.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d1970f997fa2b20b9f3bcd7a8608f1a89367ed7c66c8c7eeb61c00595c46485c",
+    "after_sha256": "0e148291ad42adb941079e01ceac9626000855ea97483c3a7fc4caf707b8a30e"
+  },
+  {
+    "path": "public/assets/cards/downloads/frieza-070-blue-allies-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/frieza-070-blue-allies-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "155af8097816879dac1de0002eebdc90eb8bcf14725f29146f7436fa787b8246",
+    "after_sha256": "c38ea8810882b56b2b9e92e268260e4919bf8c8daec977700dbaafe0685e42da"
+  },
+  {
+    "path": "public/assets/cards/frieza-070-blue-allies-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/frieza-070-blue-allies-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "134a89e19da788f6223db9f1918d272ae579ec8eef441acb69bd6978355c2ff1",
+    "after_sha256": "393625545bfab52338bb0e1fabe3c75944b80df29f0f1d814651046f1adb99ea"
+  },
+  {
+    "path": "public/assets/cards/downloads/frieza-109-captain-ginyu-s-sacrifice.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/frieza-109-captain-ginyu-s-sacrifice.webp",
+    "before_encoding": "raw",
+    "before_sha256": "dd5a291e513457dffd38994c52f6543dd1beb7976b4867099cc6027a66708e89",
+    "after_sha256": "0cadff5b0024ce5b149adb092b74dfd1f40f37ce399f9c75efea0816b7e140e3"
+  },
+  {
+    "path": "public/assets/cards/frieza-109-captain-ginyu-s-sacrifice.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/frieza-109-captain-ginyu-s-sacrifice.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a5982614d99c5cfb725eaabe817406ce325cd8d28a1765d97bd924dfb3758e57",
+    "after_sha256": "14cc58ab6f074716f26a081e37eac56d3dd78ddce52f231d855df1263144ce26"
+  },
+  {
+    "path": "public/assets/cards/downloads/frieza-p8-goku-s-good-swift-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/frieza-p8-goku-s-good-swift-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a5c44930f5e3a1aeae5391c77bbe92a17e26e184313986c1969ea4a8f22a45e4",
+    "after_sha256": "1fc46fecb8cc29b866bca64f91174f766d360f5b7cd6ee0dd3ceecd755250335"
+  },
+  {
+    "path": "public/assets/cards/frieza-p8-goku-s-good-swift-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/frieza-p8-goku-s-good-swift-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ec050627c25514d55f0e7dff390469cb436e8c62f4b6b745bf7ae50a9afedddd",
+    "after_sha256": "7a804449b9471b608b4de3e9b6e8af0b040ea6a109f8ee1cd996a469c3d44b13"
+  },
+  {
+    "path": "public/assets/cards/downloads/trunks-038-king-cold-s-end.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/trunks-038-king-cold-s-end.webp",
+    "before_encoding": "raw",
+    "before_sha256": "aa480060735559d730799127011482458c49993c82c576c854e741d0561957fb",
+    "after_sha256": "56567f782772a0a8846b56176510aecf330fc43101fbda0525c705ad37a64db9"
+  },
+  {
+    "path": "public/assets/cards/trunks-038-king-cold-s-end.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/trunks-038-king-cold-s-end.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3cdd09d82cbc5817518b6910f5a49b7792638c4e2f25d4bd814ba0d3d47e757c",
+    "after_sha256": "f28470e1f82f9330fd1364f8975aae8b07ea154d29e84c6ff06451fbd36c372c"
+  },
+  {
+    "path": "public/assets/cards/downloads/android-003-android-19s-body-slam.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/android-003-android-19s-body-slam.webp",
+    "before_encoding": "raw",
+    "before_sha256": "11444df2a80143149254da50836b97df4ad0e0dc36b1639b5401dcab15f19642",
+    "after_sha256": "55889c2ce75bbb39a36453f9723379fecfb0fdf36f8c42d10d0f60e06524fe9f"
+  },
+  {
+    "path": "public/assets/cards/android-003-android-19s-body-slam.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/android-003-android-19s-body-slam.webp",
+    "before_encoding": "raw",
+    "before_sha256": "eb9c2174719fd1d2120eb15dfb29aa0cc477945c8194ff223d420e99656df39f",
+    "after_sha256": "5d43c1694eb8ad76a1df7be97cbf5ee25367c9d3f72842e887d81d6bae67c3ec"
+  },
+  {
+    "path": "public/assets/cards/downloads/android-034-blue-battle-readiness.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/android-034-blue-battle-readiness.webp",
+    "before_encoding": "raw",
+    "before_sha256": "51edd27f0f3ee796871e33b96e651c1e154a1511a38920fa7f69a34c7198b343",
+    "after_sha256": "517a768a0ce0a6a368cd18924b763d82488df7bac99b58c7c65a4b7583953555"
+  },
+  {
+    "path": "public/assets/cards/android-034-blue-battle-readiness.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/android-034-blue-battle-readiness.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ab7111780b677916605ea986436c5a419253c90429db6f9b4c268e2e499f917e",
+    "after_sha256": "5bed8944a8f115dd3cd3bbbaa0499e35372daa4a5e0fec60e92635cbd4d19dc5"
+  },
+  {
+    "path": "public/assets/cards/downloads/android-073-red-dueling-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/android-073-red-dueling-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e9a21d53b183a47adaf5e2133b5f7680a025557ccedd5e758d54555f58a196fd",
+    "after_sha256": "dd6c8e79b87514fb2c540ef9b377e3383eb776c50ed48343e8f14dcbd8f1ce57"
+  },
+  {
+    "path": "public/assets/cards/android-073-red-dueling-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/android-073-red-dueling-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "23e0c2f4e4d664d0596a0bc4cae5f97b627570a03bc66cd6479bad2430956482",
+    "after_sha256": "a03f71aca54202313088798b87987b0703af6180d03757a34aed8c6d2e71fbbc"
+  },
+  {
+    "path": "public/assets/cards/downloads/android-079-saiyan-left-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/android-079-saiyan-left-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "137b1e496948304b67349e1d956ba4b20fdb6bcc5a024c4274c1b460e9eeb2ef",
+    "after_sha256": "4f9f7e7e54d85f75c29024aec196b099ff57891e2b5b0ce50cb63e16c4ec2682"
+  },
+  {
+    "path": "public/assets/cards/android-079-saiyan-left-kick.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/android-079-saiyan-left-kick.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ee4ac5ba557f54c13f53e4597ebe1e64048fe632342322d0d7a8991e3d39dcf0",
+    "after_sha256": "12e16707edf8b0022b9bb88978f5a1a9ef79d4de52770a3ffb489fd4455e0719"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-116-stunned.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/cell-116-stunned.webp",
+    "before_encoding": "raw",
+    "before_sha256": "083997d8b2d4f0fcaa0defb9b339fd4256436e8ec5ba6094f67c7404d2c00e47",
+    "after_sha256": "502b2868891e34089e551ee1afaa764e047781c6eeff30079052123b90efd601"
+  },
+  {
+    "path": "public/assets/cards/cell-116-stunned.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/cell-116-stunned.webp",
+    "before_encoding": "raw",
+    "before_sha256": "29dc42ffe3030151a770a47c5ffa5791f7650b854b8d8f287509a029adcbdd10",
+    "after_sha256": "77a5e6a4eda4414c63cd913a1a56743be076d62eb228186c57cf0a89786f3600"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-157-z-warriors-gather.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/cell-157-z-warriors-gather.webp",
+    "before_encoding": "raw",
+    "before_sha256": "629a4a813f90f6719f1c4eb30172fe49684a72a4f36bc77c1c2a2c7781502a01",
+    "after_sha256": "ee3dbe91baa4e5e7a85dbd30955c9fbd63cd72e7206f4e933317bdbfc682179b"
+  },
+  {
+    "path": "public/assets/cards/cell-157-z-warriors-gather.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/cell-157-z-warriors-gather.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a6a38bfae3ea3159a8703090133afc495d9146f8b332920ab590f0dab37dfee1",
+    "after_sha256": "9255f9913ecb6e2cc8f045d3ee8eef0ca797d0eb5710510054075cb9eaf7ebeb"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-004-blue-forced-punch.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/cell-games-004-blue-forced-punch.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ec63c0358c8c1347389087e1052f4df093167d84ccbb115c03a2fafdec3eba2a",
+    "after_sha256": "22b370155876fdcd5d519e58dc0ba4ce34f2ab782a73b82918183cc8eb3be1dc"
+  },
+  {
+    "path": "public/assets/cards/cell-games-004-blue-forced-punch.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/cell-games-004-blue-forced-punch.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a9d08f8d1b26d1da9430327191187ce757bd5544ce0ba421b9938105de419d5a",
+    "after_sha256": "ca099f8a14d4785a940101741e654fd85085148aaee68661a8717081a78560ee"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-010-namekian-crushing-hold.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/cell-games-010-namekian-crushing-hold.webp",
+    "before_encoding": "raw",
+    "before_sha256": "aa941badd83d1ac22971bce3840e0c3e60eb125c1d17f9646e9ad85e19969e25",
+    "after_sha256": "58f15133070223f718bc404c7595531b1737193edbac5995e28ab9b2089ab5e8"
+  },
+  {
+    "path": "public/assets/cards/cell-games-010-namekian-crushing-hold.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/cell-games-010-namekian-crushing-hold.webp",
+    "before_encoding": "raw",
+    "before_sha256": "86c0fc8844643135fcf7346ad92e3729c93efa068aef0acd5e779c056a98e3d7",
+    "after_sha256": "1c2e71c9ac70f0d78238d2e8bef618cf0039a1660bb16869e40a942f6776bc53"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-028-saiyan-power-rush.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/cell-games-028-saiyan-power-rush.webp",
+    "before_encoding": "raw",
+    "before_sha256": "74ca292ed1c2de9663518015f61fb4864cc4a8e2b9957145e0f2e36f3747e430",
+    "after_sha256": "ccbbc72bed257c405ba9bb143e7742e847d75d021c5decb23e306bb2749ee194"
+  },
+  {
+    "path": "public/assets/cards/cell-games-028-saiyan-power-rush.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/cell-games-028-saiyan-power-rush.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7dfdd5b19db10b89eaabce96d2fcf4430069d197204c254983e806398415cc8e",
+    "after_sha256": "bee20d461660b47a7cc0c0d197b255c9eb0e32e6c43e233cf5670b0bfc9119b6"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-092-tiens-block.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/cell-games-092-tiens-block.webp",
+    "before_encoding": "raw",
+    "before_sha256": "06dae40e9b1a9be7c6f119ee6f9e0f47a05373abd2ddfee2eef80ad5add884bb",
+    "after_sha256": "36e4b8b84140af6484afef69f632711b5c434055c1381260a07138d8679bb0f5"
+  },
+  {
+    "path": "public/assets/cards/cell-games-092-tiens-block.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/cell-games-092-tiens-block.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5026f2cc1592a9045d85f52495439eeaee023a7ee15bdca601a43d21967d4c5d",
+    "after_sha256": "0ca25ec04db7a098120a740c0eb034eba09ec5648742ed09d5cbffe85aa61094"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-096-saiyan-face-smash.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/cell-games-096-saiyan-face-smash.webp",
+    "before_encoding": "raw",
+    "before_sha256": "97102faafbd5d3aecd710ca5f889012d9a65dea2b9804c6b7bff79ffadba3a64",
+    "after_sha256": "1592c97aa86c264c0212901fdb58b3976655501c101fbe3a2b29a782cc8498c1"
+  },
+  {
+    "path": "public/assets/cards/cell-games-096-saiyan-face-smash.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/cell-games-096-saiyan-face-smash.webp",
+    "before_encoding": "raw",
+    "before_sha256": "fd154c5195c3d045db547da20a57951d7df4bb5df8a62418d891fcd1d67fb919",
+    "after_sha256": "6dfac53b1f8dce2935cb52c1c4b5a3773be5187791f64814bb2a67dfc8fb5b16"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-105-double-teaming.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/cell-games-105-double-teaming.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ae28353fe7e1b035d1d19e202174ef6318939fd61287f5ae56d67780c8c281c0",
+    "after_sha256": "137796ae93d62bf8861a2a37afd84e74136e4b26f70f92c94f346df6f39040d3"
+  },
+  {
+    "path": "public/assets/cards/cell-games-105-double-teaming.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/cell-games-105-double-teaming.webp",
+    "before_encoding": "raw",
+    "before_sha256": "bc396d496af5c9a446fc5bdd26313eb58641c853cf2ebcfae58b682f4feaba11",
+    "after_sha256": "56120ba2a732b192b66d210facf1780a6a2a6916dbb8f41b0307afb6f31c8709"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-109-group-attack.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/cell-games-109-group-attack.webp",
+    "before_encoding": "raw",
+    "before_sha256": "9a8c9a3d89a10b1b98790f68717c75a52731115d97dda80593f378b56db8d807",
+    "after_sha256": "aa8947d9d426f955e4248dcef46ea0607e352c810ea807675ffa6ba29c2f1659"
+  },
+  {
+    "path": "public/assets/cards/cell-games-109-group-attack.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/cell-games-109-group-attack.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b1b9fcddc77c71d4861e373c5703eae23140dae60c391b95a0b131f20a06cddd",
+    "after_sha256": "88d75f8e3c7fa97dea440305edbcdc8dfdc58d6df355bacc718dc0fe7f82dc6c"
+  },
+  {
+    "path": "public/assets/cards/downloads/cell-games-123-dragons-victory.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/cell-games-123-dragons-victory.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4738fdc0965f975e65431e8caec772f54187916c98f5931e56980153611af1a5",
+    "after_sha256": "f36be5f4f3b3cc8f324db859fdea8d440c8f14ebae6365fcd60322890588ee4a"
+  },
+  {
+    "path": "public/assets/cards/cell-games-123-dragons-victory.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/cell-games-123-dragons-victory.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6599460b4482050f26aff622241f60128ac9b39a12796734769ec5aed870c604",
+    "after_sha256": "bde9b297a20982fad5c0f3fa3c63e10b52b850555873c3027c56a2f648d13c4c"
+  },
+  {
+    "path": "public/assets/cards/downloads/world-games-031-saiyan-abduction.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/world-games-031-saiyan-abduction.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6218b4ae474fcfb645b74e19b4b7046ab960b3391d8a53b47080ad7c58f7a331",
+    "after_sha256": "10fa495fb35508c9be288a29297a4e1fd6e561f9ecd89b630836b8d3a24ee84e"
+  },
+  {
+    "path": "public/assets/cards/world-games-031-saiyan-abduction.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/world-games-031-saiyan-abduction.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a7091aac45fb775ebe70ec70314cc869812a5b771c8b77ff3e6d399c4fe3aa80",
+    "after_sha256": "6407171fb2c75a5bf3e83acbde126bdd5231c4d368f73a5bd4c10733d56ad0bd"
+  },
+  {
+    "path": "public/assets/cards/downloads/world-games-050-blue-energy-transformation.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/world-games-050-blue-energy-transformation.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c7e01574ab71daaa666ca2fc88de043bfbdff470a6da06362b482e5583081941",
+    "after_sha256": "c80f97e98cd2ce87417f7ff672508fb101106e663ef73a421f23f22871a869b6"
+  },
+  {
+    "path": "public/assets/cards/world-games-050-blue-energy-transformation.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/world-games-050-blue-energy-transformation.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8f1317968af0cb518403f8e7ffcb79165777772491813ea015f50bceee7281a9",
+    "after_sha256": "718da6baa853324d73657da48fc160f892b8a40f9404578d871f04f68af38fa1"
+  },
+  {
+    "path": "public/assets/cards/downloads/world-games-078-namekian-pikkon-s-defense.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/downloads/world-games-078-namekian-pikkon-s-defense.webp",
+    "before_encoding": "raw",
+    "before_sha256": "896bd558358549f977c145dadb7f0fda2edb6f535b39aac8872be6b0639587b3",
+    "after_sha256": "7654102e282bdf5faf401dbff8e1dcaca761d55fabaa1e4b4ee8b8ab3a3cce87"
+  },
+  {
+    "path": "public/assets/cards/world-games-078-namekian-pikkon-s-defense.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/S/before/public/assets/cards/world-games-078-namekian-pikkon-s-defense.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8f4f928208fd8cfba7028343d6894a88762467282fc2e309cad26b63f6a012c9",
+    "after_sha256": "63651401d34edea5ce10473b4f341bee8a78e93fba629e000651f52e86cb4bb1"
   }
 ]

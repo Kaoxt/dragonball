@@ -1102,11 +1102,11 @@ export const catalog = [
     "style": "Black",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-074-black-jump-turn-kick.webp?v=ceff39e691e6",
+    "image": "/assets/cards/saiyan-074-black-jump-turn-kick.webp?v=b586ffa8a8fb",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-074-black-jump-turn-kick.webp?v=2be36b26c606",
+    "downloadImage": "/assets/cards/downloads/saiyan-074-black-jump-turn-kick.webp?v=c834f43c5148",
     "templateVersion": 3
   },
   {
@@ -2947,11 +2947,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-192-teaching-the-unteachable-forces-observation.webp?v=84ebe5408fcd",
+    "image": "/assets/cards/saiyan-192-teaching-the-unteachable-forces-observation.webp?v=569cf84588fc",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-rares/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-192-teaching-the-unteachable-forces-observation.webp?v=32ed4a19872e",
+    "downloadImage": "/assets/cards/downloads/saiyan-192-teaching-the-unteachable-forces-observation.webp?v=e4cb19e73ede",
     "templateVersion": 3
   },
   {
@@ -4218,11 +4218,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Frieza Saga",
     "status": "Ready",
-    "image": "/assets/cards/frieza-016-tiens-jolting-aura.webp?v=ae3483ff6867",
+    "image": "/assets/cards/frieza-016-tiens-jolting-aura.webp?v=bd47bf16be10",
     "width": 1060,
     "height": 1484,
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/16_b41cd625-c0e2-4325-9bf3-1bee542f2a80.png?v=1584310503",
-    "downloadImage": "/assets/cards/downloads/frieza-016-tiens-jolting-aura.webp?v=d636ae6da79d",
+    "downloadImage": "/assets/cards/downloads/frieza-016-tiens-jolting-aura.webp?v=7452604183a5",
     "rarity": "Common",
     "rules": "Heroes only. Energy attack costing 2 stages. DAMAGE: 4 life cards. If performed by Tien, draw a card.",
     "templateVersion": 3
@@ -4422,11 +4422,11 @@ export const catalog = [
     "style": "Orange",
     "set": "Frieza Saga",
     "status": "Ready",
-    "image": "/assets/cards/frieza-028-orange-fist-detonation.webp?v=d1970f997fa2",
+    "image": "/assets/cards/frieza-028-orange-fist-detonation.webp?v=0e148291ad42",
     "width": 1060,
     "height": 1484,
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/28_8b19fa2b-1942-4549-beb5-7998b1cf423b.png?v=1584310527",
-    "downloadImage": "/assets/cards/downloads/frieza-028-orange-fist-detonation.webp?v=dd5df71605dd",
+    "downloadImage": "/assets/cards/downloads/frieza-028-orange-fist-detonation.webp?v=b788aec4b349",
     "rarity": "Common",
     "rules": "Stop a physical attack. Lower your opponent's anger 1 level.",
     "templateVersion": 3
@@ -5333,8 +5333,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/70_2f8e3b1e-187c-4230-ab7e-9108477efd91.png?v=1584310594",
     "rarity": "Uncommon",
     "rules": "Once per turn, after your physical attack hits an opponent, search your Life Deck for a level 1 Ally and put it into your hand.",
-    "image": "/assets/cards/frieza-070-blue-allies-drill.webp?v=134a89e19da7",
-    "downloadImage": "/assets/cards/downloads/frieza-070-blue-allies-drill.webp?v=155af8097816",
+    "image": "/assets/cards/frieza-070-blue-allies-drill.webp?v=393625545bfa",
+    "downloadImage": "/assets/cards/downloads/frieza-070-blue-allies-drill.webp?v=c38ea8810882",
     "templateVersion": 3
   },
   {
@@ -6124,8 +6124,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/109_ee93688e-a08d-4bc0-9a52-743ba36b95d2.png?v=1584310665",
     "rarity": "Rare",
     "rules": "Villains only. POWER: Banish an Ally to end Combat. Alternatively, if Saiyan Power Drill is in play: Energy attack costing 2 stages. DAMAGE: 4 life cards.",
-    "image": "/assets/cards/frieza-109-captain-ginyu-s-sacrifice.webp?v=a5982614d99c",
-    "downloadImage": "/assets/cards/downloads/frieza-109-captain-ginyu-s-sacrifice.webp?v=dd5a291e5134",
+    "image": "/assets/cards/frieza-109-captain-ginyu-s-sacrifice.webp?v=14cc58ab6f07",
+    "downloadImage": "/assets/cards/downloads/frieza-109-captain-ginyu-s-sacrifice.webp?v=0cadff5b0024",
     "templateVersion": 3
   },
   {
@@ -6596,8 +6596,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/P8_8398e820-5cd7-4807-815f-eebaf797f343.png?v=1756072715",
     "rarity": "Promo",
     "rules": "Physical attack. DAMAGE: 5 stages. Do not use the AT.",
-    "image": "/assets/cards/frieza-p8-goku-s-good-swift-kick.webp?v=ec050627c255",
-    "downloadImage": "/assets/cards/downloads/frieza-p8-goku-s-good-swift-kick.webp?v=a5c44930f5e3",
+    "image": "/assets/cards/frieza-p8-goku-s-good-swift-kick.webp?v=7a804449b947",
+    "downloadImage": "/assets/cards/downloads/frieza-p8-goku-s-good-swift-kick.webp?v=1fc46fecb8cc",
     "templateVersion": 3
   },
   {
@@ -7288,11 +7288,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-038-king-cold-s-end.webp?v=3cdd09d82cbc",
+    "image": "/assets/cards/trunks-038-king-cold-s-end.webp?v=f28470e1f82f",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-38",
-    "downloadImage": "/assets/cards/downloads/trunks-038-king-cold-s-end.webp?v=aa4800607355",
+    "downloadImage": "/assets/cards/downloads/trunks-038-king-cold-s-end.webp?v=56567f782772",
     "rules": "(Limit 1 per deck.) Villains only. POWER: If your Life Deck has 10 or fewer cards, shuffle up to the top 7 cards of your discard pile into your Life Deck. Banish after use.",
     "rarity": "Common",
     "templateVersion": 3
@@ -11239,8 +11239,8 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-003-android-19s-body-slam.webp?v=eb9c2174719f",
-    "downloadImage": "/assets/cards/downloads/android-003-android-19s-body-slam.webp?v=11444df2a801",
+    "image": "/assets/cards/android-003-android-19s-body-slam.webp?v=5d43c1694eb8",
+    "downloadImage": "/assets/cards/downloads/android-003-android-19s-body-slam.webp?v=55889c2ce75b",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-3",
@@ -11766,8 +11766,8 @@ export const catalog = [
     "style": "Blue",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-034-blue-battle-readiness.webp?v=ab7111780b67",
-    "downloadImage": "/assets/cards/downloads/android-034-blue-battle-readiness.webp?v=51edd27f0f3e",
+    "image": "/assets/cards/android-034-blue-battle-readiness.webp?v=5bed8944a8f1",
+    "downloadImage": "/assets/cards/downloads/android-034-blue-battle-readiness.webp?v=517a768a0ce0",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-34",
@@ -12429,8 +12429,8 @@ export const catalog = [
     "style": "Red",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-073-red-dueling-drill.webp?v=23e0c2f4e4d6",
-    "downloadImage": "/assets/cards/downloads/android-073-red-dueling-drill.webp?v=e9a21d53b183",
+    "image": "/assets/cards/android-073-red-dueling-drill.webp?v=a03f71aca542",
+    "downloadImage": "/assets/cards/downloads/android-073-red-dueling-drill.webp?v=dd6c8e79b875",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-73",
@@ -12531,8 +12531,8 @@ export const catalog = [
     "style": "Saiyan",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-079-saiyan-left-kick.webp?v=ee4ac5ba557f",
-    "downloadImage": "/assets/cards/downloads/android-079-saiyan-left-kick.webp?v=137b1e496948",
+    "image": "/assets/cards/android-079-saiyan-left-kick.webp?v=12e16707edf8",
+    "downloadImage": "/assets/cards/downloads/android-079-saiyan-left-kick.webp?v=4f9f7e7e54d8",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-79",
@@ -15867,8 +15867,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-116",
     "rules": "POWER: For the rest of Combat, Krillin, Piccolo, and Trunks cannot perform physical or energy attacks, stop attacks against them, or use their personality powers. Banish after use.",
     "rarity": "Rare",
-    "image": "/assets/cards/cell-116-stunned.webp?v=29dc42ffe303",
-    "downloadImage": "/assets/cards/downloads/cell-116-stunned.webp?v=083997d8b2d4",
+    "image": "/assets/cards/cell-116-stunned.webp?v=77a5e6a4eda4",
+    "downloadImage": "/assets/cards/downloads/cell-116-stunned.webp?v=502b2868891e",
     "templateVersion": 3
   },
   {
@@ -16740,8 +16740,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-limited-foil-157",
     "rules": "POWER: Search your Life Deck for up to 7 Allies and place them in play at 3 stages above 0. Banish after use.",
     "rarity": "Ultra Rare",
-    "image": "/assets/cards/cell-157-z-warriors-gather.webp?v=a6a38bfae3ea",
-    "downloadImage": "/assets/cards/downloads/cell-157-z-warriors-gather.webp?v=629a4a813f90",
+    "image": "/assets/cards/cell-157-z-warriors-gather.webp?v=9255f9913ecb",
+    "downloadImage": "/assets/cards/downloads/cell-157-z-warriors-gather.webp?v=ee3dbe91baa4",
     "templateVersion": 3
   },
   {
@@ -17237,8 +17237,8 @@ export const catalog = [
     "rules": "ENDURANCE 3. Physical attack. DAMAGE: AT +3 stages. HIT: Lower your opponent's anger 2 levels.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-004-blue-forced-punch.webp?v=a9d08f8d1b26",
-    "downloadImage": "/assets/cards/downloads/cell-games-004-blue-forced-punch.webp?v=ec63c0358c8c"
+    "image": "/assets/cards/cell-games-004-blue-forced-punch.webp?v=ca099f8a14d4",
+    "downloadImage": "/assets/cards/downloads/cell-games-004-blue-forced-punch.webp?v=22b370155876"
   },
   {
     "id": "cell-games-005-blue-thrusted-blast",
@@ -17339,8 +17339,8 @@ export const catalog = [
     "rules": "ENDURANCE 2. Physical attack. DAMAGE: AT +3 stages. If you declared a Tokui-Waza, shuffle the top 2 cards of your discard pile into your Life Deck. Banish after use.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-010-namekian-crushing-hold.webp?v=86c0fc884464",
-    "downloadImage": "/assets/cards/downloads/cell-games-010-namekian-crushing-hold.webp?v=aa941badd83d"
+    "image": "/assets/cards/cell-games-010-namekian-crushing-hold.webp?v=1c2e71c9ac70",
+    "downloadImage": "/assets/cards/downloads/cell-games-010-namekian-crushing-hold.webp?v=58f151330702"
   },
   {
     "id": "cell-games-011-namekian-fist-dodge",
@@ -17645,8 +17645,8 @@ export const catalog = [
     "rules": "Focused physical attack. DAMAGE: AT +2 stages. HIT: Discard 1 of your opponent's Drills in play.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-028-saiyan-power-rush.webp?v=7dfdd5b19db1",
-    "downloadImage": "/assets/cards/downloads/cell-games-028-saiyan-power-rush.webp?v=74ca292ed1c2"
+    "image": "/assets/cards/cell-games-028-saiyan-power-rush.webp?v=bee20d461660",
+    "downloadImage": "/assets/cards/downloads/cell-games-028-saiyan-power-rush.webp?v=ccbbc72bed25"
   },
   {
     "id": "cell-games-029-saiyan-triple-blast",
@@ -18733,8 +18733,8 @@ export const catalog = [
     "rules": "Stops a physical attack. Raise your anger 1 level. Search your discard pile for a Drill and play it.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-092-tiens-block.webp?v=5026f2cc1592",
-    "downloadImage": "/assets/cards/downloads/cell-games-092-tiens-block.webp?v=06dae40e9b1a"
+    "image": "/assets/cards/cell-games-092-tiens-block.webp?v=0ca25ec04db7",
+    "downloadImage": "/assets/cards/downloads/cell-games-092-tiens-block.webp?v=36e4b8b84140"
   },
   {
     "id": "cell-games-093-blue-windup-blast",
@@ -18817,8 +18817,8 @@ export const catalog = [
     "rules": "Saiyan Heritage only. Physical attack. DAMAGE: AT +3 stages. For this Combat, whenever your opponent uses a Physical Combat card, they discard the top card of their Life Deck.",
     "rarity": "Rare",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-096-saiyan-face-smash.webp?v=fd154c5195c3",
-    "downloadImage": "/assets/cards/downloads/cell-games-096-saiyan-face-smash.webp?v=97102faafbd5"
+    "image": "/assets/cards/cell-games-096-saiyan-face-smash.webp?v=6dfac53b1f8d",
+    "downloadImage": "/assets/cards/downloads/cell-games-096-saiyan-face-smash.webp?v=1592c97aa86c"
   },
   {
     "id": "cell-games-097-surprise-hit",
@@ -19428,8 +19428,8 @@ export const catalog = [
     "rules": "ENDURANCE 2. POWER: Discard an Ally in play. If Goten or Kid Trunks is in play, discard 2 Allies instead.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-031-saiyan-abduction.webp?v=a7091aac45fb",
-    "downloadImage": "/assets/cards/downloads/world-games-031-saiyan-abduction.webp?v=6218b4ae474f"
+    "image": "/assets/cards/world-games-031-saiyan-abduction.webp?v=6407171fb2c7",
+    "downloadImage": "/assets/cards/downloads/world-games-031-saiyan-abduction.webp?v=10fa495fb355"
   },
   {
     "id": "world-games-032-saiyan-defensive-sphere",
@@ -19751,8 +19751,8 @@ export const catalog = [
     "rules": "Energy attack costing 2 stages. DAMAGE: 5 life cards. Raise your anger 1 level. HIT: You may search your Life Deck for a Battleground and place it into play.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-050-blue-energy-transformation.webp?v=8f1317968af0",
-    "downloadImage": "/assets/cards/downloads/world-games-050-blue-energy-transformation.webp?v=c7e01574ab71"
+    "image": "/assets/cards/world-games-050-blue-energy-transformation.webp?v=718da6baa853",
+    "downloadImage": "/assets/cards/downloads/world-games-050-blue-energy-transformation.webp?v=c80f97e98cd2"
   },
   {
     "id": "world-games-051-blue-heat-seeking-blast",
@@ -20227,8 +20227,8 @@ export const catalog = [
     "rules": "Stops a physical or energy attack. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-078-namekian-pikkon-s-defense.webp?v=8f4f928208fd",
-    "downloadImage": "/assets/cards/downloads/world-games-078-namekian-pikkon-s-defense.webp?v=896bd5583585"
+    "image": "/assets/cards/world-games-078-namekian-pikkon-s-defense.webp?v=63651401d34e",
+    "downloadImage": "/assets/cards/downloads/world-games-078-namekian-pikkon-s-defense.webp?v=7654102e282b"
   },
   {
     "id": "world-games-079-namekian-swift-strike",
@@ -23505,8 +23505,8 @@ export const catalog = [
     "rules": "ENDURANCE 2. POWER: Your Main Personality must use this card. For the remainder of Combat, all attacks performed by this personality do +1 stage of damage for each Ally in play.",
     "rarity": "Rare",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-105-double-teaming.webp?v=bc396d496af5",
-    "downloadImage": "/assets/cards/downloads/cell-games-105-double-teaming.webp?v=ae28353fe7e1"
+    "image": "/assets/cards/cell-games-105-double-teaming.webp?v=56120ba2a732",
+    "downloadImage": "/assets/cards/downloads/cell-games-105-double-teaming.webp?v=137796ae93d6"
   },
   {
     "id": "cell-games-106-straining-rebirth-move",
@@ -23573,8 +23573,8 @@ export const catalog = [
     "rules": "Energy attack costing 2 stages. DAMAGE: 5 life cards. An Ally that has not used this attack this Combat must perform it. This card stays in play to be used 2 more times this Combat. Banish after use.",
     "rarity": "Rare",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-109-group-attack.webp?v=b1b9fcddc77c",
-    "downloadImage": "/assets/cards/downloads/cell-games-109-group-attack.webp?v=9a8c9a3d89a1"
+    "image": "/assets/cards/cell-games-109-group-attack.webp?v=88d75f8e3c7f",
+    "downloadImage": "/assets/cards/downloads/cell-games-109-group-attack.webp?v=aa8947d9d426"
   },
   {
     "id": "cell-games-110-orange-focused-attack",
@@ -23898,8 +23898,8 @@ export const catalog = [
     "rules": "You must have 4 anger to use this card. POWER: You may raise your opponent's anger 1 level. If your opponent has 4 anger, you win the game.",
     "rarity": "Rare",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-123-dragons-victory.webp?v=6599460b4482",
-    "downloadImage": "/assets/cards/downloads/cell-games-123-dragons-victory.webp?v=4738fdc0965f"
+    "image": "/assets/cards/cell-games-123-dragons-victory.webp?v=bde9b297a209",
+    "downloadImage": "/assets/cards/downloads/cell-games-123-dragons-victory.webp?v=f36be5f4f3b3"
   },
   {
     "id": "cell-games-124-trunks-the-battler",
