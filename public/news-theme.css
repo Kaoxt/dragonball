@@ -280,7 +280,7 @@
     min-height:48px;padding:10px;white-space:nowrap;
     color:#fff;filter:drop-shadow(2px 2px 0 var(--news-red));
     font:900 1rem/1.25 "M PLUS 1 Heading",var(--font-ui),sans-serif;
-    text-align:center;text-decoration:none;text-shadow:none;text-transform:uppercase;
+    text-align:center;text-decoration:none;text-shadow:none;text-transform:none;
   }
   /* Keep the hit area and keyboard focus ring rectangular. The 45° cuts
      on the black fill follow the 18px corners of the red outline. */
