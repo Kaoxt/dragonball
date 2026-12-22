@@ -3157,11 +3157,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-206-nappas-blinding-stare.webp?v=d79edf641b39",
+    "image": "/assets/cards/saiyan-206-nappas-blinding-stare.webp?v=41b2623f7259",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-rares/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-206-nappas-blinding-stare.webp?v=fd097bb09e7e",
+    "downloadImage": "/assets/cards/downloads/saiyan-206-nappas-blinding-stare.webp?v=5cc5fe86e504",
     "templateVersion": 3
   },
   {
@@ -3322,11 +3322,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-217-ribs-broken.webp?v=5d7b50a0fdfc",
+    "image": "/assets/cards/saiyan-217-ribs-broken.webp?v=1cfd3147aae3",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-rares/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-217-ribs-broken.webp?v=258e88b37bd2",
+    "downloadImage": "/assets/cards/downloads/saiyan-217-ribs-broken.webp?v=dab189f2dc76",
     "templateVersion": 3
   },
   {
@@ -4473,11 +4473,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Frieza Saga",
     "status": "Ready",
-    "image": "/assets/cards/frieza-031-dodoria-energy-attack.webp?v=08647af36c01",
+    "image": "/assets/cards/frieza-031-dodoria-energy-attack.webp?v=0ac53fcc6e97",
     "width": 1060,
     "height": 1484,
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/31_726b6d9a-3a78-45e3-9187-d5f7ccc1a1e3.png?v=1584310532",
-    "downloadImage": "/assets/cards/downloads/frieza-031-dodoria-energy-attack.webp?v=165974953e47",
+    "downloadImage": "/assets/cards/downloads/frieza-031-dodoria-energy-attack.webp?v=d1a8f5a3c73b",
     "rarity": "Common",
     "rules": "Energy attack costing 2 stages. DAMAGE: 5 life cards.",
     "templateVersion": 3
@@ -8019,11 +8019,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-081-trunks-slash.webp?v=a55c0c20afc1",
+    "image": "/assets/cards/trunks-081-trunks-slash.webp?v=4daa0581adb0",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-81",
-    "downloadImage": "/assets/cards/downloads/trunks-081-trunks-slash.webp?v=b48dfeb4117a",
+    "downloadImage": "/assets/cards/downloads/trunks-081-trunks-slash.webp?v=1a657839293c",
     "rules": "Physical attack. DAMAGE: AT stages. HIT: Lower your opponent's anger 3 levels.",
     "rarity": "Uncommon",
     "templateVersion": 3
@@ -15766,8 +15766,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-111",
     "rules": "Namekian Heritage only. POWER: Shuffle the top or bottom 3 cards of your discard pile into your Life Deck.",
     "rarity": "Uncommon",
-    "image": "/assets/cards/cell-111-namekian-regeneration.webp?v=c84d7af04474",
-    "downloadImage": "/assets/cards/downloads/cell-111-namekian-regeneration.webp?v=b430ef59d68d",
+    "image": "/assets/cards/cell-111-namekian-regeneration.webp?v=78229141b5f5",
+    "downloadImage": "/assets/cards/downloads/cell-111-namekian-regeneration.webp?v=95c61b929542",
     "templateVersion": 3
   },
   {
@@ -19173,8 +19173,8 @@ export const catalog = [
     "rules": "Sensei Deck. Stops a physical attack. If you declared a Tokui Waza and your opponent declared a Saiyan Tokui Waza, draw the bottom card of your discard pile. Banish after use.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-016-namekian-battle-stance.webp?v=5bb561bf6c4c",
-    "downloadImage": "/assets/cards/downloads/world-games-016-namekian-battle-stance.webp?v=fb51a1ea788d"
+    "image": "/assets/cards/world-games-016-namekian-battle-stance.webp?v=7bc8befa634d",
+    "downloadImage": "/assets/cards/downloads/world-games-016-namekian-battle-stance.webp?v=7263008a7bf6"
   },
   {
     "id": "world-games-017-namekian-elbow-strike",
@@ -19190,8 +19190,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT +3 stages. If stopped, place the top card of your discard pile at the bottom of your Life Deck.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-017-namekian-elbow-strike.webp?v=e281e08410a5",
-    "downloadImage": "/assets/cards/downloads/world-games-017-namekian-elbow-strike.webp?v=d7557cde7bbd"
+    "image": "/assets/cards/world-games-017-namekian-elbow-strike.webp?v=eb01094335d1",
+    "downloadImage": "/assets/cards/downloads/world-games-017-namekian-elbow-strike.webp?v=8436d81da54e"
   },
   {
     "id": "world-games-018-namekian-halting-stance",
@@ -26592,8 +26592,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-031-straining-counter-punch.webp?v=931c3637c7ca",
-    "downloadImage": "/assets/cards/downloads/babidi-031-straining-counter-punch.webp?v=6ee4b65e67b6"
+    "image": "/assets/cards/babidi-031-straining-counter-punch.webp?v=6aa79d9fdd46",
+    "downloadImage": "/assets/cards/downloads/babidi-031-straining-counter-punch.webp?v=a605744d7691"
   },
   {
     "id": "babidi-032-android-18s-kneeing-drill",
@@ -27505,8 +27505,8 @@ export const catalog = [
       685000,
       700000
     ],
-    "image": "/assets/cards/babidi-071-majin-yakon-the-monster.webp?v=332de558ad54",
-    "downloadImage": "/assets/cards/downloads/babidi-071-majin-yakon-the-monster.webp?v=477e39040a98"
+    "image": "/assets/cards/babidi-071-majin-yakon-the-monster.webp?v=7ff12ad7de16",
+    "downloadImage": "/assets/cards/downloads/babidi-071-majin-yakon-the-monster.webp?v=9343c7b16037"
   },
   {
     "id": "babidi-072-majin-babidi-the-wizard",
@@ -29664,8 +29664,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "legality": "not_banned_in_checked_crd",
-    "image": "/assets/cards/majin-buu-031-red-vigor-orb.webp?v=850ce680827c",
-    "downloadImage": "/assets/cards/downloads/majin-buu-031-red-vigor-orb.webp?v=38e51fc33691"
+    "image": "/assets/cards/majin-buu-031-red-vigor-orb.webp?v=60625c335fac",
+    "downloadImage": "/assets/cards/downloads/majin-buu-031-red-vigor-orb.webp?v=e5df3cc4cdc9"
   },
   {
     "id": "majin-buu-033-saiyan-hand-swipe",
@@ -29700,8 +29700,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "legality": "not_banned_in_checked_crd",
-    "image": "/assets/cards/majin-buu-034-saiyan-snap-kick.webp?v=985f537868d3",
-    "downloadImage": "/assets/cards/downloads/majin-buu-034-saiyan-snap-kick.webp?v=dce32d604078"
+    "image": "/assets/cards/majin-buu-034-saiyan-snap-kick.webp?v=d9736f7db906",
+    "downloadImage": "/assets/cards/downloads/majin-buu-034-saiyan-snap-kick.webp?v=8921f6f7ea5d"
   },
   {
     "id": "majin-buu-035-saiyan-direct-strike",
@@ -31429,8 +31429,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-070-heroic-head-kick.webp?v=4acdf61f1697",
-    "downloadImage": "/assets/cards/downloads/majin-buu-070-heroic-head-kick.webp?v=2cb137251efc"
+    "image": "/assets/cards/majin-buu-070-heroic-head-kick.webp?v=48346f8529e0",
+    "downloadImage": "/assets/cards/downloads/majin-buu-070-heroic-head-kick.webp?v=cc5d8d1b5f6b"
   },
   {
     "id": "majin-buu-071-heroic-kamehameha",
@@ -31753,8 +31753,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-088-orange-right-hook.webp?v=ef6a48a82836",
-    "downloadImage": "/assets/cards/downloads/majin-buu-088-orange-right-hook.webp?v=6f2cf95f5685"
+    "image": "/assets/cards/majin-buu-088-orange-right-hook.webp?v=79a1b2f386d0",
+    "downloadImage": "/assets/cards/downloads/majin-buu-088-orange-right-hook.webp?v=0cc8cfd6d7df"
   },
   {
     "id": "majin-buu-089-orange-sneak-attack",
@@ -32095,8 +32095,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-108-saiyan-power-beam.webp?v=711b0122694e",
-    "downloadImage": "/assets/cards/downloads/majin-buu-108-saiyan-power-beam.webp?v=057f2f991f06"
+    "image": "/assets/cards/majin-buu-108-saiyan-power-beam.webp?v=ef05c2e917e1",
+    "downloadImage": "/assets/cards/downloads/majin-buu-108-saiyan-power-beam.webp?v=f7e56a6bedcf"
   },
   {
     "id": "majin-buu-109-saiyan-strength-blast",
@@ -36268,8 +36268,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-069-orange-rush.webp?v=8f8848344e76",
-    "downloadImage": "/assets/cards/downloads/fusion-069-orange-rush.webp?v=aecf8048836b"
+    "image": "/assets/cards/fusion-069-orange-rush.webp?v=eda0ca2b166d",
+    "downloadImage": "/assets/cards/downloads/fusion-069-orange-rush.webp?v=fe61029496aa"
   },
   {
     "id": "fusion-070-overcharge",
@@ -36521,8 +36521,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-084-saiyan-neckbreaker.webp?v=4c1bf18db4c7",
-    "downloadImage": "/assets/cards/downloads/fusion-084-saiyan-neckbreaker.webp?v=34be96e95530"
+    "image": "/assets/cards/fusion-084-saiyan-neckbreaker.webp?v=c99d2dfb867b",
+    "downloadImage": "/assets/cards/downloads/fusion-084-saiyan-neckbreaker.webp?v=78ac159a8314"
   },
   {
     "id": "fusion-085-saiyan-perfect-defense",
@@ -41556,8 +41556,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-saga-previews-05-vegetas-pride-drill.webp?v=7b110004e623",
-    "downloadImage": "/assets/cards/downloads/fusion-saga-previews-05-vegetas-pride-drill.webp?v=d69206cdc8d1",
+    "image": "/assets/cards/fusion-saga-previews-05-vegetas-pride-drill.webp?v=8dfdc78249bc",
+    "downloadImage": "/assets/cards/downloads/fusion-saga-previews-05-vegetas-pride-drill.webp?v=65d7f0faf344",
     "rarityStars": 5
   },
   {
@@ -43013,8 +43013,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/irwin-toys-ir4-videls-head-kick.webp?v=ebee58077e68",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir4-videls-head-kick.webp?v=2e45a38576f4"
+    "image": "/assets/cards/irwin-toys-ir4-videls-head-kick.webp?v=e117d7cabb27",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir4-videls-head-kick.webp?v=ed142c7b15a0"
   },
   {
     "id": "irwin-toys-ir5-huge-drill",
@@ -45473,8 +45473,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/irwin-toys-ir16-saiyan-clash.webp?v=efcd56e1f296",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir16-saiyan-clash.webp?v=42b3a63ae041",
+    "image": "/assets/cards/irwin-toys-ir16-saiyan-clash.webp?v=fa6f44176d99",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir16-saiyan-clash.webp?v=f52d19020a3f",
     "sourceTitle": "Saiyan Knee Block"
   },
   {
@@ -45518,8 +45518,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/irwin-toys-ir18-gokus-head-pull.webp?v=89cef12f15cb",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir18-gokus-head-pull.webp?v=7e64e95f1df8"
+    "image": "/assets/cards/irwin-toys-ir18-gokus-head-pull.webp?v=80f88b45cf11",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir18-gokus-head-pull.webp?v=4f93070aaf93"
   },
   {
     "id": "irwin-toys-ir19-pose-with-style",
@@ -47921,8 +47921,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-027-black-torso-shift.webp?v=b621ff5a8e16",
-    "downloadImage": "/assets/cards/downloads/baby-027-black-torso-shift.webp?v=f5802014f2d1",
+    "image": "/assets/cards/baby-027-black-torso-shift.webp?v=71e8c1de6103",
+    "downloadImage": "/assets/cards/downloads/baby-027-black-torso-shift.webp?v=0fa79cb722c2",
     "starburst": true
   },
   {
@@ -49846,8 +49846,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-068-red-crash.webp?v=c14fc421196d",
-    "downloadImage": "/assets/cards/downloads/baby-068-red-crash.webp?v=d7460636e712"
+    "image": "/assets/cards/baby-068-red-crash.webp?v=845fc1efaf85",
+    "downloadImage": "/assets/cards/downloads/baby-068-red-crash.webp?v=879563a8b16c"
   },
   {
     "id": "baby-069-red-crippler",
@@ -74153,8 +74153,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/super-17-124-massive-destruction-print-review.webp?v=441dc1ebeaa2",
-    "downloadImage": "/assets/cards/downloads/super-17-124-massive-destruction-print-review.webp?v=55e596326db7",
+    "image": "/assets/cards/super-17-124-massive-destruction-print-review.webp?v=0d048d83bb3e",
+    "downloadImage": "/assets/cards/downloads/super-17-124-massive-destruction-print-review.webp?v=8a8d7413fe99",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -112299,8 +112299,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/lost-episodes-op49-at-attention-drill.webp?v=901462e93f41",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-op49-at-attention-drill.webp?v=39428013212d"
+    "image": "/assets/cards/lost-episodes-op49-at-attention-drill.webp?v=f47e9d8991cb",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-op49-at-attention-drill.webp?v=7f0524cf977f"
   },
   {
     "id": "lost-episodes-op50-jolt-of-electricity",
@@ -116514,8 +116514,8 @@ export const catalog = [
       "Z",
       "Z"
     ],
-    "image": "/assets/cards/z-judge-k2-king-kai.webp?v=42fc06110e22",
-    "downloadImage": "/assets/cards/downloads/z-judge-k2-king-kai.webp?v=a58912880068"
+    "image": "/assets/cards/z-judge-k2-king-kai.webp?v=75cd5e1bb7bf",
+    "downloadImage": "/assets/cards/downloads/z-judge-k2-king-kai.webp?v=5ab0cdc78431"
   },
   {
     "id": "z-judge-k3-king-kai",
