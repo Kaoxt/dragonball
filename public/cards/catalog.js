@@ -28641,8 +28641,8 @@ export const catalog = [
     "rules": "Focused energy attack costing 3 stages. DAMAGE: 4 life cards. HIT: Search your Life Deck for a Location and put it into play.",
     "templateVersion": 3,
     "crd": "No card-specific correction found in the supplied Expanded CRD. General energy default: cost 2 stages and 4 life cards when omitted. Non-Combat includes Setups and Drills.",
-    "image": "/assets/cards/movie7-m13-gohan-s-braced-energy-beam.webp?v=7cfca7c5a285",
-    "downloadImage": "/assets/cards/downloads/movie7-m13-gohan-s-braced-energy-beam.webp?v=493708dfc192"
+    "image": "/assets/cards/movie7-m13-gohan-s-braced-energy-beam.webp?v=04d5f7d57da1",
+    "downloadImage": "/assets/cards/downloads/movie7-m13-gohan-s-braced-energy-beam.webp?v=2608f8d28b63"
   },
   {
     "id": "movie7-m14-android-14-s-power-kick",
@@ -28908,8 +28908,8 @@ export const catalog = [
       925000,
       950000
     ],
-    "image": "/assets/cards/movie7-m23-super-saiyan-trunks.webp?v=9ec223fc325f",
-    "downloadImage": "/assets/cards/downloads/movie7-m23-super-saiyan-trunks.webp?v=e6f9d6a69e1a"
+    "image": "/assets/cards/movie7-m23-super-saiyan-trunks.webp?v=f84537e76c57",
+    "downloadImage": "/assets/cards/downloads/movie7-m23-super-saiyan-trunks.webp?v=127e7027e285"
   },
   {
     "id": "movie7-m24-trunks-swordplay-drill",
@@ -29088,8 +29088,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT stages +5 life cards. Lower opposing anger 2 levels. You may discard a non-attacking \"Android\" Ally to deal +2 life cards and make this attack focused.",
     "templateVersion": 3,
     "crd": "No card-specific correction found in the supplied Expanded CRD. General energy default: cost 2 stages and 4 life cards when omitted. Non-Combat includes Setups and Drills.",
-    "image": "/assets/cards/movie7-m33-betrayal.webp?v=455c0fe5442d",
-    "downloadImage": "/assets/cards/downloads/movie7-m33-betrayal.webp?v=d24c20a44565"
+    "image": "/assets/cards/movie7-m33-betrayal.webp?v=d3d7a21277ed",
+    "downloadImage": "/assets/cards/downloads/movie7-m33-betrayal.webp?v=9817af729b07"
   },
   {
     "id": "movie7-m34-injured-circuits",
@@ -42376,8 +42376,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/broly-movie-promos-br3-broly-empowered-art-review.webp?v=95c37bb42f63",
-    "downloadImage": "/assets/cards/downloads/broly-movie-promos-br3-broly-empowered-art-review.webp?v=f2469ce15cc2",
+    "image": "/assets/cards/broly-movie-promos-br3-broly-empowered-art-review.webp?v=ce2e679de35a",
+    "downloadImage": "/assets/cards/downloads/broly-movie-promos-br3-broly-empowered-art-review.webp?v=73945391be9a",
     "level": 3,
     "pur": 4,
     "alignment": "Villain",
@@ -42584,8 +42584,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/broly-movie-promos-b4-broly-the-unbeatable-art-review.webp?v=54747b48e3bd",
-    "downloadImage": "/assets/cards/downloads/broly-movie-promos-b4-broly-the-unbeatable-art-review.webp?v=23b5f82a82ee",
+    "image": "/assets/cards/broly-movie-promos-b4-broly-the-unbeatable-art-review.webp?v=daf923d039ce",
+    "downloadImage": "/assets/cards/downloads/broly-movie-promos-b4-broly-the-unbeatable-art-review.webp?v=70ec91e83d7d",
     "level": 4,
     "pur": 5,
     "alignment": "Villain",
@@ -42902,8 +42902,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/infogrames-game-boy-gb7-gathering-of-heroes.webp?v=bc454c08cf24",
-    "downloadImage": "/assets/cards/downloads/infogrames-game-boy-gb7-gathering-of-heroes.webp?v=73bcb2fb9868"
+    "image": "/assets/cards/infogrames-game-boy-gb7-gathering-of-heroes.webp?v=42399b637d6e",
+    "downloadImage": "/assets/cards/downloads/infogrames-game-boy-gb7-gathering-of-heroes.webp?v=bfb93637da39"
   },
   {
     "id": "infogrames-game-boy-gb8-warriors-clash",
@@ -43057,8 +43057,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/irwin-toys-ir6-saiyan-gravity-training.webp?v=8d7794e21ebb",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir6-saiyan-gravity-training.webp?v=15c597f0ee8f",
+    "image": "/assets/cards/irwin-toys-ir6-saiyan-gravity-training.webp?v=c190ce1c70bd",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir6-saiyan-gravity-training.webp?v=c085284735c3",
     "deckLimit": 1
   },
   {
@@ -43455,8 +43455,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-006-brolys-energy-burst.webp?v=a4836bf89a13",
-    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-006-brolys-energy-burst.webp?v=157b0579beb2"
+    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-006-brolys-energy-burst.webp?v=2fb70fbb4e7c",
+    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-006-brolys-energy-burst.webp?v=ef0f8bad64a9"
   },
   {
     "id": "movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill",
@@ -43521,8 +43521,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-009-brolys-overwhelming-attacks.webp?v=94ec365c1129",
-    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-009-brolys-overwhelming-attacks.webp?v=75b16f47cc8c"
+    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-009-brolys-overwhelming-attacks.webp?v=a0c8018bc0d0",
+    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-009-brolys-overwhelming-attacks.webp?v=fd753d081fab"
   },
   {
     "id": "movie-8-broly-the-legendary-super-saiyan-010-brolys-supreme-power",
@@ -43654,8 +43654,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-015-saiyan-enraged.webp?v=bd9110f60aa5",
-    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-015-saiyan-enraged.webp?v=9da80116860b"
+    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-015-saiyan-enraged.webp?v=36010519fb63",
+    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-015-saiyan-enraged.webp?v=feac56bfc9bd"
   },
   {
     "id": "movie-8-broly-the-legendary-super-saiyan-016-saiyan-setup",
@@ -44684,8 +44684,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1484,
     "height": 1060,
-    "image": "/assets/cards/movie-9-bojack-unbound-012-snake-way.webp?v=b4b5ab67f95d",
-    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-012-snake-way.webp?v=610f4299f428"
+    "image": "/assets/cards/movie-9-bojack-unbound-012-snake-way.webp?v=f56e431f8a77",
+    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-012-snake-way.webp?v=6370a26a37ed"
   },
   {
     "id": "movie-9-bojack-unbound-013-saiyan-outburst",
@@ -45424,8 +45424,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/irwin-toys-ir14-stop-fighting.webp?v=4b1011c07c77",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir14-stop-fighting.webp?v=6b28374331af",
+    "image": "/assets/cards/irwin-toys-ir14-stop-fighting.webp?v=321fd74a0cc3",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir14-stop-fighting.webp?v=9cc940af1018",
     "conditionalDeckLimit": {
       "limit": 1,
       "unlessMainPersonality": "Bulma"
@@ -46692,8 +46692,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/cosmic-anthology-ca33-piccolos-destruction-attack.webp?v=b3110c9edae6",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca33-piccolos-destruction-attack.webp?v=1577246d55e4"
+    "image": "/assets/cards/cosmic-anthology-ca33-piccolos-destruction-attack.webp?v=c35b9a70f405",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca33-piccolos-destruction-attack.webp?v=19f46afdf1a4"
   },
   {
     "id": "baby-001-metal-mending",
@@ -106749,8 +106749,8 @@ export const catalog = [
     ],
     "crd": "Supreme West Kai cannot be an Ally. See her Expanded CRD entry for Z power ratings, the even/odd defense and deck restrictions.",
     "canBeAlly": false,
-    "image": "/assets/cards/cosmic-anthology-ca2-supreme-west-kai.webp?v=73dcf50936da",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca2-supreme-west-kai.webp?v=9339fa64f30d"
+    "image": "/assets/cards/cosmic-anthology-ca2-supreme-west-kai.webp?v=313d5553eb3e",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca2-supreme-west-kai.webp?v=f38757ba80e1"
   },
   {
     "id": "cosmic-anthology-ca3-supreme-west-kai",
@@ -106994,8 +106994,8 @@ export const catalog = [
         "text": "When entering Combat, take 1 of the bottom 3 cards of your discard pile into your hand. Your attacks gain \"HIT: Gain 4 stages and banish the bottom 2 cards of your opponent's discard pile.\" After Zarbon takes damage, if his power rating is 0, lose 1 level."
       }
     ],
-    "image": "/assets/cards/cosmic-anthology-ca9-zarbon-fanatical.webp?v=5798a37b9808",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca9-zarbon-fanatical.webp?v=d93dac138551"
+    "image": "/assets/cards/cosmic-anthology-ca9-zarbon-fanatical.webp?v=0e221c317d65",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca9-zarbon-fanatical.webp?v=7240456026aa"
   },
   {
     "id": "cosmic-anthology-ca13-caterpy",
@@ -107205,8 +107205,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "The 6 anger requirement applies only to gaining a level by anger.",
-    "image": "/assets/cards/cosmic-anthology-ca34-blue-style-mastery.webp?v=649175079eb3",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca34-blue-style-mastery.webp?v=2e9c46c2b071"
+    "image": "/assets/cards/cosmic-anthology-ca34-blue-style-mastery.webp?v=4ca9f08ef451",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca34-blue-style-mastery.webp?v=983194a1431f"
   },
   {
     "id": "cosmic-anthology-ca35-a-heros-heart-is-strong",
@@ -108782,8 +108782,8 @@ export const catalog = [
     "permittedFormats": [
       "Tuff Enuff"
     ],
-    "image": "/assets/cards/league-l2-3-krillin-s-face-slap.webp?v=d9b4ab189616",
-    "downloadImage": "/assets/cards/downloads/league-l2-3-krillin-s-face-slap.webp?v=5d51436bbed4",
+    "image": "/assets/cards/league-l2-3-krillin-s-face-slap.webp?v=f27603cc1ea9",
+    "downloadImage": "/assets/cards/downloads/league-l2-3-krillin-s-face-slap.webp?v=e7770d1bd753",
     "game": "Dragon Ball Z"
   },
   {
@@ -109272,8 +109272,8 @@ export const catalog = [
       "Tuff Enuff"
     ],
     "crd": "Use at the beginning of your Rejuvenation Step if you skipped Combat.",
-    "image": "/assets/cards/league-l4-4-pep-talk.webp?v=41f14a0679d9",
-    "downloadImage": "/assets/cards/downloads/league-l4-4-pep-talk.webp?v=cc77ea342dd9",
+    "image": "/assets/cards/league-l4-4-pep-talk.webp?v=169199c100fb",
+    "downloadImage": "/assets/cards/downloads/league-l4-4-pep-talk.webp?v=d49878cfa3cd",
     "game": "Dragon Ball Z"
   },
   {
@@ -109595,8 +109595,8 @@ export const catalog = [
     "permittedFormats": [
       "Tuff Enuff"
     ],
-    "image": "/assets/cards/league-l5-7-piccolos-piccolos-everywhere.webp?v=04b3dc1aaf10",
-    "downloadImage": "/assets/cards/downloads/league-l5-7-piccolos-piccolos-everywhere.webp?v=6af4a6589b98",
+    "image": "/assets/cards/league-l5-7-piccolos-piccolos-everywhere.webp?v=8dc64d8f5e1a",
+    "downloadImage": "/assets/cards/downloads/league-l5-7-piccolos-piccolos-everywhere.webp?v=66e3e38af2c1",
     "game": "Dragon Ball Z"
   },
   {
@@ -114559,8 +114559,8 @@ export const catalog = [
       }
     },
     "banishAfterUse": true,
-    "image": "/assets/cards/colossal-redemption-cr8-deleted.webp?v=2eec5eb64fe7",
-    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr8-deleted.webp?v=6d9c74ccc48d"
+    "image": "/assets/cards/colossal-redemption-cr8-deleted.webp?v=144dc04d70f7",
+    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr8-deleted.webp?v=6262794210e9"
   },
   {
     "id": "colossal-redemption-cr9-gotenks-potential",
@@ -114657,8 +114657,8 @@ export const catalog = [
         "modifier": 4
       }
     },
-    "image": "/assets/cards/colossal-redemption-cr11-goku-s-high-kick.webp?v=c007abff4cbe",
-    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr11-goku-s-high-kick.webp?v=ac4f80ebce35"
+    "image": "/assets/cards/colossal-redemption-cr11-goku-s-high-kick.webp?v=9c97899b915f",
+    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr11-goku-s-high-kick.webp?v=3210e9718012"
   },
   {
     "id": "funimation-video-promos-f1-half-nelson",
@@ -115484,8 +115484,8 @@ export const catalog = [
       "card_specific_clarifications": []
     },
     "banishAfterUse": true,
-    "image": "/assets/cards/kraft-k5-stop.webp?v=9c88b603d494",
-    "downloadImage": "/assets/cards/downloads/kraft-k5-stop.webp?v=9b2c352e9612"
+    "image": "/assets/cards/kraft-k5-stop.webp?v=dd9aaaac3e45",
+    "downloadImage": "/assets/cards/downloads/kraft-k5-stop.webp?v=797f6aea9f69"
   },
   {
     "id": "kraft-k6-majin-buu-s-childish-taunt",
@@ -115733,8 +115733,8 @@ export const catalog = [
       "life_cards": 6,
       "stages": null
     },
-    "image": "/assets/cards/miscellaneous-z-promos-a1-true-grit.webp?v=c6e45d7190f5",
-    "downloadImage": "/assets/cards/downloads/miscellaneous-z-promos-a1-true-grit.webp?v=872b54108314"
+    "image": "/assets/cards/miscellaneous-z-promos-a1-true-grit.webp?v=f0ec81bd8502",
+    "downloadImage": "/assets/cards/downloads/miscellaneous-z-promos-a1-true-grit.webp?v=0c3291ce8745"
   },
   {
     "id": "miscellaneous-z-promos-cb1-power-of-cookies",
@@ -118950,8 +118950,8 @@ export const catalog = [
       2010000,
       2050000
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-2-cp21-mighty-mask.webp?v=cb254d4dc5d4",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-cp21-mighty-mask.webp?v=f0c3749db64c"
+    "image": "/assets/cards/capsule-corp-power-pack-2-cp21-mighty-mask.webp?v=2b5cc55cc606",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-cp21-mighty-mask.webp?v=a4d9be758afd"
   },
   {
     "id": "capsule-corp-power-pack-2-cp22-bardock",
@@ -119521,8 +119521,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/funimation-video-promos-f5-blue-energy-eruption-drill.webp?v=ff26a661ba5f",
-    "downloadImage": "/assets/cards/downloads/funimation-video-promos-f5-blue-energy-eruption-drill.webp?v=ebd9e38b7739"
+    "image": "/assets/cards/funimation-video-promos-f5-blue-energy-eruption-drill.webp?v=98b9c996ee7e",
+    "downloadImage": "/assets/cards/downloads/funimation-video-promos-f5-blue-energy-eruption-drill.webp?v=7ffce86b5326"
   },
   {
     "id": "funimation-video-promos-f6-regeneration-drill",
