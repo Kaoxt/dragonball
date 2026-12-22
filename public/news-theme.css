@@ -278,15 +278,13 @@
     display:inline-flex;align-items:center;justify-content:center;gap:.625em;
     width:min(43vw,clamp(12rem,20.2vw,19rem));min-width:min(9.25rem,100%);
     min-height:48px;padding:10px;white-space:nowrap;
-    color:#fff;filter:drop-shadow(2px 2px 0 var(--news-red));
+    color:#fff;filter:drop-shadow(3px 3px 0 var(--news-red));
     font:900 1rem/1.25 "M PLUS 1 Heading",var(--font-ui),sans-serif;
     text-align:center;text-decoration:none;text-shadow:none;text-transform:none;
   }
-  /* Keep the hit area and keyboard focus ring rectangular. The 45° cuts
-     on the black fill follow the 18px corners of the red outline. */
+  /* Clip only the black face so the hit area and focus ring stay rectangular. */
   .latest-all-news::before {
-    content:"";position:absolute;inset:0;z-index:-1;border:1px solid transparent;
-    background:linear-gradient(135deg,transparent 12.2px,#000 13.2px calc(100% - 13.2px),transparent calc(100% - 12.2px)) padding-box,var(--news-red);
+    content:"";position:absolute;inset:0;z-index:-1;background:#000;
     clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px);
   }
   .latest-all-news::after {
