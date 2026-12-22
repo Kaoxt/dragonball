@@ -1,0 +1,1502 @@
+[
+  {
+    "index": 3132,
+    "id": "capsule-corp-power-pack-1-cp8-master-roshi",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp8-master-roshi.webp",
+    "field": "downloadImage",
+    "source": "7d20f54eb3d6ff7902b623feff87a4bd68795cc460631ef11425fa94ec730e9f",
+    "final": "29d78da4cfea224f5cdb8b90b5c177960d38f5557961e6cb09252f45dcece127",
+    "changedPixels": 251343,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 251343,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5116940,
+    "originalRGBA": "984a3b72e679ec9cbbffabe9f997cf406afb03e3fceea04b71d4be14abb22626",
+    "correctedRGBA": "cda4a340d9cf43a0d489fb4b46f2ba138ecde343ea2c471982b246079cf42e7e",
+    "patch": "patches/3132-downloadImage.png",
+    "patchOrigin": [
+      30,
+      520
+    ],
+    "patchSHA256": "54100e75935b696e23eb4cfac12bda082c52adb11806e8fe893612e580ca1e8a",
+    "changedBounds": [
+      30,
+      520,
+      294,
+      1702
+    ]
+  },
+  {
+    "index": 3132,
+    "id": "capsule-corp-power-pack-1-cp8-master-roshi",
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp8-master-roshi.webp",
+    "field": "image",
+    "source": "b67d040fe23b6ca2c808c2da20c2b64d24a0750ce62c7732e5fc3af6dcee7861",
+    "final": "c372f199eeaa1c51336a391321c0ba2f00dea05575228b54eb97a6e7a8c3b836",
+    "changedPixels": 62484,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 66619,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1633364,
+    "originalRGBA": "f7a02b6e1afb81ecbf226271b3d173ce346ec54e56a64a8082cee019bb6fe398",
+    "correctedRGBA": "337ff0140972707b22c23d2b2c319c7f6ad635f2485aa2b5f38b82f2d09160c5",
+    "patch": "patches/3132-image.png",
+    "patchOrigin": [
+      15,
+      261
+    ],
+    "patchSHA256": "28a4238ccc748cdd9e180fc890d1044a1a3e4199e40d0237636ee60bbf28d37e",
+    "changedBounds": [
+      15,
+      261,
+      147,
+      851
+    ]
+  },
+  {
+    "index": 3135,
+    "id": "capsule-corp-power-pack-1-cp11-future-gohan",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp11-future-gohan.webp",
+    "field": "downloadImage",
+    "source": "1c876af1c98a58d6f038a5a718d585abe8b8d5e6eb8fb0ea3c93c367f5a71ed8",
+    "final": "b2a90a4f8795ebcd99f6665c3368558ec64bf4e3cda7f009e5f8e6b200ac4f5a",
+    "changedPixels": 76924,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 76924,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5521624,
+    "originalRGBA": "abbf0c4ed0ac34cbe4456c3d6f6c88910d69f3c21a9038ca779c7af21818bc70",
+    "correctedRGBA": "3f417a1d92ac0289532a53596819b7f0c630fb0cfe1d7d765323793da36572de",
+    "patch": "patches/3135-downloadImage.png",
+    "patchOrigin": [
+      30,
+      1425
+    ],
+    "patchSHA256": "c266317317a0e929d18bc113f23872721a52c028b55b82c67f0961cda2d6b1b6",
+    "changedBounds": [
+      30,
+      1425,
+      1554,
+      1702
+    ]
+  },
+  {
+    "index": 3135,
+    "id": "capsule-corp-power-pack-1-cp11-future-gohan",
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp11-future-gohan.webp",
+    "field": "image",
+    "source": "9884c9325332644f670e5c02d4f76c9f0eeae2186ddeb92df84880b9c32f42a3",
+    "final": "0d9e91477cd997808969e4d8688d66c25e76e3d4c3eee27e771d3fa1252db502",
+    "changedPixels": 19313,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 21199,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1702212,
+    "originalRGBA": "6cadc65160c14a2d54588fdaf97ce367aec20489b12d4fb7a7c9e57593860699",
+    "correctedRGBA": "8016fc4ec9b8a8d2e69e1cf3c97d8e7ff781713cd5af11240fe91e2ba4e09c6d",
+    "patch": "patches/3135-image.png",
+    "patchOrigin": [
+      15,
+      712
+    ],
+    "patchSHA256": "eb2722971f59796748953be55f5d5041ccbbd6e2fe68d02f4ea93ea35e8a9654",
+    "changedBounds": [
+      15,
+      712,
+      777,
+      851
+    ]
+  },
+  {
+    "index": 3137,
+    "id": "capsule-corp-power-pack-1-cp13-ginyu-force",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp13-ginyu-force.webp",
+    "field": "downloadImage",
+    "source": "47740356c09ebf1784b74cd841d79433ef112572763e31feba6d7bfc2d52f7e7",
+    "final": "3d9ff4b9f28833033917088a3dad18b64f646c5e4d27bad4734f4888f60f4f32",
+    "changedPixels": 857534,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 857534,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5456394,
+    "originalRGBA": "c3da77cf951243a12f9c791828e605c8af4630d4fc24a52cb184b0135e3803bb",
+    "correctedRGBA": "c73efc2dc76fb079ee4915ecb98f9023959c3b2f31aa0ae75134b90c93d62ec0",
+    "patch": "patches/3137-downloadImage.png",
+    "patchOrigin": [
+      975,
+      292
+    ],
+    "patchSHA256": "9aa9c79a764c6143fcf6b5e644bb6ec18637a770a64a7aeea627b7048f505116",
+    "changedBounds": [
+      975,
+      292,
+      1626,
+      1702
+    ]
+  },
+  {
+    "index": 3137,
+    "id": "capsule-corp-power-pack-1-cp13-ginyu-force",
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp13-ginyu-force.webp",
+    "field": "image",
+    "source": "c60d52d2027cd139ce6c1480658f11a0d81b6238448f5c95ace7666f34ca330c",
+    "final": "5f98b7e24314b0e3cfb9a1ee8a6a85547f6158ce182a623e93a3d6343a7f0d4c",
+    "changedPixels": 214612,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 220355,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1715558,
+    "originalRGBA": "d74e9bc8f6543bce966be4cf86504eb8cc6a80244bb4b0c4e1083883fd8c06d6",
+    "correctedRGBA": "d6731d5d3b57a0b6abfc9389c428e30ccf73d3373213e07da5ff2bc8c0f2eaab",
+    "patch": "patches/3137-image.png",
+    "patchOrigin": [
+      487,
+      146
+    ],
+    "patchSHA256": "0c5958c31197242376dfe067bdf3dafa9f1c3ae76f3a6e0fc6c40e953bcff234",
+    "changedBounds": [
+      487,
+      146,
+      813,
+      851
+    ]
+  },
+  {
+    "index": 3140,
+    "id": "capsule-corp-power-pack-2-ccpp1-namekian-healing",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp1-namekian-healing.webp",
+    "field": "downloadImage",
+    "source": "02407e480d3caa356ac61f84c9b368d5133ca3ab7eaf970d5243e0e7a8cec75d",
+    "final": "0a2a4c8159155b7e3053135dde7913668280eb781e5c252d618f41287f102ad4",
+    "changedPixels": 110653,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 110653,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4982142,
+    "originalRGBA": "4e67216b6fd61ac43995efd142d44010f59ff105f9f4709418601ac482bfcad3",
+    "correctedRGBA": "19fa4781e276d1bd94bea310b487ad57783279f540fb7b5daaaa0b6966b31906",
+    "patch": "patches/3140-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "554b84f11707352e2ea14f276607c6d302a2c77bffb3189c43ff88ec47a09e83",
+    "changedBounds": [
+      30,
+      292,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3140,
+    "id": "capsule-corp-power-pack-2-ccpp1-namekian-healing",
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp1-namekian-healing.webp",
+    "field": "image",
+    "source": "1295519e623c09aab41250459443bc11d7fad7d26a75c1483036d5bb10b9205f",
+    "final": "0326b72d397c45eb166040e1f17ad22885e49baa3046de3c1de122429278e862",
+    "changedPixels": 28183,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 33300,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1742664,
+    "originalRGBA": "ac6615b570c208d54304413c861a9419531ce516afbb76e9fac3ef58578aed31",
+    "correctedRGBA": "a58464041e03766380d29f706b36db3053e9b4cbacddd24e93b7450525be6c48",
+    "patch": "patches/3140-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "c27e7b3a1f19f242d7b8d2db5724e955909860caf7ebc5c396f8202f0fa4ba34",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3142,
+    "id": "capsule-corp-power-pack-2-ccpp3-anger-management",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp3-anger-management.webp",
+    "field": "downloadImage",
+    "source": "ee0a98f145f161c30582801d8062e754d97f657c8bdc7026f252c1e0c32901b8",
+    "final": "27fc6ebdedb2340102026372cd04dde72f0dd3e634e5726cb9e4404ff7b32e40",
+    "changedPixels": 112826,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 112826,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4404728,
+    "originalRGBA": "a7e16faba3065cd1172c8c8079c59070d0e3e940299e934a35e401ad5c4807d3",
+    "correctedRGBA": "4ffd41c8a9bc87b37179eebb19bc6f21bab785bd42e185b076db2f4a6ccb36bc",
+    "patch": "patches/3142-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "a60718513c95a5f0cf375e92c4bc7603287f3fc2729f3a87b8ecd0332f1d5afa",
+    "changedBounds": [
+      30,
+      292,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3142,
+    "id": "capsule-corp-power-pack-2-ccpp3-anger-management",
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp3-anger-management.webp",
+    "field": "image",
+    "source": "eb1d71a8ab22a76cdcb00bc124a50a5509cbbf45b5c20af76810217707f29e3c",
+    "final": "705a00d0d408ed1f0908495f08f60a59e394cfcdc5a90ebfc75afb85c57936c1",
+    "changedPixels": 28596,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 33991,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1513510,
+    "originalRGBA": "9407a5ffd159e9db4360b2e2cb2d0d7abfa8e2cb096f81b3fdcfdec74215e08e",
+    "correctedRGBA": "35913e9f3f20d0d8bc1a995c7c1504eb981e238dee4f8d0c5ff0761b33836260",
+    "patch": "patches/3142-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "2cd2ee4e400363cf8c51f4a0de5c246c79d869e989761fe67b6ee5c4e007b354",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3143,
+    "id": "capsule-corp-power-pack-2-ccpp4-reserves",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp4-reserves.webp",
+    "field": "downloadImage",
+    "source": "a232ce92d195cea41e5b0a0c1cdef2a3ca5d68dc1deede19482880065794fade",
+    "final": "95779a05075f97766947a0e4c6a9823e028bdf7786c443080cae279f16262983",
+    "changedPixels": 105291,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 105291,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4021260,
+    "originalRGBA": "16777d2702ca3fed7bab3ea5a6e02fdb6947fdc7cf287d323dbd28515ba30b19",
+    "correctedRGBA": "d0a4ccf9a4db823795bb786c079522179481437245fe7521cea69bc03e3e4f20",
+    "patch": "patches/3143-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "1b2b7d668e34deec42705930f316d6f15b1dddc61f88c6774a261cdf73630074",
+    "changedBounds": [
+      30,
+      292,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3143,
+    "id": "capsule-corp-power-pack-2-ccpp4-reserves",
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp4-reserves.webp",
+    "field": "image",
+    "source": "4101673837f635008e93417d021dfa36310453685292f29858fab574f2841143",
+    "final": "2ddf6dd2d1d8e5b1af46b5aea64ff05f8c7a4072ad5e084328f68e7ff4cf5856",
+    "changedPixels": 25811,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 33235,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1378780,
+    "originalRGBA": "6550b4ca8fcae32f98d94cc3b2d76ad224dcb2c82ce571a2fe95a4cdeec23f9f",
+    "correctedRGBA": "3b390b4732ffdfa41700bc3e6207afb563797e4f15ec2f0627290ffa2ae89363",
+    "patch": "patches/3143-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "6f44e10732d1d0ddf49a78fcbe64c2c56df2d8870b8a6b5fe222bb028a40a568",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3145,
+    "id": "capsule-corp-power-pack-2-ccpp6-black-thought-focus",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp6-black-thought-focus.webp",
+    "field": "downloadImage",
+    "source": "1963dfdc566711e2dd56bd689518e374d9bc2763883abe91e7f81f610de18d91",
+    "final": "7a1577d411a34daf1f3775f9ffc5cf2e2abbc71a42a563c798316d54700fba3d",
+    "changedPixels": 106343,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 106343,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4191700,
+    "originalRGBA": "5538cbaf9d49b09b9114faf0d71c7489c6518bf0e0fc116b97ae15b038796c59",
+    "correctedRGBA": "597b378a62c206b1664fe4b8f7c51a4c11cb9794b699cd72d124f7707e10b9c1",
+    "patch": "patches/3145-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "1e2ab90bd657583678c7d55bec871586f45d67544aa9fbd11162b345c4cf9c7f",
+    "changedBounds": [
+      30,
+      292,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3145,
+    "id": "capsule-corp-power-pack-2-ccpp6-black-thought-focus",
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp6-black-thought-focus.webp",
+    "field": "image",
+    "source": "937bd23366c3f47d1e2abf96e2202fae67a684d96c4104156b66ba814fb5df1a",
+    "final": "6035d57838e3900377dad8c6635f7ed53b455d9f0b1c51deec343189de59907b",
+    "changedPixels": 26751,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 33529,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1439348,
+    "originalRGBA": "09fd51c51cbdf88fd62eda96e4b8e091b00fa0d58c873df79d364234fae6ad1e",
+    "correctedRGBA": "fa4a0cea246fa6f6425686fa81fff155e462de7fbc737498aee07f044d493077",
+    "patch": "patches/3145-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "bc31dbf83c1068041fe1db84c54ef385045e922300758d7a0d2f69697fceaf99",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3146,
+    "id": "capsule-corp-power-pack-2-ccpp7-red-arm-cannon",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp7-red-arm-cannon.webp",
+    "field": "downloadImage",
+    "source": "d94359bca99b8893a7b5add3d233e7450cd2457daea9e01c56b5a8682443d5dc",
+    "final": "487002195b032d3c364cfd43d71536b2514897d6a80b0a350540f01ed8cd78ec",
+    "changedPixels": 111237,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 111237,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5075600,
+    "originalRGBA": "78dd849c34079246968d3b7dda511e7c9862491468f3d5d3ea7a34595981cac5",
+    "correctedRGBA": "2d897fe795d7231bafddd32d7576b62110b8c8bc08b40ccfd0f991a5cb348ca9",
+    "patch": "patches/3146-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "5a60a43714c85a144a0ec9c307c7dfc432161c9440aefd4f5edb4b5381cd277a",
+    "changedBounds": [
+      30,
+      292,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3146,
+    "id": "capsule-corp-power-pack-2-ccpp7-red-arm-cannon",
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp7-red-arm-cannon.webp",
+    "field": "image",
+    "source": "f5a303d3d09d950430072c88a2c607a7582438f509523af408bdf206d3242e82",
+    "final": "8dbeb1f6a69520876ae39d0f728c59fbd98ed54baefa06a90a4fec0321d3339b",
+    "changedPixels": 28293,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 33293,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1709668,
+    "originalRGBA": "b79bcfe788b0bb9de9bba16da92bca959bdfc60025638d38181688d57c4a3fba",
+    "correctedRGBA": "321eebc425b9b4b9459b287fd607b5a194dd7cc3112b635bb567d5a065aec1e8",
+    "patch": "patches/3146-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "9bff0e41e1d4c4b9317631a06470a1815d930e52ba36913b5ba35c9f4a033079",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3147,
+    "id": "capsule-corp-power-pack-2-ccpp8-s-guard-crush",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp8-s-guard-crush.webp",
+    "field": "downloadImage",
+    "source": "e334e59c0e5274c2029cd74ba535dd7abb55bd709d6398d86c1d46f1bf731b8d",
+    "final": "7f535742c377324c3e39e4ea10cc1c621cdd3463342c69dac17bba6efda4ceb0",
+    "changedPixels": 108211,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 108211,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4144668,
+    "originalRGBA": "d267ef1db7c7109b914a32ff496d01bb4f3ece489088878d0f356263b1e3038e",
+    "correctedRGBA": "4a95e766e5066f99f4acb3819fbb1ebbe36bae386c92667225d21f9e3790b7fb",
+    "patch": "patches/3147-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "a127d709aa7ae4d4dce5a954f69e3fb9999e46b6e7989a87b0b51b13697ee38e",
+    "changedBounds": [
+      30,
+      292,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3147,
+    "id": "capsule-corp-power-pack-2-ccpp8-s-guard-crush",
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp8-s-guard-crush.webp",
+    "field": "image",
+    "source": "6929c4f48ea211d9c068f72582e7e4432c883159f83e78e0ed653611b3b53ede",
+    "final": "a10d797cf16d617bb7aa51ee01191072716ab38398643b42c80c873663d44e87",
+    "changedPixels": 27092,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 33286,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1420408,
+    "originalRGBA": "2a6890bfc3684f91a84b91858b280a32910a3093a4ef1c9a624dfb7ed77a9f16",
+    "correctedRGBA": "6aed65947606658330c28a0ab6fe09a7d9a7aa1d882b69371b061fa4eba3ab00",
+    "patch": "patches/3147-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "80b769953174b8cbc1c19b875658c0b3278b282e10e5815784e91294581954c5",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3148,
+    "id": "capsule-corp-power-pack-2-ccpp9-momentum",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp9-momentum.webp",
+    "field": "downloadImage",
+    "source": "bc3987fe462f22cf97c3a14e0d48b73d86d6db7fab0d8dddd1556669e61e188a",
+    "final": "e7b15783caa17e766c26cad3f3f93415c6413c309b582e935825ec1bbd6d9bd6",
+    "changedPixels": 105901,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 105901,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4316868,
+    "originalRGBA": "f3bd9b9c670f2fef2b94c5c6457ca129632e92e8e770e0a51a136bb4271c6136",
+    "correctedRGBA": "bc71cf94b5e86c3a7f88bcee958396d2a635abbd3d3ec3ec86b50814b915d420",
+    "patch": "patches/3148-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "d3e3a8715e78595a2b6dfe3e8cb33df26d5f2e152418d4362cc45b62df51d718",
+    "changedBounds": [
+      30,
+      292,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3148,
+    "id": "capsule-corp-power-pack-2-ccpp9-momentum",
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp9-momentum.webp",
+    "field": "image",
+    "source": "2abecd3aa19f5a6c3fa27edb92591f0b3860d3936fe8606f9940af9f04cede2b",
+    "final": "f9c5bf5e5c411358f6b55a5d314ab1d76ec43948741c59f1d22fcce9830820d8",
+    "changedPixels": 26468,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 33175,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1486850,
+    "originalRGBA": "c4121153e02e097dff4d35623a4f7b557d48f817c27a460afbe88bcf845c58c7",
+    "correctedRGBA": "fefc417e97d23420beb80f501f67babeae99bb582018d4993782c395e9ecd515",
+    "patch": "patches/3148-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "8718b8fd0a93fe095fff4c436e7cd492f9267e7d0af71b2468a35fdbd9ace174",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3149,
+    "id": "capsule-corp-power-pack-2-ccpp10-blitz",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp10-blitz.webp",
+    "field": "downloadImage",
+    "source": "01d6ac801ac3b872cf4c02a38a247bfd043aba156256f57f60014a024458f067",
+    "final": "28c7fb000f1155410b950094f58e556010a39ecedd401580604cdb907b357233",
+    "changedPixels": 105952,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 105952,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 3880928,
+    "originalRGBA": "c529fba19a3719079281e10a517d175969db2b4b1188960d95a1cdf37ce12622",
+    "correctedRGBA": "162a639f7ea51948936013c387d76ce79aaa13c1507e5484f8038fee5a26e56a",
+    "patch": "patches/3149-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "582b62e5510d8bae48002a2aac86657c7c592325b674dd89903ca8e3c338ac96",
+    "changedBounds": [
+      30,
+      292,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3149,
+    "id": "capsule-corp-power-pack-2-ccpp10-blitz",
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp10-blitz.webp",
+    "field": "image",
+    "source": "b92df9f709ca2bb7892698a29386cd0027d92b45c4a8c7d8195dbb21edeb9fec",
+    "final": "7e26581c0fdb1a283e605c26d4b4332512fce141414e6afa4466e8de14ef6852",
+    "changedPixels": 26394,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 33641,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1359766,
+    "originalRGBA": "89ab5a66021d81d5ecc19ad32a8a015bb320d26728cfa62846477b00048237fe",
+    "correctedRGBA": "767b67e5df0c35c8f574a6a7f12c7b12b52a84114e9748115ab98dfa49776da9",
+    "patch": "patches/3149-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "53c5922f13225e6ce93b8408cda9dea174f542b2bc13e86a46c5db9a9d8a8d66",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3150,
+    "id": "capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush.webp",
+    "field": "downloadImage",
+    "source": "ac57dbf5cb2c8f3559e253ac89b2639a367a76af9c97f8aeea89f582a037cd18",
+    "final": "24ebcee2839e5bae58ea9695e4ea48df36be9fbebda6a95950c3a9a3bb5a11e0",
+    "changedPixels": 133344,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 133344,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5197028,
+    "originalRGBA": "d50fee59071cc22d61a9c78648be8790aaae0d9e1838bfad7a439f1e6fa24e37",
+    "correctedRGBA": "063028891723514ca280041da94aab85f7f9ff9e2072cc016f7fa99133527b76",
+    "patch": "patches/3150-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "0987f0f590bbe580006565305653979f695451cb767d0c621cc9bcc456297fa2",
+    "changedBounds": [
+      30,
+      292,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3150,
+    "id": "capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush",
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush.webp",
+    "field": "image",
+    "source": "61772de3844fac8fab573ad07d36b72b349549bf93f2176d2ff5bdb7cabcf915",
+    "final": "b0f53f1cf19f8361052d90d2a083e3f0a4cf1a3e30cc2a531fa5ff2f8fea2047",
+    "changedPixels": 33953,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 39180,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1691276,
+    "originalRGBA": "8600fb340130672da8449a8003bcd4dffe2cb34e345d896e4fd987bc9dcc3a00",
+    "correctedRGBA": "9fb1787e385e287abf0e6160e0ce9011152827d8d02dcf13abc458b6efde8023",
+    "patch": "patches/3150-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "c4d9c74c922a304fb88f6fc60f45cf7202f07ed2af5d3fd3269abd4ce32f743c",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3153,
+    "id": "capsule-corp-power-pack-2-cp17-bubbles",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-cp17-bubbles.webp",
+    "field": "downloadImage",
+    "source": "5570752d45136ead9e6f39f20948c5efe3d544625138a983c2642e5ff80b2172",
+    "final": "8591db64d08d10a1a5c9c79b6fa54ed2ecbaf07559ab3e04ec30650d289073a5",
+    "changedPixels": 428239,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 428239,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5018480,
+    "originalRGBA": "93a44cc0507d3eb564744222529f4fa4339eb006863e8b13f4ffb1c03e15cdf2",
+    "correctedRGBA": "0203805ed7264e86cb7016e4a91ea05b954846d00c8be0dcab26cbde32ff92b4",
+    "patch": "patches/3153-downloadImage.png",
+    "patchOrigin": [
+      1282,
+      292
+    ],
+    "patchSHA256": "9e64832845cf16d828ab12c826778c7662396e1af6bf055f4ea9e5cb2f24154c",
+    "changedBounds": [
+      1282,
+      292,
+      1626,
+      1702
+    ]
+  },
+  {
+    "index": 3153,
+    "id": "capsule-corp-power-pack-2-cp17-bubbles",
+    "path": "public/assets/cards/capsule-corp-power-pack-2-cp17-bubbles.webp",
+    "field": "image",
+    "source": "434215e4af724d2de14f1a7e97868e7c8da0f65d6832da0ed599c1bf8f29f43d",
+    "final": "b506b19915316c0da01be19e47d56252e7e38f14572c5176bbb3b475dccc699a",
+    "changedPixels": 107239,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 113654,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1553824,
+    "originalRGBA": "be88bc95be0eeefd823e54215001fa8d30d0e7b07a44a9bc112b5092abc2b9af",
+    "correctedRGBA": "0fbd228934ad39a4b1e54ee5f69f13a4536cb660e3cb92f44bb2529ef5043bef",
+    "patch": "patches/3153-image.png",
+    "patchOrigin": [
+      641,
+      146
+    ],
+    "patchSHA256": "bd2ccaffeb51ffc0fa76cf7340ec4975b8d643b9b837d87d6f4eefb8992a3f84",
+    "changedBounds": [
+      641,
+      146,
+      813,
+      851
+    ]
+  },
+  {
+    "index": 3167,
+    "id": "capsule-corp-power-pack-2-cp31-king-kai-the-mentor",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-cp31-king-kai-the-mentor.webp",
+    "field": "downloadImage",
+    "source": "123aa85820884212479f5d036e11df84ddb635e0abe05b619373e1d3559d0c16",
+    "final": "ca3adfae2c064841b51b326cb717c147a7f121f6f4e88bab1cc2f653c0b094cd",
+    "changedPixels": 467706,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 467706,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5037140,
+    "originalRGBA": "d022e899176533295d05651c3a981da14cf3350eccd280c5696e13a39c47931c",
+    "correctedRGBA": "2c5f8bee5662ae6df7bc3349806e68ba2a98d9d02df37021a113877cb3757b87",
+    "patch": "patches/3167-downloadImage.png",
+    "patchOrigin": [
+      1268,
+      292
+    ],
+    "patchSHA256": "a89075512b92f5674253efea9e894b3e37e495a8af108a61be8f8eee376a9f9c",
+    "changedBounds": [
+      1268,
+      292,
+      1626,
+      1702
+    ]
+  },
+  {
+    "index": 3167,
+    "id": "capsule-corp-power-pack-2-cp31-king-kai-the-mentor",
+    "path": "public/assets/cards/capsule-corp-power-pack-2-cp31-king-kai-the-mentor.webp",
+    "field": "image",
+    "source": "3a5014dedc67776bd063a1846ff08765fdec7965dc21448ed8ebbadc0c77432a",
+    "final": "b611e9b3029295469c22c2ad9f30f1a9cb851be90f748b9f5828f2280425afdb",
+    "changedPixels": 116908,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 123428,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1575940,
+    "originalRGBA": "71e8ff9c975dddac88fb9b2a18290d5c55ab143e204eb226a9453a3bb36883d2",
+    "correctedRGBA": "56ce316e7991b3e453773001c3b664cdfccd636bd683459af16fa3e8862778d1",
+    "patch": "patches/3167-image.png",
+    "patchOrigin": [
+      634,
+      146
+    ],
+    "patchSHA256": "e19d8cb6c9b5ba9d824c37ffb9b146c3d11b4c2e547c2cb52b0880a1fcc0ef05",
+    "changedBounds": [
+      634,
+      146,
+      813,
+      851
+    ]
+  },
+  {
+    "index": 3178,
+    "id": "collectors-club-cc3-homework-time",
+    "path": "public/assets/cards/downloads/collectors-club-cc3-homework-time.webp",
+    "field": "downloadImage",
+    "source": "026b2df9d7f0a4a2fd23eb6a38fc8903f9988109f9eaca931272e110ef07a3bc",
+    "final": "2763bad11856707746279cfb435d43d106adade6cb490f512e95a8f5182332d1",
+    "changedPixels": 11652,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 11652,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 3999872,
+    "originalRGBA": "d91dfeee9cb2a90829a3543e1a00cbe952d15fb3e23b8c64a940d6f14877a983",
+    "correctedRGBA": "c18495a8ac032cd8ac56657c749c406afce861d92afa8ad0afbfef32aa6015e7",
+    "patch": "patches/3178-downloadImage.png",
+    "patchOrigin": [
+      110,
+      292
+    ],
+    "patchSHA256": "7da8e795016932a2e43215555ba4f5acadf56a5e91e59ad76b43d1a8ec3a521f",
+    "changedBounds": [
+      110,
+      292,
+      2091,
+      433
+    ]
+  },
+  {
+    "index": 3178,
+    "id": "collectors-club-cc3-homework-time",
+    "path": "public/assets/cards/collectors-club-cc3-homework-time.webp",
+    "field": "image",
+    "source": "bcb8c09ec13dc41373c2c0afb20a6d2de5eca237c64c254bcfaa09c926f4f31f",
+    "final": "9d9b31e16f04c64291736740d1dbb7fb374bb616600778e34639edf26c9ce8e1",
+    "changedPixels": 3198,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 6228,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1362250,
+    "originalRGBA": "1f94a39e2143f44d3eb8aac5c4c8e92ecdd55ab8b4cca8eeb5efaee4ee1f46a2",
+    "correctedRGBA": "c4ad0d4f6f3e9c00c9070d4c5f859c823752fa0ebdd06994827e8ea4d6dd5896",
+    "patch": "patches/3178-image.png",
+    "patchOrigin": [
+      55,
+      146
+    ],
+    "patchSHA256": "da352951526c41df9780af5d03cfe55da45797a8799db636d4dbbeb4e45c178e",
+    "changedBounds": [
+      55,
+      146,
+      1046,
+      217
+    ]
+  },
+  {
+    "index": 3180,
+    "id": "collectors-club-cc5-piccolo-s-multiform",
+    "path": "public/assets/cards/downloads/collectors-club-cc5-piccolo-s-multiform.webp",
+    "field": "downloadImage",
+    "source": "3fa45e51af5d45381e41fc5afe5cf8cefad55088baeed12ac205b2d274fa0640",
+    "final": "ac79672fe7caa688163b5190bbb741c0f18cea35eca37d43bddfdb6f657f8106",
+    "changedPixels": 344579,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 344579,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4090130,
+    "originalRGBA": "d50db90adfda85f757fd630ba9cf9833aacb1417b2d832269c074e2348b17121",
+    "correctedRGBA": "5e56a1eb6d12611ece70657bab75e05b8a734aa68f0ef06be2584d12924641e5",
+    "patch": "patches/3180-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "ac561f437f492763cf04149f5991a638f9b9c79f83225b83a56a90e7dbbefc31",
+    "changedBounds": [
+      30,
+      292,
+      2091,
+      468
+    ]
+  },
+  {
+    "index": 3180,
+    "id": "collectors-club-cc5-piccolo-s-multiform",
+    "path": "public/assets/cards/collectors-club-cc5-piccolo-s-multiform.webp",
+    "field": "image",
+    "source": "3cb68082aacee1cd40d40a01aca72ad90935084eca63144aae063a8b68325025",
+    "final": "4a5823242fb134a4f7e97302cd51469c3accdc1fef9bb1c322f799639bce9d91",
+    "changedPixels": 86178,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 94355,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1408178,
+    "originalRGBA": "637147b39839987f97a4dec35483e0e8479b2fb099b87e3f82e07ca09da4cd9e",
+    "correctedRGBA": "11822c2dc0513b94d98270bdfdafbe5939b7ff996eee213df1fcbfdc0fee5a7b",
+    "patch": "patches/3180-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "ce8544507a2498dc1d737a1362c9dc58bf4282876cebe1f1170e7b033ac07532",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      234
+    ]
+  },
+  {
+    "index": 3181,
+    "id": "collectors-club-cc6-majin-funny-face",
+    "path": "public/assets/cards/downloads/collectors-club-cc6-majin-funny-face.webp",
+    "field": "downloadImage",
+    "source": "26e11c25dbf770eb74b819ecaaa2128105fcf1569c6c2c924ae5f59925d585bd",
+    "final": "3882bb9bee7485747b91425a0ba24f048891043e8d8e3908598048d2533da963",
+    "changedPixels": 363793,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 363793,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4189152,
+    "originalRGBA": "cc12546f66608dda1807d8ce9dfa1b1e9b85ddedd5c7cf72094d7df2b157ad25",
+    "correctedRGBA": "cdb5412b55fbd9baaa5f9e260adb210eb83c8b6c8af5e104dfdb1445bdd8d356",
+    "patch": "patches/3181-downloadImage.png",
+    "patchOrigin": [
+      30,
+      1523
+    ],
+    "patchSHA256": "d80815477ff8f83b5500de3c69bb9fd713e9e0552181164855462ef020358606",
+    "changedBounds": [
+      30,
+      1523,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3181,
+    "id": "collectors-club-cc6-majin-funny-face",
+    "path": "public/assets/cards/collectors-club-cc6-majin-funny-face.webp",
+    "field": "image",
+    "source": "69a8fe5c5074c2e022f02b22e08a3571e6901cb6522851411932370d6dd00c0c",
+    "final": "24000fb50102a4782d2ed29b3b55f5d4334ec53602dd74503c3c407de88a1353",
+    "changedPixels": 91243,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 95657,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1445098,
+    "originalRGBA": "c634e743a4bff183bfbd504c2c1f5140a59a7515283defe558941b5d7d941ca6",
+    "correctedRGBA": "796958bdbb63d12794316e2ac6cfcc568d38322d2c6b7c60276cf9ce64d6a1fe",
+    "patch": "patches/3181-image.png",
+    "patchOrigin": [
+      15,
+      761
+    ],
+    "patchSHA256": "a6ae1731f3823b6b0501e7b5fac7fe047e9c972ebf6ae1dd414a88c4333dfff8",
+    "changedBounds": [
+      15,
+      761,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3186,
+    "id": "collectors-tin-2-a-new-addition",
+    "path": "public/assets/cards/downloads/collectors-tin-2-a-new-addition.webp",
+    "field": "downloadImage",
+    "source": "bbf05e33fe2d887ff80ed0406bda0086912c8aa80ca44dac0dfc6dabe081c600",
+    "final": "5ce5bca7f21b4de979eccf79c0ebe5f6ab28b48bb3b0754d944fb79bc389f7ef",
+    "changedPixels": 110718,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 110718,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4783662,
+    "originalRGBA": "22c88238abd1b833653dfdfc5126ab530fbe3b072ca9f021e78f7cd0f4b41401",
+    "correctedRGBA": "6a25e44761d8580ccddbd6ba4cbb707d2bbde35f53cfd36163b35d7f836ac0e4",
+    "patch": "patches/3186-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "1767915d3377096412237da6a90f8de9e3be30c33df70919a5c8b20ffcff7156",
+    "changedBounds": [
+      30,
+      292,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3186,
+    "id": "collectors-tin-2-a-new-addition",
+    "path": "public/assets/cards/collectors-tin-2-a-new-addition.webp",
+    "field": "image",
+    "source": "4509a89c99cdeddccd0a9bf90dd9a2e5289ac69c14da06280bcf23344ac71631",
+    "final": "0e54f5a7e4d1dbaee298975c9833cf8f1f8fb7e25e20edf3ab6778e0350a8411",
+    "changedPixels": 27516,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 37370,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1606648,
+    "originalRGBA": "969e1296bac6dd8e9b137117a3fee13d3dcb49571685c53d465e60eb390ce57e",
+    "correctedRGBA": "0190c4e4b8f7dbc38bc62e544fb59710a067e98013fbd53fc5ed208e9950eacf",
+    "patch": "patches/3186-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "bc70ff464fd0d66e21dbd42f23e661510ea8c3166029f4ed7317afd9e8005cfa",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3187,
+    "id": "collectors-tin-3-pan-s-victory",
+    "path": "public/assets/cards/downloads/collectors-tin-3-pan-s-victory.webp",
+    "field": "downloadImage",
+    "source": "db29f732126896e545fa804bc60deafe6020f4d5709b4eb7762943eaf237876b",
+    "final": "8a362af7d312962c5347ae4a44ada880b2d04662def160fa22f1b7607a723c08",
+    "changedPixels": 115033,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 115033,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4356182,
+    "originalRGBA": "a2071bf8e7bb1306c17f89e87997a8903a213dfab1e1a999ae5b8ed00150e923",
+    "correctedRGBA": "f1789fb8c203d229246c9e1ebff3b9b03ba11d54c9a8d1253a371c27ddbb73fa",
+    "patch": "patches/3187-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "45d3deef6908e807ebd3d16463322d1cc72b12bd218eed09dd78dd18ff7a56fe",
+    "changedBounds": [
+      30,
+      292,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3187,
+    "id": "collectors-tin-3-pan-s-victory",
+    "path": "public/assets/cards/collectors-tin-3-pan-s-victory.webp",
+    "field": "image",
+    "source": "f83bfed3a731078bc65bc96703688815a1b09304974793a1fb9af7a501a5f347",
+    "final": "d2c67074e696dd140adeec4f25af3243a52020d078416879abb5de809e6e86fa",
+    "changedPixels": 28726,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 37509,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1489986,
+    "originalRGBA": "f4817f8d7a7030d94e71ee51a4be552304fb1ea9d534cab7fbf7672a888f97ed",
+    "correctedRGBA": "c7085d8b8c737216d50bcf334a92ac6801b26e62e50b775b1c8b0f721a150280",
+    "patch": "patches/3187-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "9d55259a50b6eb8802921d1546ff2d3a1f216cba8bc32940843717068eb99ec3",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3189,
+    "id": "colossal-redemption-cr1-mr-popo",
+    "path": "public/assets/cards/downloads/colossal-redemption-cr1-mr-popo.webp",
+    "field": "downloadImage",
+    "source": "b33e97fdc2db9d479d8e1d69040005ca627be875680c16000ec2dd1360cadb4e",
+    "final": "ab95d869fabd5602251990b19bf856c21526495d8d0b939bc69d308fd661f28d",
+    "changedPixels": 221893,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 221893,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4699258,
+    "originalRGBA": "cd363c1dfca1e56231bff6c7c78dd86923b6480a55f5e68a9f6e2aa32923c2eb",
+    "correctedRGBA": "4b88754687633bc3afd9fbfd00072ce063c61aa4a17e8f98b059e661f0951cb7",
+    "patch": "patches/3189-downloadImage.png",
+    "patchOrigin": [
+      30,
+      293
+    ],
+    "patchSHA256": "326f73e5cef3fb4753f3f5192efadd8dd1a708e39654758eccb29f2ac0fcb366",
+    "changedBounds": [
+      30,
+      293,
+      1625,
+      1596
+    ]
+  },
+  {
+    "index": 3189,
+    "id": "colossal-redemption-cr1-mr-popo",
+    "path": "public/assets/cards/colossal-redemption-cr1-mr-popo.webp",
+    "field": "image",
+    "source": "123215e0894fe8d6d4b408ca223548be170236931a13ab0f23be1b316dddf70b",
+    "final": "2dd7a8c4ea398d99639c68f7c65aa12fe2409e220710962888da0a3f5d19cf19",
+    "changedPixels": 55513,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 61218,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1479090,
+    "originalRGBA": "b255798b18548b450e2388e5c155c20ca96b7d3870e4cb4fce9bae70491518af",
+    "correctedRGBA": "60d2a65e6ece3dcac75a3f68d1612e0cbb24c60f9d2166b0faec6eaecb8a1c8e",
+    "patch": "patches/3189-image.png",
+    "patchOrigin": [
+      15,
+      147
+    ],
+    "patchSHA256": "c8e764ea60e34ec4460a87e146e79d6a42b88838b6c9c0eaa49ce105d860cd9c",
+    "changedBounds": [
+      15,
+      147,
+      813,
+      798
+    ]
+  },
+  {
+    "index": 3190,
+    "id": "colossal-redemption-cr2-mr-popo",
+    "path": "public/assets/cards/downloads/colossal-redemption-cr2-mr-popo.webp",
+    "field": "downloadImage",
+    "source": "ad4f54d6370ac74af873f41ffdec17048461991aa8fb6ee96bf9f1221bf4133b",
+    "final": "fd7e31eff371e7c8f7b06f00f4ffe2263da57cb13047a8ce7531e7bee1d71d94",
+    "changedPixels": 160236,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 160236,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4720220,
+    "originalRGBA": "bdbcc3bb1b74993c8def687e18eaa628760a4108ec5f861a3a13b6fb072b386f",
+    "correctedRGBA": "c070e30cbc353879ab9a726a670c148f56204d9388b13d0eff8e28b10b90c168",
+    "patch": "patches/3190-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "80ce6c47ba597c030d0aa072484d686ec549a0ac8210a620382e46f027072cb0",
+    "changedBounds": [
+      30,
+      292,
+      1625,
+      1197
+    ]
+  },
+  {
+    "index": 3190,
+    "id": "colossal-redemption-cr2-mr-popo",
+    "path": "public/assets/cards/colossal-redemption-cr2-mr-popo.webp",
+    "field": "image",
+    "source": "092530c463e40ed3cda803b04821e8dfb41153532e1f624035918f95a15f8b47",
+    "final": "f8f0ebc0f330c0ec33776e25410ee724d1979c113de2f0dd6da45c83c97be870",
+    "changedPixels": 40320,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 43681,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1489734,
+    "originalRGBA": "6d622e4309f4efd2f81e59909e93439bcb99046f366c1d901d7c1d9cd6200b1e",
+    "correctedRGBA": "91a6bfe4861a979541be2258f5b63549098f3df7954e4c1747a93a40a596f9b2",
+    "patch": "patches/3190-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "ecbb7dae4b13ab5d69762fcc90f0d4722445509d73964fe3a0d3009450bc37ab",
+    "changedBounds": [
+      15,
+      146,
+      813,
+      599
+    ]
+  },
+  {
+    "index": 3191,
+    "id": "colossal-redemption-cr3-mr-popo",
+    "path": "public/assets/cards/downloads/colossal-redemption-cr3-mr-popo.webp",
+    "field": "downloadImage",
+    "source": "e6c7ee9cc158d19aa0d2c4707bbddeddeb9ae098b2f081212dcdd4d3e468ac7c",
+    "final": "4cb5397ca2ca60251d1f03d549d06ecf570d644c4d9d7a74b2babd45c16c23c7",
+    "changedPixels": 54482,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 54482,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4465940,
+    "originalRGBA": "d88d63b59421cf6bedf439f3816437dd55b1128c395a40f00b36862b4494f04e",
+    "correctedRGBA": "41d419f14eb24f368ce8ad8fef1521343594f22372cae48998b4964b36af16f5",
+    "patch": "patches/3191-downloadImage.png",
+    "patchOrigin": [
+      30,
+      1303
+    ],
+    "patchSHA256": "165f25bac7c7d7970eebfd4ecfea0aabda3576017ca81d02ab97c8934c8bc66f",
+    "changedBounds": [
+      30,
+      1303,
+      1625,
+      1702
+    ]
+  },
+  {
+    "index": 3191,
+    "id": "colossal-redemption-cr3-mr-popo",
+    "path": "public/assets/cards/colossal-redemption-cr3-mr-popo.webp",
+    "field": "image",
+    "source": "cfe715a36d891fcf342de2e81b3392c928e2fd866367b118df64f3e1f8429d41",
+    "final": "f9e880f52ff16950fe38d16f3051e4fa405119da3b629b15b904eff1e9437c59",
+    "changedPixels": 13770,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 14993,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1406422,
+    "originalRGBA": "554b7fcccf2260e2de8536cb33cb612aa047bda79e04ab72be499d43782e6b8b",
+    "correctedRGBA": "9987397dc671df3a0b9eebe2c2c9220a1ddc185177c2debe111b3e6f9919052a",
+    "patch": "patches/3191-image.png",
+    "patchOrigin": [
+      15,
+      651
+    ],
+    "patchSHA256": "7304aaf2d4d72dc5bf97a9ac8a6adb22fbed2eeaf57e508bfc802b648ced4fae",
+    "changedBounds": [
+      15,
+      651,
+      813,
+      851
+    ]
+  },
+  {
+    "index": 3194,
+    "id": "colossal-redemption-cr6-frieza-s-daunting-bombardment",
+    "path": "public/assets/cards/downloads/colossal-redemption-cr6-frieza-s-daunting-bombardment.webp",
+    "field": "downloadImage",
+    "source": "900912609a8197e80ec8e912696860d5e287e0bdc2ae1c6b1ddfdbe495ae32fc",
+    "final": "b26420b7690fc0ef1c81f46980759cc0b1c81d26184885c8aceb3fa4cb17d1a5",
+    "changedPixels": 174866,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 174866,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4945004,
+    "originalRGBA": "2b1031b5418b3083038da50ceb2401fda2071da2dd3e687956a1f1e8d9c97a28",
+    "correctedRGBA": "d82e1fa0ca14bef8a12a2fd279b05d4f38761b10db0cbbaea5140a0028894ede",
+    "patch": "patches/3194-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "ef10212cba638c2009a8b647e0041f3e3d9871f25aba6c7b78d899939d7c89fe",
+    "changedBounds": [
+      30,
+      292,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3194,
+    "id": "colossal-redemption-cr6-frieza-s-daunting-bombardment",
+    "path": "public/assets/cards/colossal-redemption-cr6-frieza-s-daunting-bombardment.webp",
+    "field": "image",
+    "source": "febbae2c80ac9fd389cc646e24a1782c8863bf9cb273e91e54dfc2ba4a07f010",
+    "final": "9b484e0ccfc927a88eed46b2e04598e021ab7187d00cda8662066e266da87dc7",
+    "changedPixels": 44125,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 49891,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1652028,
+    "originalRGBA": "0079a2bbefa55819fb8cfca1ea42e673664a6df260edd0ec55d479c9153fc891",
+    "correctedRGBA": "703c1e650add86a3690a350aaad74bb4db2e5c827d4f173d6a51dba9a0fe7559",
+    "patch": "patches/3194-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "ecf44290e44f2507991f642b1346aac161b9c7ecc9d27095875b70f3e53592d3",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3195,
+    "id": "colossal-redemption-cr7-interview-with-the-green-guy",
+    "path": "public/assets/cards/downloads/colossal-redemption-cr7-interview-with-the-green-guy.webp",
+    "field": "downloadImage",
+    "source": "466378daf1901a819008bf81f196f3d9bd058e2df329b7d0aa3c30c429b645b6",
+    "final": "b861f1ce6cf54e8997bb1d18b68d2c05e51ee6bfffb6aedda54129f5b87d9cb7",
+    "changedPixels": 192706,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 192706,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4345236,
+    "originalRGBA": "d14f65c21abaca47a68757fb9c71a39f9780cbbff10757ed3aed2851bf7a28aa",
+    "correctedRGBA": "f39ca0be1ed92b8ec34d6bee35fb0fdf420e470c916dc81ff9b4dc63c747177e",
+    "patch": "patches/3195-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "109f6afcbc26768985b8f434aeec14fb814a219b1ecd0fa0f5606614c8046021",
+    "changedBounds": [
+      30,
+      292,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3195,
+    "id": "colossal-redemption-cr7-interview-with-the-green-guy",
+    "path": "public/assets/cards/colossal-redemption-cr7-interview-with-the-green-guy.webp",
+    "field": "image",
+    "source": "e0a22b9c27a441af9dc85ed43c9e8a70922e469f557794a39813fcea00872543",
+    "final": "0bf4ae951a28e69a60de8c6d78be7a784fbbae8d2368dd7ea08ec6b3ea86cc14",
+    "changedPixels": 48261,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 56196,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1482762,
+    "originalRGBA": "fff584d524a72429edd8374cc99eade98f76564072da8b0fbc4969b6a73bb2db",
+    "correctedRGBA": "eb3e68472fca46b648e8a3142a3f90a73b46dab3444ed2334ca3e53e20dfaec1",
+    "patch": "patches/3195-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "899c2730a1a53bc85bc00140781c233bc8d9fb000b109dd7a2de8c7aff8d0d67",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3197,
+    "id": "colossal-redemption-cr9-gotenks-potential",
+    "path": "public/assets/cards/downloads/colossal-redemption-cr9-gotenks-potential.webp",
+    "field": "downloadImage",
+    "source": "98b8e7d432c324246219dbcfb380f06942b2e1a84b2f47c82c37769ecea39cd2",
+    "final": "2907c30cf5c75ad15a680f5548da57cef9e6c6169731963576ce3283eee65fb3",
+    "changedPixels": 133254,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 133254,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4594970,
+    "originalRGBA": "3e40b5f1164268997d5c2c23572ee13697925931732bf2428a7925ee9b573d79",
+    "correctedRGBA": "1450dfcdebe1de188da74edd249bd8528b32961313ba22691be412442c12bee5",
+    "patch": "patches/3197-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "d77673299b9df1cd22b9cc09084bdbdfdf91ff32df30c2eda7d474c67dbbfdb3",
+    "changedBounds": [
+      30,
+      292,
+      2091,
+      1702
+    ]
+  },
+  {
+    "index": 3197,
+    "id": "colossal-redemption-cr9-gotenks-potential",
+    "path": "public/assets/cards/colossal-redemption-cr9-gotenks-potential.webp",
+    "field": "image",
+    "source": "dc840ed9cc88111d4c2145f36ed3be5baee1745a9b8b4b5fef152cae431efe87",
+    "final": "6e2cda21c8137f1769321e4f20ee4e1d1821b6caf7f360dddf1d3b7aa548f1d9",
+    "changedPixels": 33763,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 39036,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1549772,
+    "originalRGBA": "1176e114d5a2376dceeeddbd51c13761c0ff839459df9c2c51e40b835257007a",
+    "correctedRGBA": "77e4dcd5e6a4b47ac6c478f430a94e48f57ada13f02a8a42c63e5d57fe5048b5",
+    "patch": "patches/3197-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "664a3fbb85dc6281edc7f62f79222c1c0a4f6bdfae5352dc1344ae030ca83349",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  }
+]

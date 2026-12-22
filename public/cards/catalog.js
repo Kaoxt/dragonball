@@ -113400,8 +113400,8 @@ export const catalog = [
       "Z",
       "Z"
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-2-cp31-king-kai-the-mentor.webp?v=3a5014dedc67",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-cp31-king-kai-the-mentor.webp?v=123aa8582088"
+    "image": "/assets/cards/capsule-corp-power-pack-2-cp31-king-kai-the-mentor.webp?v=b611e9b30292",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-cp31-king-kai-the-mentor.webp?v=ca3adfae2c06"
   },
   {
     "id": "capsule-corp-power-pack-2-ccpp1-namekian-healing",
@@ -113430,8 +113430,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp1-namekian-healing.webp?v=1295519e623c",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp1-namekian-healing.webp?v=02407e480d3c"
+    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp1-namekian-healing.webp?v=0326b72d397c",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp1-namekian-healing.webp?v=0a2a4c815915"
   },
   {
     "id": "capsule-corp-power-pack-2-ccpp2-saiyan-conservation",
@@ -113494,8 +113494,8 @@ export const catalog = [
     },
     "banishAfterUse": true,
     "formatRestriction": "Tuff Enuff only",
-    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp3-anger-management.webp?v=eb1d71a8ab22",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp3-anger-management.webp?v=ee0a98f145f1"
+    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp3-anger-management.webp?v=705a00d0d408",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp3-anger-management.webp?v=27fc6ebdedb2"
   },
   {
     "id": "capsule-corp-power-pack-2-ccpp4-reserves",
@@ -113525,8 +113525,8 @@ export const catalog = [
       "card_specific_clarifications": []
     },
     "banishAfterUse": true,
-    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp4-reserves.webp?v=4101673837f6",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp4-reserves.webp?v=a232ce92d195"
+    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp4-reserves.webp?v=2ddf6dd2d1d8",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp4-reserves.webp?v=95779a05075f"
   },
   {
     "id": "capsule-corp-power-pack-2-ccpp5-unpredictable",
@@ -113585,8 +113585,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp6-black-thought-focus.webp?v=937bd23366c3",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp6-black-thought-focus.webp?v=1963dfdc5667"
+    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp6-black-thought-focus.webp?v=6035d57838e3",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp6-black-thought-focus.webp?v=7a1577d411a3"
   },
   {
     "id": "capsule-corp-power-pack-2-ccpp7-red-arm-cannon",
@@ -113621,8 +113621,8 @@ export const catalog = [
       "life_cards": "3 +X",
       "stages": null
     },
-    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp7-red-arm-cannon.webp?v=f5a303d3d09d",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp7-red-arm-cannon.webp?v=d94359bca99b"
+    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp7-red-arm-cannon.webp?v=8dbeb1f6a695",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp7-red-arm-cannon.webp?v=487002195b03"
   },
   {
     "id": "capsule-corp-power-pack-2-ccpp8-s-guard-crush",
@@ -113658,8 +113658,8 @@ export const catalog = [
         "modifier": 3
       }
     },
-    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp8-s-guard-crush.webp?v=6929c4f48ea2",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp8-s-guard-crush.webp?v=e334e59c0e52"
+    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp8-s-guard-crush.webp?v=a10d797cf16d",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp8-s-guard-crush.webp?v=7f535742c377"
   },
   {
     "id": "capsule-corp-power-pack-2-ccpp9-momentum",
@@ -113688,8 +113688,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp9-momentum.webp?v=2abecd3aa19f",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp9-momentum.webp?v=bc3987fe462f"
+    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp9-momentum.webp?v=f9c5bf5e5c41",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp9-momentum.webp?v=e7b15783caa1"
   },
   {
     "id": "capsule-corp-power-pack-2-ccpp10-blitz",
@@ -113718,8 +113718,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp10-blitz.webp?v=b92df9f709ca",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp10-blitz.webp?v=01d6ac801ac3"
+    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp10-blitz.webp?v=7e26581c0fdb",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp10-blitz.webp?v=28c7fb000f11"
   },
   {
     "id": "capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush",
@@ -113757,8 +113757,8 @@ export const catalog = [
     },
     "banishAfterUse": true,
     "formatRestriction": "Tuff Enuff only",
-    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush.webp?v=61772de3844f",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush.webp?v=ac57dbf5cb2c"
+    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush.webp?v=b0f53f1cf19f",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush.webp?v=24ebcee2839e"
   },
   {
     "id": "capsule-corp-power-pack-2-ccpp12-a-helping-hand",
@@ -113892,8 +113892,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/collectors-club-cc3-homework-time.webp?v=bcb8c09ec13d",
-    "downloadImage": "/assets/cards/downloads/collectors-club-cc3-homework-time.webp?v=026b2df9d7f0"
+    "image": "/assets/cards/collectors-club-cc3-homework-time.webp?v=9d9b31e16f04",
+    "downloadImage": "/assets/cards/downloads/collectors-club-cc3-homework-time.webp?v=2763bad11856"
   },
   {
     "id": "collectors-club-cc4-impressive-power",
@@ -113956,8 +113956,8 @@ export const catalog = [
     },
     "banishAfterUse": true,
     "restriction": "Piccolo only.",
-    "image": "/assets/cards/collectors-club-cc5-piccolo-s-multiform.webp?v=3cb68082aace",
-    "downloadImage": "/assets/cards/downloads/collectors-club-cc5-piccolo-s-multiform.webp?v=3fa45e51af5d"
+    "image": "/assets/cards/collectors-club-cc5-piccolo-s-multiform.webp?v=4a5823242fb1",
+    "downloadImage": "/assets/cards/downloads/collectors-club-cc5-piccolo-s-multiform.webp?v=ac79672fe7ca"
   },
   {
     "id": "collectors-club-cc6-majin-funny-face",
@@ -113988,8 +113988,8 @@ export const catalog = [
         "The changed triggers apply for the rest of Combat."
       ]
     },
-    "image": "/assets/cards/collectors-club-cc6-majin-funny-face.webp?v=69a8fe5c5074",
-    "downloadImage": "/assets/cards/downloads/collectors-club-cc6-majin-funny-face.webp?v=26e11c25dbf7"
+    "image": "/assets/cards/collectors-club-cc6-majin-funny-face.webp?v=24000fb50102",
+    "downloadImage": "/assets/cards/downloads/collectors-club-cc6-majin-funny-face.webp?v=3882bb9bee74"
   },
   {
     "id": "collectors-club-cc7-unbelievable-strength",
@@ -114147,8 +114147,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/collectors-tin-2-a-new-addition.webp?v=4509a89c99cd",
-    "downloadImage": "/assets/cards/downloads/collectors-tin-2-a-new-addition.webp?v=bbf05e33fe2d"
+    "image": "/assets/cards/collectors-tin-2-a-new-addition.webp?v=0e54f5a7e4d1",
+    "downloadImage": "/assets/cards/downloads/collectors-tin-2-a-new-addition.webp?v=5ce5bca7f21b"
   },
   {
     "id": "collectors-tin-3-pan-s-victory",
@@ -114178,8 +114178,8 @@ export const catalog = [
       "card_specific_clarifications": []
     },
     "banishAfterUse": true,
-    "image": "/assets/cards/collectors-tin-3-pan-s-victory.webp?v=f83bfed3a731",
-    "downloadImage": "/assets/cards/downloads/collectors-tin-3-pan-s-victory.webp?v=db29f7321268"
+    "image": "/assets/cards/collectors-tin-3-pan-s-victory.webp?v=d2c67074e696",
+    "downloadImage": "/assets/cards/downloads/collectors-tin-3-pan-s-victory.webp?v=8a362af7d312"
   },
   {
     "id": "collectors-tin-4-jawbreaker-hail-storm",
@@ -114275,8 +114275,8 @@ export const catalog = [
       "Z",
       "Z"
     ],
-    "image": "/assets/cards/colossal-redemption-cr1-mr-popo.webp?v=123215e0894f",
-    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr1-mr-popo.webp?v=b33e97fdc2db"
+    "image": "/assets/cards/colossal-redemption-cr1-mr-popo.webp?v=2dd7a8c4ea39",
+    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr1-mr-popo.webp?v=ab95d869fabd"
   },
   {
     "id": "colossal-redemption-cr2-mr-popo",
@@ -114335,8 +114335,8 @@ export const catalog = [
       "Z",
       "Z"
     ],
-    "image": "/assets/cards/colossal-redemption-cr2-mr-popo.webp?v=092530c463e4",
-    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr2-mr-popo.webp?v=ad4f54d6370a"
+    "image": "/assets/cards/colossal-redemption-cr2-mr-popo.webp?v=f8f0ebc0f330",
+    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr2-mr-popo.webp?v=fd7e31eff371"
   },
   {
     "id": "colossal-redemption-cr3-mr-popo",
@@ -114395,8 +114395,8 @@ export const catalog = [
       "Z",
       "Z"
     ],
-    "image": "/assets/cards/colossal-redemption-cr3-mr-popo.webp?v=cfe715a36d89",
-    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr3-mr-popo.webp?v=e6c7ee9cc158"
+    "image": "/assets/cards/colossal-redemption-cr3-mr-popo.webp?v=f9e880f52ff1",
+    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr3-mr-popo.webp?v=4cb5397ca2ca"
   },
   {
     "id": "colossal-redemption-cr4-rescuing-drill",
@@ -114490,8 +114490,8 @@ export const catalog = [
       "stages": null
     },
     "banishAfterUse": true,
-    "image": "/assets/cards/colossal-redemption-cr6-frieza-s-daunting-bombardment.webp?v=febbae2c80ac",
-    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr6-frieza-s-daunting-bombardment.webp?v=900912609a81"
+    "image": "/assets/cards/colossal-redemption-cr6-frieza-s-daunting-bombardment.webp?v=9b484e0ccfc9",
+    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr6-frieza-s-daunting-bombardment.webp?v=b26420b7690f"
   },
   {
     "id": "colossal-redemption-cr7-interview-with-the-green-guy",
@@ -114521,8 +114521,8 @@ export const catalog = [
       "card_specific_clarifications": []
     },
     "banishAfterUse": true,
-    "image": "/assets/cards/colossal-redemption-cr7-interview-with-the-green-guy.webp?v=e0a22b9c27a4",
-    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr7-interview-with-the-green-guy.webp?v=466378daf190"
+    "image": "/assets/cards/colossal-redemption-cr7-interview-with-the-green-guy.webp?v=0bf4ae951a28",
+    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr7-interview-with-the-green-guy.webp?v=b861f1ce6cf5"
   },
   {
     "id": "colossal-redemption-cr8-deleted",
@@ -114590,8 +114590,8 @@ export const catalog = [
       "card_specific_clarifications": []
     },
     "banishAfterUse": true,
-    "image": "/assets/cards/colossal-redemption-cr9-gotenks-potential.webp?v=dc840ed9cc88",
-    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr9-gotenks-potential.webp?v=98b8e7d432c3"
+    "image": "/assets/cards/colossal-redemption-cr9-gotenks-potential.webp?v=6e2cda21c813",
+    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr9-gotenks-potential.webp?v=2907c30cf5c7"
   },
   {
     "id": "colossal-redemption-cr10-nagging-drill",
@@ -118130,8 +118130,8 @@ export const catalog = [
       500,
       550
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-1-cp8-master-roshi.webp?v=b67d040fe23b",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp8-master-roshi.webp?v=7d20f54eb3d6"
+    "image": "/assets/cards/capsule-corp-power-pack-1-cp8-master-roshi.webp?v=c372f199eeaa",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp8-master-roshi.webp?v=29d78da4cfea"
   },
   {
     "id": "capsule-corp-power-pack-1-cp9-master-roshi",
@@ -118315,8 +118315,8 @@ export const catalog = [
       1625000,
       1700000
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-1-cp11-future-gohan.webp?v=9884c9325332",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp11-future-gohan.webp?v=1c876af1c98a"
+    "image": "/assets/cards/capsule-corp-power-pack-1-cp11-future-gohan.webp?v=0d9e91477cd9",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp11-future-gohan.webp?v=b2a90a4f8795"
   },
   {
     "id": "capsule-corp-power-pack-1-cp12-future-gohan",
@@ -118437,8 +118437,8 @@ export const catalog = [
       325000,
       345000
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-1-cp13-ginyu-force.webp?v=c60d52d2027c",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp13-ginyu-force.webp?v=47740356c09e"
+    "image": "/assets/cards/capsule-corp-power-pack-1-cp13-ginyu-force.webp?v=5f98b7e24314",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp13-ginyu-force.webp?v=3d9ff4b9f288"
   },
   {
     "id": "capsule-corp-power-pack-1-cp14-ginyu-force",
@@ -118687,8 +118687,8 @@ export const catalog = [
       1800,
       2000
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-2-cp17-bubbles.webp?v=434215e4af72",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-cp17-bubbles.webp?v=5570752d4513"
+    "image": "/assets/cards/capsule-corp-power-pack-2-cp17-bubbles.webp?v=b506b1991531",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-cp17-bubbles.webp?v=8591db64d08d"
   },
   {
     "id": "capsule-corp-power-pack-2-cp18-bubbles",

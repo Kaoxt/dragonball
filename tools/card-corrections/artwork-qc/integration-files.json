@@ -354,7 +354,7 @@
     "before_file": "tools/card-corrections/artwork-qc/batches/A/before/public/cards/catalog.js.gz",
     "before_encoding": "gzip",
     "before_sha256": "c0c2b1539dce77f29b8d0137a06752277f9c4a6732e6a57eb8d960e88629e6ce",
-    "after_sha256": "e046f621d17e8d9ec61275c22d838fbfccbf8155aa3a89dad359adc08ee282c6"
+    "after_sha256": "e3014cf4e2f253c1b54b291991fb310cdffc8e5fffe8972d7dcf3d8dd58bd66f"
   },
   {
     "path": "public/ultra-rare-profiles.js",
@@ -12080,5 +12080,355 @@
     "before_encoding": "raw",
     "before_sha256": "21fb9696f05ee87fa2309bf579f16286a49784c5104e424fcc74e31a8aa69223",
     "after_sha256": "c0d68f07d6c6e692ceefad4f309cf26183f911a3405d08271bd0c7daf7e08d26"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp8-master-roshi.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-1-cp8-master-roshi.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7d20f54eb3d6ff7902b623feff87a4bd68795cc460631ef11425fa94ec730e9f",
+    "after_sha256": "29d78da4cfea224f5cdb8b90b5c177960d38f5557961e6cb09252f45dcece127"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp8-master-roshi.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-1-cp8-master-roshi.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b67d040fe23b6ca2c808c2da20c2b64d24a0750ce62c7732e5fc3af6dcee7861",
+    "after_sha256": "c372f199eeaa1c51336a391321c0ba2f00dea05575228b54eb97a6e7a8c3b836"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp11-future-gohan.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-1-cp11-future-gohan.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1c876af1c98a58d6f038a5a718d585abe8b8d5e6eb8fb0ea3c93c367f5a71ed8",
+    "after_sha256": "b2a90a4f8795ebcd99f6665c3368558ec64bf4e3cda7f009e5f8e6b200ac4f5a"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp11-future-gohan.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-1-cp11-future-gohan.webp",
+    "before_encoding": "raw",
+    "before_sha256": "9884c9325332644f670e5c02d4f76c9f0eeae2186ddeb92df84880b9c32f42a3",
+    "after_sha256": "0d9e91477cd997808969e4d8688d66c25e76e3d4c3eee27e771d3fa1252db502"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp13-ginyu-force.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-1-cp13-ginyu-force.webp",
+    "before_encoding": "raw",
+    "before_sha256": "47740356c09ebf1784b74cd841d79433ef112572763e31feba6d7bfc2d52f7e7",
+    "after_sha256": "3d9ff4b9f28833033917088a3dad18b64f646c5e4d27bad4734f4888f60f4f32"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp13-ginyu-force.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-1-cp13-ginyu-force.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c60d52d2027cd139ce6c1480658f11a0d81b6238448f5c95ace7666f34ca330c",
+    "after_sha256": "5f98b7e24314b0e3cfb9a1ee8a6a85547f6158ce182a623e93a3d6343a7f0d4c"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp1-namekian-healing.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp1-namekian-healing.webp",
+    "before_encoding": "raw",
+    "before_sha256": "02407e480d3caa356ac61f84c9b368d5133ca3ab7eaf970d5243e0e7a8cec75d",
+    "after_sha256": "0a2a4c8159155b7e3053135dde7913668280eb781e5c252d618f41287f102ad4"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp1-namekian-healing.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-2-ccpp1-namekian-healing.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1295519e623c09aab41250459443bc11d7fad7d26a75c1483036d5bb10b9205f",
+    "after_sha256": "0326b72d397c45eb166040e1f17ad22885e49baa3046de3c1de122429278e862"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp3-anger-management.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp3-anger-management.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ee0a98f145f161c30582801d8062e754d97f657c8bdc7026f252c1e0c32901b8",
+    "after_sha256": "27fc6ebdedb2340102026372cd04dde72f0dd3e634e5726cb9e4404ff7b32e40"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp3-anger-management.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-2-ccpp3-anger-management.webp",
+    "before_encoding": "raw",
+    "before_sha256": "eb1d71a8ab22a76cdcb00bc124a50a5509cbbf45b5c20af76810217707f29e3c",
+    "after_sha256": "705a00d0d408ed1f0908495f08f60a59e394cfcdc5a90ebfc75afb85c57936c1"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp4-reserves.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp4-reserves.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a232ce92d195cea41e5b0a0c1cdef2a3ca5d68dc1deede19482880065794fade",
+    "after_sha256": "95779a05075f97766947a0e4c6a9823e028bdf7786c443080cae279f16262983"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp4-reserves.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-2-ccpp4-reserves.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4101673837f635008e93417d021dfa36310453685292f29858fab574f2841143",
+    "after_sha256": "2ddf6dd2d1d8e5b1af46b5aea64ff05f8c7a4072ad5e084328f68e7ff4cf5856"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp6-black-thought-focus.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp6-black-thought-focus.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1963dfdc566711e2dd56bd689518e374d9bc2763883abe91e7f81f610de18d91",
+    "after_sha256": "7a1577d411a34daf1f3775f9ffc5cf2e2abbc71a42a563c798316d54700fba3d"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp6-black-thought-focus.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-2-ccpp6-black-thought-focus.webp",
+    "before_encoding": "raw",
+    "before_sha256": "937bd23366c3f47d1e2abf96e2202fae67a684d96c4104156b66ba814fb5df1a",
+    "after_sha256": "6035d57838e3900377dad8c6635f7ed53b455d9f0b1c51deec343189de59907b"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp7-red-arm-cannon.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp7-red-arm-cannon.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d94359bca99b8893a7b5add3d233e7450cd2457daea9e01c56b5a8682443d5dc",
+    "after_sha256": "487002195b032d3c364cfd43d71536b2514897d6a80b0a350540f01ed8cd78ec"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp7-red-arm-cannon.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-2-ccpp7-red-arm-cannon.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f5a303d3d09d950430072c88a2c607a7582438f509523af408bdf206d3242e82",
+    "after_sha256": "8dbeb1f6a69520876ae39d0f728c59fbd98ed54baefa06a90a4fec0321d3339b"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp8-s-guard-crush.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp8-s-guard-crush.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e334e59c0e5274c2029cd74ba535dd7abb55bd709d6398d86c1d46f1bf731b8d",
+    "after_sha256": "7f535742c377324c3e39e4ea10cc1c621cdd3463342c69dac17bba6efda4ceb0"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp8-s-guard-crush.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-2-ccpp8-s-guard-crush.webp",
+    "before_encoding": "raw",
+    "before_sha256": "6929c4f48ea211d9c068f72582e7e4432c883159f83e78e0ed653611b3b53ede",
+    "after_sha256": "a10d797cf16d617bb7aa51ee01191072716ab38398643b42c80c873663d44e87"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp9-momentum.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp9-momentum.webp",
+    "before_encoding": "raw",
+    "before_sha256": "bc3987fe462f22cf97c3a14e0d48b73d86d6db7fab0d8dddd1556669e61e188a",
+    "after_sha256": "e7b15783caa17e766c26cad3f3f93415c6413c309b582e935825ec1bbd6d9bd6"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp9-momentum.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-2-ccpp9-momentum.webp",
+    "before_encoding": "raw",
+    "before_sha256": "2abecd3aa19f5a6c3fa27edb92591f0b3860d3936fe8606f9940af9f04cede2b",
+    "after_sha256": "f9c5bf5e5c411358f6b55a5d314ab1d76ec43948741c59f1d22fcce9830820d8"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp10-blitz.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp10-blitz.webp",
+    "before_encoding": "raw",
+    "before_sha256": "01d6ac801ac3b872cf4c02a38a247bfd043aba156256f57f60014a024458f067",
+    "after_sha256": "28c7fb000f1155410b950094f58e556010a39ecedd401580604cdb907b357233"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp10-blitz.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-2-ccpp10-blitz.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b92df9f709ca2bb7892698a29386cd0027d92b45c4a8c7d8195dbb21edeb9fec",
+    "after_sha256": "7e26581c0fdb1a283e605c26d4b4332512fce141414e6afa4466e8de14ef6852"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ac57dbf5cb2c8f3559e253ac89b2639a367a76af9c97f8aeea89f582a037cd18",
+    "after_sha256": "24ebcee2839e5bae58ea9695e4ea48df36be9fbebda6a95950c3a9a3bb5a11e0"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush.webp",
+    "before_encoding": "raw",
+    "before_sha256": "61772de3844fac8fab573ad07d36b72b349549bf93f2176d2ff5bdb7cabcf915",
+    "after_sha256": "b0f53f1cf19f8361052d90d2a083e3f0a4cf1a3e30cc2a531fa5ff2f8fea2047"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-cp17-bubbles.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-2-cp17-bubbles.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5570752d45136ead9e6f39f20948c5efe3d544625138a983c2642e5ff80b2172",
+    "after_sha256": "8591db64d08d10a1a5c9c79b6fa54ed2ecbaf07559ab3e04ec30650d289073a5"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-2-cp17-bubbles.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-2-cp17-bubbles.webp",
+    "before_encoding": "raw",
+    "before_sha256": "434215e4af724d2de14f1a7e97868e7c8da0f65d6832da0ed599c1bf8f29f43d",
+    "after_sha256": "b506b19915316c0da01be19e47d56252e7e38f14572c5176bbb3b475dccc699a"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-cp31-king-kai-the-mentor.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-2-cp31-king-kai-the-mentor.webp",
+    "before_encoding": "raw",
+    "before_sha256": "123aa85820884212479f5d036e11df84ddb635e0abe05b619373e1d3559d0c16",
+    "after_sha256": "ca3adfae2c064841b51b326cb717c147a7f121f6f4e88bab1cc2f653c0b094cd"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-2-cp31-king-kai-the-mentor.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-2-cp31-king-kai-the-mentor.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3a5014dedc67776bd063a1846ff08765fdec7965dc21448ed8ebbadc0c77432a",
+    "after_sha256": "b611e9b3029295469c22c2ad9f30f1a9cb851be90f748b9f5828f2280425afdb"
+  },
+  {
+    "path": "public/assets/cards/downloads/collectors-club-cc3-homework-time.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/collectors-club-cc3-homework-time.webp",
+    "before_encoding": "raw",
+    "before_sha256": "026b2df9d7f0a4a2fd23eb6a38fc8903f9988109f9eaca931272e110ef07a3bc",
+    "after_sha256": "2763bad11856707746279cfb435d43d106adade6cb490f512e95a8f5182332d1"
+  },
+  {
+    "path": "public/assets/cards/collectors-club-cc3-homework-time.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/collectors-club-cc3-homework-time.webp",
+    "before_encoding": "raw",
+    "before_sha256": "bcb8c09ec13dc41373c2c0afb20a6d2de5eca237c64c254bcfaa09c926f4f31f",
+    "after_sha256": "9d9b31e16f04c64291736740d1dbb7fb374bb616600778e34639edf26c9ce8e1"
+  },
+  {
+    "path": "public/assets/cards/downloads/collectors-club-cc5-piccolo-s-multiform.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/collectors-club-cc5-piccolo-s-multiform.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3fa45e51af5d45381e41fc5afe5cf8cefad55088baeed12ac205b2d274fa0640",
+    "after_sha256": "ac79672fe7caa688163b5190bbb741c0f18cea35eca37d43bddfdb6f657f8106"
+  },
+  {
+    "path": "public/assets/cards/collectors-club-cc5-piccolo-s-multiform.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/collectors-club-cc5-piccolo-s-multiform.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3cb68082aacee1cd40d40a01aca72ad90935084eca63144aae063a8b68325025",
+    "after_sha256": "4a5823242fb134a4f7e97302cd51469c3accdc1fef9bb1c322f799639bce9d91"
+  },
+  {
+    "path": "public/assets/cards/downloads/collectors-club-cc6-majin-funny-face.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/collectors-club-cc6-majin-funny-face.webp",
+    "before_encoding": "raw",
+    "before_sha256": "26e11c25dbf770eb74b819ecaaa2128105fcf1569c6c2c924ae5f59925d585bd",
+    "after_sha256": "3882bb9bee7485747b91425a0ba24f048891043e8d8e3908598048d2533da963"
+  },
+  {
+    "path": "public/assets/cards/collectors-club-cc6-majin-funny-face.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/collectors-club-cc6-majin-funny-face.webp",
+    "before_encoding": "raw",
+    "before_sha256": "69a8fe5c5074c2e022f02b22e08a3571e6901cb6522851411932370d6dd00c0c",
+    "after_sha256": "24000fb50102a4782d2ed29b3b55f5d4334ec53602dd74503c3c407de88a1353"
+  },
+  {
+    "path": "public/assets/cards/downloads/collectors-tin-2-a-new-addition.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/collectors-tin-2-a-new-addition.webp",
+    "before_encoding": "raw",
+    "before_sha256": "bbf05e33fe2d887ff80ed0406bda0086912c8aa80ca44dac0dfc6dabe081c600",
+    "after_sha256": "5ce5bca7f21b4de979eccf79c0ebe5f6ab28b48bb3b0754d944fb79bc389f7ef"
+  },
+  {
+    "path": "public/assets/cards/collectors-tin-2-a-new-addition.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/collectors-tin-2-a-new-addition.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4509a89c99cdeddccd0a9bf90dd9a2e5289ac69c14da06280bcf23344ac71631",
+    "after_sha256": "0e54f5a7e4d1dbaee298975c9833cf8f1f8fb7e25e20edf3ab6778e0350a8411"
+  },
+  {
+    "path": "public/assets/cards/downloads/collectors-tin-3-pan-s-victory.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/collectors-tin-3-pan-s-victory.webp",
+    "before_encoding": "raw",
+    "before_sha256": "db29f732126896e545fa804bc60deafe6020f4d5709b4eb7762943eaf237876b",
+    "after_sha256": "8a362af7d312962c5347ae4a44ada880b2d04662def160fa22f1b7607a723c08"
+  },
+  {
+    "path": "public/assets/cards/collectors-tin-3-pan-s-victory.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/collectors-tin-3-pan-s-victory.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f83bfed3a731078bc65bc96703688815a1b09304974793a1fb9af7a501a5f347",
+    "after_sha256": "d2c67074e696dd140adeec4f25af3243a52020d078416879abb5de809e6e86fa"
+  },
+  {
+    "path": "public/assets/cards/downloads/colossal-redemption-cr1-mr-popo.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/colossal-redemption-cr1-mr-popo.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b33e97fdc2db9d479d8e1d69040005ca627be875680c16000ec2dd1360cadb4e",
+    "after_sha256": "ab95d869fabd5602251990b19bf856c21526495d8d0b939bc69d308fd661f28d"
+  },
+  {
+    "path": "public/assets/cards/colossal-redemption-cr1-mr-popo.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/colossal-redemption-cr1-mr-popo.webp",
+    "before_encoding": "raw",
+    "before_sha256": "123215e0894fe8d6d4b408ca223548be170236931a13ab0f23be1b316dddf70b",
+    "after_sha256": "2dd7a8c4ea398d99639c68f7c65aa12fe2409e220710962888da0a3f5d19cf19"
+  },
+  {
+    "path": "public/assets/cards/downloads/colossal-redemption-cr2-mr-popo.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/colossal-redemption-cr2-mr-popo.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ad4f54d6370ac74af873f41ffdec17048461991aa8fb6ee96bf9f1221bf4133b",
+    "after_sha256": "fd7e31eff371e7c8f7b06f00f4ffe2263da57cb13047a8ce7531e7bee1d71d94"
+  },
+  {
+    "path": "public/assets/cards/colossal-redemption-cr2-mr-popo.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/colossal-redemption-cr2-mr-popo.webp",
+    "before_encoding": "raw",
+    "before_sha256": "092530c463e40ed3cda803b04821e8dfb41153532e1f624035918f95a15f8b47",
+    "after_sha256": "f8f0ebc0f330c0ec33776e25410ee724d1979c113de2f0dd6da45c83c97be870"
+  },
+  {
+    "path": "public/assets/cards/downloads/colossal-redemption-cr3-mr-popo.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/colossal-redemption-cr3-mr-popo.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e6c7ee9cc158d19aa0d2c4707bbddeddeb9ae098b2f081212dcdd4d3e468ac7c",
+    "after_sha256": "4cb5397ca2ca60251d1f03d549d06ecf570d644c4d9d7a74b2babd45c16c23c7"
+  },
+  {
+    "path": "public/assets/cards/colossal-redemption-cr3-mr-popo.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/colossal-redemption-cr3-mr-popo.webp",
+    "before_encoding": "raw",
+    "before_sha256": "cfe715a36d891fcf342de2e81b3392c928e2fd866367b118df64f3e1f8429d41",
+    "after_sha256": "f9e880f52ff16950fe38d16f3051e4fa405119da3b629b15b904eff1e9437c59"
+  },
+  {
+    "path": "public/assets/cards/downloads/colossal-redemption-cr6-frieza-s-daunting-bombardment.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/colossal-redemption-cr6-frieza-s-daunting-bombardment.webp",
+    "before_encoding": "raw",
+    "before_sha256": "900912609a8197e80ec8e912696860d5e287e0bdc2ae1c6b1ddfdbe495ae32fc",
+    "after_sha256": "b26420b7690fc0ef1c81f46980759cc0b1c81d26184885c8aceb3fa4cb17d1a5"
+  },
+  {
+    "path": "public/assets/cards/colossal-redemption-cr6-frieza-s-daunting-bombardment.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/colossal-redemption-cr6-frieza-s-daunting-bombardment.webp",
+    "before_encoding": "raw",
+    "before_sha256": "febbae2c80ac9fd389cc646e24a1782c8863bf9cb273e91e54dfc2ba4a07f010",
+    "after_sha256": "9b484e0ccfc927a88eed46b2e04598e021ab7187d00cda8662066e266da87dc7"
+  },
+  {
+    "path": "public/assets/cards/downloads/colossal-redemption-cr7-interview-with-the-green-guy.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/colossal-redemption-cr7-interview-with-the-green-guy.webp",
+    "before_encoding": "raw",
+    "before_sha256": "466378daf1901a819008bf81f196f3d9bd058e2df329b7d0aa3c30c429b645b6",
+    "after_sha256": "b861f1ce6cf54e8997bb1d18b68d2c05e51ee6bfffb6aedda54129f5b87d9cb7"
+  },
+  {
+    "path": "public/assets/cards/colossal-redemption-cr7-interview-with-the-green-guy.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/colossal-redemption-cr7-interview-with-the-green-guy.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e0a22b9c27a441af9dc85ed43c9e8a70922e469f557794a39813fcea00872543",
+    "after_sha256": "0bf4ae951a28e69a60de8c6d78be7a784fbbae8d2368dd7ea08ec6b3ea86cc14"
+  },
+  {
+    "path": "public/assets/cards/downloads/colossal-redemption-cr9-gotenks-potential.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/colossal-redemption-cr9-gotenks-potential.webp",
+    "before_encoding": "raw",
+    "before_sha256": "98b8e7d432c324246219dbcfb380f06942b2e1a84b2f47c82c37769ecea39cd2",
+    "after_sha256": "2907c30cf5c75ad15a680f5548da57cef9e6c6169731963576ce3283eee65fb3"
+  },
+  {
+    "path": "public/assets/cards/colossal-redemption-cr9-gotenks-potential.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/colossal-redemption-cr9-gotenks-potential.webp",
+    "before_encoding": "raw",
+    "before_sha256": "dc840ed9cc88111d4c2145f36ed3be5baee1745a9b8b4b5fef152cae431efe87",
+    "after_sha256": "6e2cda21c8137f1769321e4f20ee4e1d1821b6caf7f360dddf1d3b7aa548f1d9"
   }
 ]
