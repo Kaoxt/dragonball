@@ -41765,8 +41765,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/tuff-enuff-tf1-black-smackdown.webp?v=344eb92f0965",
-    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf1-black-smackdown.webp?v=c610833094ec",
+    "image": "/assets/cards/tuff-enuff-tf1-black-smackdown.webp?v=9955b9808ee8",
+    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf1-black-smackdown.webp?v=308e5cfca12d",
     "formatRestriction": "Tuff Enuff only"
   },
   {
@@ -44706,8 +44706,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-9-bojack-unbound-013-saiyan-outburst.webp?v=9d5c6629d0d5",
-    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-013-saiyan-outburst.webp?v=5e12ac354d37",
+    "image": "/assets/cards/movie-9-bojack-unbound-013-saiyan-outburst.webp?v=147f4fbd827f",
+    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-013-saiyan-outburst.webp?v=3b02540d6e6d",
     "senseiDeckOnly": true,
     "formatRestriction": "Sensei Deck only"
   },
@@ -44778,8 +44778,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-9-bojack-unbound-016-red-plasma-catapult.webp?v=253691f41c61",
-    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-016-red-plasma-catapult.webp?v=9e62a1ff0569",
+    "image": "/assets/cards/movie-9-bojack-unbound-016-red-plasma-catapult.webp?v=0e3e77e6a760",
+    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-016-red-plasma-catapult.webp?v=8a9c5fee879b",
     "senseiDeckOnly": true,
     "formatRestriction": "Sensei Deck only"
   },
@@ -44848,8 +44848,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.webp?v=a93c1a3bd434",
-    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.webp?v=891916c1550c"
+    "image": "/assets/cards/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.webp?v=b3f937f5086c",
+    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.webp?v=eb90070955cb"
   },
   {
     "id": "movie-9-bojack-unbound-020-tiens-focused-beam",
@@ -45069,8 +45069,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-9-bojack-unbound-029-bojacks-defensive-shield.webp?v=c6aad46dcbb2",
-    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-029-bojacks-defensive-shield.webp?v=559eb045046b"
+    "image": "/assets/cards/movie-9-bojack-unbound-029-bojacks-defensive-shield.webp?v=35baabd57896",
+    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-029-bojacks-defensive-shield.webp?v=802c9cd36634"
   },
   {
     "id": "movie-9-bojack-unbound-030-zangyas-entrapping-strings",
@@ -45202,8 +45202,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.webp?v=eb515400694c",
-    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.webp?v=917a80c93f13"
+    "image": "/assets/cards/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.webp?v=7c13c31a5dae",
+    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.webp?v=afc2af518d27"
   },
   {
     "id": "movie-9-bojack-unbound-036-empowered-kamehameha",
@@ -108048,8 +108048,8 @@ export const catalog = [
     "crdReview": {
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/gt-league-l3-4-gliding-over-kicking-upbraid.webp?v=500c899566c3",
-    "downloadImage": "/assets/cards/downloads/gt-league-l3-4-gliding-over-kicking-upbraid.webp?v=8c8d0fed3e7b"
+    "image": "/assets/cards/gt-league-l3-4-gliding-over-kicking-upbraid.webp?v=cefaa9feeda2",
+    "downloadImage": "/assets/cards/downloads/gt-league-l3-4-gliding-over-kicking-upbraid.webp?v=03571813bd75"
   },
   {
     "id": "gt-league-l3-5-gravity-s-reminder",
@@ -108342,8 +108342,8 @@ export const catalog = [
     "crdReview": {
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/gt-league-l4-5-run-giru-run.webp?v=17ffc196bd2b",
-    "downloadImage": "/assets/cards/downloads/gt-league-l4-5-run-giru-run.webp?v=c60d611aee1e"
+    "image": "/assets/cards/gt-league-l4-5-run-giru-run.webp?v=8efd25bcb6cf",
+    "downloadImage": "/assets/cards/downloads/gt-league-l4-5-run-giru-run.webp?v=6d63991738e2"
   },
   {
     "id": "gt-league-l4-6-robotic-might",
@@ -111673,8 +111673,8 @@ export const catalog = [
       null
     ],
     "foilProfile": "brushed-v3",
-    "image": "/assets/cards/gt-atari-a2-goku-golden-oozaru.webp?v=9bd823819fea",
-    "downloadImage": "/assets/cards/downloads/gt-atari-a2-goku-golden-oozaru.webp?v=8e333348487f",
+    "image": "/assets/cards/gt-atari-a2-goku-golden-oozaru.webp?v=c5aa28de157e",
+    "downloadImage": "/assets/cards/downloads/gt-atari-a2-goku-golden-oozaru.webp?v=0570ba6415aa",
     "gtHiTech": {
       "verified": true,
       "revision": "39590046bc02",

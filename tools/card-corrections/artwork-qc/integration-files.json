@@ -354,7 +354,7 @@
     "before_file": "tools/card-corrections/artwork-qc/batches/A/before/public/cards/catalog.js.gz",
     "before_encoding": "gzip",
     "before_sha256": "c0c2b1539dce77f29b8d0137a06752277f9c4a6732e6a57eb8d960e88629e6ce",
-    "after_sha256": "2ff4f36a4927f2fda626f0b4d63124752a884ed979671f483e8c62399052d9c6"
+    "after_sha256": "62edf729ec00687b77fbf24d15432de52343a49a3701d6cb1253eb4204deb2cc"
   },
   {
     "path": "public/ultra-rare-profiles.js",
@@ -16602,5 +16602,131 @@
     "before_encoding": "raw",
     "before_sha256": "b4b5ab67f95d5acd473f7e958df446d2028bbc05dd7b24dbdc23e63747751ccb",
     "after_sha256": "f56e431f8a77695fe109ed167634658a5224004690d60c4354039bfd0b88da31"
+  },
+  {
+    "path": "public/assets/cards/downloads/movie-9-bojack-unbound-013-saiyan-outburst.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/downloads/movie-9-bojack-unbound-013-saiyan-outburst.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5e12ac354d37c557a8ff416b0d3073f9d1b73c9c6b29d18a2285c99b2748cfb3",
+    "after_sha256": "3b02540d6e6da7430e3e05a6b4904991203ec7650feb21af20d7ea0364f779c7"
+  },
+  {
+    "path": "public/assets/cards/movie-9-bojack-unbound-013-saiyan-outburst.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/movie-9-bojack-unbound-013-saiyan-outburst.webp",
+    "before_encoding": "raw",
+    "before_sha256": "9d5c6629d0d5073fd222f082730b098a1721c8b9ee0b2831ffcf6ea87ea5baf1",
+    "after_sha256": "147f4fbd827f927e823e7f272fc57a32d8136d0bbd07bae847b29a7d8e36f0bf"
+  },
+  {
+    "path": "public/assets/cards/downloads/movie-9-bojack-unbound-016-red-plasma-catapult.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/downloads/movie-9-bojack-unbound-016-red-plasma-catapult.webp",
+    "before_encoding": "raw",
+    "before_sha256": "9e62a1ff0569d155a1cad5041466902c9faeda4725a11a44a42f24a20649e114",
+    "after_sha256": "8a9c5fee879bd0786f35dba7afda23ff9b5cc011e53dfcae51b643afeb4372a9"
+  },
+  {
+    "path": "public/assets/cards/movie-9-bojack-unbound-016-red-plasma-catapult.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/movie-9-bojack-unbound-016-red-plasma-catapult.webp",
+    "before_encoding": "raw",
+    "before_sha256": "253691f41c61ba45aa48d2dfcd68bf37d6dabecff9f02c0a366f9a5b0cf34674",
+    "after_sha256": "0e3e77e6a760addcc5656a7ac4b518c3ec71c99cafcef811b6624308c03a7db1"
+  },
+  {
+    "path": "public/assets/cards/downloads/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/downloads/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.webp",
+    "before_encoding": "raw",
+    "before_sha256": "891916c1550c330577749e76f1e1c48a5a5ac0098729b510cb3917d6f1092f87",
+    "after_sha256": "eb90070955cb2c7f59ffa2a30b9eebc1655bb478d217c011a7287401afbb3ec5"
+  },
+  {
+    "path": "public/assets/cards/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a93c1a3bd4349f0db032986c373d0927be3adbac2caa4ab826c650d5b55196e9",
+    "after_sha256": "b3f937f5086c5f2f0b59ee73e96c3fc4f8a4a1f240e241390da6ed77b66bc6e8"
+  },
+  {
+    "path": "public/assets/cards/downloads/movie-9-bojack-unbound-029-bojacks-defensive-shield.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/downloads/movie-9-bojack-unbound-029-bojacks-defensive-shield.webp",
+    "before_encoding": "raw",
+    "before_sha256": "559eb045046b70fde2dc308cc2c2f8337979100b108dcda994dd72ddd8e56989",
+    "after_sha256": "802c9cd36634942207dfc010e06cf8d967658f8c3e71239d2181018f0b7496d8"
+  },
+  {
+    "path": "public/assets/cards/movie-9-bojack-unbound-029-bojacks-defensive-shield.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/movie-9-bojack-unbound-029-bojacks-defensive-shield.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c6aad46dcbb2d0c80bed9e1a8a8ab429e9102829772d51bb0ed89562f44e7ab4",
+    "after_sha256": "35baabd57896fbc859396ad31c82557491389ba24d9903ce414f5f242288af7b"
+  },
+  {
+    "path": "public/assets/cards/downloads/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/downloads/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.webp",
+    "before_encoding": "raw",
+    "before_sha256": "917a80c93f139b0cf66a799f9492c3c452c9d41a554e55fc30c3ad57cec1d694",
+    "after_sha256": "afc2af518d27fc2515869a32a978d580a3fd19166c86189a86a374b336fe8ff4"
+  },
+  {
+    "path": "public/assets/cards/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.webp",
+    "before_encoding": "raw",
+    "before_sha256": "eb515400694c9572b847267ce929eda404532f84e9e8f7422415e89741ceea5b",
+    "after_sha256": "7c13c31a5dae8e4ee104621d3d63fac9a2c024d24953f7012225b0bb7e057583"
+  },
+  {
+    "path": "public/assets/cards/downloads/tuff-enuff-tf1-black-smackdown.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/downloads/tuff-enuff-tf1-black-smackdown.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c610833094ec6e050278a4262fde9d3de3bf38610beec00844660c2052daca33",
+    "after_sha256": "308e5cfca12dd3a55a7d047adee73bf2be1388dc68f3aae7979673aaef521109"
+  },
+  {
+    "path": "public/assets/cards/tuff-enuff-tf1-black-smackdown.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/tuff-enuff-tf1-black-smackdown.webp",
+    "before_encoding": "raw",
+    "before_sha256": "344eb92f096551533b4778d49c4c4e1936e815b9d933c198ab850da42602a41b",
+    "after_sha256": "9955b9808ee8a4cdc3f1a22031783cb79056e428debd6d7ae9a91eb3175ea64a"
+  },
+  {
+    "path": "public/assets/cards/downloads/gt-atari-a2-goku-golden-oozaru.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/downloads/gt-atari-a2-goku-golden-oozaru.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8e333348487fdfd55db1e58fa77babf13646e4ac767b5bad6311b913c032d6b6",
+    "after_sha256": "0570ba6415aad4f9a89a77e6b2646b20dd2972bd47efec1724966e0c03ace12e"
+  },
+  {
+    "path": "public/assets/cards/gt-atari-a2-goku-golden-oozaru.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/gt-atari-a2-goku-golden-oozaru.webp",
+    "before_encoding": "raw",
+    "before_sha256": "9bd823819feaf12f9775e83da6b5f6fd9292ba5df0b981f0399f96c7c984a724",
+    "after_sha256": "c5aa28de157efa3506aeca353436d7cba996b3be38a1097a05325daead20a7f1"
+  },
+  {
+    "path": "public/assets/cards/downloads/gt-league-l3-4-gliding-over-kicking-upbraid.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/downloads/gt-league-l3-4-gliding-over-kicking-upbraid.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8c8d0fed3e7b5863683d6b8494a7e8f9374d08b946961c593c9c1b550bf01eae",
+    "after_sha256": "03571813bd75a677e5d662315145f0fe24ee8ad74349fe0406eae4a511564c7d"
+  },
+  {
+    "path": "public/assets/cards/gt-league-l3-4-gliding-over-kicking-upbraid.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/gt-league-l3-4-gliding-over-kicking-upbraid.webp",
+    "before_encoding": "raw",
+    "before_sha256": "500c899566c3552cfc916899dfd844b55d31ed497b9b3da7cbc7ab7fb6a880ef",
+    "after_sha256": "cefaa9feeda28adc132f706b808d84b4ccc8e0ae8ccc5eb865e327d53dd83a70"
+  },
+  {
+    "path": "public/assets/cards/downloads/gt-league-l4-5-run-giru-run.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/downloads/gt-league-l4-5-run-giru-run.webp",
+    "before_encoding": "raw",
+    "before_sha256": "c60d611aee1ebb55e28903b4d232c6c83cdad7b7a6d0d38f4d940a54c17b52e9",
+    "after_sha256": "6d63991738e2a796ba6c77697e0750116ec12fd8767a2dece24c498cfd6c93db"
+  },
+  {
+    "path": "public/assets/cards/gt-league-l4-5-run-giru-run.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AV/before/public/assets/cards/gt-league-l4-5-run-giru-run.webp",
+    "before_encoding": "raw",
+    "before_sha256": "17ffc196bd2bb2ec1f6dcb83bccec91b0ce1354dc66ae43e66126f60446fe983",
+    "after_sha256": "8efd25bcb6cf493a0a76f6a1157c2e16c665b8fa89417284bed906f8a5801cf2"
   }
 ]

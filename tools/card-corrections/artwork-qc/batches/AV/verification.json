@@ -1,0 +1,542 @@
+[
+  {
+    "index": 3458,
+    "id": "movie-9-bojack-unbound-013-saiyan-outburst",
+    "path": "public/assets/cards/downloads/movie-9-bojack-unbound-013-saiyan-outburst.webp",
+    "field": "downloadImage",
+    "source": "5e12ac354d37c557a8ff416b0d3073f9d1b73c9c6b29d18a2285c99b2748cfb3",
+    "final": "3b02540d6e6da7430e3e05a6b4904991203ec7650feb21af20d7ea0364f779c7",
+    "changedPixels": 173109,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 173109,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5928200,
+    "originalRGBA": "2510ad6e1be2df62bef5cc45b41c7b05b59da747685a927dda9dbb1996005752",
+    "correctedRGBA": "308bf143b98ea388a6126724d8ca252236f850fcac7e51eb2d47836192ecbadd",
+    "patch": "patches/3458-downloadImage.png",
+    "patchOrigin": [
+      1580,
+      560
+    ],
+    "patchSHA256": "c8d3e0ef864e6f065a013fb86c244dc6714a965a47a7d5ada1f786b0b87c3c8f",
+    "changedBounds": [
+      1580,
+      560,
+      2092,
+      1097
+    ]
+  },
+  {
+    "index": 3458,
+    "id": "movie-9-bojack-unbound-013-saiyan-outburst",
+    "path": "public/assets/cards/movie-9-bojack-unbound-013-saiyan-outburst.webp",
+    "field": "image",
+    "source": "9d5c6629d0d5073fd222f082730b098a1721c8b9ee0b2831ffcf6ea87ea5baf1",
+    "final": "147f4fbd827f927e823e7f272fc57a32d8136d0bbd07bae847b29a7d8e36f0bf",
+    "changedPixels": 44805,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 46444,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1881638,
+    "originalRGBA": "9dc305ac1b573fa6770793375f28e90847cb83b0a4e324341613cda2d13f703e",
+    "correctedRGBA": "c98bc92ba51b6b8cef4e3dd5d13c04cb1d4102f43a694f74f0160cebec0e417a",
+    "patch": "patches/3458-image.png",
+    "patchOrigin": [
+      790,
+      278
+    ],
+    "patchSHA256": "7defb1af58ca04d7d5c622d12de75823e2e86048d2f4adfdc3bbaee1c1cd6e20",
+    "changedBounds": [
+      790,
+      278,
+      1048,
+      549
+    ]
+  },
+  {
+    "index": 3461,
+    "id": "movie-9-bojack-unbound-016-red-plasma-catapult",
+    "path": "public/assets/cards/downloads/movie-9-bojack-unbound-016-red-plasma-catapult.webp",
+    "field": "downloadImage",
+    "source": "9e62a1ff0569d155a1cad5041466902c9faeda4725a11a44a42f24a20649e114",
+    "final": "8a9c5fee879bd0786f35dba7afda23ff9b5cc011e53dfcae51b643afeb4372a9",
+    "changedPixels": 355,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 355,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5435232,
+    "originalRGBA": "4f72b1896c1aa7345b7b213c5f977faac15762ded75de21f801d47463bbeb255",
+    "correctedRGBA": "aad87ebcbe1788b55e28560804767a37d532e797b17fb6a325a3ff43571e1d63",
+    "patch": "patches/3461-downloadImage.png",
+    "patchOrigin": [
+      1582,
+      853
+    ],
+    "patchSHA256": "fe1922c988a5d8acc740106d2bf8cb2a4231751102b1446cb72e7419bf6fdf11",
+    "changedBounds": [
+      1582,
+      853,
+      1613,
+      875
+    ]
+  },
+  {
+    "index": 3461,
+    "id": "movie-9-bojack-unbound-016-red-plasma-catapult",
+    "path": "public/assets/cards/movie-9-bojack-unbound-016-red-plasma-catapult.webp",
+    "field": "image",
+    "source": "253691f41c61ba45aa48d2dfcd68bf37d6dabecff9f02c0a366f9a5b0cf34674",
+    "final": "0e3e77e6a760addcc5656a7ac4b518c3ec71c99cafcef811b6624308c03a7db1",
+    "changedPixels": 97,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 195,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1663926,
+    "originalRGBA": "1bacd5d3117782f7ef64454375132693a612585ab48398465ed2e3888e804467",
+    "correctedRGBA": "1dc38dc0bb66fef83d3eaffdf4c1225e2cd89812d13db26db4402fa3ebcbb3ed",
+    "patch": "patches/3461-image.png",
+    "patchOrigin": [
+      791,
+      426
+    ],
+    "patchSHA256": "632c0f11f8d87a4a5210f2d343f543ebf8f9cb7af1ec866563c9cddd0355ed9b",
+    "changedBounds": [
+      791,
+      426,
+      807,
+      438
+    ]
+  },
+  {
+    "index": 3464,
+    "id": "movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off",
+    "path": "public/assets/cards/downloads/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.webp",
+    "field": "downloadImage",
+    "source": "891916c1550c330577749e76f1e1c48a5a5ac0098729b510cb3917d6f1092f87",
+    "final": "eb90070955cb2c7f59ffa2a30b9eebc1655bb478d217c011a7287401afbb3ec5",
+    "changedPixels": 4704,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 4704,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5460030,
+    "originalRGBA": "887e94e96a150d7c3ebfcd4f812b986d87f22e772bc6ab9f3964d1aa47c429c4",
+    "correctedRGBA": "91815dfd20f99323b27f76cceac567c7e83e354f770c6ccce192d56848352576",
+    "patch": "patches/3464-downloadImage.png",
+    "patchOrigin": [
+      1567,
+      1299
+    ],
+    "patchSHA256": "3d7739780a978baa8482be22676099905dbc2bd53aa97de4c648ef116960e847",
+    "changedBounds": [
+      1567,
+      1299,
+      1657,
+      1372
+    ]
+  },
+  {
+    "index": 3464,
+    "id": "movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off",
+    "path": "public/assets/cards/movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off.webp",
+    "field": "image",
+    "source": "a93c1a3bd4349f0db032986c373d0927be3adbac2caa4ab826c650d5b55196e9",
+    "final": "b3f937f5086c5f2f0b59ee73e96c3fc4f8a4a1f240e241390da6ed77b66bc6e8",
+    "changedPixels": 1217,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1538,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1659480,
+    "originalRGBA": "def83e67ea170bdeeec04b850c49c171de16b9b4d03a1e1f84b11c1688bc63b1",
+    "correctedRGBA": "e01e5fa1f1fc16afd632c18c1db04eafaf3517c32d00aca8ec8704a86f2e2ec6",
+    "patch": "patches/3464-image.png",
+    "patchOrigin": [
+      783,
+      649
+    ],
+    "patchSHA256": "21b18fae16089b2341f569e1e1aebd1d7de666d484f14b7834a4d56ffafac9d0",
+    "changedBounds": [
+      783,
+      649,
+      829,
+      686
+    ]
+  },
+  {
+    "index": 3474,
+    "id": "movie-9-bojack-unbound-029-bojacks-defensive-shield",
+    "path": "public/assets/cards/downloads/movie-9-bojack-unbound-029-bojacks-defensive-shield.webp",
+    "field": "downloadImage",
+    "source": "559eb045046b70fde2dc308cc2c2f8337979100b108dcda994dd72ddd8e56989",
+    "final": "802c9cd36634942207dfc010e06cf8d967658f8c3e71239d2181018f0b7496d8",
+    "changedPixels": 229610,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 229610,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 6080370,
+    "originalRGBA": "3e883253a728834b08bc9fda727e1fd25bcd2553b5aacbeeb6617401f42c3562",
+    "correctedRGBA": "04febdfeda2ff85db84f17ba1506e37953b8988200fbe8ffe9b30438a934e775",
+    "patch": "patches/3474-downloadImage.png",
+    "patchOrigin": [
+      972,
+      505
+    ],
+    "patchSHA256": "295c7e8a4b2ea84d21f5db4d14dbf85dd2760c1f8fcf0c345f29d9f497d1990b",
+    "changedBounds": [
+      972,
+      505,
+      1557,
+      1498
+    ]
+  },
+  {
+    "index": 3474,
+    "id": "movie-9-bojack-unbound-029-bojacks-defensive-shield",
+    "path": "public/assets/cards/movie-9-bojack-unbound-029-bojacks-defensive-shield.webp",
+    "field": "image",
+    "source": "c6aad46dcbb2d0c80bed9e1a8a8ab429e9102829772d51bb0ed89562f44e7ab4",
+    "final": "35baabd57896fbc859396ad31c82557491389ba24d9903ce414f5f242288af7b",
+    "changedPixels": 60142,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 66135,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1790674,
+    "originalRGBA": "b717ceb0e3b14d884bcbb55397261a42f33e09a800ff038a780225c07063ba6e",
+    "correctedRGBA": "9b17e7fd83f52d6b9c777ee72b0acf0343f6c1ca87dc8099ae6515ab591a0535",
+    "patch": "patches/3474-image.png",
+    "patchOrigin": [
+      486,
+      252
+    ],
+    "patchSHA256": "5334eb62dabc7531fb17f2516b18b6471c5e8d71a1514229bc236b36a8894680",
+    "changedBounds": [
+      486,
+      252,
+      779,
+      749
+    ]
+  },
+  {
+    "index": 3480,
+    "id": "movie-9-bojack-unbound-035-bojacks-double-palmed-blitz",
+    "path": "public/assets/cards/downloads/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.webp",
+    "field": "downloadImage",
+    "source": "917a80c93f139b0cf66a799f9492c3c452c9d41a554e55fc30c3ad57cec1d694",
+    "final": "afc2af518d27fc2515869a32a978d580a3fd19166c86189a86a374b336fe8ff4",
+    "changedPixels": 4711,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 4711,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5583740,
+    "originalRGBA": "8a700050a40160ce3c53fd234e7f75da0e4b22a7d5e1a7d53cc22197e8ab2346",
+    "correctedRGBA": "abd27e4e3078a063284912ba69f9664d815327e44e3babc9323fdd1a2041a87e",
+    "patch": "patches/3480-downloadImage.png",
+    "patchOrigin": [
+      991,
+      950
+    ],
+    "patchSHA256": "1cef58c8a581aacfe3515f96a3499575a6e39556d67a9f9288b5d0cb64882340",
+    "changedBounds": [
+      991,
+      950,
+      1085,
+      1021
+    ]
+  },
+  {
+    "index": 3480,
+    "id": "movie-9-bojack-unbound-035-bojacks-double-palmed-blitz",
+    "path": "public/assets/cards/movie-9-bojack-unbound-035-bojacks-double-palmed-blitz.webp",
+    "field": "image",
+    "source": "eb515400694c9572b847267ce929eda404532f84e9e8f7422415e89741ceea5b",
+    "final": "7c13c31a5dae8e4ee104621d3d63fac9a2c024d24953f7012225b0bb7e057583",
+    "changedPixels": 1223,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1578,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1689918,
+    "originalRGBA": "61ba59bf8b1f36e7f30297ea8c32342860c69556fe42d8f3cc3748a3987c16f2",
+    "correctedRGBA": "a89a76f97d2923b771945a84e5548d64fefcf907025569b652cc2758c6b16f8d",
+    "patch": "patches/3480-image.png",
+    "patchOrigin": [
+      495,
+      475
+    ],
+    "patchSHA256": "1ee75018ec646f837be67e00b61ba9083b21536067f468ac823e848295dbebdf",
+    "changedBounds": [
+      495,
+      475,
+      543,
+      511
+    ]
+  },
+  {
+    "index": 3494,
+    "id": "tuff-enuff-tf1-black-smackdown",
+    "path": "public/assets/cards/downloads/tuff-enuff-tf1-black-smackdown.webp",
+    "field": "downloadImage",
+    "source": "c610833094ec6e050278a4262fde9d3de3bf38610beec00844660c2052daca33",
+    "final": "308e5cfca12dd3a55a7d047adee73bf2be1388dc68f3aae7979673aaef521109",
+    "changedPixels": 845,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 845,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5622858,
+    "originalRGBA": "241d34370d4f08a3cf45eabd956005e3066545ab901fbf73b3353d28eab7984b",
+    "correctedRGBA": "df3842521a0aa3f02d44aeee7213370ed0467fcbaa43a933c4ed03f1c5e89240",
+    "patch": "patches/3494-downloadImage.png",
+    "patchOrigin": [
+      481,
+      1206
+    ],
+    "patchSHA256": "e81a04fadfadedad55c15c0799a1d2f6716b8bca16347c4421711334c39aebf1",
+    "changedBounds": [
+      481,
+      1206,
+      530,
+      1249
+    ]
+  },
+  {
+    "index": 3494,
+    "id": "tuff-enuff-tf1-black-smackdown",
+    "path": "public/assets/cards/tuff-enuff-tf1-black-smackdown.webp",
+    "field": "image",
+    "source": "344eb92f096551533b4778d49c4c4e1936e815b9d933c198ab850da42602a41b",
+    "final": "9955b9808ee8a4cdc3f1a22031783cb79056e428debd6d7ae9a91eb3175ea64a",
+    "changedPixels": 228,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 391,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1720272,
+    "originalRGBA": "f0264620a755441b1a67b4e98c40c50a3931e854d7f6d71482a65d249249aa9d",
+    "correctedRGBA": "08d58a6c4f0bc43b94542ab8f1d51f2867ef00c57aef896f054ac9d9f9dac6a3",
+    "patch": "patches/3494-image.png",
+    "patchOrigin": [
+      241,
+      603
+    ],
+    "patchSHA256": "1bd139d0d62e070dd331f43fe0abadee3d424a757e5e7bb165f6be3af26feb3a",
+    "changedBounds": [
+      241,
+      603,
+      265,
+      625
+    ]
+  },
+  {
+    "index": 3526,
+    "id": "gt-atari-a2-goku-golden-oozaru",
+    "path": "public/assets/cards/downloads/gt-atari-a2-goku-golden-oozaru.webp",
+    "field": "downloadImage",
+    "source": "8e333348487fdfd55db1e58fa77babf13646e4ac767b5bad6311b913c032d6b6",
+    "final": "0570ba6415aad4f9a89a77e6b2646b20dd2972bd47efec1724966e0c03ace12e",
+    "changedPixels": 1724,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1724,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 6136510,
+    "originalRGBA": "399629dc081c2a44d64fcdc879fa0879167da5a60afa9df2c9d1054915813616",
+    "correctedRGBA": "2893f8834d0a366dacb52253e3df7c6cda403618a9993ad56b11d237ac47b5a3",
+    "patch": "patches/3526-downloadImage.png",
+    "patchOrigin": [
+      651,
+      904
+    ],
+    "patchSHA256": "c0a79a750f5f2e938540bf0ce125cb7828311bdffd01f41a259b23a2ae858caf",
+    "changedBounds": [
+      651,
+      904,
+      793,
+      940
+    ]
+  },
+  {
+    "index": 3526,
+    "id": "gt-atari-a2-goku-golden-oozaru",
+    "path": "public/assets/cards/gt-atari-a2-goku-golden-oozaru.webp",
+    "field": "image",
+    "source": "9bd823819feaf12f9775e83da6b5f6fd9292ba5df0b981f0399f96c7c984a724",
+    "final": "c5aa28de157efa3506aeca353436d7cba996b3be38a1097a05325daead20a7f1",
+    "changedPixels": 479,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 788,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1889826,
+    "originalRGBA": "55952eed5752b3f92092be66dc359ff810b21b9273dc548693429019e6ab950f",
+    "correctedRGBA": "2e2e3c32408ebe9f0353806ee1cda1b3270207fd9dac0de6e2a3f625de67462c",
+    "patch": "patches/3526-image.png",
+    "patchOrigin": [
+      326,
+      452
+    ],
+    "patchSHA256": "36765c4a4c6371a93708ae25b36669215d85a51f7cf59f7865fa8ac5590e6954",
+    "changedBounds": [
+      326,
+      452,
+      397,
+      470
+    ]
+  },
+  {
+    "index": 3551,
+    "id": "gt-league-l3-4-gliding-over-kicking-upbraid",
+    "path": "public/assets/cards/downloads/gt-league-l3-4-gliding-over-kicking-upbraid.webp",
+    "field": "downloadImage",
+    "source": "8c8d0fed3e7b5863683d6b8494a7e8f9374d08b946961c593c9c1b550bf01eae",
+    "final": "03571813bd75a677e5d662315145f0fe24ee8ad74349fe0406eae4a511564c7d",
+    "changedPixels": 2059,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2059,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4783002,
+    "originalRGBA": "f85d79f28090f73a893dd781a55af235c97c8270524837a61aae26713fe13136",
+    "correctedRGBA": "c35c021ecf23306475f269c56a48735d6c0d5e7251fa24d7d3732a55dede32af",
+    "patch": "patches/3551-downloadImage.png",
+    "patchOrigin": [
+      218,
+      1476
+    ],
+    "patchSHA256": "c306a15e7a546dfecfda44e63db5519decd546554cb32052f43a43ba6def269d",
+    "changedBounds": [
+      218,
+      1476,
+      272,
+      1547
+    ]
+  },
+  {
+    "index": 3551,
+    "id": "gt-league-l3-4-gliding-over-kicking-upbraid",
+    "path": "public/assets/cards/gt-league-l3-4-gliding-over-kicking-upbraid.webp",
+    "field": "image",
+    "source": "500c899566c3552cfc916899dfd844b55d31ed497b9b3da7cbc7ab7fb6a880ef",
+    "final": "cefaa9feeda28adc132f706b808d84b4ccc8e0ae8ccc5eb865e327d53dd83a70",
+    "changedPixels": 534,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 769,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1483808,
+    "originalRGBA": "8d023a2ac711fe19615f87e606cc440ec982b6dd8b5c17acd739508ebffda4f7",
+    "correctedRGBA": "3b7d838742bbf48b7a548acf3275d3b288e9dc19b9afe5c61951286842ebfac2",
+    "patch": "patches/3551-image.png",
+    "patchOrigin": [
+      109,
+      738
+    ],
+    "patchSHA256": "9d90a6dec4e3215114a3d436986a1efe9ae583f1fa40949f87bc1503d05b6e02",
+    "changedBounds": [
+      109,
+      738,
+      136,
+      774
+    ]
+  },
+  {
+    "index": 3561,
+    "id": "gt-league-l4-5-run-giru-run",
+    "path": "public/assets/cards/downloads/gt-league-l4-5-run-giru-run.webp",
+    "field": "downloadImage",
+    "source": "c60d611aee1ebb55e28903b4d232c6c83cdad7b7a6d0d38f4d940a54c17b52e9",
+    "final": "6d63991738e2a796ba6c77697e0750116ec12fd8767a2dece24c498cfd6c93db",
+    "changedPixels": 3706,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 3706,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 3948270,
+    "originalRGBA": "531227f23200c6653058967af93f1c913ddf8c8b82b9ae95ae42e788f7ca6920",
+    "correctedRGBA": "8cb4307c2ffef388086e05b9d6dfe920a511e89bdacb217e66ce0e5c834b9949",
+    "patch": "patches/3561-downloadImage.png",
+    "patchOrigin": [
+      718,
+      410
+    ],
+    "patchSHA256": "11b9db484687fd8ec8e42f5af265546328752a08c20e76dffc6c252583f65375",
+    "changedBounds": [
+      718,
+      410,
+      826,
+      503
+    ]
+  },
+  {
+    "index": 3561,
+    "id": "gt-league-l4-5-run-giru-run",
+    "path": "public/assets/cards/gt-league-l4-5-run-giru-run.webp",
+    "field": "image",
+    "source": "17ffc196bd2bb2ec1f6dcb83bccec91b0ce1354dc66ae43e66126f60446fe983",
+    "final": "8efd25bcb6cf493a0a76f6a1157c2e16c665b8fa89417284bed906f8a5801cf2",
+    "changedPixels": 953,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1293,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1267550,
+    "originalRGBA": "14ad9763602c6c17009d222cace82c8b1b10bc90792c89c6f96862df8a130c93",
+    "correctedRGBA": "151a70fef84e30c44a4b55fa5030e4cad2ab2065f77dffbeffbe3fc52a7ce56b",
+    "patch": "patches/3561-image.png",
+    "patchOrigin": [
+      359,
+      205
+    ],
+    "patchSHA256": "9c5e1cc275955d319895094fc092cd0442ebe5919b1a10b260a61aaf6815d650",
+    "changedBounds": [
+      359,
+      205,
+      413,
+      252
+    ]
+  }
+]

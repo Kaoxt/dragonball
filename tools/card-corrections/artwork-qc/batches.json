@@ -596,5 +596,18 @@
       "repairs.json": "c51dd74b47394de267c1d712a9c6124d25b2d8f066c1b4bbcd951484e2dd58ba",
       "catalog-edits.json": "0801865063879656e751be150b117765ffbf7ba2a28c9cbe3e7db40793ff0a19"
     }
+  },
+  {
+    "batch": "AV",
+    "sourceCommit": "8f2d29c510496c0cc4fd1e17c59f16b822e60ba6",
+    "cards": 9,
+    "repairs": 9,
+    "exports": 18,
+    "files": {
+      "verification.json": "124544818916eae08c3e55aa529bc90476437d3c61f580d5140aa963d9191f5c",
+      "integration-files.json": "d7ea1839731c57d0e92d763c203a9eabf20ca97034caf0cea092f371c08750ff",
+      "repairs.json": "0a67c2e596e2f90e05310b89219e02c17a726fc3dea77c4ec8ae7b61205a85d4",
+      "catalog-edits.json": "acc794ddd5749f084601a1e87a0e59f0f00e1b2f6ef5ac75783992690d0940c1"
+    }
   }
 ]
