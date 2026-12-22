@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import {finishFirstPlayer} from './arena-setup-fixture.js';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -31,7 +32,7 @@ test('Saiyan Aura Blast fills #089 and appends one permanent deck ID', () => {
   for (const [field, source] of [['image', original.display_image], ['downloadImage', original.download_image]]) {
     const [pathname, version] = card[field].split('?v=');
     assert.equal(version, auraBlastChecksums[source].slice(0, 12));
-    assert.equal(sha256(readFileSync('public' + pathname)), auraBlastChecksums[source]);
+    assert.equal(sha256(beforeArtworkQC('public' + pathname)), auraBlastChecksums[source]);
   }
   for (const [path, digest] of Object.entries(auraBlastChecksums)) {
     if (path.startsWith('production/masters/') || path.startsWith('production/assets/')) {
@@ -61,7 +62,7 @@ test('share links, rules, native masters, illustrations and both WebPs match the
     for (const [field, src] of [['image', original.display_image], ['downloadImage', original.download_image]]) {
       const [pathname, version] = card[field].split('?v=');
       assert.equal(version, checksums[src].slice(0, 12));
-      assert.equal(sha256(readFileSync('public' + pathname)), checksums[src]);
+      assert.equal(sha256(beforeArtworkQC('public' + pathname)), checksums[src]);
     }
   }
   const native = 'tools/card-templates/v3/babidi-051-100/';

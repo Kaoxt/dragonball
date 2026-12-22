@@ -1692,11 +1692,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-112-krillins-physical-defense.webp?v=f5ed88048426",
+    "image": "/assets/cards/saiyan-112-krillins-physical-defense.webp?v=846bb125a7d7",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-112-krillins-physical-defense.webp?v=3b9ce8d1c243",
+    "downloadImage": "/assets/cards/downloads/saiyan-112-krillins-physical-defense.webp?v=f00ab0e04a3f",
     "templateVersion": 3
   },
   {
@@ -3502,11 +3502,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-229-ally-wins.webp?v=14f6b73dc5ef",
+    "image": "/assets/cards/saiyan-229-ally-wins.webp?v=02d2b7a0d356",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-rares/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-229-ally-wins.webp?v=e2dad33ba835",
+    "downloadImage": "/assets/cards/downloads/saiyan-229-ally-wins.webp?v=85638ca1fa90",
     "templateVersion": 3
   },
   {
@@ -4167,11 +4167,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Frieza Saga",
     "status": "Ready",
-    "image": "/assets/cards/frieza-013-empowerment.webp?v=9e94404f8c6d",
+    "image": "/assets/cards/frieza-013-empowerment.webp?v=715048dce3bb",
     "width": 1060,
     "height": 1484,
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/13_9bf690ce-26d8-4e95-8640-2182910a91e7.png?v=1584310498",
-    "downloadImage": "/assets/cards/downloads/frieza-013-empowerment.webp?v=7a8ca6222876",
+    "downloadImage": "/assets/cards/downloads/frieza-013-empowerment.webp?v=3e73619ad717",
     "rarity": "Common",
     "rules": "Heroes only. POWER: Raise your anger 1 level. If your Main Personality is Piccolo or Nail, raise your anger 2 levels instead. Banish after use.",
     "templateVersion": 3
@@ -7118,11 +7118,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-028-vinegar-has-plans.webp?v=de34d0d36d00",
+    "image": "/assets/cards/trunks-028-vinegar-has-plans.webp?v=f235de091661",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-28",
-    "downloadImage": "/assets/cards/downloads/trunks-028-vinegar-has-plans.webp?v=54496d2ab5d4",
+    "downloadImage": "/assets/cards/downloads/trunks-028-vinegar-has-plans.webp?v=8e0dc6bdd339",
     "rules": "POWER: Put an opponent's Ally on the bottom of their Life Deck. If Earth Dragon Ball 4 is in play, you may put 2 Allies there instead.",
     "rarity": "Common",
     "templateVersion": 3
@@ -8573,11 +8573,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-107-captain-ginyu-the-leader.webp?v=31939f391663",
+    "image": "/assets/cards/trunks-107-captain-ginyu-the-leader.webp?v=6233e9539db9",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-107",
-    "downloadImage": "/assets/cards/downloads/trunks-107-captain-ginyu-the-leader.webp?v=8682390642d9",
+    "downloadImage": "/assets/cards/downloads/trunks-107-captain-ginyu-the-leader.webp?v=cc71d8a21715",
     "rules": "When defending against a physical attack, choose any Personality in play and use its current power level to determine damage.",
     "rarity": "Uncommon",
     "level": 2,
@@ -16330,8 +16330,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-137",
     "rules": "Energy attack costing 2 stages. DAMAGE: 9 life cards.",
     "rarity": "Rare",
-    "image": "/assets/cards/cell-137-cell-the-destroyer.webp?v=64453aa53c97",
-    "downloadImage": "/assets/cards/downloads/cell-137-cell-the-destroyer.webp?v=757059f1fc59",
+    "image": "/assets/cards/cell-137-cell-the-destroyer.webp?v=73180b4c511a",
+    "downloadImage": "/assets/cards/downloads/cell-137-cell-the-destroyer.webp?v=6e7c377f1033",
     "alignment": "Villain",
     "level": 4,
     "pur": 4,
@@ -16723,8 +16723,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-156",
     "rules": "Physical attack. DAMAGE: AT +2 stages. Lower your opponent's anger to 0. They cannot gain anger until the beginning of their next turn.",
     "rarity": "Rare",
-    "image": "/assets/cards/cell-156-blue-head-charge.webp?v=d3793956513b",
-    "downloadImage": "/assets/cards/downloads/cell-156-blue-head-charge.webp?v=19c277280f42",
+    "image": "/assets/cards/cell-156-blue-head-charge.webp?v=fb7ec7e7b4a5",
+    "downloadImage": "/assets/cards/downloads/cell-156-blue-head-charge.webp?v=c5316b3692c0",
     "templateVersion": 3
   },
   {
@@ -18716,8 +18716,8 @@ export const catalog = [
     "rules": "POWER: Discard 1 of your opponent's Allies in play. Search your Life Deck for an Ally and play it at 3 stages above 0.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-091-something-dangerous-is-coming.webp?v=7dd92af1196e",
-    "downloadImage": "/assets/cards/downloads/cell-games-091-something-dangerous-is-coming.webp?v=ec882aff6d57"
+    "image": "/assets/cards/cell-games-091-something-dangerous-is-coming.webp?v=9b3023b64a45",
+    "downloadImage": "/assets/cards/downloads/cell-games-091-something-dangerous-is-coming.webp?v=09a085865ab6"
   },
   {
     "id": "cell-games-092-tiens-block",
@@ -18750,8 +18750,8 @@ export const catalog = [
     "rules": "Energy attack costing 2 stages. DAMAGE: 1 life card per Uncommon card in your discard pile, to a maximum of 10 life cards.",
     "rarity": "Rare",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-093-blue-windup-blast.webp?v=59ac6535cb3f",
-    "downloadImage": "/assets/cards/downloads/cell-games-093-blue-windup-blast.webp?v=6e3a085feaa0"
+    "image": "/assets/cards/cell-games-093-blue-windup-blast.webp?v=074c4142dbf5",
+    "downloadImage": "/assets/cards/downloads/cell-games-093-blue-windup-blast.webp?v=093401c37092"
   },
   {
     "id": "cell-games-094-cell-jr-1",
@@ -21466,8 +21466,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/world-games-137-majin-spopovich-the-empowered.webp?v=d9dc22f9233c",
-    "downloadImage": "/assets/cards/downloads/world-games-137-majin-spopovich-the-empowered.webp?v=1ab95ae68d5e"
+    "image": "/assets/cards/world-games-137-majin-spopovich-the-empowered.webp?v=ea7ac4b9fea9",
+    "downloadImage": "/assets/cards/downloads/world-games-137-majin-spopovich-the-empowered.webp?v=4e6a0387b435"
   },
   {
     "id": "world-games-138-majin-spopovich-the-revitalized",
@@ -25927,8 +25927,8 @@ export const catalog = [
     "rarity": "Promo",
     "rules": "POWER: If your Main Personality is Krillin at Level 1, gain 6 anger. You cannot win by Most Powerful Personality Victory for the rest of the game.",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-p10-krillins-surprise.webp?v=9e6ee03db660",
-    "downloadImage": "/assets/cards/downloads/cell-games-p10-krillins-surprise.webp?v=e18312807456"
+    "image": "/assets/cards/cell-games-p10-krillins-surprise.webp?v=e0d3953ff92f",
+    "downloadImage": "/assets/cards/downloads/cell-games-p10-krillins-surprise.webp?v=5e109ebc0b4e"
   },
   {
     "id": "cell-games-pr1-celestial-games-begin",
@@ -26910,8 +26910,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-048-chi-chis-cheering-drill.webp?v=db5011c886ed",
-    "downloadImage": "/assets/cards/downloads/babidi-048-chi-chis-cheering-drill.webp?v=d984e6b6e534"
+    "image": "/assets/cards/babidi-048-chi-chis-cheering-drill.webp?v=2ccc556d36cc",
+    "downloadImage": "/assets/cards/downloads/babidi-048-chi-chis-cheering-drill.webp?v=b128b7b549b1"
   },
   {
     "id": "babidi-049-majin-daburas-offensive-leverage",
@@ -27917,8 +27917,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rules": "Vegeta and Majin Vegeta only. POWER: Attach to “Vegeta’s Quickness Drill.” While attached, you may draw the bottom card of your discard pile when entering Combat.",
     "templateVersion": 3,
-    "image": "/assets/cards/babidi-091-majin-vegetas-rage.webp?v=7940be147710",
-    "downloadImage": "/assets/cards/downloads/babidi-091-majin-vegetas-rage.webp?v=cfc177f85504"
+    "image": "/assets/cards/babidi-091-majin-vegetas-rage.webp?v=b8a231c6455e",
+    "downloadImage": "/assets/cards/downloads/babidi-091-majin-vegetas-rage.webp?v=4602e89c4534"
   },
   {
     "id": "babidi-092-videl-tournament-ready",
@@ -31719,8 +31719,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-086-orange-hiding-drill.webp?v=25063e150605",
-    "downloadImage": "/assets/cards/downloads/majin-buu-086-orange-hiding-drill.webp?v=68b5cea40722"
+    "image": "/assets/cards/majin-buu-086-orange-hiding-drill.webp?v=ea84afc18473",
+    "downloadImage": "/assets/cards/downloads/majin-buu-086-orange-hiding-drill.webp?v=0e3da8608b48"
   },
   {
     "id": "majin-buu-087-orange-mouth-shot",
@@ -32942,8 +32942,8 @@ export const catalog = [
       6025000,
       0
     ],
-    "image": "/assets/cards/majin-buu-152-goku-super-saiyan-3.webp?v=3df1249b554a",
-    "downloadImage": "/assets/cards/downloads/majin-buu-152-goku-super-saiyan-3.webp?v=62fd395e1078"
+    "image": "/assets/cards/majin-buu-152-goku-super-saiyan-3.webp?v=abda109e5080",
+    "downloadImage": "/assets/cards/downloads/majin-buu-152-goku-super-saiyan-3.webp?v=5e8b2122cc0b"
   },
   {
     "id": "majin-buu-153-master-roshi-sensei",
@@ -35263,8 +35263,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-014-orange-splitting-headache.webp?v=77ac56ae982b",
-    "downloadImage": "/assets/cards/downloads/fusion-014-orange-splitting-headache.webp?v=52de9e16c4d9"
+    "image": "/assets/cards/fusion-014-orange-splitting-headache.webp?v=c3621f0aa878",
+    "downloadImage": "/assets/cards/downloads/fusion-014-orange-splitting-headache.webp?v=fb28ccd95e69"
   },
   {
     "id": "fusion-015-orange-strength",
@@ -35372,8 +35372,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-020-saiyan-neutralization.webp?v=7c74fbd3caec",
-    "downloadImage": "/assets/cards/downloads/fusion-020-saiyan-neutralization.webp?v=cf03e278ae71"
+    "image": "/assets/cards/fusion-020-saiyan-neutralization.webp?v=27635b88cf1c",
+    "downloadImage": "/assets/cards/downloads/fusion-020-saiyan-neutralization.webp?v=88e7c0681b14"
   },
   {
     "id": "fusion-022-saiyan-spindletop-punch",
@@ -38735,8 +38735,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-054-krillin-s-destructo-disk.webp?v=74559f1893ca",
-    "downloadImage": "/assets/cards/downloads/kid-buu-054-krillin-s-destructo-disk.webp?v=01e8289fee2c"
+    "image": "/assets/cards/kid-buu-054-krillin-s-destructo-disk.webp?v=50511f471592",
+    "downloadImage": "/assets/cards/downloads/kid-buu-054-krillin-s-destructo-disk.webp?v=53db52fa1853"
   },
   {
     "id": "kid-buu-055-kid-buu-majin-buu",
@@ -47516,8 +47516,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-015-black-combat-defense.webp?v=5627fc627fe4",
-    "downloadImage": "/assets/cards/downloads/baby-015-black-combat-defense.webp?v=416eeee37717",
+    "image": "/assets/cards/baby-015-black-combat-defense.webp?v=653c840d2b74",
+    "downloadImage": "/assets/cards/downloads/baby-015-black-combat-defense.webp?v=2868e097686e",
     "starburst": true
   },
   {
@@ -54458,8 +54458,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-160-saiyan-agile-swerve.webp?v=439b1c6ca6c4",
-    "downloadImage": "/assets/cards/downloads/baby-160-saiyan-agile-swerve.webp?v=70289317243d",
+    "image": "/assets/cards/baby-160-saiyan-agile-swerve.webp?v=90fe7c0c217b",
+    "downloadImage": "/assets/cards/downloads/baby-160-saiyan-agile-swerve.webp?v=85a17ba134c3",
     "starburst": true
   },
   {
@@ -57813,8 +57813,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-235-saiyan-power-punch.webp?v=98476fd259db",
-    "downloadImage": "/assets/cards/downloads/baby-235-saiyan-power-punch.webp?v=f6f10cf2b376",
+    "image": "/assets/cards/baby-235-saiyan-power-punch.webp?v=55e6c599bb86",
+    "downloadImage": "/assets/cards/downloads/baby-235-saiyan-power-punch.webp?v=11faa8c8f301",
     "attackPanel": {
       "life_cards": null,
       "stages": {
@@ -83700,8 +83700,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-156-saiyan-aegis.webp?v=9fe56272f546",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-156-saiyan-aegis.webp?v=cfe8a8b7345b",
+    "image": "/assets/cards/shadow-dragon-156-saiyan-aegis.webp?v=486083784d7b",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-156-saiyan-aegis.webp?v=5e23e5540bcc",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -98658,8 +98658,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-060-black-webbed-restraint.webp?v=2e407e0387cd",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-060-black-webbed-restraint.webp?v=a5e91f5396c4",
+    "image": "/assets/cards/lost-episodes-060-black-webbed-restraint.webp?v=fd178f401b8d",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-060-black-webbed-restraint.webp?v=54d3aacb2932",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -103253,8 +103253,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-preview-1-orange-baby-vegetas-fury.webp?v=948edab5c1fe",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-preview-1-orange-baby-vegetas-fury.webp?v=b7119b18164f",
+    "image": "/assets/cards/lost-episodes-preview-1-orange-baby-vegetas-fury.webp?v=d18bb918794b",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-preview-1-orange-baby-vegetas-fury.webp?v=80594dd8ce1e",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -105462,8 +105462,8 @@ export const catalog = [
     "rarity": "Promo",
     "rarityStars": 2,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-l0-4-dragon-ball-denial.webp?v=02876b9955c5",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-l0-4-dragon-ball-denial.webp?v=d7fd1863bb77",
+    "image": "/assets/cards/shadow-dragon-l0-4-dragon-ball-denial.webp?v=d2425f30aa9b",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-l0-4-dragon-ball-denial.webp?v=76047840a38f",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,

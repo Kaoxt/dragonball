@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
@@ -32,7 +33,7 @@ test('each share link and both WebP exports match the publication manifest', () 
     for (const [field, digest] of [['image', original.display_sha256], ['downloadImage', original.download_sha256]]) {
       const [pathname, version] = card[field].split('?v=');
       assert.equal(version, digest.slice(0, 12));
-      assert.equal(createHash('sha256').update(readFileSync('public' + pathname)).digest('hex'), digest);
+      assert.equal(createHash('sha256').update(beforeArtworkQC('public' + pathname)).digest('hex'), digest);
     }
   }
   const ship = added.find(card => card.number === '35');
