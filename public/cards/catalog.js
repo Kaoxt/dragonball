@@ -2755,11 +2755,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-180-piccolo-lvl-1-ht-no-silhouette-paint.webp?v=fe97b2acb0f1",
+    "image": "/assets/cards/saiyan-180-piccolo-lvl-1-ht-no-silhouette-paint.webp?v=584a54dad7fc",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-starter/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-180-piccolo-lvl-1-ht-no-silhouette-paint.webp?v=096f5c785c32",
+    "downloadImage": "/assets/cards/downloads/saiyan-180-piccolo-lvl-1-ht-no-silhouette-paint.webp?v=dfbdcafd7c9f",
     "templateVersion": 3,
     "level": 1,
     "pur": 1
@@ -10540,11 +10540,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-186-trunks-the-swordsman.webp?v=68f8dea85d03",
+    "image": "/assets/cards/trunks-186-trunks-the-swordsman.webp?v=ca3f20bbc640",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-186",
-    "downloadImage": "/assets/cards/downloads/trunks-186-trunks-the-swordsman.webp?v=c489f1837a90",
+    "downloadImage": "/assets/cards/downloads/trunks-186-trunks-the-swordsman.webp?v=2e3387d9d529",
     "rules": "Your physical attacks deal +2 stages.",
     "rarity": "Starter",
     "level": 2,
@@ -11086,11 +11086,11 @@ export const catalog = [
     "style": "Blue",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-p04-blue-battle-drill.webp?v=5a51e414c38c",
+    "image": "/assets/cards/trunks-p04-blue-battle-drill.webp?v=4416d3d30807",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-promo-p4",
-    "downloadImage": "/assets/cards/downloads/trunks-p04-blue-battle-drill.webp?v=60fcde8c86e6",
+    "downloadImage": "/assets/cards/downloads/trunks-p04-blue-battle-drill.webp?v=c9ad6d564853",
     "rules": "Neither player may play or use cards that end Combat while this Drill is in play.",
     "rarity": "Promo",
     "templateVersion": 3
@@ -12225,8 +12225,8 @@ export const catalog = [
     "style": "Namekian",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-061-namekian-elbow-smash.webp?v=c39a5af6307e",
-    "downloadImage": "/assets/cards/downloads/android-061-namekian-elbow-smash.webp?v=6b80e94302f4",
+    "image": "/assets/cards/android-061-namekian-elbow-smash.webp?v=be9d03d7ddfb",
+    "downloadImage": "/assets/cards/downloads/android-061-namekian-elbow-smash.webp?v=adcbd58fb67b",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-61",
@@ -12888,8 +12888,8 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-100-gokus-heart-disease.webp?v=4968761884dd",
-    "downloadImage": "/assets/cards/downloads/android-100-gokus-heart-disease.webp?v=bbba94b049fd",
+    "image": "/assets/cards/android-100-gokus-heart-disease.webp?v=4979e53614f7",
+    "downloadImage": "/assets/cards/downloads/android-100-gokus-heart-disease.webp?v=28b3599ffc9f",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-100",
@@ -20295,8 +20295,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: 3 life cards. HIT: If you declared a Tokui Waza, your energy attacks cost -2 stages for the rest of Combat.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-082-orange-direct-strike.webp?v=ee418dfe8edc",
-    "downloadImage": "/assets/cards/downloads/world-games-082-orange-direct-strike.webp?v=f0f50e893e7f"
+    "image": "/assets/cards/world-games-082-orange-direct-strike.webp?v=885a32cb88f1",
+    "downloadImage": "/assets/cards/downloads/world-games-082-orange-direct-strike.webp?v=3f4f6eb6d2ab"
   },
   {
     "id": "world-games-083-orange-diving-attack",
@@ -20346,8 +20346,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT +4 stages. HIT: If you declared a Tokui Waza, your next physical attack this Combat deals +2 stages of damage.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-085-orange-light-jab.webp?v=ed4dbb4aedfc",
-    "downloadImage": "/assets/cards/downloads/world-games-085-orange-light-jab.webp?v=5dde84b86308"
+    "image": "/assets/cards/world-games-085-orange-light-jab.webp?v=34ee5d6ed8bb",
+    "downloadImage": "/assets/cards/downloads/world-games-085-orange-light-jab.webp?v=9989cb3c2fd8"
   },
   {
     "id": "world-games-086-orange-overpowering-attack",
@@ -24405,8 +24405,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-172-piccolo-the-destroyer.webp?v=42e4472a8a42",
-    "downloadImage": "/assets/cards/downloads/cell-172-piccolo-the-destroyer.webp?v=ecfbd67b18fc"
+    "image": "/assets/cards/cell-172-piccolo-the-destroyer.webp?v=bc1b9774a749",
+    "downloadImage": "/assets/cards/downloads/cell-172-piccolo-the-destroyer.webp?v=8da10e35bd02"
   },
   {
     "id": "cell-173-trunks-the-swift",
@@ -26060,8 +26060,8 @@ export const catalog = [
     "rarity": "Promo",
     "rules": "POWER: For the rest of the game, when your opponent plays a physical or energy attack from their hand, you may stop it by discarding a copy of that card from your hand. Banish after use.",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-pr7-learning-the-moves.webp?v=c7c54f31c10d",
-    "downloadImage": "/assets/cards/downloads/cell-games-pr7-learning-the-moves.webp?v=6d5c3168eae3"
+    "image": "/assets/cards/cell-games-pr7-learning-the-moves.webp?v=0be5dad3e8a4",
+    "downloadImage": "/assets/cards/downloads/cell-games-pr7-learning-the-moves.webp?v=73997edf36e8"
   },
   {
     "id": "cell-games-p5-goku-charges",
@@ -26284,8 +26284,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-012-entering-the-arena.webp?v=980f3bd55312",
-    "downloadImage": "/assets/cards/downloads/babidi-012-entering-the-arena.webp?v=b9cf21f98ff0"
+    "image": "/assets/cards/babidi-012-entering-the-arena.webp?v=b2428700a945",
+    "downloadImage": "/assets/cards/downloads/babidi-012-entering-the-arena.webp?v=74f47dc8f461"
   },
   {
     "id": "babidi-013-hercules-power-stance",
@@ -26796,8 +26796,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-043-blue-leverage.webp?v=f4df5533181b",
-    "downloadImage": "/assets/cards/downloads/babidi-043-blue-leverage.webp?v=d038aca8f886"
+    "image": "/assets/cards/babidi-043-blue-leverage.webp?v=32d40d7ca5c7",
+    "downloadImage": "/assets/cards/downloads/babidi-043-blue-leverage.webp?v=0675fd9849ae"
   },
   {
     "id": "babidi-044-blue-palm-sphere",
@@ -33312,8 +33312,8 @@ export const catalog = [
       825000,
       0
     ],
-    "image": "/assets/cards/majin-buu-164-gohan-no-silhouette.webp?v=f8a3330090e9",
-    "downloadImage": "/assets/cards/downloads/majin-buu-164-gohan-no-silhouette.webp?v=5943f4176f4f"
+    "image": "/assets/cards/majin-buu-164-gohan-no-silhouette.webp?v=51f8a8c58249",
+    "downloadImage": "/assets/cards/downloads/majin-buu-164-gohan-no-silhouette.webp?v=748ed6f94753"
   },
   {
     "id": "majin-buu-165-gohan",
@@ -35876,8 +35876,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-049-boomstick.webp?v=e7a5f6f8329e",
-    "downloadImage": "/assets/cards/downloads/fusion-049-boomstick.webp?v=0c3551ed4fc1"
+    "image": "/assets/cards/fusion-049-boomstick.webp?v=cbb994a076d9",
+    "downloadImage": "/assets/cards/downloads/fusion-049-boomstick.webp?v=cf75a8e6530f"
   },
   {
     "id": "fusion-050-devious-moves",
@@ -37877,8 +37877,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-011-blue-sledgehammer.webp?v=d43d5a428f07",
-    "downloadImage": "/assets/cards/downloads/kid-buu-011-blue-sledgehammer.webp?v=b57d9165ea30"
+    "image": "/assets/cards/kid-buu-011-blue-sledgehammer.webp?v=84ef0ff017a7",
+    "downloadImage": "/assets/cards/downloads/kid-buu-011-blue-sledgehammer.webp?v=8fe793811d1f"
   },
   {
     "id": "kid-buu-012-blue-stretch-kick",
@@ -40241,8 +40241,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "Drill search requires opponent to control more Drills; stop at equal count or no playable Drills. Original card category is Combat (modern Event).",
-    "image": "/assets/cards/kid-buu-123-vile-energy.webp?v=c974e968b4c2",
-    "downloadImage": "/assets/cards/downloads/kid-buu-123-vile-energy.webp?v=3bcdfa12d944"
+    "image": "/assets/cards/kid-buu-123-vile-energy.webp?v=0cbb03253af4",
+    "downloadImage": "/assets/cards/downloads/kid-buu-123-vile-energy.webp?v=43e3fbfcfd50"
   },
   {
     "id": "kid-buu-124-earth-s-spirit-bomb",
@@ -41225,8 +41225,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/androids-saga-previews-02-android-20-powers-up.webp?v=b135531e11ef",
-    "downloadImage": "/assets/cards/downloads/androids-saga-previews-02-android-20-powers-up.webp?v=bae754a7b1a9",
+    "image": "/assets/cards/androids-saga-previews-02-android-20-powers-up.webp?v=44a49e65b1fd",
+    "downloadImage": "/assets/cards/downloads/androids-saga-previews-02-android-20-powers-up.webp?v=e7d505b1fdce",
     "rarityStars": 1
   },
   {
@@ -43676,8 +43676,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-016-saiyan-setup.webp?v=10123df37cde",
-    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-016-saiyan-setup.webp?v=3dbbe09024ef"
+    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-016-saiyan-setup.webp?v=a0565ac41f18",
+    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-016-saiyan-setup.webp?v=e10b72a89d43"
   },
   {
     "id": "movie-8-broly-the-legendary-super-saiyan-017-saiyan-surprise",
@@ -55871,8 +55871,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-190-blue-ball-control-drill.webp?v=75459990844c",
-    "downloadImage": "/assets/cards/downloads/baby-190-blue-ball-control-drill.webp?v=7dd18bbf2b68"
+    "image": "/assets/cards/baby-190-blue-ball-control-drill.webp?v=ed3182b98724",
+    "downloadImage": "/assets/cards/downloads/baby-190-blue-ball-control-drill.webp?v=5e208a2a2e17"
   },
   {
     "id": "baby-191-blue-ball-gathering",
@@ -69393,8 +69393,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/super-17-036-red-cracked-balls-stars-reviewed.webp?v=f6e37d5100f7",
-    "downloadImage": "/assets/cards/downloads/super-17-036-red-cracked-balls-stars-reviewed.webp?v=d1fe294ae026",
+    "image": "/assets/cards/super-17-036-red-cracked-balls-stars-reviewed.webp?v=cf28a8a97c1b",
+    "downloadImage": "/assets/cards/downloads/super-17-036-red-cracked-balls-stars-reviewed.webp?v=05704ef11203",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -79341,8 +79341,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-069-red-shattering-winds.webp?v=0de69f500c85",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-069-red-shattering-winds.webp?v=2f47706d2176",
+    "image": "/assets/cards/shadow-dragon-069-red-shattering-winds.webp?v=70b55bb8f113",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-069-red-shattering-winds.webp?v=6e4e957672cd",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -85597,8 +85597,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp?v=413088de7310",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp?v=8732b23752b6",
+    "image": "/assets/cards/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp?v=55051911f97b",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp?v=f7d0ea26f0f3",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -86701,8 +86701,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-222-red-wishing-drill.webp?v=628960f632df",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-222-red-wishing-drill.webp?v=47baef1e8794",
+    "image": "/assets/cards/shadow-dragon-222-red-wishing-drill.webp?v=eab49371dcc9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-222-red-wishing-drill.webp?v=6512abeb815c",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -97850,8 +97850,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-046-saiyan-egged.webp?v=cf179caef700",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-046-saiyan-egged.webp?v=14c392112596",
+    "image": "/assets/cards/lost-episodes-046-saiyan-egged.webp?v=76010a086d93",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-046-saiyan-egged.webp?v=b57dbd3293f5",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -109459,8 +109459,8 @@ export const catalog = [
     "permittedFormats": [
       "Tuff Enuff"
     ],
-    "image": "/assets/cards/league-l5-2-supersonic-jabs.webp?v=3439149a0d7b",
-    "downloadImage": "/assets/cards/downloads/league-l5-2-supersonic-jabs.webp?v=a226cc92b6fc",
+    "image": "/assets/cards/league-l5-2-supersonic-jabs.webp?v=0b819a1b2e30",
+    "downloadImage": "/assets/cards/downloads/league-l5-2-supersonic-jabs.webp?v=de65afc0151f",
     "game": "Dragon Ball Z"
   },
   {
@@ -116576,8 +116576,8 @@ export const catalog = [
       "Z",
       "Z"
     ],
-    "image": "/assets/cards/z-judge-k3-king-kai.webp?v=4cdbc9fde947",
-    "downloadImage": "/assets/cards/downloads/z-judge-k3-king-kai.webp?v=0f136ff70911"
+    "image": "/assets/cards/z-judge-k3-king-kai.webp?v=e4583e5473ea",
+    "downloadImage": "/assets/cards/downloads/z-judge-k3-king-kai.webp?v=fe7d1661cdc0"
   },
   {
     "id": "z-judge-k4-gohan-s-power-hit",
