@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { resolve } from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
+import { checkPackageSize } from './package-size.mjs';
 
 const root = resolve(process.argv[2] || '');
 const repository = 'Kaoxt/dragonball';
@@ -49,7 +50,7 @@ async function walk(directory, prefix = '') {
     if (file.isDirectory()) { await walk(resolve(directory, file.name), path + '/'); continue; }
     if (!file.isFile() || path.startsWith('public/assets/cards/') || path.startsWith('.git/') || path.startsWith('node_modules/')) throw new Error(`Invalid production artifact file: ${path}`);
     const bytes = await readFile(resolve(directory, file.name)); total += bytes.length;
-    if (total > 100 * 1024 * 1024) throw new Error('Production artifact exceeds 100 MiB');
+    checkPackageSize(total);
     const sha = createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex');
     const same = previous?.get(path) === '100644 blob ' + sha;
     previous?.delete(path);

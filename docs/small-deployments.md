@@ -85,4 +85,4 @@ npm run check
 node tools/deployment/package-release.mjs /absolute/new-output-directory
 ```
 
-In the output directory run `npm ci`, `npm test`, and `npm run check`. Packaging rejects dirty/mismatched runtime files, unpinned source SHAs, incomplete manifests and output larger than 100 MiB. Do not run the storage sync until the intended Cloudflare account is authenticated. Production rollback uses an earlier production branch commit and its retained immutable image keys; do not delete historical R2 objects.
+In the output directory run `npm ci`, `npm test`, and `npm run check`. Packaging rejects dirty/mismatched runtime files, unpinned source SHAs and incomplete manifests. Both packaging and publication enforce the 400 MiB limit in `tools/deployment/package-size.mjs` on the total uncompressed package size. Card images stored in R2 are excluded. Do not run the storage sync until the intended Cloudflare account is authenticated. Production rollback uses an earlier production branch commit and its retained immutable image keys; do not delete historical R2 objects.

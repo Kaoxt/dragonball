@@ -5,6 +5,7 @@ import { resolve, dirname, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { validateManifest } from './sync-card-assets.mjs';
 import { validateAudit } from './site-release.mjs';
+import { checkPackageSize } from './package-size.mjs';
 
 const releaseTests = ['tests/card-assets.test.js', 'tests/deployment-assets.test.mjs',
   'tests/game.test.js', 'tests/deck-code.test.js', 'tests/card-pages.test.js'];
@@ -102,7 +103,7 @@ export async function packageRelease(root, output, sourceCommit, { audit } = {})
   included.set('.gitignore', Buffer.from('node_modules/\n.wrangler/\n.dev.vars\n.env*\n'));
   included.set('README.md', Buffer.from(`# Dragon Ball production package\n\nGenerated from [${sourceCommit}](https://github.com/Kaoxt/dragonball/commit/${sourceCommit}).\n\nDo not edit this branch directly. Full-resolution images, native SVGs and production evidence remain in the source repository. See \`docs/small-deployments.md\` on the source branch. The private R2 bucket serves original image bytes at unchanged URLs.\n\nCloudflare build command: \`npm ci --include=optional && npm test && npm run check\`. Deploy command: \`npm run deploy\`. Production branch: \`cloudflare-production\`. Disable builds for other branches. Keep \`SKIP_DEPENDENCY_INSTALL=1\`.\n`));
   const bytes = [...included.values()].reduce((sum, b) => sum + b.length, 0);
-  if (bytes > 100 * 1024 * 1024) throw new Error('Production package exceeded the 100 MiB size guard');
+  checkPackageSize(bytes);
   await mkdir(output, { recursive: false });
   for (const [path, contents] of included) {
     await mkdir(dirname(resolve(output, path)), { recursive: true });

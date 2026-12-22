@@ -6,7 +6,14 @@ import { dirname, join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { packageRelease } from '../tools/deployment/package-release.mjs';
+import { checkPackageSize } from '../tools/deployment/package-size.mjs';
 import { auditFingerprint, isSiteFile, nodeTests, readArtworkTests, recoverProductionAudit, releasePlan, saveAudit, siteTests, sourceRecords, validateAudit, withVerifiedImages } from '../tools/deployment/site-release.mjs';
+
+test('production packages up to and including 400 MiB are allowed', () => {
+  const limit = 400 * 1024 * 1024;
+  assert.doesNotThrow(() => checkPackageSize(limit));
+  assert.throws(() => checkPackageSize(limit + 1), /exceeds 400 MiB/);
+});
 
 async function fixture(t) {
   const directory = await mkdtemp(join(tmpdir(), 'site-release-'));
