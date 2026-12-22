@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './pre-artwork-qc.js';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
@@ -16,6 +17,6 @@ export function beforeKidBuuLogoHash(bytes) {
   const digest = createHash('sha256').update(bytes).digest('hex');
   const row = byFinalHash.get(digest);
   if (!row) return digest;
-  assert.equal(createHash('sha256').update(readFileSync(row.path)).digest('hex'), digest);
+  assert.equal(createHash('sha256').update(beforeArtworkQC(row.path)).digest('hex'), digest);
   return row.before_sha256;
 }

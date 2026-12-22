@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
@@ -110,7 +111,7 @@ test('all 100 lossless exports retain the supplied hashes, cache revisions and d
       const download = item.path.startsWith('downloads/');
       const url = '/assets/cards/' + (download ? 'downloads/' : '') + card.id + '.webp';
       assert.equal(card[download ? 'downloadImage' : 'image'], url + '?v=' + item.sha256.slice(0, 12));
-      const bytes = readFileSync('public' + url);
+      const bytes = beforeArtworkQC('public' + url);
       assert.equal(hash(bytes), item.sha256, item.path);
       assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
       assert.equal(bytes[20], 47);
@@ -133,7 +134,7 @@ test('all 339 supplied files and 50 recovered references match their recorded ha
     const path = relative.startsWith('display/') ? 'public/assets/cards/' + relative.slice(8)
       : relative.startsWith('downloads/') ? 'public/assets/cards/' + relative
       : release.sourceRoot + '/' + relative;
-    assert.equal(hash(readFileSync(path)), item.sha256, path);
+    assert.equal(hash(beforeArtworkQC(path)), item.sha256, path);
   }
   assert.equal(archive.members.filter(item => item.name.includes('/native/masters/') && item.name.endsWith('.svg')).length, 50);
   assert.equal(archive.members.filter(item => item.name.includes('/sources/original-printings/')).length, 50);

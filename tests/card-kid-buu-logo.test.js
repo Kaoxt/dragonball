@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -36,7 +37,7 @@ test('all 125 Kid Buu cards, ten promos and six preview promos receive only imag
 
 test('both lossless exports preserve every pixel outside the verified emblem change',()=>{
   for (const card of release.cards) for (const row of card.exports) {
-    const bytes=readFileSync(row.path);
+    const bytes=beforeArtworkQC(row.path);
     assert.equal(hash(bytes),row.after_sha256,row.path);
     assert.equal(bytes.toString('ascii',8,16),'WEBPVP8L');
     const bits=bytes.readUInt32LE(21);

@@ -1677,11 +1677,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-111-gohans-energy-defense.webp?v=c438ab9f38de",
+    "image": "/assets/cards/saiyan-111-gohans-energy-defense.webp?v=adbb8c6467dc",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-111-gohans-energy-defense.webp?v=0bc219861623",
+    "downloadImage": "/assets/cards/downloads/saiyan-111-gohans-energy-defense.webp?v=1d8b8fe8db98",
     "templateVersion": 3
   },
   {
@@ -3247,11 +3247,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-212-piccolos-flight.webp?v=84c67f5c3ed9",
+    "image": "/assets/cards/saiyan-212-piccolos-flight.webp?v=a070d2652380",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-rares/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-212-piccolos-flight.webp?v=4f237c1a4501",
+    "downloadImage": "/assets/cards/downloads/saiyan-212-piccolos-flight.webp?v=baf0286b9cf1",
     "templateVersion": 3
   },
   {
@@ -3980,11 +3980,11 @@ export const catalog = [
     "style": "Orange",
     "set": "Frieza Saga",
     "status": "Ready",
-    "image": "/assets/cards/frieza-002-orange-kamehameha-attack.webp?v=ba9d07060367",
+    "image": "/assets/cards/frieza-002-orange-kamehameha-attack.webp?v=eb58c236aad4",
     "width": 1060,
     "height": 1484,
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/2_3ae44945-07c2-4215-98bc-b6e1ca8114ad.png?v=1584310477",
-    "downloadImage": "/assets/cards/downloads/frieza-002-orange-kamehameha-attack.webp?v=0c621024cf9a",
+    "downloadImage": "/assets/cards/downloads/frieza-002-orange-kamehameha-attack.webp?v=10265df63391",
     "rarity": "Common",
     "rules": "Energy attack costing 2 stages. DAMAGE: 6 life cards. Lower your opponent's anger 1 level.",
     "templateVersion": 3
@@ -13541,8 +13541,8 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-p04-krillins-search.webp?v=575d7c48ab91",
-    "downloadImage": "/assets/cards/downloads/android-p04-krillins-search.webp?v=442145f2a6e2",
+    "image": "/assets/cards/android-p04-krillins-search.webp?v=56fa8acbf498",
+    "downloadImage": "/assets/cards/downloads/android-p04-krillins-search.webp?v=1df4c4c40548",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-promo-p4",
@@ -14753,8 +14753,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-64",
     "rules": "Stops a physical attack. Raise your anger 1 level.",
     "rarity": "Uncommon",
-    "image": "/assets/cards/cell-064-black-side-block.webp?v=6fc139273900",
-    "downloadImage": "/assets/cards/downloads/cell-064-black-side-block.webp?v=259aa5c7e0fb",
+    "image": "/assets/cards/cell-064-black-side-block.webp?v=9649a0aef02c",
+    "downloadImage": "/assets/cards/downloads/cell-064-black-side-block.webp?v=8953d8e89628",
     "templateVersion": 3
   },
   {
@@ -18019,8 +18019,8 @@ export const catalog = [
     "rules": "ENDURANCE 3. POWER: Energy attacks deal at most 2 life cards and 0 stages of damage for the rest of Combat.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-050-bracing-for-impact.webp?v=4b4173601130",
-    "downloadImage": "/assets/cards/downloads/cell-games-050-bracing-for-impact.webp?v=2ed09bf8fcef"
+    "image": "/assets/cards/cell-games-050-bracing-for-impact.webp?v=a7bdde86b520",
+    "downloadImage": "/assets/cards/downloads/cell-games-050-bracing-for-impact.webp?v=59774b4e2fd9"
   },
   {
     "id": "cell-games-051-caught-in-the-act",
@@ -39015,8 +39015,8 @@ export const catalog = [
       91000,
       0
     ],
-    "image": "/assets/cards/kid-buu-066-pan-granddaughter-of-goku.webp?v=33d8d3cb7256",
-    "downloadImage": "/assets/cards/downloads/kid-buu-066-pan-granddaughter-of-goku.webp?v=f0ba29c34550"
+    "image": "/assets/cards/kid-buu-066-pan-granddaughter-of-goku.webp?v=cd4c39412d41",
+    "downloadImage": "/assets/cards/downloads/kid-buu-066-pan-granddaughter-of-goku.webp?v=5b9058285977"
   },
   {
     "id": "kid-buu-067-poof",
@@ -43698,8 +43698,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-017-saiyan-surprise.webp?v=6b356d923c71",
-    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-017-saiyan-surprise.webp?v=f21d4fb398e5"
+    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-017-saiyan-surprise.webp?v=51d8b86d16ef",
+    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-017-saiyan-surprise.webp?v=8389512b915b"
   },
   {
     "id": "movie-8-broly-the-legendary-super-saiyan-018-battle-of-the-saiyans",
@@ -50331,8 +50331,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-085-saiyan-flawless-snatch.webp?v=bb31e780b545",
-    "downloadImage": "/assets/cards/downloads/baby-085-saiyan-flawless-snatch.webp?v=43f6c126c804",
+    "image": "/assets/cards/baby-085-saiyan-flawless-snatch.webp?v=1aca1022cbb7",
+    "downloadImage": "/assets/cards/downloads/baby-085-saiyan-flawless-snatch.webp?v=4cc58115200c",
     "starburst": true
   },
   {
@@ -51912,8 +51912,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-107-black-covert-operations-drill.webp?v=19781c4547ed",
-    "downloadImage": "/assets/cards/downloads/baby-107-black-covert-operations-drill.webp?v=c9032ad85b59"
+    "image": "/assets/cards/baby-107-black-covert-operations-drill.webp?v=6e43b8b18636",
+    "downloadImage": "/assets/cards/downloads/baby-107-black-covert-operations-drill.webp?v=3876734b4f2d"
   },
   {
     "id": "baby-108-black-elbow-block",
@@ -52899,8 +52899,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-129-emperor-pilaf.webp?v=0ef6e7aa10c2",
-    "downloadImage": "/assets/cards/downloads/baby-129-emperor-pilaf.webp?v=dcc602fc66a3",
+    "image": "/assets/cards/baby-129-emperor-pilaf.webp?v=cde85b304165",
+    "downloadImage": "/assets/cards/downloads/baby-129-emperor-pilaf.webp?v=0041010819ad",
     "alignment": "Villain",
     "level": 1,
     "pur": 1,
@@ -57172,8 +57172,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-216-orange-family.webp?v=3302f57ae250",
-    "downloadImage": "/assets/cards/downloads/baby-216-orange-family.webp?v=6b72584ba412"
+    "image": "/assets/cards/baby-216-orange-family.webp?v=b8105359d1c4",
+    "downloadImage": "/assets/cards/downloads/baby-216-orange-family.webp?v=6e9437df07a5"
   },
   {
     "id": "baby-217-orange-focusing-drill",
@@ -57525,8 +57525,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-226-red-jumping-smash.webp?v=56ddc4b4cdbc",
-    "downloadImage": "/assets/cards/downloads/baby-226-red-jumping-smash.webp?v=70b5c85c5b57",
+    "image": "/assets/cards/baby-226-red-jumping-smash.webp?v=68717cb3f61e",
+    "downloadImage": "/assets/cards/downloads/baby-226-red-jumping-smash.webp?v=a298be16b245",
     "attackPanel": {
       "life_cards": null,
       "stages": {
@@ -65175,8 +65175,8 @@ export const catalog = [
         "modifier": 5
       }
     },
-    "image": "/assets/cards/baby-m16-broly-s-dashing-punch-art-review.webp?v=368735538a90",
-    "downloadImage": "/assets/cards/downloads/baby-m16-broly-s-dashing-punch-art-review.webp?v=9e31e060022d",
+    "image": "/assets/cards/baby-m16-broly-s-dashing-punch-art-review.webp?v=74cd39376dbc",
+    "downloadImage": "/assets/cards/downloads/baby-m16-broly-s-dashing-punch-art-review.webp?v=3c972b6de36a",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22651_carte.jpg"
   },
@@ -68253,8 +68253,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/super-17-014-black-vengeful-impact.webp?v=88b0e6e67d55",
-    "downloadImage": "/assets/cards/downloads/super-17-014-black-vengeful-impact.webp?v=80c7d332ffc6",
+    "image": "/assets/cards/super-17-014-black-vengeful-impact.webp?v=4b0263983c3b",
+    "downloadImage": "/assets/cards/downloads/super-17-014-black-vengeful-impact.webp?v=63ca19e8851d",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -69770,8 +69770,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/super-17-048-saiyan-leverage-print-review.webp?v=7286556b0739",
-    "downloadImage": "/assets/cards/downloads/super-17-048-saiyan-leverage-print-review.webp?v=2e89382e095a",
+    "image": "/assets/cards/super-17-048-saiyan-leverage-print-review.webp?v=2b956c5da6c2",
+    "downloadImage": "/assets/cards/downloads/super-17-048-saiyan-leverage-print-review.webp?v=b515f04d6982",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -95601,8 +95601,8 @@ export const catalog = [
       "life_cards": null,
       "stages": 7
     },
-    "image": "/assets/cards/shadow-dragon-vi5-dodoria.webp?v=7bfd2ee8b578",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi5-dodoria.webp?v=344245d16b22"
+    "image": "/assets/cards/shadow-dragon-vi5-dodoria.webp?v=dbd72577c0db",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi5-dodoria.webp?v=a4b80d4bbe81"
   },
   {
     "id": "shadow-dragon-vi6-dodoria-the-bulging",
@@ -98357,8 +98357,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-054-blue-betrayal.webp?v=bee288f862bb",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-054-blue-betrayal.webp?v=0547973cddab",
+    "image": "/assets/cards/lost-episodes-054-blue-betrayal.webp?v=b4779aec2c1e",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-054-blue-betrayal.webp?v=40e3dccc3a6d",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -109026,8 +109026,8 @@ export const catalog = [
       "League",
       "Tuff Enuff"
     ],
-    "image": "/assets/cards/league-l3-3-huge-strength-maneuver.webp?v=80d4e94b02ce",
-    "downloadImage": "/assets/cards/downloads/league-l3-3-huge-strength-maneuver.webp?v=2eb597e05356",
+    "image": "/assets/cards/league-l3-3-huge-strength-maneuver.webp?v=7e045f9a0b06",
+    "downloadImage": "/assets/cards/downloads/league-l3-3-huge-strength-maneuver.webp?v=1ace16f7036e",
     "game": "Dragon Ball Z"
   },
   {
@@ -109516,8 +109516,8 @@ export const catalog = [
     "permittedFormats": [
       "Tuff Enuff"
     ],
-    "image": "/assets/cards/league-l5-4-spirit-shot.webp?v=27e48407f036",
-    "downloadImage": "/assets/cards/downloads/league-l5-4-spirit-shot.webp?v=e30b8b75cb82",
+    "image": "/assets/cards/league-l5-4-spirit-shot.webp?v=67debe2b8110",
+    "downloadImage": "/assets/cards/downloads/league-l5-4-spirit-shot.webp?v=5a0c689aa855",
     "game": "Dragon Ball Z"
   },
   {
@@ -110729,8 +110729,8 @@ export const catalog = [
     "rarity": "Promo",
     "rarityStars": 2,
     "status": "Ready",
-    "image": "/assets/cards/super-17-op28-freeze.webp?v=243cf944d842",
-    "downloadImage": "/assets/cards/downloads/super-17-op28-freeze.webp?v=1973b24d9a8c",
+    "image": "/assets/cards/super-17-op28-freeze.webp?v=65e1d9ac4df5",
+    "downloadImage": "/assets/cards/downloads/super-17-op28-freeze.webp?v=72d882f61c40",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -110843,8 +110843,8 @@ export const catalog = [
     "rarity": "Promo",
     "rarityStars": 2,
     "status": "Ready",
-    "image": "/assets/cards/super-17-op32-terrible-torture-tour.webp?v=b92170308d31",
-    "downloadImage": "/assets/cards/downloads/super-17-op32-terrible-torture-tour.webp?v=ce566ad5d7de",
+    "image": "/assets/cards/super-17-op32-terrible-torture-tour.webp?v=12522e6b6901",
+    "downloadImage": "/assets/cards/downloads/super-17-op32-terrible-torture-tour.webp?v=c9df7a829061",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -111039,8 +111039,8 @@ export const catalog = [
     "source": "https://zbindr.io/products/dbz-gt/sets/judge",
     "sourceScan": "https://static.zbindr.io/cards/dbz-gt/judge/J1.jpg",
     "sourceNumber": "J1",
-    "image": "/assets/cards/gt-judge-j1-brolys-legendary-ki-explosion.webp?v=af7b651ad169",
-    "downloadImage": "/assets/cards/downloads/gt-judge-j1-brolys-legendary-ki-explosion.webp?v=1d7476e8d3bb",
+    "image": "/assets/cards/gt-judge-j1-brolys-legendary-ki-explosion.webp?v=1d9cacb93aff",
+    "downloadImage": "/assets/cards/downloads/gt-judge-j1-brolys-legendary-ki-explosion.webp?v=8179e3579477",
     "crdReview": {
       "source": "Expanded CRD.odt.txt",
       "card_specific_clarifications": [
@@ -113014,8 +113014,8 @@ export const catalog = [
       1275000,
       1350000
     ],
-    "image": "/assets/cards/shadow-dragon-vi9-king-cold.webp?v=eb62b9441a9c",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi9-king-cold.webp?v=dae7d74e33a5"
+    "image": "/assets/cards/shadow-dragon-vi9-king-cold.webp?v=40dc9c645cb3",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-vi9-king-cold.webp?v=12887a580cc8"
   },
   {
     "id": "shadow-dragon-vi10-king-cold-father-of-frieza",
@@ -113303,8 +113303,8 @@ export const catalog = [
         "modifier": 5
       }
     },
-    "image": "/assets/cards/z-judge-j2-blue-backbreaker.webp?v=7499ccad7c36",
-    "downloadImage": "/assets/cards/downloads/z-judge-j2-blue-backbreaker.webp?v=78c5959fd89f"
+    "image": "/assets/cards/z-judge-j2-blue-backbreaker.webp?v=382fe2dee53b",
+    "downloadImage": "/assets/cards/downloads/z-judge-j2-blue-backbreaker.webp?v=a782c27eb01d"
   },
   {
     "id": "z-judge-j3-excessive-aggression",
