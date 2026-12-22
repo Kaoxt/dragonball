@@ -20023,8 +20023,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: 3 stages. If you declared a Tokui Waza, this attack stays in play to be used 2 more times this Combat. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-066-namekian-combo.webp?v=c71621cbe118",
-    "downloadImage": "/assets/cards/downloads/world-games-066-namekian-combo.webp?v=7d4282c2597a"
+    "image": "/assets/cards/world-games-066-namekian-combo.webp?v=ea2c67dbd2a3",
+    "downloadImage": "/assets/cards/downloads/world-games-066-namekian-combo.webp?v=07f5ae5f5554"
   },
   {
     "id": "world-games-067-namekian-double-blast",
@@ -20040,8 +20040,8 @@ export const catalog = [
     "rules": "Energy attack costing 2 stages. DAMAGE: 5 life cards. HIT: Discard a Setup or Drill in play. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-067-namekian-double-blast.webp?v=ccb3767a8130",
-    "downloadImage": "/assets/cards/downloads/world-games-067-namekian-double-blast.webp?v=fae4ef9be774"
+    "image": "/assets/cards/world-games-067-namekian-double-blast.webp?v=d3da61563440",
+    "downloadImage": "/assets/cards/downloads/world-games-067-namekian-double-blast.webp?v=92f24ddecc03"
   },
   {
     "id": "world-games-068-namekian-ducking-technique",
@@ -20074,8 +20074,8 @@ export const catalog = [
     "rules": "Energy attack costing 2 stages. DAMAGE: 6 life cards. HIT: Place the bottom 3 cards of your discard pile at the bottom of your Life Deck. If stopped, banish the bottom 2 cards of your discard pile.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-069-namekian-eye-beam.webp?v=0e6644e2b659",
-    "downloadImage": "/assets/cards/downloads/world-games-069-namekian-eye-beam.webp?v=2279511865a1"
+    "image": "/assets/cards/world-games-069-namekian-eye-beam.webp?v=df360ff58f91",
+    "downloadImage": "/assets/cards/downloads/world-games-069-namekian-eye-beam.webp?v=3ca89e1be963"
   },
   {
     "id": "world-games-070-namekian-final-flash",
@@ -20159,8 +20159,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT +5 stages. If performed against a Majin, this is a focused physical attack.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-074-namekian-focused-kick.webp?v=f4dffa6f4d54",
-    "downloadImage": "/assets/cards/downloads/world-games-074-namekian-focused-kick.webp?v=f964c85606e7"
+    "image": "/assets/cards/world-games-074-namekian-focused-kick.webp?v=4fa953570453",
+    "downloadImage": "/assets/cards/downloads/world-games-074-namekian-focused-kick.webp?v=9c6f9ee03af9"
   },
   {
     "id": "world-games-075-namekian-heat-seeking-blast",
@@ -20176,8 +20176,8 @@ export const catalog = [
     "rules": "Energy attack costing 4 stages. DAMAGE: 4 life cards. If stopped, your opponent discards the top 4 cards of his Life Deck. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-075-namekian-heat-seeking-blast.webp?v=e0c3c060cfb6",
-    "downloadImage": "/assets/cards/downloads/world-games-075-namekian-heat-seeking-blast.webp?v=4e1c04b4fba6"
+    "image": "/assets/cards/world-games-075-namekian-heat-seeking-blast.webp?v=e116dad093a0",
+    "downloadImage": "/assets/cards/downloads/world-games-075-namekian-heat-seeking-blast.webp?v=b4b4a238432c"
   },
   {
     "id": "world-games-076-namekian-knee-strike",
@@ -20499,8 +20499,8 @@ export const catalog = [
     "rules": "Sensei Deck. Stops a physical attack. If you declared a Tokui Waza and your opponent declared a Blue Tokui Waza, your next energy attack this Combat is focused. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-094-red-aggression.webp?v=447dedfe66fa",
-    "downloadImage": "/assets/cards/downloads/world-games-094-red-aggression.webp?v=1d3c8bd64c7b"
+    "image": "/assets/cards/world-games-094-red-aggression.webp?v=7318f43c9d09",
+    "downloadImage": "/assets/cards/downloads/world-games-094-red-aggression.webp?v=0549f6c2e6dd"
   },
   {
     "id": "world-games-095-red-double-strike",
@@ -20889,8 +20889,8 @@ export const catalog = [
     "rules": "Sensei Deck only. Physical attack. DAMAGE: 6 life cards. If your opponent's Main Personality is a Majin, this attack is focused. Lower your opponent's anger 2 levels.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-116-straining-counterstrike-move.webp?v=18f862cc9311",
-    "downloadImage": "/assets/cards/downloads/world-games-116-straining-counterstrike-move.webp?v=961f110acda0"
+    "image": "/assets/cards/world-games-116-straining-counterstrike-move.webp?v=e9be815519e2",
+    "downloadImage": "/assets/cards/downloads/world-games-116-straining-counterstrike-move.webp?v=bc33df99c1ce"
   },
   {
     "id": "world-games-117-straining-focused-move",
@@ -21327,8 +21327,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT +2 stages. HIT: If you declared a Tokui Waza, lower your opponent's Main Personality 1 level. Banish after use.",
     "rarity": "Rare",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-133-red-jump-kick.webp?v=d028d3fe0db6",
-    "downloadImage": "/assets/cards/downloads/world-games-133-red-jump-kick.webp?v=4f7bc676c191"
+    "image": "/assets/cards/world-games-133-red-jump-kick.webp?v=eb057843157b",
+    "downloadImage": "/assets/cards/downloads/world-games-133-red-jump-kick.webp?v=d06b361aff4c"
   },
   {
     "id": "world-games-134-krillin-the-husband",
@@ -21518,8 +21518,8 @@ export const catalog = [
     "rules": "When entering Combat, draw the bottom card of your Life Deck. If it is Namekian Style, you may show it to your opponent and draw another card from the bottom of your Life Deck.",
     "rarity": "Rare",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-139-namekian-style-mastery.webp?v=65ebdf6762f3",
-    "downloadImage": "/assets/cards/downloads/world-games-139-namekian-style-mastery.webp?v=f388ff729f6d"
+    "image": "/assets/cards/world-games-139-namekian-style-mastery.webp?v=8d2d7cd5fb2a",
+    "downloadImage": "/assets/cards/downloads/world-games-139-namekian-style-mastery.webp?v=7a28d8450b56"
   },
   {
     "id": "world-games-140-north-kai-sensei",
@@ -21725,8 +21725,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-146-pikkon-the-hero.webp?v=97cb893a366c",
-    "downloadImage": "/assets/cards/downloads/world-games-146-pikkon-the-hero.webp?v=cc78684af7b3"
+    "image": "/assets/cards/world-games-146-pikkon-the-hero.webp?v=771541cf7a71",
+    "downloadImage": "/assets/cards/downloads/world-games-146-pikkon-the-hero.webp?v=e528e3f62909"
   },
   {
     "id": "world-games-147-red-style-mastery",
@@ -21909,8 +21909,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/world-games-153-arqua-the-water-champion.webp?v=ab5e96035a82",
-    "downloadImage": "/assets/cards/downloads/world-games-153-arqua-the-water-champion.webp?v=f3939cd05821"
+    "image": "/assets/cards/world-games-153-arqua-the-water-champion.webp?v=185d60a768ad",
+    "downloadImage": "/assets/cards/downloads/world-games-153-arqua-the-water-champion.webp?v=0ffb3ae9392c"
   },
   {
     "id": "world-games-154-arqua-the-agile",
@@ -22010,8 +22010,8 @@ export const catalog = [
     "rules": "Allies cannot take control of Combat.",
     "rarity": "Rare",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-157-world-tournament.webp?v=cb0b9432ec33",
-    "downloadImage": "/assets/cards/downloads/world-games-157-world-tournament.webp?v=1404aee14cd5"
+    "image": "/assets/cards/world-games-157-world-tournament.webp?v=9c00932966fa",
+    "downloadImage": "/assets/cards/downloads/world-games-157-world-tournament.webp?v=42961df8c15e"
   },
   {
     "id": "world-games-158-evil-presence-drill",
@@ -22061,8 +22061,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-159-goku-the-galaxys-hero.webp?v=12fdccf32b4f",
-    "downloadImage": "/assets/cards/downloads/world-games-159-goku-the-galaxys-hero.webp?v=8beb063947c9"
+    "image": "/assets/cards/world-games-159-goku-the-galaxys-hero.webp?v=affbd9d0c811",
+    "downloadImage": "/assets/cards/downloads/world-games-159-goku-the-galaxys-hero.webp?v=ffb79fbc380f"
   },
   {
     "id": "world-games-160-gokus-blinding-strike",
@@ -22415,8 +22415,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-170-goku-the-warrior.webp?v=3cb8d27c24ff",
-    "downloadImage": "/assets/cards/downloads/world-games-170-goku-the-warrior.webp?v=1378f7f76a32"
+    "image": "/assets/cards/world-games-170-goku-the-warrior.webp?v=7c95db3b25ca",
+    "downloadImage": "/assets/cards/downloads/world-games-170-goku-the-warrior.webp?v=69f7a22157ba"
   },
   {
     "id": "world-games-171-goku-the-competitor",
@@ -22583,8 +22583,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-175-goten-the-brother.webp?v=23a743f5bc48",
-    "downloadImage": "/assets/cards/downloads/world-games-175-goten-the-brother.webp?v=573c17971ba8"
+    "image": "/assets/cards/world-games-175-goten-the-brother.webp?v=cbf92d77af74",
+    "downloadImage": "/assets/cards/downloads/world-games-175-goten-the-brother.webp?v=da061357a056"
   },
   {
     "id": "world-games-176-goten-the-young-saiyan",
@@ -23051,8 +23051,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-189-olibu-no-silhouette.webp?v=8c285c730362",
-    "downloadImage": "/assets/cards/downloads/world-games-189-olibu-no-silhouette.webp?v=e1657e30495b"
+    "image": "/assets/cards/world-games-189-olibu-no-silhouette.webp?v=11d7be55510c",
+    "downloadImage": "/assets/cards/downloads/world-games-189-olibu-no-silhouette.webp?v=c28d7d63a858"
   },
   {
     "id": "world-games-190-pikkon-the-silent",
@@ -23153,8 +23153,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-192-pikkon-the-powerful.webp?v=7a06d0b74ac1",
-    "downloadImage": "/assets/cards/downloads/world-games-192-pikkon-the-powerful.webp?v=3e4ec9318e47"
+    "image": "/assets/cards/world-games-192-pikkon-the-powerful.webp?v=96868a72db95",
+    "downloadImage": "/assets/cards/downloads/world-games-192-pikkon-the-powerful.webp?v=e20081b267fa"
   },
   {
     "id": "world-games-193-pikkon",
@@ -25440,8 +25440,8 @@ export const catalog = [
     "templateVersion": 3,
     "subset": "Babidi Saga preview distributed with World Games",
     "sourceNumber": "Preview 7",
-    "image": "/assets/cards/world-games-pr7-majin-vegeta-the-dark-prince.webp?v=c89b05eda7d1",
-    "downloadImage": "/assets/cards/downloads/world-games-pr7-majin-vegeta-the-dark-prince.webp?v=7aa91bdb92db",
+    "image": "/assets/cards/world-games-pr7-majin-vegeta-the-dark-prince.webp?v=643cdd3f0eec",
+    "downloadImage": "/assets/cards/downloads/world-games-pr7-majin-vegeta-the-dark-prince.webp?v=3cce794ab061",
     "level": 1,
     "pur": 1,
     "alignment": "Villain",
@@ -26199,8 +26199,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-007-blue-cape-swing.webp?v=99e0373f6980",
-    "downloadImage": "/assets/cards/downloads/babidi-007-blue-cape-swing.webp?v=bbfedc96f799"
+    "image": "/assets/cards/babidi-007-blue-cape-swing.webp?v=66b78a2e310f",
+    "downloadImage": "/assets/cards/downloads/babidi-007-blue-cape-swing.webp?v=056d9c78149f"
   },
   {
     "id": "babidi-008-blue-reflexes",
@@ -26506,8 +26506,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-025-red-uppercut.webp?v=97003a005bc3",
-    "downloadImage": "/assets/cards/downloads/babidi-025-red-uppercut.webp?v=916cfcf09cb0"
+    "image": "/assets/cards/babidi-025-red-uppercut.webp?v=6bf4a8be878d",
+    "downloadImage": "/assets/cards/downloads/babidi-025-red-uppercut.webp?v=41803beed422"
   },
   {
     "id": "babidi-026-saiyan-duck",
@@ -26557,8 +26557,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-028-saiyan-might.webp?v=26adfdec6224",
-    "downloadImage": "/assets/cards/downloads/babidi-028-saiyan-might.webp?v=92c1d9623989"
+    "image": "/assets/cards/babidi-028-saiyan-might.webp?v=9e8bd06cb245",
+    "downloadImage": "/assets/cards/downloads/babidi-028-saiyan-might.webp?v=d9a9f2429f37"
   },
   {
     "id": "babidi-029-saiyan-power-block",
@@ -26813,8 +26813,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-044-blue-palm-sphere.webp?v=866c04fdce21",
-    "downloadImage": "/assets/cards/downloads/babidi-044-blue-palm-sphere.webp?v=ae2bf2669d57"
+    "image": "/assets/cards/babidi-044-blue-palm-sphere.webp?v=d53c2f0a8953",
+    "downloadImage": "/assets/cards/downloads/babidi-044-blue-palm-sphere.webp?v=dc8457b14e1b"
   },
   {
     "id": "babidi-045-blue-prevention-drill",
@@ -26996,8 +26996,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rules": "Physical attack. DAMAGE: AT +2 stages. For this Combat, you cannot perform a Final Physical Attack, but you may discard a card from your hand to perform a physical attack.",
     "templateVersion": 3,
-    "image": "/assets/cards/babidi-053-gokus-berserk.webp?v=35b84f01cb80",
-    "downloadImage": "/assets/cards/downloads/babidi-053-gokus-berserk.webp?v=88a8e0e5939a"
+    "image": "/assets/cards/babidi-053-gokus-berserk.webp?v=f8a8b4ed3c25",
+    "downloadImage": "/assets/cards/downloads/babidi-053-gokus-berserk.webp?v=6e23f5415bca"
   },
   {
     "id": "babidi-054-gokus-shifted-balance-drill",
@@ -27122,8 +27122,8 @@ export const catalog = [
       2680000,
       2800000
     ],
-    "image": "/assets/cards/babidi-057-majin-vegeta-the-evil.webp?v=c8e029b3eab0",
-    "downloadImage": "/assets/cards/downloads/babidi-057-majin-vegeta-the-evil.webp?v=f8979e8f8480"
+    "image": "/assets/cards/babidi-057-majin-vegeta-the-evil.webp?v=63feae2e1122",
+    "downloadImage": "/assets/cards/downloads/babidi-057-majin-vegeta-the-evil.webp?v=8bbbe27103dc"
   },
   {
     "id": "babidi-058-in-the-groove",
@@ -106106,8 +106106,8 @@ export const catalog = [
     "rarity": "Promo",
     "rarityStars": 2,
     "status": "Ready",
-    "image": "/assets/cards/world-games-lv3-rats-foiled-again.webp?v=dca980ee675f",
-    "downloadImage": "/assets/cards/downloads/world-games-lv3-rats-foiled-again.webp?v=f49264ac3618",
+    "image": "/assets/cards/world-games-lv3-rats-foiled-again.webp?v=4c5d3f5cd704",
+    "downloadImage": "/assets/cards/downloads/world-games-lv3-rats-foiled-again.webp?v=62d9a3ac3c5e",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,

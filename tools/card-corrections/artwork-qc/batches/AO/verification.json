@@ -1,0 +1,1502 @@
+[
+  {
+    "index": 1181,
+    "id": "world-games-066-namekian-combo",
+    "path": "public/assets/cards/downloads/world-games-066-namekian-combo.webp",
+    "field": "downloadImage",
+    "source": "7d4282c2597a1cb2cc017964909016d01e36cfbe258328d489016dea7dfa3935",
+    "final": "07f5ae5f555475c5e0d3bd4afe362fd92b305278e703f94f691ecc499372fc3b",
+    "changedPixels": 17667,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 17667,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4435096,
+    "originalRGBA": "de7dbb810a484cd5443155985269c2addf535ddb0c158fe4820f180c83ba86fe",
+    "correctedRGBA": "0c32e11330f379f5e9e576f9cbec145c8f68393535e3a5e39810b91e55ce6089",
+    "patch": "patches/1181-downloadImage.png",
+    "patchOrigin": [
+      631,
+      463
+    ],
+    "patchSHA256": "9f402dd48e642761d70d4b6dde64a60d0e8acf885c965c83f9c479699ff269d3",
+    "changedBounds": [
+      631,
+      463,
+      798,
+      734
+    ]
+  },
+  {
+    "index": 1181,
+    "id": "world-games-066-namekian-combo",
+    "path": "public/assets/cards/world-games-066-namekian-combo.webp",
+    "field": "image",
+    "source": "c71621cbe1183433c3d9ae8655287e9113ac901fd673e26666c50fbf7e19d493",
+    "final": "ea2c67dbd2a3dc95790081235b6644c84a76de180e25b03aa4fffe8487be7757",
+    "changedPixels": 4586,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 5871,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1653024,
+    "originalRGBA": "76562520ee7b03d87b16761bcc91b6acd3cd0dde2ec280752cc96e6848d84f1b",
+    "correctedRGBA": "5085a762804e7d39867398002e9d001623fa01d9e81373fb7a07dabf7dafa279",
+    "patch": "patches/1181-image.png",
+    "patchOrigin": [
+      313,
+      231
+    ],
+    "patchSHA256": "8771eb340feb8ca2bf4ba9f2895fcb6d141f19423a0f104f797961413a444ce1",
+    "changedBounds": [
+      313,
+      231,
+      400,
+      369
+    ]
+  },
+  {
+    "index": 1182,
+    "id": "world-games-067-namekian-double-blast",
+    "path": "public/assets/cards/downloads/world-games-067-namekian-double-blast.webp",
+    "field": "downloadImage",
+    "source": "fae4ef9be7748ae2189c02d0a08eafcdfd5c9ffbfb5aa91a9a21e3ac1266daa7",
+    "final": "92f24ddecc034ccc0b79535e8e0c99df7d1dc4c000351445645bf5f596726d88",
+    "changedPixels": 5441,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 5441,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4804084,
+    "originalRGBA": "ed01a0b408f371a9600c2a63de99623a9aaeeba60b401564ec9fd3327e2b7127",
+    "correctedRGBA": "78ee46390e554dab93a644b7a309a71ccf770744f6dba05ef38c48f9b030cd21",
+    "patch": "patches/1182-downloadImage.png",
+    "patchOrigin": [
+      545,
+      695
+    ],
+    "patchSHA256": "6cd91f81ebeb8ce90e6a2dd21caefab9b77625b1d28c0f5ed15020177065bda3",
+    "changedBounds": [
+      545,
+      695,
+      726,
+      866
+    ]
+  },
+  {
+    "index": 1182,
+    "id": "world-games-067-namekian-double-blast",
+    "path": "public/assets/cards/world-games-067-namekian-double-blast.webp",
+    "field": "image",
+    "source": "ccb3767a813095bdff0415f99ad4466b9d282ec81e58817c19ef2b053a2846cf",
+    "final": "d3da615634408ab0aa43e8eb5e53e296f94850dc483ed9c54bdafb085b3d2b5e",
+    "changedPixels": 1775,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2554,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1698636,
+    "originalRGBA": "c04c0a67e98e780cc1a10fb4e3f69452880335d7bd5021093110705c322b7df8",
+    "correctedRGBA": "9d1adb3ab966c91e788ab15e8f6188068ad369b656f53586a67dcfb11267438b",
+    "patch": "patches/1182-image.png",
+    "patchOrigin": [
+      270,
+      345
+    ],
+    "patchSHA256": "276102f9a6ffea1efd54d56fce6ee36558422b298750504861cf8a3e39885a08",
+    "changedBounds": [
+      270,
+      345,
+      365,
+      435
+    ]
+  },
+  {
+    "index": 1184,
+    "id": "world-games-069-namekian-eye-beam",
+    "path": "public/assets/cards/downloads/world-games-069-namekian-eye-beam.webp",
+    "field": "downloadImage",
+    "source": "2279511865a18543e44a80988806e8b713a863be927a4164bc661ae8efca07f9",
+    "final": "3ca89e1be9631803f26d1849ebbe705505830f78b311a9295af17d93a2dcd934",
+    "changedPixels": 236303,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 236303,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 3825552,
+    "originalRGBA": "8fc48c1e9216b32dec640bcd5be39dce12fb5de3df29f98ce2868aeb3bdcaa40",
+    "correctedRGBA": "29fca22ac9ddf80a4de079ee52e609df6038071fa53ae79798eb34e620bf0128",
+    "patch": "patches/1184-downloadImage.png",
+    "patchOrigin": [
+      861,
+      1038
+    ],
+    "patchSHA256": "491bdb721eaf943f81ea4925483e5020ec4eac0744201583e6208249075ce29a",
+    "changedBounds": [
+      861,
+      1038,
+      1393,
+      1702
+    ]
+  },
+  {
+    "index": 1184,
+    "id": "world-games-069-namekian-eye-beam",
+    "path": "public/assets/cards/world-games-069-namekian-eye-beam.webp",
+    "field": "image",
+    "source": "0e6644e2b659339544bbf3bf9c492ef5b8590c76cdf2a4575b537e4ad6320b90",
+    "final": "df360ff58f914845703070167aeb43475d47c9fa69a282d1cabb240e2214eda3",
+    "changedPixels": 59908,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 62694,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1463656,
+    "originalRGBA": "eebc674310031d7047fb8a43ee28a71aba3dd6c1649abed4409a416ced542617",
+    "correctedRGBA": "0e15b97b502254ab584e9576d58993a7bbc79b8ec22ef64ac4ca5d6a33f08631",
+    "patch": "patches/1184-image.png",
+    "patchOrigin": [
+      429,
+      517
+    ],
+    "patchSHA256": "634ed65cb065c1a329bb9167b8642dae45fcfeff1e6f92f1c4542211cba99b12",
+    "changedBounds": [
+      429,
+      517,
+      699,
+      854
+    ]
+  },
+  {
+    "index": 1189,
+    "id": "world-games-074-namekian-focused-kick",
+    "path": "public/assets/cards/downloads/world-games-074-namekian-focused-kick.webp",
+    "field": "downloadImage",
+    "source": "f964c85606e7b48bd4406eaba48dc237dac10950a9345e8e5046ec1b79225923",
+    "final": "9c6f9ee03af921927743800446da4de84d5a97b40765686068f81b140ddcc5c7",
+    "changedPixels": 5633,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 5633,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4584078,
+    "originalRGBA": "31242df3af75d9adb6d3765da54d6d23c32482f5280b5937e8ef4ffbbdc3ca7e",
+    "correctedRGBA": "b81dab2b8b6a03badbc63b38c55fa9d9530c78463c1c40ae1a9e5c61b030c900",
+    "patch": "patches/1189-downloadImage.png",
+    "patchOrigin": [
+      1658,
+      694
+    ],
+    "patchSHA256": "0b4538ed6ba2d486b668a9cbae741fa628f1dd8ceed61f8f52fa92b46b814d04",
+    "changedBounds": [
+      1658,
+      694,
+      1886,
+      771
+    ]
+  },
+  {
+    "index": 1189,
+    "id": "world-games-074-namekian-focused-kick",
+    "path": "public/assets/cards/world-games-074-namekian-focused-kick.webp",
+    "field": "image",
+    "source": "f4dffa6f4d5483926166185dda08a4b7011f47ebb901b62618781017fbbb2f38",
+    "final": "4fa953570453c7d79f25a8afdbf92770e6802c575d9bea83a5407090493df598",
+    "changedPixels": 1772,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2571,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1681074,
+    "originalRGBA": "3e4317a1d6eb1095f3d9e23c57105613303b891f0042ed57d072fd6719cbd218",
+    "correctedRGBA": "4336ad06b10f2ce9f544c1ea996c40b46cf81c85ab90316e5db25201d93ca834",
+    "patch": "patches/1189-image.png",
+    "patchOrigin": [
+      827,
+      345
+    ],
+    "patchSHA256": "fb7cc425b92deb76e2f3699d0339e31d2284edba3fdfbf5adee6b2c592429bad",
+    "changedBounds": [
+      827,
+      345,
+      944,
+      387
+    ]
+  },
+  {
+    "index": 1190,
+    "id": "world-games-075-namekian-heat-seeking-blast",
+    "path": "public/assets/cards/downloads/world-games-075-namekian-heat-seeking-blast.webp",
+    "field": "downloadImage",
+    "source": "4e1c04b4fba65f6779fcc8e85daf7282c30e5608fb8dded232664807f0e23d57",
+    "final": "b4b4a238432ca8da6d4c52e6bef775a328605c019b7569f66cddd99a7223130b",
+    "changedPixels": 5889,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 5889,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4250352,
+    "originalRGBA": "51325cd1248665bdb4b255b97ec92b270782862061a71cf5ba088e3f6553c563",
+    "correctedRGBA": "f859743ee92e23ed2b88a713eaf9075fd4028224502a8d5c2b2d5f96346937c0",
+    "patch": "patches/1190-downloadImage.png",
+    "patchOrigin": [
+      1074,
+      689
+    ],
+    "patchSHA256": "af15a743fe03e8bbbcaaebd6c7f3da82d2721f29e47d8228146e5ca68583d53d",
+    "changedBounds": [
+      1074,
+      689,
+      1241,
+      827
+    ]
+  },
+  {
+    "index": 1190,
+    "id": "world-games-075-namekian-heat-seeking-blast",
+    "path": "public/assets/cards/world-games-075-namekian-heat-seeking-blast.webp",
+    "field": "image",
+    "source": "e0c3c060cfb6431dfcbae903a1623a26990ad1cf0cf9f0f6e96828e52ffcad1d",
+    "final": "e116dad093a0e507f21b6a00385ebd6705b2528996da07fdac8713db70c0ca98",
+    "changedPixels": 1912,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2786,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1576674,
+    "originalRGBA": "e45fbfe46ddd7d0bc550d727040577d2503fbcf39a4a97136554253f02865f5d",
+    "correctedRGBA": "8affc002f40646ef520efc7fc5c5f658271a5f7084ae9273a2bb2a87340ca85d",
+    "patch": "patches/1190-image.png",
+    "patchOrigin": [
+      535,
+      343
+    ],
+    "patchSHA256": "80cbc31dbfa36518070b335b04f6dbe693e0c0e165f922280f57ecd4f25eea59",
+    "changedBounds": [
+      535,
+      343,
+      622,
+      415
+    ]
+  },
+  {
+    "index": 1209,
+    "id": "world-games-094-red-aggression",
+    "path": "public/assets/cards/downloads/world-games-094-red-aggression.webp",
+    "field": "downloadImage",
+    "source": "1d3c8bd64c7b4f42da5cedc57d233f0808d46af2dd01a197a1c3148017b0e8c9",
+    "final": "0549f6c2e6dd1357f83ed73a61f926b0e99cd13cf192a9f44e61883c4f3d4b0b",
+    "changedPixels": 5424,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 5424,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5327980,
+    "originalRGBA": "f54da45b0cefdbee798d456d37a6746762b46092d71352fbe20b3cdcc2d186f8",
+    "correctedRGBA": "1d283e1b71bc77aa392ece528b206e9b968654120082fec0cb29b99aae773363",
+    "patch": "patches/1209-downloadImage.png",
+    "patchOrigin": [
+      1204,
+      822
+    ],
+    "patchSHA256": "4d8c78480cb284d2129db05581d9739dde00872351aec751b49c5e8705f3595f",
+    "changedBounds": [
+      1204,
+      822,
+      1302,
+      910
+    ]
+  },
+  {
+    "index": 1209,
+    "id": "world-games-094-red-aggression",
+    "path": "public/assets/cards/world-games-094-red-aggression.webp",
+    "field": "image",
+    "source": "447dedfe66fa869a5e635004f86aec22787fb21ee17708aa8da2e9ab0d34edbf",
+    "final": "7318f43c9d09cfeb1c311ffec6ea8cb58b3e818bae111f1dd4a2b5f28e4bc0da",
+    "changedPixels": 1424,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1920,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1829036,
+    "originalRGBA": "c0bf2e33c333f138eb03418ae637cb2ee835ab31b75ff827be3534f797c9d9ab",
+    "correctedRGBA": "afcd90001586ea87d2928e9888b34eebc878b8ca7907b235d4736fd7d7433b41",
+    "patch": "patches/1209-image.png",
+    "patchOrigin": [
+      601,
+      410
+    ],
+    "patchSHA256": "30e86ed406c08627ceaba7ec5939c612269cd22194c79bac7857f8ab11f52873",
+    "changedBounds": [
+      601,
+      410,
+      653,
+      456
+    ]
+  },
+  {
+    "index": 1231,
+    "id": "world-games-116-straining-counterstrike-move",
+    "path": "public/assets/cards/downloads/world-games-116-straining-counterstrike-move.webp",
+    "field": "downloadImage",
+    "source": "961f110acda04ad3d8dda01da0f2103cfa8208451c11bec1b438c70a4f9c0c40",
+    "final": "bc33df99c1ce040cf9ef1ac9985531958f585c0753063abf7deb1044be92c47f",
+    "changedPixels": 14465,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 14465,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5673504,
+    "originalRGBA": "a966469f0ab077be70ba4c4bee21b10bed18a73271f2f19b9ba36b8b59f060b9",
+    "correctedRGBA": "52b6deb7247f21cc485eeda431940c8d0cca3e5f08270efb3dcc4e04d28e89b8",
+    "patch": "patches/1231-downloadImage.png",
+    "patchOrigin": [
+      691,
+      688
+    ],
+    "patchSHA256": "431bf77f3b6eaf460fdbcb23bc986b65f18eb3836f7637bca520d373ffdd3b42",
+    "changedBounds": [
+      691,
+      688,
+      1190,
+      919
+    ]
+  },
+  {
+    "index": 1231,
+    "id": "world-games-116-straining-counterstrike-move",
+    "path": "public/assets/cards/world-games-116-straining-counterstrike-move.webp",
+    "field": "image",
+    "source": "18f862cc93117826cb7a4aeab9cee7c4b893fe795dadf39909619aebc9474629",
+    "final": "e9be815519e2020290085007d074faa9515f46b3527b3dea4e31970af90ae5e1",
+    "changedPixels": 4009,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 5032,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1855402,
+    "originalRGBA": "731d1ff539c7eb70a70e836e11afd694692f0075e1fbcd49788c8d509f91d56d",
+    "correctedRGBA": "6bb07d692c40268bb1646ce72405515c40dedfd5f2ff0c1a9d0f272a50613cfd",
+    "patch": "patches/1231-image.png",
+    "patchOrigin": [
+      343,
+      342
+    ],
+    "patchSHA256": "5a35884ef6454b75f20e4048ede9c50a6092d4de0112ce920b30067a7aeb920f",
+    "changedBounds": [
+      343,
+      342,
+      597,
+      459
+    ]
+  },
+  {
+    "index": 1248,
+    "id": "world-games-133-red-jump-kick",
+    "path": "public/assets/cards/downloads/world-games-133-red-jump-kick.webp",
+    "field": "downloadImage",
+    "source": "4f7bc676c19164277da562e4ff02d2579511935972580d1afa90bf546ad176e6",
+    "final": "d06b361aff4c1f5caabf7c3118f2c6767ae5a0b9a99714845ca9a4cd6aa340f8",
+    "changedPixels": 44794,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 44794,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5405704,
+    "originalRGBA": "71af37dd3fe4c15efb9781dd158ec6355fa70012201de77cb46967b228372438",
+    "correctedRGBA": "e467cde58f39f7eaddc2e124f148dd34805a0247375ef92ebed7f7e207f0e9b9",
+    "patch": "patches/1248-downloadImage.png",
+    "patchOrigin": [
+      228,
+      651
+    ],
+    "patchSHA256": "579834baf02eacc9a206dde94d6cd20e7b817bdb99db11f8d069c6409a91870d",
+    "changedBounds": [
+      228,
+      651,
+      1317,
+      1625
+    ]
+  },
+  {
+    "index": 1248,
+    "id": "world-games-133-red-jump-kick",
+    "path": "public/assets/cards/world-games-133-red-jump-kick.webp",
+    "field": "image",
+    "source": "d028d3fe0db6e03347a001376cf269b95b80d462a3cfb98c606fefbcd430828c",
+    "final": "eb057843157bb56c9f263ba869d82ee09b037efb955555c95a6ec37eb6cdf352",
+    "changedPixels": 12393,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 14344,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1810716,
+    "originalRGBA": "1ab207c5d13203e3562848eaf9b862d0e3ddfaf2abeb8dc247bb5073ebcac8b6",
+    "correctedRGBA": "e37914310f489d1f44ff9177c2754b99a697a15d7606a2ac8a5de5a2dd12d71f",
+    "patch": "patches/1248-image.png",
+    "patchOrigin": [
+      111,
+      325
+    ],
+    "patchSHA256": "73ecc7fa6d7048f752065e6607409794d09a1b7a929e9127260783b50c053320",
+    "changedBounds": [
+      111,
+      325,
+      660,
+      815
+    ]
+  },
+  {
+    "index": 1254,
+    "id": "world-games-139-namekian-style-mastery",
+    "path": "public/assets/cards/downloads/world-games-139-namekian-style-mastery.webp",
+    "field": "downloadImage",
+    "source": "f388ff729f6dbbe80d967b70937e9908417cbe2b871c352f14b9a98265ed2a66",
+    "final": "7a28d8450b56d2917913c38e847b037a88b0d16715676a31e7ccfb8af2a8282e",
+    "changedPixels": 22729,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 22729,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5065850,
+    "originalRGBA": "09014f864ba0cb4183709abe6c3cdaecda71a004ff70da29110561e8c5a2bde3",
+    "correctedRGBA": "b9d86d5534634f37eb25c5b43bd717d806270755f47eceaf484cdba9ffe37efd",
+    "patch": "patches/1254-downloadImage.png",
+    "patchOrigin": [
+      760,
+      634
+    ],
+    "patchSHA256": "85a872872b8dd50c3478874d596acc4ff4127dcfdb7ca733856a3cac2847e7d7",
+    "changedBounds": [
+      760,
+      634,
+      1340,
+      829
+    ]
+  },
+  {
+    "index": 1254,
+    "id": "world-games-139-namekian-style-mastery",
+    "path": "public/assets/cards/world-games-139-namekian-style-mastery.webp",
+    "field": "image",
+    "source": "65ebdf6762f33ac5a9e966f9807a755319bf2308f3e2019dbfd03211285e047d",
+    "final": "8d2d7cd5fb2a31104cf4bb577d779997b044a2dc67c8bc4f5b0a5e144538500f",
+    "changedPixels": 6203,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 8108,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1792114,
+    "originalRGBA": "27033bbf117c11f57e4bf245e1b34fd369225c05cdffb93944b1d749336b2b20",
+    "correctedRGBA": "118c19ae1e20e6d4fbd7a4e318fd30e04f07a7b325a1958c9ee14b3618d005d2",
+    "patch": "patches/1254-image.png",
+    "patchOrigin": [
+      377,
+      315
+    ],
+    "patchSHA256": "33751cf4857e4dd1ed75a7017fdef3e85230c4bdc9bda380ce84379d5b84db05",
+    "changedBounds": [
+      377,
+      315,
+      670,
+      417
+    ]
+  },
+  {
+    "index": 1261,
+    "id": "world-games-146-pikkon-the-hero",
+    "path": "public/assets/cards/downloads/world-games-146-pikkon-the-hero.webp",
+    "field": "downloadImage",
+    "source": "cc78684af7b32affe47e775cf037fd916269ae04f1a5e438fcda5ccb0862a2e8",
+    "final": "e528e3f62909d2bb8e075e0825c67959fa1640948219bc2affbebff5d0ea5e11",
+    "changedPixels": 1355,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1355,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5235514,
+    "originalRGBA": "e919db3912ac31cf9cce8ae901a666506a0d05f48942e5ba47eec6a28131281f",
+    "correctedRGBA": "4bc3196a32b9d343cb5021fd6b24c70ae2a7616a30dfedc8cfeaba594accc4fe",
+    "patch": "patches/1261-downloadImage.png",
+    "patchOrigin": [
+      806,
+      541
+    ],
+    "patchSHA256": "7977ccf4d4c5e2e62377bedfd81ef81e58f1303877ccb2ec3e72e890dca1d656",
+    "changedBounds": [
+      806,
+      541,
+      862,
+      599
+    ]
+  },
+  {
+    "index": 1261,
+    "id": "world-games-146-pikkon-the-hero",
+    "path": "public/assets/cards/world-games-146-pikkon-the-hero.webp",
+    "field": "image",
+    "source": "97cb893a366c68d445da84823e19bdcce05ae0e2afa8db72cc9519aeafb9637b",
+    "final": "771541cf7a7128380c430693200cbc8e5f0387d9c9f07d7224d4ebcd07248fb0",
+    "changedPixels": 356,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 601,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1695856,
+    "originalRGBA": "de7345dcec0049897211dce18cdc2cade9c9a6fff7bd04e196b03e61bb600ae9",
+    "correctedRGBA": "e74d2e3da2d6a4c887795725f2edb3f02487d4352848d3103244ca165be69995",
+    "patch": "patches/1261-image.png",
+    "patchOrigin": [
+      403,
+      270
+    ],
+    "patchSHA256": "7d2e886433cf885dac7142374152db9a94a793e2d84b1b01d32c684ab6ddacc3",
+    "changedBounds": [
+      403,
+      270,
+      431,
+      300
+    ]
+  },
+  {
+    "index": 1268,
+    "id": "world-games-153-arqua-the-water-champion",
+    "path": "public/assets/cards/downloads/world-games-153-arqua-the-water-champion.webp",
+    "field": "downloadImage",
+    "source": "f3939cd05821bb1ddb4e8cd7befaa24d35f0d83e7ce0775ac71405cbc3e0ddda",
+    "final": "0ffb3ae9392cf8f27696d9f7f824c48c97c6dc5c3d754dc8b89cf05408860fc9",
+    "changedPixels": 243837,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 243837,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4213364,
+    "originalRGBA": "1b9be030e49cc74d26347518ace930b1292fc3e1f8eb68a66975ba9066b7a465",
+    "correctedRGBA": "4b67d495617d84f0744b1cfd66afb6ede62f8d7649f269f97c2000744d6c84ef",
+    "patch": "patches/1268-downloadImage.png",
+    "patchOrigin": [
+      60,
+      763
+    ],
+    "patchSHA256": "f57cfb32f53e5f812b4f5f593d8a81421057ad3e1ad637a534d152658941ead6",
+    "changedBounds": [
+      60,
+      763,
+      1621,
+      1341
+    ]
+  },
+  {
+    "index": 1268,
+    "id": "world-games-153-arqua-the-water-champion",
+    "path": "public/assets/cards/world-games-153-arqua-the-water-champion.webp",
+    "field": "image",
+    "source": "ab5e96035a82dc94956218e22c306ddb1c761b0dcafbe5150726d73466801ff5",
+    "final": "185d60a768ad692a0d6d52f01c7071672ef8b86a7395a6e8e286ea6dbab5102c",
+    "changedPixels": 61475,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 64115,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1421702,
+    "originalRGBA": "60ef82fbe1303ca61387621ab609d4b9dd82ca925145e255ef5ae040c48858bc",
+    "correctedRGBA": "bf7e22a57d2a6d22157b832d12a3139a6d9dbf6414e4c20dfde79b6d3584e567",
+    "patch": "patches/1268-image.png",
+    "patchOrigin": [
+      30,
+      381
+    ],
+    "patchSHA256": "970bdf79261e892ec841c876c05d33f4d905b63055ee160679e3102bba2dbb6e",
+    "changedBounds": [
+      30,
+      381,
+      811,
+      671
+    ]
+  },
+  {
+    "index": 1272,
+    "id": "world-games-157-world-tournament",
+    "path": "public/assets/cards/downloads/world-games-157-world-tournament.webp",
+    "field": "downloadImage",
+    "source": "1404aee14cd57904652ab55c2b986369b9805521c4360f55cfa058f18954a8a4",
+    "final": "42961df8c15ea76404da82595bddecbc74238612b01272d44bcde9ed82e169b2",
+    "changedPixels": 48444,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 48444,
+    "size": [
+      2968,
+      2120
+    ],
+    "bytes": 5278396,
+    "originalRGBA": "a5cef5c6a028ccacc97d312342638b132385d0322a6bb6df7c30b7fd1e7fbbae",
+    "correctedRGBA": "4cfd7597c079b58170c1ca1ed99d596358412805518bd83ec6f2d4e659312b3f",
+    "patch": "patches/1272-downloadImage.png",
+    "patchOrigin": [
+      1235,
+      346
+    ],
+    "patchSHA256": "7a642722d512ec56c31912dbfaaf1795b4b6557dc14cfd7dd95e5ece97aa400b",
+    "changedBounds": [
+      1235,
+      346,
+      1754,
+      446
+    ]
+  },
+  {
+    "index": 1272,
+    "id": "world-games-157-world-tournament",
+    "path": "public/assets/cards/world-games-157-world-tournament.webp",
+    "field": "image",
+    "source": "cb0b9432ec3328dd4cebb4af460983c34735e20df7e754166331c5ee01ae4cce",
+    "final": "9c00932966fa0147c780a81933d53efd2543cdc7244602f56f6f6e07fb1bfca4",
+    "changedPixels": 12910,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 14059,
+    "size": [
+      1484,
+      1060
+    ],
+    "bytes": 1727346,
+    "originalRGBA": "ad8fa44667f428393c064682c3cb663635a4289b3f55ed962cb91bafa07e7bc5",
+    "correctedRGBA": "26fef5592d6f19b40186746634f60b53e41604efa6e2b572ed15555dee10354f",
+    "patch": "patches/1272-image.png",
+    "patchOrigin": [
+      616,
+      171
+    ],
+    "patchSHA256": "c9d4ff46ce8839c31d440f3ebcc9da5c26f8a1887a910efeb36d2d2a2979d4c9",
+    "changedBounds": [
+      616,
+      171,
+      879,
+      225
+    ]
+  },
+  {
+    "index": 1274,
+    "id": "world-games-159-goku-the-galaxys-hero",
+    "path": "public/assets/cards/downloads/world-games-159-goku-the-galaxys-hero.webp",
+    "field": "downloadImage",
+    "source": "8beb063947c9d81555db733b8ce365bdc7875c84f0f3ab61dc84bc8f8c98aba9",
+    "final": "ffb79fbc380ff83e964964ddf9285df4b40d8ff04f3a8df0a10c13aac333a69e",
+    "changedPixels": 412,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 412,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5723258,
+    "originalRGBA": "79c57d9012cf4bb268acabd5258d71aa250e6237d198cfc3f1a0489f8082b0da",
+    "correctedRGBA": "672a2b03460efac85542ede8cc56ea2a96782c112363df55c2f481bebd95417d",
+    "patch": "patches/1274-downloadImage.png",
+    "patchOrigin": [
+      773,
+      786
+    ],
+    "patchSHA256": "504265624d6642f4ffaecb83dacbb665b47e1f269454373d9fdd91b26c6bb5cf",
+    "changedBounds": [
+      773,
+      786,
+      915,
+      805
+    ]
+  },
+  {
+    "index": 1274,
+    "id": "world-games-159-goku-the-galaxys-hero",
+    "path": "public/assets/cards/world-games-159-goku-the-galaxys-hero.webp",
+    "field": "image",
+    "source": "12fdccf32b4fcdf35a456213bdf1b52be2811da730bb085485b17d5d7981d821",
+    "final": "affbd9d0c8114ff4bcb3d4a3dd3408a65980fdee5f61158f64d1d428b24fa347",
+    "changedPixels": 211,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 402,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1901944,
+    "originalRGBA": "129c5dc8f2edb7f9430f5d3ac1496018f20cf43da2be305f8947a07785e6a16d",
+    "correctedRGBA": "d76b84fe00f9e217d21ee03543077d23db6839e8e08d0cb8be96a33ffda856c0",
+    "patch": "patches/1274-image.png",
+    "patchOrigin": [
+      385,
+      391
+    ],
+    "patchSHA256": "9752234c41872bac3b1222337eaa721c129d36db39e3972f29925df33ace9b51",
+    "changedBounds": [
+      385,
+      391,
+      460,
+      405
+    ]
+  },
+  {
+    "index": 1285,
+    "id": "world-games-170-goku-the-warrior",
+    "path": "public/assets/cards/downloads/world-games-170-goku-the-warrior.webp",
+    "field": "downloadImage",
+    "source": "1378f7f76a32f3de9273422222116a8d4e86b21166fde21de34b6a3ccdb681ce",
+    "final": "69f7a22157ba4623ea9ccd90b21e60f237306669d45b07dea7a5a7ebdf70d03b",
+    "changedPixels": 43311,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 43311,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5230048,
+    "originalRGBA": "dfc433ff786ccadab7327259c615ba69ff27711cb604999e0182e372249eb6de",
+    "correctedRGBA": "b2246a2dd21ceaf2b5a19a7fe73f7e94fb81299da0d4ee511ec9d1780e3299c7",
+    "patch": "patches/1285-downloadImage.png",
+    "patchOrigin": [
+      1295,
+      1049
+    ],
+    "patchSHA256": "93c1283322322cfa5b1f5464a0134d8d908a9d4a81d8bcfa0756e19d4fd5395c",
+    "changedBounds": [
+      1295,
+      1049,
+      1584,
+      1320
+    ]
+  },
+  {
+    "index": 1285,
+    "id": "world-games-170-goku-the-warrior",
+    "path": "public/assets/cards/world-games-170-goku-the-warrior.webp",
+    "field": "image",
+    "source": "3cb8d27c24ff67e8973beb6b6894971e0ba5a739e9dd3718ef34f03ff205635a",
+    "final": "7c95db3b25cad922120a6c2b3ca93df203b7146f3e96ca70e0f305e12f14b60e",
+    "changedPixels": 11683,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 13024,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1759232,
+    "originalRGBA": "eeab7eff4b796d125fa200337aeb3b345485a3e15bcd0f93fa1b96ac2f1bf57c",
+    "correctedRGBA": "d7502fa1b92d840cae36e45b114d12390d4959a4735c4f273348ec9958e85b9f",
+    "patch": "patches/1285-image.png",
+    "patchOrigin": [
+      645,
+      522
+    ],
+    "patchSHA256": "1c751fe9c7f2537939b9921e01e878932e761e2dafe2c271b0cb65298ecf8b74",
+    "changedBounds": [
+      645,
+      522,
+      794,
+      662
+    ]
+  },
+  {
+    "index": 1290,
+    "id": "world-games-175-goten-the-brother",
+    "path": "public/assets/cards/downloads/world-games-175-goten-the-brother.webp",
+    "field": "downloadImage",
+    "source": "573c17971ba8ffdac2e12ce118a74a4a529aa79989624eff90cb1ac8f518b0b3",
+    "final": "da061357a05610657ddf0ecbf535f0e7905e7928060de72c5489629a61f22791",
+    "changedPixels": 18265,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 18265,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5135048,
+    "originalRGBA": "5fd53e7f185b4314de57b5c34cbd46aa1780f190131eb90bd28c5e45e4547aee",
+    "correctedRGBA": "acad7ca948b84441b667f45eafee6eebd1a78b26f463445429df76dc6995efd5",
+    "patch": "patches/1290-downloadImage.png",
+    "patchOrigin": [
+      542,
+      712
+    ],
+    "patchSHA256": "fd632e78e04ded7652f682b8bb312bbf092cfa3151521eb42b9d6da8147260b2",
+    "changedBounds": [
+      542,
+      712,
+      731,
+      904
+    ]
+  },
+  {
+    "index": 1290,
+    "id": "world-games-175-goten-the-brother",
+    "path": "public/assets/cards/world-games-175-goten-the-brother.webp",
+    "field": "image",
+    "source": "23a743f5bc48add0ebc18dadbb8108b0ef418e296841b9f7253208a54db55906",
+    "final": "cbf92d77af74c34f165e437238af0e62ec1c8024a0b588c28739045769c02b29",
+    "changedPixels": 4657,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 5701,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1718770,
+    "originalRGBA": "747dd8d09c096704f73b63bd27f967712cd8340326fa7e1ffd37a29644b36abd",
+    "correctedRGBA": "7a7019f248712245b89c2b63ac27d61cbfd1ff0ca0156df462f15bc6cf6094c6",
+    "patch": "patches/1290-image.png",
+    "patchOrigin": [
+      271,
+      356
+    ],
+    "patchSHA256": "7fc3f5e5543f0ae32e212b870db83d938462714cfbb4f1952d159f22dce98f38",
+    "changedBounds": [
+      271,
+      356,
+      366,
+      452
+    ]
+  },
+  {
+    "index": 1304,
+    "id": "world-games-189-olibu",
+    "path": "public/assets/cards/downloads/world-games-189-olibu-no-silhouette.webp",
+    "field": "downloadImage",
+    "source": "e1657e30495bf6efc1c62a7f740e2e3fe570da6beb9b2c2f54eea51149486cfc",
+    "final": "c28d7d63a85880ee77fa7fef526f5fcd7c4e594627576dd34ab261fe48a35ff8",
+    "changedPixels": 12238,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 12238,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 6514752,
+    "originalRGBA": "6d601bf4b0297a1603051fb13e0993eb58bba8cbff7d0a20987ddfc99d32febe",
+    "correctedRGBA": "267736e910efb3184c9df5335b01d4365ee1c7df8db16a8063bfc0f9960befd4",
+    "patch": "patches/1304-downloadImage.png",
+    "patchOrigin": [
+      625,
+      1012
+    ],
+    "patchSHA256": "dbb3c28880e2223e21d206f89a78f032f3ab055af30b22fc3e77719ac755158f",
+    "changedBounds": [
+      625,
+      1012,
+      792,
+      1132
+    ]
+  },
+  {
+    "index": 1304,
+    "id": "world-games-189-olibu",
+    "path": "public/assets/cards/world-games-189-olibu-no-silhouette.webp",
+    "field": "image",
+    "source": "8c285c7303629ebfc8eda86f36366826eab9bad2f70074f6c248e9c7ad8dcace",
+    "final": "11d7be55510cc968e6dfec078ffbce8cf80f72911fd91f17142aa5daa819881d",
+    "changedPixels": 3349,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 3889,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 2097524,
+    "originalRGBA": "5b48d91f07a92d391b7fe6d92b459f6ec0f65b8f569ea96f636add3d5a6cdef2",
+    "correctedRGBA": "14699cd1ae672e91c0a564655d4e21423d6059b4b853935cf673a89b43800a6a",
+    "patch": "patches/1304-image.png",
+    "patchOrigin": [
+      310,
+      504
+    ],
+    "patchSHA256": "f94885066b5dbb9274639f8d97debcf0f30dded271fce1db3e347768389cd6b1",
+    "changedBounds": [
+      310,
+      504,
+      398,
+      568
+    ]
+  },
+  {
+    "index": 1307,
+    "id": "world-games-192-pikkon-the-powerful",
+    "path": "public/assets/cards/downloads/world-games-192-pikkon-the-powerful.webp",
+    "field": "downloadImage",
+    "source": "3e4ec9318e47cc593a472f31983145b2f737e78758e830dbfbe0d54e83053c9c",
+    "final": "e20081b267fa74bccce58e61b17efe15f9a464b1455590b7a8a79b9946d2ad72",
+    "changedPixels": 8392,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 8392,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4835082,
+    "originalRGBA": "c658fb5359f2725b69b46494d4faf585bc33f19e82813f728f8e7536f20039a1",
+    "correctedRGBA": "af18c97c43b6471658f5c33de63279a311c1cb851dd5b6a47cda2e20312826ee",
+    "patch": "patches/1307-downloadImage.png",
+    "patchOrigin": [
+      831,
+      843
+    ],
+    "patchSHA256": "6082b3870c65681b0e45e89afbaede69ec8a22ad0fa15ad0cae9f18bff343afc",
+    "changedBounds": [
+      831,
+      843,
+      971,
+      992
+    ]
+  },
+  {
+    "index": 1307,
+    "id": "world-games-192-pikkon-the-powerful",
+    "path": "public/assets/cards/world-games-192-pikkon-the-powerful.webp",
+    "field": "image",
+    "source": "7a06d0b74ac1c53bad30edbe4246f3f4720cc0f24af6f31dd644a69e5926250f",
+    "final": "96868a72db954bb105570c68fb5c1beed162eef15cdd9cdaef9f69bd947745e5",
+    "changedPixels": 2156,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2960,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1699582,
+    "originalRGBA": "14f0a959d25b2e9f62aeada054dc5f910fa9d3bbdc7589e36d9e784ffb56abe1",
+    "correctedRGBA": "01b7d828a4ffaf1997023ed67137f3a4fbaeb8dfa01a89092cb51cab84b4c3c6",
+    "patch": "patches/1307-image.png",
+    "patchOrigin": [
+      415,
+      421
+    ],
+    "patchSHA256": "4961c206f8fb0f5774f107ae86e0378d02039d6aecec13be8c048704802cd0a7",
+    "changedBounds": [
+      415,
+      421,
+      486,
+      496
+    ]
+  },
+  {
+    "index": 1319,
+    "id": "world-games-lv3-rats-foiled-again",
+    "path": "public/assets/cards/downloads/world-games-lv3-rats-foiled-again.webp",
+    "field": "downloadImage",
+    "source": "f49264ac361883055e917040d2921916e2b9797aaa31552e9acc71a269b08e0d",
+    "final": "62d9a3ac3c5ea65ccc49d6346bf1e66a767be7f267cd024ddb214c7de7303b4c",
+    "changedPixels": 177,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 177,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5528540,
+    "originalRGBA": "480bee9d5449c4c68dca45f5679826cffb7f08c768e944763984b348b25f93bc",
+    "correctedRGBA": "afd974f39b8743ef3e1349879e872d23f97bd0e42c72693b628bb281afb3cb85",
+    "patch": "patches/1319-downloadImage.png",
+    "patchOrigin": [
+      693,
+      1313
+    ],
+    "patchSHA256": "11b7acbe1126635e9a66732cca4dd45231343ed4144d9d401c8751c0168345cb",
+    "changedBounds": [
+      693,
+      1313,
+      778,
+      1336
+    ]
+  },
+  {
+    "index": 1319,
+    "id": "world-games-lv3-rats-foiled-again",
+    "path": "public/assets/cards/world-games-lv3-rats-foiled-again.webp",
+    "field": "image",
+    "source": "dca980ee675f5f14fd4d9ea5935456fea285ca3c78409aed3423c7c348adf3d1",
+    "final": "4c5d3f5cd704834d253fb0ffa96d1f87fe6232fab91de64eb343e9a65a12fc38",
+    "changedPixels": 53,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 165,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1664452,
+    "originalRGBA": "51e91bcbfb5112e7fa09fbdb276bd8e1778f4e44fa90e83197380940468b6b1f",
+    "correctedRGBA": "7e03d364e246be0b325831c8302d0e5a5ddbb516dc06b7892d735c2ea109f48c",
+    "patch": "patches/1319-image.png",
+    "patchOrigin": [
+      346,
+      656
+    ],
+    "patchSHA256": "ec7c9a007b3d726598f0d834a52844707e505e395e1075d4ee2fa3ba106b80b8",
+    "changedBounds": [
+      346,
+      656,
+      389,
+      668
+    ]
+  },
+  {
+    "index": 1340,
+    "id": "world-games-pr7-majin-vegeta-the-dark-prince",
+    "path": "public/assets/cards/downloads/world-games-pr7-majin-vegeta-the-dark-prince.webp",
+    "field": "downloadImage",
+    "source": "7aa91bdb92db8845da234205a2ca366f1baa56db70fbe752de8482599372960d",
+    "final": "3cce794ab06153baed85194b2692c6bd39c56b9553d609defab9f86963553672",
+    "changedPixels": 466,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 466,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5298012,
+    "originalRGBA": "9090f317a94e0eb7bf8200f7be9bebf213b1b59c09a56a3f1f7438410c8d9d8b",
+    "correctedRGBA": "7e039efb0b3f7d7a0d4cf05bee90ec75ae6c838a0901f97e8c9f01c054a18c5e",
+    "patch": "patches/1340-downloadImage.png",
+    "patchOrigin": [
+      527,
+      708
+    ],
+    "patchSHA256": "39b3dd044a06f81941309590f573f458349e90aec8a98a2d94dd3de48fddeec5",
+    "changedBounds": [
+      527,
+      708,
+      550,
+      748
+    ]
+  },
+  {
+    "index": 1340,
+    "id": "world-games-pr7-majin-vegeta-the-dark-prince",
+    "path": "public/assets/cards/world-games-pr7-majin-vegeta-the-dark-prince.webp",
+    "field": "image",
+    "source": "c89b05eda7d1cc088e47f50a852175199ab55b362225834b1171b25cd363c1aa",
+    "final": "643cdd3f0eec92b5a10cbbdea284009b3839b52f965f259a4f276bb8a16a9619",
+    "changedPixels": 171,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 322,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1762938,
+    "originalRGBA": "c0d23f1b0ddf35ae72bd1e58fbdb0553281b52ee90e3b82c29fca73180d71bf6",
+    "correctedRGBA": "7948595b3ff739f9bc61e111c9cd20f4a4b7286b57a6945d41584333d69895a2",
+    "patch": "patches/1340-image.png",
+    "patchOrigin": [
+      262,
+      352
+    ],
+    "patchSHA256": "ef8c9f42df8e7802af938c6efe6c1d0faf23dcd022e2b03ac6002d5116cb9963",
+    "changedBounds": [
+      262,
+      352,
+      277,
+      375
+    ]
+  },
+  {
+    "index": 1353,
+    "id": "babidi-007-blue-cape-swing",
+    "path": "public/assets/cards/downloads/babidi-007-blue-cape-swing.webp",
+    "field": "downloadImage",
+    "source": "bbfedc96f79908637365ee1326f56f7328a873bb1901a58880436a0016f078a8",
+    "final": "056d9c78149f1e1b9f0290c867e22066a6d3691a86042e4e715fac9221c499b9",
+    "changedPixels": 4820,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 4820,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5367862,
+    "originalRGBA": "f071bdddf55ff2769c5941f970c776c5f74bf031253ac45ac4b80c159161d48b",
+    "correctedRGBA": "827a3f86991c327042f652bf5b8f7a5a4acdde1920e67af6281dae7dc59946c6",
+    "patch": "patches/1353-downloadImage.png",
+    "patchOrigin": [
+      332,
+      375
+    ],
+    "patchSHA256": "a9a3f285ca11bb4ac671afccd869ba3c3b3c34ebbe0f4386c5559726f2041f95",
+    "changedBounds": [
+      332,
+      375,
+      465,
+      425
+    ]
+  },
+  {
+    "index": 1353,
+    "id": "babidi-007-blue-cape-swing",
+    "path": "public/assets/cards/babidi-007-blue-cape-swing.webp",
+    "field": "image",
+    "source": "99e0373f6980cde2915ac23ec33ad250ef183af43af76561a602c71be24e5038",
+    "final": "66b78a2e310f3662b6654b8acb6aac70fe00cc77f93d5a3621c83eed2aeb8bf4",
+    "changedPixels": 1405,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1729,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1889844,
+    "originalRGBA": "0300b6ec5ddec5746ffa0fb45f78bd83913c3f13f12457239e974bde4e35a877",
+    "correctedRGBA": "0a2ab4389784590220d2d06552bb33fa58e51623af7586d374b0624e385d94a4",
+    "patch": "patches/1353-image.png",
+    "patchOrigin": [
+      163,
+      185
+    ],
+    "patchSHA256": "8f6265c8e41ae42dd569915d079b12c25217b0329cc559df3c260cdcee04ef9f",
+    "changedBounds": [
+      163,
+      185,
+      235,
+      215
+    ]
+  },
+  {
+    "index": 1371,
+    "id": "babidi-025-red-uppercut",
+    "path": "public/assets/cards/downloads/babidi-025-red-uppercut.webp",
+    "field": "downloadImage",
+    "source": "916cfcf09cb08029e12c6e78f964e125342329f28db3de598459d5ba4ab0f462",
+    "final": "41803beed4226ed00bccfc998f35b6b13567bac731260b84387c2ea501529db3",
+    "changedPixels": 4821,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 4821,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5861640,
+    "originalRGBA": "ac7fc8c8ed07c5e856ca076841ab59c64d8f76b51c105606fe0992a79e20afb2",
+    "correctedRGBA": "ab53e8b452bf0b8fd566d8f5054972306e911da057baf0c6495b8e51efef296a",
+    "patch": "patches/1371-downloadImage.png",
+    "patchOrigin": [
+      115,
+      1353
+    ],
+    "patchSHA256": "1c9cf5f4b5d84a2153866fe5fa4333ca09e9e0ca544ec77521c79f6248eb4dbc",
+    "changedBounds": [
+      115,
+      1353,
+      278,
+      1461
+    ]
+  },
+  {
+    "index": 1371,
+    "id": "babidi-025-red-uppercut",
+    "path": "public/assets/cards/babidi-025-red-uppercut.webp",
+    "field": "image",
+    "source": "97003a005bc33882447e37e4474df67f10461fb2bd908f7129086f8f7c574641",
+    "final": "6bf4a8be878dad720ced4e49d796fb35c1418a3c320cdd8a80db5fe683777182",
+    "changedPixels": 1473,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2098,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1975174,
+    "originalRGBA": "a89845728bc428be85b85aaaf3e97d63315c73063fb332a4b7ff7b907460ddd7",
+    "correctedRGBA": "5eac1c7e566be08d88f2787c47c79b50252eac7fea466d2321b9fcbd24520561",
+    "patch": "patches/1371-image.png",
+    "patchOrigin": [
+      56,
+      675
+    ],
+    "patchSHA256": "f72f13fd5d72a97fc3ab9f9aa2b2d7102b2eb6a86f67d5d76406cb341578a55f",
+    "changedBounds": [
+      56,
+      675,
+      141,
+      732
+    ]
+  },
+  {
+    "index": 1374,
+    "id": "babidi-028-saiyan-might",
+    "path": "public/assets/cards/downloads/babidi-028-saiyan-might.webp",
+    "field": "downloadImage",
+    "source": "92c1d96239893ca992f8ee66464b90a9fd78f29b2a966c0b193aec54059db398",
+    "final": "d9a9f2429f379abe8097a1eaf8f0c9c4fba9904c6c4dab24ec2fb13c5240d548",
+    "changedPixels": 5008,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 5008,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5442132,
+    "originalRGBA": "f460fa174b37dcd68809dca65af8330fb11179880d44a9a58b20062fb2a4821b",
+    "correctedRGBA": "9cbfdc3017fcbe50ae186c33eccf946146c30eb3441887470b5a138f8a7a3e8e",
+    "patch": "patches/1374-downloadImage.png",
+    "patchOrigin": [
+      417,
+      738
+    ],
+    "patchSHA256": "cebd55bbf203e55438e172165317bfe8eec39bd792317692e48bf82c3e0839ac",
+    "changedBounds": [
+      417,
+      738,
+      586,
+      798
+    ]
+  },
+  {
+    "index": 1374,
+    "id": "babidi-028-saiyan-might",
+    "path": "public/assets/cards/babidi-028-saiyan-might.webp",
+    "field": "image",
+    "source": "26adfdec62244d3f0975f1094af8b4f4ecbb30fd9194cbeb9b050d47932da6a9",
+    "final": "9e8bd06cb2455a14b97b60dca6f5fc66f9838ce8625fb001c3e05316dadd67b3",
+    "changedPixels": 1551,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1902,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1892704,
+    "originalRGBA": "69f8858ca4ff9e9264ec7e367e73a60dcb0a3d32b7a9e91d141f09f4c9f71609",
+    "correctedRGBA": "06be960a7b5ceb6110e48999abff05f85b758c1ebb3587ce76be1050b1b89cb8",
+    "patch": "patches/1374-image.png",
+    "patchOrigin": [
+      206,
+      367
+    ],
+    "patchSHA256": "c9b68f2ecf166957d54c2dcf63412252a8d22856eb03131503dd8016175b53e7",
+    "changedBounds": [
+      206,
+      367,
+      295,
+      401
+    ]
+  },
+  {
+    "index": 1390,
+    "id": "babidi-044-blue-palm-sphere",
+    "path": "public/assets/cards/downloads/babidi-044-blue-palm-sphere.webp",
+    "field": "downloadImage",
+    "source": "ae2bf2669d57569d5730ea98141168ee6cc79cbf79b945f9c030f9f0a591cb9f",
+    "final": "dc8457b14e1b81ff769a4f4ddfc568b6043a1530d1a5b96ac659e3d7f11c1f44",
+    "changedPixels": 2720,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2720,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4794434,
+    "originalRGBA": "c9e774db947fe32f10e18984f1f003fd73b2b515612ba89007f159cbbf9a0666",
+    "correctedRGBA": "c448eacf318a490c037e7d6222b2c74ba2c5dea458b692738b34c79cec0ef8c3",
+    "patch": "patches/1390-downloadImage.png",
+    "patchOrigin": [
+      432,
+      1220
+    ],
+    "patchSHA256": "d7182f11473ddf82ec717cd8eb6f8759f9b95dbfe005864f1e41924d779ecb21",
+    "changedBounds": [
+      432,
+      1220,
+      478,
+      1328
+    ]
+  },
+  {
+    "index": 1390,
+    "id": "babidi-044-blue-palm-sphere",
+    "path": "public/assets/cards/babidi-044-blue-palm-sphere.webp",
+    "field": "image",
+    "source": "866c04fdce21cfd16367ed5e5df16213c6baad13600bc9df7bd2327f07362346",
+    "final": "d53c2f0a8953624620bd5781ed202c9e748726d398af8040ba35ae898ba5b6b9",
+    "changedPixels": 856,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1188,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1711428,
+    "originalRGBA": "afb92d2281fe9fc0a8f9d2faee19bbd6e4ca12f53db211c486b07c9908f214a6",
+    "correctedRGBA": "7e627689fa1c31572ba0ebf17f7d3ab75916d13e9ce563ed469c3d4a98caf366",
+    "patch": "patches/1390-image.png",
+    "patchOrigin": [
+      214,
+      608
+    ],
+    "patchSHA256": "2219d0ec2bfd472711eecee626a72d68f90c624cbff6d46fa41b7d3d5f60227c",
+    "changedBounds": [
+      214,
+      608,
+      241,
+      666
+    ]
+  },
+  {
+    "index": 1399,
+    "id": "babidi-053-gokus-berserk",
+    "path": "public/assets/cards/downloads/babidi-053-gokus-berserk.webp",
+    "field": "downloadImage",
+    "source": "88a8e0e5939a26cee38721a13aafdbb3d8b9b67fae9ea2a1852a317afa3d4ab3",
+    "final": "6e23f5415bca570246d9088ed6e279fe8a23574cc3da135f03dd88ea6e6439b0",
+    "changedPixels": 2880,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2880,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5640746,
+    "originalRGBA": "18376ccefc0d82be620d89c5244c221d655f02476e3d9106778db17c3eb7bb72",
+    "correctedRGBA": "4eba7b6b49804d1e7881317ee99f8e9f1b4b9ab7131ee520ea7a412551e35db5",
+    "patch": "patches/1399-downloadImage.png",
+    "patchOrigin": [
+      1263,
+      697
+    ],
+    "patchSHA256": "4cd204da1441cd62dc8e7135be2f67db6ef9092c9461cfbf7a125da01ca77443",
+    "changedBounds": [
+      1263,
+      697,
+      1348,
+      760
+    ]
+  },
+  {
+    "index": 1399,
+    "id": "babidi-053-gokus-berserk",
+    "path": "public/assets/cards/babidi-053-gokus-berserk.webp",
+    "field": "image",
+    "source": "35b84f01cb80b0d3414671d5cfbee704ab425fd2a92604caa782df7431866989",
+    "final": "f8a8b4ed3c2531d6725dbd662ede3075a635a223558dd0d4ff55f2d896be8b51",
+    "changedPixels": 907,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1198,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1860646,
+    "originalRGBA": "3901b71f8317ab99d290984e009334b558e2e53b28011587c3e18132442a488f",
+    "correctedRGBA": "649827584f471b340d105e092eed16f54bb6a8baa1fad320eeb106cab15f9a13",
+    "patch": "patches/1399-image.png",
+    "patchOrigin": [
+      630,
+      347
+    ],
+    "patchSHA256": "862c8e1c6ae9b3b65af5b1d1215c60260b6280b609c73ae14439cfe394778f10",
+    "changedBounds": [
+      630,
+      347,
+      676,
+      381
+    ]
+  },
+  {
+    "index": 1403,
+    "id": "babidi-057-majin-vegeta-the-evil",
+    "path": "public/assets/cards/downloads/babidi-057-majin-vegeta-the-evil.webp",
+    "field": "downloadImage",
+    "source": "f8979e8f84803f89ba426f034c07a653898d9dd36333abb4f25484cc2d01a6b0",
+    "final": "8bbbe27103dc7d127147b3a841be3da21b904b60d2881fc473214f32cd7f5c9f",
+    "changedPixels": 5851,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 5851,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5555508,
+    "originalRGBA": "669033d2d7e2aa814f48f9248e96a1eacba9fb87996e6dbb1cac3956839a8dfe",
+    "correctedRGBA": "cc653025d24cfa8f3eeed06f292df668b46d5469ec1314bf4467c2d1addccc4f",
+    "patch": "patches/1403-downloadImage.png",
+    "patchOrigin": [
+      1239,
+      1131
+    ],
+    "patchSHA256": "c8058cd45fb39cf92c58a38a43fdf9791c405b71b5142555c99a2d76e6502673",
+    "changedBounds": [
+      1239,
+      1131,
+      1333,
+      1227
+    ]
+  },
+  {
+    "index": 1403,
+    "id": "babidi-057-majin-vegeta-the-evil",
+    "path": "public/assets/cards/babidi-057-majin-vegeta-the-evil.webp",
+    "field": "image",
+    "source": "c8e029b3eab0db7b0d583c3f971e81cc888befc6ac04f8bb5d3d9da05b9d06f0",
+    "final": "63feae2e1122f068f5f642393228db05d548345cdaa646af84a3e55defd19ac2",
+    "changedPixels": 1679,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2011,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1840220,
+    "originalRGBA": "0f18f69aa4fae78460a429437b5509224a57bba1217f14a41d9c11719273bc02",
+    "correctedRGBA": "c1e099580ae0586325f8966f1800ec6fdda3bdbebf3b645fbcc700727e7f77c3",
+    "patch": "patches/1403-image.png",
+    "patchOrigin": [
+      617,
+      564
+    ],
+    "patchSHA256": "397cd89ee6b6a20668f1dc2ceb85cd9d7b0330950946e57a9e11b87c8664d557",
+    "changedBounds": [
+      617,
+      564,
+      669,
+      615
+    ]
+  }
+]
