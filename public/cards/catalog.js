@@ -937,11 +937,11 @@ export const catalog = [
     "style": "Blue",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-063-blue-big-whirl-throw.webp?v=a15ab4c55c7e",
+    "image": "/assets/cards/saiyan-063-blue-big-whirl-throw.webp?v=334f6c51617d",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-063-blue-big-whirl-throw.webp?v=afa4838f549e",
+    "downloadImage": "/assets/cards/downloads/saiyan-063-blue-big-whirl-throw.webp?v=9fb744867fdf",
     "templateVersion": 3
   },
   {
@@ -1474,11 +1474,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-098-power-up-the-most.webp?v=e8e5e0dd767c",
+    "image": "/assets/cards/saiyan-098-power-up-the-most.webp?v=4da497d9f852",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-098-power-up-the-most.webp?v=abddb462ef6c",
+    "downloadImage": "/assets/cards/downloads/saiyan-098-power-up-the-most.webp?v=32cb775e7c82",
     "templateVersion": 3
   },
   {
@@ -1598,11 +1598,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-106-yajirobe.webp?v=cc17a85580bf",
+    "image": "/assets/cards/saiyan-106-yajirobe.webp?v=a42c6d850a72",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-106-yajirobe.webp?v=5750591bb366",
+    "downloadImage": "/assets/cards/downloads/saiyan-106-yajirobe.webp?v=acbeab40c243",
     "templateVersion": 3,
     "level": 1,
     "pur": 1
@@ -2112,11 +2112,11 @@ export const catalog = [
     "style": "Red",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-140-red-reading-drill.webp?v=73ae00a1bfde",
+    "image": "/assets/cards/saiyan-140-red-reading-drill.webp?v=f59b2a805d3a",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-140-red-reading-drill.webp?v=9c78ae5c97d3",
+    "downloadImage": "/assets/cards/downloads/saiyan-140-red-reading-drill.webp?v=912cc8f0d513",
     "templateVersion": 3
   },
   {
@@ -2262,11 +2262,11 @@ export const catalog = [
     "style": "Blue",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-150-blue-neck-restraint-drill.webp?v=3b89b6a97d95",
+    "image": "/assets/cards/saiyan-150-blue-neck-restraint-drill.webp?v=29e7434a9bfd",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-150-blue-neck-restraint-drill.webp?v=709f702cdb94",
+    "downloadImage": "/assets/cards/downloads/saiyan-150-blue-neck-restraint-drill.webp?v=ecf0c58e0228",
     "templateVersion": 3
   },
   {
@@ -2450,11 +2450,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-162-piccolo.webp?v=39724e129b0d",
+    "image": "/assets/cards/saiyan-162-piccolo.webp?v=b867a70d33f3",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-starter/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-162-piccolo.webp?v=ae9c5e0b50df",
+    "downloadImage": "/assets/cards/downloads/saiyan-162-piccolo.webp?v=4b4019184a8a",
     "templateVersion": 3,
     "level": 2,
     "pur": 2
@@ -2484,11 +2484,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-164-gohan.webp?v=eadbfd11831f",
+    "image": "/assets/cards/saiyan-164-gohan.webp?v=d30a60e430f6",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-starter/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-164-gohan.webp?v=559f69d120b1",
+    "downloadImage": "/assets/cards/downloads/saiyan-164-gohan.webp?v=a88c92e5d1cc",
     "templateVersion": 3,
     "level": 1,
     "pur": 1
@@ -2789,11 +2789,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-182-krillin-lvl-1-ht-no-silhouette.webp?v=bfb287efd747",
+    "image": "/assets/cards/saiyan-182-krillin-lvl-1-ht-no-silhouette.webp?v=25e911a80fb8",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-starter/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-182-krillin-lvl-1-ht-no-silhouette.webp?v=43ae3e915a3a",
+    "downloadImage": "/assets/cards/downloads/saiyan-182-krillin-lvl-1-ht-no-silhouette.webp?v=4450fc43be88",
     "templateVersion": 3,
     "level": 1,
     "pur": 1
@@ -4860,8 +4860,8 @@ export const catalog = [
       32000,
       0
     ],
-    "image": "/assets/cards/frieza-045-guldo.webp?v=321947e5464c",
-    "downloadImage": "/assets/cards/downloads/frieza-045-guldo.webp?v=4a12b6ebc371",
+    "image": "/assets/cards/frieza-045-guldo.webp?v=4010e5b16a70",
+    "downloadImage": "/assets/cards/downloads/frieza-045-guldo.webp?v=a429feb8adb9",
     "templateVersion": 3
   },
   {
@@ -5027,8 +5027,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/52_114b5996-5de3-4b63-8340-d2e1c2b351d8.png?v=1584310564",
     "rarity": "Uncommon",
     "rules": "Energy attack costing 3 stages. DAMAGE: 5 life cards.",
-    "image": "/assets/cards/frieza-052-jeice-comet-attack.webp?v=a9ef88b3bf64",
-    "downloadImage": "/assets/cards/downloads/frieza-052-jeice-comet-attack.webp?v=06187c1c3e0e",
+    "image": "/assets/cards/frieza-052-jeice-comet-attack.webp?v=cdd17d92a691",
+    "downloadImage": "/assets/cards/downloads/frieza-052-jeice-comet-attack.webp?v=5987718269dd",
     "templateVersion": 3
   },
   {
@@ -5282,8 +5282,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/67_71f6a578-969b-4b29-9569-a023964b516d.png?v=1584310590",
     "rarity": "Uncommon",
     "rules": "(Limit 1 per deck.) At the beginning of each turn, discard 1 of your opponents' Setups or Drills in play.",
-    "image": "/assets/cards/frieza-067-orange-destruction-drill.webp?v=7f4310fc987e",
-    "downloadImage": "/assets/cards/downloads/frieza-067-orange-destruction-drill.webp?v=f90f5e6061a6",
+    "image": "/assets/cards/frieza-067-orange-destruction-drill.webp?v=3cd56885753c",
+    "downloadImage": "/assets/cards/downloads/frieza-067-orange-destruction-drill.webp?v=a1e826f42032",
     "templateVersion": 3
   },
   {
@@ -6107,8 +6107,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/108_ebba07b5-5ec2-4040-a700-9577d362219a.png?v=1584310664",
     "rarity": "Rare",
     "rules": "Stop a physical attack. Stop all physical attacks for the rest of this Combat. Banish after use.",
-    "image": "/assets/cards/frieza-108-yamcha-s-good-wishes.webp?v=023e3e774321",
-    "downloadImage": "/assets/cards/downloads/frieza-108-yamcha-s-good-wishes.webp?v=76827d9ea18c",
+    "image": "/assets/cards/frieza-108-yamcha-s-good-wishes.webp?v=ecc06ec42e73",
+    "downloadImage": "/assets/cards/downloads/frieza-108-yamcha-s-good-wishes.webp?v=76ff12ff7cad",
     "templateVersion": 3
   },
   {
@@ -6326,8 +6326,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/119_3db9da47-6312-4960-88eb-5a8eeaef1957.png?v=1584310686",
     "rarity": "Rare",
     "rules": "(Limit 1 per deck.) Heroes only. Use as a defense. Stop a physical or energy attack and all attacks for the rest of Combat. Banish after use, or discard instead if any Dragon Ball 7 is in play.",
-    "image": "/assets/cards/frieza-119-mommy-s-coming-dear.webp?v=10316b012c95",
-    "downloadImage": "/assets/cards/downloads/frieza-119-mommy-s-coming-dear.webp?v=f28fb15e3b83",
+    "image": "/assets/cards/frieza-119-mommy-s-coming-dear.webp?v=72a6e4d47618",
+    "downloadImage": "/assets/cards/downloads/frieza-119-mommy-s-coming-dear.webp?v=a3123c6ccc30",
     "templateVersion": 3
   },
   {
@@ -6394,8 +6394,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/123_f2e9f3eb-8bfc-4509-ac51-3dc7c08ef7fa.png?v=1584310692",
     "rarity": "Rare",
     "rules": "(Limit 1 per deck.) Physical attack. DAMAGE: 0 stages. HIT: Discard all your opponent's Drills in play.",
-    "image": "/assets/cards/frieza-123-red-foot-jolt.webp?v=dd15c09bf43c",
-    "downloadImage": "/assets/cards/downloads/frieza-123-red-foot-jolt.webp?v=16f66ab8efd9",
+    "image": "/assets/cards/frieza-123-red-foot-jolt.webp?v=f201987a55d2",
+    "downloadImage": "/assets/cards/downloads/frieza-123-red-foot-jolt.webp?v=a1a576587aae",
     "templateVersion": 3
   },
   {
@@ -7322,11 +7322,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-040-tien-s-ready.webp?v=2d76140e9219",
+    "image": "/assets/cards/trunks-040-tien-s-ready.webp?v=bfadec5ccecc",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-40",
-    "downloadImage": "/assets/cards/downloads/trunks-040-tien-s-ready.webp?v=ce1ac4b3c89c",
+    "downloadImage": "/assets/cards/downloads/trunks-040-tien-s-ready.webp?v=79d1d9254320",
     "rules": "POWER: Raise any Ally to its highest power stage. Banish after use.",
     "rarity": "Common",
     "templateVersion": 3
@@ -7458,11 +7458,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-048-dodoria-s-waiting-game.webp?v=662b2f2bed94",
+    "image": "/assets/cards/trunks-048-dodoria-s-waiting-game.webp?v=9459ba9224ac",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-48",
-    "downloadImage": "/assets/cards/downloads/trunks-048-dodoria-s-waiting-game.webp?v=59fbb68019c6",
+    "downloadImage": "/assets/cards/downloads/trunks-048-dodoria-s-waiting-game.webp?v=2ece3521f606",
     "rules": "Physical attack. DAMAGE: AT stages and 2 life cards, or AT stages and 4 life cards instead if Earth Dragon Ball 7 is in play.",
     "rarity": "Uncommon",
     "templateVersion": 3
@@ -14612,8 +14612,8 @@ export const catalog = [
     "style": "Blue",
     "set": "Cell Saga",
     "status": "Ready",
-    "image": "/assets/cards/cell-056-blue-palm-shot.webp?v=d21e684cc501",
-    "downloadImage": "/assets/cards/downloads/cell-056-blue-palm-shot.webp?v=a69b6a4e2895",
+    "image": "/assets/cards/cell-056-blue-palm-shot.webp?v=e61b6f76a514",
+    "downloadImage": "/assets/cards/downloads/cell-056-blue-palm-shot.webp?v=ecbfb4665c27",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-56",
@@ -44090,8 +44090,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team.webp?v=2834c616d542",
-    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team.webp?v=7c53aee5ba4a"
+    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team.webp?v=fd1b665d7dc8",
+    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team.webp?v=a3080c49e032"
   },
   {
     "id": "movie-8-broly-the-legendary-super-saiyan-033-namekian-precise-aim-drill",
@@ -45003,8 +45003,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-9-bojack-unbound-026-triple-torpedo.webp?v=637e4c8f46a9",
-    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-026-triple-torpedo.webp?v=4b6b6adf9ecc"
+    "image": "/assets/cards/movie-9-bojack-unbound-026-triple-torpedo.webp?v=a59c3418b173",
+    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-026-triple-torpedo.webp?v=5fb0a19d26d5"
   },
   {
     "id": "movie-9-bojack-unbound-027-bojacks-overhead-toss",
@@ -107636,8 +107636,8 @@ export const catalog = [
     "crdReview": {
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/gt-league-l1-8-dragon-electric-torture.webp?v=512bcdd3306e",
-    "downloadImage": "/assets/cards/downloads/gt-league-l1-8-dragon-electric-torture.webp?v=5c5895378dff",
+    "image": "/assets/cards/gt-league-l1-8-dragon-electric-torture.webp?v=0cd568f6ff75",
+    "downloadImage": "/assets/cards/downloads/gt-league-l1-8-dragon-electric-torture.webp?v=73d135bd1d0e",
     "additionalTypes": [
       "Energy Combat"
     ]
@@ -108255,8 +108255,8 @@ export const catalog = [
     "crdReview": {
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/gt-league-l4-2-giru-s-robo-guns.webp?v=ebd47b9314fb",
-    "downloadImage": "/assets/cards/downloads/gt-league-l4-2-giru-s-robo-guns.webp?v=d37cf8ae44ab"
+    "image": "/assets/cards/gt-league-l4-2-giru-s-robo-guns.webp?v=89e78dfe0fbc",
+    "downloadImage": "/assets/cards/downloads/gt-league-l4-2-giru-s-robo-guns.webp?v=2adcd347e524"
   },
   {
     "id": "gt-league-l4-3-deserted-drill",
@@ -115960,8 +115960,8 @@ export const catalog = [
         "modifier": 0
       }
     },
-    "image": "/assets/cards/scoring-zone-sz1-black-lunge.webp?v=5c9582e82d04",
-    "downloadImage": "/assets/cards/downloads/scoring-zone-sz1-black-lunge.webp?v=8d6b380693d3"
+    "image": "/assets/cards/scoring-zone-sz1-black-lunge.webp?v=fc687ea31468",
+    "downloadImage": "/assets/cards/downloads/scoring-zone-sz1-black-lunge.webp?v=1cb945abcfb0"
   },
   {
     "id": "scoring-zone-sz2-victorious",
@@ -116174,8 +116174,8 @@ export const catalog = [
       1100000,
       1200000
     ],
-    "image": "/assets/cards/spring-2002-redemption-r11-super-saiyan-vegeta.webp?v=17a45621d405",
-    "downloadImage": "/assets/cards/downloads/spring-2002-redemption-r11-super-saiyan-vegeta.webp?v=172743441e9e"
+    "image": "/assets/cards/spring-2002-redemption-r11-super-saiyan-vegeta.webp?v=05218937e8e5",
+    "downloadImage": "/assets/cards/downloads/spring-2002-redemption-r11-super-saiyan-vegeta.webp?v=79d11b601532"
   },
   {
     "id": "spring-2002-redemption-r12-king-kai-s-new-home",
@@ -116349,8 +116349,8 @@ export const catalog = [
         "modifier": 4
       }
     },
-    "image": "/assets/cards/tapkar-redemption-tr3-trunks-sword-slice.webp?v=9ed0a1cda525",
-    "downloadImage": "/assets/cards/downloads/tapkar-redemption-tr3-trunks-sword-slice.webp?v=696cb9cbda8d"
+    "image": "/assets/cards/tapkar-redemption-tr3-trunks-sword-slice.webp?v=316880712543",
+    "downloadImage": "/assets/cards/downloads/tapkar-redemption-tr3-trunks-sword-slice.webp?v=6253b6a17d69"
   },
   {
     "id": "x-promos-xtreme1-save",
@@ -116379,8 +116379,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/x-promos-xtreme1-save.webp?v=c13ed148a351",
-    "downloadImage": "/assets/cards/downloads/x-promos-xtreme1-save.webp?v=fd1606e5ce6e"
+    "image": "/assets/cards/x-promos-xtreme1-save.webp?v=24a65539ffb8",
+    "downloadImage": "/assets/cards/downloads/x-promos-xtreme1-save.webp?v=c99fe32f2f0d"
   },
   {
     "id": "z-judge-k1-king-kai",

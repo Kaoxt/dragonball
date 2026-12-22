@@ -1,0 +1,1502 @@
+[
+  {
+    "index": 3441,
+    "id": "movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team",
+    "path": "public/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team.webp",
+    "field": "downloadImage",
+    "source": "7c53aee5ba4a64b468b0ce1fdc9f0d18232fbb6f649129de9fad0f5922201a21",
+    "final": "a3080c49e032335b37389ad3c5beb2f011a40fa45539d5ddae8d66c58205f818",
+    "changedPixels": 5747,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 5747,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5713212,
+    "originalRGBA": "46800227c088af49cc5af0cbd1be23224d042b6a6433d793e8bb50b3f9efde7e",
+    "correctedRGBA": "1e4c94963c0826b07da377f0078b30492f5e43c8e6cfe12bfc7e52d22d749b5d",
+    "patch": "patches/3441-downloadImage.png",
+    "patchOrigin": [
+      992,
+      468
+    ],
+    "patchSHA256": "fa5afc5f9fd21d435f0ed645b0f004115b8a79ee9e2073c6fc2159af864fd479",
+    "changedBounds": [
+      992,
+      468,
+      1226,
+      662
+    ]
+  },
+  {
+    "index": 3441,
+    "id": "movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team",
+    "path": "public/assets/cards/movie-8-broly-the-legendary-super-saiyan-032-heroic-double-team.webp",
+    "field": "image",
+    "source": "2834c616d542938b79a39e5d8e220d291015adb18befdeb9fb2926f5224ea952",
+    "final": "fd1b665d7dc8a9d4e4093f549d8db0d6d9a6a5c2b930aabebbf363f71a042460",
+    "changedPixels": 1491,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2087,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1708934,
+    "originalRGBA": "80ff88b9295a29d734c6527225f3f684384cee43933be92418cb883092f010b3",
+    "correctedRGBA": "3059d4eb34ffb254aaf81982b5ca76adc9cf950b217ac7fd65179915d9ed8154",
+    "patch": "patches/3441-image.png",
+    "patchOrigin": [
+      496,
+      234
+    ],
+    "patchSHA256": "ed6f5e98ca958d07578039ebdbb7eb3351be4010bc9526b889fa68ab34e2a5fa",
+    "changedBounds": [
+      496,
+      234,
+      613,
+      331
+    ]
+  },
+  {
+    "index": 3471,
+    "id": "movie-9-bojack-unbound-026-triple-torpedo",
+    "path": "public/assets/cards/downloads/movie-9-bojack-unbound-026-triple-torpedo.webp",
+    "field": "downloadImage",
+    "source": "4b6b6adf9ecc752c275c1b548b876df53239e1ec60341ac422465a1a1c76d1af",
+    "final": "5fb0a19d26d510d0a69f24f5850d85315e08f2adc30bdee471f9cd09aab41f4a",
+    "changedPixels": 582,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 582,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 6310584,
+    "originalRGBA": "7e0e30befcafdcc837a40b51f08046e29447e1d98cb447cd390969ff524bada2",
+    "correctedRGBA": "1434badb7e335cbdb11aa86dc54d8f8893c9e7457f9632afc621e4300e44a356",
+    "patch": "patches/3471-downloadImage.png",
+    "patchOrigin": [
+      1542,
+      627
+    ],
+    "patchSHA256": "953899488c3de64c04396507deb0330638f0f4e1ee8da2a38a54301d7d507d61",
+    "changedBounds": [
+      1542,
+      627,
+      1568,
+      658
+    ]
+  },
+  {
+    "index": 3471,
+    "id": "movie-9-bojack-unbound-026-triple-torpedo",
+    "path": "public/assets/cards/movie-9-bojack-unbound-026-triple-torpedo.webp",
+    "field": "image",
+    "source": "637e4c8f46a9aa26e187c24f00956d4bbe376442f13745ac8d4812d058d33fb4",
+    "final": "a59c3418b173f619d274b16baaa5ad8b6c74952487cedd40ed5f99de3ba07385",
+    "changedPixels": 156,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 259,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1896886,
+    "originalRGBA": "e96346eb180d1e316107c6467fc1364e07964ec129a691fcaee590be207fabef",
+    "correctedRGBA": "4d387570a065e15a2d6da561277055b8e18130e9dc4b27a8d436fc8826ee6a17",
+    "patch": "patches/3471-image.png",
+    "patchOrigin": [
+      771,
+      313
+    ],
+    "patchSHA256": "5b4d0af0f8bdbc27c14642d964623f542f1bc1b3d5ada8d05a9266b35bff5c3a",
+    "changedBounds": [
+      771,
+      313,
+      784,
+      329
+    ]
+  },
+  {
+    "index": 3482,
+    "id": "scoring-zone-sz1-black-lunge",
+    "path": "public/assets/cards/downloads/scoring-zone-sz1-black-lunge.webp",
+    "field": "downloadImage",
+    "source": "8d6b380693d33eeb7ff80389f3a933baf4e63e57af1ae10a28852836c512c689",
+    "final": "1cb945abcfb00ce32ba68336b44172b552b1417ba85fed47f860557d51a759b4",
+    "changedPixels": 970802,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 970802,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4794470,
+    "originalRGBA": "c0e42a0872de924ba6220f7a91ec558918d90b96bebef2c2720b9fbe3c44bd37",
+    "correctedRGBA": "7e21b5e2066313e49484855fcf0ba0ac9453e2d442173fc1d38b4e934f833b7d",
+    "patch": "patches/3482-downloadImage.png",
+    "patchOrigin": [
+      30,
+      1194
+    ],
+    "patchSHA256": "bc30beb1cd39575bd0abbedde47d450317430d87fa7972a3042b8f0bd76cc289",
+    "changedBounds": [
+      30,
+      1194,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 3482,
+    "id": "scoring-zone-sz1-black-lunge",
+    "path": "public/assets/cards/scoring-zone-sz1-black-lunge.webp",
+    "field": "image",
+    "source": "5c9582e82d045cccf5e2965dda182084a5d2afe46020dde5b883333e30076ad6",
+    "final": "fc687ea31468e9e9bbf9683b6b871317cd59f9563cc6abf2825777933464e4e3",
+    "changedPixels": 243511,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 256390,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1592192,
+    "originalRGBA": "106226aa81808b8864a899efe42fa5b9af04521e5bfd398dd557fef6f85cd923",
+    "correctedRGBA": "a660a3b63490a2c1d8f1f9e70d76700ac723ffe08cc4d37b9dca70084b75e82f",
+    "patch": "patches/3482-image.png",
+    "patchOrigin": [
+      15,
+      597
+    ],
+    "patchSHA256": "c3be1159f312facf6abb4cc964d5b41a29cd3099ed02e04b89f97ab208265c04",
+    "changedBounds": [
+      15,
+      597,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3488,
+    "id": "spring-2002-redemption-r11-super-saiyan-vegeta",
+    "path": "public/assets/cards/downloads/spring-2002-redemption-r11-super-saiyan-vegeta.webp",
+    "field": "downloadImage",
+    "source": "172743441e9e74a4560c56d90dfd3c3fb75377559270fcef4f4a6c50cbbf1ea5",
+    "final": "79d11b60153226f91fbbae43b3e2cfa94c597a9f506e90a75ed706a823fd1a9f",
+    "changedPixels": 812982,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 812982,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5350928,
+    "originalRGBA": "f9c4421cd87c2ef91f6c7f0a85962c3ffbf750f2902c67012bbcfb7114539e2d",
+    "correctedRGBA": "444017749cf54704d90f6afd7a0e8e09688c7b406b4ec3d7d9ef8d5869220f1b",
+    "patch": "patches/3488-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "0122fb4735e360fb2caf06646345c085c8060a16ede8cb7fd150ac0bdc7f66aa",
+    "changedBounds": [
+      30,
+      292,
+      1624,
+      1702
+    ]
+  },
+  {
+    "index": 3488,
+    "id": "spring-2002-redemption-r11-super-saiyan-vegeta",
+    "path": "public/assets/cards/spring-2002-redemption-r11-super-saiyan-vegeta.webp",
+    "field": "image",
+    "source": "17a45621d405957c8e23fefcb491a334b14b9cb40aab38751ad06f9f8128ce0f",
+    "final": "05218937e8e56f6578bf828e5b259991113ad9a81a9a4bdb45cd304324c81b98",
+    "changedPixels": 206730,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 235529,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1720954,
+    "originalRGBA": "7c14ab1f21e7d0c647e0e4a159e2e4968b17db1a934ca7474ed71ccd618c0589",
+    "correctedRGBA": "de3a824c331d89493a0a2582541386aa63bdd36d9c179b387036591c13a01a5d",
+    "patch": "patches/3488-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "e997c29745621ecf4d8e13f531682e90f0f46d79d6ca08ca24452bd8589291e9",
+    "changedBounds": [
+      15,
+      146,
+      812,
+      851
+    ]
+  },
+  {
+    "index": 3493,
+    "id": "tapkar-redemption-tr3-trunks-sword-slice",
+    "path": "public/assets/cards/downloads/tapkar-redemption-tr3-trunks-sword-slice.webp",
+    "field": "downloadImage",
+    "source": "696cb9cbda8d6bbd4402d55ff5f845d5e85db77a29f2bdd788177675bfa6da0d",
+    "final": "6253b6a17d69c2bf885e5cf7dac21388d21e330e2cbb80df7d1c6ba6d72e735d",
+    "changedPixels": 820725,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 820725,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4674322,
+    "originalRGBA": "3f215148a8ac902549483d3b28153c77883448e56b555186e90c65c24df852eb",
+    "correctedRGBA": "92bff094ed039b5d8f3be9341c17f901154f66fb7ec7a390b3d246073c7417dd",
+    "patch": "patches/3493-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "e81c25d6ef0042b16c1f5ff1812afde4abde89a51ea2caac4338b05001237eda",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 3493,
+    "id": "tapkar-redemption-tr3-trunks-sword-slice",
+    "path": "public/assets/cards/tapkar-redemption-tr3-trunks-sword-slice.webp",
+    "field": "image",
+    "source": "9ed0a1cda52500a696d78b6981a03755f7cc2fe1694a3f9d8e583956b6b2ee80",
+    "final": "316880712543d2fe2b6946dc78b34dfbf0c34e71685364f422e425fcd4f1d184",
+    "changedPixels": 206668,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 230476,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1579594,
+    "originalRGBA": "2ef34ae51dd24e57d19d278509b35827f0e19123f2d2686695ff7a0ce89a3389",
+    "correctedRGBA": "7b10cb64f476768da0af0e08c600da1269f2f6022993402fb5ba00f497e85d5f",
+    "patch": "patches/3493-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "a924da9f51614e26618437621e7187ee1d0342f9f95cfe5451679a49912b7b39",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3524,
+    "id": "x-promos-xtreme1-save",
+    "path": "public/assets/cards/downloads/x-promos-xtreme1-save.webp",
+    "field": "downloadImage",
+    "source": "fd1606e5ce6e7a364636ce1959ef4a23d40e30c296355a8374bc8468e953e781",
+    "final": "c99fe32f2f0d324cdbd6e6b518e1733f4371e1ff924c2648a106b30375b7be2e",
+    "changedPixels": 792968,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 792968,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4333166,
+    "originalRGBA": "64f813ecc4f54283cd24e8ffb6b4dceb07604199ac682d553906ecff208be729",
+    "correctedRGBA": "c8122d853f75305cdaafe54e6da6be57fe9a84eed0b7b8b629057b71c1cf29e9",
+    "patch": "patches/3524-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "475dcc566abec4c90f9369064973feaeeefa82f4895f40cdd8e22675d7b49738",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 3524,
+    "id": "x-promos-xtreme1-save",
+    "path": "public/assets/cards/x-promos-xtreme1-save.webp",
+    "field": "image",
+    "source": "c13ed148a351dfbb03fc934d8394d242ecf4734102b0cb6709826b64a6b2a47e",
+    "final": "24a65539ffb8f6bcd93fab741c6ca0e67074ba26697b715b0a6c07741e788fbc",
+    "changedPixels": 199551,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 227475,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1475162,
+    "originalRGBA": "db46ebab934d86ee851ddc6d8b737ec5de9ded8783fe799d1441da23985a6a7f",
+    "correctedRGBA": "b477fcd2987f03de91cb8189ca40f63d3753cbb16d9d87060f20146eebff11bb",
+    "patch": "patches/3524-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "61485b118473ffc1ff1865a9ff630c725850c5c24472b6e2d5a1b3a32a52697b",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3537,
+    "id": "gt-league-l1-8-dragon-electric-torture",
+    "path": "public/assets/cards/downloads/gt-league-l1-8-dragon-electric-torture.webp",
+    "field": "downloadImage",
+    "source": "5c5895378dff187adff08219f49e0758ddd9ec09f0d19cb0e7cede7e0818fd87",
+    "final": "73d135bd1d0e2bb52e1b6f40b8a07cb863e5f7202c1f6ecd5e9ac758affb138e",
+    "changedPixels": 5181,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 5181,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5267702,
+    "originalRGBA": "85df5f09dd63c250fa5d3a2348a734f8c53a611a8e5ebcc1f0fe4aa5e3930eb2",
+    "correctedRGBA": "b732cce100234b9d48bdd0d2ee2c73e8b93f50d5de637c3d554843b1314522fd",
+    "patch": "patches/3537-downloadImage.png",
+    "patchOrigin": [
+      945,
+      503
+    ],
+    "patchSHA256": "54b9243a5998d66a39b7f8ae803ceb76c8cc2fddfcaeed964c01d91938d7b467",
+    "changedBounds": [
+      945,
+      503,
+      1028,
+      601
+    ]
+  },
+  {
+    "index": 3537,
+    "id": "gt-league-l1-8-dragon-electric-torture",
+    "path": "public/assets/cards/gt-league-l1-8-dragon-electric-torture.webp",
+    "field": "image",
+    "source": "512bcdd3306e3a4536f92212dcfdfffad6de9106fe3d704c4519453a27b68703",
+    "final": "0cd568f6ff7581ed3a744fd732a52144dda97543c5ee95153e13b3457241dbf4",
+    "changedPixels": 1318,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1657,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1648512,
+    "originalRGBA": "714da239acda4d6deec05548f44253c94700b0d025362ed2621a9485f5b1f562",
+    "correctedRGBA": "a83e198af2a3232cc103d2a5210ab4756c3afd70670ffd195679a2cde56a0c5c",
+    "patch": "patches/3537-image.png",
+    "patchOrigin": [
+      472,
+      251
+    ],
+    "patchSHA256": "f35d4bdd86cf2b154cd16058e2226321b07542cd8d930e1c87789661125c2948",
+    "changedBounds": [
+      472,
+      251,
+      514,
+      301
+    ]
+  },
+  {
+    "index": 3558,
+    "id": "gt-league-l4-2-giru-s-robo-guns",
+    "path": "public/assets/cards/downloads/gt-league-l4-2-giru-s-robo-guns.webp",
+    "field": "downloadImage",
+    "source": "d37cf8ae44ab03c16171086d9f9885d8267a4180a4eb07e6db84870bcb0b632a",
+    "final": "2adcd347e5240b5fd60140bbf090de5fb02ba044e7e611392315a622e771bd5d",
+    "changedPixels": 42331,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 42331,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4451050,
+    "originalRGBA": "124c1c70b3ef079a57748a7ef8460cbbf614933f529d20840618727209d0c407",
+    "correctedRGBA": "f3ffc71dec1a27dd8831975eda69cea403a955d2f9949d247fa3e1b5f20b95fe",
+    "patch": "patches/3558-downloadImage.png",
+    "patchOrigin": [
+      410,
+      759
+    ],
+    "patchSHA256": "44af586161a25c4dba1e605cc1d6a5ce33e31b7a75a692a69bcddb81c64530a2",
+    "changedBounds": [
+      410,
+      759,
+      1825,
+      1150
+    ]
+  },
+  {
+    "index": 3558,
+    "id": "gt-league-l4-2-giru-s-robo-guns",
+    "path": "public/assets/cards/gt-league-l4-2-giru-s-robo-guns.webp",
+    "field": "image",
+    "source": "ebd47b9314fbb2fc2034337c34ac462f2fdf19cee15871d124dac5a6ce142fbb",
+    "final": "89e78dfe0fbc85987cbac8403dc9d037da0c6b190e54842e576a5730b5359445",
+    "changedPixels": 10840,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 11853,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1382636,
+    "originalRGBA": "49cbb64b322d27d667a5313a3e0f21a59802bfaa00e7a9e3b59da559fbdaa6a1",
+    "correctedRGBA": "6a4d87cc227aa90e508944cec23f59ae63ea7681b7f07ee3573b7e4056ed0ba0",
+    "patch": "patches/3558-image.png",
+    "patchOrigin": [
+      204,
+      378
+    ],
+    "patchSHA256": "7bf72ae0a3ce6522715051f4936bb13151282fee365ab350e415f1a8b01acf00",
+    "changedBounds": [
+      204,
+      378,
+      914,
+      576
+    ]
+  },
+  {
+    "index": 63,
+    "id": "saiyan-063-blue-big-whirl-throw",
+    "path": "public/assets/cards/downloads/saiyan-063-blue-big-whirl-throw.webp",
+    "field": "downloadImage",
+    "source": "afa4838f549e75f09ef13df66e3e7a71775679cbabc1edca902045bdaf1118a0",
+    "final": "9fb744867fdf693cf94361f8e43e502074cb3a30e738745412157d9dd957d991",
+    "changedPixels": 2586,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2586,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4189914,
+    "originalRGBA": "4f55a9dd7294a8638be8e7eeba997ff17ed13e2b023aec975ac8676af33fbd2d",
+    "correctedRGBA": "e2e180a3f7ec83cdaf3a59c0287c5e0d746c0c176b7777a832ccec567c70272f",
+    "patch": "patches/63-downloadImage.png",
+    "patchOrigin": [
+      373,
+      446
+    ],
+    "patchSHA256": "5e7ad0b356a1aa9eaf7952fe5cedc0737682dfc62ce704d4bd13a4fc7ebdeac7",
+    "changedBounds": [
+      373,
+      446,
+      459,
+      611
+    ]
+  },
+  {
+    "index": 63,
+    "id": "saiyan-063-blue-big-whirl-throw",
+    "path": "public/assets/cards/saiyan-063-blue-big-whirl-throw.webp",
+    "field": "image",
+    "source": "a15ab4c55c7ec87a97c80271fa205aa754cff2ab03e8992550888643568da585",
+    "final": "334f6c51617d5381b98774a5488064c88e399d67babb6f00f0a158f3e48767c0",
+    "changedPixels": 1002,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1386,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1504820,
+    "originalRGBA": "fdfd97ebc1f5411d980ae8a1fc8a5fbe6e1dda10c2a62583c3a326b5204bdb58",
+    "correctedRGBA": "403c4b562e4214a7a3ad6804e06c12052b7e32d668a48c4991356df89f7c3c29",
+    "patch": "patches/63-image.png",
+    "patchOrigin": [
+      186,
+      222
+    ],
+    "patchSHA256": "a427c954cc69491d8a4545f0bb17aece4a8890aec160bda2002853a2c4f91486",
+    "changedBounds": [
+      186,
+      222,
+      231,
+      308
+    ]
+  },
+  {
+    "index": 98,
+    "id": "saiyan-098-power-up-the-most",
+    "path": "public/assets/cards/downloads/saiyan-098-power-up-the-most.webp",
+    "field": "downloadImage",
+    "source": "abddb462ef6c3a1c072b4b7907beb593b5e88e9ce047ea43b60f148ec5aafef2",
+    "final": "32cb775e7c82b4a5227ee1d8ccedf8668ae8f7132f86fe37e6947202e227067a",
+    "changedPixels": 5012,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 5012,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4425484,
+    "originalRGBA": "0b4f91bdd3fb859a5b3acdc8027283c9fd181e88e8cc2d5f07911410e94e15cd",
+    "correctedRGBA": "4453e1182f1b94ba94990b681323ed2c04139f965060926a9bc1d01c8fb239c0",
+    "patch": "patches/98-downloadImage.png",
+    "patchOrigin": [
+      1085,
+      565
+    ],
+    "patchSHA256": "32a57471cddf6952ced606bbd6225a3da3f172381b74daccbd0e14dd21739f8e",
+    "changedBounds": [
+      1085,
+      565,
+      1172,
+      680
+    ]
+  },
+  {
+    "index": 98,
+    "id": "saiyan-098-power-up-the-most",
+    "path": "public/assets/cards/saiyan-098-power-up-the-most.webp",
+    "field": "image",
+    "source": "e8e5e0dd767c787db13165385ae157323748dfb3ce85135f6cb04f9032dd9c34",
+    "final": "4da497d9f852b4144a1d6892ea1490d15dcb501c8ebed3b79e74a4621f3a1a82",
+    "changedPixels": 1374,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1861,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1540246,
+    "originalRGBA": "228acf8b8f842e631a546151da81ee4d40ac16470a853366b2705c2bace27fdb",
+    "correctedRGBA": "c3aeac206fa2c4df365ae0422da50b90d9aa6dc27ce4785fbabe0c612c569b6a",
+    "patch": "patches/98-image.png",
+    "patchOrigin": [
+      542,
+      281
+    ],
+    "patchSHA256": "2241a34704568033434fd96fa4472398a22d1976e99c96db95d0a37dde114532",
+    "changedBounds": [
+      542,
+      281,
+      588,
+      341
+    ]
+  },
+  {
+    "index": 106,
+    "id": "saiyan-106-yajirobe",
+    "path": "public/assets/cards/downloads/saiyan-106-yajirobe.webp",
+    "field": "downloadImage",
+    "source": "5750591bb3661965517561c11b6aa8334c663185c4da9068ab0bed6bccea05ec",
+    "final": "acbeab40c24346f9f4d3e824c8bcf62f6365a852ffc4887a91d7c325172920dc",
+    "changedPixels": 20855,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 20855,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5424368,
+    "originalRGBA": "e9f023f04e05ee945f39e27376bbfa44d5b6f58a8e5bdfca3b4f066afb5c1e90",
+    "correctedRGBA": "9b0358599df7ed7e3de7c8c0baa7c76bb14535ff2e1d53d8356974b6112a3ddc",
+    "patch": "patches/106-downloadImage.png",
+    "patchOrigin": [
+      937,
+      981
+    ],
+    "patchSHA256": "f227af9739e002a0608f35f1bd441ed9976cd45253568b35b5e9ce87d189ba7a",
+    "changedBounds": [
+      937,
+      981,
+      1182,
+      1205
+    ]
+  },
+  {
+    "index": 106,
+    "id": "saiyan-106-yajirobe",
+    "path": "public/assets/cards/saiyan-106-yajirobe.webp",
+    "field": "image",
+    "source": "cc17a85580bff9a8f2866c375fab8737ba2b2161863b7d83b34a4f13c126c707",
+    "final": "a42c6d850a7260e35fd9aebcfaeea4caa5cb673704602d0a33176cd37f5d7849",
+    "changedPixels": 5637,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 6638,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1782552,
+    "originalRGBA": "2f8de0d047888ef3976c569ddea972573b43e6da9e4db089b95ee33762898ec0",
+    "correctedRGBA": "9987118402c0b519f71bdfa2375a63ab5c9837a815721bed146ebee2dd59b5ae",
+    "patch": "patches/106-image.png",
+    "patchOrigin": [
+      468,
+      488
+    ],
+    "patchSHA256": "2acfc5c4fa8f2bb4b97b016647fb10538a2b572862bc77ee13d7c41d562a0262",
+    "changedBounds": [
+      468,
+      488,
+      593,
+      604
+    ]
+  },
+  {
+    "index": 140,
+    "id": "saiyan-140-red-reading-drill",
+    "path": "public/assets/cards/downloads/saiyan-140-red-reading-drill.webp",
+    "field": "downloadImage",
+    "source": "9c78ae5c97d39af95c84e9ac1ac27b720482144a0bdc0c02fd947088dc5dbc09",
+    "final": "912cc8f0d51344ccf011ee93a1aba151fb75fe313d78c284cd5a061428a8a8bc",
+    "changedPixels": 967,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 967,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4488734,
+    "originalRGBA": "d423ea5231d1be9215085faff1c5507718f3566837e147901d80df2b5a646126",
+    "correctedRGBA": "518bc1b237fcfbc6ec781647494b6ab719c641bdfa0d59485ad9b0ecc233337b",
+    "patch": "patches/140-downloadImage.png",
+    "patchOrigin": [
+      1801,
+      1512
+    ],
+    "patchSHA256": "c585ade8dc71dea5946d6cfe9a075e588b2a87b4ecc8a8cd22ad03cc22114c26",
+    "changedBounds": [
+      1801,
+      1512,
+      1837,
+      1546
+    ]
+  },
+  {
+    "index": 140,
+    "id": "saiyan-140-red-reading-drill",
+    "path": "public/assets/cards/saiyan-140-red-reading-drill.webp",
+    "field": "image",
+    "source": "73ae00a1bfde8141a24fdbf1dd9031d932fcfd106056f15327c70512819dca49",
+    "final": "f59b2a805d3ae2c97e866704dc6b58db65533b8ea5ef3db9351ef190ec1031d4",
+    "changedPixels": 293,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 472,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1569534,
+    "originalRGBA": "88a09e00a9e7a6a54a480d060805c7abd8cd4018638bbee2941881e492598174",
+    "correctedRGBA": "d9969926f3e40f0a1865190dca4aba670fcfc4ce932266fdfbb62aa9a809b8ef",
+    "patch": "patches/140-image.png",
+    "patchOrigin": [
+      898,
+      754
+    ],
+    "patchSHA256": "18e541cc11285f9247e40b2f41a475f4dca64f35ae0e199b167faf6f9dad7b3e",
+    "changedBounds": [
+      898,
+      754,
+      921,
+      775
+    ]
+  },
+  {
+    "index": 150,
+    "id": "saiyan-150-blue-neck-restraint-drill",
+    "path": "public/assets/cards/downloads/saiyan-150-blue-neck-restraint-drill.webp",
+    "field": "downloadImage",
+    "source": "709f702cdb940bddb4f9879930e4fb70cba09dc561a616da84968e9ced8e108e",
+    "final": "ecf0c58e0228fae6635bb4062ea09de13623703a3c96380870618814ab1eb231",
+    "changedPixels": 17032,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 17032,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4219522,
+    "originalRGBA": "28233b6d3d41cf3775f7cf8460632f7820033df9bf384baf3d15f8ec8722f0f0",
+    "correctedRGBA": "931f4eb73e49f67a614c58f0cc9bcd82508447fd7e1c06ee7c1e7a11748a27ef",
+    "patch": "patches/150-downloadImage.png",
+    "patchOrigin": [
+      613,
+      1077
+    ],
+    "patchSHA256": "bbeb4f56d9e2e64865a65fc191aad9af36c01db45d0957ce4cc07d7ed20a75b1",
+    "changedBounds": [
+      613,
+      1077,
+      756,
+      1255
+    ]
+  },
+  {
+    "index": 150,
+    "id": "saiyan-150-blue-neck-restraint-drill",
+    "path": "public/assets/cards/saiyan-150-blue-neck-restraint-drill.webp",
+    "field": "image",
+    "source": "3b89b6a97d95d8076bda9045e1992013521f4339d7997f30cdbb05f756bc0356",
+    "final": "29e7434a9bfdf4e44bc73d4d0eab0383390ed61148d473ba0ac475c0410a62ce",
+    "changedPixels": 4300,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 5155,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1527816,
+    "originalRGBA": "e7f1965f794c42f4ffb872f385b80ec889c202c1b349596e7f85f045747757fe",
+    "correctedRGBA": "61f299c86f3348c4442f0cf67bfefc17246ec74f6814a5e4c7933787d1ca16ba",
+    "patch": "patches/150-image.png",
+    "patchOrigin": [
+      304,
+      537
+    ],
+    "patchSHA256": "0bd03f6f944323f52d74e98d35c1e31a024ab9ed9c268f7800f84d076a668cfb",
+    "changedBounds": [
+      304,
+      537,
+      378,
+      629
+    ]
+  },
+  {
+    "index": 162,
+    "id": "saiyan-162-piccolo",
+    "path": "public/assets/cards/downloads/saiyan-162-piccolo.webp",
+    "field": "downloadImage",
+    "source": "ae9c5e0b50df6cf6965d6fef530eeeb1fb8d5341a129317a9eae27dedafecddf",
+    "final": "4b4019184a8a39575485386a562f71b22db36612e1080b819a5dd2f59487c223",
+    "changedPixels": 2121,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2121,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5068900,
+    "originalRGBA": "4acb79f4f816a2afab56eb0bc6249cc8bf7ed3b7b3c665f812d4a413a9f71653",
+    "correctedRGBA": "81923646ebed8b40252325e8da96a808a5fbb4d2349e66ce6cd09ee12f6f69f0",
+    "patch": "patches/162-downloadImage.png",
+    "patchOrigin": [
+      548,
+      486
+    ],
+    "patchSHA256": "ed0c441c7145e65b9d1c11f59d8a38aa43593aa0367c1769f5486e0b79ef7d27",
+    "changedBounds": [
+      548,
+      486,
+      632,
+      541
+    ]
+  },
+  {
+    "index": 162,
+    "id": "saiyan-162-piccolo",
+    "path": "public/assets/cards/saiyan-162-piccolo.webp",
+    "field": "image",
+    "source": "39724e129b0d5a9e971fc30cbbd28222dc0fe012daf55b838bcc12a6d975937f",
+    "final": "b867a70d33f35ffa68784d38ef3ed87bdb6fba767131dc25b5721e521339d286",
+    "changedPixels": 615,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 962,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1685834,
+    "originalRGBA": "af8fb09e4494621d1f2dc4dbc927d04188b69a80ecf6be2ad95582f22e4fe2d4",
+    "correctedRGBA": "b2f0d6a81134089eb23f6e532be1674dbaa2e4a31e3fcf39608cb6501508b698",
+    "patch": "patches/162-image.png",
+    "patchOrigin": [
+      272,
+      242
+    ],
+    "patchSHA256": "8bd02090ce92fda63ac94255ca670bbb5808d0318e96196c2a22f8e7a36d317a",
+    "changedBounds": [
+      272,
+      242,
+      316,
+      273
+    ]
+  },
+  {
+    "index": 164,
+    "id": "saiyan-164-gohan",
+    "path": "public/assets/cards/downloads/saiyan-164-gohan.webp",
+    "field": "downloadImage",
+    "source": "559f69d120b19cbd16fb86e548515bc95cbfa73cd54aa1fa92603caff5a91c53",
+    "final": "a88c92e5d1cc94ea1f70970d713897dbe6367212f8fbfb4590428f49f57d8380",
+    "changedPixels": 129821,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 129821,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5317110,
+    "originalRGBA": "5bbd9e3819964cb23c5be78ba775a6269828fff3763c04f4741d68ad7259bced",
+    "correctedRGBA": "1560ac3a271ccdc35e0d65f48d7430e51237aa9ee6f95283c60257c51ba9244c",
+    "patch": "patches/164-downloadImage.png",
+    "patchOrigin": [
+      30,
+      327
+    ],
+    "patchSHA256": "fe3f87259aa9d5fa7ae1c2fabf5eb34e1504be91d06f6c79ea23c7c4ea4610df",
+    "changedBounds": [
+      30,
+      327,
+      146,
+      1702
+    ]
+  },
+  {
+    "index": 164,
+    "id": "saiyan-164-gohan",
+    "path": "public/assets/cards/saiyan-164-gohan.webp",
+    "field": "image",
+    "source": "eadbfd11831f6c7bd1baa144fd93151caf951105ac59b7d47f66a2bbcd16e002",
+    "final": "d30a60e430f69e77c5da0c7360fa99c87986db9d57194f51e7a2838c9b0eacc9",
+    "changedPixels": 34223,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 37939,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1762270,
+    "originalRGBA": "ee2440460e00a6bdd85f4de50244cac82b733b9e776db8add4c46fbb988374d8",
+    "correctedRGBA": "6e3066054a6ecd6a156f711c8a9a9e68c7cad52c9c268b69dc63c357719ec3a1",
+    "patch": "patches/164-image.png",
+    "patchOrigin": [
+      12,
+      162
+    ],
+    "patchSHA256": "2bf4974f3e44d8ae1a4ff4e7224b752188e56e218d84f663b410ab6f78d285eb",
+    "changedBounds": [
+      12,
+      162,
+      75,
+      854
+    ]
+  },
+  {
+    "index": 182,
+    "id": "saiyan-182-krillin-lvl-1-ht",
+    "path": "public/assets/cards/downloads/saiyan-182-krillin-lvl-1-ht-no-silhouette.webp",
+    "field": "downloadImage",
+    "source": "43ae3e915a3a6b9778418b65200ed40e0efec275b3a91d5258652350596d7f67",
+    "final": "4450fc43be882a3a2c2d6a6b678fa4279233bcf8585899b522d08eb3802ee43c",
+    "changedPixels": 175390,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 175390,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 6761978,
+    "originalRGBA": "6f8fc3f5c5a35e1ef4b8b1e7b4c9ff3378cb3df6728329d364f8d5b6ae2bb2a1",
+    "correctedRGBA": "042f6f77d0242d6cb6a38ea3bb7482c66e9a8bb5d768818bb7cc7cc91cb6b352",
+    "patch": "patches/182-downloadImage.png",
+    "patchOrigin": [
+      0,
+      292
+    ],
+    "patchSHA256": "8d65255ab746c3ef5fc45b3f59d3184a0e0c297fa8e55deddd6dece95dc0b112",
+    "changedBounds": [
+      0,
+      292,
+      141,
+      1702
+    ]
+  },
+  {
+    "index": 182,
+    "id": "saiyan-182-krillin-lvl-1-ht",
+    "path": "public/assets/cards/saiyan-182-krillin-lvl-1-ht-no-silhouette.webp",
+    "field": "image",
+    "source": "bfb287efd7471ea5992919dce984e64ff4bf27b8cb67a8b3c5cc99017111aa20",
+    "final": "25e911a80fb8576e844b4154396f9c7e9b9eec9a5d819b629af2a2d68cd688eb",
+    "changedPixels": 44690,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 46943,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 2230484,
+    "originalRGBA": "54a23afd684c79f02905f1447b7e8711641b74a7b9fab74ae2d9bf9202996e90",
+    "correctedRGBA": "43ecdf7b38051b51496e351b102f00080503c6190879486bf7aa3536aacceff4",
+    "patch": "patches/182-image.png",
+    "patchOrigin": [
+      0,
+      143
+    ],
+    "patchSHA256": "1d46232aacfeadc546ded2174c6502542e3dbac5bca94c228ea2b2fef047ac54",
+    "changedBounds": [
+      0,
+      143,
+      73,
+      854
+    ]
+  },
+  {
+    "index": 813,
+    "id": "cell-056-blue-palm-shot",
+    "path": "public/assets/cards/downloads/cell-056-blue-palm-shot.webp",
+    "field": "downloadImage",
+    "source": "a69b6a4e2895737c1952f93500e8e0576a8ea75d07a462052944105495170ed9",
+    "final": "ecbfb4665c27aec9085074e2b773f1692f666037f2fa63b3e40f2621f96e9bdc",
+    "changedPixels": 1304,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1304,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5812438,
+    "originalRGBA": "93ba9eedfb4104f8945eb164c7a7a77f05e596a6d31f907cdec757257e2a2dc0",
+    "correctedRGBA": "20696ff97cc6d5e77791a6c05252185c45e34b98e329fe7e25b93485fccedd93",
+    "patch": "patches/813-downloadImage.png",
+    "patchOrigin": [
+      225,
+      891
+    ],
+    "patchSHA256": "d043124a9ce555a2cfde21c36b819822d099415a3ab5b411bfcfdd5610b0dfd4",
+    "changedBounds": [
+      225,
+      891,
+      284,
+      943
+    ]
+  },
+  {
+    "index": 813,
+    "id": "cell-056-blue-palm-shot",
+    "path": "public/assets/cards/cell-056-blue-palm-shot.webp",
+    "field": "image",
+    "source": "d21e684cc5011ffb17242f8fc5aaeba83ffd0c53f05a6c12880978a9d87e3617",
+    "final": "e61b6f76a514eff5d0852c84c02afd77e4ae46d642cb216bfdb3217b2d538954",
+    "changedPixels": 483,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 678,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1950722,
+    "originalRGBA": "be1f61f2ec88fe7977b9565c17087ae66a468c4ca90d3e1d898ec5cf0d10fa18",
+    "correctedRGBA": "e347657fbaebf71b165f26da9836c39ffa301c77c27c33b5ecd6fe703850315a",
+    "patch": "patches/813-image.png",
+    "patchOrigin": [
+      110,
+      444
+    ],
+    "patchSHA256": "05253a1e1fd8f7153e795ed9af0386f2e04dd1269d4d620a22810fef56054b91",
+    "changedBounds": [
+      110,
+      444,
+      144,
+      474
+    ]
+  },
+  {
+    "index": 302,
+    "id": "frieza-045-guldo",
+    "path": "public/assets/cards/downloads/frieza-045-guldo.webp",
+    "field": "downloadImage",
+    "source": "4a12b6ebc3715c78b7a90693a3d88e20357844c9e34029e52fe512ab92c95126",
+    "final": "a429feb8adb91575bc61a3e5c07172eba7f29cbacc53977842f59dff78e5fd5c",
+    "changedPixels": 926,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 926,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5055468,
+    "originalRGBA": "fdfc43fa5392b3eff7d7344aa81412cc31319b96e5bf0039d728e7d85eaebcae",
+    "correctedRGBA": "822bd9fb8b4fe8fd85b108029014682c47fc05813a06772da6df59b789ce57ce",
+    "patch": "patches/302-downloadImage.png",
+    "patchOrigin": [
+      1048,
+      855
+    ],
+    "patchSHA256": "71630f05182f2d6075f81b424fbe217fc06f167a16394a2d8e464b2568f5b640",
+    "changedBounds": [
+      1048,
+      855,
+      1087,
+      889
+    ]
+  },
+  {
+    "index": 302,
+    "id": "frieza-045-guldo",
+    "path": "public/assets/cards/frieza-045-guldo.webp",
+    "field": "image",
+    "source": "321947e5464cec8fa2b0e00b26ee5b1a16d6628ea0009fe8d239b57706a73df4",
+    "final": "4010e5b16a70e5b1139c8087dc9a6e6ec656111789e649419debd3e848740d93",
+    "changedPixels": 250,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 374,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1679264,
+    "originalRGBA": "e9a4bdc879061147676c3490974ca2e921a6809f0e13d8e6cead9346f181a5d1",
+    "correctedRGBA": "d382654cb6035d5e13c8ae7bf7ff9aabba316bd1128510062f10b30e5b2c2631",
+    "patch": "patches/302-image.png",
+    "patchOrigin": [
+      524,
+      427
+    ],
+    "patchSHA256": "f5e0cf2666e8a286f0bc0ace31d6e5a1a595f0bbdeb3ad5dd6e16b3686a00b00",
+    "changedBounds": [
+      524,
+      427,
+      544,
+      445
+    ]
+  },
+  {
+    "index": 309,
+    "id": "frieza-052-jeice-comet-attack",
+    "path": "public/assets/cards/downloads/frieza-052-jeice-comet-attack.webp",
+    "field": "downloadImage",
+    "source": "06187c1c3e0ed94c28f3856c18713e6aded937b4b627f7dfc8c55a3c7ee4e8bc",
+    "final": "5987718269dd82057e58b0302ad9b67908a9d688d573db4e40e67864fd23b35f",
+    "changedPixels": 24129,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 24129,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4362946,
+    "originalRGBA": "4988cf8f626b92981d5fef8ad20e3193b6d8cde5a58acae93daed1f89f822503",
+    "correctedRGBA": "8e959a0f3cdd9b53a88d8941cb721b42265b1a2d264309d0571850c8ad394785",
+    "patch": "patches/309-downloadImage.png",
+    "patchOrigin": [
+      1832,
+      927
+    ],
+    "patchSHA256": "15396d9adefa9a0c6dd6b320dfb01e6a499d22c861f4982060a2e922310317cd",
+    "changedBounds": [
+      1832,
+      927,
+      2017,
+      1175
+    ]
+  },
+  {
+    "index": 309,
+    "id": "frieza-052-jeice-comet-attack",
+    "path": "public/assets/cards/frieza-052-jeice-comet-attack.webp",
+    "field": "image",
+    "source": "a9ef88b3bf64ccfdfe3fdddd3c374e8ca02f61547d9a0abe7ffc0f07b6065efe",
+    "final": "cdd17d92a6919ada134148d9a5bccf30090e63dde05c05e933e826c72cdfe378",
+    "changedPixels": 6351,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 7435,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1492854,
+    "originalRGBA": "b058a6ef3d4137851fad5f36eb6d63978db4a332654c0ff04fcabc4b22018619",
+    "correctedRGBA": "ecd86e5cc3756281469ba7cf9a505c7600ab6f844550e1e3923b0f6d5b691076",
+    "patch": "patches/309-image.png",
+    "patchOrigin": [
+      915,
+      462
+    ],
+    "patchSHA256": "665f96a9104ae7cace017848e93c51535c1ad16cc77a2355bdbe5a37c4699947",
+    "changedBounds": [
+      915,
+      462,
+      1011,
+      588
+    ]
+  },
+  {
+    "index": 324,
+    "id": "frieza-067-orange-destruction-drill",
+    "path": "public/assets/cards/downloads/frieza-067-orange-destruction-drill.webp",
+    "field": "downloadImage",
+    "source": "f90f5e6061a61874e8952ab97105399c23541a8bb1687add53db5abf4400d9ff",
+    "final": "a1e826f42032ddcf14bfe355f1f338d516a9212659eab6ac8d594902be43eab9",
+    "changedPixels": 1810,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1810,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4467016,
+    "originalRGBA": "20fdade7a412b99a604a4e92264631cbee2493315af07ba500263b1361cc46ab",
+    "correctedRGBA": "61431394b4a42c02b0c7805fbdd7469429e4a0be7a42b05731aa3bc66efbfe9c",
+    "patch": "patches/324-downloadImage.png",
+    "patchOrigin": [
+      1246,
+      537
+    ],
+    "patchSHA256": "1d5f7742265afbf2275a6ccfe9a93b32305e3e5f29356ec268ae6ba35426987c",
+    "changedBounds": [
+      1246,
+      537,
+      1297,
+      607
+    ]
+  },
+  {
+    "index": 324,
+    "id": "frieza-067-orange-destruction-drill",
+    "path": "public/assets/cards/frieza-067-orange-destruction-drill.webp",
+    "field": "image",
+    "source": "7f4310fc987ecdd3c1833b77a3ab6ef76d5a13f24f12b026640ba3a9aa6454ac",
+    "final": "3cd56885753cbed943fb5f52fe4381666f9cdb42a1ea15cf088f02715e39d04c",
+    "changedPixels": 611,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 843,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1598584,
+    "originalRGBA": "347b5c9b26deb766e7dd5e4b23b8ad1e67b3715a60bf5bed2838893b594aa1fa",
+    "correctedRGBA": "6c8c9bbbc13b00ada5234674cf689f5e097734328b5c00fcc1087a354637afd5",
+    "patch": "patches/324-image.png",
+    "patchOrigin": [
+      621,
+      267
+    ],
+    "patchSHA256": "15a066f03a0be2e3a43abfa358a57912f90f618257cb114480b690e1938dd6e4",
+    "changedBounds": [
+      621,
+      267,
+      650,
+      306
+    ]
+  },
+  {
+    "index": 365,
+    "id": "frieza-108-yamcha-s-good-wishes",
+    "path": "public/assets/cards/downloads/frieza-108-yamcha-s-good-wishes.webp",
+    "field": "downloadImage",
+    "source": "76827d9ea18ce93946b006a6b237c15fe1f6f8434c66199ab663e53978d34ca3",
+    "final": "76ff12ff7cad9e3007b1c0a1a27831ac3ec6bfa347d54cfe0e80dc14a955d2c8",
+    "changedPixels": 1210,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1210,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4197852,
+    "originalRGBA": "4486e51518b9a3670ef9f9d5325d1982977461256cb37d052ace4acd894cd9d4",
+    "correctedRGBA": "d3fed187260670c7c1ddce2ae4d36fe515ef5fcae910a53d9853f1be477e68dc",
+    "patch": "patches/365-downloadImage.png",
+    "patchOrigin": [
+      1114,
+      1088
+    ],
+    "patchSHA256": "a5a55cb7b5532979de8ef6269d589058f72704fefecf99272233b3b5a54ac18f",
+    "changedBounds": [
+      1114,
+      1088,
+      1170,
+      1159
+    ]
+  },
+  {
+    "index": 365,
+    "id": "frieza-108-yamcha-s-good-wishes",
+    "path": "public/assets/cards/frieza-108-yamcha-s-good-wishes.webp",
+    "field": "image",
+    "source": "023e3e7743215d5152d9d66c5041291112e9741233a73e2f8ccc059c1e56badc",
+    "final": "ecc06ec42e73010fde06b5320c18de96ce529d85b4bf4f81959d2fb31e67554e",
+    "changedPixels": 497,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 805,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1451658,
+    "originalRGBA": "3685b78bbdac200e6fee6b3674b4b46a8a2d3670c81937b69f8aba94c6c4bea7",
+    "correctedRGBA": "146ae05597d10fa2fbf88192ce948dab023c256b0ce8d3ef983b7c7087e03343",
+    "patch": "patches/365-image.png",
+    "patchOrigin": [
+      556,
+      543
+    ],
+    "patchSHA256": "d79bc964383cf18e3dbd4d8d34ba39046e34f70ad59b1dd113739320079d570e",
+    "changedBounds": [
+      556,
+      543,
+      587,
+      582
+    ]
+  },
+  {
+    "index": 376,
+    "id": "frieza-119-mommy-s-coming-dear",
+    "path": "public/assets/cards/downloads/frieza-119-mommy-s-coming-dear.webp",
+    "field": "downloadImage",
+    "source": "f28fb15e3b83f030ad1133dd9a3bdf554daec7d052a01702da889d3683d552fa",
+    "final": "a3123c6ccc30b0656d92883a48c9452d6d5d68cfb17f730a0728218f9418075a",
+    "changedPixels": 10103,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 10103,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4416572,
+    "originalRGBA": "019789e4563f137181b57effe3e9ded92836a2daf127c0c5bf015c1785a00679",
+    "correctedRGBA": "5b8be5891742772476e995f6b7831744e3fb595375cc365d5c78a981cec1e464",
+    "patch": "patches/376-downloadImage.png",
+    "patchOrigin": [
+      812,
+      876
+    ],
+    "patchSHA256": "1de2506587503f757f9a5c3d7d951cc20a867c0cb5ecbaebde62764eb3845732",
+    "changedBounds": [
+      812,
+      876,
+      1613,
+      1062
+    ]
+  },
+  {
+    "index": 376,
+    "id": "frieza-119-mommy-s-coming-dear",
+    "path": "public/assets/cards/frieza-119-mommy-s-coming-dear.webp",
+    "field": "image",
+    "source": "10316b012c95a37b22bb6f6fc5456f53303d80040efa18ede16bf989fac10611",
+    "final": "72a6e4d47618ed796301f06994e1ae4d069e17cf9aebc33f5463368ed796cdff",
+    "changedPixels": 3888,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 5185,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1525108,
+    "originalRGBA": "dafc80f38ade1230fe58ec8b96ab4fdbd3910581c5d6ad1f490aa3950e6c4e6e",
+    "correctedRGBA": "7f317d76dbea9bbaa47615d2fd934c128b18a5371410ce33a27d1c38895590b2",
+    "patch": "patches/376-image.png",
+    "patchOrigin": [
+      404,
+      436
+    ],
+    "patchSHA256": "870c3e51ff68a574c028e625c6c55d5bd245ff5252d73d84bf5d6cc7dd02ce5e",
+    "changedBounds": [
+      404,
+      436,
+      808,
+      533
+    ]
+  },
+  {
+    "index": 380,
+    "id": "frieza-123-red-foot-jolt",
+    "path": "public/assets/cards/downloads/frieza-123-red-foot-jolt.webp",
+    "field": "downloadImage",
+    "source": "16f66ab8efd96217527ad082c28d84f9fb7ad260ae2234d52db70410b7213c26",
+    "final": "a1a576587aae94ec18ba01c62367a5870bafaae5762de69af7d0390cd54e972c",
+    "changedPixels": 826,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 826,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5011396,
+    "originalRGBA": "4d5e046b3cb0e042d13e11f910c591df2fe08e7cc77ad2acfd6ad7a28bee011b",
+    "correctedRGBA": "1f5c6138640817ff4d6e833e8fbb6e19e2be1e5a9da50c10b88b6a8be5274403",
+    "patch": "patches/380-downloadImage.png",
+    "patchOrigin": [
+      1806,
+      611
+    ],
+    "patchSHA256": "5028ec536cbda9df63c80adca14d90d1a6bae47c3dca66892d2643769773af97",
+    "changedBounds": [
+      1806,
+      611,
+      1838,
+      648
+    ]
+  },
+  {
+    "index": 380,
+    "id": "frieza-123-red-foot-jolt",
+    "path": "public/assets/cards/frieza-123-red-foot-jolt.webp",
+    "field": "image",
+    "source": "dd15c09bf43ccebb4564ebbcd4cc219bf7156db83f33e13e8d3c6560e4b160ea",
+    "final": "f201987a55d29f089ebf0cb4a20b986eda024850a8142c9f4c51bfeaf2e85c0e",
+    "changedPixels": 242,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 431,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1698982,
+    "originalRGBA": "7edb67c69c99b7dc694928795a8ad644a90ec50203fe707510a8ee32d52683f8",
+    "correctedRGBA": "36b8d3c01cc2e67fc07bc8da7b53d50e6114766195a07e6483426925eea57e8c",
+    "patch": "patches/380-image.png",
+    "patchOrigin": [
+      901,
+      305
+    ],
+    "patchSHA256": "f51ae7f91380a88dc46b8dba21e8329c78a3f261dcbb29aa6253773cc097006b",
+    "changedBounds": [
+      901,
+      305,
+      921,
+      327
+    ]
+  },
+  {
+    "index": 439,
+    "id": "trunks-040-tien-s-ready",
+    "path": "public/assets/cards/downloads/trunks-040-tien-s-ready.webp",
+    "field": "downloadImage",
+    "source": "ce1ac4b3c89c8f26d6c5d981e5406583d6f940f7fa9f546681a530b178682aa2",
+    "final": "79d1d9254320e53f20c21e9b4a19fbbc011b6ad47917c27a96a4701753da2ef8",
+    "changedPixels": 35044,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 35044,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4262430,
+    "originalRGBA": "f109494f2d76b4455c885a411ea61470529cc23b863ab55aa1d9d1534441830c",
+    "correctedRGBA": "ebff4c581a874b4586180f9b7733671fb0f198d0fe78c5b6983ed34318e92d1b",
+    "patch": "patches/439-downloadImage.png",
+    "patchOrigin": [
+      1670,
+      920
+    ],
+    "patchSHA256": "ab98d089a02acf4263d37ab7c0930efdc156a3b3b641be18339b988e8ccfa1d3",
+    "changedBounds": [
+      1670,
+      920,
+      1854,
+      1381
+    ]
+  },
+  {
+    "index": 439,
+    "id": "trunks-040-tien-s-ready",
+    "path": "public/assets/cards/trunks-040-tien-s-ready.webp",
+    "field": "image",
+    "source": "2d76140e92193efbe23c0683efd64987d661c92ba4dc27c0a1ada16a791408bf",
+    "final": "bfadec5ccecc21f9a8da0e4e5bd1b9d61a6706642f4ca4c1871ab450c1db2ee2",
+    "changedPixels": 9139,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 10828,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1454720,
+    "originalRGBA": "1f0d1de211058e8e7c9000075ab6e0ff4b5d21058a50edd47684dc176b486601",
+    "correctedRGBA": "8f6fdec330a39fa530acbb365af63cbca9b2cc1645671d5ce38f8cc88d544379",
+    "patch": "patches/439-image.png",
+    "patchOrigin": [
+      832,
+      460
+    ],
+    "patchSHA256": "93ce525d62969b25125e8a274c6f9fda2f027ed9d3d39fa9e7055081ec8040cb",
+    "changedBounds": [
+      832,
+      460,
+      929,
+      692
+    ]
+  },
+  {
+    "index": 447,
+    "id": "trunks-048-dodoria-s-waiting-game",
+    "path": "public/assets/cards/downloads/trunks-048-dodoria-s-waiting-game.webp",
+    "field": "downloadImage",
+    "source": "59fbb68019c6a59f71b80e4ea801f2e2d36f5107f84c1489d9d2ed3740a64c7a",
+    "final": "2ece3521f6064f813e77d46fbd894351220359b72ce789a7432244891f58ebd4",
+    "changedPixels": 2943,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2943,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5376090,
+    "originalRGBA": "073e93966c13c09967070c5af717268ced5b911dcc0c9f7336f16c70a817b764",
+    "correctedRGBA": "9d7f1aa8c6f8e8869ea7061ba321b0975e8a8236e6136b3daa63eddd3c922e25",
+    "patch": "patches/447-downloadImage.png",
+    "patchOrigin": [
+      500,
+      777
+    ],
+    "patchSHA256": "14b9f0f75e7113fd44a5b8a5b769b9ed05b5dca450964048d8a99a3e2c6f544b",
+    "changedBounds": [
+      500,
+      777,
+      1617,
+      827
+    ]
+  },
+  {
+    "index": 447,
+    "id": "trunks-048-dodoria-s-waiting-game",
+    "path": "public/assets/cards/trunks-048-dodoria-s-waiting-game.webp",
+    "field": "image",
+    "source": "662b2f2bed94e4067928d910a7ad260bd387bf076ada5fdd2ea76edb592d7c7d",
+    "final": "9459ba9224ac15f2e8bad1d5eb55c6a103dd11f5b3578194726c1a9c7b715a9f",
+    "changedPixels": 906,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1492,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1791240,
+    "originalRGBA": "e68e28516319b90bc35aab34520eb88f9a6452abebbca425500f328fed632166",
+    "correctedRGBA": "b6259be6a770dc2e931279beb2cb6d22c243e2808348073063db87f470a6e625",
+    "patch": "patches/447-image.png",
+    "patchOrigin": [
+      249,
+      387
+    ],
+    "patchSHA256": "33cf213176edfc7797b7634bcb7a4a7098765f03cf7b5976bb2b36d6bdd1cdbc",
+    "changedBounds": [
+      249,
+      387,
+      809,
+      415
+    ]
+  }
+]
