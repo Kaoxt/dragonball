@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
+import {beforeSolid} from './helpers/pre-solid-starbursts.js';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
 import {previousArray as throughZ50R04} from './helpers/pre-score-unreleased-7-r02.js';
@@ -109,7 +110,7 @@ test('all 50 V3 masters use the supplied artwork and both lossless image sizes',
     if (proof.icon) assert.ok(Math.abs(proof.icon.center_error) <= .01);
     for (const [field, key, scale] of [['image','image',1], ['downloadImage','download',2]]) {
       const asset = assets.find(a=>a.id === c.id && a.field === field);
-      const bytes = readFileSync(asset.path);
+      const bytes = beforeSolid(asset.path);
       assert.equal(bytes.toString('ascii',8,16), 'WEBPVP8L');
       const packed = bytes.readUInt32LE(21);
       assert.deepEqual([(packed & 16383)+1,((packed >>> 14)&16383)+1], [c.width*scale,c.height*scale]);

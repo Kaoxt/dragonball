@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {beforeSolid} from './helpers/pre-solid-starbursts.js';
 import test from 'node:test';
 import {previousArray as throughStarburst} from './helpers/pre-score-z-gt-83.js';
 const catalog = throughStarburst('public/cards/catalog.js');
@@ -44,7 +44,7 @@ test('all 148 lossless display, download and foil files match their pixel-checke
     assets.delete(key);
     assert.ok(urls);
     assert.equal('public' + urls[1], file.path + '?v=' + file.after.slice(0, 12));
-    const current = readFileSync(file.path);
+    const current = beforeSolid(file.path);
     assert.equal(current.toString('ascii', 8, 16), 'WEBPVP8L');
     assert.equal(sha256(current), file.after);
     assert.equal(sha256(beforeStarburst(file.path)), file.before);

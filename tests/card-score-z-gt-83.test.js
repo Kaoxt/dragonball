@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
+import {beforeSolid} from './helpers/pre-solid-starbursts.js';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
 import {previousArray as throughScoreGT} from './helpers/pre-score-op60-r2.js';
@@ -74,7 +75,7 @@ test('all 184 lossless images, nine foil pairs and the revised Pre5 symbol agree
   assert.equal(sums.size, 280);
   for (const [name, hash] of sums) {
     const path = name.startsWith('public/') ? name : (name.startsWith('editable/') ? release.sourceRoot + '/' : base) + name;
-    assert.equal(sha(readFileSync(path)), hash, name);
+    assert.equal(sha(beforeSolid(path)), hash, name);
   }
   assert.equal(manifests.length, 184);
   assert.equal(new Set(manifests.map(f => f.path)).size, 184);
@@ -97,7 +98,7 @@ test('all 184 lossless images, nine foil pairs and the revised Pre5 symbol agree
       urls.delete(key);
       assert.equal(asset.sha256, sums.get(asset.path));
       assert.equal('public' + c[field], asset.path + '?v=' + asset.sha256.slice(0,12));
-      const bytes = readFileSync(asset.path);
+      const bytes = beforeSolid(asset.path);
       const packed = bytes.readUInt32LE(21);
       assert.equal(bytes.toString('ascii',8,16), 'WEBPVP8L');
       const scale = /download/i.test(field) ? 2 : 1;

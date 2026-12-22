@@ -1,0 +1,682 @@
+{
+  "baby-003-saiyan-lift": {
+    "x": 150.41552631578952,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Stops an energy attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-003-saiyan-lift.svg"
+  },
+  "baby-005-saiyan-soaring-swerve": {
+    "x": 103.58622631578953,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Stops an energy attack. Your",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-005-saiyan-soaring-swerve.svg"
+  },
+  "baby-006-red-close-call": {
+    "x": 144.5845263157895,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 2. Stops a physical attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-006-red-close-call.svg"
+  },
+  "baby-007-red-ducking-coverage": {
+    "x": 144.2170263157895,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 0. Stops a physical attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-007-red-ducking-coverage.svg"
+  },
+  "baby-009-orange-close-guard": {
+    "x": 144.63352631578954,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 3. Stops a physical attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-009-orange-close-guard.svg"
+  },
+  "baby-010-baby-vegeta-s-immobile-defense": {
+    "x": 150.41552631578952,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Stops an energy attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-010-baby-vegeta-s-immobile-defense.svg"
+  },
+  "baby-013-black-agile-reaction": {
+    "x": 291.00102631578943,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 2. Stops a",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-013-black-agile-reaction.svg"
+  },
+  "baby-014-black-buffer": {
+    "x": 148.35752631578953,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Stops a physical attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-014-black-buffer.svg"
+  },
+  "baby-015-black-combat-defense": {
+    "x": 202.23302631578946,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 0. Stops any attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-015-black-combat-defense.svg"
+  },
+  "baby-016-black-energy-dodge": {
+    "x": 202.60052631578947,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 2. Stops any attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-016-black-energy-dodge.svg"
+  },
+  "baby-018-black-flight": {
+    "x": 146.6425263157895,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 2. Stops an energy attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-018-black-flight.svg"
+  },
+  "baby-021-black-laser-dodge": {
+    "x": 150.41552631578952,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Stops an energy attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-021-black-laser-dodge.svg"
+  },
+  "baby-022-black-precise-aim": {
+    "x": 75.6744222280704,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 2. Energy attack costing 2 stages.",
+    "icon": [
+      "Attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-022-black-precise-aim.svg"
+  },
+  "baby-027-black-torso-shift": {
+    "x": 144.5845263157895,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 2. Stops a physical attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-027-black-torso-shift.svg"
+  },
+  "baby-028-blue-aversion": {
+    "x": 212.93,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 0. POWER: Prevent all",
+    "icon": [],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-028-blue-aversion.svg"
+  },
+  "baby-031-blue-fallback": {
+    "x": 163.21950000000004,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 1. POWER: Prevent 7 stages",
+    "icon": [],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-031-blue-fallback.svg"
+  },
+  "baby-033-blue-full-defense": {
+    "x": 136.14700000000005,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 0. POWER: Prevent 7 stages of",
+    "icon": [],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-033-blue-full-defense.svg"
+  },
+  "baby-034-blue-gliding-shirk": {
+    "x": 139.401,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. POWER: Prevent 9 life cards",
+    "icon": [],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-034-blue-gliding-shirk.svg"
+  },
+  "baby-035-blue-hand-clasp": {
+    "x": 163.21950000000004,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 1. POWER: Prevent 7 stages",
+    "icon": [],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-035-blue-hand-clasp.svg"
+  },
+  "baby-036-blue-ki-burst": {
+    "x": 153.70900000000006,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. POWER: Prevent 1 life card",
+    "icon": [],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-036-blue-ki-burst.svg"
+  },
+  "baby-037-blue-lofty-finesse": {
+    "x": 111.20600000000007,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 0. POWER: Prevent 8 life cards of",
+    "icon": [],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-037-blue-lofty-finesse.svg"
+  },
+  "baby-038-blue-power-absorption": {
+    "x": 90.74400000000003,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 0. POWER: Prevent all damage from",
+    "icon": [],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-038-blue-power-absorption.svg"
+  },
+  "baby-040-elevation": {
+    "x": 125.24450000000002,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 1. POWER: Prevent 6 stages and",
+    "icon": [],
+    "nativeSource": "tools/card-templates/v3/baby-001-050/native/masters/baby-040-elevation.svg"
+  },
+  "baby-053-orange-dogfight": {
+    "x": 200.7,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Cost: 2 stages. If you",
+    "icon": [],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-053-orange-dogfight.svg"
+  },
+  "baby-054-orange-drift": {
+    "x": 150.41552631578952,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Stops an energy attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-054-orange-drift.svg"
+  },
+  "baby-055-orange-ducking-resistance": {
+    "x": 306.11752631578946,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 0. Stops",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-055-orange-ducking-resistance.svg"
+  },
+  "baby-056-orange-hand-lock": {
+    "x": 148.35752631578953,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Stops a physical attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-056-orange-hand-lock.svg"
+  },
+  "baby-060-orange-soaring-evasion": {
+    "x": 150.41552631578952,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Stops an energy attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-060-orange-soaring-evasion.svg"
+  },
+  "baby-063-orange-wrist-interception": {
+    "x": 144.5845263157895,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 2. Stops a physical attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-063-orange-wrist-interception.svg"
+  },
+  "baby-066-red-aerial-glide": {
+    "x": 146.6425263157895,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 2. Stops an energy attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-066-red-aerial-glide.svg"
+  },
+  "baby-071-red-erratic-flutter": {
+    "x": 77.87552631578956,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 2. Stops an energy attack. For the",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-071-red-erratic-flutter.svg"
+  },
+  "baby-072-red-headbutt": {
+    "x": 216.03942222807035,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 1. Physical attack.",
+    "icon": [
+      "Attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-072-red-headbutt.svg"
+  },
+  "baby-075-red-perfection": {
+    "x": 150.41552631578952,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Stops an energy attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-075-red-perfection.svg"
+  },
+  "baby-076-red-stout-restraint": {
+    "x": 150.41552631578952,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Stops an energy attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-076-red-stout-restraint.svg"
+  },
+  "baby-079-saiyan-anchored-clamp": {
+    "x": 148.35752631578953,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Stops a physical attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-079-saiyan-anchored-clamp.svg"
+  },
+  "baby-080-saiyan-arrogant-snare": {
+    "x": 144.5845263157895,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 2. Stops a physical attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-080-saiyan-arrogant-snare.svg"
+  },
+  "baby-081-saiyan-braced-resistance": {
+    "x": 280.12302631578945,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 2. Stops an",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-081-saiyan-braced-resistance.svg"
+  },
+  "baby-085-saiyan-flawless-snatch": {
+    "x": 148.35752631578953,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Stops a physical attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-085-saiyan-flawless-snatch.svg"
+  },
+  "baby-087-saiyan-headbutt": {
+    "x": 216.03942222807035,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 1. Physical attack.",
+    "icon": [
+      "Attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-087-saiyan-headbutt.svg"
+  },
+  "baby-089-saiyan-sole-stop": {
+    "x": 144.2170263157895,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 0. Stops a physical attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-051-100/native/masters/baby-089-saiyan-sole-stop.svg"
+  },
+  "baby-108-black-elbow-block": {
+    "x": 120.75755572755418,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 0. Stops any attack. You may",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-101-150/native/masters/baby-108-black-elbow-block.svg"
+  },
+  "baby-109-black-opposition": {
+    "x": 134.46602631578952,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 0. Stops any attack. For the",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-101-150/native/masters/baby-109-black-opposition.svg"
+  },
+  "baby-116-blue-body-manipulation": {
+    "x": 212.17049999999995,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 1. Prevent 9 life cards",
+    "icon": [],
+    "nativeSource": "tools/card-templates/v3/baby-101-150/native/masters/baby-116-blue-body-manipulation.svg"
+  },
+  "baby-125-bulma-the-mom": {
+    "x": 155.2195263157895,
+    "y": 1011,
+    "shift": 26,
+    "line": "Stops an energy attack. If your MP is",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-101-150/native/masters/baby-125-bulma-the-mom.svg"
+  },
+  "baby-137-kabito-kai": {
+    "x": 324.4410263157895,
+    "y": 1011,
+    "shift": 26,
+    "line": "Stops any attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-101-150/native/masters/baby-137-kabito-kai.svg"
+  },
+  "baby-138-mai": {
+    "x": 324.4410263157895,
+    "y": 1011,
+    "shift": 26,
+    "line": "Stops any attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-101-150/native/masters/baby-138-mai.svg"
+  },
+  "baby-142-orange-effective-illusion": {
+    "x": 280.75552631578944,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 0. Stops an",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-101-150/native/masters/baby-142-orange-effective-illusion.svg"
+  },
+  "baby-149-orange-slide": {
+    "x": 111.26452631578951,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 0. Stops any attack. Your next",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-101-150/native/masters/baby-149-orange-slide.svg"
+  },
+  "baby-153-red-double-guard": {
+    "x": 73.36302631578945,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 0. Stops a physical attack. Remain",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-151-200/native/masters/baby-153-red-double-guard.svg"
+  },
+  "baby-156-red-snappy-reflexes": {
+    "x": 202.23302631578946,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 0. Stops any attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-151-200/native/masters/baby-156-red-snappy-reflexes.svg"
+  },
+  "baby-160-saiyan-agile-swerve": {
+    "x": 120.75755572755418,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 0. Stops any attack. You may",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-151-200/native/masters/baby-160-saiyan-agile-swerve.svg"
+  },
+  "baby-164-saiyan-planet-explosion": {
+    "x": 195.3635,
+    "y": 1011,
+    "shift": 26,
+    "line": "Saiyan Heritage only. Endurance 0.",
+    "icon": [],
+    "nativeSource": "tools/card-templates/v3/baby-151-200/native/masters/baby-164-saiyan-planet-explosion.svg"
+  },
+  "baby-165-saiyan-power-deflection": {
+    "x": 146.6425263157895,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 2. Stops an energy attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-151-200/native/masters/baby-165-saiyan-power-deflection.svg"
+  },
+  "baby-174-vegeta": {
+    "x": 127.93492222807043,
+    "y": 1011,
+    "shift": 26,
+    "line": "Physical attack. DAMAGE: AT +5 stages.",
+    "icon": [
+      "Attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-151-200/native/masters/baby-174-vegeta.svg"
+  },
+  "baby-181-black-interruption": {
+    "x": 213.26642222807033,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 2. Physical attack.",
+    "icon": [
+      "Attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-151-200/native/masters/baby-181-black-interruption.svg"
+  },
+  "baby-200-chi-chi-the-grandmother": {
+    "x": 153.1615263157895,
+    "y": 1011,
+    "shift": 26,
+    "line": "Stops a physical attack. If your MP is",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-151-200/native/masters/baby-200-chi-chi-the-grandmother.svg"
+  },
+  "baby-202-epic-battle-of-saiyans": {
+    "x": 102.01850000000002,
+    "y": 1011,
+    "shift": 26,
+    "line": "Limit 1 total per deck with Time is a Warrior's",
+    "icon": [],
+    "nativeSource": "tools/card-templates/v3/baby-201-250/native/masters/baby-202-epic-battle-of-saiyans.svg"
+  },
+  "baby-204-general-rilldo-s-force-field": {
+    "x": 81.58100000000002,
+    "y": 1011,
+    "shift": 27,
+    "line": "Limit 1 total per deck with Nappa's Energy Aura.",
+    "icon": [],
+    "nativeSource": "tools/card-templates/v3/baby-201-250/native/masters/baby-204-general-rilldo-s-force-field.svg"
+  },
+  "baby-211-masterful-defense": {
+    "x": 193.791,
+    "y": 1011,
+    "shift": 27,
+    "line": "Limit 1 total per deck with Vegeta's",
+    "icon": [],
+    "nativeSource": "tools/card-templates/v3/baby-201-250/native/masters/baby-211-masterful-defense.svg"
+  },
+  "baby-213-orange-absorbing-drill": {
+    "x": 154.9150557275542,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 1. Once per turn, you may",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-201-250/native/masters/baby-213-orange-absorbing-drill.svg"
+  },
+  "baby-215-orange-escaping-drill": {
+    "x": 154.9150557275542,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 1. Once per turn, you may",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-201-250/native/masters/baby-215-orange-escaping-drill.svg"
+  },
+  "baby-224-red-bolstered-defense": {
+    "x": 202.23302631578946,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 0. Stops any attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-201-250/native/masters/baby-224-red-bolstered-defense.svg"
+  },
+  "baby-232-saiyan-firm-stance": {
+    "x": 94.07002631578956,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 0. Stops any attack. If your MP's",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-201-250/native/masters/baby-232-saiyan-firm-stance.svg"
+  },
+  "baby-247-black-crosscheck": {
+    "x": 71.59902631578956,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Stops any attack. Your opponent",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-201-250/native/masters/baby-247-black-crosscheck.svg"
+  },
+  "baby-m10-blue-overhead-catch": {
+    "x": 113.73902631578949,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Prevent 7 stages of damage",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-corrections/v3-gt-baby-batch-04/native/masters/baby-m10-blue-overhead-catch.svg"
+  },
+  "baby-m17-crazy-ritual": {
+    "x": 202.60052631578947,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 2. Stops any attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m17-crazy-ritual.svg"
+  },
+  "baby-m23-orange-shift": {
+    "x": 148.35752631578953,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Stops a physical attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m23-orange-shift.svg"
+  },
+  "baby-m25-red-palm-deflection": {
+    "x": 149.41552631578952,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 1. Stops an energy attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-corrections/v3-baby-301-extras-reviewed/native/masters/baby-m25-red-palm-deflection.svg"
+  },
+  "baby-m5-black-leapfrog": {
+    "x": 148.35752631578953,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Stops a physical attack.",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/baby-playable-extras/native/masters/baby-m5-black-leapfrog.svg"
+  },
+  "baby-m9-blue-careen": {
+    "x": 189.2725263157895,
+    "y": 1011,
+    "shift": 27,
+    "line": "Endurance 1. Prevent 7 stages of",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-corrections/gt-artwork-review-49/native/masters/baby-m9-blue-careen.svg"
+  },
+  "lost-episodes-op52-awestruck": {
+    "x": 169.0890263157895,
+    "y": 1011,
+    "shift": 26,
+    "line": "Endurance 1. Skip your next Attack",
+    "icon": [
+      "Stop attack"
+    ],
+    "nativeSource": "tools/card-templates/v3/score-op60-r2/native/masters/lost-episodes-op52-awestruck.svg"
+  }
+}
