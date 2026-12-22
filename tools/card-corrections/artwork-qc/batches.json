@@ -401,5 +401,18 @@
       "repairs.json": "cef9f8015a43435161d94e524dcdb9732db00a8fb83cddc91d5aac2132505287",
       "catalog-edits.json": "0daa843a4ccf023bfb4609c2f719ea6ded817dca9a4ccf082c882e57fb4533a0"
     }
+  },
+  {
+    "batch": "AG",
+    "sourceCommit": "e59ef2c82d0170ae5b5f0962d79573bc559ba7ee",
+    "cards": 25,
+    "repairs": 25,
+    "exports": 50,
+    "files": {
+      "verification.json": "4101afda1afbd11128dd1d8a51dce1fa0bcfa6af75c11ef6283ff48a7392e724",
+      "integration-files.json": "a514c499382bbe262895c43cbdcbfeb7f9a173e4a65df56f5eb8dfdc18d2559c",
+      "repairs.json": "8013df6eee4d6dda509afe2c4bbfd623c36701ce209c6b7934098d3991ca43aa",
+      "catalog-edits.json": "267775cd737781ed73e2d17f1754a08bee10c541b85e45e973a7838ae3dcfc43"
+    }
   }
 ]
