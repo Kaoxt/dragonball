@@ -25,7 +25,7 @@
     "before_file": "tools/card-corrections/artwork-qc/readers/before/tools/card-corrections/artwork-qc/verify.py",
     "before_encoding": "raw",
     "before_sha256": "e362b5df5632da0b3453a7ca04e811d1769a306e7acaf0a55681eb96b1107a46",
-    "after_sha256": "c34d11990000730f67b1bc7c488693685608d2f01ad33eceb56f4cde9ddfb04b"
+    "after_sha256": "558cb471e6e8677500dde821da47baa497915d29fcbad5146ae72fd90174a2fc"
   },
   {
     "path": "tests/card-score-unreleased-7-r02.test.js",
@@ -61,5 +61,12 @@
     "before_encoding": "raw",
     "before_sha256": "8deb8f36c05301784a15f9508bcffeb57d1343a50ce91b978a9a0935464e8c70",
     "after_sha256": "4351798f67723ca6539d74c6770160b42fbec6cdb9f15fd2ee4b91fca5d4bbb1"
+  },
+  {
+    "path": "tools/test_card_type_references.py",
+    "before_file": "tools/card-corrections/artwork-qc/readers/before/tools/test_card_type_references.py",
+    "before_encoding": "raw",
+    "before_sha256": "a0568fc6f6b2f9baa729dd53045b5f15953e2fef5f10a1ee9d612e3875206ef0",
+    "after_sha256": "99b2014bb1541fc2bfc498c4b698cc416103e12e5e8944fe6ae0f5f72c674755"
   }
 ]

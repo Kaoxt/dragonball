@@ -61,6 +61,7 @@ def main():
         'tests/card-v3-cell-promos.test.js',
         'tests/gt-hi-tech-artwork-61.test.js',
         'tests/personality-gatefold-artwork.test.js',
+        'tools/test_card_type_references.py',
         'tools/card-corrections/artwork-qc/verify.py'
     },'Incomplete revision-reader history')
     for name,row in current.items():

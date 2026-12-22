@@ -298,6 +298,21 @@ class CardTypeReferences(unittest.TestCase):
             image_reviews[card['id']] = image['path'].removeprefix('public') + '?v=' + image['after'][:12]
             checked_blanks.add(card['number'])
         self.assertEqual(checked_blanks, reviewed_blanks)
+        def reviewed_front(card):
+            reviewed_image = card['image']
+            image_path = reviewed_image.split('?', 1)[0].removeprefix('/')
+            current_hash = hashlib.sha256((ROOT / 'public' / image_path).read_bytes()).hexdigest()
+            # Trace the approved QC export back to the image whose power was reviewed.
+            repair = qc_history.get('public/' + image_path)
+            if repair:
+                self.assertEqual(current_hash, repair['after_sha256'])
+                self.assertEqual(reviewed_image, '/' + image_path + '?v=' + current_hash[:12])
+                self.assertEqual(repair['before_encoding'], 'raw')
+                current_hash = hashlib.sha256((ROOT / repair['before_file']).read_bytes()).hexdigest()
+                self.assertEqual(current_hash, repair['before_sha256'])
+                reviewed_image = '/' + image_path + '?v=' + current_hash[:12]
+            return reviewed_image, image_path, current_hash
+
         # The Score promo masters leave the complete power panel to the selected GT Backer.
         for code in ('HT4', 'HT5'):
             proof = json.loads((score_batch.parent / 'audit' / f'{code}.json').read_text())
@@ -312,8 +327,12 @@ class CardTypeReferences(unittest.TestCase):
             self.assertFalse(len(rules) or (rules.text or '').strip() or rules.get('aria-label'))
             image = f"/assets/cards/{card['id']}.webp"
             digest = proof['exports']['image']['sha256']
-            self.assertEqual(hashlib.sha256((ROOT / ('public' + image)).read_bytes()).hexdigest(), digest)
-            image_reviews[card['id']] = image + '?v=' + digest[:12]
+            # The audit pins the Score master. Check both the current front and its retained original.
+            reviewed_url, path, original_digest = reviewed_front(card)
+            self.assertEqual('/' + path, image)
+            self.assertEqual(original_digest, digest)
+            self.assertEqual(reviewed_url, image + '?v=' + digest[:12])
+            image_reviews[card['id']] = reviewed_url
         remaining_base = ROOT / 'tools/card-corrections/remaining-personality-fixes-20261115'
         remaining_release = json.loads((remaining_base / 'manifest.json').read_text())
         remaining_revisions = {row['id']: row for row in remaining_release['cards'] if row.get('exports')}
@@ -343,18 +362,7 @@ class CardTypeReferences(unittest.TestCase):
             with self.subTest(card=card['id']):
                 self.assertFalse(inspect_json({'type': card['type']}))
                 if not card.get('rules'):
-                    reviewed_image = card['image']
-                    image_path = reviewed_image.split('?', 1)[0].removeprefix('/')
-                    current_hash = hashlib.sha256((ROOT / 'public' / image_path).read_bytes()).hexdigest()
-                    # Trace the approved QC export back to the image whose power was reviewed.
-                    repair = qc_history.get('public/' + image_path)
-                    if repair:
-                        self.assertEqual(current_hash, repair['after_sha256'])
-                        self.assertEqual(reviewed_image, '/' + image_path + '?v=' + current_hash[:12])
-                        self.assertEqual(repair['before_encoding'], 'raw')
-                        current_hash = hashlib.sha256((ROOT / repair['before_file']).read_bytes()).hexdigest()
-                        self.assertEqual(current_hash, repair['before_sha256'])
-                        reviewed_image = '/' + image_path + '?v=' + current_hash[:12]
+                    reviewed_image, image_path, current_hash = reviewed_front(card)
                     hi_revision = card.get('gtHiTech', {}).get('revision')
                     if card['id'] in paint_displays:
                         paint = paint_displays[card['id']]
