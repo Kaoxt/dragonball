@@ -48,7 +48,19 @@ def check_patch(row, old, new, patch, size):
     a.paste(p,(x,y),p.getchannel('A'))
     check(diff(a,b).getbbox() is None,name+' has pixels outside the approved correction')
 def main():
-    current={}
+    # Replay the test-reader migration separately. These are code snapshots,
+    # so they cannot authorize an image, catalog or foil-profile change.
+    readers=json.loads((BASE/'readers/revisions.json').read_bytes())
+    current={row['path']:row for row in readers}
+    check(len(current)==len(readers) and set(current)=={
+        'tests/buu-open-portraits.test.js',
+        'tests/card-freestyle-stroke-weight.test.js',
+        'tests/card-v3-cell-games-p5.test.js',
+        'tools/card-corrections/artwork-qc/verify.py'
+    },'Incomplete revision-reader history')
+    for name,row in current.items():
+        check(sha((ROOT/name).read_bytes())==row['after_sha256'],name)
+        restore(row)
     log=json.loads((BASE/'batches.json').read_bytes())
     seen=set()
     total=0

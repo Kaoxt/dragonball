@@ -830,7 +830,7 @@
     "before_file": "tools/card-corrections/artwork-qc/batches/B/before/tests/card-freestyle-stroke-weight.test.js",
     "before_encoding": "raw",
     "before_sha256": "d6cc95678faa7b25fd2b8a7e20411d64fa6a8b59681a1f3edab3cca34c9fdb02",
-    "after_sha256": "450642c9d2cadb4da5933ee925c1ede515c71dc465693b182e1148068e708391"
+    "after_sha256": "12b6d2e341e6ab312af2ca5c46f6b00220fe8329490afcc2b2ee08191a451824"
   },
   {
     "path": "tests/card-black-stroke-weight.test.js",
@@ -10063,7 +10063,7 @@
     "before_file": "tools/card-corrections/artwork-qc/batches/AA/before/tools/card-corrections/artwork-qc/verify.py",
     "before_encoding": "raw",
     "before_sha256": "3f9a5dba12276eaf33c731eff15614dac4fb02fd43dad04723a590eb2e31734e",
-    "after_sha256": "e362b5df5632da0b3453a7ca04e811d1769a306e7acaf0a55681eb96b1107a46"
+    "after_sha256": "4ca36f0021ab45b241f4aed21ab9d5545f985fd9e813d9389c364765e3daf7f6"
   },
   {
     "path": "public/assets/cards/downloads/cell-174-trunks-the-quick.webp",
@@ -11114,5 +11114,19 @@
     "before_encoding": "raw",
     "before_sha256": "a667032e866a6fe295d2fde4c09951a385dbf2e3270897cc770ab91938ed3663",
     "after_sha256": "4f376a783f3c85a7b756f3f0aaa28abb364fd2a312411658154114e57b3daf7d"
+  },
+  {
+    "path": "tests/card-v3-cell-games-p5.test.js",
+    "before_file": "tools/card-corrections/artwork-qc/readers/before/tests/card-v3-cell-games-p5.test.js",
+    "before_encoding": "raw",
+    "before_sha256": "aa3edebf16a0e6aa9620831bde5bdc3529bb85ecea85aff26cd2854353ab10bd",
+    "after_sha256": "f88a79e2899b54bee5cf962f49f303074517fcea2332c4a09c25299289b38cc0"
+  },
+  {
+    "path": "tests/buu-open-portraits.test.js",
+    "before_file": "tools/card-corrections/artwork-qc/readers/before/tests/buu-open-portraits.test.js",
+    "before_encoding": "raw",
+    "before_sha256": "904cb66b0a008c23b71705b7d44e534c97257dc9bdd5292e262ef553c585e015",
+    "after_sha256": "17ea7c15ecab67da38462339c3a065dbe1544e979f04a3d4c093073a7910ff72"
   }
 ]
