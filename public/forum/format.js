@@ -122,6 +122,13 @@ function render(value) {
 
 export { esc, render, plainMentions, memberIdPattern, IMAGE_PATH, MENTION, escapedAt };
 
+// Latest is the unfiltered feed, never a category saved on a story.
+export const NEWS_CATEGORIES = Object.freeze({
+  'game-design': 'Game Design',
+  'site-updates': 'Site Updates',
+  events: 'Events'
+});
+
 const storyArt = new Map([
   [3, '/assets/news/alternate/closed-rulebook.webp?v=a6d187af8de5'],
   [4, '/assets/news/alternate/goku-raditz.webp?v=c2b4529be0f9'],

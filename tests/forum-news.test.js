@@ -7,7 +7,7 @@ import vm from 'node:vm';
 const imagePath='/api/forum/images/12345678-1234-4234-abcd-1234567890ab';
 const image=`![1000032892](${imagePath})`;
 
-async function news(body){
+async function news(body, news_category){
  const imageNode={parent:null};
  const container=()=>({child:null,querySelector(){return this.child;},append(node){if(node.parent)node.parent.child=null;this.child=node;node.parent=this;}});
  const cover=container(),slot=container();cover.append(imageNode);
@@ -21,7 +21,7 @@ async function news(body){
  const move=(_state,_unused,url)=>{location.href=url.href;};
  const context=vm.createContext({history:{pushState:move,replaceState:move},window:{DragonForumFormat,addEventListener(){}},document:{getElementById:id=>id==='forum-content'?root:id==='forum-error'?error:id==='retry-forum'?{}:null,addEventListener(){},body:{classList:{toggle(){}}}},location,URL,URLSearchParams});
  vm.runInContext(fs.readFileSync(new URL('../public/forum/common.js',import.meta.url),'utf8'),context);
- context.window.DragonForum.api=async()=>({page:1,hasMore:false,articles:[{id:1,title:'Build Your Next Deck',body,created_at:'2026-10-08T12:00:00Z',member_id:'author',author:'Kaoxt',reply_count:0,category_id:4}]});
+ context.window.DragonForum.api=async()=>({page:1,hasMore:false,articles:[{id:1,title:'Build Your Next Deck',body,created_at:'2026-10-08T12:00:00Z',member_id:'author',author:'Kaoxt',news_category,reply_count:0,category_id:4}]});
  vm.runInContext(fs.readFileSync(new URL('../public/forum/forum.js',import.meta.url),'utf8'),context);
  await new Promise(resolve=>setImmediate(resolve));
  assert.equal(error.textContent,'');
@@ -183,4 +183,60 @@ test('public article links have escaped, story-specific previews and usable firs
  assert.equal((await page('/news/42','POST')).status,405);
  const absent=await page('/news/99');assert.equal(absent.status,404);
  const missing=await absent.text();assert.ok(missing.includes('noindex'));assert.ok(!missing.includes('og:title'));
+});
+
+test('news metadata shows the category instead of the forum author',async()=>{
+ for(const [key,label] of Object.entries(DragonForumFormat.NEWS_CATEGORIES)){
+  const {html}=await news('A new story.',key);
+  assert.ok(html.includes('<span class="latest-category">'+label+'</span>'));
+  assert.doesNotMatch(html,/Kaoxt/);
+ }
+});
+
+test('existing stories get a category once and filtered news pages include older announcements',async t=>{
+ const {DatabaseSync}=await import('node:sqlite');
+ const {database}=await import('../src/community/database.js');
+ const {authSchema}=await import('../src/community/auth.js');
+ const {forumDb}=await import('../src/community/forum.js');
+ const {onRequestGet}=await import('../src/community/forum-api.js');
+ const db=new DatabaseSync(':memory:');
+ t.after(()=>db.close());
+ const storage={
+  sql:{exec(query,...args){const rows=db.prepare(query).all(...args);return {toArray:()=>rows};}},
+  transactionSync(fn){
+   db.exec('SAVEPOINT tx');
+   try{const result=fn();db.exec('RELEASE tx');return result;}
+   catch(error){db.exec('ROLLBACK TO tx; RELEASE tx');throw error;}
+  }
+ };
+ const env={DB:database(storage)};
+ authSchema(env.DB);
+ await forumDb(env);
+ // Reopen the previous schema with existing forum topics and announcements.
+ db.exec("DROP INDEX forum_topics_news_category; ALTER TABLE forum_topics DROP COLUMN news_category");
+ db.exec("INSERT INTO forum_members(id,user_id,author,created_at) VALUES('u','u','Editor','2026-10-08')");
+ const insert=db.prepare("INSERT INTO forum_topics(member_id,category_id,title,body,created_at,updated_at,hidden) VALUES('u',?,?,'Story','2026-10-08','2026-10-08',?)");
+ insert.run(1,'Discussion',0);
+ insert.run(4,'Saiyan Saga, A New Look',0);
+ for(let i=0;i<6;i++)insert.run(4,'Update '+i,0);
+ insert.run(4,'Hidden',1);
+ env.DB=database(storage);
+ await forumDb(env);
+ const feed=async(newsCategory,page=1)=>{
+  const url=new URL('https://dragonball.test/api/forum?view=news&page='+page);
+  if(newsCategory)url.searchParams.set('newsCategory',newsCategory);
+  const response=await onRequestGet({request:new Request(url),env});
+  assert.equal(response.status,200);
+  return response.json();
+ };
+ assert.equal(db.prepare('SELECT news_category FROM forum_topics WHERE category_id=1').get().news_category,null);
+ assert.equal((await feed()).articles.length,5);
+ assert.equal((await feed('site-updates')).hasMore,true);
+ assert.deepEqual((await feed('site-updates',2)).articles.map(t=>t.title),['Update 0']);
+ assert.deepEqual((await feed('game-design')).articles.map(t=>t.title),['Saiyan Saga, A New Look']);
+ db.exec("UPDATE forum_topics SET news_category='events' WHERE news_category='game-design'");
+ env.DB=database(storage);
+ await forumDb(env);
+ assert.equal((await feed('events')).articles.length,1);
+ assert.equal((await feed('game-design')).articles.length,0);
 });
