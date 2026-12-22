@@ -1,7 +1,7 @@
 import {cardTypeLabel} from '../public/cards/card-types.js';
 import {catalog} from '../public/cards/catalog.js';
 import {catalogSets, PROMOTIONAL_SET} from '../public/cards/card-links.js';
-import {setDirectoryHTML} from '../public/cards/set-directory.js';
+import {setDirectoryHTML,setHeader} from '../public/cards/set-directory.js';
 
 import {promoDirectory} from '../public/cards/promo-collections.js';
 
@@ -37,11 +37,9 @@ export async function cardPage(request, assets) {
     : `${route.set || (route.kind === 'directory' ? 'Card sets' : 'All cards')} | Dragon Ball OCG`;
   html = html.replace(/<title>.*?<\/title>/, `<title>${escapeHTML(title)}</title>`);
   html = html.replace('<select id="set"><option value="">All sets</option></select>', `<select id="set"><option value=""${!set?' selected':''}>All sets</option>${sets.map(item => `<option value="${escapeHTML(item.name)}"${item.name===selectedSet?' selected':''}>${escapeHTML(item.name)}</option>`).join('')}</select>`);
-  if (set?.slug === 'saiyan-saga') {
-    html = html.replace(/(<img id="collection-logo" [^>]*?) hidden>/, '$1>');
-  }
-  if (set?.gtBanner) {
-    html = html.replace('id="collection-logo-gt" alt="" hidden', `id="collection-logo-gt" alt="${escapeHTML(set.name)}" src="${escapeHTML(set.gtBanner)}"`);
+  const header = setHeader(sets.find(item => item.name === selectedSet));
+  if (header) {
+    html = html.replace('id="collection-logo" alt="" hidden', `id="collection-logo" alt="${escapeHTML(header.alt)}" src="${escapeHTML(header.src)}" class="${header.className}"`);
   }
   if (set) {
     html = html.replace('id="cards-breadcrumbs" hidden', 'id="cards-breadcrumbs"');

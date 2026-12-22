@@ -1,0 +1,58 @@
+[
+  {
+    "path": "docs/gt-set-covers.md",
+    "before_file": "tools/site-revisions/booster-headers-20261221/before/docs/gt-set-covers.md.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "fcc4a5331de80c4faf7efabe352c8ac9165ee85c79c9d71d90b6a7ed36a2eae5",
+    "after_sha256": "9e3408b6114ae39d9b5cc4f567b1db29a826f073056d60b987fb4bfd5d3b4277"
+  },
+  {
+    "path": "public/cards/cards.css",
+    "before_file": "tools/site-revisions/booster-headers-20261221/before/public/cards/cards.css.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "b905c52fe43b67f45f9039eae8cd2269d6e2ba2ad584b6761356cd617f0f96d1",
+    "after_sha256": "2cb851016e78fcdffe7403207b407fbda97596141cfdacb1fb098ec418c17c3a"
+  },
+  {
+    "path": "public/cards/cards.js",
+    "before_file": "tools/site-revisions/booster-headers-20261221/before/public/cards/cards.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "5ad643c1982e240ce489f621ee478528c8184cfa67b5cdacbed5ea69ec1d82c0",
+    "after_sha256": "a5c2ce0f3ada85c51a7ecbf2010e90dc5d24082cbc84e26b7c101ddb3a450fc9"
+  },
+  {
+    "path": "public/cards/index.html",
+    "before_file": "tools/site-revisions/booster-headers-20261221/before/public/cards/index.html.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "edc27b9aa5ffd3ae3186c72cc3c1ab3fe29c5ef1811b5fd9a743042980ec002d",
+    "after_sha256": "00bcd58933691e05e72163dab255ea40a1f504112f762aa6a25787015b411830"
+  },
+  {
+    "path": "public/cards/set-directory.js",
+    "before_file": "tools/site-revisions/booster-headers-20261221/before/public/cards/set-directory.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "bc28c18f3b76c4c113c7c2c8c765092a50299334ab70dcd43b2ff1f905ecbaa5",
+    "after_sha256": "d900985443a9b0452334d3e406fad0a4b413afa717011ac34ea1281eb72310eb"
+  },
+  {
+    "path": "src/card-pages.js",
+    "before_file": "tools/site-revisions/booster-headers-20261221/before/src/card-pages.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "d4c3577398451e9469821355edec7e2938b93f4645b3bcf4a2e9b9c0d7b73cde",
+    "after_sha256": "af953ddf6d1908cb65e5a758f818ae462907f1110aa8dad2a4a5a092e4d544c5"
+  },
+  {
+    "path": "tests/card-browser.test.js",
+    "before_file": "tools/site-revisions/booster-headers-20261221/before/tests/card-browser.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "5ff0ce24c7c1af8a75cdb18a1d82fdbdd79a9266dd4be4bfc39cdb6a96648d59",
+    "after_sha256": "ea2073b3a879114432e3999e706b395b24457991f7cab1bcbe270460db987207"
+  },
+  {
+    "path": "tests/card-pages.test.js",
+    "before_file": "tools/site-revisions/booster-headers-20261221/before/tests/card-pages.test.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "308a659abd8448a4e88cdf47e2561b41502ad7f532755378faa459c2fe011508",
+    "after_sha256": "d0819e9c7bb30dca5f3e38ef6ba302be1f4526d36966702175e8e173fb878393"
+  }
+]

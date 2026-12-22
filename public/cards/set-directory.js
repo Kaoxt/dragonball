@@ -8,6 +8,25 @@ const framedCovers = new Map([
 
 const earlyCoverLabels = new Set(['saiyan-saga', 'frieza-saga', 'trunks-saga', 'androids-saga', 'cell-saga']);
 
+// Detail pages use the booster lettering. Keep the original sharing images and gallery covers.
+const coverHeaders = new Set([
+  'cell-games-saga', 'world-games-saga', 'babidi-saga', 'majin-buu-saga', 'fusion-saga',
+  'kid-buu-saga', 'promotional-cards', 'baby-saga', 'super-17-saga', 'shadow-dragon-saga',
+  'lost-episodes-saga', 'gt-promotional-cards'
+]);
+
+export function setHeader(set) {
+  if (!set) return null;
+  const early = earlyCoverLabels.has(set.slug);
+  if (!early && !coverHeaders.has(set.slug)) return null;
+  const name = set.slug.replace(/-saga$/, '');
+  return {
+    src: `/assets/sets/${name}-booster-header.${early ? 'svg' : 'webp'}`,
+    className: early ? 'booster-early' : 'booster-cover',
+    alt: set.name
+  };
+}
+
 function setTileHTML(set, eager) {
   const framed = set.cover && framedCovers.get(set.cover.split('?')[0]);
   const image = framed || set.cover || set.image;

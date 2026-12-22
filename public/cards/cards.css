@@ -11,15 +11,16 @@
 .database-page .database-intro h1.page-wordmark{flex:0 1 auto;min-width:0;max-width:56%;margin:10px 0 8px}
 .database-intro .page-wordmark img{width:auto;max-width:100%;height:clamp(44px,6vw,68px);max-height:68px}
 .collection-brand{display:flex;flex-direction:column;justify-content:center;gap:6px;align-items:center;flex:0 1 220px;min-width:0;max-width:40%;margin:0 0 0 auto}
-.collection-brand img{display:block;width:100%;height:auto;object-fit:contain;mix-blend-mode:screen}
-/* Transparent set banners retain their dark emblem and lettering shadows. */
-.collection-brand #collection-logo-babidi,
-.collection-brand #collection-logo-majin-buu,
-.collection-brand #collection-logo-fusion,
-.collection-brand #collection-logo-kid-buu,
-.collection-brand #collection-logo-gt{mix-blend-mode:normal}
-/* Match Cell's taller artwork to the other saga logos without shifting the header. */
-.collection-brand #collection-logo-cell{aspect-ratio:2277/724;box-sizing:border-box;padding-left:10%}
+/* Keep the original heading footprint. The early emblems share a baseline
+   and the later cover logos retain their individual proportions. */
+.collection-brand:has(img:not([hidden])){position:relative;aspect-ratio:2277/724}
+.collection-brand img{display:block;position:absolute;inset-block:0;right:0;margin-block:auto;width:auto;object-fit:contain;object-position:right center}
+.collection-brand .booster-early{height:min(12.4vw,99px);max-width:none}
+.collection-brand .booster-cover{height:min(11vw,86px);max-width:min(53vw,284px)}
+@media(max-width:650px){
+ .collection-brand .booster-early{height:min(15.8vw,80px)}
+ .collection-brand .booster-cover{height:min(15.8vw,72px)}
+}
 .collection-brand h2{margin:0;color:#fff;font-size:clamp(14px,2vw,22px)}
 .collection-brand [hidden]{display:none}
 @media(max-width:650px){.collection-brand{flex-basis:150px}.database-intro .page-wordmark img{max-height:44px}}
