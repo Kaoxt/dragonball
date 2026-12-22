@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -34,7 +35,7 @@ test('all 748 Freestyle exports preserve pixels outside the measured symbol delt
  for(const r of release.cards){
   const c=catalog.find(c=>c.id===r.id);
   for(const e of r.exports){
-   assert.equal(hash(fs.readFileSync(e.path)),e.after_sha256);
+   assert.equal(hash(beforeArtworkQC(e.path)),e.after_sha256);
    assert.equal(beforeFreestyleStrokeHash(e.path),e.before_sha256);
    assert.equal(c[e.field],e.path.replace(/^public/,'')+'?v='+e.after_sha256.slice(0,12));
    assert.equal(e.pixels_changed_outside_symbol_delta,0);assert.ok(e.lossless_round_trip);

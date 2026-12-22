@@ -457,11 +457,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-031-fortify-your-spirit.webp?v=5186d43432f1",
+    "image": "/assets/cards/saiyan-031-fortify-your-spirit.webp?v=0db353a6a914",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-commons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-031-fortify-your-spirit.webp?v=32ba06d2ca6f",
+    "downloadImage": "/assets/cards/downloads/saiyan-031-fortify-your-spirit.webp?v=f4a23def4bb7",
     "templateVersion": 3
   },
   {
@@ -2202,11 +2202,11 @@ export const catalog = [
     "style": "Orange",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-146-orange-body-shifting-drill.webp?v=ba75170d2b6c",
+    "image": "/assets/cards/saiyan-146-orange-body-shifting-drill.webp?v=e0c92a579c58",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-146-orange-body-shifting-drill.webp?v=02015a0c5f21",
+    "downloadImage": "/assets/cards/downloads/saiyan-146-orange-body-shifting-drill.webp?v=f94836eff990",
     "templateVersion": 3
   },
   {
@@ -2603,11 +2603,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-171-raditz.webp?v=d25546d6c7f7",
+    "image": "/assets/cards/saiyan-171-raditz.webp?v=d35665caeb3a",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-starter/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-171-raditz.webp?v=ac0fbe64d3df",
+    "downloadImage": "/assets/cards/downloads/saiyan-171-raditz.webp?v=97f17152937d",
     "templateVersion": 3,
     "level": 2,
     "pur": 2
@@ -2992,11 +2992,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-195-hero-advantage.webp?v=d2083ad90854",
+    "image": "/assets/cards/saiyan-195-hero-advantage.webp?v=ea3182f3ab3e",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-rares/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-195-hero-advantage.webp?v=78d9820111d0",
+    "downloadImage": "/assets/cards/downloads/saiyan-195-hero-advantage.webp?v=367158a70eba",
     "templateVersion": 3
   },
   {
@@ -3262,11 +3262,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-213-plant-two-saibaimen.webp?v=8b7fe8f28cf2",
+    "image": "/assets/cards/saiyan-213-plant-two-saibaimen.webp?v=d2d16023ea2e",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-rares/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-213-plant-two-saibaimen.webp?v=716c84fb66c1",
+    "downloadImage": "/assets/cards/downloads/saiyan-213-plant-two-saibaimen.webp?v=64955b88d3a8",
     "templateVersion": 3
   },
   {
@@ -3442,11 +3442,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-225-babas-energy-blast.webp?v=b19a1dd17f05",
+    "image": "/assets/cards/saiyan-225-babas-energy-blast.webp?v=e9a38139a2b5",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-rares/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-225-babas-energy-blast.webp?v=23b9973fe900",
+    "downloadImage": "/assets/cards/downloads/saiyan-225-babas-energy-blast.webp?v=2ffd6c5c1d6f",
     "templateVersion": 3
   },
   {
@@ -4337,11 +4337,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Frieza Saga",
     "status": "Ready",
-    "image": "/assets/cards/frieza-023-straining-defense-move.webp?v=7c7af4c97c22",
+    "image": "/assets/cards/frieza-023-straining-defense-move.webp?v=cef5a89a29fa",
     "width": 1060,
     "height": 1484,
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/23_243b7b47-3edd-4cab-a976-6d576dd49bad.png?v=1584310520",
-    "downloadImage": "/assets/cards/downloads/frieza-023-straining-defense-move.webp?v=a27703ad2472",
+    "downloadImage": "/assets/cards/downloads/frieza-023-straining-defense-move.webp?v=7eb3dfac8706",
     "rarity": "Common",
     "rules": "POWER: For every 2 cards you banish from your Life Deck, you may banish 1 opposing Drill. You cannot banish more Life Deck cards than twice the number of opposing Drills.",
     "templateVersion": 3
@@ -5435,8 +5435,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/76_3450f46f-5ebd-403d-a736-cf3a9ee55a31.png?v=1584310603",
     "rarity": "Uncommon",
     "rules": "Vegeta, Goku, Gohan, Nappa, and Raditz only. Your successful energy attacks deal +1 life card of damage.",
-    "image": "/assets/cards/frieza-076-vegetas-getting-bashed-drill.webp?v=c2e98a8648b8",
-    "downloadImage": "/assets/cards/downloads/frieza-076-vegetas-getting-bashed-drill.webp?v=c796e55b0fef",
+    "image": "/assets/cards/frieza-076-vegetas-getting-bashed-drill.webp?v=46793a5e75d1",
+    "downloadImage": "/assets/cards/downloads/frieza-076-vegetas-getting-bashed-drill.webp?v=fd45450eb008",
     "templateVersion": 3
   },
   {
@@ -5738,8 +5738,8 @@ export const catalog = [
       32000,
       0
     ],
-    "image": "/assets/cards/frieza-091-nappa-restored.webp?v=ee9cf84407c4",
-    "downloadImage": "/assets/cards/downloads/frieza-091-nappa-restored.webp?v=d9a378f974d3",
+    "image": "/assets/cards/frieza-091-nappa-restored.webp?v=6e458f7dec11",
+    "downloadImage": "/assets/cards/downloads/frieza-091-nappa-restored.webp?v=0e0b652982a1",
     "templateVersion": 3
   },
   {
@@ -5937,8 +5937,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/98_2751d42b-59b8-42c9-90c0-cf4af355db70.png?v=1584310640",
     "rarity": "Rare",
     "rules": "Energy attack costing 2 stages. DAMAGE: 5 life cards. Raise your anger 2 levels. Lower your opponent's anger 1 level.",
-    "image": "/assets/cards/frieza-098-blue-stance.webp?v=9ea4b51beacc",
-    "downloadImage": "/assets/cards/downloads/frieza-098-blue-stance.webp?v=2c68914a8a42",
+    "image": "/assets/cards/frieza-098-blue-stance.webp?v=dce4027e8190",
+    "downloadImage": "/assets/cards/downloads/frieza-098-blue-stance.webp?v=fc862f5cba3c",
     "templateVersion": 3
   },
   {
@@ -6174,8 +6174,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/111_861b86df-5c4d-4a13-a80c-d08f108d2683.png?v=1584310668",
     "rarity": "Rare",
     "rules": "POWER: Use when needed. Copy a Drill in play as your floating effect until Combat ends, active only during Attack Phases. If Black Shadow Drill is in play, put all opposing Allies on the bottom of their owners' Life Decks. Banish after use.",
-    "image": "/assets/cards/frieza-111-krillin-s-power-tap.webp?v=40fca8dd99a1",
-    "downloadImage": "/assets/cards/downloads/frieza-111-krillin-s-power-tap.webp?v=24759ccd2cae",
+    "image": "/assets/cards/frieza-111-krillin-s-power-tap.webp?v=c0766600ceb5",
+    "downloadImage": "/assets/cards/downloads/frieza-111-krillin-s-power-tap.webp?v=6b07f33aeaa3",
     "templateVersion": 3
   },
   {
@@ -6778,11 +6778,11 @@ export const catalog = [
     "style": "Namekian",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-008-namekian-braced-attack.webp?v=2d283fa4b42e",
+    "image": "/assets/cards/trunks-008-namekian-braced-attack.webp?v=5561c63c48ce",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-limited-8",
-    "downloadImage": "/assets/cards/downloads/trunks-008-namekian-braced-attack.webp?v=90c017974617",
+    "downloadImage": "/assets/cards/downloads/trunks-008-namekian-braced-attack.webp?v=566440523516",
     "rules": "(Limit 6 per deck.) Piccolo and Nail only. Physical attack. DAMAGE: AT stages. HIT: Gain 4 stages.",
     "rarity": "Common",
     "templateVersion": 3
@@ -7373,11 +7373,11 @@ export const catalog = [
     "style": "Blue",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-043-blue-thrusting-fist-strike.webp?v=eb778d1a7aad",
+    "image": "/assets/cards/trunks-043-blue-thrusting-fist-strike.webp?v=d517729523af",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-43",
-    "downloadImage": "/assets/cards/downloads/trunks-043-blue-thrusting-fist-strike.webp?v=082832312dfe",
+    "downloadImage": "/assets/cards/downloads/trunks-043-blue-thrusting-fist-strike.webp?v=98d708f82fbf",
     "rules": "Physical attack. DAMAGE: AT stages. HIT: End Combat after damage is dealt. Banish after use; if Saibaimen is anywhere in play, discard this card instead.",
     "rarity": "Uncommon",
     "templateVersion": 3
@@ -7424,11 +7424,11 @@ export const catalog = [
     "style": "Black",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-046-black-hug-maneuver.webp?v=85022f4ff7a6",
+    "image": "/assets/cards/trunks-046-black-hug-maneuver.webp?v=17cd8f5d211d",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-46",
-    "downloadImage": "/assets/cards/downloads/trunks-046-black-hug-maneuver.webp?v=5adb136173b6",
+    "downloadImage": "/assets/cards/downloads/trunks-046-black-hug-maneuver.webp?v=99b6ab9d511f",
     "rules": "Physical attack. DAMAGE: AT stages. Raise your anger 2 levels, or 3 levels instead if Earth Dragon Ball 6 is in play.",
     "rarity": "Uncommon",
     "templateVersion": 3
@@ -7645,11 +7645,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-059-frieza-is-ready.webp?v=fd2ab035d20f",
+    "image": "/assets/cards/trunks-059-frieza-is-ready.webp?v=6afadab8303a",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-59",
-    "downloadImage": "/assets/cards/downloads/trunks-059-frieza-is-ready.webp?v=edb45377b684",
+    "downloadImage": "/assets/cards/downloads/trunks-059-frieza-is-ready.webp?v=7e84bddc542d",
     "rules": "(Limit 1 per deck.) Villains only. POWER: Use immediately after your Main Personality takes life-card damage from an opponent's attack. That opponent discards twice that many life cards.",
     "rarity": "Uncommon",
     "templateVersion": 3
@@ -9010,11 +9010,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-128-gohan-spots-the-imposter-drill.webp?v=8ac25324f9df",
+    "image": "/assets/cards/trunks-128-gohan-spots-the-imposter-drill.webp?v=894a305751e9",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-128",
-    "downloadImage": "/assets/cards/downloads/trunks-128-gohan-spots-the-imposter-drill.webp?v=e1ce824bf821",
+    "downloadImage": "/assets/cards/downloads/trunks-128-gohan-spots-the-imposter-drill.webp?v=a8c623ac73d2",
     "rules": "Limit 1 per deck. Choose an opponent. They cannot play Allies while this Drill is in play.",
     "rarity": "Rare",
     "templateVersion": 3
@@ -9044,11 +9044,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-130-krillins-heat-seeking-blast.webp?v=4e04d70d43d3",
+    "image": "/assets/cards/trunks-130-krillins-heat-seeking-blast.webp?v=b3370ff8d570",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-130",
-    "downloadImage": "/assets/cards/downloads/trunks-130-krillins-heat-seeking-blast.webp?v=f4fcfc992b13",
+    "downloadImage": "/assets/cards/downloads/trunks-130-krillins-heat-seeking-blast.webp?v=15bf87bc6f10",
     "rules": "Energy attack costing 2 stages. DAMAGE: 4 life cards. This attack cannot be stopped or prevented. Banish after use.",
     "rarity": "Rare",
     "templateVersion": 3
@@ -11205,8 +11205,8 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-001-android-17s-neck-hold.webp?v=cdb6528ef53b",
-    "downloadImage": "/assets/cards/downloads/android-001-android-17s-neck-hold.webp?v=2e2118127172",
+    "image": "/assets/cards/android-001-android-17s-neck-hold.webp?v=ba91bd15cc1b",
+    "downloadImage": "/assets/cards/downloads/android-001-android-17s-neck-hold.webp?v=32212e54ec87",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-1",
@@ -12344,8 +12344,8 @@ export const catalog = [
     "style": "Orange",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-068-orange-power-ball.webp?v=dc2136d5e005",
-    "downloadImage": "/assets/cards/downloads/android-068-orange-power-ball.webp?v=c00e4ad6eea3",
+    "image": "/assets/cards/android-068-orange-power-ball.webp?v=efb8d2246d36",
+    "downloadImage": "/assets/cards/downloads/android-068-orange-power-ball.webp?v=f786e33f0e5b",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-68",
@@ -13324,8 +13324,8 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-120-tien-the-watcher.webp?v=7161fdbe5470",
-    "downloadImage": "/assets/cards/downloads/android-120-tien-the-watcher.webp?v=c82a048dc200",
+    "image": "/assets/cards/android-120-tien-the-watcher.webp?v=5c285785e78f",
+    "downloadImage": "/assets/cards/downloads/android-120-tien-the-watcher.webp?v=160f3b9ea3bd",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-120",
@@ -13694,8 +13694,8 @@ export const catalog = [
     "style": "Red",
     "set": "Cell Saga",
     "status": "Ready",
-    "image": "/assets/cards/cell-002-red-side-step.webp?v=610a93019dd2",
-    "downloadImage": "/assets/cards/downloads/cell-002-red-side-step.webp?v=2b5d2abe2158",
+    "image": "/assets/cards/cell-002-red-side-step.webp?v=56517aa60d4b",
+    "downloadImage": "/assets/cards/downloads/cell-002-red-side-step.webp?v=221539343232",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-2",
@@ -19343,8 +19343,8 @@ export const catalog = [
     "rules": "Stops a physical attack. If you declared a Tokui Waza, your next energy attack this Combat costs 2 fewer stages, to a minimum of 0.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-026-red-creative-block.webp?v=109e13db0e10",
-    "downloadImage": "/assets/cards/downloads/world-games-026-red-creative-block.webp?v=7bc49ea80322"
+    "image": "/assets/cards/world-games-026-red-creative-block.webp?v=ff671b3d2caa",
+    "downloadImage": "/assets/cards/downloads/world-games-026-red-creative-block.webp?v=1c0590fb1998"
   },
   {
     "id": "world-games-027-red-energy-defensive-stance",
@@ -20838,8 +20838,8 @@ export const catalog = [
     "rules": "Sensei Deck only. Stops a physical attack. If you declared a Tokui Waza and your opponent declared Namekian, they cannot gain stages until their next turn begins. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-113-saiyan-side-step.webp?v=17eec27b11c3",
-    "downloadImage": "/assets/cards/downloads/world-games-113-saiyan-side-step.webp?v=d88103d67ccb"
+    "image": "/assets/cards/world-games-113-saiyan-side-step.webp?v=c5ad6432b20b",
+    "downloadImage": "/assets/cards/downloads/world-games-113-saiyan-side-step.webp?v=2ed84b72c7d6"
   },
   {
     "id": "world-games-114-saiyan-swift-kick",
@@ -54129,8 +54129,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-149-orange-slide.webp?v=efffba34b5cd",
-    "downloadImage": "/assets/cards/downloads/baby-149-orange-slide.webp?v=3ebe5cd0b176",
+    "image": "/assets/cards/baby-149-orange-slide.webp?v=ba0e79c59e25",
+    "downloadImage": "/assets/cards/downloads/baby-149-orange-slide.webp?v=419ba2064ea3",
     "starburst": true
   },
   {
@@ -54303,8 +54303,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-155-red-scissors.webp?v=e5821e6bbf2e",
-    "downloadImage": "/assets/cards/downloads/baby-155-red-scissors.webp?v=df0d1a6c8947"
+    "image": "/assets/cards/baby-155-red-scissors.webp?v=e8cb2bc6e272",
+    "downloadImage": "/assets/cards/downloads/baby-155-red-scissors.webp?v=c6e42c31099b"
   },
   {
     "id": "baby-156-red-snappy-reflexes",
