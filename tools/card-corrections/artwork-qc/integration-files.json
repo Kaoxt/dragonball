@@ -354,7 +354,7 @@
     "before_file": "tools/card-corrections/artwork-qc/batches/A/before/public/cards/catalog.js.gz",
     "before_encoding": "gzip",
     "before_sha256": "c0c2b1539dce77f29b8d0137a06752277f9c4a6732e6a57eb8d960e88629e6ce",
-    "after_sha256": "16650af442a764f5b93bc6266be0031d12147f8415f5de2eed7a0a5e73fac904"
+    "after_sha256": "0409bb1a95a6ade7e4906bc7f282a580ad5d6dbb0bfa4ed0985ac72cc664f335"
   },
   {
     "path": "public/ultra-rare-profiles.js",
@@ -10764,5 +10764,355 @@
     "before_encoding": "raw",
     "before_sha256": "012352822b17661540eedcd0fea166b4eb2906bef931a95019773d1364085404",
     "after_sha256": "83c72e389b587796ec2d61e7ce7bd5f95f3cb8eaaf5bcc8f4fb269620962e382"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-058-orange-revenge-death-ball.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/baby-058-orange-revenge-death-ball.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b3e8de1bfcabadb5e4723fd65b1b84caa5e74661a930e93a94248e5c37ff187e",
+    "after_sha256": "4ae682f5ad0c158a8378fc5b67546fd1bd79fa407b465890aae4a37e08786e5f"
+  },
+  {
+    "path": "public/assets/cards/baby-058-orange-revenge-death-ball.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/baby-058-orange-revenge-death-ball.webp",
+    "before_encoding": "raw",
+    "before_sha256": "0fd4faab36037fc8a70a8388e3c5bc59c7487e910bff8f64630822dfa7f95e9f",
+    "after_sha256": "0fa4bf6ed62a8b5757a08a7ff10feff8e89c4af5296ec00dabb2a558c296cbd5"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-065-pan-s-spirit-attack.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/baby-065-pan-s-spirit-attack.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e2c89e6fdc3a430491f9b2c1920f6ff07933e1613617902f5c866ec087bf6761",
+    "after_sha256": "890e5ce789504a43650438a4139fe26e9d089a517d36945f6c72f8949596ee23"
+  },
+  {
+    "path": "public/assets/cards/baby-065-pan-s-spirit-attack.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/baby-065-pan-s-spirit-attack.webp",
+    "before_encoding": "raw",
+    "before_sha256": "724de2e483805e5f4b77a2509873fb9c2b742dfc79eadeae1c722ab6d6b9a463",
+    "after_sha256": "e7e0088f1047097a0ce4ac5b964eebaa003a8b1c650967e862f3461b2be9cc79"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-106-black-butterfingers.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/baby-106-black-butterfingers.webp",
+    "before_encoding": "raw",
+    "before_sha256": "993cbd03678dfb760a4c7965872ea6020e4617d298940c9ccfba1617d7e159c3",
+    "after_sha256": "6158142e38f7ace6a8fb1c0de2e8a493da17828b56db983a44949669ac5e897e"
+  },
+  {
+    "path": "public/assets/cards/baby-106-black-butterfingers.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/baby-106-black-butterfingers.webp",
+    "before_encoding": "raw",
+    "before_sha256": "56bb7954d6e2203d391fcc673fd109ebdeab20ad89adc48d1c0cadf74e63bd59",
+    "after_sha256": "a7de97f205fda1ba73d9d4149e7fa2cb744282c43d103b3b8dbe4b59abc7a5b4"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-182-black-leadership-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/baby-182-black-leadership-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "91205f3e91f59dcf72563c30e386ed3c04333e01cce92b17d61f28c1750664a7",
+    "after_sha256": "6e47fb1b0763ca25eb6dfc306d8fd71f66d229a447b2b9b732f9847c90dac448"
+  },
+  {
+    "path": "public/assets/cards/baby-182-black-leadership-drill.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/baby-182-black-leadership-drill.webp",
+    "before_encoding": "raw",
+    "before_sha256": "42814bd8b00dad36f4d12128e35bd07b7ce06ce0d4a11f372dac7131f5496a6e",
+    "after_sha256": "6111e1216ff9953f5adf9ee9171afc393bad89a725f6bf705e82fccba453e038"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-232-saiyan-firm-stance.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/baby-232-saiyan-firm-stance.webp",
+    "before_encoding": "raw",
+    "before_sha256": "52a1a966c719ddc64552111ede13d204531d85e273dfee3deba53f1dd3eacb21",
+    "after_sha256": "575e5e639de5d1c8a468983e4bd16468da6b5a6ac55b736ec459484c4ace5bf1"
+  },
+  {
+    "path": "public/assets/cards/baby-232-saiyan-firm-stance.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/baby-232-saiyan-firm-stance.webp",
+    "before_encoding": "raw",
+    "before_sha256": "264a54cabc059beb2fe7f4fe641473a19f74e9b679cf67a5a14e18216171cbed",
+    "after_sha256": "176b6e77078679d6c0db63f484a46c960133130b0e8f36ee4d18333668525143"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-270-pan-the-youthful.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/baby-270-pan-the-youthful.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7a57197aa4ce597527c51d7d2967a61f4e9794ef450928ec8382a6533da41cd6",
+    "after_sha256": "3ee280915c1297205f73f1367a483a18ccb96f209c8ae8b26ff39634be21546c"
+  },
+  {
+    "path": "public/assets/cards/baby-270-pan-the-youthful.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/baby-270-pan-the-youthful.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8fd45846b03b308311e074099162a28c7de3bc6ad5215749fe55c11f7c36bb62",
+    "after_sha256": "791649271633f63616d9b035adcb798838b9ae374ccf1facbe47d7e888ad763a"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-038-red-holdup-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-038-red-holdup-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e3b566301c6bf8b773cd859550cd4e9ace9fba468c7b32de70e4b653c5569ebb",
+    "after_sha256": "04aa78134a7740f359c1b782ce711fc811922a4971c257f8aaa72b4b61c73b52"
+  },
+  {
+    "path": "public/assets/cards/super-17-038-red-holdup-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-038-red-holdup-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "72a7109b1f6003a822ee65adbb2a8f61d65558ed1d857ba262d0a30a91e0c4a2",
+    "after_sha256": "78fbd7d1228068f2b6de7f59fae45ee9d0b2e86a050dc9c7b23eef62242d4ff5"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-044-saiyan-energy-palm-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-044-saiyan-energy-palm-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f174efe5eb03e51ab090f16ab003c85270163b7c3d992a0ccab8728aaf46de86",
+    "after_sha256": "2c4eca8749e574a80c7c43b5dcb63dae351152a78090be83a577c789b69f893f"
+  },
+  {
+    "path": "public/assets/cards/super-17-044-saiyan-energy-palm-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-044-saiyan-energy-palm-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "13e73d3ee29244aee90a1c5a30fba2f19923814c3e5d74306395f1ed61094a4a",
+    "after_sha256": "273d51f146cecb54db3c0c7a3c54ab265baff80034acb46ceffd2ade60a303da"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-045-saiyan-energy-rush-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-045-saiyan-energy-rush-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "212f5de502b3623af6a35d531e9d0a8b7b94e5c4e17f1dfc4f75961c2238b42a",
+    "after_sha256": "c63a3837c9d0d3be7351e861f181d711020da50233e82ff9aafe18ca202ec273"
+  },
+  {
+    "path": "public/assets/cards/super-17-045-saiyan-energy-rush-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-045-saiyan-energy-rush-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ad432989b392ca7a1366a82855fd97084e62cf5b6bd565cee1368fa9bb8b6084",
+    "after_sha256": "588f80b5974c68ae6ea05f20d3cf5383eb13e8aa3994897ac2b21c2e407c16a0"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-047-saiyan-flying-reflection-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-047-saiyan-flying-reflection-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "05dc98552ef562b1a0b3508cce9adf9637058311bb9be129f0b01caefc5b92e9",
+    "after_sha256": "8fe30c435e4c65d3ce6cd594f2ad932543deaccf124ae5bf2ebe2b8d0103acf0"
+  },
+  {
+    "path": "public/assets/cards/super-17-047-saiyan-flying-reflection-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-047-saiyan-flying-reflection-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f54d3a3612c45ad72ddb22d0d6f3baf47f801ac4f0f69e01f6882b3031c391a6",
+    "after_sha256": "b07729f14815fbe3328865f6f18cbe6881f35157a1ff2f642bd336839d21457a"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-051-shocked-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-051-shocked-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "bc7756290c171d7bfda49e3db927107a2e04a7dd050de260f29611f0a1fbbdd9",
+    "after_sha256": "35e3aa9f2401a4204f978c6545c6fa0ca662cdc2dc977e377fd80d22bc7c89c6"
+  },
+  {
+    "path": "public/assets/cards/super-17-051-shocked-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-051-shocked-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a600edc91f1b43681b403a1d5095c0255f2e2639270d17e847bf6225ab8734c7",
+    "after_sha256": "d29923a84e989ab411883d6589c4f35a6891acd6d3c16865b10cbe21e655185a"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-052-vegeta-the-saiyan-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-052-vegeta-the-saiyan-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "163762ec6e1f8b8690a629169dcf8ce9b1df85620fa6cd35f4d892ded809a832",
+    "after_sha256": "f0822dc16ffee72a58088e12d63ab45be7c0dbfa7af5c8255898f8efc3aed4a8"
+  },
+  {
+    "path": "public/assets/cards/super-17-052-vegeta-the-saiyan-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-052-vegeta-the-saiyan-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "bca1a46e77e6aa815f95b29183dbc17d7806d21906b18007a1322c23fe63e7db",
+    "after_sha256": "ca4e20365cf58d9727c3558c421c9a35d0048c7f26e85356f198beb6a5de5cb9"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-057-android-18-the-wife-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-057-android-18-the-wife-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f82245de58d05fa9e4cc07379c20edd2a9237162c7d34a34cda71c5aebde8a30",
+    "after_sha256": "84db89993a2858dc8747a15108d449448f5e8d687757103a7af0194b0ad3d619"
+  },
+  {
+    "path": "public/assets/cards/super-17-057-android-18-the-wife-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-057-android-18-the-wife-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "90e9728f5f214a17caa543f60354b20680a3aa765c226fdd3dbcc52438c0fc8f",
+    "after_sha256": "be5f776f17c392a676a7e90f908a9673ece86923a7f9c87fba9f5c5c12efef56"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-061-blue-agile-evasion-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-061-blue-agile-evasion-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f5eacd0210031065aaa8d18df636aa7edd2586dbb094fdfe93e42b9542c715aa",
+    "after_sha256": "071c5a857599f47d7ff783b2593d9a5413c6433f7149e7031e4906bf9955530f"
+  },
+  {
+    "path": "public/assets/cards/super-17-061-blue-agile-evasion-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-061-blue-agile-evasion-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "84ce1fb24825bded5654652232184cd48d59a383419be70b5fdb82fc83955cb7",
+    "after_sha256": "fed1af6f7d74500d74695037452335b2302c2add561bef233a05adbdf4f735bd"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-063-blue-android-18s-last-stand-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-063-blue-android-18s-last-stand-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "70ed45fa25e68dadb6876baa1c65b72891c8ed9de5beaaae0d63830a45bbb631",
+    "after_sha256": "c90bcca2962f55f659e33ed04049d9a8705f54ecf221d0d1fd9c355316b834e8"
+  },
+  {
+    "path": "public/assets/cards/super-17-063-blue-android-18s-last-stand-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-063-blue-android-18s-last-stand-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "306326d48aee223bf8ec2264231af687addfb9aeeaf2b64cb594bc86c59081d5",
+    "after_sha256": "0f33c7361904dd7c031b643252fcbf22ce2c9f79ed9b18a67b12b4be0a210632"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-092-red-essence-eruption-drill-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-092-red-essence-eruption-drill-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e94565437cf89b0b743f4166e517154176ecb04381f3da0bd4629e144313cc71",
+    "after_sha256": "fe2da3305225d1e9ac8e66ddb84126e95f54b3e0d3078740cb2287c2dd066e66"
+  },
+  {
+    "path": "public/assets/cards/super-17-092-red-essence-eruption-drill-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-092-red-essence-eruption-drill-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "b96b476c266dae61d02a46943abd20c4bd10c749d75cae7be20c86b8d29479ea",
+    "after_sha256": "dc362a22ce269152ba610f92f0392facefdaa23849403a956f58a0acd3ea72d0"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-093-saiyan-electric-aura-drill-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-093-saiyan-electric-aura-drill-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "55271dacea4d0c6c22adeac27c88a82f2818bc72cf6e086cbcbbbcab97d7c656",
+    "after_sha256": "79c6d5d40dd09c89a57e1f28eafabbe5e92822d8315673713ae86713d4b304ff"
+  },
+  {
+    "path": "public/assets/cards/super-17-093-saiyan-electric-aura-drill-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-093-saiyan-electric-aura-drill-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e711dee3e9a09d75d2ffdc0807bcce20ddfbdd3721b7e2f0e3d9b33890111bb3",
+    "after_sha256": "429c357869d7727af071a2978c8c8f4c1613466e2de445197f34f0ca2b5361e4"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-094-saiyan-gut-hammer-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-094-saiyan-gut-hammer-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e1320b7d114310e7983f510886610667eac970aa3232f7bdb7b8798863c0e2cc",
+    "after_sha256": "4a43b11cf71d263945417ae4096cd27df1185af037df37129e505eea160b8692"
+  },
+  {
+    "path": "public/assets/cards/super-17-094-saiyan-gut-hammer-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-094-saiyan-gut-hammer-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3e2ac32a884b972bd553708759d8f04e60fb2fd752975cef5fecef050da977d9",
+    "after_sha256": "9a9b778e8421aa00c5b0d291b694c81e8504c370576bcb23fed6c3fb7a0fce6e"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-095-super-android-17-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-095-super-android-17-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a6d0e4132ca78818ca6ad13b66c8fb900b3b4c2a507aa9ad5c8331c9b6196f67",
+    "after_sha256": "b6a3892dae47eacfa1eab59f8a74272a440ab425b4223fb557b02dd237708fad"
+  },
+  {
+    "path": "public/assets/cards/super-17-095-super-android-17-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-095-super-android-17-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "35befce5ca96dc4c22add246e37756868a3d5dbeb81b2003d43404e27355829e",
+    "after_sha256": "f9fb9d0ec12ee19414a5b27afd5884397a7bf03682efb9f05f77b567a5758c2b"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-096-super-android-17-the-mighty-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-096-super-android-17-the-mighty-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "62a8c8fc2dbaa70820e0d396fb3aef6df055e0413ce1fdd5a7e8ed6bf332acaa",
+    "after_sha256": "1d77741e6282200437dbfb61bcafad249d0659a9a0f4e89c35248e2eccc80719"
+  },
+  {
+    "path": "public/assets/cards/super-17-096-super-android-17-the-mighty-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-096-super-android-17-the-mighty-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "25309e46d66047870070cc9f4bd7403c9ed5876d3470b7138a59ddea35da9513",
+    "after_sha256": "9ca646dce6dc55f854415fb67d8788e8e1680641b3eeddb5655c360cf2cd227d"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-097-super-android-17-the-wicked-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-097-super-android-17-the-wicked-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8907c764d438ae6e2877d546a8991094b344f2844a51fb1efee04039f9c6d68b",
+    "after_sha256": "e2385e73c5c71ebb6fc924c32dd765efd69d7913ac0657e77bac18efd085e164"
+  },
+  {
+    "path": "public/assets/cards/super-17-097-super-android-17-the-wicked-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-097-super-android-17-the-wicked-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "541e33f22dfbf1c0b4c7783174f2f2695ca77664ee76ae760888a3be00a62575",
+    "after_sha256": "4c0ec47fd1d8be3fa6113e4859517b8c7de8b02b14e6f8ba8fc6c644ce35cbd3"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-098-super-android-17s-dark-ki-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-098-super-android-17s-dark-ki-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "4d0563a95e35894bf5eb70b0dc8db2e77886776127c291626028003530e818e6",
+    "after_sha256": "59d8c5a75292a54bc4d5b6ce82b3430b1135fa0ffd7c21031453e2b0ff2df1ac"
+  },
+  {
+    "path": "public/assets/cards/super-17-098-super-android-17s-dark-ki-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-098-super-android-17s-dark-ki-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "244ff2e0cd2eda1056adb698e1be25695783da7685c88e81e840dfff25c15c6c",
+    "after_sha256": "4d97355f8ec1d218ca51d1a409ff194b602787a1426d7bc8650538d3e416abd2"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-099-super-android-17s-overwhelming-assault-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-099-super-android-17s-overwhelming-assault-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "388b40e573aebf37fed96bedc6802a06a0b3ba0a15a8c1aefa493e97c520e334",
+    "after_sha256": "85a2650ac00f18461a31729be81ae496081546e3f1b824a9bdf6a4f7b8343858"
+  },
+  {
+    "path": "public/assets/cards/super-17-099-super-android-17s-overwhelming-assault-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-099-super-android-17s-overwhelming-assault-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "e0d01b8ce6f81f6107ee4f3539f68914fba5f867939a607e7efae54366da6b13",
+    "after_sha256": "aed8e7c11ea8f54932d87cee1cbaf55233d9d410fc221cf31e7b39b1e941ef1d"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-100-trunks-battle-worn-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-100-trunks-battle-worn-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "754c272da3869e6f92e00aac407c67b863d81606ad794d7265d8ed6cd83d8ec2",
+    "after_sha256": "f2814c2332a7bc050b65bd49236fa1dc744c9e2279e132193a392c386ed088fd"
+  },
+  {
+    "path": "public/assets/cards/super-17-100-trunks-battle-worn-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-100-trunks-battle-worn-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "32a815bfd3586652adf7164c6dcb3131df7b65cb1d2d1db1557fc64dd1ad6c41",
+    "after_sha256": "4cb2faf4d23f0aba7697243713a71acb8b3eaf4a982db53a50e6ecfd3a791c38"
+  },
+  {
+    "path": "public/assets/cards/downloads/super-17-101-vegeta-combat-ready-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/downloads/super-17-101-vegeta-combat-ready-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "5d6aff3a4171421d01c44e05e7511d926f7a56f74bc6827586b9ba6ddd3d7375",
+    "after_sha256": "c5dc475bf9e57497dbdbe9902a40244390eeb9691da4acf93b635fa00e05e401"
+  },
+  {
+    "path": "public/assets/cards/super-17-101-vegeta-combat-ready-print-review.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AF/before/public/assets/cards/super-17-101-vegeta-combat-ready-print-review.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a667032e866a6fe295d2fde4c09951a385dbf2e3270897cc770ab91938ed3663",
+    "after_sha256": "4f376a783f3c85a7b756f3f0aaa28abb364fd2a312411658154114e57b3daf7d"
   }
 ]
