@@ -7,11 +7,11 @@ export const catalog = [
     "style": "Orange",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-001-orange-standing-fist-punch.webp?v=0ba97829551d",
+    "image": "/assets/cards/saiyan-001-orange-standing-fist-punch.webp?v=b27f4e843bff",
     "width": 1060,
     "height": 1484,
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-commons/",
-    "downloadImage": "/assets/cards/downloads/saiyan-001-orange-standing-fist-punch.webp?v=ef7fd04a1240",
+    "downloadImage": "/assets/cards/downloads/saiyan-001-orange-standing-fist-punch.webp?v=494aeafca1cf",
     "templateVersion": 3
   },
   {
@@ -562,11 +562,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-038-straining-arm-drag-move.webp?v=0eb3e136f6f0",
+    "image": "/assets/cards/saiyan-038-straining-arm-drag-move.webp?v=89dc30fe193d",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-commons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-038-straining-arm-drag-move.webp?v=457d0426bc80",
+    "downloadImage": "/assets/cards/downloads/saiyan-038-straining-arm-drag-move.webp?v=d3c674a78444",
     "templateVersion": 3
   },
   {
@@ -607,11 +607,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-041-straining-head-lock-move.webp?v=920b2b5a6518",
+    "image": "/assets/cards/saiyan-041-straining-head-lock-move.webp?v=1230864dbdf8",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-commons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-041-straining-head-lock-move.webp?v=5413af503da2",
+    "downloadImage": "/assets/cards/downloads/saiyan-041-straining-head-lock-move.webp?v=d8952ac06abb",
     "templateVersion": 3
   },
   {
@@ -58223,8 +58223,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-246-baby-vegeta-golden-oozaru.webp?v=66b88b2ec6a7",
-    "downloadImage": "/assets/cards/downloads/baby-246-baby-vegeta-golden-oozaru.webp?v=1dd30919d5a4",
+    "image": "/assets/cards/baby-246-baby-vegeta-golden-oozaru.webp?v=f35298f37b97",
+    "downloadImage": "/assets/cards/downloads/baby-246-baby-vegeta-golden-oozaru.webp?v=220057a54f0b",
     "alignment": "Villain",
     "level": 5,
     "pur": 7,
@@ -58273,8 +58273,8 @@ export const catalog = [
         "value": 20
       }
     },
-    "foilImage": "/assets/cards/foil/baby-246-baby-vegeta-golden-oozaru-foil.webp?v=8145339bd31e",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-246-baby-vegeta-golden-oozaru-foil.webp?v=f91a14c4e246"
+    "foilImage": "/assets/cards/foil/baby-246-baby-vegeta-golden-oozaru-foil.webp?v=e9c07fc4c981",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-246-baby-vegeta-golden-oozaru-foil.webp?v=55cf370bed7a"
   },
   {
     "id": "baby-247-black-crosscheck",
@@ -58437,10 +58437,10 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-250-it-s-the-inside-that-counts.webp?v=8de38ad711d8",
-    "downloadImage": "/assets/cards/downloads/baby-250-it-s-the-inside-that-counts.webp?v=c2c9c670e4b5",
-    "foilImage": "/assets/cards/foil/baby-250-it-s-the-inside-that-counts-foil.webp?v=9f1b9a102bd4",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-250-it-s-the-inside-that-counts-foil.webp?v=ab0bca5bc635"
+    "image": "/assets/cards/baby-250-it-s-the-inside-that-counts.webp?v=981a07872ddf",
+    "downloadImage": "/assets/cards/downloads/baby-250-it-s-the-inside-that-counts.webp?v=efa1c6797c76",
+    "foilImage": "/assets/cards/foil/baby-250-it-s-the-inside-that-counts-foil.webp?v=66efbf9ad0fa",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-250-it-s-the-inside-that-counts-foil.webp?v=b67ad03e6387"
   },
   {
     "id": "baby-251-orange-fishing-drill",
@@ -58525,10 +58525,10 @@ export const catalog = [
         "modifier": 5
       }
     },
-    "image": "/assets/cards/baby-253-saiyan-ground-slide.webp?v=dada705bdf1e",
-    "foilImage": "/assets/cards/foil/baby-253-saiyan-ground-slide-foil-art-review.webp?v=a88368b23492",
-    "downloadImage": "/assets/cards/downloads/baby-253-saiyan-ground-slide.webp?v=d051c62cb693",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-253-saiyan-ground-slide-foil-art-review.webp?v=cab377629fcb",
+    "image": "/assets/cards/baby-253-saiyan-ground-slide.webp?v=6cb590acf38b",
+    "foilImage": "/assets/cards/foil/baby-253-saiyan-ground-slide-foil-art-review.webp?v=9cd01348dd8d",
+    "downloadImage": "/assets/cards/downloads/baby-253-saiyan-ground-slide.webp?v=f4c6816bd04d",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-253-saiyan-ground-slide-foil-art-review.webp?v=ecb420e35b94",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-253_Saiyan_Ground_Slide.jpg?v=1781351784"
   },
   {
@@ -60519,10 +60519,10 @@ export const catalog = [
       },
       "revision": "62cec9330c78e6c6"
     },
-    "image": "/assets/cards/baby-279-baby.webp?v=2d0db8b48bc5",
-    "foilImage": "/assets/cards/foil/baby-279-baby-foil.webp?v=0ce8b04a61c4",
-    "downloadImage": "/assets/cards/downloads/baby-279-baby.webp?v=085e58c0b45d",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-279-baby-foil.webp?v=8e571bec7106"
+    "image": "/assets/cards/baby-279-baby.webp?v=4dd701a60d74",
+    "foilImage": "/assets/cards/foil/baby-279-baby-foil.webp?v=663280f21799",
+    "downloadImage": "/assets/cards/downloads/baby-279-baby.webp?v=fd8f4a44cf73",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-279-baby-foil.webp?v=accfe97301ea"
   },
   {
     "id": "baby-280-baby",
@@ -60705,10 +60705,10 @@ export const catalog = [
       },
       "revision": "b526a36cc453eaee"
     },
-    "image": "/assets/cards/baby-280-baby.webp?v=a229e185f4d8",
-    "foilImage": "/assets/cards/foil/baby-280-baby-foil.webp?v=d20fd9e6b5f6",
-    "downloadImage": "/assets/cards/downloads/baby-280-baby.webp?v=2dd49639c510",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-280-baby-foil.webp?v=4d28d9bfabc0"
+    "image": "/assets/cards/baby-280-baby.webp?v=37c7b45594ae",
+    "foilImage": "/assets/cards/foil/baby-280-baby-foil.webp?v=f2e926050aad",
+    "downloadImage": "/assets/cards/downloads/baby-280-baby.webp?v=682e00c0deab",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-280-baby-foil.webp?v=0456c25f12ec"
   },
   {
     "id": "baby-281-baby-vegeta",
@@ -60884,10 +60884,10 @@ export const catalog = [
       },
       "revision": "0dbaf9070efe7a2c"
     },
-    "image": "/assets/cards/baby-281-baby-vegeta.webp?v=2272c385263e",
-    "foilImage": "/assets/cards/foil/baby-281-baby-vegeta-foil.webp?v=a657f6802e1e",
-    "downloadImage": "/assets/cards/downloads/baby-281-baby-vegeta.webp?v=41a8c00f7b93",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp?v=2bc6d0fd2656"
+    "image": "/assets/cards/baby-281-baby-vegeta.webp?v=cf7fe58826d2",
+    "foilImage": "/assets/cards/foil/baby-281-baby-vegeta-foil.webp?v=24283bd4622c",
+    "downloadImage": "/assets/cards/downloads/baby-281-baby-vegeta.webp?v=7b5cbc0655e7",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-281-baby-vegeta-foil.webp?v=39e89aa5df71"
   },
   {
     "id": "baby-282-baby-vegeta",
@@ -61448,10 +61448,10 @@ export const catalog = [
       },
       "revision": "1ec669665bcbd79e"
     },
-    "image": "/assets/cards/baby-284-dr-myuu.webp?v=14439d516a96",
-    "foilImage": "/assets/cards/foil/baby-284-dr-myuu-foil.webp?v=796844cc74b8",
-    "downloadImage": "/assets/cards/downloads/baby-284-dr-myuu.webp?v=2f9c8ee94959",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp?v=0b6f07c0f28e"
+    "image": "/assets/cards/baby-284-dr-myuu.webp?v=482bcb01bcae",
+    "foilImage": "/assets/cards/foil/baby-284-dr-myuu-foil.webp?v=13aeead8057f",
+    "downloadImage": "/assets/cards/downloads/baby-284-dr-myuu.webp?v=c22947a991aa",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-284-dr-myuu-foil.webp?v=cc44e56086f5"
   },
   {
     "id": "baby-285-dr-myuu",
@@ -61813,10 +61813,10 @@ export const catalog = [
       },
       "revision": "da5c85a304c6dd6b"
     },
-    "image": "/assets/cards/baby-286-dr-myuu.webp?v=9e08340ca5ca",
-    "foilImage": "/assets/cards/foil/baby-286-dr-myuu-foil.webp?v=c5cbdc979741",
-    "downloadImage": "/assets/cards/downloads/baby-286-dr-myuu.webp?v=c7e80e46c68b",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-286-dr-myuu-foil.webp?v=04bf632b0707"
+    "image": "/assets/cards/baby-286-dr-myuu.webp?v=97e2e85f8c3e",
+    "foilImage": "/assets/cards/foil/baby-286-dr-myuu-foil.webp?v=fc573b54f236",
+    "downloadImage": "/assets/cards/downloads/baby-286-dr-myuu.webp?v=4f9f22e00604",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-286-dr-myuu-foil.webp?v=b4447c02d797"
   },
   {
     "id": "baby-287-general-rilldo",
@@ -61996,10 +61996,10 @@ export const catalog = [
       },
       "revision": "91bdb77271452d1e"
     },
-    "image": "/assets/cards/baby-287-general-rilldo.webp?v=2dfff27b2a8e",
-    "foilImage": "/assets/cards/foil/baby-287-general-rilldo-foil.webp?v=7821104a141d",
-    "downloadImage": "/assets/cards/downloads/baby-287-general-rilldo.webp?v=d6aa2853778c",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-287-general-rilldo-foil.webp?v=c54fdfbfce11"
+    "image": "/assets/cards/baby-287-general-rilldo.webp?v=a3f23b8d7e98",
+    "foilImage": "/assets/cards/foil/baby-287-general-rilldo-foil.webp?v=83d70eca0e0e",
+    "downloadImage": "/assets/cards/downloads/baby-287-general-rilldo.webp?v=c2582940ebc7",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-287-general-rilldo-foil.webp?v=95a292e78a7e"
   },
   {
     "id": "baby-288-general-rilldo",
@@ -62361,10 +62361,10 @@ export const catalog = [
       },
       "revision": "49020b7d1022e8b4"
     },
-    "image": "/assets/cards/baby-289-general-rilldo.webp?v=b49156624856",
-    "foilImage": "/assets/cards/foil/baby-289-general-rilldo-foil.webp?v=cbad8a08d53f",
-    "downloadImage": "/assets/cards/downloads/baby-289-general-rilldo.webp?v=3cf0c1450c50",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-289-general-rilldo-foil.webp?v=e2d9062e751c"
+    "image": "/assets/cards/baby-289-general-rilldo.webp?v=d054c5569a36",
+    "foilImage": "/assets/cards/foil/baby-289-general-rilldo-foil.webp?v=a62fb7ddd81b",
+    "downloadImage": "/assets/cards/downloads/baby-289-general-rilldo.webp?v=8c5aac0a6880",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-289-general-rilldo-foil.webp?v=8f0a7cbd57da"
   },
   {
     "id": "baby-290-goku",
@@ -63455,10 +63455,10 @@ export const catalog = [
       },
       "revision": "ce5207a2ce6721f7"
     },
-    "image": "/assets/cards/baby-295-pan-the-vivacious.webp?v=18b128692ad5",
-    "foilImage": "/assets/cards/foil/baby-295-pan-the-vivacious-foil.webp?v=b968516b4ea1",
-    "downloadImage": "/assets/cards/downloads/baby-295-pan-the-vivacious.webp?v=b9e73ca3613f",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-295-pan-the-vivacious-foil.webp?v=de8f4218b35d"
+    "image": "/assets/cards/baby-295-pan-the-vivacious.webp?v=151f98527881",
+    "foilImage": "/assets/cards/foil/baby-295-pan-the-vivacious-foil.webp?v=57cc15628bc2",
+    "downloadImage": "/assets/cards/downloads/baby-295-pan-the-vivacious.webp?v=9b7a20891b35",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-295-pan-the-vivacious-foil.webp?v=ad68a3bbc86d"
   },
   {
     "id": "baby-296-trunks",
@@ -66451,10 +66451,10 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "designOrigin": "Score GT rules adapted to Dragon Ball Online wording",
-    "image": "/assets/cards/baby-op3-circle-of-power.webp?v=1bcf1900b329",
-    "foilImage": "/assets/cards/foil/baby-op3-circle-of-power-foil.webp?v=812bfb1a02e1",
-    "downloadImage": "/assets/cards/downloads/baby-op3-circle-of-power.webp?v=4a9e0646daca",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op3-circle-of-power-foil.webp?v=bf0ae212b165",
+    "image": "/assets/cards/baby-op3-circle-of-power.webp?v=40b6fc01bee2",
+    "foilImage": "/assets/cards/foil/baby-op3-circle-of-power-foil.webp?v=28718bf14cde",
+    "downloadImage": "/assets/cards/downloads/baby-op3-circle-of-power.webp?v=297698985753",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op3-circle-of-power-foil.webp?v=c9f6711a2354",
     "promoCategory": "Organized Play Tournament Promos",
     "source": "https://dbzoutpost.com/products/gt-organized-play-op3-circle-of-power-alt-foil-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op03-circle-of-power_OP03_Circle_of_Power.jpg?v=1795702287",
@@ -66602,9 +66602,9 @@ export const catalog = [
       "life_cards": null
     },
     "image": "/assets/cards/baby-op8-red-neck-breaker-art-review.webp?v=102bde587a4d",
-    "foilImage": "/assets/cards/foil/baby-op8-red-neck-breaker-foil-art-review.webp?v=66f93f1ef616",
+    "foilImage": "/assets/cards/foil/baby-op8-red-neck-breaker-foil-art-review.webp?v=010a2c78ab89",
     "downloadImage": "/assets/cards/downloads/baby-op8-red-neck-breaker-art-review.webp?v=984c0fcf9958",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op8-red-neck-breaker-foil-art-review.webp?v=98b49327abde",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op8-red-neck-breaker-foil-art-review.webp?v=071039708f0e",
     "promoCategory": "Organized Play Tournament Promos",
     "source": "https://dbzoutpost.com/products/gt-organized-play-op8-red-neck-breaker-alt-foil-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op08-red-neck-breaker_OP08_Red_Neck_Breaker.jpg?v=1795702286",
@@ -66738,10 +66738,10 @@ export const catalog = [
       },
       "life_cards": null
     },
-    "image": "/assets/cards/baby-op11-saiyan-side-crash-art-review.webp?v=f8173d0175c6",
-    "foilImage": "/assets/cards/foil/baby-op11-saiyan-side-crash-foil-art-review.webp?v=7b80f1004fb9",
-    "downloadImage": "/assets/cards/downloads/baby-op11-saiyan-side-crash-art-review.webp?v=56817159212f",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op11-saiyan-side-crash-foil-art-review.webp?v=831d024dff0b",
+    "image": "/assets/cards/baby-op11-saiyan-side-crash-art-review.webp?v=c9787b3cdf5b",
+    "foilImage": "/assets/cards/foil/baby-op11-saiyan-side-crash-foil-art-review.webp?v=55d55cfb26bc",
+    "downloadImage": "/assets/cards/downloads/baby-op11-saiyan-side-crash-art-review.webp?v=93de5a063f27",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op11-saiyan-side-crash-foil-art-review.webp?v=c9e5d34b981b",
     "promoCategory": "Organized Play Tournament Promos",
     "source": "https://dbzoutpost.com/products/gt-organized-play-op11-saiyan-side-crash-alt-foil-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op11-saiyan-side-crash_OP11_Saiyan_Side_Crash.jpg?v=1795702286",
@@ -66801,10 +66801,10 @@ export const catalog = [
       "limit": 1,
       "unlessMainPersonality": "Hercule"
     },
-    "image": "/assets/cards/baby-op13-run-like-a-madman.webp?v=d05150078124",
-    "foilImage": "/assets/cards/foil/baby-op13-run-like-a-madman-foil-art-review.webp?v=b6c5aa43bbb8",
-    "downloadImage": "/assets/cards/downloads/baby-op13-run-like-a-madman.webp?v=03b9980d6016",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op13-run-like-a-madman-foil-art-review.webp?v=bc78f6f51ca4",
+    "image": "/assets/cards/baby-op13-run-like-a-madman.webp?v=6cea55c876ff",
+    "foilImage": "/assets/cards/foil/baby-op13-run-like-a-madman-foil-art-review.webp?v=21449e2e8395",
+    "downloadImage": "/assets/cards/downloads/baby-op13-run-like-a-madman.webp?v=468862563cad",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op13-run-like-a-madman-foil-art-review.webp?v=1672bca1977a",
     "promoCategory": "Organized Play Tournament Promos",
     "source": "https://dbzoutpost.com/products/gt-organized-play-op13-run-like-a-madman-alt-foil-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op13-run-like-a-madman_OP13_Run_Like_a_Madman.jpg?v=1795702287",
@@ -87517,8 +87517,8 @@ export const catalog = [
     "rarity": "Ultra Rare",
     "rarityStars": 6,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-237-brutal-knock-back.webp?v=babb11d3acbd",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-237-brutal-knock-back.webp?v=aa34afc71ed4",
+    "image": "/assets/cards/shadow-dragon-237-brutal-knock-back.webp?v=daabe1001be9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-237-brutal-knock-back.webp?v=f15828138016",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -87533,8 +87533,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "foilImage": "/assets/cards/foil/shadow-dragon-237-brutal-knock-back-foil.webp?v=dbb78632e967",
-    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-237-brutal-knock-back-foil.webp?v=e9601dd17c55"
+    "foilImage": "/assets/cards/foil/shadow-dragon-237-brutal-knock-back-foil.webp?v=455b560a0e61",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-237-brutal-knock-back-foil.webp?v=904ae9428274"
   },
   {
     "id": "shadow-dragon-238-goku-the-invincible-ss4",
@@ -90906,10 +90906,10 @@ export const catalog = [
     },
     "foilProfile": "brushed-v3",
     "allyEligible": false,
-    "image": "/assets/cards/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=da3d597abe60",
-    "foilImage": "/assets/cards/foil/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=43ec8dc132e7",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=75acb4aea26a",
-    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=7d59266f9a21"
+    "image": "/assets/cards/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=f0702d09a919",
+    "foilImage": "/assets/cards/foil/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=88097d36ea93",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=dffb338283ba",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-279-oceanus-shenron-of-the-ocean.webp?v=6c8ce2a94738"
   },
   {
     "id": "shadow-dragon-280-oceanus-shenron-of-the-wind",
@@ -91130,10 +91130,10 @@ export const catalog = [
     },
     "foilProfile": "brushed-v3",
     "allyEligible": false,
-    "image": "/assets/cards/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=4361c5efd547",
-    "foilImage": "/assets/cards/foil/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=f815f6e440a3",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=5c498df7df08",
-    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=32c640aff059"
+    "image": "/assets/cards/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=bf873104f18f",
+    "foilImage": "/assets/cards/foil/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=82879d092142",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=48daeb833a09",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-280-oceanus-shenron-of-the-wind.webp?v=93883910b54c"
   },
   {
     "id": "shadow-dragon-281-omega-shenron",
@@ -91821,10 +91821,10 @@ export const catalog = [
     },
     "foilProfile": "brushed-v3",
     "allyEligible": false,
-    "image": "/assets/cards/shadow-dragon-283-omega-shenron-the-despised.webp?v=c26bd56203fc",
-    "foilImage": "/assets/cards/foil/shadow-dragon-283-omega-shenron-the-despised.webp?v=177e027b4868",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-283-omega-shenron-the-despised.webp?v=5ec86ac05eaf",
-    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-283-omega-shenron-the-despised.webp?v=1964f4accda8"
+    "image": "/assets/cards/shadow-dragon-283-omega-shenron-the-despised.webp?v=e4a834b9bc35",
+    "foilImage": "/assets/cards/foil/shadow-dragon-283-omega-shenron-the-despised.webp?v=a195c57d5247",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-283-omega-shenron-the-despised.webp?v=be3d248c5bdd",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-283-omega-shenron-the-despised.webp?v=1edc0c262461"
   },
   {
     "id": "shadow-dragon-284-pan",
@@ -92056,10 +92056,10 @@ export const catalog = [
     },
     "foilProfile": "brushed-v3",
     "allyEligible": false,
-    "image": "/assets/cards/shadow-dragon-284-pan.webp?v=7090c9e8e87f",
-    "foilImage": "/assets/cards/foil/shadow-dragon-284-pan.webp?v=a1393e042946",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-284-pan.webp?v=2cfe3b76457f",
-    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-284-pan.webp?v=1e1cd307454a"
+    "image": "/assets/cards/shadow-dragon-284-pan.webp?v=1a90786bf2bb",
+    "foilImage": "/assets/cards/foil/shadow-dragon-284-pan.webp?v=32d8e35f8be7",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-284-pan.webp?v=6e97d8aaf460",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-284-pan.webp?v=aa1d652f81f1"
   },
   {
     "id": "shadow-dragon-285-pan-youthful-saiyan",
@@ -92976,10 +92976,10 @@ export const catalog = [
     },
     "foilProfile": "brushed-v3",
     "allyEligible": false,
-    "image": "/assets/cards/shadow-dragon-288-trunks-capsule-corp-president.webp?v=2661219c6d80",
-    "foilImage": "/assets/cards/foil/shadow-dragon-288-trunks-capsule-corp-president.webp?v=b09f1e92c6f9",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-288-trunks-capsule-corp-president.webp?v=fc4aa307985e",
-    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-288-trunks-capsule-corp-president.webp?v=5ea10df9c6de"
+    "image": "/assets/cards/shadow-dragon-288-trunks-capsule-corp-president.webp?v=756c2b4cc5b2",
+    "foilImage": "/assets/cards/foil/shadow-dragon-288-trunks-capsule-corp-president.webp?v=39591a62a624",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-288-trunks-capsule-corp-president.webp?v=e3c4b183182e",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-288-trunks-capsule-corp-president.webp?v=2ec22ab80d6c"
   },
   {
     "id": "shadow-dragon-289-trunks-saiyan-thinker",
@@ -105754,8 +105754,8 @@ export const catalog = [
     "rarity": "Hi-Tech",
     "rarityStars": 2,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-ht5-omega-shenron.webp?v=f86a70f02450",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-ht5-omega-shenron.webp?v=936cec8422e1",
+    "image": "/assets/cards/shadow-dragon-ht5-omega-shenron.webp?v=5cddd115e411",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-ht5-omega-shenron.webp?v=2ae4950bf849",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -105972,8 +105972,8 @@ export const catalog = [
       "revision": "25ce3e141bb6bc90"
     },
     "foilProfile": "brushed-v3",
-    "foilImage": "/assets/cards/foil/shadow-dragon-ht5-omega-shenron-foil.webp?v=1e76b1166de7",
-    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-ht5-omega-shenron-foil.webp?v=67ce0143c4ec"
+    "foilImage": "/assets/cards/foil/shadow-dragon-ht5-omega-shenron-foil.webp?v=2064fa4f6832",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-ht5-omega-shenron-foil.webp?v=fd210f826195"
   },
   {
     "id": "world-games-lv1-king-cold-the-boastful",

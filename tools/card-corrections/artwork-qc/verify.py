@@ -82,7 +82,10 @@ def main():
             paths.add(name)
             card=cards[cid]
             classic=key.startswith('classic')
-            repair=cid+'@classic' if classic else cid
+            repair=cid+'@classic' if classic else (cid+'@foil' if key.startswith('foil') else cid)
+            if key.startswith('foil'):
+                check(re.fullmatch('[1-9][0-9]*foil',str(r['index'])),name)
+                check('/foil/' in name and card.get(key),name)
             checked_patches.add(repair)
             check(repair in patches and str(r['index'])==str(patches[repair]['index']),name)
             check(key not in groups.setdefault(cid,set()),name)
