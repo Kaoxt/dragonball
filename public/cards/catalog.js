@@ -16467,8 +16467,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-142",
     "rules": "Physical attack. DAMAGE: AT stages. HIT: If you declared a Toku-Waza, banish your opponent's discard pile.",
     "rarity": "Rare",
-    "image": "/assets/cards/cell-142-red-feint.webp?v=cf23ad48c79d",
-    "downloadImage": "/assets/cards/downloads/cell-142-red-feint.webp?v=1ea932fe60cd",
+    "image": "/assets/cards/cell-142-red-feint.webp?v=a71dccefd9a4",
+    "downloadImage": "/assets/cards/downloads/cell-142-red-feint.webp?v=42953add22cf",
     "templateVersion": 3
   },
   {
@@ -17628,8 +17628,8 @@ export const catalog = [
     "rules": "ENDURANCE 2. POWER: Prevent 4 stages of damage from a physical attack. Your opponent discards the top 2 cards of their Life Deck.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-027-saiyan-knee-block.webp?v=c54f7eddf0d8",
-    "downloadImage": "/assets/cards/downloads/cell-games-027-saiyan-knee-block.webp?v=9230054d3b79"
+    "image": "/assets/cards/cell-games-027-saiyan-knee-block.webp?v=2c0ba486ed92",
+    "downloadImage": "/assets/cards/downloads/cell-games-027-saiyan-knee-block.webp?v=015669e212fa"
   },
   {
     "id": "cell-games-028-saiyan-power-rush",
@@ -19989,8 +19989,8 @@ export const catalog = [
     "rules": "Majin only. Physical attack. DAMAGE: AT +7 stages. HIT: Raise your anger 1 level. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-064-majin-knee-strike.webp?v=55e9255a1f7b",
-    "downloadImage": "/assets/cards/downloads/world-games-064-majin-knee-strike.webp?v=acd84d918371"
+    "image": "/assets/cards/world-games-064-majin-knee-strike.webp?v=aa53babaa41c",
+    "downloadImage": "/assets/cards/downloads/world-games-064-majin-knee-strike.webp?v=7672ef93515f"
   },
   {
     "id": "world-games-065-majin-overwhelming-attack",
@@ -20108,8 +20108,8 @@ export const catalog = [
     "rules": "Sensei Deck. Physical attack. DAMAGE: 3 stages, or 7 stages instead if your opponent declared a Saiyan Tokui Waza. If you declared a Tokui Waza, shuffle this card into your Life Deck after use.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-071-namekian-flight.webp?v=6ddebb0929ad",
-    "downloadImage": "/assets/cards/downloads/world-games-071-namekian-flight.webp?v=7949ccbb4721"
+    "image": "/assets/cards/world-games-071-namekian-flight.webp?v=c39c290adcd5",
+    "downloadImage": "/assets/cards/downloads/world-games-071-namekian-flight.webp?v=f37976b8d792"
   },
   {
     "id": "world-games-072-namekian-focused-blast",
@@ -20702,8 +20702,8 @@ export const catalog = [
     "rules": "Sensei Deck only. Energy attack costing 2 stages. DAMAGE: 5 life cards. Against the Ginyu Force, this stays in play to be used 1 more time this Combat. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-105-saiyan-discharge.webp?v=65afc137aad8",
-    "downloadImage": "/assets/cards/downloads/world-games-105-saiyan-discharge.webp?v=7f58b8ceed08"
+    "image": "/assets/cards/world-games-105-saiyan-discharge.webp?v=5d6c1be1cb44",
+    "downloadImage": "/assets/cards/downloads/world-games-105-saiyan-discharge.webp?v=c01b2d1a6114"
   },
   {
     "id": "world-games-106-saiyan-finger-block",
@@ -25141,8 +25141,8 @@ export const catalog = [
     "templateVersion": 3,
     "subset": "Promo",
     "sourceNumber": "P3",
-    "image": "/assets/cards/world-games-p3-heroic-block.webp?v=16c622718b06",
-    "downloadImage": "/assets/cards/downloads/world-games-p3-heroic-block.webp?v=fe0eba684511"
+    "image": "/assets/cards/world-games-p3-heroic-block.webp?v=edcd2aa4f332",
+    "downloadImage": "/assets/cards/downloads/world-games-p3-heroic-block.webp?v=944cbf3a9348"
   },
   {
     "id": "world-games-p4-huh",
@@ -26728,8 +26728,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-039-black-pummeling-strike.webp?v=2d5e42cc51bf",
-    "downloadImage": "/assets/cards/downloads/babidi-039-black-pummeling-strike.webp?v=0a66f7729b27"
+    "image": "/assets/cards/babidi-039-black-pummeling-strike.webp?v=ab56a5ce839f",
+    "downloadImage": "/assets/cards/downloads/babidi-039-black-pummeling-strike.webp?v=f6426fab2e1a"
   },
   {
     "id": "babidi-040-black-reverse-kick",
@@ -29448,8 +29448,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "legality": "not_banned_in_checked_crd",
-    "image": "/assets/cards/majin-buu-019-krillin-s-flight.webp?v=80b260b8a132",
-    "downloadImage": "/assets/cards/downloads/majin-buu-019-krillin-s-flight.webp?v=95711d60c16e"
+    "image": "/assets/cards/majin-buu-019-krillin-s-flight.webp?v=e2e5b41b5689",
+    "downloadImage": "/assets/cards/downloads/majin-buu-019-krillin-s-flight.webp?v=d903229ceef6"
   },
   {
     "id": "majin-buu-020-majin-demise",
@@ -31855,8 +31855,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-094-red-front-jab.webp?v=1c078030b8d3",
-    "downloadImage": "/assets/cards/downloads/majin-buu-094-red-front-jab.webp?v=dca7cb65a27d"
+    "image": "/assets/cards/majin-buu-094-red-front-jab.webp?v=ec592c9d238b",
+    "downloadImage": "/assets/cards/downloads/majin-buu-094-red-front-jab.webp?v=75b4f5d5a5d7"
   },
   {
     "id": "majin-buu-095-red-gambit",
@@ -39051,8 +39051,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-068-power-headbutt.webp?v=ed626ca7b1d3",
-    "downloadImage": "/assets/cards/downloads/kid-buu-068-power-headbutt.webp?v=2a253a947882"
+    "image": "/assets/cards/kid-buu-068-power-headbutt.webp?v=238192a79446",
+    "downloadImage": "/assets/cards/downloads/kid-buu-068-power-headbutt.webp?v=9526315cfabd"
   },
   {
     "id": "kid-buu-069-provoke-drill",
@@ -39675,8 +39675,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-098-black-swerve.webp?v=c9eba0d5a973",
-    "downloadImage": "/assets/cards/downloads/kid-buu-098-black-swerve.webp?v=05b5e9e615bf"
+    "image": "/assets/cards/kid-buu-098-black-swerve.webp?v=10159d22988b",
+    "downloadImage": "/assets/cards/downloads/kid-buu-098-black-swerve.webp?v=dbbf761805bc"
   },
   {
     "id": "kid-buu-099-blue-reverse",
@@ -44558,8 +44558,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-9-bojack-unbound-009-bojack-the-villainous-art-review.webp?v=ba123a1c892e",
-    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-009-bojack-the-villainous-art-review.webp?v=7a939fdf6783",
+    "image": "/assets/cards/movie-9-bojack-unbound-009-bojack-the-villainous-art-review.webp?v=ea83ef6bfe86",
+    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-009-bojack-the-villainous-art-review.webp?v=9b000e686759",
     "level": 2,
     "pur": 3,
     "alignment": "Villain",
@@ -52397,8 +52397,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-123-blue-seizure.webp?v=c7f603a7dabb",
-    "downloadImage": "/assets/cards/downloads/baby-123-blue-seizure.webp?v=0b47732d9c6c"
+    "image": "/assets/cards/baby-123-blue-seizure.webp?v=feb69b92ee3d",
+    "downloadImage": "/assets/cards/downloads/baby-123-blue-seizure.webp?v=60887a4eabe2"
   },
   {
     "id": "baby-124-bulla",
@@ -57676,8 +57676,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-231-red-tail-pull.webp?v=9385c7f82d86",
-    "downloadImage": "/assets/cards/downloads/baby-231-red-tail-pull.webp?v=46fcd7f5b174"
+    "image": "/assets/cards/baby-231-red-tail-pull.webp?v=5cbb3690eac1",
+    "downloadImage": "/assets/cards/downloads/baby-231-red-tail-pull.webp?v=b2e5103e2c0d"
   },
   {
     "id": "baby-232-saiyan-firm-stance",
@@ -58931,8 +58931,8 @@ export const catalog = [
       11000000,
       11300000
     ],
-    "image": "/assets/cards/baby-259-baby-vegeta.webp?v=0074f12ee158",
-    "downloadImage": "/assets/cards/downloads/baby-259-baby-vegeta.webp?v=5e6866c28944",
+    "image": "/assets/cards/baby-259-baby-vegeta.webp?v=30119723f5a4",
+    "downloadImage": "/assets/cards/downloads/baby-259-baby-vegeta.webp?v=3f2f3b5b0d2a",
     "attackPanel": {
       "life_cards": null,
       "stages": {
@@ -65486,8 +65486,8 @@ export const catalog = [
         "value": 8
       }
     },
-    "image": "/assets/cards/baby-m26-red-pummel-art-review.webp?v=413c8d644f8a",
-    "downloadImage": "/assets/cards/downloads/baby-m26-red-pummel-art-review.webp?v=797837660a72",
+    "image": "/assets/cards/baby-m26-red-pummel-art-review.webp?v=cdca259a35d2",
+    "downloadImage": "/assets/cards/downloads/baby-m26-red-pummel-art-review.webp?v=e9b9a3d3d50d",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://static.zbindr.io/cards/dbz-gt/broly-second-coming/M26.jpg"
   },
@@ -69836,8 +69836,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/super-17-050-saiyan-summoning-print-review.webp?v=5000581e65b8",
-    "downloadImage": "/assets/cards/downloads/super-17-050-saiyan-summoning-print-review.webp?v=9b7939353616",
+    "image": "/assets/cards/super-17-050-saiyan-summoning-print-review.webp?v=9aa94a3f4dde",
+    "downloadImage": "/assets/cards/downloads/super-17-050-saiyan-summoning-print-review.webp?v=f72a91d0ed54",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -75897,8 +75897,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-008-black-distracting-kamehameha.webp?v=7f54be272b61",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-008-black-distracting-kamehameha.webp?v=0cccde9cb141",
+    "image": "/assets/cards/shadow-dragon-008-black-distracting-kamehameha.webp?v=1a92bf0784bf",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-008-black-distracting-kamehameha.webp?v=b8025805f270",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -79949,8 +79949,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-088-saiyan-warped-kamehameha.webp?v=354028045a5c",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-088-saiyan-warped-kamehameha.webp?v=dd34e95dedf3",
+    "image": "/assets/cards/shadow-dragon-088-saiyan-warped-kamehameha.webp?v=cd2d76da9262",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-088-saiyan-warped-kamehameha.webp?v=8fe8098a1193",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -86528,8 +86528,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-216-red-energy-resonation.webp?v=54f01f299a63",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-216-red-energy-resonation.webp?v=c334b07a3d78",
+    "image": "/assets/cards/shadow-dragon-216-red-energy-resonation.webp?v=8f67ccce1fb9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-216-red-energy-resonation.webp?v=c6431f254a20",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -105100,8 +105100,8 @@ export const catalog = [
     "rarity": "Promo",
     "rarityStars": 2,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-op43-split-shot.webp?v=c7688c8e6e8b",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-op43-split-shot.webp?v=16c4f85d6994",
+    "image": "/assets/cards/shadow-dragon-op43-split-shot.webp?v=586130035a10",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-op43-split-shot.webp?v=1bf6f8cad5a2",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -108536,8 +108536,8 @@ export const catalog = [
     "permittedFormats": [
       "Tuff Enuff"
     ],
-    "image": "/assets/cards/league-l1-3-garlic-jr-s-double-blast.webp?v=d264e09086dc",
-    "downloadImage": "/assets/cards/downloads/league-l1-3-garlic-jr-s-double-blast.webp?v=e62f47319bae",
+    "image": "/assets/cards/league-l1-3-garlic-jr-s-double-blast.webp?v=4d003a72da68",
+    "downloadImage": "/assets/cards/downloads/league-l1-3-garlic-jr-s-double-blast.webp?v=41b005c214cc",
     "game": "Dragon Ball Z"
   },
   {
@@ -108919,8 +108919,8 @@ export const catalog = [
     "permittedFormats": [
       "League"
     ],
-    "image": "/assets/cards/league-l2-8-that-tickles.webp?v=da4da83bd878",
-    "downloadImage": "/assets/cards/downloads/league-l2-8-that-tickles.webp?v=e57e7bff11b6",
+    "image": "/assets/cards/league-l2-8-that-tickles.webp?v=181b4fadb6ec",
+    "downloadImage": "/assets/cards/downloads/league-l2-8-that-tickles.webp?v=6c0fc06f3bfb",
     "game": "Dragon Ball Z"
   },
   {
@@ -109300,8 +109300,8 @@ export const catalog = [
       "League",
       "Tuff Enuff"
     ],
-    "image": "/assets/cards/league-l4-5-kick-him-when-he-s-down.webp?v=a4fe568840f5",
-    "downloadImage": "/assets/cards/downloads/league-l4-5-kick-him-when-he-s-down.webp?v=7e8e24e0b5ef",
+    "image": "/assets/cards/league-l4-5-kick-him-when-he-s-down.webp?v=cd2bbe9d7d85",
+    "downloadImage": "/assets/cards/downloads/league-l4-5-kick-him-when-he-s-down.webp?v=ccc84f231e28",
     "game": "Dragon Ball Z"
   },
   {
@@ -112544,8 +112544,8 @@ export const catalog = [
         "modifier": 2
       }
     },
-    "image": "/assets/cards/lost-episodes-op55-heroic-head-butt.webp?v=c746dc8be164",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-op55-heroic-head-butt.webp?v=739e7c89e773"
+    "image": "/assets/cards/lost-episodes-op55-heroic-head-butt.webp?v=6c4826416702",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-op55-heroic-head-butt.webp?v=9f41b7712445"
   },
   {
     "id": "lost-episodes-op56-trunks",
