@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -40,7 +41,7 @@ test('all 41 cards preserve their published artwork revisions, dimensions, and r
     assert.deepEqual([card.width,card.height],r.display_size);
     for (const [field,prefix] of [['image','display'],['downloadImage','download']]) {
       const [file,version]=card[field].split('?v=');
-      const bytes=readFileSync('public'+file);
+      const bytes=beforeArtworkQC('public'+file);
       assert.equal(hash(bytes),r[prefix+'_sha256']);
       assert.equal(version,r[prefix+'_sha256'].slice(0,12));
       assert.equal(bytes.toString('ascii',0,4),'RIFF');

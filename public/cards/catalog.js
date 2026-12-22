@@ -1872,11 +1872,11 @@ export const catalog = [
     "style": "Red",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-124-red-penetrating-defense-drill.webp?v=6d781c693688",
+    "image": "/assets/cards/saiyan-124-red-penetrating-defense-drill.webp?v=08c70fafc662",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-124-red-penetrating-defense-drill.webp?v=a74d2a342c4e",
+    "downloadImage": "/assets/cards/downloads/saiyan-124-red-penetrating-defense-drill.webp?v=a5ec5dcefe13",
     "templateVersion": 3
   },
   {
@@ -5452,8 +5452,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/77_9e8bfd4a-d33f-4858-8185-3a71bafbc53a.png?v=1584310605",
     "rarity": "Uncommon",
     "rules": "Your PUR is +3 while Dende is anywhere in play.",
-    "image": "/assets/cards/frieza-077-dende-healing-drill.webp?v=0c85ef21ec83",
-    "downloadImage": "/assets/cards/downloads/frieza-077-dende-healing-drill.webp?v=cee09fe8833a",
+    "image": "/assets/cards/frieza-077-dende-healing-drill.webp?v=f7d8ac8a5499",
+    "downloadImage": "/assets/cards/downloads/frieza-077-dende-healing-drill.webp?v=88a42aeb90d6",
     "templateVersion": 3
   },
   {
@@ -5486,8 +5486,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/79_476e9831-429e-4424-b5cf-c1309fd6595a.png?v=1584310608",
     "rarity": "Uncommon",
     "rules": "After your energy attack hits your opponent, lower that opponent's anger 1 level.",
-    "image": "/assets/cards/frieza-079-friezas-influencing-drill.webp?v=26abb5f86022",
-    "downloadImage": "/assets/cards/downloads/frieza-079-friezas-influencing-drill.webp?v=69cdf30cfd1d",
+    "image": "/assets/cards/frieza-079-friezas-influencing-drill.webp?v=e6fbbdf4f3a9",
+    "downloadImage": "/assets/cards/downloads/frieza-079-friezas-influencing-drill.webp?v=7911beacdf9a",
     "templateVersion": 3
   },
   {
@@ -6191,8 +6191,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/112_cd85b803-57a1-4ea8-871e-fdd4fbf47c71.png?v=1584310670",
     "rarity": "Rare",
     "rules": "Physical attack. DAMAGE: AT stages. HIT: Stop all energy attacks for the rest of this Combat.",
-    "image": "/assets/cards/frieza-112-black-swift-elbow-strike.webp?v=c2f9bc0a4563",
-    "downloadImage": "/assets/cards/downloads/frieza-112-black-swift-elbow-strike.webp?v=1614b1062c88",
+    "image": "/assets/cards/frieza-112-black-swift-elbow-strike.webp?v=ad9db5aa75cb",
+    "downloadImage": "/assets/cards/downloads/frieza-112-black-swift-elbow-strike.webp?v=02fa8313ba32",
     "templateVersion": 3
   },
   {
@@ -6225,8 +6225,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/114_448092a9-1174-44fe-8838-978c931ca1d2.png?v=1584310673",
     "rarity": "Rare",
     "rules": "Heroes only. Energy attack costing 2 stages. DAMAGE: 5 life cards. Main Personality powers cannot stop this attack or prevent or reduce its damage.",
-    "image": "/assets/cards/frieza-114-gohan-s-stomp.webp?v=7615858cc4fc",
-    "downloadImage": "/assets/cards/downloads/frieza-114-gohan-s-stomp.webp?v=6c30ae589e3f",
+    "image": "/assets/cards/frieza-114-gohan-s-stomp.webp?v=45d00a704025",
+    "downloadImage": "/assets/cards/downloads/frieza-114-gohan-s-stomp.webp?v=6712c7d57d82",
     "templateVersion": 3
   },
   {
@@ -9384,11 +9384,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-150-trunks-the-hero.webp?v=a03537ff5191",
+    "image": "/assets/cards/trunks-150-trunks-the-hero.webp?v=167837c67589",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-150",
-    "downloadImage": "/assets/cards/downloads/trunks-150-trunks-the-hero.webp?v=a5fe8f0f6404",
+    "downloadImage": "/assets/cards/downloads/trunks-150-trunks-the-hero.webp?v=8c20f8dfb448",
     "rules": "During your opponent's turn, all damage from physical attacks against you is reduced to 1 stage.",
     "rarity": "Rare",
     "level": 4,
@@ -10111,11 +10111,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-173-vegeta-the-determined.webp?v=098e1cd0d8d2",
+    "image": "/assets/cards/trunks-173-vegeta-the-determined.webp?v=6fa201ad6051",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-173",
-    "downloadImage": "/assets/cards/downloads/trunks-173-vegeta-the-determined.webp?v=755e57f03871",
+    "downloadImage": "/assets/cards/downloads/trunks-173-vegeta-the-determined.webp?v=fc73f7b58a67",
     "rules": "When defending in Combat, raise your anger 1 level after Vegeta receives damage from a physical attack against him.",
     "rarity": "Starter",
     "level": 1,
@@ -10837,11 +10837,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-195-vegeta-no-silhouette.webp?v=50b667164c00",
+    "image": "/assets/cards/trunks-195-vegeta-no-silhouette.webp?v=8f5878f07dbd",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-195",
-    "downloadImage": "/assets/cards/downloads/trunks-195-vegeta-no-silhouette.webp?v=51926ec60148",
+    "downloadImage": "/assets/cards/downloads/trunks-195-vegeta-no-silhouette.webp?v=ea522922f49f",
     "rules": "After each successful physical attack you perform, you may place the top card of your discard pile on the bottom of your Life Deck.",
     "rarity": "Hi-Tech",
     "level": 2,
@@ -14238,8 +14238,8 @@ export const catalog = [
     "style": "Namekian",
     "set": "Cell Saga",
     "status": "Ready",
-    "image": "/assets/cards/cell-034-namekian-power-kick.webp?v=636baf620e86",
-    "downloadImage": "/assets/cards/downloads/cell-034-namekian-power-kick.webp?v=09da7da7c3bf",
+    "image": "/assets/cards/cell-034-namekian-power-kick.webp?v=6937bb88867e",
+    "downloadImage": "/assets/cards/downloads/cell-034-namekian-power-kick.webp?v=1813ef090bbc",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-34",
@@ -14770,8 +14770,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-65",
     "rules": "Stops a physical attack. Place the bottom card of your discard pile on the bottom of your Life Deck. Lower your opponent's anger 1 level.",
     "rarity": "Uncommon",
-    "image": "/assets/cards/cell-065-blue-flip.webp?v=d96700d0e720",
-    "downloadImage": "/assets/cards/downloads/cell-065-blue-flip.webp?v=e7315394a4bd",
+    "image": "/assets/cards/cell-065-blue-flip.webp?v=6cbb3402cacd",
+    "downloadImage": "/assets/cards/downloads/cell-065-blue-flip.webp?v=3cc6f5c0672d",
     "templateVersion": 3
   },
   {
@@ -17934,8 +17934,8 @@ export const catalog = [
     "rules": "Defense Shield: Stop the first unstopped energy attack performed against you during Combat.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-045-blue-prepared-drill.webp?v=296fc1405155",
-    "downloadImage": "/assets/cards/downloads/cell-games-045-blue-prepared-drill.webp?v=3c155030bf70"
+    "image": "/assets/cards/cell-games-045-blue-prepared-drill.webp?v=24bad23ee2b3",
+    "downloadImage": "/assets/cards/downloads/cell-games-045-blue-prepared-drill.webp?v=386ee14a1dc8"
   },
   {
     "id": "cell-games-046-blue-recovery-drill",
@@ -19309,8 +19309,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT +4 stages. HIT: Discard an opponent's Ally in play.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-024-orange-knockout.webp?v=1dda799ba532",
-    "downloadImage": "/assets/cards/downloads/world-games-024-orange-knockout.webp?v=33d441eb91aa"
+    "image": "/assets/cards/world-games-024-orange-knockout.webp?v=dd0c827f3cb7",
+    "downloadImage": "/assets/cards/downloads/world-games-024-orange-knockout.webp?v=eb0b27fc6f8c"
   },
   {
     "id": "world-games-025-orange-palm-block",
@@ -19564,8 +19564,8 @@ export const catalog = [
     "rules": "ENDURANCE 2. Energy attack costing 2 stages. DAMAGE: 6 life cards. Discard the top 2 cards of your Life Deck.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-039-kid-trunks-palm-blast.webp?v=5993e45d7b9d",
-    "downloadImage": "/assets/cards/downloads/world-games-039-kid-trunks-palm-blast.webp?v=5ea96c2d370d"
+    "image": "/assets/cards/world-games-039-kid-trunks-palm-blast.webp?v=7722507c8efe",
+    "downloadImage": "/assets/cards/downloads/world-games-039-kid-trunks-palm-blast.webp?v=4d53e7bead48"
   },
   {
     "id": "world-games-040-black-back-breaker",
@@ -30006,8 +30006,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "legality": "not_banned_in_checked_crd",
-    "image": "/assets/cards/majin-buu-050-blue-devastation.webp?v=32fe537f119e",
-    "downloadImage": "/assets/cards/downloads/majin-buu-050-blue-devastation.webp?v=0f0e5ed371f1"
+    "image": "/assets/cards/majin-buu-050-blue-devastation.webp?v=2fdba5926acc",
+    "downloadImage": "/assets/cards/downloads/majin-buu-050-blue-devastation.webp?v=8b059c08fb07"
   },
   {
     "id": "babidi-030-saiyan-prepared-smash",
@@ -30746,8 +30746,8 @@ export const catalog = [
     "crd": "No card-specific erratum found in supplied Expanded CRD.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-p2-power-through-might.webp?v=e041a2997c7e",
-    "downloadImage": "/assets/cards/downloads/babidi-p2-power-through-might.webp?v=cbcdc47510b2"
+    "image": "/assets/cards/babidi-p2-power-through-might.webp?v=5bf279808034",
+    "downloadImage": "/assets/cards/downloads/babidi-p2-power-through-might.webp?v=6a2f0e1b360a"
   },
   {
     "id": "babidi-p3-goku-s-energy-clash",
@@ -30866,8 +30866,8 @@ export const catalog = [
     "crd": "No card-specific erratum found in supplied Expanded CRD.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-p7-master-roshi-s-makeshift-background.webp?v=2de542a84a27",
-    "downloadImage": "/assets/cards/downloads/babidi-p7-master-roshi-s-makeshift-background.webp?v=76199298dc88"
+    "image": "/assets/cards/babidi-p7-master-roshi-s-makeshift-background.webp?v=79eda3779781",
+    "downloadImage": "/assets/cards/downloads/babidi-p7-master-roshi-s-makeshift-background.webp?v=9258dbe32f4e"
   },
   {
     "id": "babidi-p8-outer-space",
@@ -32651,8 +32651,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-137-majin-buu-s-flight.webp?v=7a99e2bf1d08",
-    "downloadImage": "/assets/cards/downloads/majin-buu-137-majin-buu-s-flight.webp?v=46dc8b2f51de"
+    "image": "/assets/cards/majin-buu-137-majin-buu-s-flight.webp?v=0e550e447ff7",
+    "downloadImage": "/assets/cards/downloads/majin-buu-137-majin-buu-s-flight.webp?v=f335e5d5e7fd"
   },
   {
     "id": "majin-buu-138-elder-kai-sensei",
@@ -35121,8 +35121,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-007-hercule-s-assault-drill.webp?v=9757fc56f91d",
-    "downloadImage": "/assets/cards/downloads/fusion-007-hercule-s-assault-drill.webp?v=d10aaac93b87"
+    "image": "/assets/cards/fusion-007-hercule-s-assault-drill.webp?v=4a57fdc424db",
+    "downloadImage": "/assets/cards/downloads/fusion-007-hercule-s-assault-drill.webp?v=9b6ed38230a9"
   },
   {
     "id": "fusion-008-hercule-s-immunity",
@@ -35300,8 +35300,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "crd": "Fusion at the start of the next turn still requires the necessary component Personalities to be in play.",
-    "image": "/assets/cards/fusion-016-paused-pose.webp?v=b9eded942970",
-    "downloadImage": "/assets/cards/downloads/fusion-016-paused-pose.webp?v=b9b05a8a67b0"
+    "image": "/assets/cards/fusion-016-paused-pose.webp?v=be34fc63cb41",
+    "downloadImage": "/assets/cards/downloads/fusion-016-paused-pose.webp?v=bfc44f33c72a"
   },
   {
     "id": "fusion-017-red-holding-drill",
@@ -42836,8 +42836,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/infogrames-game-boy-gb4-namekian-dash.webp?v=49c46d5a7706",
-    "downloadImage": "/assets/cards/downloads/infogrames-game-boy-gb4-namekian-dash.webp?v=e6b21997d9e5"
+    "image": "/assets/cards/infogrames-game-boy-gb4-namekian-dash.webp?v=361600217dc8",
+    "downloadImage": "/assets/cards/downloads/infogrames-game-boy-gb4-namekian-dash.webp?v=fb5efb7e9974"
   },
   {
     "id": "infogrames-game-boy-gb5-saiyan-cross-punch",
@@ -49147,8 +49147,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-051-orange-blurred-movement-art-review.webp?v=2d9b92158bee",
-    "downloadImage": "/assets/cards/downloads/baby-051-orange-blurred-movement-art-review.webp?v=0ebb5748f320"
+    "image": "/assets/cards/baby-051-orange-blurred-movement-art-review.webp?v=b9771101b6b3",
+    "downloadImage": "/assets/cards/downloads/baby-051-orange-blurred-movement-art-review.webp?v=3cf19a58321b"
   },
   {
     "id": "baby-052-orange-distortion",
@@ -50586,8 +50586,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-094-super-saiyans-unite.webp?v=47628c1853e3",
-    "downloadImage": "/assets/cards/downloads/baby-094-super-saiyans-unite.webp?v=f5af2fd7ac84"
+    "image": "/assets/cards/baby-094-super-saiyans-unite.webp?v=ff3d6e547729",
+    "downloadImage": "/assets/cards/downloads/baby-094-super-saiyans-unite.webp?v=41257c91cb75"
   },
   {
     "id": "baby-095-trunks-flying-uppercut",
@@ -52697,8 +52697,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-127-dr-myuu-s-horror.webp?v=22183df2db85",
-    "downloadImage": "/assets/cards/downloads/baby-127-dr-myuu-s-horror.webp?v=6feed222f8b0",
+    "image": "/assets/cards/baby-127-dr-myuu-s-horror.webp?v=acdb84c3b26a",
+    "downloadImage": "/assets/cards/downloads/baby-127-dr-myuu-s-horror.webp?v=049192c0c9b7",
     "gtBacker": {
       "verified": true,
       "characters": [
@@ -54066,8 +54066,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-147-orange-reverse-elbow.webp?v=41bf7618e128",
-    "downloadImage": "/assets/cards/downloads/baby-147-orange-reverse-elbow.webp?v=6714884ca4b3",
+    "image": "/assets/cards/baby-147-orange-reverse-elbow.webp?v=7a4ed719615f",
+    "downloadImage": "/assets/cards/downloads/baby-147-orange-reverse-elbow.webp?v=d9142ba181a9",
     "attackPanel": {
       "life_cards": null,
       "stages": {
@@ -82269,8 +82269,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-129-nouva-shenron-the-speedy.webp?v=91e68a91fc0f",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-129-nouva-shenron-the-speedy.webp?v=20c9f8de9fa5",
+    "image": "/assets/cards/shadow-dragon-129-nouva-shenron-the-speedy.webp?v=ee649083556c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-129-nouva-shenron-the-speedy.webp?v=1c985109a782",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,

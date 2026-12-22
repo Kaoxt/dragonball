@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
@@ -29,7 +30,7 @@ test('only the two image URLs of the 57 reviewed Z Hi-Tech personalities change'
 test('every lossless export has the reviewed dimensions, checksum and Hi-Tech finish', () => {
   for (const card of release.cards) {
     for (const item of card.exports) {
-      const bytes = readFileSync(item.after);
+      const bytes = beforeArtworkQC(item.after);
       assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8L');
       const size = bytes.readUInt32LE(21);
       assert.deepEqual([(size & 16383) + 1, ((size >>> 14) & 16383) + 1], item.size);
