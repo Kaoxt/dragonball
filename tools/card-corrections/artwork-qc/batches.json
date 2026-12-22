@@ -1,0 +1,15 @@
+[
+  {
+    "batch": "A",
+    "sourceCommit": "3257f5adcd17e08727ad2d9e2f4b9de8d53cbd22",
+    "cards": 25,
+    "repairs": 25,
+    "exports": 50,
+    "files": {
+      "verification.json": "3946be823e094cebf318549aef815fce65bdf5b62e987994d55d0c554f1a5cfe",
+      "integration-files.json": "c72bc9eebb2b9fd9ab17267d172a6b9d09b871eaa326102f6a2fe8197d562967",
+      "repairs.json": "033a3d959ac3a42ea8d8f56ecc1368d68f3f500c9f9edebe81a9b2c6f76920a6",
+      "catalog-edits.json": "cfd492458dad7267c520b19123afb6754f668f0b6959775f0131835260de0c8f"
+    }
+  }
+]

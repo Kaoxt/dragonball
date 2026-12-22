@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -32,7 +33,7 @@ test('Majin Buu cards 051–100 append permanent IDs and resolve through the exi
       const [path, version] = card[field].split('?v=');
       const hash = manifest[file].sha256;
       assert.equal(version, hash.slice(0, 12));
-      assert.equal(createHash('sha256').update(readFileSync('public' + path)).digest('hex'), hash);
+      assert.equal(createHash('sha256').update(beforeArtworkQC('public' + path)).digest('hex'), hash);
     }
   }
 });

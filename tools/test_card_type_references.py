@@ -142,6 +142,8 @@ class CardTypeReferences(unittest.TestCase):
         super17_final_index = ROOT / 'tools/card-corrections/v3-super17-130-150-print-review/integration-files.json'
         super17_final_history = {row['path']: row for row in json.loads(super17_final_index.read_text())}
 
+        qc_index = ROOT / 'tools/card-corrections/artwork-qc/integration-files.json'
+        qc_history = {row['path']: row for row in json.loads(qc_index.read_text())}
         solid_index = ROOT / 'tools/card-corrections/solid-starbursts-161/integration-files.json'
         solid_history = {row['path']: row for row in json.loads(solid_index.read_text())}
         unreleased7_batch = ROOT / 'tools/card-corrections/v3-score-unreleased-7-r02/integration-files.json'
@@ -214,7 +216,7 @@ class CardTypeReferences(unittest.TestCase):
 
         def before_portrait(name):
             current = (ROOT / name).read_bytes()
-            for revision in (solid_history, unreleased7_history, z50_history, z78_history, op60_history, score_gt_history, starburst_history, league_history, shading_history, cosmic_history, score_history, completion_history, trunks_history, third_history, second_history, lost_history, *buu_revisions, gatefold_history, emblem_history, hi_tech_history, shadow_fifth_history, shadow_fourth_history, gt_art_history, shadow_dragon_third_history, shadow_dragon_second_history, shadow_dragon_history, super17_final_history, super17_next_history, super17_history, gt_history, dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
+            for revision in (qc_history, solid_history, unreleased7_history, z50_history, z78_history, op60_history, score_gt_history, starburst_history, league_history, shading_history, cosmic_history, score_history, completion_history, trunks_history, third_history, second_history, lost_history, *buu_revisions, gatefold_history, emblem_history, hi_tech_history, shadow_fifth_history, shadow_fourth_history, gt_art_history, shadow_dragon_third_history, shadow_dragon_second_history, shadow_dragon_history, super17_final_history, super17_next_history, super17_history, gt_history, dbz_history, extras_history, batch251_history, batch201_history, batch151_history, reviewed_history, next_numbered_history, numbered_history, batch04_history, final_three_history, batch03_history, batch_history, portrait_history):
                 history = revision.get(name)
                 if history is None:
                     continue
@@ -344,6 +346,15 @@ class CardTypeReferences(unittest.TestCase):
                     reviewed_image = card['image']
                     image_path = reviewed_image.split('?', 1)[0].removeprefix('/')
                     current_hash = hashlib.sha256((ROOT / 'public' / image_path).read_bytes()).hexdigest()
+                    # Trace the approved QC export back to the image whose power was reviewed.
+                    repair = qc_history.get('public/' + image_path)
+                    if repair:
+                        self.assertEqual(current_hash, repair['after_sha256'])
+                        self.assertEqual(reviewed_image, '/' + image_path + '?v=' + current_hash[:12])
+                        self.assertEqual(repair['before_encoding'], 'raw')
+                        current_hash = hashlib.sha256((ROOT / repair['before_file']).read_bytes()).hexdigest()
+                        self.assertEqual(current_hash, repair['before_sha256'])
+                        reviewed_image = '/' + image_path + '?v=' + current_hash[:12]
                     hi_revision = card.get('gtHiTech', {}).get('revision')
                     if card['id'] in paint_displays:
                         paint = paint_displays[card['id']]

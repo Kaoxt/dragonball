@@ -1,3 +1,4 @@
+import {catalog as currentQCCatalog} from '../public/cards/catalog.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -77,7 +78,7 @@ test('historical native and integration snapshots remain intact without changing
 
 test('translated Ultra Rare masks stay pinned to the matching new artwork and cache revisions',()=>{
  for(const id of ['frieza-125-super-saiyan-goku','trunks-156-krillin-the-warrior']){
-  const card=catalog.find(c=>c.id===id),maskURL=ultraRareMask(card);
+  const card=currentQCCatalog.find(c=>c.id===id),maskURL=ultraRareMask(card);
   assert.ok(maskURL.includes('?v='));
   const [mask,revision]=maskURL.split('?v=');
   assert.equal(fileHash('public'+mask).slice(0,12),revision);

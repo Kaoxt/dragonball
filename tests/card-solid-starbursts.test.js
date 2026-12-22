@@ -2,7 +2,15 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {catalog} from '../public/cards/catalog.js';
+import {execFileSync} from 'node:child_process';
+import {beforeArtworkQC, preQCCatalog} from './helpers/pre-artwork-qc.js';
+const catalog = preQCCatalog();
+
+test('every artwork repair reproduces the approved lossless export with protected pixels intact', () => {
+  const result = execFileSync(process.env.ARTWORK_PYTHON || 'python3',
+    ['tools/card-corrections/artwork-qc/verify.py'], {encoding:'utf8'});
+  assert.match(result, /Verified [1-9]\d* lossless exports and all protected pixels/);
+});
 import {beforeSolid, previousCatalog} from './helpers/pre-solid-starbursts.js';
 import edits from '../tools/card-corrections/solid-starbursts-161/catalog-edits.json' with {type:'json'};
 import proof from '../tools/card-corrections/solid-starbursts-161/verification.json' with {type:'json'};
@@ -65,7 +73,7 @@ test('all corrected files are the approved lossless exports and match their vers
     const [old, current] = edits[row.id][row.field];
     assert.equal('public' + old, row.path + '?v=' + row.source.slice(0,12));
     assert.equal('public' + current, row.path + '?v=' + row.final.slice(0,12));
-    const bytes = readFileSync(row.path);
+    const bytes = beforeArtworkQC(row.path);
     assert.equal(hash(bytes), row.final);
     assert.equal(hash(beforeSolid(row.path)), row.source);
     assert.equal(bytes.toString('ascii',8,16), 'WEBPVP8L');

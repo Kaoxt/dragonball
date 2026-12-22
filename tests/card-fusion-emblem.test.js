@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -31,7 +32,7 @@ test('both lossless resolutions match the verified logo-only revision and cache 
     assert.equal(row.exports.length,2);
     assert.match(row.native_unchanged_bytes_sha256,/^[0-9a-f]{64}$/);
     for (const output of row.exports) {
-      const bytes=readFileSync(output.path);
+      const bytes=beforeArtworkQC(output.path);
       assert.equal(hash(bytes),output.after_sha256,output.path);
       assert.equal(card[output.field],'/'+output.path.slice(7)+'?v='+output.after_sha256.slice(0,12));
       assert.equal(bytes.toString('ascii',8,16),'WEBPVP8L');

@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './pre-artwork-qc.js';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
@@ -15,7 +16,7 @@ export const beforeFusionEmblemFile = revisionReader(revisions, beforeKidBuuFile
 // Historical releases keep their original hashes. First verify the current file.
 export function beforeFusionEmblemHash(file) {
   const absolute = file instanceof URL ? fileURLToPath(file) : path.resolve(file);
-  const hash = createHash('sha256').update(readFileSync(absolute)).digest('hex');
+  const hash = createHash('sha256').update(beforeArtworkQC(absolute)).digest('hex');
   const row = images.get(path.relative(root, absolute));
   if (!row) return hash;
   assert.equal(hash, row.after_sha256, row.path);

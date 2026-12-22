@@ -217,11 +217,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-015-earth-dragon-ball-1.webp?v=4d3dffe744e9",
+    "image": "/assets/cards/saiyan-015-earth-dragon-ball-1.webp?v=6fa074d9f9c0",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-commons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-015-earth-dragon-ball-1.webp?v=a0fd8bafe8f5",
+    "downloadImage": "/assets/cards/downloads/saiyan-015-earth-dragon-ball-1.webp?v=aa92acc6e76a",
     "templateVersion": 3
   },
   {
@@ -232,11 +232,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-016-earth-dragon-ball-2.webp?v=8c7114436f67",
+    "image": "/assets/cards/saiyan-016-earth-dragon-ball-2.webp?v=8b00bc2dc44e",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-commons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-016-earth-dragon-ball-2.webp?v=d61424278747",
+    "downloadImage": "/assets/cards/downloads/saiyan-016-earth-dragon-ball-2.webp?v=2b7f9f77664f",
     "templateVersion": 3
   },
   {
@@ -1117,11 +1117,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-075-earth-dragon-ball-3.webp?v=e4d0c3393c95",
+    "image": "/assets/cards/saiyan-075-earth-dragon-ball-3.webp?v=2a550f1cfa79",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-075-earth-dragon-ball-3.webp?v=786993991817",
+    "downloadImage": "/assets/cards/downloads/saiyan-075-earth-dragon-ball-3.webp?v=87ea84455348",
     "templateVersion": 3
   },
   {
@@ -1132,11 +1132,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-076-earth-dragon-ball-4.webp?v=f7b19ef3d8e0",
+    "image": "/assets/cards/saiyan-076-earth-dragon-ball-4.webp?v=02ddd6d5998a",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-076-earth-dragon-ball-4.webp?v=b4a026568f50",
+    "downloadImage": "/assets/cards/downloads/saiyan-076-earth-dragon-ball-4.webp?v=974f77ac3574",
     "templateVersion": 3
   },
   {
@@ -1147,11 +1147,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-077-earth-dragon-ball-5.webp?v=5b696e56c3b9",
+    "image": "/assets/cards/saiyan-077-earth-dragon-ball-5.webp?v=4f1118df9395",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-077-earth-dragon-ball-5.webp?v=64edba85e887",
+    "downloadImage": "/assets/cards/downloads/saiyan-077-earth-dragon-ball-5.webp?v=adaa1f124930",
     "templateVersion": 3
   },
   {
@@ -2007,11 +2007,11 @@ export const catalog = [
     "style": "Blue",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-133-blue-reversal-drill.webp?v=546426cb88a8",
+    "image": "/assets/cards/saiyan-133-blue-reversal-drill.webp?v=751738c33d18",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-uncommons/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-133-blue-reversal-drill.webp?v=3ba79e008f0c",
+    "downloadImage": "/assets/cards/downloads/saiyan-133-blue-reversal-drill.webp?v=8aae2acbc323",
     "templateVersion": 3
   },
   {
@@ -2857,11 +2857,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-186-earth-dragon-ball-6.webp?v=f0a2d42d16a7",
+    "image": "/assets/cards/saiyan-186-earth-dragon-ball-6.webp?v=566dc5f2cb4f",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-rares/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-186-earth-dragon-ball-6.webp?v=c16f99723e59",
+    "downloadImage": "/assets/cards/downloads/saiyan-186-earth-dragon-ball-6.webp?v=79f872765055",
     "templateVersion": 3
   },
   {
@@ -2872,11 +2872,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-187-earth-dragon-ball-7.webp?v=e2a999fc5d22",
+    "image": "/assets/cards/saiyan-187-earth-dragon-ball-7.webp?v=3c86af954fbe",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-rares/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-187-earth-dragon-ball-7.webp?v=c1ebe39a6d29",
+    "downloadImage": "/assets/cards/downloads/saiyan-187-earth-dragon-ball-7.webp?v=c434b9abfeda",
     "templateVersion": 3
   },
   {
@@ -9582,11 +9582,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-156-krillin-the-warrior.webp?v=663bd5bd86f7",
+    "image": "/assets/cards/trunks-156-krillin-the-warrior.webp?v=a5d957e543f3",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-156",
-    "downloadImage": "/assets/cards/downloads/trunks-156-krillin-the-warrior.webp?v=af7e860f5d49",
+    "downloadImage": "/assets/cards/downloads/trunks-156-krillin-the-warrior.webp?v=fc1ff6731f2a",
     "rules": "Physical attack. DAMAGE: AT stages. Calculate this attack's damage as if Krillin's power level were 350,000.",
     "rarity": "Ultra Rare",
     "level": 3,
@@ -14323,8 +14323,8 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Cell Saga",
     "status": "Ready",
-    "image": "/assets/cards/cell-039-dende-dragon-ball-1.webp?v=8658423495b0",
-    "downloadImage": "/assets/cards/downloads/cell-039-dende-dragon-ball-1.webp?v=b464abb773f6",
+    "image": "/assets/cards/cell-039-dende-dragon-ball-1.webp?v=fbb217ae49d7",
+    "downloadImage": "/assets/cards/downloads/cell-039-dende-dragon-ball-1.webp?v=01886d21f4a9",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-39",
@@ -14340,8 +14340,8 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Cell Saga",
     "status": "Ready",
-    "image": "/assets/cards/cell-040-dende-dragon-ball-2.webp?v=c3a384f6f70d",
-    "downloadImage": "/assets/cards/downloads/cell-040-dende-dragon-ball-2.webp?v=bd7ca02c33f6",
+    "image": "/assets/cards/cell-040-dende-dragon-ball-2.webp?v=129562b0f721",
+    "downloadImage": "/assets/cards/downloads/cell-040-dende-dragon-ball-2.webp?v=0c18a2c12c84",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-40",
@@ -14906,8 +14906,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-73",
     "rules": "Raise your Main Personality to its highest stage. Draw the top 3 cards of your discard pile.",
     "rarity": "Uncommon",
-    "image": "/assets/cards/cell-073-dende-dragon-ball-3.webp?v=e21184d79486",
-    "downloadImage": "/assets/cards/downloads/cell-073-dende-dragon-ball-3.webp?v=f16008e86c4b",
+    "image": "/assets/cards/cell-073-dende-dragon-ball-3.webp?v=9811beed7eb3",
+    "downloadImage": "/assets/cards/downloads/cell-073-dende-dragon-ball-3.webp?v=0d02501abe3d",
     "templateVersion": 3
   },
   {
@@ -14923,8 +14923,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-74",
     "rules": "Raise your Main Personality to its highest stage. Discard up to 3 Allies in play.",
     "rarity": "Uncommon",
-    "image": "/assets/cards/cell-074-dende-dragon-ball-4.webp?v=2132674d90fc",
-    "downloadImage": "/assets/cards/downloads/cell-074-dende-dragon-ball-4.webp?v=4a1b67e39e66",
+    "image": "/assets/cards/cell-074-dende-dragon-ball-4.webp?v=561ecab643ef",
+    "downloadImage": "/assets/cards/downloads/cell-074-dende-dragon-ball-4.webp?v=b7c9a1b0d341",
     "templateVersion": 3
   },
   {
@@ -14940,8 +14940,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-75",
     "rules": "Raise your Main Personality to its highest stage. Choose up to 5 cards in your discard pile and shuffle them into your Life Deck.",
     "rarity": "Uncommon",
-    "image": "/assets/cards/cell-075-dende-dragon-ball-5.webp?v=4afbd0c08560",
-    "downloadImage": "/assets/cards/downloads/cell-075-dende-dragon-ball-5.webp?v=a3df6adaa080",
+    "image": "/assets/cards/cell-075-dende-dragon-ball-5.webp?v=86bab5c1d812",
+    "downloadImage": "/assets/cards/downloads/cell-075-dende-dragon-ball-5.webp?v=2b37659334de",
     "templateVersion": 3
   },
   {
@@ -15952,8 +15952,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-121",
     "rules": "POWER: Raise your Main Personality to its highest stage. Set all of your opponent's personalities to 4 stages above 0.",
     "rarity": "Rare",
-    "image": "/assets/cards/cell-121-dende-dragon-ball-6.webp?v=beffe8f8a553",
-    "downloadImage": "/assets/cards/downloads/cell-121-dende-dragon-ball-6.webp?v=b72d9bfc4887",
+    "image": "/assets/cards/cell-121-dende-dragon-ball-6.webp?v=09009a018674",
+    "downloadImage": "/assets/cards/downloads/cell-121-dende-dragon-ball-6.webp?v=566a997f16a3",
     "templateVersion": 3
   },
   {
@@ -15969,8 +15969,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-122",
     "rules": "POWER: Raise your Main Personality to its highest stage. Choose 3 cards from your discard pile and place them on top of your Life Deck.",
     "rarity": "Rare",
-    "image": "/assets/cards/cell-122-dende-dragon-ball-7.webp?v=1acf4c9ab0cb",
-    "downloadImage": "/assets/cards/downloads/cell-122-dende-dragon-ball-7.webp?v=55d4a1be242c",
+    "image": "/assets/cards/cell-122-dende-dragon-ball-7.webp?v=3ea590936a03",
+    "downloadImage": "/assets/cards/downloads/cell-122-dende-dragon-ball-7.webp?v=c63fd16fe70a",
     "templateVersion": 3
   },
   {
@@ -16433,8 +16433,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-140",
     "rules": "Your energy attacks deal +1 life card of damage. Whenever your Orange Style energy attack hits, your opponent cannot play a Physical Combat card during their next attack phase.",
     "rarity": "Rare",
-    "image": "/assets/cards/cell-140-orange-style-mastery.webp?v=a8724b0461fb",
-    "downloadImage": "/assets/cards/downloads/cell-140-orange-style-mastery.webp?v=3995df4b9301",
+    "image": "/assets/cards/cell-140-orange-style-mastery.webp?v=03e647fefaa3",
+    "downloadImage": "/assets/cards/downloads/cell-140-orange-style-mastery.webp?v=e8b0c8e215bf",
     "templateVersion": 3
   },
   {
@@ -20957,8 +20957,8 @@ export const catalog = [
     "rules": "Your energy attacks do +1 life card of damage. Your Blue Style energy attacks gain \"HIT: Raise your anger 1 level.\"",
     "rarity": "Rare",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-120-blue-style-mastery.webp?v=c36f6a3ed8a8",
-    "downloadImage": "/assets/cards/downloads/world-games-120-blue-style-mastery.webp?v=a5b574f5a5d0"
+    "image": "/assets/cards/world-games-120-blue-style-mastery.webp?v=a2cecc472c88",
+    "downloadImage": "/assets/cards/downloads/world-games-120-blue-style-mastery.webp?v=5065f03406f7"
   },
   {
     "id": "world-games-121-capsule-corp",
@@ -21588,8 +21588,8 @@ export const catalog = [
     "rules": "Your physical attacks do +2 stages of damage. After each successful Orange Style physical attack, your other physical attacks this Combat do an additional +1 base damage.",
     "rarity": "Rare",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-142-orange-style-mastery.webp?v=e0c399aae977",
-    "downloadImage": "/assets/cards/downloads/world-games-142-orange-style-mastery.webp?v=4cd3fb6c85c3"
+    "image": "/assets/cards/world-games-142-orange-style-mastery.webp?v=4dc2e556177a",
+    "downloadImage": "/assets/cards/downloads/world-games-142-orange-style-mastery.webp?v=6cf836f766da"
   },
   {
     "id": "world-games-143-torbie-the-silent",
@@ -31941,8 +31941,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-099-red-spiked-blast.webp?v=1027433c451c",
-    "downloadImage": "/assets/cards/downloads/majin-buu-099-red-spiked-blast.webp?v=0e6bb9a5e039"
+    "image": "/assets/cards/majin-buu-099-red-spiked-blast.webp?v=39c808eb9a91",
+    "downloadImage": "/assets/cards/downloads/majin-buu-099-red-spiked-blast.webp?v=349e59c16075"
   },
   {
     "id": "majin-buu-100-saiyan-assault",
@@ -32482,8 +32482,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-128-blue-style-mastery.webp?v=63b1c12734fc",
-    "downloadImage": "/assets/cards/downloads/majin-buu-128-blue-style-mastery.webp?v=990c1379d568"
+    "image": "/assets/cards/majin-buu-128-blue-style-mastery.webp?v=9aae6f31fde5",
+    "downloadImage": "/assets/cards/downloads/majin-buu-128-blue-style-mastery.webp?v=6e20a2875872"
   },
   {
     "id": "majin-buu-129-deal",
@@ -34604,8 +34604,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-131-freestyle-mastery.webp?v=8de078f83c5e",
-    "downloadImage": "/assets/cards/downloads/majin-buu-131-freestyle-mastery.webp?v=20b13fd0b188"
+    "image": "/assets/cards/majin-buu-131-freestyle-mastery.webp?v=be039476af0b",
+    "downloadImage": "/assets/cards/downloads/majin-buu-131-freestyle-mastery.webp?v=45ebb48db3ab"
   },
   {
     "id": "majin-buu-146-saiyan-style-mastery",
@@ -37245,8 +37245,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-115-red-drop.webp?v=22db8962663d",
-    "downloadImage": "/assets/cards/downloads/fusion-115-red-drop.webp?v=72f2e5f27f29"
+    "image": "/assets/cards/fusion-115-red-drop.webp?v=459bac00f653",
+    "downloadImage": "/assets/cards/downloads/fusion-115-red-drop.webp?v=7c0557d0c4c8"
   },
   {
     "id": "fusion-116-red-leverage-blast",
@@ -45496,8 +45496,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/irwin-toys-ir17-make-a-wish.webp?v=3a88e236736f",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir17-make-a-wish.webp?v=96af6d23959c"
+    "image": "/assets/cards/irwin-toys-ir17-make-a-wish.webp?v=6112be5832b6",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir17-make-a-wish.webp?v=e667eb9008c1"
   },
   {
     "id": "irwin-toys-ir18-gokus-head-pull",
@@ -109432,8 +109432,8 @@ export const catalog = [
     "permittedFormats": [
       "Tuff Enuff"
     ],
-    "image": "/assets/cards/league-l5-1-power-napping.webp?v=a0c9baa9af4a",
-    "downloadImage": "/assets/cards/downloads/league-l5-1-power-napping.webp?v=4391c0a0df97",
+    "image": "/assets/cards/league-l5-1-power-napping.webp?v=255ae039e8c0",
+    "downloadImage": "/assets/cards/downloads/league-l5-1-power-napping.webp?v=6799f408443d",
     "game": "Dragon Ball Z"
   },
   {
