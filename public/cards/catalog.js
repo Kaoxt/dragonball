@@ -2840,11 +2840,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Saiyan Saga",
     "status": "Ready",
-    "image": "/assets/cards/saiyan-185-nappa-lvl-1-ht-no-silhouette.webp?v=b93a3c6e3730",
+    "image": "/assets/cards/saiyan-185-nappa-lvl-1-ht-no-silhouette.webp?v=7b7ef7f788cd",
     "source": "https://retrodbzccg.com/card-images/saiyan-saga-starter/",
     "width": 1060,
     "height": 1484,
-    "downloadImage": "/assets/cards/downloads/saiyan-185-nappa-lvl-1-ht-no-silhouette.webp?v=db9ba066b520",
+    "downloadImage": "/assets/cards/downloads/saiyan-185-nappa-lvl-1-ht-no-silhouette.webp?v=a1bf58cf3a62",
     "templateVersion": 3,
     "level": 1,
     "pur": 2
@@ -8606,11 +8606,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-108-captain-ginyu-changes.webp?v=24f9e084da1e",
+    "image": "/assets/cards/trunks-108-captain-ginyu-changes.webp?v=39d6b5a59a91",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-108",
-    "downloadImage": "/assets/cards/downloads/trunks-108-captain-ginyu-changes.webp?v=3a7b7e36876a",
+    "downloadImage": "/assets/cards/downloads/trunks-108-captain-ginyu-changes.webp?v=7a737c2809e1",
     "rules": "Physical attack. DAMAGE: AT stages. HIT: Stop all of your opponent's physical attacks for the rest of this Combat.",
     "rarity": "Uncommon",
     "level": 3,
@@ -8639,11 +8639,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-109-dodoria.webp?v=028cfab75240",
+    "image": "/assets/cards/trunks-109-dodoria.webp?v=7c33d7c0f8b0",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-109",
-    "downloadImage": "/assets/cards/downloads/trunks-109-dodoria.webp?v=bdd3dab2947b",
+    "downloadImage": "/assets/cards/downloads/trunks-109-dodoria.webp?v=73d8fa60b75f",
     "rules": "Physical attack. DAMAGE: AT stages. HIT: Stop all of your opponent's energy attacks for the rest of this Combat.",
     "rarity": "Uncommon",
     "level": 1,
@@ -8672,11 +8672,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-110-dodoria-in-flight.webp?v=9f89cc5662dd",
+    "image": "/assets/cards/trunks-110-dodoria-in-flight.webp?v=cde752b206c7",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-110",
-    "downloadImage": "/assets/cards/downloads/trunks-110-dodoria-in-flight.webp?v=cda9b07f7f06",
+    "downloadImage": "/assets/cards/downloads/trunks-110-dodoria-in-flight.webp?v=4f2ae829176e",
     "rules": "Energy attack costing 2 stages. DAMAGE: 4 life cards. If this attack is stopped, deal 1 life card of damage.",
     "rarity": "Uncommon",
     "level": 2,
@@ -16400,8 +16400,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-139",
     "rules": "Energy attack costing 2 stages. DAMAGE: 5 life cards. If you declared a Blue Toku-Waza, lower your opponent's anger to 0. HIT: Raise Krillin to his highest stage.",
     "rarity": "Rare",
-    "image": "/assets/cards/cell-139-krillin-the-mighty.webp?v=99457e22dd3a",
-    "downloadImage": "/assets/cards/downloads/cell-139-krillin-the-mighty.webp?v=9cfc343d8b56",
+    "image": "/assets/cards/cell-139-krillin-the-mighty.webp?v=caf733281540",
+    "downloadImage": "/assets/cards/downloads/cell-139-krillin-the-mighty.webp?v=1a521d33613f",
     "alignment": "Hero",
     "level": 4,
     "pur": 4,
@@ -17035,8 +17035,8 @@ export const catalog = [
       0
     ],
     "alignment": "Villain",
-    "image": "/assets/cards/cell-196-android-16-the-fighter-eye-background-no-silhouette.webp?v=94b5c7415bd6",
-    "downloadImage": "/assets/cards/downloads/cell-196-android-16-the-fighter-eye-background-no-silhouette.webp?v=25ff7d1c9685"
+    "image": "/assets/cards/cell-196-android-16-the-fighter-eye-background-no-silhouette.webp?v=48546f690d9c",
+    "downloadImage": "/assets/cards/downloads/cell-196-android-16-the-fighter-eye-background-no-silhouette.webp?v=3f35c1a3717d"
   },
   {
     "id": "cell-197-android-17-the-destroyer",
@@ -20057,8 +20057,8 @@ export const catalog = [
     "rules": "Stops a physical attack. If you declared a Tokui Waza, raise your Main Personality to its highest stage and place the bottom card of your discard pile at the bottom of your Life Deck.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-068-namekian-ducking-technique.webp?v=eccb131d59bb",
-    "downloadImage": "/assets/cards/downloads/world-games-068-namekian-ducking-technique.webp?v=096cf1989ff5"
+    "image": "/assets/cards/world-games-068-namekian-ducking-technique.webp?v=079655e46b5d",
+    "downloadImage": "/assets/cards/downloads/world-games-068-namekian-ducking-technique.webp?v=864894a6c38f"
   },
   {
     "id": "world-games-069-namekian-eye-beam",
@@ -20142,8 +20142,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT +4 stages. If you declared a Tokui Waza, this is a focused physical attack. HIT: Gain 3 stages.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-073-namekian-focused-jab.webp?v=6c4d2720f75f",
-    "downloadImage": "/assets/cards/downloads/world-games-073-namekian-focused-jab.webp?v=7aaf374a9b38"
+    "image": "/assets/cards/world-games-073-namekian-focused-jab.webp?v=e802a53dc480",
+    "downloadImage": "/assets/cards/downloads/world-games-073-namekian-focused-jab.webp?v=9bfc98eff8cb"
   },
   {
     "id": "world-games-074-namekian-focused-kick",
@@ -20329,8 +20329,8 @@ export const catalog = [
     "rules": "Endurance 2. POWER: Use only after taking 5 or more life cards of damage from 1 attack this Combat. If you declared a Tokui Waza, search your discard pile for up to 3 Allies and place them in play at their highest stage.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-084-orange-friendship.webp?v=3a6db7ad628d",
-    "downloadImage": "/assets/cards/downloads/world-games-084-orange-friendship.webp?v=3a3800470720"
+    "image": "/assets/cards/world-games-084-orange-friendship.webp?v=3ea6526af8cc",
+    "downloadImage": "/assets/cards/downloads/world-games-084-orange-friendship.webp?v=c19cdbbdaeb5"
   },
   {
     "id": "world-games-085-orange-light-jab",
@@ -20617,8 +20617,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT +4 stages. HIT: If you declared a Tokui Waza, lower your opponent's anger to 0.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-100-red-light-jab.webp?v=c1410662a5b2",
-    "downloadImage": "/assets/cards/downloads/world-games-100-red-light-jab.webp?v=fba1a1827afb"
+    "image": "/assets/cards/world-games-100-red-light-jab.webp?v=f79697d2ed96",
+    "downloadImage": "/assets/cards/downloads/world-games-100-red-light-jab.webp?v=03e9ec90fa40"
   },
   {
     "id": "world-games-101-red-lightning-strike",
@@ -22112,8 +22112,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-161-pikkon-the-prized-fighter.webp?v=7e58ed9b5e5c",
-    "downloadImage": "/assets/cards/downloads/world-games-161-pikkon-the-prized-fighter.webp?v=777290e70f68"
+    "image": "/assets/cards/world-games-161-pikkon-the-prized-fighter.webp?v=cd6e860fa36a",
+    "downloadImage": "/assets/cards/downloads/world-games-161-pikkon-the-prized-fighter.webp?v=08cf446bfce9"
   },
   {
     "id": "world-games-162-vegeta-the-proud",
@@ -23118,8 +23118,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-191-pikkon-the-serious.webp?v=a7532c38ecdd",
-    "downloadImage": "/assets/cards/downloads/world-games-191-pikkon-the-serious.webp?v=9dee8bf7a698"
+    "image": "/assets/cards/world-games-191-pikkon-the-serious.webp?v=cb5dcbbacfe2",
+    "downloadImage": "/assets/cards/downloads/world-games-191-pikkon-the-serious.webp?v=9a6184b298fa"
   },
   {
     "id": "world-games-192-pikkon-the-powerful",
@@ -24438,8 +24438,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/cell-173-trunks-the-swift.webp?v=8ce08787d358",
-    "downloadImage": "/assets/cards/downloads/cell-173-trunks-the-swift.webp?v=78ffd43c0a00"
+    "image": "/assets/cards/cell-173-trunks-the-swift.webp?v=02963de1fe38",
+    "downloadImage": "/assets/cards/downloads/cell-173-trunks-the-swift.webp?v=ff956f6b1452"
   },
   {
     "id": "cell-174-trunks-the-quick",
@@ -26403,8 +26403,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-019-orange-firebreath.webp?v=6371017c3ece",
-    "downloadImage": "/assets/cards/downloads/babidi-019-orange-firebreath.webp?v=0f8b5a8343a2"
+    "image": "/assets/cards/babidi-019-orange-firebreath.webp?v=d23b513d9826",
+    "downloadImage": "/assets/cards/downloads/babidi-019-orange-firebreath.webp?v=6ec78eb2cd3e"
   },
   {
     "id": "babidi-020-orange-right-punch",
@@ -27241,8 +27241,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rules": "Majin only. POWER: Use when your opponent’s MP gains stages outside the Power Up Step. Your MP gains twice that many stages. Draw a card.",
     "templateVersion": 3,
-    "image": "/assets/cards/babidi-064-majin-power-shift.webp?v=e8c984fe9719",
-    "downloadImage": "/assets/cards/downloads/babidi-064-majin-power-shift.webp?v=655c9c18b2eb"
+    "image": "/assets/cards/babidi-064-majin-power-shift.webp?v=83672d614af7",
+    "downloadImage": "/assets/cards/downloads/babidi-064-majin-power-shift.webp?v=2f357daed511"
   },
   {
     "id": "babidi-065-majin-pui-pui",
@@ -30042,8 +30042,8 @@ export const catalog = [
     "crd": "No card-specific erratum found in supplied Expanded CRD.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-101-heroic-force.webp?v=998069328f54",
-    "downloadImage": "/assets/cards/downloads/babidi-101-heroic-force.webp?v=8c94b243d43f"
+    "image": "/assets/cards/babidi-101-heroic-force.webp?v=fb737b96b9e3",
+    "downloadImage": "/assets/cards/downloads/babidi-101-heroic-force.webp?v=44e5fbf349cd"
   },
   {
     "id": "babidi-102-initiative",
@@ -33240,8 +33240,8 @@ export const catalog = [
       1870000,
       0
     ],
-    "image": "/assets/cards/majin-buu-162-gohan.webp?v=f2dad00fe17c",
-    "downloadImage": "/assets/cards/downloads/majin-buu-162-gohan.webp?v=cd15352bf640"
+    "image": "/assets/cards/majin-buu-162-gohan.webp?v=576446d14789",
+    "downloadImage": "/assets/cards/downloads/majin-buu-162-gohan.webp?v=778568a95624"
   },
   {
     "id": "majin-buu-163-gohan-mystic-training",
@@ -33274,8 +33274,8 @@ export const catalog = [
       2750000,
       0
     ],
-    "image": "/assets/cards/majin-buu-163-gohan-mystic-training.webp?v=d9636e146cc6",
-    "downloadImage": "/assets/cards/downloads/majin-buu-163-gohan-mystic-training.webp?v=5b0537355b6d"
+    "image": "/assets/cards/majin-buu-163-gohan-mystic-training.webp?v=f3fb12a444ba",
+    "downloadImage": "/assets/cards/downloads/majin-buu-163-gohan-mystic-training.webp?v=ea6e8817eff2"
   },
   {
     "id": "majin-buu-164-gohan",
@@ -37985,8 +37985,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-017-majin-hair-pull.webp?v=297a51ab3e49",
-    "downloadImage": "/assets/cards/downloads/kid-buu-017-majin-hair-pull.webp?v=e8b117e2f2c1"
+    "image": "/assets/cards/kid-buu-017-majin-hair-pull.webp?v=825eadfdaea1",
+    "downloadImage": "/assets/cards/downloads/kid-buu-017-majin-hair-pull.webp?v=15380194f2fd"
   },
   {
     "id": "kid-buu-018-namekian-remedy-drill",
@@ -38487,8 +38487,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-044-blue-villains-drill.webp?v=ea00b1bf20cc",
-    "downloadImage": "/assets/cards/downloads/kid-buu-044-blue-villains-drill.webp?v=0b4f1d55918d"
+    "image": "/assets/cards/kid-buu-044-blue-villains-drill.webp?v=4d66cfd832f2",
+    "downloadImage": "/assets/cards/downloads/kid-buu-044-blue-villains-drill.webp?v=7dd65bbe39ad"
   },
   {
     "id": "kid-buu-045-bulma-the-wife",
@@ -41045,8 +41045,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/x-promos-05-piccolos-power-ball.webp?v=c04d39be0d0c",
-    "downloadImage": "/assets/cards/downloads/x-promos-05-piccolos-power-ball.webp?v=eb7ca037ce5a",
+    "image": "/assets/cards/x-promos-05-piccolos-power-ball.webp?v=2a2aa24bc431",
+    "downloadImage": "/assets/cards/downloads/x-promos-05-piccolos-power-ball.webp?v=e13075a752b9",
     "rarityStars": 2
   },
   {
@@ -44178,8 +44178,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-036-vegetas-energy-detonation.webp?v=c4db670a237f",
-    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-036-vegetas-energy-detonation.webp?v=4c1b900e2183",
+    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-036-vegetas-energy-detonation.webp?v=eeced7c2f5f0",
+    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-036-vegetas-energy-detonation.webp?v=e5216b9d514e",
     "sourceTitle": "Vegeta's Energy Blast"
   },
   {
@@ -79538,8 +79538,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-075-saiyan-arrival-drill.webp?v=540f28df4069",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-075-saiyan-arrival-drill.webp?v=6d9798213bdb",
+    "image": "/assets/cards/shadow-dragon-075-saiyan-arrival-drill.webp?v=2042faa971c8",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-075-saiyan-arrival-drill.webp?v=695115142a05",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -79856,8 +79856,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-085-saiyan-side-attack.webp?v=db6b2ed2acda",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-085-saiyan-side-attack.webp?v=c484319f833c",
+    "image": "/assets/cards/shadow-dragon-085-saiyan-side-attack.webp?v=42244efa4857",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-085-saiyan-side-attack.webp?v=b4672e52c779",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -108840,8 +108840,8 @@ export const catalog = [
     "bannedIn": [
       "Expanded Tournaments"
     ],
-    "image": "/assets/cards/league-l2-5-feeding-frenzy.webp?v=42bd23d3ca56",
-    "downloadImage": "/assets/cards/downloads/league-l2-5-feeding-frenzy.webp?v=a3e320a0a1b7",
+    "image": "/assets/cards/league-l2-5-feeding-frenzy.webp?v=c4e48f837d2e",
+    "downloadImage": "/assets/cards/downloads/league-l2-5-feeding-frenzy.webp?v=adec6826023a",
     "game": "Dragon Ball Z"
   },
   {
