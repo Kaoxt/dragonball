@@ -106,11 +106,12 @@
   });
   const removable=(post,d)=>d.isAdmin;
   const deleteButton=(post,d,kind)=>removable(post,d)?`<button type="button" class="forum-delete" data-delete="${kind}" data-id="${post.id}">Delete</button>`:'';
-  const postActions=(post,d,kind,{editing=true}={})=>{
+  const postActions=(post,d,kind)=>{
+    if(newsPage && kind==='topic')return '';
     const report=d.canPost&&!d.topic.hidden&&!post.hidden?`<button type="button" data-report="${kind}" data-id="${post.id}">Report</button>`:'';
-    const edit=editing&&post.can_edit?`<button type="button" data-edit="${kind}" data-id="${post.id}">Edit ${kind==='topic'&&newsPage?'news':'post'}</button>`:'';
+    const edit=post.can_edit?`<button type="button" data-edit="${kind}" data-id="${post.id}">Edit post</button>`:'';
     let manage='';
-    if(editing&&d.isAdmin){
+    if(d.isAdmin){
       manage=kind==='topic'?'<button type="button" id="manage-topic-toggle" aria-expanded="false" aria-controls="topic-management">Manage</button>':
         `<button type="button" data-reply="${post.id}" data-hidden="${post.hidden?0:1}">${post.hidden?'Restore':'Hide'}</button>`;
       manage+=deleteButton(post,d,kind);
@@ -638,7 +639,6 @@
             if(!displayedArticle || fields.some(field=>displayedArticle[field]!==data.topic[field])){
               renderNewsArticle(root,data.topic,{rich,date,esc,back,releaseLink});
             }else document.title=data.topic.title+' | News | Dragon Ball OCG';
-            root.querySelector('.story-detail').insertAdjacentHTML('beforeend',`<div class="story-post-tools">${postActions(data.topic,data,'topic',{editing:false})}</div>`);
             root.insertAdjacentHTML('beforeend',`<section class="story-discussion" aria-labelledby="discussion-heading">${discussionHtml(data,params)}</section>`);
             bindDiscussion(data,params);
             return;
