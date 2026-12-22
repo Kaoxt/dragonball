@@ -47,7 +47,13 @@
     if(!url.searchParams.has('design') && current.searchParams.has('design'))url.searchParams.set('design',current.searchParams.get('design'));
     normalizeURL(url);
     event.preventDefault();
-    if(url.href!==current.href)history.pushState(null,'',url);
+    if(url.href!==current.href){
+      // An article opened from the archive should lead back to the same category.
+      let state=null;
+      if(newsPage&&current.hash==='#all-news'&&detail.test(url.pathname))state={fromNewsCategory:history.state?.newsCategory||'latest'};
+      if(newsPage&&url.hash==='#all-news'&&history.state?.fromNewsCategory)state={newsCategory:history.state.fromNewsCategory};
+      history.pushState(state,'',url);
+    }
     locationChanged();
   });
   const backIcon='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7M5 12h14"/></svg>';
@@ -58,7 +64,10 @@
     const match=post.body.match(/\[([^\]]+)\]\(https:\/\/dragonballocg\.com(\/(?:decks|cards|rulebook)\/)\)/);
     return match?`<a href="${esc(match[2])}">${esc(match[1])} <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3h6v6M10 14 21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg></a>`:'';
   };
-  const {render:rich, plainMentions, topicPreview}=window.DragonForumFormat;
+  const {render:rich, plainMentions, topicPreview, NEWS_CATEGORIES}=window.DragonForumFormat;
+  const newsField=(value='site-updates')=>`<label>News category<select name="newsCategory" required>
+    ${Object.entries(NEWS_CATEGORIES).map(([key,label])=>`<option value="${key}"${key===value?' selected':''}>${esc(label)}</option>`).join('')}
+  </select></label>`;
   function updatePreview(topic) {
     if (!document.head) return;
     const head=document.head;
@@ -187,13 +196,13 @@
     const panel=button.closest('article').querySelector('.forum-post-main,.news-comment-body');if(panel.querySelector('.forum-edit-form'))return;
     const body=panel.querySelector('.forum-rich');body.hidden=true;button.hidden=true;
     const form=document.createElement('form');form.className='issue-form forum-edit-form';
-    form.innerHTML=`${kind==='topic'?`<label class="forum-title-field">Title<input name="title" minlength="5" maxlength="160" required value="${esc(post.title)}"></label>`:''}<label>Message<textarea name="body" minlength="2" maxlength="10000" rows="8" required>${esc(post.body)}</textarea></label>${kind==='topic'&&d.isAdmin&&post.category_id===4?releaseField(post.github_release_url):''}${d.isAdmin&&!(kind==='topic'&&post.category_id===4)?'<label class="forum-hide-edit"><input type="checkbox" name="hideEdit">Hide edited note</label>':''}${status}<div class="issue-form-actions"><button type="button" data-cancel-edit>Cancel</button><button class="issue-primary">Save changes</button></div>`;
+    form.innerHTML=`${kind==='topic'?`<label class="forum-title-field">Title<input name="title" minlength="5" maxlength="160" required value="${esc(post.title)}"></label>`:''}<label>Message<textarea name="body" minlength="2" maxlength="10000" rows="8" required>${esc(post.body)}</textarea></label>${kind==='topic'&&d.isAdmin&&post.category_id===4?newsField(post.news_category ?? 'site-updates')+releaseField(post.github_release_url):''}${d.isAdmin&&!(kind==='topic'&&post.category_id===4)?'<label class="forum-hide-edit"><input type="checkbox" name="hideEdit">Hide edited note</label>':''}${status}<div class="issue-form-actions"><button type="button" data-cancel-edit>Cancel</button><button class="issue-primary">Save changes</button></div>`;
     body.after(form);openEditor(form);form.querySelector('[name=body]').focus();
     form.querySelector('[data-cancel-edit]').onclick=()=>{form.remove();body.hidden=false;button.hidden=false;focusPostActions(button);};
     bindPost(form,f=>({...f,hideEdit:f.hideEdit==='on',action:kind+'Edit',id:post.id}),async result=>{
       Object.assign(post,Object.fromEntries(new FormData(form)),{edited_at:result.edited_at});
       panel.querySelector('[data-edited-note]').innerHTML=editedNote(post,kind);
-      if(kind==='topic'&&d.isAdmin&&post.category_id===4){post.github_release_url=post.releaseUrl;panel.querySelector('[data-release-link]').innerHTML=releaseLink(post);}
+      if(kind==='topic'&&d.isAdmin&&post.category_id===4){post.news_category=post.newsCategory;post.github_release_url=post.releaseUrl;panel.querySelector('[data-release-link]').innerHTML=releaseLink(post);}
       body.innerHTML=rich(post.body);body.hidden=false;form.remove();button.hidden=false;
       if(kind==='topic'){updatePreview(post);root.querySelector('.forum-topic-name').textContent=post.title;if(!newsPage)root.querySelector('.forum-breadcrumbs [aria-current=page]').textContent=post.title;document.title=post.title+(newsPage?' | News':' | Forums')+' | Dragon Ball OCG';}
       const saved=document.createElement('p');saved.className='issue-note';saved.setAttribute('role','status');saved.textContent='Changes saved.';panel.querySelector('[data-edit-saved]')?.remove();saved.dataset.editSaved='1';body.after(saved);focusPostActions(button);
@@ -275,7 +284,7 @@
       const chooser=document.createElement('section');chooser.id='choose-topic-category';chooser.className='issue-card';chooser.innerHTML='<h2>Choose a category</h2><div class="forum-category-choices">'+d.categories.filter(c=>!c.archived&&(!c.read_only||d.isAdmin)).map(c=>`<a href="#list?category=${c.id}&new=1">${esc(c.name)}</a>`).join('')+'</div>';$('forum-list').before(chooser);return;
     }
 
-    const section=document.createElement('section');section.className='issue-card';section.innerHTML=`<form id="new-topic-form" class="issue-form"><h2>${newsPage?'Publish news':'New discussion'}</h2><input type="hidden" name="categoryId" value="${categoryId}"><label class="forum-title-field">Title<input name="title" minlength="5" maxlength="160" required placeholder="What would you like to discuss?"></label><label>Message<textarea name="body" minlength="2" maxlength="10000" rows="6" required></textarea></label>${d.isAdmin&&Number(categoryId)===4?releaseField():''}<p class="issue-note">${Number(categoryId)===4?'Announcements are visible to everyone. Only administrators can start topics here.':'Posts are public; keep passwords and API keys private.'}</p>${status}<div class="issue-form-actions"><button type="button" id="cancel-topic">Cancel</button><button class="issue-primary">Submit Post</button></div></form>`;
+    const section=document.createElement('section');section.className='issue-card';section.innerHTML=`<form id="new-topic-form" class="issue-form"><h2>${newsPage?'Publish news':'New discussion'}</h2><input type="hidden" name="categoryId" value="${categoryId}"><label class="forum-title-field">Title<input name="title" minlength="5" maxlength="160" required placeholder="What would you like to discuss?"></label><label>Message<textarea name="body" minlength="2" maxlength="10000" rows="6" required></textarea></label>${d.isAdmin&&Number(categoryId)===4?newsField()+releaseField():''}<p class="issue-note">${Number(categoryId)===4?'Announcements are visible to everyone. Only administrators can start topics here.':'Posts are public; keep passwords and API keys private.'}</p>${status}<div class="issue-form-actions"><button type="button" id="cancel-topic">Cancel</button><button class="issue-primary">Submit Post</button></div></form>`;
     $('forum-list').before(section);$('cancel-topic').onclick=()=>section.remove();openEditor($('new-topic-form'));section.querySelector('[name=title]').focus();
     bindPost($('new-topic-form'),f=>({...f,action:newsPage?'news':'topic'}),r=>{location.hash='topic/'+r.id;});
   }
@@ -546,7 +555,7 @@
       const plain=readable.replace(/!\[([^\]\n]*)\]\(\/api\/forum\/images\/[0-9a-f-]{36}\)/gi,'').replace(/\[([^\]]+)\]\(https?:[^)]+\)/g,'$1').replace(/[*+`>#]/g,'').trim();
       const excerpt=plain.replace(/\s+/g,' ').trim();
       const preview=excerpt.length>640?excerpt.slice(0,640).replace(/\s+\S*$/,'')+'…':excerpt;
-      return `<article class="release news-article news-post" id="news-${t.id}"><div class="news-entry-content"><div class="release-tag">Dragon Ball Online</div><h2><a href="/news/${t.id}">${esc(t.title)}</a></h2><div class="release-meta">${date(t.created_at)} · <a href="/forums/#member/${encodeURIComponent(t.member_id)}">${esc(t.author)}</a></div><div class="news-preview" data-summary>${leadImage?`<div class="forum-rich news-preview-image">${leadImage}</div>`:''}${plain?`<p class="release-summary">${esc(preview)}</p>`:''}</div><div class="forum-rich news-full" id="news-body-${t.id}" hidden>${articleBody}</div></div><div class="release-actions post-actions"><button type="button" class="read-more" data-expand aria-expanded="false" aria-controls="news-body-${t.id}"><span data-expand-label>Show More</span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m7 10 5 5 5-5"/></svg></button>${articleLink(t)}${releaseLink(t)}<a class="news-comment-link" href="/forums/topic/${t.id}?comments=1" aria-label="${t.reply_count} ${t.reply_count===1?'comment':'comments'} on ${esc(t.title)}" title="View comments"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg><span aria-hidden="true">${t.reply_count}</span></a></div></article>`;
+      return `<article class="release news-article news-post" id="news-${t.id}"><div class="news-entry-content"><div class="release-tag">Dragon Ball Online</div><h2><a href="/news/${t.id}">${esc(t.title)}</a></h2><div class="release-meta">${date(t.created_at)} · <span class="latest-category">${esc(NEWS_CATEGORIES[t.news_category] || NEWS_CATEGORIES['site-updates'])}</span></div><div class="news-preview" data-summary>${leadImage?`<div class="forum-rich news-preview-image">${leadImage}</div>`:''}${plain?`<p class="release-summary">${esc(preview)}</p>`:''}</div><div class="forum-rich news-full" id="news-body-${t.id}" hidden>${articleBody}</div></div><div class="release-actions post-actions"><button type="button" class="read-more" data-expand aria-expanded="false" aria-controls="news-body-${t.id}"><span data-expand-label>Show More</span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m7 10 5 5 5-5"/></svg></button>${articleLink(t)}${releaseLink(t)}<a class="news-comment-link" href="/forums/topic/${t.id}?comments=1" aria-label="${t.reply_count} ${t.reply_count===1?'comment':'comments'} on ${esc(t.title)}" title="View comments"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg><span aria-hidden="true">${t.reply_count}</span></a></div></article>`;
   };
   function newsView(d){
     root.innerHTML=`<div id="forum-list">${d.articles.map(newsArticle).join('')||'<p>No news posts yet.</p>'}</div>${d.hasMore?'<div class="news-load-more-wrap"><button type="button" id="more-news" class="news-load-more" aria-controls="forum-list">Load More</button></div><p id="news-load-status" class="sr-only" role="status"></p>':''}`;
@@ -635,7 +644,7 @@
               location.replace('/forums/topic/'+data.topic.id+'?reply='+encodeURIComponent(params.get('reply')));
               return;
             }
-            const fields=['title','body','author','member_id','created_at','category_id','github_release_url'];
+            const fields=['title','body','author','member_id','created_at','category_id','news_category','github_release_url'];
             if(!displayedArticle || fields.some(field=>displayedArticle[field]!==data.topic[field])){
               renderNewsArticle(root,data.topic,{rich,date,esc,back,releaseLink});
             }else document.title=data.topic.title+' | News | Dragon Ball OCG';

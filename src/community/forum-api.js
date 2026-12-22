@@ -2,9 +2,20 @@ import { canReviewReports, reportPage, reportPost, unreadReports, readReport } f
 import { unreadMessages, messageView, sendMessage } from './forum-messages.js';
 import { recordTopicView } from './topic-views.js';
 import { ANNOUNCEMENTS_ID, importLegacyNews } from './forum-news.js';
+import { NEWS_CATEGORIES } from '../../public/forum/format.js';
 import { postRecipients, mentionedMembers, mentionInsert, syncMentionVisibility, notifications, unreadNotifications } from './forum-mentions.js';
 import { limitForumWrites, forumHandle, forumInput, releaseUrl, IssueError, textField, id, page, requireAdmin, memberSelect, memberJoin, counts, selfMember, ensureMember, mayPost, validCategory } from './forum.js';
 const canEdit=(post,member,admin)=>admin||!!member&&!member.banned&&!post.hidden&&member.id===post.member_id&&Date.now()-Date.parse(post.created_at)<86400000;
+function newsCategory(value) {
+  if (typeof value !== 'string' || !Object.hasOwn(NEWS_CATEGORIES,value)) throw new IssueError('Choose a valid news category.');
+  return value;
+}
+function categoryForPost(value, categoryId, admin, previous) {
+  if (value === undefined) return categoryId === ANNOUNCEMENTS_ID ? previous ?? 'site-updates' : null;
+  requireAdmin(admin);
+  if (categoryId !== ANNOUNCEMENTS_ID) throw new IssueError('News categories are only available for Announcements.');
+  return newsCategory(value);
+}
 const protectCategory=c=>({...c,read_only:c.id===ANNOUNCEMENTS_ID?1:c.read_only});
 const categories = async db => (await db.prepare('SELECT * FROM forum_categories ORDER BY position,id').all()).results.map(protectCategory);
 const sections = async db => (await db.prepare('SELECT * FROM forum_sections ORDER BY position,id').all()).results;
@@ -62,7 +73,10 @@ export const onRequestGet = context => forumHandle(context,false,async({db,sessi
   const common={authenticated:!!session,isAdmin:admin,myMemberId:me?.id||null,canPost:!!session&&(!me?.banned||admin),announcementsCategoryId:ANNOUNCEMENTS_ID,postingOpen:!!(await db.prepare('SELECT posting_open FROM forum_settings WHERE id=1').first()).posting_open,sections:await sections(db)};
   if(view==='news'||view==='latestNews'){
     const newsPageSize=5,limit=view==='latestNews'?1:newsPageSize+1;
-    const articles=(await db.prepare(`${topicSelect} WHERE t.category_id=? AND t.hidden=0 ORDER BY t.created_at DESC,t.id DESC LIMIT ? OFFSET ?`).bind(ANNOUNCEMENTS_ID,limit,view==='latestNews'?0:(current-1)*newsPageSize).all()).results;
+    const filter=view==='news'&&q.has('newsCategory') ? [newsCategory(q.get('newsCategory'))] : [];
+    const articles=(await db.prepare(`${topicSelect} WHERE t.category_id=? AND t.hidden=0
+      ${filter.length?'AND t.news_category=?':''} ORDER BY t.created_at DESC,t.id DESC LIMIT ? OFFSET ?`)
+      .bind(ANNOUNCEMENTS_ID,...filter,limit,view==='latestNews'?0:(current-1)*newsPageSize).all()).results;
     if(view==='latestNews')return reply({article:articles[0]?{id:articles[0].id,title:articles[0].title,created_at:articles[0].created_at}:null});
     return reply({...common,categories:await categories(db),articles:articles.slice(0,newsPageSize),hasMore:articles.length>newsPageSize,page:current});
   }
@@ -230,7 +244,8 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
       const url=data.releaseUrl===undefined?target.github_release_url:releaseUrl(data.releaseUrl);
       if(data.releaseUrl!==undefined&&!admin)requireAdmin(admin);
       if(url&&target.category_id!==ANNOUNCEMENTS_ID)throw new IssueError('GitHub release links are only available for Announcements.');
-      statements.push(db.prepare('UPDATE forum_topics SET title=?,body=?,github_release_url=?,edited_at=? WHERE id=?').bind(title,body,url,editedAt,targetId));
+      const label=categoryForPost(data.newsCategory,target.category_id,admin,target.news_category);
+      statements.push(db.prepare('UPDATE forum_topics SET title=?,body=?,github_release_url=?,news_category=?,edited_at=? WHERE id=?').bind(title,body,url,label,editedAt,targetId));
     }
     else statements.push(db.prepare('UPDATE forum_replies SET body=?,edited_at=? WHERE id=?').bind(body,editedAt,targetId));
     const kind=isTopic?'topic':'reply';
@@ -287,7 +302,10 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
     } else if(action==='topicModerate'){
       for(const key of ['pinned','locked','hidden'])if(typeof data[key]!=='boolean')throw new IssueError('Invalid topic settings.');
       const category=id(data.categoryId);if(!await db.prepare('SELECT id FROM forum_categories WHERE id=?').bind(category).first())throw new IssueError('Category not found.');
-      const r=await db.prepare("UPDATE forum_topics SET pinned=?,locked=?,hidden=?,category_id=?,github_release_url=CASE WHEN ?=4 THEN github_release_url ELSE '' END WHERE id=?").bind(+data.pinned,+data.locked,+data.hidden,category,category,id(data.id)).run();
+      const r=await db.prepare(`UPDATE forum_topics SET pinned=?,locked=?,hidden=?,category_id=?,
+        github_release_url=CASE WHEN ?=4 THEN github_release_url ELSE '' END,
+        news_category=CASE WHEN ?=4 THEN COALESCE(news_category,'site-updates') END WHERE id=?`)
+        .bind(+data.pinned,+data.locked,+data.hidden,category,category,category,id(data.id)).run();
       if(!r.meta.changes)throw new IssueError('Discussion not found.',404);
     } else if(action==='replyModerate'){
       if(typeof data.hidden!=='boolean')throw new IssueError('Invalid visibility.');
@@ -318,7 +336,8 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
   if(action==='topic'){
     const category=await validCategory(db,data.categoryId,admin);
     if(githubUrl&&category!==ANNOUNCEMENTS_ID)throw new IssueError('GitHub release links are only available for Announcements.');
-    const insert=db.prepare(`INSERT INTO forum_topics(member_id,category_id,title,body,created_at,updated_at,github_release_url) SELECT ?,?,?,?,?,?,? WHERE (SELECT COUNT(*) FROM forum_topics WHERE member_id=? AND created_at>?)<10 AND EXISTS(SELECT 1 FROM forum_members WHERE id=? AND (banned=0 OR ?=1)) AND EXISTS(SELECT 1 FROM forum_settings WHERE posting_open=1 OR ?=1) AND EXISTS(SELECT 1 FROM forum_categories WHERE id=? AND archived=0 AND ((read_only=0 AND id!=4) OR ?=1))`).bind(member.id,category,title,body,now,now,githubUrl,member.id,since,member.id,+admin,+admin,category,+admin);
+    const label=categoryForPost(data.newsCategory,category,admin);
+    const insert=db.prepare(`INSERT INTO forum_topics(member_id,category_id,title,body,created_at,updated_at,github_release_url,news_category) SELECT ?,?,?,?,?,?,?,? WHERE (SELECT COUNT(*) FROM forum_topics WHERE member_id=? AND created_at>?)<10 AND EXISTS(SELECT 1 FROM forum_members WHERE id=? AND (banned=0 OR ?=1)) AND EXISTS(SELECT 1 FROM forum_settings WHERE posting_open=1 OR ?=1) AND EXISTS(SELECT 1 FROM forum_categories WHERE id=? AND archived=0 AND ((read_only=0 AND id!=4) OR ?=1))`).bind(member.id,category,title,body,now,now,githubUrl,label,member.id,since,member.id,+admin,+admin,category,+admin);
     const notification=mentionInsert(db,{kind:'topic',actorId:member.id,recipients,createdAt:now,newPost:true});
     const [result]=await db.batch([insert,...(notification?[notification]:[])]);
     if(!result.meta.changes)throw new IssueError('Unable to post: the forum settings changed or you reached the limit of 10 topics per day.',429);

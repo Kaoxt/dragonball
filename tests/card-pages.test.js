@@ -15,6 +15,19 @@ const assets = {fetch: async request => {
   return new Response(html, {headers:{'Content-Type':'text/html', 'X-Content-Type-Options':'nosniff', etag:'old-index'}});
 }};
 
+test('direct set links include exactly one matching booster logo before JavaScript runs',async()=>{
+ for (const set of promoDirectory(catalog).sets) {
+  const response=await cardPage(new Request('https://dragonballocg.com'+set.path),assets);
+  const body=await response.text();
+  const [logo,...others]=body.match(/<img id="collection-logo[^>]*>/g) || [];
+  assert.equal(others.length,0);
+  assert.ok(logo?.includes(`alt="${set.name}"`)&&!logo.includes('hidden'),set.name);
+  const path=logo.match(/src="([^"]+)"/)[1];
+  assert.ok(path.startsWith(`/assets/sets/${set.slug.replace(/-saga$/,'')}-booster-header.`));
+  assert.ok(readFileSync(new URL('../public'+path,import.meta.url)).length>0);
+ }
+});
+
 test('Fusion Saga has a working set URL with the published count and banner metadata',async()=>{
  const response=await cardPage(new Request('https://dragonballocg.com/cards/fusion-saga/'),assets);
  const body=await response.text();
@@ -219,7 +232,7 @@ test('GT sets show their covers in release order from the first published card',
   }
 });
 
-test('Baby and Super 17 use their horizontal banners on set pages and in sharing metadata', async () => {
+test('Baby and Super 17 keep their original horizontal banners in sharing metadata', async () => {
   for (const [name, slug, alias, banner] of [
     ['Baby Saga','baby-saga','Dragon Ball GT Baby Saga','/assets/sets/baby-saga-logo.png?v=c940697397dc'],
     ['Super 17 Saga','super-17-saga','Super Android 17 Saga','/assets/sets/super-17-saga-logo.webp?v=d084cc77dc65']
@@ -228,7 +241,7 @@ test('Baby and Super 17 use their horizontal banners on set pages and in sharing
     const bytes = readFileSync(new URL('../public'+url.pathname,import.meta.url));
     assert.equal(createHash('sha256').update(bytes).digest('hex').slice(0,12),url.searchParams.get('v'));
     const setPage = await (await cardPage(new Request(`${url.origin}/cards/${slug}/`),assets)).text();
-    assert.ok(setPage.includes(`id="collection-logo-gt" alt="${name}" src="${banner}"`));
+    assert.ok(setPage.includes(`id="collection-logo" alt="${name}" src="/assets/sets/${slug.replace(/-saga$/,'')}-booster-header.webp"`));
     assert.ok(setPage.includes(`property="og:image" content="${url.href}"`));
     assert.equal(catalogSets(gtChecklist(alias,1))[0].gtBanner,banner);
   }

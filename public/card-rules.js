@@ -12,11 +12,18 @@ const normalize = s => s.replace(/[’‘]/g,"'").replace(/[“”]/g,'"').repla
 const cache = new Map();
 const manual = text => ({op:'manual', text});
 
+// Older printings (including T-Rex Defense) omit the Defense Shield label.
+export const defenseShieldRule = /(?:^|\. )(?:Defense Shield: )?(?:When defending in Combat, )?Stops? the first (2 )?unstopped (physical or energy |energy or physical |physical |energy )?attacks?(?: performed)?(?: against (Gohan|you))?(?: (?:in|during|this|each) Combat)?(?:, or only the first if you declared a Tokui Waza)?(?:\.|$)/i;
+
 // Each rule must consume a whole clause. Unrecognized conditions remain explicit
 // table choices; a substring must never silently activate part of a different power.
 export function compileClause(input) {
   let text = normalize(input).replace(/[.]$/,'').trim().replace(/that opponent's/gi,"your opponent's"), m;
   if (!text) return [];
+  if (/^For this Combat, you cannot perform a Final Physical Attack, but you may discard a card from your hand to perform a physical attack$/i.test(text)) return [{op:'berserk'}];
+  if ((m=text.match(/^Stops? all (?:(physical|energy) )?attacks(?: against you| from an opponent| your opponent performs)? for the (?:rest|remainder) of (?:this )?Combat$/i)))
+    return [{op:'floatingStop',attackType:m[1]?.toLowerCase()||''}];
+  if (/^Your opponent cannot use Defense Shields for the rest of Combat$/i.test(text)) return [{op:'disableShields'}];
   if (/^Banish all cards in all discard piles$/i.test(text)) return [{op:'move',target:'either',from:'discard',to:'removed',amount:Number.MAX_SAFE_INTEGER}];
   if (/^(?:Then )?take the (?:top or bottom|bottom or top) card of your discard pile into your hand$/i.test(text)) {
     return [{op:'branch',text,options:['top','bottom'].map(edge=>({label:'Take the '+edge+' card',ops:[
@@ -153,6 +160,7 @@ export function compileCard(card) {
     else if((m=text.match(/^When you (?:play|put) (a Setup or Drill|an Ally)(?: into play)?,? (.+)$/i))){scope='onPlay';trigger={playFilter:m[1].replace(/^(?:a|an) /,''),triggerLimit:limit};text=m[2];}
     else if((m=text.match(/^When you (?:place|play) this card in play, immediately (.+)$/i)))text=m[1];
     if(/^Limit |^Endurance:? (?:\d+|X)$|^Sensei Deck(?: only)?$|^Starburst$/i.test(text))continue;
+    if(defenseShieldRule.test(text)){result.constants.push({text,index});continue;}
     if(/^(?:Heroes|Villains|Saiyan Heritage|Namekian Heritage) only$/i.test(text)){result.immediate.push(...compileClause(text));continue;}
     const passive=scope==='constants'||d.type==='Drill'&&scope==='immediate'&&!/^POWER:|^Once per|^You may/i.test(sentences[index]);
     if(passive||/^(?:While you control|Your (?:successful )?(?:physical |energy )?attacks (?:deal|do)|Your PUR |Your Main Personality's PUR |(?:All |Reduce |Prevent )[\s\S]*attacks? against you)/i.test(text)&&!/^Once per/i.test(sentences[index])&&!/this Combat|rest of|remainder of|next |this turn/i.test(text)){result.constants.push({text,index});continue;}

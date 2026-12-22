@@ -1,10 +1,10 @@
-import { storyImageSource } from './format.js';
+import { NEWS_CATEGORIES, storyImageSource } from './format.js';
 const art = '/assets/news/alternate/';
 const feedArticles = new WeakMap();
 
 export function articleInFeed(root, id) {
   const link = [...root.querySelectorAll('a.latest-story')].find(item => item.pathname === '/news/' + id);
-  return link && {article:feedArticles.get(link), thumbnail:link.querySelector('img')};
+  return link && {article:feedArticles.get(link), thumbnail:link.closest('.latest-feature')?.querySelector('img')};
 }
 
 function storyImage(article, upload, {sizes, lead = false, eager = lead, fallback = false, thumbnail}) {
@@ -37,68 +37,73 @@ function storyImage(article, upload, {sizes, lead = false, eager = lead, fallbac
   return picture;
 }
 
-function storyCard(article, {rich, date}, featured, lead = false, eager = lead) {
+const categoryLabel = article => NEWS_CATEGORIES[article.news_category] || NEWS_CATEGORIES['site-updates'];
+
+function storyCard(article, {rich, date}, layout, lead = false, eager = lead) {
   const parsed = document.createElement('template');
   parsed.innerHTML = rich(article.body);
   const upload = parsed.content.querySelector('.forum-post-image img');
-  const sizes = featured
-    ? '(min-width: 1001px) min(405px, 27vw), (min-width: 900px) and (orientation: landscape) 27vw, min(640px, 85vw)'
-    : 'auto, min(700px, 47vw)';
+  const sizes = layout === 'row' ? 'auto, min(232px, 30vw)' : layout === 'spotlight'
+    ? 'min(700px, 80vw)'
+    : '(min-width: 1001px) min(405px, 27vw), (min-width: 900px) and (orientation: landscape) 27vw, min(640px, 85vw)';
   const link = document.createElement('a');
   link.className = 'latest-story';
   link.href = '/news/' + article.id;
   const heading = document.createElement('h3');
   heading.textContent = article.title;
   feedArticles.set(link, article);
-  link.append(storyImage(article, upload, {sizes, lead, eager, fallback:true}));
+  const image = storyImage(article, upload, {sizes, lead, eager, fallback:true});
+  const card = document.createElement('article');
+  card.className = 'latest-feature';
+  let copy = card;
+  if (layout === 'row') {
+    card.classList.add('archive-row');
+    copy = document.createElement('div');
+    card.append(image, copy);
+  } else link.append(image);
   link.append(heading);
-  if (featured) {
-    const card = document.createElement('article');
-    card.className = 'latest-feature';
-    const meta = document.createElement('div');
-    meta.className = 'latest-story-meta';
-    const published = article.created_at ? new Date(article.created_at) : null;
-    if (published && Number.isFinite(published.getTime())) {
-      const time = document.createElement('time');
-      time.dateTime = published.toISOString();
-      time.textContent = date(article.created_at);
-      meta.append(time);
-      const age = Date.now() - published.getTime();
-      if (age >= 0 && age < 7 * 86400000) {
-        const badge = document.createElement('span');
-        badge.className = 'latest-new';
-        badge.textContent = 'New';
-        heading.append(' ', badge);
-      }
+  const meta = document.createElement('div');
+  meta.className = 'latest-story-meta';
+  const published = article.created_at ? new Date(article.created_at) : null;
+  if (published && Number.isFinite(published.getTime())) {
+    const time = document.createElement('time');
+    time.dateTime = published.toISOString();
+    time.textContent = date(article.created_at);
+    meta.append(time);
+    const age = Date.now() - published.getTime();
+    if (age >= 0 && age < 7 * 86400000) {
+      const badge = document.createElement('span');
+      badge.className = 'latest-new';
+      badge.textContent = 'New';
+      heading.append(' ', badge);
     }
-    if (article.author) {
-      const author = document.createElement('span');
-      author.className = 'latest-author';
-      author.textContent = article.author;
-      meta.append(author);
-    }
-    const comments = document.createElement('a');
-    const count = article.reply_count ?? 0;
-    comments.className = 'latest-comment-link';
-    comments.href = link.pathname + '?comments=1';
-    comments.textContent = count + (count === 1 ? ' Comment' : ' Comments');
-    comments.setAttribute('aria-label', comments.textContent + ' on ' + article.title);
-    meta.append(comments);
-    card.append(link, meta);
-    return card;
   }
-  return link;
+  const category = document.createElement('span');
+  category.className = 'latest-category';
+  category.textContent = categoryLabel(article);
+  const comments = document.createElement('a');
+  const count = article.reply_count ?? 0;
+  comments.className = 'latest-comment-link';
+  comments.href = link.pathname + '?comments=1';
+  const label = document.createElement('span');
+  label.textContent = count === 1 ? ' Comment' : ' Comments';
+  comments.append(String(count), label);
+  comments.setAttribute('aria-label', comments.textContent + ' on ' + article.title);
+  meta.append(category, comments);
+  copy.append(link, meta);
+  return card;
 }
 
 export function renderNewsArticle(root, article, {rich, date, esc, back, releaseLink}, thumbnail) {
   document.title = article.title + ' | News | Dragon Ball OCG';
   const release = releaseLink(article);
   const template = document.createElement('template');
-  template.innerHTML = `<nav class="story-navigation" aria-label="News navigation">${back('/', 'Latest News')}</nav>
+  const returnLink = history.state?.fromNewsCategory ? back('/#all-news', 'All News') : back('/', 'Latest News');
+  template.innerHTML = `<nav class="story-navigation" aria-label="News navigation">${returnLink}</nav>
     <article class="story-detail" aria-labelledby="story-title">
       <h1 id="story-title" class="story-headline" tabindex="-1">${esc(article.title)}</h1>
       <div class="story-byline"><time datetime="${esc(article.created_at)}">${date(article.created_at)}</time>
-        <a class="latest-author" href="/forums/#member/${encodeURIComponent(article.member_id)}">${esc(article.author)}</a></div>
+        <span class="latest-category">${esc(categoryLabel(article))}</span></div>
       <div class="story-body forum-rich">${rich(article.body)}</div>
       ${release ? `<div class="story-actions">${release}</div>` : ''}
     </article>`;
@@ -133,6 +138,16 @@ function bindCarousel(carousel, signal) {
   const previous = carousel.querySelector('.latest-prev');
   const next = carousel.querySelector('.latest-next');
   const cards = [...track.children];
+  const dots = carousel.querySelector('.archive-dots');
+  if (dots && cards.length > 1) {
+    cards.forEach((card, index) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.setAttribute('aria-label', 'Show featured story ' + (index + 1));
+      dot.onclick = () => track.scrollTo({left:stops[index]});
+      dots.append(dot);
+    });
+  }
   let stops = [];
   let active = 0;
 
@@ -141,6 +156,7 @@ function bindCarousel(carousel, signal) {
       Math.abs(stop - track.scrollLeft) < Math.abs(stops[nearest] - track.scrollLeft) ? i : nearest, 0);
     previous.disabled = active === 0;
     next.disabled = active >= stops.length - 1;
+    if (dots) [...dots.children].forEach((dot,i) => dot.setAttribute('aria-current', String(i === active)));
   }
   function measure() {
     const end = track.scrollWidth - track.clientWidth;
@@ -167,9 +183,9 @@ export function fillLatestStories(track, feed, helpers) {
   const articles = feed.slice(0, 5);
   const previous = [...track.querySelectorAll('a.latest-story')].map(link=>feedArticles.get(link));
   if (articles.length && articles.length === previous.length && articles.every((article,index) =>
-    previous[index] && ['id','body','title','created_at','author','reply_count'].every(key=>article[key] === previous[index][key]))) return;
+    previous[index] && ['id','body','title','created_at','news_category','reply_count'].every(key=>article[key] === previous[index][key]))) return;
   const wide = matchMedia('(min-width: 1001px), (min-width: 900px) and (orientation: landscape)').matches;
-  track.replaceChildren(...articles.map((article,index)=>storyCard(article, helpers, true, index === 0, index < (wide ? 3 : 2))));
+  track.replaceChildren(...articles.map((article,index)=>storyCard(article, helpers, 'home', index === 0, index < (wide ? 3 : 2))));
   if (!articles.length) track.textContent = 'No news posts yet.';
 }
 
@@ -186,37 +202,129 @@ export function renderAlternateNews(root, data, {home, archive, rich, date, api,
     return;
   }
 
-  root.innerHTML = '<header class="latest-archive-heading"><a href="#">‹ Latest News</a><h2>All News</h2></header><div class="latest-archive-grid"></div><button class="latest-more" type="button">Load More</button><p role="status" class="latest-status"></p>';
-  const grid = root.querySelector('.latest-archive-grid');
-  const more = root.querySelector('.latest-more');
-  const status = root.querySelector('.latest-status');
+  document.title = 'All News | Dragon Ball OCG';
+  root.innerHTML = `<section class="news-archive" aria-labelledby="archive-title">
+    <div class="latest-archive-heading">
+      <a href="/" aria-label="Back to Latest News"><span>Latest News</span></a>
+      <h2 id="archive-title" tabindex="-1">All News</h2>
+    </div>
+    <div class="latest-carousel archive-spotlight" role="group" aria-label="Featured news stories" aria-roledescription="carousel">
+      <button class="latest-prev" type="button" aria-label="Previous story" aria-controls="archive-track" hidden></button>
+      <div id="archive-track" class="latest-track"></div>
+      <button class="latest-next" type="button" aria-label="Next story" aria-controls="archive-track" hidden></button>
+      <div class="archive-dots" role="group" aria-label="Choose featured story"></div>
+    </div>
+    <div class="archive-tabs" role="tablist" aria-label="News categories"></div>
+    <div id="news-results" role="tabpanel" tabindex="0">
+      <div class="latest-archive-grid"></div>
+      <p class="latest-status" role="status"></p>
+      <button class="latest-more" type="button" hidden>More</button>
+    </div>
+  </section>`;
+  const featured = root.querySelector('.archive-spotlight');
+  if (data.articles.length) {
+    const track = featured.querySelector('.latest-track');
+    track.append(...data.articles.slice(0,3).map((article,i) =>
+      storyCard(article, {rich,date}, 'spotlight', i === 0)));
+    bindCarousel(featured, signal);
+  } else featured.remove();
+  bindArchiveList(root,data,{rich,date,api,signal});
+  root.querySelector('#archive-title').focus({preventScroll:true});
+  window.scrollTo(0,0);
+}
+
+// Category changes update only the list below the three featured stories.
+function bindArchiveList(root, data, {rich,date,api,signal}) {
+  const tabs = root.querySelector('.archive-tabs');
+  const panel = root.querySelector('#news-results');
+  const grid = panel.querySelector('.latest-archive-grid');
+  const more = panel.querySelector('.latest-more');
+  const status = panel.querySelector('.latest-status');
   const seen = new Set();
-  let page = data.page;
-  function append(batch) {
-    for (const article of batch.articles) {
-      if (seen.has(article.id)) continue;
-      seen.add(article.id);
-      grid.append(storyCard(article, {rich, date}, false));
-    }
-    page = batch.page;
-    more.hidden = !batch.hasMore;
+  let selected, page, request = 0;
+  for (const [key, name] of Object.entries({latest:'Latest', ...NEWS_CATEGORIES})) {
+    const tab = document.createElement('button');
+    tab.type = 'button';
+    tab.id = 'news-' + key;
+    tab.textContent = name;
+    tab.dataset.category = key;
+    tab.setAttribute('role','tab');
+    tab.setAttribute('aria-controls',panel.id);
+    tab.onclick = () => select(tab);
+    tabs.append(tab);
   }
-  append(data);
-  if (!seen.size) status.textContent = 'No news posts yet.';
-  more.onclick = async () => {
-    more.disabled = true;
-    status.textContent = 'Loading…';
-    try {
-      const batch = await api({view:'news', page:page + 1});
-      if (signal.aborted) return;
-      const previous = seen.size;
-      append(batch);
-      status.textContent = (seen.size - previous) + ' more stories loaded.';
-      grid.children[previous]?.focus({preventScroll:true});
-    } catch (error) {
-      status.textContent = error.message;
-    } finally {
-      more.disabled = false;
-    }
+  tabs.onkeydown = event => {
+    const items = [...tabs.children];
+    const i = items.indexOf(event.target);
+    const next = {ArrowLeft:i-1, ArrowRight:i+1, Home:0, End:items.length-1}[event.key];
+    if (!Number.isInteger(next)) return;
+    event.preventDefault();
+    const tab = items[(next+items.length)%items.length];
+    tab.focus();
+    select(tab);
   };
+
+  function select(tab) {
+    if (tab === selected) return;
+    selected = tab;
+    for (const item of tabs.children) {
+      item.tabIndex = item === tab ? 0 : -1;
+      item.setAttribute('aria-selected',String(item === tab));
+    }
+    panel.setAttribute('aria-labelledby',tab.id);
+    history.replaceState({...history.state,newsCategory:tab.dataset.category}, '');
+    seen.clear();
+    grid.replaceChildren();
+    page = 0;
+    loadPage();
+  }
+
+  async function loadPage() {
+    const current = ++request;
+    const filter = selected.dataset.category;
+    const latest = filter === 'latest';
+    const previous = seen.size;
+    more.disabled = true;
+    more.hidden = !page;
+    panel.setAttribute('aria-busy','true');
+    status.textContent = 'Loading stories…';
+    try {
+      // Reuse the homepage read when it already contains the whole archive.
+      // For longer archives the server filters before applying the page limit.
+      let batch;
+      if (!page && latest) batch = data;
+      else if (!data.hasMore && !page) {
+        batch = {articles:data.articles.filter(article => (article.news_category || 'site-updates') === filter)};
+      } else {
+        batch = await api({view:'news', page:page+1, ...(!latest ? {newsCategory:filter} : {})},undefined,{reuse:true});
+      }
+      if (signal.aborted || current !== request) return;
+      for (const article of batch.articles) {
+        if (seen.has(article.id)) continue;
+        seen.add(article.id);
+        grid.append(storyCard(article,{rich,date},'row'));
+      }
+      page = batch.page || 1;
+      more.textContent = 'More';
+      more.hidden = !batch.hasMore;
+      status.textContent = !seen.size ? (latest ? 'No news posts yet.' : 'No stories in this category yet.') : '';
+      if (previous) {
+        const added = seen.size - previous;
+        status.textContent = added + (added === 1 ? ' more story loaded.' : ' more stories loaded.');
+        grid.children[previous]?.querySelector('a.latest-story').focus({preventScroll:true});
+      }
+    } catch (error) {
+      if (signal.aborted || current !== request) return;
+      status.textContent = error.message;
+      more.textContent = 'Try again';
+      more.hidden = false;
+    } finally {
+      if (!signal.aborted && current === request) {
+        panel.removeAttribute('aria-busy');
+        more.disabled = false;
+      }
+    }
+  }
+  more.onclick = loadPage;
+  select([...tabs.children].find(tab=>tab.dataset.category === history.state?.newsCategory) || tabs.firstElementChild);
 }

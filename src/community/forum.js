@@ -49,6 +49,17 @@ export async function forumDb(env) {
     }
     await db.prepare('CREATE INDEX IF NOT EXISTS forum_categories_section ON forum_categories(section_id,position,id)').run();
     const columns=await db.prepare('PRAGMA table_info(forum_topics)').all();
+    if(!columns.results.some(c=>c.name==='news_category')){
+      // Classify existing Announcements once. Leave forum topics and any later
+      // editorial changes alone, including when the worker starts again.
+      await db.batch([
+        db.prepare('ALTER TABLE forum_topics ADD COLUMN news_category TEXT'),
+        db.prepare(`UPDATE forum_topics SET news_category=CASE
+          WHEN lower(title) IN ('saiyan saga, a new look','saiyan saga, a new look.','dragon ball z and gt sets are now complete!')
+          THEN 'game-design' ELSE 'site-updates' END WHERE category_id=4`)
+      ]);
+    }
+    await db.prepare('CREATE INDEX IF NOT EXISTS forum_topics_news_category ON forum_topics(category_id,hidden,news_category,created_at DESC,id DESC)').run();
     if(!columns.results.some(c=>c.name==='view_count'))await db.prepare('ALTER TABLE forum_topics ADD COLUMN view_count INTEGER NOT NULL DEFAULT 0').run();
     if(!columns.results.some(c=>c.name==='github_release_url')){
       try{await db.prepare("ALTER TABLE forum_topics ADD COLUMN github_release_url TEXT NOT NULL DEFAULT ''").run();}

@@ -1,6 +1,6 @@
-import {cardRules} from './card-rules.js';
+import {cardRules} from './card-rules.js?v=20261221-final-physical';
 import {requiresFusion} from './decks/eligibility.js';
-import {runCardEffectJob, afterCardAttack, captureDragonBall, cardPurBonus, ballEffect} from './card-effects.js?v=20261209-availability';
+import {runCardEffectJob, afterCardAttack, captureDragonBall, cardPurBonus, ballEffect} from './card-effects.js?v=20261221-final-physical';
 import {
   catalog
 } from './cards/catalog.js';
@@ -471,7 +471,7 @@ export function enqueuePower(g, job) {
     context: job.context || {}
   });
 }
-export function resolvePowerChoice(g, seat, a) {
+export function takePowerChoice(g, seat, a) {
   const q = g.pendingPower;
   require(q && q.id === a.id && q.seat === seat, 'This power choice is no longer yours to resolve.');
   require(Array.isArray(a.values) && new Set(a.values).size === a.values.length && a.values.length >= q.min &&
@@ -481,7 +481,10 @@ export function resolvePowerChoice(g, seat, a) {
     .values.length, 'Choose cards with different titles.');
   q.job.answers[q.key] = a.values;
   delete g.pendingPower;
-  drainPowers(g, q.job);
+  return q.job;
+}
+export function resolvePowerChoice(g, seat, a) {
+  drainPowers(g, takePowerChoice(g, seat, a));
 }
 export function publicPowerChoice(g, seat) {
   const q = g.pendingPower;

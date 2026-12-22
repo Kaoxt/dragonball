@@ -4,7 +4,7 @@ import {cardViewImage} from './card-view.js';
 import {cardTypeLabel} from './card-types.js';
 import {catalog} from './catalog.js';
 import {cardPath,setPath,promoCategory,comparePromoCategories} from './card-links.js?v=20261213-ffd443f5';
-import {setDirectoryHTML} from './set-directory.js?v=20261214-gt-promos';
+import {setDirectoryHTML,setHeader} from './set-directory.js?v=20261221-booster-headers';
 const $=id=>document.getElementById(id);
 const normalize=value=>value.toLocaleLowerCase().replace(/[’']/g,'');
 const promos=promoDirectory(catalog);
@@ -62,35 +62,19 @@ function renderPagination(pageCount){
   if(currentPage<pageCount)addLink('Next',currentPage+1,'Next page');else addDisabled('Next');
  }
 }
-// Show each set's wordmark only when that set is selected.
-const collectionBranding = {
- 'kid buu saga': {image:'/assets/sets/kid-buu-saga-logo.png?v=20261205-approved-banner', name:'Kid Buu Saga', element:'collection-logo-kid-buu'},
- 'fusion saga': {image:'/assets/sets/fusion-saga-logo.png?v=20261204-approved-emblem', name:'Fusion Saga', element:'collection-logo-fusion'},
- 'majin buu saga': {image:'/assets/sets/majin-buu-saga-logo.png?v=6bd22b7168af', name:'Majin Buu Saga', element:'collection-logo-majin-buu'},
- 'saiyan saga': {image:'/assets/sets/saiyan-saga-logo-brushed-blue.webp?v=20261026-set-banners', name:'Saiyan Saga', element:'collection-logo'},
- 'frieza saga': {image:'/assets/sets/frieza-saga-logo-brushed-green.webp?v=20261026-set-banners', name:'Frieza Saga', element:'collection-logo-frieza'},
- 'trunks saga': {image:'/assets/sets/trunks-saga-logo-brushed-purple.webp?v=20261026-set-banners', name:'Trunks Saga', element:'collection-logo-trunks'},
- 'androids saga': {image:'/assets/sets/androids-saga-logo-brushed-crimson.webp?v=20261205-androids', name:'Androids Saga', element:'collection-logo-android'},
- 'cell saga': {image:'/assets/sets/cell-saga-logo-brushed-blue.png?v=20261028-cell-banner', name:'Cell Saga', element:'collection-logo-cell'},
- 'cell games saga': {image:'/assets/sets/cell-games-saga-logo-brushed-green.webp?v=20261104-cell-games-banner', name:'Cell Games Saga', element:'collection-logo-cell-games'},
- 'world games saga': {image:'/assets/sets/world-games-saga-logo-brushed-blue-spaced.svg?v=20261107-world-games-spaced', name:'World Games Saga', element:'collection-logo-world-games'},
- 'babidi saga': {image:'/assets/sets/babidi-saga-logo-brushed-gold.png?v=20261125-shadow-border', name:'Babidi Saga', element:'collection-logo-babidi'}
-};
 function renderCollectionBrand(){
- const selected=activeSet;
- let visibleBrands=0;
- for(const [key,brand] of Object.entries(collectionBranding)){
-  const logo=$(brand.element);
-  logo.hidden=!selected || selected.toLowerCase()!==key;
-  if(!logo.hidden){logo.src=brand.image;logo.alt=brand.name;visibleBrands++;}
+ const selected=collections.find(set=>set.name===activeSet) || collections.find(set=>set.name===promos.parentOf(activeSet));
+ const header=setHeader(selected);
+ const logo=$('collection-logo');
+ if(header){
+  logo.className=header.className;
+  logo.alt=header.alt;
+  if(logo.getAttribute('src')!==header.src)logo.src=header.src;
  }
- const gtBanner=collections.find(set=>set.name===selected)?.gtBanner;
- const gtLogo=$('collection-logo-gt');
- gtLogo.hidden=!gtBanner;
- if(gtBanner){gtLogo.src=gtBanner;gtLogo.alt=selected;}
+ logo.hidden=!header;
  const title=$('collection-name');
- title.hidden=!selected || visibleBrands>0 || !!gtBanner;
- title.textContent=selected;
+ title.hidden=!activeSet || !!header;
+ title.textContent=activeSet;
 }
 function render(){
  renderCollectionBrand();
