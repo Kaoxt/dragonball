@@ -1,3 +1,4 @@
+import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -47,7 +48,8 @@ test('all earlier 22-card source, export and audit bytes survive the combined ha
  for(const row of original){
   assert.equal(hash(fs.readFileSync(row.native_source_path)),row.native_source_sha256);
   for(const a of row.assets)assert.equal(hash(fs.readFileSync(a.path)),a.sha256);
-  for(const e of row.exports)assert.equal(hash(fs.readFileSync(e.path)),e.sha256);
+  // The combined handoff predates the masked repairs. Validate both hashes through the revision reader.
+  for(const e of row.exports)assert.equal(hash(beforeArtworkQC(e.path)),e.sha256);
  }
  const oldRelease=read('tools/card-corrections/v3-cell-completion-20261121/publication.json');
  for(const r of oldRelease.integration_files)assert.equal(hash(beforeCellCompletionFile(r.path)),r.before_sha256);

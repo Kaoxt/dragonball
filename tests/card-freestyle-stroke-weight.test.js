@@ -1,3 +1,4 @@
+import {catalog as currentCatalog} from '../public/cards/catalog.js';
 import {beforeArtworkQC} from './helpers/pre-artwork-qc.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -63,7 +64,11 @@ test('symbol-only revisions retain the exact custom Ultra Rare masks',()=>{
  for(const m of profiles.masks){
   const c=catalog.find(c=>c.id===m.id);
   assert.equal(c.image,m.image_after);
-  assert.equal(ultraRareMask(c),m.path.replace(/^public/,''));
+  // Keep the release URL check above. The live selector only accepts the current art revision.
+  const current=currentCatalog.find(card=>card.id===m.id);
+  assert.equal(current.image.split('?')[0],c.image.split('?')[0]);
+  assert.equal(ultraRareMask(current),m.path.replace(/^public/,''));
+  assert.equal(ultraRareMask({...current,image:current.image+'-stale'}),'/card-effects/ultra-rare/generic-v3.svg');
   assert.equal(hash(fs.readFileSync(m.path)),m.sha256);
   assert.ok(m.artwork_pixels_unchanged);
   original=original.replace(m.image_after,m.image_before);
