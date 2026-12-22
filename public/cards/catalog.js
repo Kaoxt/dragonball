@@ -27207,8 +27207,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rules": "Majin only. POWER: Use when you stop an energy attack. Raise your MP to its highest stage. Draw a card.",
     "templateVersion": 3,
-    "image": "/assets/cards/babidi-062-majin-power-deflection.webp?v=1028391f5421",
-    "downloadImage": "/assets/cards/downloads/babidi-062-majin-power-deflection.webp?v=a548e8969cca"
+    "image": "/assets/cards/babidi-062-majin-power-deflection.webp?v=29c87b0dfb26",
+    "downloadImage": "/assets/cards/downloads/babidi-062-majin-power-deflection.webp?v=8514e9eab3e5"
   },
   {
     "id": "babidi-063-majin-power-drill",
@@ -27631,8 +27631,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rules": "Endurance X. X = your MP’s PUR - 1. Stops a physical attack. For this Combat, you need not banish cards when using their Endurance. Banish after use.",
     "templateVersion": 3,
-    "image": "/assets/cards/babidi-075-orange-high-block.webp?v=047930107c18",
-    "downloadImage": "/assets/cards/downloads/babidi-075-orange-high-block.webp?v=28931b80802c"
+    "image": "/assets/cards/babidi-075-orange-high-block.webp?v=bf4f7aa6e72e",
+    "downloadImage": "/assets/cards/downloads/babidi-075-orange-high-block.webp?v=88ebcc965d8c"
   },
   {
     "id": "babidi-076-orange-body-kick",
@@ -27797,8 +27797,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rules": "Once per Combat, you may discard a card from your hand and pay 2 MP stages to perform a physical attack. DAMAGE: AT +3 stages. If your opponent’s anger is 0 when you use this Drill, gain 2 stages.",
     "templateVersion": 3,
-    "image": "/assets/cards/babidi-083-red-physical-drill.webp?v=75ba06e8dcb3",
-    "downloadImage": "/assets/cards/downloads/babidi-083-red-physical-drill.webp?v=b1560b8cedad"
+    "image": "/assets/cards/babidi-083-red-physical-drill.webp?v=c694539e04a7",
+    "downloadImage": "/assets/cards/downloads/babidi-083-red-physical-drill.webp?v=bb310e63c1a4"
   },
   {
     "id": "babidi-084-splash-damage-drill",
@@ -27832,8 +27832,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rules": "When entering Combat, you may banish 4 Uncommons from your discard pile. If you do, your MP gains 2 stages at the start of each of your “Attacker Attacks” phases this Combat.",
     "templateVersion": 3,
-    "image": "/assets/cards/babidi-085-surprising-strength-drill.webp?v=fa712b806e5a",
-    "downloadImage": "/assets/cards/downloads/babidi-085-surprising-strength-drill.webp?v=53b661a5a04d"
+    "image": "/assets/cards/babidi-085-surprising-strength-drill.webp?v=67898cedf0eb",
+    "downloadImage": "/assets/cards/downloads/babidi-085-surprising-strength-drill.webp?v=a33c19f37fdf"
   },
   {
     "id": "babidi-086-red-tilted-punch",
@@ -30060,8 +30060,8 @@ export const catalog = [
     "crd": "Restricted List: gains Limit 1 per deck.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-102-initiative.webp?v=f07f4593cdae",
-    "downloadImage": "/assets/cards/downloads/babidi-102-initiative.webp?v=b9534b8da847"
+    "image": "/assets/cards/babidi-102-initiative.webp?v=fa1934c47a25",
+    "downloadImage": "/assets/cards/downloads/babidi-102-initiative.webp?v=deb243634dc4"
   },
   {
     "id": "babidi-103-m",
@@ -30782,8 +30782,8 @@ export const catalog = [
     "crd": "No card-specific erratum found in supplied Expanded CRD.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-p4-goku-s-energy-explosion.webp?v=eaa11d132e61",
-    "downloadImage": "/assets/cards/downloads/babidi-p4-goku-s-energy-explosion.webp?v=2ca931f43b4d"
+    "image": "/assets/cards/babidi-p4-goku-s-energy-explosion.webp?v=52e95735e003",
+    "downloadImage": "/assets/cards/downloads/babidi-p4-goku-s-energy-explosion.webp?v=a3c2e6dff929"
   },
   {
     "id": "babidi-p5-jewel",
@@ -30962,8 +30962,8 @@ export const catalog = [
     "sourceNumber": "Preview 2",
     "subset": "Majin Buu Saga preview distributed with Babidi",
     "promoCategory": "Majin Buu Saga Previews",
-    "image": "/assets/cards/babidi-pre2-saiyan-escape.webp?v=bebc7de468d9",
-    "downloadImage": "/assets/cards/downloads/babidi-pre2-saiyan-escape.webp?v=4ee474aa4691"
+    "image": "/assets/cards/babidi-pre2-saiyan-escape.webp?v=79137589763c",
+    "downloadImage": "/assets/cards/downloads/babidi-pre2-saiyan-escape.webp?v=0cf1b97816c5"
   },
   {
     "id": "babidi-pre3-blue-buu-blast",
@@ -31241,8 +31241,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-059-blue-stomach-smash.webp?v=e273bf7ff94d",
-    "downloadImage": "/assets/cards/downloads/majin-buu-059-blue-stomach-smash.webp?v=08a3516927e0"
+    "image": "/assets/cards/majin-buu-059-blue-stomach-smash.webp?v=e6afaef79e7a",
+    "downloadImage": "/assets/cards/downloads/majin-buu-059-blue-stomach-smash.webp?v=cd99f75fce2e"
   },
   {
     "id": "majin-buu-060-blue-upward-block",
@@ -31258,8 +31258,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-060-blue-upward-block.webp?v=fb6a93328ea3",
-    "downloadImage": "/assets/cards/downloads/majin-buu-060-blue-upward-block.webp?v=1f449462da82"
+    "image": "/assets/cards/majin-buu-060-blue-upward-block.webp?v=3c04086cbd65",
+    "downloadImage": "/assets/cards/downloads/majin-buu-060-blue-upward-block.webp?v=2ddefd69407a"
   },
   {
     "id": "majin-buu-061-city-ablaze",
@@ -31446,8 +31446,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-071-heroic-kamehameha.webp?v=d125619d4992",
-    "downloadImage": "/assets/cards/downloads/majin-buu-071-heroic-kamehameha.webp?v=a33acadea85b"
+    "image": "/assets/cards/majin-buu-071-heroic-kamehameha.webp?v=c7bc21b6d544",
+    "downloadImage": "/assets/cards/downloads/majin-buu-071-heroic-kamehameha.webp?v=fe0d4a1b2892"
   },
   {
     "id": "majin-buu-072-krillin-z-warrior",
@@ -32448,8 +32448,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-126-black-style-mastery.webp?v=99e7e52c5589",
-    "downloadImage": "/assets/cards/downloads/majin-buu-126-black-style-mastery.webp?v=ff0e8070c562"
+    "image": "/assets/cards/majin-buu-126-black-style-mastery.webp?v=d39955cfa738",
+    "downloadImage": "/assets/cards/downloads/majin-buu-126-black-style-mastery.webp?v=836cf5edce5d"
   },
   {
     "id": "majin-buu-127-blue-electrical-gunk",
@@ -32753,8 +32753,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-142-orange-style-mastery.webp?v=376d2bf1f19d",
-    "downloadImage": "/assets/cards/downloads/majin-buu-142-orange-style-mastery.webp?v=faed69b4b75c"
+    "image": "/assets/cards/majin-buu-142-orange-style-mastery.webp?v=6f763fd24ea5",
+    "downloadImage": "/assets/cards/downloads/majin-buu-142-orange-style-mastery.webp?v=7cbc43c08302"
   },
   {
     "id": "majin-buu-143-red-cross-punch",
@@ -34846,8 +34846,8 @@ export const catalog = [
     "height": 1484,
     "promoCategory": "Majin Buu Saga Promos",
     "originalHeadshotCharacter": "Majin Buu",
-    "image": "/assets/cards/majin-buu-p8-gokus-face-break.webp?v=b2231cc82916",
-    "downloadImage": "/assets/cards/downloads/majin-buu-p8-gokus-face-break.webp?v=a60783b29ead"
+    "image": "/assets/cards/majin-buu-p8-gokus-face-break.webp?v=11ce5603d82c",
+    "downloadImage": "/assets/cards/downloads/majin-buu-p8-gokus-face-break.webp?v=c7763379496d"
   },
   {
     "id": "majin-buu-p9-releasing-untapped-potential",
@@ -35067,8 +35067,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-004-blue-knockdown.webp?v=53bc829b4472",
-    "downloadImage": "/assets/cards/downloads/fusion-004-blue-knockdown.webp?v=786b68e69198"
+    "image": "/assets/cards/fusion-004-blue-knockdown.webp?v=8ca07e5e2ea5",
+    "downloadImage": "/assets/cards/downloads/fusion-004-blue-knockdown.webp?v=9e6b947ce74e"
   },
   {
     "id": "fusion-005-determination-drill",
@@ -35462,8 +35462,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-026-underdog-drop-kick.webp?v=d313c2df8881",
-    "downloadImage": "/assets/cards/downloads/fusion-026-underdog-drop-kick.webp?v=b5b954f3ac67"
+    "image": "/assets/cards/fusion-026-underdog-drop-kick.webp?v=8322870522c0",
+    "downloadImage": "/assets/cards/downloads/fusion-026-underdog-drop-kick.webp?v=e8ec4369f410"
   },
   {
     "id": "fusion-027-up-close-and-personal",
@@ -35552,8 +35552,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-031-vegito-s-uppercut.webp?v=9617278a9501",
-    "downloadImage": "/assets/cards/downloads/fusion-031-vegito-s-uppercut.webp?v=214f9e9da571"
+    "image": "/assets/cards/fusion-031-vegito-s-uppercut.webp?v=efd12d8052af",
+    "downloadImage": "/assets/cards/downloads/fusion-031-vegito-s-uppercut.webp?v=3f863af12820"
   },
   {
     "id": "fusion-032-advanced-basics",
@@ -35660,8 +35660,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-037-black-karmic-strike.webp?v=ac572e89af25",
-    "downloadImage": "/assets/cards/downloads/fusion-037-black-karmic-strike.webp?v=0c2a2c7bba7a"
+    "image": "/assets/cards/fusion-037-black-karmic-strike.webp?v=3da753b2a1c7",
+    "downloadImage": "/assets/cards/downloads/fusion-037-black-karmic-strike.webp?v=e0bf34f8822b"
   },
   {
     "id": "fusion-038-black-protection-orb",
@@ -35678,8 +35678,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-038-black-protection-orb.webp?v=8b45790c582a",
-    "downloadImage": "/assets/cards/downloads/fusion-038-black-protection-orb.webp?v=d40a49c70c53"
+    "image": "/assets/cards/fusion-038-black-protection-orb.webp?v=8cb3ebee9e6d",
+    "downloadImage": "/assets/cards/downloads/fusion-038-black-protection-orb.webp?v=76d772b4ef22"
   },
   {
     "id": "fusion-039-black-restraint",
@@ -35804,8 +35804,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-045-blue-longshot.webp?v=e8db55a6a2cf",
-    "downloadImage": "/assets/cards/downloads/fusion-045-blue-longshot.webp?v=8b2447951380"
+    "image": "/assets/cards/fusion-045-blue-longshot.webp?v=0282e5f1898a",
+    "downloadImage": "/assets/cards/downloads/fusion-045-blue-longshot.webp?v=f4163539e444"
   },
   {
     "id": "fusion-046-blue-multi-jab",
@@ -36358,8 +36358,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-074-red-physical-fortification.webp?v=15d8018fe73b",
-    "downloadImage": "/assets/cards/downloads/fusion-074-red-physical-fortification.webp?v=968ac7c7e4c8"
+    "image": "/assets/cards/fusion-074-red-physical-fortification.webp?v=de2817e02625",
+    "downloadImage": "/assets/cards/downloads/fusion-074-red-physical-fortification.webp?v=cef4635ec7e3"
   },
   {
     "id": "fusion-075-red-rapid-deflection",
@@ -37067,8 +37067,8 @@ export const catalog = [
       9650000,
       0
     ],
-    "image": "/assets/cards/fusion-106-majin-buu-gotenks-absorbed.webp?v=59106b3016ae",
-    "downloadImage": "/assets/cards/downloads/fusion-106-majin-buu-gotenks-absorbed.webp?v=efecf783a0dc"
+    "image": "/assets/cards/fusion-106-majin-buu-gotenks-absorbed.webp?v=8a153dcda337",
+    "downloadImage": "/assets/cards/downloads/fusion-106-majin-buu-gotenks-absorbed.webp?v=765640cb5277"
   },
   {
     "id": "fusion-107-majin-buus-energy-spray",
@@ -37173,8 +37173,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-111-majin-thrust.webp?v=c797297eed36",
-    "downloadImage": "/assets/cards/downloads/fusion-111-majin-thrust.webp?v=d32db04a0966"
+    "image": "/assets/cards/fusion-111-majin-thrust.webp?v=9d394224158d",
+    "downloadImage": "/assets/cards/downloads/fusion-111-majin-thrust.webp?v=591c4f2a2112"
   },
   {
     "id": "fusion-112-namekian-door-explosion",
@@ -37263,8 +37263,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-116-red-leverage-blast.webp?v=78dd3d57fe47",
-    "downloadImage": "/assets/cards/downloads/fusion-116-red-leverage-blast.webp?v=3ade4fd48309"
+    "image": "/assets/cards/fusion-116-red-leverage-blast.webp?v=866d9c101ddf",
+    "downloadImage": "/assets/cards/downloads/fusion-116-red-leverage-blast.webp?v=495cb915bc87"
   },
   {
     "id": "fusion-117-red-mouth-cannon",
@@ -37568,8 +37568,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Fusion Saga Promos",
-    "image": "/assets/cards/fusion-p5-locked-on.webp?v=e1fcf642b588",
-    "downloadImage": "/assets/cards/downloads/fusion-p5-locked-on.webp?v=34f1ae0e09e8"
+    "image": "/assets/cards/fusion-p5-locked-on.webp?v=57278f7ee1cb",
+    "downloadImage": "/assets/cards/downloads/fusion-p5-locked-on.webp?v=829895704703"
   },
   {
     "id": "fusion-p6-orange-blitzkrieg",
@@ -41490,8 +41490,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-saga-previews-02-surrounded.webp?v=7873cb76c2a5",
-    "downloadImage": "/assets/cards/downloads/fusion-saga-previews-02-surrounded.webp?v=b0025b99a40f",
+    "image": "/assets/cards/fusion-saga-previews-02-surrounded.webp?v=79c967f949cd",
+    "downloadImage": "/assets/cards/downloads/fusion-saga-previews-02-surrounded.webp?v=c846093c5929",
     "rarityStars": 1
   },
   {
