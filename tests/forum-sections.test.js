@@ -62,14 +62,23 @@ test('admin exposes section creation, section editing, and forum assignment with
 test('post and profile badges represent each author’s member group', async () => {
  const topic={id:5,member_id:'one',author:'One',member_group:'Administrator',title:'Roles',category_id:1,created_at:'2026-11-02',body:'Topic'};
  const reply={id:7,member_id:'two',author:'Two',member_group:'Member',created_at:'2026-11-03',body:'Reply'};
- const detail=await render('#topic/5',{topic,replies:[reply]});
+ const moderator={...reply,id:8,member_id:'three',author:'Three',member_group:'Moderator'};
+ const detail=await render('#topic/5',{topic,replies:[reply,moderator]});
  const badges=[...detail.html.matchAll(/<aside class="forum-post-author">([\s\S]*?)<\/aside>/g)];
- assert.equal(badges.length,2);
- assert.match(badges[0][1],/forum-author-stats[\s\S]*administrator\.webp" alt="Administrator"/);
- assert.match(badges[1][1],/forum-author-stats[\s\S]*member\.webp" alt="Member"/);
- for (const member of [topic,reply]) {
+ assert.equal(badges.length,3);
+ for (const [index,member] of [topic,reply,moderator].entries()) {
+   const asset=member.member_group.toLowerCase()+'.webp';
+   const image=fs.readFileSync(new URL('../public/assets/news/forum-badges/'+asset,import.meta.url));
+   assert.equal(image.toString('ascii',12,16),'VP8L');
+   const width=1+(image.readUInt16LE(21)&0x3fff);
+   const height=1+((image.readUInt32LE(21)>>>14)&0x3fff);
+   assert.equal(height,138);
+   const badge=badges[index][1].match(/<img class="forum-role-badge"[^>]+>/)[0];
+   assert.ok(badges[index][1].indexOf(badge)>badges[index][1].indexOf('forum-author-stats'));
+   assert.ok(badge.includes('/assets/news/forum-badges/'+asset));
+   assert.ok(badge.includes(`alt="${member.member_group}" width="${width}" height="${height}"`));
    const profile=await render('#member/'+member.member_id,{member,isAdmin:true});
-   assert.ok(profile.html.includes('alt="'+member.member_group+'"'));
+   assert.ok(profile.html.includes(badge));
    assert.doesNotMatch(profile.html,/<dt>Member group<\/dt>/);
  }
 });
