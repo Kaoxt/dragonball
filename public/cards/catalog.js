@@ -50158,8 +50158,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-079-saiyan-anchored-clamp.webp?v=82a2dcda33ba",
-    "downloadImage": "/assets/cards/downloads/baby-079-saiyan-anchored-clamp.webp?v=bc851a70d819",
+    "image": "/assets/cards/baby-079-saiyan-anchored-clamp.webp?v=2eb3e5cdf7ae",
+    "downloadImage": "/assets/cards/downloads/baby-079-saiyan-anchored-clamp.webp?v=3e50ff85fd57",
     "starburst": true
   },
   {
@@ -51398,8 +51398,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-102-baby-goten.webp?v=c644b280ca0e",
-    "downloadImage": "/assets/cards/downloads/baby-102-baby-goten.webp?v=f2e6a282d8a9",
+    "image": "/assets/cards/baby-102-baby-goten.webp?v=33f4115459fd",
+    "downloadImage": "/assets/cards/downloads/baby-102-baby-goten.webp?v=afe56251190b",
     "alignment": "Villain",
     "level": 1,
     "pur": 3,
@@ -53938,8 +53938,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-143-orange-fierce-discharge.webp?v=004ff871b2df",
-    "downloadImage": "/assets/cards/downloads/baby-143-orange-fierce-discharge.webp?v=21e08fc06296",
+    "image": "/assets/cards/baby-143-orange-fierce-discharge.webp?v=786a12f9af6c",
+    "downloadImage": "/assets/cards/downloads/baby-143-orange-fierce-discharge.webp?v=dc041ca142ed",
     "attackPanel": {
       "life_cards": 12,
       "stages": null
@@ -54002,8 +54002,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-145-orange-menacing-attack.webp?v=f446f77dcbd0",
-    "downloadImage": "/assets/cards/downloads/baby-145-orange-menacing-attack.webp?v=38e3c1c792d2",
+    "image": "/assets/cards/baby-145-orange-menacing-attack.webp?v=95ede0431ccb",
+    "downloadImage": "/assets/cards/downloads/baby-145-orange-menacing-attack.webp?v=30b34d75e206",
     "attackPanel": {
       "life_cards": 11,
       "stages": null
@@ -54686,8 +54686,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-167-saiyan-strength-drill.webp?v=6c367d3a7f79",
-    "downloadImage": "/assets/cards/downloads/baby-167-saiyan-strength-drill.webp?v=8891805e82d1"
+    "image": "/assets/cards/baby-167-saiyan-strength-drill.webp?v=880dc317e137",
+    "downloadImage": "/assets/cards/downloads/baby-167-saiyan-strength-drill.webp?v=8d6e7d54703d"
   },
   {
     "id": "baby-168-shu",
@@ -55583,8 +55583,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-181-black-interruption.webp?v=0c9c34b70d4f",
-    "downloadImage": "/assets/cards/downloads/baby-181-black-interruption.webp?v=d8b44286d75b",
+    "image": "/assets/cards/baby-181-black-interruption.webp?v=e1ebbcea0b73",
+    "downloadImage": "/assets/cards/downloads/baby-181-black-interruption.webp?v=61a7ffc6e5d1",
     "attackPanel": {
       "life_cards": null,
       "stages": {
@@ -57493,8 +57493,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-225-red-fingertip-blast.webp?v=3b35dc833d5d",
-    "downloadImage": "/assets/cards/downloads/baby-225-red-fingertip-blast.webp?v=6ccc4ff71784",
+    "image": "/assets/cards/baby-225-red-fingertip-blast.webp?v=238c4263d464",
+    "downloadImage": "/assets/cards/downloads/baby-225-red-fingertip-blast.webp?v=9d21f1c1ea15",
     "attackPanel": {
       "life_cards": 10,
       "stages": null
@@ -57968,8 +57968,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-240-saiyan-trickery-drill.webp?v=30f78dccde80",
-    "downloadImage": "/assets/cards/downloads/baby-240-saiyan-trickery-drill.webp?v=5b426ab2cae3"
+    "image": "/assets/cards/baby-240-saiyan-trickery-drill.webp?v=1d568ddeefe1",
+    "downloadImage": "/assets/cards/downloads/baby-240-saiyan-trickery-drill.webp?v=8185ae6697c3"
   },
   {
     "id": "baby-241-super-gallic-gun",
@@ -58301,10 +58301,10 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-247-black-crosscheck.webp?v=5defb9adc29f",
-    "downloadImage": "/assets/cards/downloads/baby-247-black-crosscheck.webp?v=f547ca42bf71",
-    "foilImage": "/assets/cards/foil/baby-247-black-crosscheck-foil.webp?v=28bad2780f8b",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-247-black-crosscheck-foil.webp?v=daa06ac99f0f",
+    "image": "/assets/cards/baby-247-black-crosscheck.webp?v=a3d3018b1553",
+    "downloadImage": "/assets/cards/downloads/baby-247-black-crosscheck.webp?v=a4912b60d7b3",
+    "foilImage": "/assets/cards/foil/baby-247-black-crosscheck-foil.webp?v=7bd1c9de5271",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-247-black-crosscheck-foil.webp?v=97e18209243f",
     "starburst": true
   },
   {
@@ -58461,10 +58461,10 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "designOrigin": "original OCG design",
-    "image": "/assets/cards/baby-251-orange-fishing-drill.webp?v=f0f60f09c0ff",
-    "foilImage": "/assets/cards/foil/baby-251-orange-fishing-drill-foil.webp?v=df8b3b1c726a",
-    "downloadImage": "/assets/cards/downloads/baby-251-orange-fishing-drill.webp?v=3c44a1460932",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-251-orange-fishing-drill-foil.webp?v=89d7e1c0950e",
+    "image": "/assets/cards/baby-251-orange-fishing-drill.webp?v=d8aa152cc8e4",
+    "foilImage": "/assets/cards/foil/baby-251-orange-fishing-drill-foil.webp?v=f429ab83c891",
+    "downloadImage": "/assets/cards/downloads/baby-251-orange-fishing-drill.webp?v=1c07c8e57ec5",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-251-orange-fishing-drill-foil.webp?v=dc67e2a1046c",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-251_Orange_Fishing_Drill.jpg?v=1781351784"
   },
   {
@@ -58722,8 +58722,8 @@ export const catalog = [
       2900000,
       3000000
     ],
-    "image": "/assets/cards/baby-256-baby.webp?v=814dae76fb6a",
-    "downloadImage": "/assets/cards/downloads/baby-256-baby.webp?v=b295a190e297",
+    "image": "/assets/cards/baby-256-baby.webp?v=05dfeb5a9fa0",
+    "downloadImage": "/assets/cards/downloads/baby-256-baby.webp?v=d00116dafad1",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-256_Baby_Lv._3.jpg?v=1781351783"
   },
   {
@@ -59003,8 +59003,8 @@ export const catalog = [
       1350000,
       1400000
     ],
-    "image": "/assets/cards/baby-260-dr-myuu.webp?v=91f2191a704c",
-    "downloadImage": "/assets/cards/downloads/baby-260-dr-myuu.webp?v=765e125a1bd5",
+    "image": "/assets/cards/baby-260-dr-myuu.webp?v=fecf9d23c689",
+    "downloadImage": "/assets/cards/downloads/baby-260-dr-myuu.webp?v=c2e2147fedb8",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-260_Dr._Myuu_Lv._1.jpg?v=1781351784"
   },
   {
@@ -59198,8 +59198,8 @@ export const catalog = [
       3800000,
       4000000
     ],
-    "image": "/assets/cards/baby-263-general-rilldo.webp?v=774a0f1d3c97",
-    "downloadImage": "/assets/cards/downloads/baby-263-general-rilldo.webp?v=817cdf0df650",
+    "image": "/assets/cards/baby-263-general-rilldo.webp?v=37c7980e4c66",
+    "downloadImage": "/assets/cards/downloads/baby-263-general-rilldo.webp?v=d011cff46743",
     "attackPanel": {
       "life_cards": 9,
       "stages": null
@@ -62909,10 +62909,10 @@ export const catalog = [
       },
       "revision": "892e5a44f39639ce"
     },
-    "image": "/assets/cards/baby-292-goku-earth-s-protector.webp?v=beab9eda8a66",
-    "foilImage": "/assets/cards/foil/baby-292-goku-earth-s-protector-foil.webp?v=65ccda9f5195",
-    "downloadImage": "/assets/cards/downloads/baby-292-goku-earth-s-protector.webp?v=a44940c2164e",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-292-goku-earth-s-protector-foil.webp?v=1612d049deac"
+    "image": "/assets/cards/baby-292-goku-earth-s-protector.webp?v=683b93e59cdf",
+    "foilImage": "/assets/cards/foil/baby-292-goku-earth-s-protector-foil.webp?v=4d6d108accbf",
+    "downloadImage": "/assets/cards/downloads/baby-292-goku-earth-s-protector.webp?v=453b2e82f36c",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-292-goku-earth-s-protector-foil.webp?v=427bd7ff8b88"
   },
   {
     "id": "baby-293-pan",
@@ -63272,10 +63272,10 @@ export const catalog = [
       },
       "revision": "19275e33fa9dfc3b"
     },
-    "image": "/assets/cards/baby-294-pan-the-agile.webp?v=88ed52990b50",
-    "foilImage": "/assets/cards/foil/baby-294-pan-the-agile-foil.webp?v=784ad9b08fba",
-    "downloadImage": "/assets/cards/downloads/baby-294-pan-the-agile.webp?v=bbbfe5680c23",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-294-pan-the-agile-foil.webp?v=f06b47607663"
+    "image": "/assets/cards/baby-294-pan-the-agile.webp?v=4cfb86931185",
+    "foilImage": "/assets/cards/foil/baby-294-pan-the-agile-foil.webp?v=df4f0dab6194",
+    "downloadImage": "/assets/cards/downloads/baby-294-pan-the-agile.webp?v=6d7d77c1fc39",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-294-pan-the-agile-foil.webp?v=66d669af31a1"
   },
   {
     "id": "baby-295-pan-the-vivacious",
@@ -64004,10 +64004,10 @@ export const catalog = [
       },
       "revision": "3de92508f1e4cccd"
     },
-    "image": "/assets/cards/baby-298-trunks.webp?v=99c7cebe21c7",
-    "foilImage": "/assets/cards/foil/baby-298-trunks-foil.webp?v=73073fce93d0",
-    "downloadImage": "/assets/cards/downloads/baby-298-trunks.webp?v=a8f079d77ac3",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-298-trunks-foil.webp?v=751f9ee2227d",
+    "image": "/assets/cards/baby-298-trunks.webp?v=99204b80489a",
+    "foilImage": "/assets/cards/foil/baby-298-trunks-foil.webp?v=bc48d3b9d16b",
+    "downloadImage": "/assets/cards/downloads/baby-298-trunks.webp?v=a00b109be046",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-298-trunks-foil.webp?v=b1dd3932e71a",
     "attackPanel": {
       "life_cards": null,
       "stages": {
@@ -64733,8 +64733,8 @@ export const catalog = [
         "modifier": 3
       }
     },
-    "image": "/assets/cards/baby-m6-black-torture-hold-art-review.webp?v=76b08b82d3ad",
-    "downloadImage": "/assets/cards/downloads/baby-m6-black-torture-hold-art-review.webp?v=f5ebc84a3352",
+    "image": "/assets/cards/baby-m6-black-torture-hold-art-review.webp?v=6b96cde86697",
+    "downloadImage": "/assets/cards/downloads/baby-m6-black-torture-hold-art-review.webp?v=1b2bb7b601e6",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22629_carte.jpg"
   },
@@ -65673,8 +65673,8 @@ export const catalog = [
         "modifier": 5
       }
     },
-    "image": "/assets/cards/baby-m32-saiyan-head-crush-art-review.webp?v=0fb34d3ded4e",
-    "downloadImage": "/assets/cards/downloads/baby-m32-saiyan-head-crush-art-review.webp?v=8a1865bd43ce",
+    "image": "/assets/cards/baby-m32-saiyan-head-crush-art-review.webp?v=2561b672d6a8",
+    "downloadImage": "/assets/cards/downloads/baby-m32-saiyan-head-crush-art-review.webp?v=4bcc207577a4",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22669_carte.jpg"
   },
@@ -65706,8 +65706,8 @@ export const catalog = [
       }
     },
     "restriction": "Saiyan Heritage only.",
-    "image": "/assets/cards/baby-m33-saiyan-nose-clip-art-review.webp?v=f65a073892b9",
-    "downloadImage": "/assets/cards/downloads/baby-m33-saiyan-nose-clip-art-review.webp?v=bbf09705fade",
+    "image": "/assets/cards/baby-m33-saiyan-nose-clip-art-review.webp?v=23bd97b4b8a6",
+    "downloadImage": "/assets/cards/downloads/baby-m33-saiyan-nose-clip-art-review.webp?v=0e1da80ffd45",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22670_carte.jpg"
   },
@@ -65764,8 +65764,8 @@ export const catalog = [
       "life_cards": 12,
       "stages": null
     },
-    "image": "/assets/cards/baby-m35-ultimate-kamehameha.webp?v=ca48e783b0d5",
-    "downloadImage": "/assets/cards/downloads/baby-m35-ultimate-kamehameha.webp?v=dce61c3f4418",
+    "image": "/assets/cards/baby-m35-ultimate-kamehameha.webp?v=85ece035c4fd",
+    "downloadImage": "/assets/cards/downloads/baby-m35-ultimate-kamehameha.webp?v=5a37bca9d7d9",
     "promoCategory": "Broly: The Second Coming",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22672_carte.jpg"
   },
@@ -65950,8 +65950,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "designOrigin": "Score GT printed rules adapted to Dragon Ball Online wording.",
-    "image": "/assets/cards/baby-p6-red-foot-lock-drill.webp?v=b7dc64c1d8c0",
-    "downloadImage": "/assets/cards/downloads/baby-p6-red-foot-lock-drill.webp?v=4780fe661ebd",
+    "image": "/assets/cards/baby-p6-red-foot-lock-drill.webp?v=034de5b08c0c",
+    "downloadImage": "/assets/cards/downloads/baby-p6-red-foot-lock-drill.webp?v=8eb1e371b0f4",
     "promoCategory": "Baby Saga Promos",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22614_carte.jpg"
   },
@@ -66199,8 +66199,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "designOrigin": "Score GT printed rules adapted to Dragon Ball Online wording.",
-    "image": "/assets/cards/baby-pre5-black-smoke-dragon.webp?v=635cc64360dc",
-    "downloadImage": "/assets/cards/downloads/baby-pre5-black-smoke-dragon.webp?v=412ca4bea814",
+    "image": "/assets/cards/baby-pre5-black-smoke-dragon.webp?v=2f04e7f90afe",
+    "downloadImage": "/assets/cards/downloads/baby-pre5-black-smoke-dragon.webp?v=7c0cf387a355",
     "promoCategory": "Super 17 Saga Previews",
     "sourceScan": "https://www.dbzcollection.fr/cartes/92/363/h3000_22607_carte.jpg"
   },
@@ -66510,10 +66510,10 @@ export const catalog = [
       "stages": null,
       "life_cards": 10
     },
-    "image": "/assets/cards/baby-op5-orange-two-palm-woo.webp?v=538912dfe642",
-    "foilImage": "/assets/cards/foil/baby-op5-orange-two-palm-woo-foil.webp?v=c274010437e7",
-    "downloadImage": "/assets/cards/downloads/baby-op5-orange-two-palm-woo.webp?v=e189cee6c96b",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op5-orange-two-palm-woo-foil.webp?v=7833552c5466",
+    "image": "/assets/cards/baby-op5-orange-two-palm-woo.webp?v=977d557333df",
+    "foilImage": "/assets/cards/foil/baby-op5-orange-two-palm-woo-foil.webp?v=862742696afc",
+    "downloadImage": "/assets/cards/downloads/baby-op5-orange-two-palm-woo.webp?v=45f1b41fd31c",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op5-orange-two-palm-woo-foil.webp?v=af029105a1ed",
     "promoCategory": "Organized Play Tournament Promos",
     "source": "https://dbzoutpost.com/products/gt-organized-play-op5-orange-two-palm-woo-alt-foil-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op05-orange-two-palm-woo_OP05_Orange_Two_Palm_Woo.jpg?v=1795702286",
@@ -66767,10 +66767,10 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "designOrigin": "Score GT rules adapted to Dragon Ball Online wording",
-    "image": "/assets/cards/baby-op12-majin-buu-s-gift.webp?v=6e4cc91e9594",
-    "foilImage": "/assets/cards/foil/baby-op12-majin-buu-s-gift-foil.webp?v=8bfccf45ae9a",
-    "downloadImage": "/assets/cards/downloads/baby-op12-majin-buu-s-gift.webp?v=cac032e77ffa",
-    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op12-majin-buu-s-gift-foil.webp?v=8cfe7011a949",
+    "image": "/assets/cards/baby-op12-majin-buu-s-gift.webp?v=34157077a987",
+    "foilImage": "/assets/cards/foil/baby-op12-majin-buu-s-gift-foil.webp?v=dcc456ee8d95",
+    "downloadImage": "/assets/cards/downloads/baby-op12-majin-buu-s-gift.webp?v=eaf9d09a64c6",
+    "foilDownloadImage": "/assets/cards/downloads/foil/baby-op12-majin-buu-s-gift-foil.webp?v=8b8c3d966ecd",
     "promoCategory": "Organized Play Tournament Promos",
     "source": "https://dbzoutpost.com/products/gt-organized-play-op12-majin-buus-gift-alt-foil-limited",
     "sourceScan": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/gt-promo-organized-play-op12-majin-buu-s-gift_OP12_Majin_Buu_s_Gift.jpg?v=1795702287",
@@ -69492,8 +69492,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/super-17-039-red-invasion-print-review.webp?v=1ed15c36a3cc",
-    "downloadImage": "/assets/cards/downloads/super-17-039-red-invasion-print-review.webp?v=bdc77bcdb3ca",
+    "image": "/assets/cards/super-17-039-red-invasion-print-review.webp?v=a195147ef2ed",
+    "downloadImage": "/assets/cards/downloads/super-17-039-red-invasion-print-review.webp?v=f479694974d7",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
