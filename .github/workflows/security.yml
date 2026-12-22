@@ -145,6 +145,17 @@ jobs:
           if [ "$CHECK_MODE" = batch ]; then
             node tools/deployment/site-release.mjs batch-sources | git sparse-checkout add --stdin
           fi
+      - name: Make space for the full artwork checkout
+        if: steps.plan.outputs.mode == 'full' && runner.environment == 'github-hosted' && runner.os == 'Linux'
+        shell: bash
+        run: |
+          # Only this disposable web-test VM needs the extra space for both the
+          # packed Git history and the lossless card files. No Android build runs here.
+          df -h "$GITHUB_WORKSPACE"
+          if [[ "${ANDROID_HOME:-}" == /usr/local/lib/android/sdk && -d /usr/local/lib/android/sdk ]]; then
+            sudo rm -rf -- /usr/local/lib/android/sdk
+          fi
+          df -h "$GITHUB_WORKSPACE"
       - name: Restore reusable card image bytes for a full audit
         id: image-source
         if: steps.plan.outputs.mode == 'full'
