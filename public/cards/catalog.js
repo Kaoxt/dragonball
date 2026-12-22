@@ -28298,8 +28298,8 @@ export const catalog = [
       1990000,
       2000000
     ],
-    "image": "/assets/cards/movie7-m02-android-13.webp?v=a4455d33b035",
-    "downloadImage": "/assets/cards/downloads/movie7-m02-android-13.webp?v=0a7b1b5ab3c3"
+    "image": "/assets/cards/movie7-m02-android-13.webp?v=b37cd4e430d8",
+    "downloadImage": "/assets/cards/downloads/movie7-m02-android-13.webp?v=0c0a44ea3440"
   },
   {
     "id": "movie7-m03-super-android-13",
@@ -28605,8 +28605,8 @@ export const catalog = [
     "rules": "Whenever you stop an attack, you may shuffle your bottom discard into your Life Deck. If it is Goku Named, gain 3 stages.",
     "templateVersion": 3,
     "crd": "No card-specific correction found in the supplied Expanded CRD. General energy default: cost 2 stages and 4 life cards when omitted. Non-Combat includes Setups and Drills.",
-    "image": "/assets/cards/movie7-m11-goku-s-defensive-drill.webp?v=bee5bf4c7e18",
-    "downloadImage": "/assets/cards/downloads/movie7-m11-goku-s-defensive-drill.webp?v=edd528af7876"
+    "image": "/assets/cards/movie7-m11-goku-s-defensive-drill.webp?v=53c1c6d27524",
+    "downloadImage": "/assets/cards/downloads/movie7-m11-goku-s-defensive-drill.webp?v=736da4c17589"
   },
   {
     "id": "movie7-m12-blue-android-15-s-energy-ball",
@@ -43103,8 +43103,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/irwin-toys-ir8-blue-saving-catch-drill.webp?v=7d04e6f9da75",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir8-blue-saving-catch-drill.webp?v=fd76e38b4276",
+    "image": "/assets/cards/irwin-toys-ir8-blue-saving-catch-drill.webp?v=86a1d697710d",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir8-blue-saving-catch-drill.webp?v=426d06b8828a",
     "deckLimit": 1
   },
   {
@@ -43610,8 +43610,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-013-saiyan-cliff-slam.webp?v=9c78c17c50d3",
-    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-013-saiyan-cliff-slam.webp?v=2623a5fd622a"
+    "image": "/assets/cards/movie-8-broly-the-legendary-super-saiyan-013-saiyan-cliff-slam.webp?v=3fab4405ef39",
+    "downloadImage": "/assets/cards/downloads/movie-8-broly-the-legendary-super-saiyan-013-saiyan-cliff-slam.webp?v=d18136a77703"
   },
   {
     "id": "movie-8-broly-the-legendary-super-saiyan-014-saiyan-clothesline",
@@ -44826,8 +44826,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-9-bojack-unbound-018-master-roshis-gawking-drill.webp?v=689c02f61913",
-    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-018-master-roshis-gawking-drill.webp?v=f18ee4d659e5"
+    "image": "/assets/cards/movie-9-bojack-unbound-018-master-roshis-gawking-drill.webp?v=2dde194cf006",
+    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-018-master-roshis-gawking-drill.webp?v=9b56d2693981"
   },
   {
     "id": "movie-9-bojack-unbound-019-bulma-and-chi-chis-stare-off",
@@ -45047,8 +45047,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-9-bojack-unbound-028-bojacks-left-palm-charge.webp?v=0f5a8aa8fd1a",
-    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-028-bojacks-left-palm-charge.webp?v=21a6703a48f9"
+    "image": "/assets/cards/movie-9-bojack-unbound-028-bojacks-left-palm-charge.webp?v=bc3e3a4946cc",
+    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-028-bojacks-left-palm-charge.webp?v=2898782d4f9b"
   },
   {
     "id": "movie-9-bojack-unbound-029-bojacks-defensive-shield",
@@ -45356,8 +45356,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/irwin-toys-ir11-babidis-evil-plans.webp?v=d4decc8c9e21",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir11-babidis-evil-plans.webp?v=039721b1f35d",
+    "image": "/assets/cards/irwin-toys-ir11-babidis-evil-plans.webp?v=7283ff3e6c7c",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir11-babidis-evil-plans.webp?v=2c869608d074",
     "deckLimit": 1
   },
   {
@@ -45900,8 +45900,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/irwin-toys-ir35-gohans-jump-kick.webp?v=a20d6a831b0a",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir35-gohans-jump-kick.webp?v=4d4c05e78762"
+    "image": "/assets/cards/irwin-toys-ir35-gohans-jump-kick.webp?v=9061c4f648d7",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir35-gohans-jump-kick.webp?v=8bffada83b44"
   },
   {
     "id": "irwin-toys-ir36-ring-out",
@@ -107183,8 +107183,8 @@ export const catalog = [
     ],
     "crd": "Caterpy is a Celestial Fighter and a Hero.",
     "celestialFighter": true,
-    "image": "/assets/cards/cosmic-anthology-ca15-caterpy-the-tenacious.webp?v=a123b6c0bf76",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca15-caterpy-the-tenacious.webp?v=875093c26901"
+    "image": "/assets/cards/cosmic-anthology-ca15-caterpy-the-tenacious.webp?v=33bc0dadf87b",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca15-caterpy-the-tenacious.webp?v=3d4d89f89671"
   },
   {
     "id": "cosmic-anthology-ca34-blue-style-mastery",
@@ -107280,8 +107280,8 @@ export const catalog = [
     "crdReview": {
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/league-l4-3-goku-s-jump-kick.webp?v=241950f0a376",
-    "downloadImage": "/assets/cards/downloads/league-l4-3-goku-s-jump-kick.webp?v=c522f372bda4",
+    "image": "/assets/cards/league-l4-3-goku-s-jump-kick.webp?v=091df4219fe5",
+    "downloadImage": "/assets/cards/downloads/league-l4-3-goku-s-jump-kick.webp?v=d896a133488e",
     "characterRestriction": [
       "Goku"
     ],
@@ -108480,8 +108480,8 @@ export const catalog = [
     "permittedFormats": [
       "League"
     ],
-    "image": "/assets/cards/league-l1-1-showing-off-your-power.webp?v=e2943fb071d3",
-    "downloadImage": "/assets/cards/downloads/league-l1-1-showing-off-your-power.webp?v=679277deb391",
+    "image": "/assets/cards/league-l1-1-showing-off-your-power.webp?v=2c3f3de1a543",
+    "downloadImage": "/assets/cards/downloads/league-l1-1-showing-off-your-power.webp?v=60b0f3a5ce1c",
     "game": "Dragon Ball Z",
     "limitPerDeck": 1
   },
@@ -108508,8 +108508,8 @@ export const catalog = [
     "permittedFormats": [
       "League"
     ],
-    "image": "/assets/cards/league-l1-2-multi-form-training.webp?v=6114f3cb2eb3",
-    "downloadImage": "/assets/cards/downloads/league-l1-2-multi-form-training.webp?v=c45a9cfa322c",
+    "image": "/assets/cards/league-l1-2-multi-form-training.webp?v=673399188d4f",
+    "downloadImage": "/assets/cards/downloads/league-l1-2-multi-form-training.webp?v=6b7ded1fcf05",
     "game": "Dragon Ball Z",
     "limitPerDeck": 1
   },
@@ -108863,8 +108863,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/league-l2-6-taunt.webp?v=3906e6674725",
-    "downloadImage": "/assets/cards/downloads/league-l2-6-taunt.webp?v=6799f1009a45",
+    "image": "/assets/cards/league-l2-6-taunt.webp?v=07d058a3f415",
+    "downloadImage": "/assets/cards/downloads/league-l2-6-taunt.webp?v=8ba2ed964083",
     "game": "Dragon Ball Z"
   },
   {
@@ -109136,8 +109136,8 @@ export const catalog = [
       "League",
       "Tuff Enuff"
     ],
-    "image": "/assets/cards/league-l3-7-out-for-a-walk.webp?v=8e58309516a2",
-    "downloadImage": "/assets/cards/downloads/league-l3-7-out-for-a-walk.webp?v=aa0c4f86eac7",
+    "image": "/assets/cards/league-l3-7-out-for-a-walk.webp?v=81331dcb9d80",
+    "downloadImage": "/assets/cards/downloads/league-l3-7-out-for-a-walk.webp?v=ce9220f0f3a5",
     "game": "Dragon Ball Z"
   },
   {
@@ -109405,8 +109405,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/league-l5-hideous-intent.webp?v=bceda1f376b7",
-    "downloadImage": "/assets/cards/downloads/league-l5-hideous-intent.webp?v=547b9e101a2b",
+    "image": "/assets/cards/league-l5-hideous-intent.webp?v=35ac54e9b8fb",
+    "downloadImage": "/assets/cards/downloads/league-l5-hideous-intent.webp?v=7fedcdc452bb",
     "game": "Dragon Ball Z"
   },
   {
@@ -109758,8 +109758,8 @@ export const catalog = [
     "permittedFormats": [
       "Tuff Enuff"
     ],
-    "image": "/assets/cards/league-l6-4-sic-em-goku.webp?v=4dbeddc58d0b",
-    "downloadImage": "/assets/cards/downloads/league-l6-4-sic-em-goku.webp?v=965d7d287547",
+    "image": "/assets/cards/league-l6-4-sic-em-goku.webp?v=e601be2946d0",
+    "downloadImage": "/assets/cards/downloads/league-l6-4-sic-em-goku.webp?v=92f87ae0398e",
     "game": "Dragon Ball Z"
   },
   {
@@ -114620,8 +114620,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/colossal-redemption-cr10-nagging-drill.webp?v=0284f252598f",
-    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr10-nagging-drill.webp?v=09469df18278"
+    "image": "/assets/cards/colossal-redemption-cr10-nagging-drill.webp?v=fd95b928b32c",
+    "downloadImage": "/assets/cards/downloads/colossal-redemption-cr10-nagging-drill.webp?v=a16f90738fdf"
   },
   {
     "id": "colossal-redemption-cr11-goku-s-high-kick",
@@ -114694,8 +114694,8 @@ export const catalog = [
         "modifier": 2
       }
     },
-    "image": "/assets/cards/funimation-video-promos-f1-half-nelson.webp?v=77b6137bbff4",
-    "downloadImage": "/assets/cards/downloads/funimation-video-promos-f1-half-nelson.webp?v=2b0aec2531f0"
+    "image": "/assets/cards/funimation-video-promos-f1-half-nelson.webp?v=51bdee48dab3",
+    "downloadImage": "/assets/cards/downloads/funimation-video-promos-f1-half-nelson.webp?v=1ee6fc220b04"
   },
   {
     "id": "funimation-video-promos-f2-grand-kai-s-palace",
@@ -114724,8 +114724,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/funimation-video-promos-f2-grand-kai-s-palace.webp?v=1517fed70790",
-    "downloadImage": "/assets/cards/downloads/funimation-video-promos-f2-grand-kai-s-palace.webp?v=75512bc7278a"
+    "image": "/assets/cards/funimation-video-promos-f2-grand-kai-s-palace.webp?v=c0346a44b95d",
+    "downloadImage": "/assets/cards/downloads/funimation-video-promos-f2-grand-kai-s-palace.webp?v=aee30de35d8c"
   },
   {
     "id": "funimation-video-promos-f3-orange-conversion-drill",
@@ -115045,8 +115045,8 @@ export const catalog = [
       100000
     ],
     "foilProfile": "brushed-v3",
-    "image": "/assets/cards/frieza-redemption-p15-captain-ginyu.webp?v=9bf826927f95",
-    "downloadImage": "/assets/cards/downloads/frieza-redemption-p15-captain-ginyu.webp?v=2e51d1bb9963"
+    "image": "/assets/cards/frieza-redemption-p15-captain-ginyu.webp?v=0cff51390ba9",
+    "downloadImage": "/assets/cards/downloads/frieza-redemption-p15-captain-ginyu.webp?v=00749ce97524"
   },
   {
     "id": "frieza-redemption-p16-spice",
@@ -115205,8 +115205,8 @@ export const catalog = [
     },
     "banishAfterUse": true,
     "senseiDeckOnly": true,
-    "image": "/assets/cards/grand-kai-invitational-gki1-you-re-invited.webp?v=18b891a5f89c",
-    "downloadImage": "/assets/cards/downloads/grand-kai-invitational-gki1-you-re-invited.webp?v=8e108cd8d247"
+    "image": "/assets/cards/grand-kai-invitational-gki1-you-re-invited.webp?v=99ede3045c78",
+    "downloadImage": "/assets/cards/downloads/grand-kai-invitational-gki1-you-re-invited.webp?v=98250ee65343"
   },
   {
     "id": "irwin-toys-ir1-super-saiyan-goku",
@@ -115267,8 +115267,8 @@ export const catalog = [
       1100000,
       1200000
     ],
-    "image": "/assets/cards/irwin-toys-ir1-super-saiyan-goku.webp?v=d2d9891d7e59",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir1-super-saiyan-goku.webp?v=8c9452e22882"
+    "image": "/assets/cards/irwin-toys-ir1-super-saiyan-goku.webp?v=c1222c57eee1",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir1-super-saiyan-goku.webp?v=04c2097163d3"
   },
   {
     "id": "irwin-toys-ir2-super-saiyan-gohan",
@@ -115765,8 +115765,8 @@ export const catalog = [
     },
     "banishAfterUse": true,
     "senseiDeckOnly": true,
-    "image": "/assets/cards/miscellaneous-z-promos-cb1-power-of-cookies.webp?v=c638a89168e4",
-    "downloadImage": "/assets/cards/downloads/miscellaneous-z-promos-cb1-power-of-cookies.webp?v=69415588d538"
+    "image": "/assets/cards/miscellaneous-z-promos-cb1-power-of-cookies.webp?v=bc3883a129ac",
+    "downloadImage": "/assets/cards/downloads/miscellaneous-z-promos-cb1-power-of-cookies.webp?v=d0221c6086e4"
   },
   {
     "id": "miscellaneous-z-promos-gs1-startled",
@@ -115797,8 +115797,8 @@ export const catalog = [
         "If the first Startled is stopped, a second may respond."
       ]
     },
-    "image": "/assets/cards/miscellaneous-z-promos-gs1-startled.webp?v=6dfa08ab76cd",
-    "downloadImage": "/assets/cards/downloads/miscellaneous-z-promos-gs1-startled.webp?v=94bbefd542fc"
+    "image": "/assets/cards/miscellaneous-z-promos-gs1-startled.webp?v=616bd6264771",
+    "downloadImage": "/assets/cards/downloads/miscellaneous-z-promos-gs1-startled.webp?v=471402fa9a02"
   },
   {
     "id": "miscellaneous-z-promos-k1-king-cold-the-mighty",
@@ -116614,8 +116614,8 @@ export const catalog = [
       }
     },
     "banishAfterUse": true,
-    "image": "/assets/cards/z-judge-k4-gohan-s-power-hit.webp?v=59c6b6a41e46",
-    "downloadImage": "/assets/cards/downloads/z-judge-k4-gohan-s-power-hit.webp?v=fdf02d9a54d4"
+    "image": "/assets/cards/z-judge-k4-gohan-s-power-hit.webp?v=48a3b7777378",
+    "downloadImage": "/assets/cards/downloads/z-judge-k4-gohan-s-power-hit.webp?v=ab9bf19c9242"
   },
   {
     "id": "z-judge-k5-trunks-speedy-flight",
