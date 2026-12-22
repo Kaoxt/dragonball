@@ -41834,8 +41834,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/tuff-enuff-tf4-orange-smackdown.webp?v=7ff6b2b0deab",
-    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf4-orange-smackdown.webp?v=b513a32295dc",
+    "image": "/assets/cards/tuff-enuff-tf4-orange-smackdown.webp?v=e946173c64b4",
+    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf4-orange-smackdown.webp?v=55d73d4581a7",
     "formatRestriction": "Tuff Enuff only"
   },
   {
@@ -45091,8 +45091,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-9-bojack-unbound-030-zangyas-entrapping-strings.webp?v=88db1521b7c9",
-    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-030-zangyas-entrapping-strings.webp?v=9bac116f8cd9",
+    "image": "/assets/cards/movie-9-bojack-unbound-030-zangyas-entrapping-strings.webp?v=f6ebe7fdd283",
+    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-030-zangyas-entrapping-strings.webp?v=648f9a1e3a90",
     "sourceTitle": "Zanya's Entrapping Strings"
   },
   {
@@ -107433,8 +107433,8 @@ export const catalog = [
     "crdReview": {
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/gt-league-l1-1-sucking-dragon-balls.webp?v=e17c92fa5d7c",
-    "downloadImage": "/assets/cards/downloads/gt-league-l1-1-sucking-dragon-balls.webp?v=320a51db4a3d"
+    "image": "/assets/cards/gt-league-l1-1-sucking-dragon-balls.webp?v=09cadd4ee302",
+    "downloadImage": "/assets/cards/downloads/gt-league-l1-1-sucking-dragon-balls.webp?v=0fa549e651d5"
   },
   {
     "id": "gt-league-l1-2-bowling-for-pan",
@@ -116022,8 +116022,8 @@ export const catalog = [
     },
     "limitPerDeck": 1,
     "deckLimit": 1,
-    "image": "/assets/cards/scoring-zone-sz3-champion-drill.webp?v=957859996c9c",
-    "downloadImage": "/assets/cards/downloads/scoring-zone-sz3-champion-drill.webp?v=71c23a9274a0"
+    "image": "/assets/cards/scoring-zone-sz3-champion-drill.webp?v=673ce190c675",
+    "downloadImage": "/assets/cards/downloads/scoring-zone-sz3-champion-drill.webp?v=27866ca5e422"
   },
   {
     "id": "scoring-zone-sz4-champion-belt",
@@ -116052,8 +116052,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/scoring-zone-sz4-champion-belt.webp?v=e9cc0008dd26",
-    "downloadImage": "/assets/cards/downloads/scoring-zone-sz4-champion-belt.webp?v=06cf64344778"
+    "image": "/assets/cards/scoring-zone-sz4-champion-belt.webp?v=8fd616d50e75",
+    "downloadImage": "/assets/cards/downloads/scoring-zone-sz4-champion-belt.webp?v=c531f2dfaa55"
   },
   {
     "id": "scoring-zone-sz5-victorious-drill",
@@ -116084,8 +116084,8 @@ export const catalog = [
     },
     "limitPerDeck": 1,
     "deckLimit": 1,
-    "image": "/assets/cards/scoring-zone-sz5-victorious-drill.webp?v=962197c2476f",
-    "downloadImage": "/assets/cards/downloads/scoring-zone-sz5-victorious-drill.webp?v=73452e3c41b4"
+    "image": "/assets/cards/scoring-zone-sz5-victorious-drill.webp?v=63d9aac41561",
+    "downloadImage": "/assets/cards/downloads/scoring-zone-sz5-victorious-drill.webp?v=d89f5decc2d3"
   },
   {
     "id": "scoring-zone-sz6-champion-s-aura",
@@ -116114,8 +116114,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/scoring-zone-sz6-champion-s-aura.webp?v=a91b57d7132e",
-    "downloadImage": "/assets/cards/downloads/scoring-zone-sz6-champion-s-aura.webp?v=7f0d7e733bcd"
+    "image": "/assets/cards/scoring-zone-sz6-champion-s-aura.webp?v=5e5ef3df8f17",
+    "downloadImage": "/assets/cards/downloads/scoring-zone-sz6-champion-s-aura.webp?v=d23922b3cee7"
   },
   {
     "id": "spring-2002-redemption-r11-super-saiyan-vegeta",
@@ -116206,8 +116206,8 @@ export const catalog = [
         "Cosmic Backlash bypasses this limit."
       ]
     },
-    "image": "/assets/cards/spring-2002-redemption-r12-king-kai-s-new-home.webp?v=36484acd1d71",
-    "downloadImage": "/assets/cards/downloads/spring-2002-redemption-r12-king-kai-s-new-home.webp?v=5ec79a73748e"
+    "image": "/assets/cards/spring-2002-redemption-r12-king-kai-s-new-home.webp?v=895b16557ba0",
+    "downloadImage": "/assets/cards/downloads/spring-2002-redemption-r12-king-kai-s-new-home.webp?v=8b22ef5373a3"
   },
   {
     "id": "spring-2002-redemption-r13-goku-s-house",
@@ -116238,8 +116238,8 @@ export const catalog = [
         "Combat cards include Events, Physical Combat and Energy Combat cards."
       ]
     },
-    "image": "/assets/cards/spring-2002-redemption-r13-goku-s-house.webp?v=ed6ce9097512",
-    "downloadImage": "/assets/cards/downloads/spring-2002-redemption-r13-goku-s-house.webp?v=50036a3ec291"
+    "image": "/assets/cards/spring-2002-redemption-r13-goku-s-house.webp?v=bdf79726d6a2",
+    "downloadImage": "/assets/cards/downloads/spring-2002-redemption-r13-goku-s-house.webp?v=af4bd21bd57a"
   },
   {
     "id": "tapkar-redemption-tr1-krillin-s-overhead-smack",
@@ -116312,8 +116312,8 @@ export const catalog = [
       "stages": null
     },
     "banishAfterUse": true,
-    "image": "/assets/cards/tapkar-redemption-tr2-vegeta-s-energy-thrust.webp?v=5e8f2ef8834e",
-    "downloadImage": "/assets/cards/downloads/tapkar-redemption-tr2-vegeta-s-energy-thrust.webp?v=4a3735891f9c"
+    "image": "/assets/cards/tapkar-redemption-tr2-vegeta-s-energy-thrust.webp?v=b59ded938a38",
+    "downloadImage": "/assets/cards/downloads/tapkar-redemption-tr2-vegeta-s-energy-thrust.webp?v=bfaf55305730"
   },
   {
     "id": "tapkar-redemption-tr3-trunks-sword-slice",

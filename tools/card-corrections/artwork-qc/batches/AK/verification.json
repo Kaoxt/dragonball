@@ -1,0 +1,602 @@
+[
+  {
+    "index": 3475,
+    "id": "movie-9-bojack-unbound-030-zangyas-entrapping-strings",
+    "path": "public/assets/cards/downloads/movie-9-bojack-unbound-030-zangyas-entrapping-strings.webp",
+    "field": "downloadImage",
+    "source": "9bac116f8cd918197864ba58e2064072f087528debccd8f0a39e34fd9a3bfb8a",
+    "final": "648f9a1e3a90e6e192541d24d6b1903b6879946fe8c37bb4e01b3038759f9ba7",
+    "changedPixels": 963,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 963,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5442624,
+    "originalRGBA": "2649933f2a5bf30ecc471627d0e4e38af7090c6b410ad5ea773f58bfd10709e3",
+    "correctedRGBA": "f9babd3984f02523d359e006cfdf43ee4e6554de04837d2af76834a7730964c4",
+    "patch": "patches/3475-downloadImage.png",
+    "patchOrigin": [
+      1439,
+      1133
+    ],
+    "patchSHA256": "7ce62216f90acb534a1afcdfd02640a3f9f9163c2179057cc90c99b12e17f99c",
+    "changedBounds": [
+      1439,
+      1133,
+      1501,
+      1171
+    ]
+  },
+  {
+    "index": 3475,
+    "id": "movie-9-bojack-unbound-030-zangyas-entrapping-strings",
+    "path": "public/assets/cards/movie-9-bojack-unbound-030-zangyas-entrapping-strings.webp",
+    "field": "image",
+    "source": "88db1521b7c9598c80301ea67d52a11ccdef0af7a3d1bfa92bbb99b84ba49a4d",
+    "final": "f6ebe7fdd2838439f53a3a6554da53becb18a85f704ba04b51edc67ea28f7a49",
+    "changedPixels": 262,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 447,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1621576,
+    "originalRGBA": "72c3c39225cfeb28fca6b1739d34c47a150f339ada9c3ea1df0a56cf6376cc0f",
+    "correctedRGBA": "bcbcd83ba60a45ee44f3d29f4dc936a624f325ad994cfa080b5a2fea75e1e157",
+    "patch": "patches/3475-image.png",
+    "patchOrigin": [
+      719,
+      566
+    ],
+    "patchSHA256": "de9278af5d73c9688776822cdab315e949662c5664ee61bb19a35440a416cda2",
+    "changedBounds": [
+      719,
+      566,
+      751,
+      586
+    ]
+  },
+  {
+    "index": 3484,
+    "id": "scoring-zone-sz3-champion-drill",
+    "path": "public/assets/cards/downloads/scoring-zone-sz3-champion-drill.webp",
+    "field": "downloadImage",
+    "source": "71c23a9274a05be3b4123707a64b6cfc0b2275ce7adc0659036c6ff15a4cb784",
+    "final": "27866ca5e42278ddaaed8b3db2e88f76a37da1683b5f8669b90aa69cd7e5b2ba",
+    "changedPixels": 64209,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 64209,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5013894,
+    "originalRGBA": "90b2de8b06c1b42980701e931dea5eb967e9dcc280685d3b2894c167e6b0cb92",
+    "correctedRGBA": "fe6f60c2749f0e1488d68caf203e35b3a8d05cb48d36363d3e021ad252ba38b8",
+    "patch": "patches/3484-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "52f6c5146a6f741c775c3a0bafeb532b33f930174ccd32b8875630eb845e851d",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 3484,
+    "id": "scoring-zone-sz3-champion-drill",
+    "path": "public/assets/cards/scoring-zone-sz3-champion-drill.webp",
+    "field": "image",
+    "source": "957859996c9ca7329a36230bf04cb8bbfbd8b21d3599bb2d58664c5c7a63250c",
+    "final": "673ce190c67538da94e83c9af31f9fbf7162f8e55ed472a94e9cdb5f2fbb2a9d",
+    "changedPixels": 16299,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 23945,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1677668,
+    "originalRGBA": "08f205308b775b72d210ed8c427f5b1e2734b7fff30c8902d8abd336b26f9357",
+    "correctedRGBA": "e2ef267d005a19c4cf8034d7bd29b652c9cabe4e7d66951fa8aecb5df992e592",
+    "patch": "patches/3484-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "d33faa77431e1ef635475ba224ad443f750aaa2f652882a80ad71f00552f48ce",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3485,
+    "id": "scoring-zone-sz4-champion-belt",
+    "path": "public/assets/cards/downloads/scoring-zone-sz4-champion-belt.webp",
+    "field": "downloadImage",
+    "source": "06cf64344778afa1528f2ffa6ce42f9337474c0eb5d4c71eede7429426794fe5",
+    "final": "c531f2dfaa5511ce88513eb747accb1b1369df5fb5ea74ff4001eb3c9ca882ea",
+    "changedPixels": 59568,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 59568,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4296428,
+    "originalRGBA": "dbdcf4dabae266aba024b32168d99692fbad5c32026adf5f2b5ca37c6dee22c3",
+    "correctedRGBA": "075859747438368df20d3154ad18bfc75f32ac8e96d9a3fb1d92cc7a3fcffc5d",
+    "patch": "patches/3485-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "74db51f0d34ea9019bdd86c8f285adbd6f24af5f72963f4e4fb73d22a7dd076e",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 3485,
+    "id": "scoring-zone-sz4-champion-belt",
+    "path": "public/assets/cards/scoring-zone-sz4-champion-belt.webp",
+    "field": "image",
+    "source": "e9cc0008dd269914735da7091bdb454693d68bc08915a8079b8affdabae27226",
+    "final": "8fd616d50e75eee0686ab904afbc81ca8b6aca6abaca5763dbd867638cdae11b",
+    "changedPixels": 14896,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 23940,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1477160,
+    "originalRGBA": "f08b0c508a7f319e7506778cace4e131f76cc6da2b75ed862d48f70bfcdb2da3",
+    "correctedRGBA": "3f31818b576b52976a12bbae6125b4d20851feb0f770677c8ca8941109ddb20f",
+    "patch": "patches/3485-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "2c3651d8f93d8e29538fb35f87751e44a17062e67bba431a301595ff8b006ccd",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3486,
+    "id": "scoring-zone-sz5-victorious-drill",
+    "path": "public/assets/cards/downloads/scoring-zone-sz5-victorious-drill.webp",
+    "field": "downloadImage",
+    "source": "73452e3c41b4da62b9a7c9c24dc9a82db64104975764714fef0da4915dc772d7",
+    "final": "d89f5decc2d31d9442d9c5752ac1b064ae8205517b2fe127be0069d56e583d92",
+    "changedPixels": 75535,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 75535,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 3354994,
+    "originalRGBA": "84583b7384c2f8a8124d8b6728bd809b36ed48aa718fe649233fb96152d94393",
+    "correctedRGBA": "2378f392c52f08b7ed4dcbcdf0522a9944189be1069bfe68f02e3aa1aada877c",
+    "patch": "patches/3486-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "8fafdd0d5faa75426ff311e7074d4f3dd5f2ed0423d643836f62def1884875bb",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 3486,
+    "id": "scoring-zone-sz5-victorious-drill",
+    "path": "public/assets/cards/scoring-zone-sz5-victorious-drill.webp",
+    "field": "image",
+    "source": "962197c2476f4921c97d8499d76ee727f781f6e6c90eff50ced4f372cf964abe",
+    "final": "63d9aac41561fcba258b71c1082750ade5d2804c888500619fe9dd47744749e5",
+    "changedPixels": 18163,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 27739,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1151598,
+    "originalRGBA": "f48e43bb1af2462196f542432f774d0b2c2c87d0a0fe35cd1140864e962d51c8",
+    "correctedRGBA": "5147c42dce4d0d864d648f67548c689e89e6412727c8c582efcde4f654d3987a",
+    "patch": "patches/3486-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "02abf0eb42671124537f96004ba8e8847dfe1ebedda3da038846507f35906290",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3487,
+    "id": "scoring-zone-sz6-champion-s-aura",
+    "path": "public/assets/cards/downloads/scoring-zone-sz6-champion-s-aura.webp",
+    "field": "downloadImage",
+    "source": "7f0d7e733bcd8df20ba5eec2411fd76db8dd83cccfbd9b719cf720f4cbd2a06b",
+    "final": "d23922b3cee783d7b3e968c627fdf12f4c47c4cbf53bc1741f8a1cbbab573f5e",
+    "changedPixels": 76665,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 76665,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 3988826,
+    "originalRGBA": "3b98bdfc3d80b3395cfe1c417f9e4d2d97797951327be291a1b7491995a89ca6",
+    "correctedRGBA": "dd42e8a02c7206dbf2bdda9397441d932ecae36616d6af335244716a2bc57f86",
+    "patch": "patches/3487-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "0d93727de6a5bc44f882cfee5783617d45801817e91700b422a72fffdf898671",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 3487,
+    "id": "scoring-zone-sz6-champion-s-aura",
+    "path": "public/assets/cards/scoring-zone-sz6-champion-s-aura.webp",
+    "field": "image",
+    "source": "a91b57d7132e46cbf96a47004dd3096b4135490a3af049b20af9ff66484325f6",
+    "final": "5e5ef3df8f17c2fb249d3453e9b30df80b9ce79508150908938599ca1010cfbd",
+    "changedPixels": 18937,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 27951,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1352040,
+    "originalRGBA": "badd64adbae2557859779569f2f76b93664d60fd509da9e6efb842f0d8380460",
+    "correctedRGBA": "a9be2158d67b4833c2eb0361b020482a0d7152e6a13d3ec659324b1cda195083",
+    "patch": "patches/3487-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "0958574c39ca7fc8882900515b80d986703ff1e3999484a920c1309b8bdfb421",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3489,
+    "id": "spring-2002-redemption-r12-king-kai-s-new-home",
+    "path": "public/assets/cards/downloads/spring-2002-redemption-r12-king-kai-s-new-home.webp",
+    "field": "downloadImage",
+    "source": "5ec79a73748e14c70f68b3aaeb442746e6894c0bf6066d5ae361ac3ed6e09077",
+    "final": "8b22ef5373a34ec5dc28ed3625c3663eaf8536154041f640a82fa0ca51ed4bad",
+    "changedPixels": 211443,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 211443,
+    "size": [
+      2968,
+      2120
+    ],
+    "bytes": 4225052,
+    "originalRGBA": "0f13acefce570c699aa7bb623d6068f20a1d3e4aced471a3fee38b2edf292c11",
+    "correctedRGBA": "40b8c4f48919c1f3ee616052f94f2741e1ae78a0e732b58780d23c44e818e580",
+    "patch": "patches/3489-downloadImage.png",
+    "patchOrigin": [
+      32,
+      290
+    ],
+    "patchSHA256": "9e28ee2a9fab70c32fa06778703ee7ba6516d01c714624635de95a2edbf4a327",
+    "changedBounds": [
+      32,
+      290,
+      2934,
+      1257
+    ]
+  },
+  {
+    "index": 3489,
+    "id": "spring-2002-redemption-r12-king-kai-s-new-home",
+    "path": "public/assets/cards/spring-2002-redemption-r12-king-kai-s-new-home.webp",
+    "field": "image",
+    "source": "36484acd1d71e35ca28b2b729446d3ec81597b79679d666a26bc0425711e559b",
+    "final": "895b16557ba004edd886e94830f01708ff7f820fa3f11393664fad0ea8098ba1",
+    "changedPixels": 53077,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 60172,
+    "size": [
+      1484,
+      1060
+    ],
+    "bytes": 1477692,
+    "originalRGBA": "a6c865e0e86c88cc35dd28f5139c67b4017f54cabf342232194180875bbb5b00",
+    "correctedRGBA": "a898fe0658f1cd73582a729326a0fe5c6ad69f617cbf3d559f63b8d9c198f051",
+    "patch": "patches/3489-image.png",
+    "patchOrigin": [
+      16,
+      145
+    ],
+    "patchSHA256": "d0c6be257306e0167b6d146f0d11436ae671849204309d0347d38023cbf60629",
+    "changedBounds": [
+      16,
+      145,
+      1467,
+      629
+    ]
+  },
+  {
+    "index": 3490,
+    "id": "spring-2002-redemption-r13-goku-s-house",
+    "path": "public/assets/cards/downloads/spring-2002-redemption-r13-goku-s-house.webp",
+    "field": "downloadImage",
+    "source": "50036a3ec29190a6b9f009e44ac0a4004aa9687bb672bdaab44664dd1249b0b5",
+    "final": "af4bd21bd57a8caef8dc3659cc2198edcabd4bb7ca6aa668d840adcf30371dde",
+    "changedPixels": 231190,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 231190,
+    "size": [
+      2968,
+      2120
+    ],
+    "bytes": 4548524,
+    "originalRGBA": "dd0ca344425f3b8eb911bdb289b4ffcdcab58ddfbf350eca067cfe0c9add3b4b",
+    "correctedRGBA": "5811b1af322d3807d8710144f3954025c0c37a4ff55befd2d72596b782872cf6",
+    "patch": "patches/3490-downloadImage.png",
+    "patchOrigin": [
+      32,
+      290
+    ],
+    "patchSHA256": "9635a09fbaa819765116473c5f5c83d73bd974886f9448e4375412b2d3631cfe",
+    "changedBounds": [
+      32,
+      290,
+      2934,
+      1257
+    ]
+  },
+  {
+    "index": 3490,
+    "id": "spring-2002-redemption-r13-goku-s-house",
+    "path": "public/assets/cards/spring-2002-redemption-r13-goku-s-house.webp",
+    "field": "image",
+    "source": "ed6ce9097512cc1b2e2239f06ec19ffeead45e5fb310c101da8b9d457eeb21dc",
+    "final": "bdf79726d6a2d073105d6176805bf91ecc890869dd5f01d021df4a45fd90bb2d",
+    "changedPixels": 58094,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 64396,
+    "size": [
+      1484,
+      1060
+    ],
+    "bytes": 1585180,
+    "originalRGBA": "222f8a3850381dc39eaef76d94f224fa037b19575976c141b9ee8159ce9ea835",
+    "correctedRGBA": "e447ae471405f3db175f7057d69b5c94ccfc866e56565a971ab12d6fddd2a0f0",
+    "patch": "patches/3490-image.png",
+    "patchOrigin": [
+      16,
+      145
+    ],
+    "patchSHA256": "4a1a52c2e5950e5f1a77f34baf20e63f25df40c22fc1a5aaad272f76e6fca3bd",
+    "changedBounds": [
+      16,
+      145,
+      1467,
+      629
+    ]
+  },
+  {
+    "index": 3492,
+    "id": "tapkar-redemption-tr2-vegeta-s-energy-thrust",
+    "path": "public/assets/cards/downloads/tapkar-redemption-tr2-vegeta-s-energy-thrust.webp",
+    "field": "downloadImage",
+    "source": "4a3735891f9cc5b970012f8c28b365ff79f4b26f832d96e35b841c666372f9d7",
+    "final": "bfaf5530573001293d1f40c3df9941f1381cfde07db57aae0a6d151b53b049dd",
+    "changedPixels": 83899,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 83899,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4273368,
+    "originalRGBA": "b0461c035f5c3fa7a8bcc8cba50bf1f5a34c70c036bd918201288ae5fbba56f7",
+    "correctedRGBA": "f418c3d0cc5948d2ffca4334cf216ebb3ac9c6a75457b474353685760f580bb6",
+    "patch": "patches/3492-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "baad7f0c990a2facd487dd30f7632d8f14f45945c118966374fb9e5229d682b7",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 3492,
+    "id": "tapkar-redemption-tr2-vegeta-s-energy-thrust",
+    "path": "public/assets/cards/tapkar-redemption-tr2-vegeta-s-energy-thrust.webp",
+    "field": "image",
+    "source": "5e8f2ef8834ecdb02c5c96c171c516cc16e6cd8c3ef505fdbea1195db0a52b6d",
+    "final": "b59ded938a3831ae71257a8a0c6a371d8c5f281fa5b68ab0d04f84ac3884cee2",
+    "changedPixels": 20654,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 29548,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1468434,
+    "originalRGBA": "0e0afd39b551b9d1d3cbf0487df9c254349ee2c01dcc3869cdc3d8bf56c0b7bb",
+    "correctedRGBA": "6938aa55bb8e89ed8a437aa3aeeac7850ccc0b9d27684fbf9aabd057e6842496",
+    "patch": "patches/3492-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "b8941451ae39187fe13c6a74619867cf0727a852a6a3e42d9c3d0e4dad471a91",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3497,
+    "id": "tuff-enuff-tf4-orange-smackdown",
+    "path": "public/assets/cards/downloads/tuff-enuff-tf4-orange-smackdown.webp",
+    "field": "downloadImage",
+    "source": "b513a32295dc814c7ab6671b838a0658e627cacf78043193be7176acac93e0ee",
+    "final": "55d73d4581a79ee4d0e9aacf7e292f7e605144c71c60494010e5cd206dd9e3e3",
+    "changedPixels": 1089,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1089,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5497222,
+    "originalRGBA": "9c5dcb4ea552dc5d9697931e87d7df920cd87d71755cc1b5b99068fa9896c42c",
+    "correctedRGBA": "bccd5d167fe3db0b5c2c6788276a9c7933ac9c0c73876507962178a25d322bee",
+    "patch": "patches/3497-downloadImage.png",
+    "patchOrigin": [
+      674,
+      753
+    ],
+    "patchSHA256": "8cdb0de0528b09f8d0bfe049541d045ff812a51ed84c678b617cfee0f8830dc7",
+    "changedBounds": [
+      674,
+      753,
+      1350,
+      1130
+    ]
+  },
+  {
+    "index": 3497,
+    "id": "tuff-enuff-tf4-orange-smackdown",
+    "path": "public/assets/cards/tuff-enuff-tf4-orange-smackdown.webp",
+    "field": "image",
+    "source": "7ff6b2b0deabc7122df7379071d2aa4bbc1cb49f6d084b3478fd81eb6ffa504a",
+    "final": "e946173c64b462874379131e4a86312876e563a8a3b30ac606cfd74bd411b796",
+    "changedPixels": 294,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 543,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1734510,
+    "originalRGBA": "f0b035836495729b114f19ca7a90ee09b6486e85f5730fa01a53f3b0c899cce4",
+    "correctedRGBA": "e058c3be5af77eeeb8cb1ca873ede1d57520eee17ca0d8fd8e592eea4688012e",
+    "patch": "patches/3497-image.png",
+    "patchOrigin": [
+      337,
+      376
+    ],
+    "patchSHA256": "b0584fabbd612e78779375c2622c0c7a4e307f6ee9f18af6cc596aa2793a1004",
+    "changedBounds": [
+      337,
+      376,
+      675,
+      565
+    ]
+  },
+  {
+    "index": 3530,
+    "id": "gt-league-l1-1-sucking-dragon-balls",
+    "path": "public/assets/cards/downloads/gt-league-l1-1-sucking-dragon-balls.webp",
+    "field": "downloadImage",
+    "source": "320a51db4a3d211140f9cdd3163c0bdab87ae340e436ebd7e3fc25fed05c7f84",
+    "final": "0fa549e651d5beee9a6fa8d56353337dd42e8c60ebff809559f41c9ef5492792",
+    "changedPixels": 19603,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 19603,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4711346,
+    "originalRGBA": "14c8f575e69524fed90b6f55689b8e1af6f444bb04a56c57be1ad09d8d5848c3",
+    "correctedRGBA": "03895c70261f8f739c1f0acda86aba64f5d7054c7b401a4314d7a2f6e9d0d81e",
+    "patch": "patches/3530-downloadImage.png",
+    "patchOrigin": [
+      1133,
+      637
+    ],
+    "patchSHA256": "02c5cc6ad058a1ab660a01b13b0a625b1d49a39babe38e0825dbef9af8de3c55",
+    "changedBounds": [
+      1133,
+      637,
+      1525,
+      957
+    ]
+  },
+  {
+    "index": 3530,
+    "id": "gt-league-l1-1-sucking-dragon-balls",
+    "path": "public/assets/cards/gt-league-l1-1-sucking-dragon-balls.webp",
+    "field": "image",
+    "source": "e17c92fa5d7c6ab3a9d2abc5e3b129bfb48ed0e297fd2b4af199b3d7ba8672e5",
+    "final": "09cadd4ee30257b52d7e80e2f326706c4831bff396499ae26e38fe76813e06ef",
+    "changedPixels": 5063,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 6620,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1480066,
+    "originalRGBA": "1b2ed848497e10afd7fcf3d5d5a8f1231562a31b1c845e8be07080052e28553e",
+    "correctedRGBA": "70b84b93eb5503ad2c24dd9a83175ac654a223d7e7836ae4dcf39bc8faad763b",
+    "patch": "patches/3530-image.png",
+    "patchOrigin": [
+      566,
+      318
+    ],
+    "patchSHA256": "b985472a3c879711f0c39e06bf9f5d66ae32b267ee4f42801a0e692a998a9abb",
+    "changedBounds": [
+      566,
+      318,
+      763,
+      479
+    ]
+  }
+]
