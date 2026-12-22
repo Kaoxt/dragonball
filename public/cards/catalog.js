@@ -6630,8 +6630,8 @@ export const catalog = [
     "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/P10_e899c7f2-0c14-4729-a608-b7288b816465.png?v=1756072714",
     "rarity": "Promo",
     "rules": "Physical attack. DAMAGE: AT stages. HIT: Deal 3 additional life cards of damage.",
-    "image": "/assets/cards/frieza-p10-orange-forceful-kick.webp?v=8b7c556bc668",
-    "downloadImage": "/assets/cards/downloads/frieza-p10-orange-forceful-kick.webp?v=5833399fd2b0",
+    "image": "/assets/cards/frieza-p10-orange-forceful-kick.webp?v=2aa2d02caa32",
+    "downloadImage": "/assets/cards/downloads/frieza-p10-orange-forceful-kick.webp?v=a2b6e2427f82",
     "templateVersion": 3
   },
   {
@@ -7594,11 +7594,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-056-frieza-s-tail-hold.webp?v=0b2733b0c0dc",
+    "image": "/assets/cards/trunks-056-frieza-s-tail-hold.webp?v=bb1f19a7be01",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-56",
-    "downloadImage": "/assets/cards/downloads/trunks-056-frieza-s-tail-hold.webp?v=4078c9d747b4",
+    "downloadImage": "/assets/cards/downloads/trunks-056-frieza-s-tail-hold.webp?v=b81d9132ab9d",
     "rules": "Physical attack. DAMAGE: AT stages. HIT: Banish an Ally of your choice. Banish after use.",
     "rarity": "Uncommon",
     "templateVersion": 3
@@ -13075,8 +13075,8 @@ export const catalog = [
     "style": "Saiyan",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-111-saiyan-lightning-dodge.webp?v=6d2b18b89984",
-    "downloadImage": "/assets/cards/downloads/android-111-saiyan-lightning-dodge.webp?v=a54ffaf5c291",
+    "image": "/assets/cards/android-111-saiyan-lightning-dodge.webp?v=556a4aaf01c7",
+    "downloadImage": "/assets/cards/downloads/android-111-saiyan-lightning-dodge.webp?v=49191409ae6c",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-111",
@@ -14804,8 +14804,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-67",
     "rules": "After you take damage from a successful energy attack, search your Life Deck for an Ally and place it in play at 4 stages above 0.",
     "rarity": "Uncommon",
-    "image": "/assets/cards/cell-067-orange-ally-drill.webp?v=231f6c6599d7",
-    "downloadImage": "/assets/cards/downloads/cell-067-orange-ally-drill.webp?v=845e21aedad7",
+    "image": "/assets/cards/cell-067-orange-ally-drill.webp?v=b5a1ad61e82d",
+    "downloadImage": "/assets/cards/downloads/cell-067-orange-ally-drill.webp?v=081fcde5361a",
     "templateVersion": 3
   },
   {
@@ -17968,8 +17968,8 @@ export const catalog = [
     "rules": "Focused physical attack. DAMAGE: AT stages. HIT: Capture an opponent's Dragon Ball.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/cell-games-047-blue-pivot-kick.webp?v=ea9f4bfab9fc",
-    "downloadImage": "/assets/cards/downloads/cell-games-047-blue-pivot-kick.webp?v=389771637fd9"
+    "image": "/assets/cards/cell-games-047-blue-pivot-kick.webp?v=5598815ec339",
+    "downloadImage": "/assets/cards/downloads/cell-games-047-blue-pivot-kick.webp?v=69fbb556b739"
   },
   {
     "id": "cell-games-048-blue-stamina-drill",
@@ -19819,8 +19819,8 @@ export const catalog = [
     "rules": "Sensei Deck. POWER: For the rest of Combat, your energy attacks cost -1 stage (minimum 0) and deal +1 stage of damage for each Ally your opponent has in play. Raise your anger 1 level.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-054-blue-rebound.webp?v=07c9c7e595cc",
-    "downloadImage": "/assets/cards/downloads/world-games-054-blue-rebound.webp?v=bb853a79e692"
+    "image": "/assets/cards/world-games-054-blue-rebound.webp?v=75122ec47644",
+    "downloadImage": "/assets/cards/downloads/world-games-054-blue-rebound.webp?v=b2ae64cac174"
   },
   {
     "id": "world-games-055-blue-videl-s-knee-bash",
@@ -23387,8 +23387,8 @@ export const catalog = [
       0
     ],
     "alignment": "Hero",
-    "image": "/assets/cards/world-games-199-videl-the-protector.webp?v=ca5da44e447e",
-    "downloadImage": "/assets/cards/downloads/world-games-199-videl-the-protector.webp?v=3062d255db8a"
+    "image": "/assets/cards/world-games-199-videl-the-protector.webp?v=d9a737cc0004",
+    "downloadImage": "/assets/cards/downloads/world-games-199-videl-the-protector.webp?v=79905ec5b58f"
   },
   {
     "id": "world-games-200-videl-the-determined",
@@ -26927,8 +26927,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-049-majin-daburas-offensive-leverage.webp?v=071e362cd57b",
-    "downloadImage": "/assets/cards/downloads/babidi-049-majin-daburas-offensive-leverage.webp?v=87164740af7a"
+    "image": "/assets/cards/babidi-049-majin-daburas-offensive-leverage.webp?v=ac2b124a8416",
+    "downloadImage": "/assets/cards/downloads/babidi-049-majin-daburas-offensive-leverage.webp?v=20d2bab661fb"
   },
   {
     "id": "babidi-050-majin-daburas-petrifying-spit",
@@ -27173,8 +27173,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rules": "Limit 1 per deck. Majin only. Stops the first unstopped attack against you each Combat.",
     "templateVersion": 3,
-    "image": "/assets/cards/babidi-060-majin-defense-drill.webp?v=139a325a70a5",
-    "downloadImage": "/assets/cards/downloads/babidi-060-majin-defense-drill.webp?v=89296271b6d8"
+    "image": "/assets/cards/babidi-060-majin-defense-drill.webp?v=3e011b91c01b",
+    "downloadImage": "/assets/cards/downloads/babidi-060-majin-defense-drill.webp?v=9a9aabc8af33"
   },
   {
     "id": "babidi-061-majin-lightning-hit",
@@ -27224,8 +27224,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rules": "Majin only. If you declared a Tokui-Waza, your physical attacks with no printed damage modifiers deal +2 life cards and are focused.",
     "templateVersion": 3,
-    "image": "/assets/cards/babidi-063-majin-power-drill.webp?v=713dad1d000d",
-    "downloadImage": "/assets/cards/downloads/babidi-063-majin-power-drill.webp?v=34a367ad3941"
+    "image": "/assets/cards/babidi-063-majin-power-drill.webp?v=da94c6e97a00",
+    "downloadImage": "/assets/cards/downloads/babidi-063-majin-power-drill.webp?v=857ff4db5885"
   },
   {
     "id": "babidi-064-majin-power-shift",
@@ -29070,8 +29070,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT +3 stages. For this Combat, attacks by your \"Android\" personalities cannot be prevented.",
     "templateVersion": 3,
     "crd": "No card-specific correction found in the supplied Expanded CRD. General energy default: cost 2 stages and 4 life cards when omitted. Non-Combat includes Setups and Drills.",
-    "image": "/assets/cards/movie7-m32-android-18-s-left-hook.webp?v=a7694b8d955d",
-    "downloadImage": "/assets/cards/downloads/movie7-m32-android-18-s-left-hook.webp?v=12ff87f77c34"
+    "image": "/assets/cards/movie7-m32-android-18-s-left-hook.webp?v=9573eb79c9e7",
+    "downloadImage": "/assets/cards/downloads/movie7-m32-android-18-s-left-hook.webp?v=106271fd004b"
   },
   {
     "id": "movie7-m33-betrayal",
@@ -32805,8 +32805,8 @@ export const catalog = [
     "crd": "The two-card Sensei Deck payment may be made only once per physical attack.",
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/majin-buu-145-saiyan-pressure-technique.webp?v=0a7658e98ebb",
-    "downloadImage": "/assets/cards/downloads/majin-buu-145-saiyan-pressure-technique.webp?v=cb4ede32e46e"
+    "image": "/assets/cards/majin-buu-145-saiyan-pressure-technique.webp?v=5654a80313f4",
+    "downloadImage": "/assets/cards/downloads/majin-buu-145-saiyan-pressure-technique.webp?v=bf57d843dc47"
   },
   {
     "id": "majin-buu-147-supreme-kai-s-help",
@@ -35139,8 +35139,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-008-hercule-s-immunity.webp?v=da6af3b2ccb7",
-    "downloadImage": "/assets/cards/downloads/fusion-008-hercule-s-immunity.webp?v=bab33fe36348"
+    "image": "/assets/cards/fusion-008-hercule-s-immunity.webp?v=8cf111ebf629",
+    "downloadImage": "/assets/cards/downloads/fusion-008-hercule-s-immunity.webp?v=8301ca4715cb"
   },
   {
     "id": "fusion-009-heroic-effort",
@@ -39088,8 +39088,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/kid-buu-070-quick-teleportation-drill.webp?v=97a6a95bdd8f",
-    "downloadImage": "/assets/cards/downloads/kid-buu-070-quick-teleportation-drill.webp?v=44ead27cbaa0"
+    "image": "/assets/cards/kid-buu-070-quick-teleportation-drill.webp?v=3386a7f14a91",
+    "downloadImage": "/assets/cards/downloads/kid-buu-070-quick-teleportation-drill.webp?v=6c50107641b8"
   },
   {
     "id": "kid-buu-071-recoome-s-vogue-drill",
@@ -40431,8 +40431,8 @@ export const catalog = [
     "width": 1060,
     "height": 1484,
     "promoCategory": "Kid Buu Saga Promos",
-    "image": "/assets/cards/kid-buu-p8-uub-s-crushing-dive.webp?v=6eb1275fc6bc",
-    "downloadImage": "/assets/cards/downloads/kid-buu-p8-uub-s-crushing-dive.webp?v=3b30782ef79f"
+    "image": "/assets/cards/kid-buu-p8-uub-s-crushing-dive.webp?v=05fb892751ca",
+    "downloadImage": "/assets/cards/downloads/kid-buu-p8-uub-s-crushing-dive.webp?v=5822efc15cd5"
   },
   {
     "id": "kid-buu-p9-master-roshi-s-scouting-drill",
@@ -41857,8 +41857,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/tuff-enuff-tf5-red-smackdown.webp?v=3412c0e71012",
-    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf5-red-smackdown.webp?v=5793df0ed505",
+    "image": "/assets/cards/tuff-enuff-tf5-red-smackdown.webp?v=e7f5c5ad0758",
+    "downloadImage": "/assets/cards/downloads/tuff-enuff-tf5-red-smackdown.webp?v=95e02208f70e",
     "formatRestriction": "Tuff Enuff only"
   },
   {
@@ -44754,8 +44754,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/movie-9-bojack-unbound-015-orange-brick-breaker.webp?v=424cc396b679",
-    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-015-orange-brick-breaker.webp?v=78293257ac8d",
+    "image": "/assets/cards/movie-9-bojack-unbound-015-orange-brick-breaker.webp?v=0fea014056a8",
+    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-015-orange-brick-breaker.webp?v=9750d2b3302e",
     "senseiDeckOnly": true,
     "formatRestriction": "Sensei Deck only"
   },
@@ -48258,8 +48258,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-037-blue-lofty-finesse.webp?v=d5637113b0ec",
-    "downloadImage": "/assets/cards/downloads/baby-037-blue-lofty-finesse.webp?v=2964df29bd36",
+    "image": "/assets/cards/baby-037-blue-lofty-finesse.webp?v=2404ff272382",
+    "downloadImage": "/assets/cards/downloads/baby-037-blue-lofty-finesse.webp?v=dc687690d883",
     "starburst": true
   },
   {
@@ -56373,8 +56373,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-203-fistful-of-pain.webp?v=b651db03d852",
-    "downloadImage": "/assets/cards/downloads/baby-203-fistful-of-pain.webp?v=874d371dcb06",
+    "image": "/assets/cards/baby-203-fistful-of-pain.webp?v=8779fa40cd46",
+    "downloadImage": "/assets/cards/downloads/baby-203-fistful-of-pain.webp?v=64b9a2ca1cee",
     "attackPanel": {
       "life_cards": null,
       "stages": {
@@ -78624,8 +78624,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-050-orange-eagle-dodge.webp?v=a1f1f2308be6",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-050-orange-eagle-dodge.webp?v=2a78eaf05c1d",
+    "image": "/assets/cards/shadow-dragon-050-orange-eagle-dodge.webp?v=e433318b34b9",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-050-orange-eagle-dodge.webp?v=781cc699d766",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -83536,8 +83536,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-151-red-torso-crash.webp?v=da3fe63ccf8e",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-151-red-torso-crash.webp?v=fa84015df11c",
+    "image": "/assets/cards/shadow-dragon-151-red-torso-crash.webp?v=9d0878c11445",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-151-red-torso-crash.webp?v=18cdf2a03d89",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -84624,8 +84624,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-181-blue-dragon-hammer.webp?v=e7031ef7a57a",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-181-blue-dragon-hammer.webp?v=b29bb3e95117",
+    "image": "/assets/cards/shadow-dragon-181-blue-dragon-hammer.webp?v=1f043d84f8db",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-181-blue-dragon-hammer.webp?v=4288a9b0ea22",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -86642,8 +86642,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-220-red-redirect.webp?v=bd0e567bff6b",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-220-red-redirect.webp?v=1803023ea939",
+    "image": "/assets/cards/shadow-dragon-220-red-redirect.webp?v=5091c31f78c1",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-220-red-redirect.webp?v=9c2bc7f064d4",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -107462,8 +107462,8 @@ export const catalog = [
     "crdReview": {
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/gt-league-l1-2-bowling-for-pan.webp?v=ddc5c24cb391",
-    "downloadImage": "/assets/cards/downloads/gt-league-l1-2-bowling-for-pan.webp?v=1511213b7d0e"
+    "image": "/assets/cards/gt-league-l1-2-bowling-for-pan.webp?v=25c5c3a97c23",
+    "downloadImage": "/assets/cards/downloads/gt-league-l1-2-bowling-for-pan.webp?v=77539637cd8e"
   },
   {
     "id": "gt-league-l1-3-i-m-mellllltiiiing-mellllting",
@@ -117236,8 +117236,8 @@ export const catalog = [
       600000
     ],
     "foilProfile": "brushed-v3",
-    "image": "/assets/cards/androids-redemption-r9-cell-stage-one.webp?v=1b7525f70ee1",
-    "downloadImage": "/assets/cards/downloads/androids-redemption-r9-cell-stage-one.webp?v=317db43f1189"
+    "image": "/assets/cards/androids-redemption-r9-cell-stage-one.webp?v=da7b56262ec4",
+    "downloadImage": "/assets/cards/downloads/androids-redemption-r9-cell-stage-one.webp?v=e1742c61ccf4"
   },
   {
     "id": "androids-redemption-r10-cell",
