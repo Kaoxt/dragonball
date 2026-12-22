@@ -4,7 +4,7 @@ The four approved GT covers are published ahead of their card sets. The director
 
 The gallery shows Baby Saga, Super 17 Saga, Shadow Dragon Saga and Lost Episodes Saga in that order. Each cover appears as soon as one numbered card has `status: "Ready"`, `image` and `downloadImage`. The tile reports the published card count. The Worker and browser share this rule. The set dropdown lists the Z sagas, Promotional Cards, then the GT releases.
 
-The Baby Saga and Super 17 Saga set pages use horizontal banners on a transparent 2172 × 724 canvas. Both leave 64 clear pixels between the visible emblem and the lettering. Super 17 pairs the gold RR shield from its card masters with the silver-and-gold set name.
+The GT set pages display their booster wordmarks beside the Cards heading. Baby Saga uses the full cover to preserve the tip of the Y. Super 17, Shadow Dragon and Lost Episodes use the framed covers. GT Promotional Cards stacks the original GT mark over its title bar. Baby Saga and Super 17 Saga retain their horizontal sharing banners on a transparent 2172 × 724 canvas. Both leave 64 clear pixels between the visible emblem and the lettering. Super 17 pairs the gold RR shield from its card masters with the silver-and-gold set name.
 
 | Set | Main checklist | Cover filename |
 | --- | --- | --- |

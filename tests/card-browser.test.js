@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {promoDirectory,GT_PROMOTIONAL_SET} from '../public/cards/promo-collections.js';
-import {setDirectoryHTML} from '../public/cards/set-directory.js';
+import {setDirectoryHTML,setHeader} from '../public/cards/set-directory.js';
 import {renderGatefoldDetail} from '../public/cards/gatefold-detail.js';
 import {cardViewImage} from '../public/cards/card-view.js';
 import {cardTypeLabel} from '../public/cards/card-types.js';
@@ -19,6 +19,7 @@ function browser(path='/cards/',navigatorOverrides={}) {
     add(option){this.options.push(option);}
     append(...children){this.children.push(...children);}
     replaceChildren(...children){this.children=children;if(this.tagName==='select')this.options=children;}
+    getAttribute(name){return this[name]??null;}
     setAttribute(name,value){this[name]=value;}
     addEventListener(name,fn){this.events[name]=fn;}
     showModal(){this.open=true;} close(){this.open=false;}
@@ -39,7 +40,7 @@ function browser(path='/cards/',navigatorOverrides={}) {
     replaceState(state,unused,path){entries[position]={path,state};setLocation(path);},
     back(){if(position){position--;move();}},forward(){if(position<entries.length-1){position++;move();}}};
   const document={getElementById:id=>elements[id],createElement:tag=>new Element(tag),title:''};
-  const context=vm.createContext({promoDirectory,renderGatefoldDetail,cardViewImage,cardTypeLabel,catalog,cardPath,setPath,catalogRoute,catalogSets,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories,document,window,location,history,URL,URLSearchParams,setDirectoryHTML,
+  const context=vm.createContext({promoDirectory,renderGatefoldDetail,cardViewImage,cardTypeLabel,catalog,cardPath,setPath,catalogRoute,catalogSets,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories,document,window,location,history,URL,URLSearchParams,setDirectoryHTML,setHeader,
     Option:class{constructor(text,value){this.text=text;this.value=value;}},
     localStorage:{removeItem(){removed++;}},navigator:{clipboard:{writeText:async value=>{copied=value;}},...navigatorOverrides}});
   vm.runInContext(source,context);
@@ -51,12 +52,31 @@ const gtPromo=card=>card.game==='Dragon Ball GT'||card.subset==='GT Preview';
 const grid=b=>b.elements['card-grid'].children;
 const pageLink=(b,n)=>b.elements['pagination-top'].children.find(el=>el['aria-label']===`Page ${n}`);
 
+test('each set loads only its own booster header, including both promo collections',()=>{
+ const early=['saiyan','frieza','trunks','androids','cell'];
+ const sets=promoDirectory(catalog).sets;
+ assert.equal(sets.length,17);
+ for(const set of sets){
+  const page=browser(set.path);
+  const logo=page.elements['collection-logo'];
+  const name=set.slug.replace(/-saga$/,'');
+  assert.equal(logo.hidden,false,set.name);
+  assert.equal(logo.alt,set.name);
+  assert.equal(logo.src,`/assets/sets/${name}-booster-header.${early.includes(name)?'svg':'webp'}`);
+  assert.equal(logo.className,early.includes(name)?'booster-early':'booster-cover');
+  assert.equal(page.elements['collection-name'].hidden,true);
+ }
+ for(const path of ['/cards/','/cards/all/','/cards/not-a-set/']){
+  assert.equal(browser(path).elements['collection-logo'].hidden,true);
+ }
+});
+
 test('Fusion Saga shows the ready cards in printed number order under its approved banner',()=>{
  const b=browser('/cards/fusion-saga/'),el=b.elements;
  assert.equal(el.set.value,'Fusion Saga');
  assert.equal(el['card-link-error'].hidden,true);
- assert.equal(el['collection-logo-fusion'].hidden,false);
- assert.match(el['collection-logo-fusion'].src,/fusion-saga-logo\.png/);
+ assert.equal(el['collection-logo'].hidden,false);
+ assert.match(el['collection-logo'].src,/fusion-booster-header\.webp/);
  assert.equal(el['collection-name'].hidden,true);
  const ready=catalog.filter(card=>card.set==='Fusion Saga').sort((a,b)=>a.number.localeCompare(b.number,undefined,{numeric:true}));
  const links=ready.map(cardPath);
@@ -69,9 +89,9 @@ test('Fusion Saga shows the ready cards in printed number order under its approv
  }
  b.events.pageshow();b.click(el.clear);
  assert.equal(b.location.pathname,'/cards/fusion-saga/');
- assert.equal(el['collection-logo-fusion'].hidden,false);
- assert.equal(browser('/cards/').elements['collection-logo-fusion'].hidden,true);
- assert.equal(browser('/cards/majin-buu-saga/').elements['collection-logo-fusion'].hidden,true);
+ assert.equal(el['collection-logo'].hidden,false);
+ assert.equal(browser('/cards/').elements['collection-logo'].hidden,true);
+ assert.equal(browser('/cards/majin-buu-saga/').elements['collection-logo'].alt,'Majin Buu Saga');
 });
 
 test('Promotional Cards replaces the top promo panel and individual subset options',()=>{
@@ -217,9 +237,9 @@ test('Cell Games Saga exposes 142 reviewed cards across three pages and resolves
  assert.equal(cards.length,142);assert.equal(grid(b).length,52);
  assert.equal(b.elements['results-count'].textContent,'Showing 1–52 of 142 cards in Cell Games Saga');
  assert.equal(b.elements['collection-name'].hidden,true);
- assert.equal(b.elements['collection-logo-cell-games'].hidden,false);
- assert.equal(b.elements['collection-logo-cell-games'].alt,'Cell Games Saga');
- assert.match(b.elements['collection-logo-cell-games'].src,/cell-games-saga-logo-brushed-green\.webp/);
+ assert.equal(b.elements['collection-logo'].hidden,false);
+ assert.equal(b.elements['collection-logo'].alt,'Cell Games Saga');
+ assert.match(b.elements['collection-logo'].src,/cell-games-booster-header\.webp/);
  assert.equal(b.elements['collection-name'].textContent,'Cell Games Saga');
  assert.equal(b.elements['pagination-top'].hidden,false);
  assert.deepEqual(grid(b).map(c=>c.href),Array.from({length:52},(_,i)=>`/cards/cell-games-saga/${String(i+1).padStart(3,'0')}`));
@@ -386,10 +406,9 @@ test('all-cards links keep their own route and pagination',()=>{
 test('Trunks Saga shows all 216 cards across five pages, with its wordmark and working detail links',()=>{
  const b=browser('/cards/trunks-saga/?sort=number'),el=b.elements;
  assert.equal(grid(b).length,52);
- assert.equal(el['collection-logo-trunks'].hidden,false);
- assert.equal(el['collection-logo-trunks'].src,'/assets/sets/trunks-saga-logo-brushed-purple.webp?v=20261026-set-banners');
- assert.equal(el['collection-logo'].hidden,true);
- assert.equal(el['collection-logo-frieza'].hidden,true);
+ assert.equal(el['collection-logo'].hidden,false);
+ assert.equal(el['collection-logo'].src,'/assets/sets/trunks-booster-header.svg');
+ assert.equal(el['collection-logo'].alt,'Trunks Saga');
  assert.equal(el['pagination-top'].hidden,false);
  assert.deepEqual(grid(b).map(c=>c.href),Array.from({length:52},(_,i)=>`/cards/trunks-saga/${String(i+1).padStart(3,'0')}`));
  b.click(grid(b)[2]);
@@ -425,15 +444,15 @@ test('Trunks Saga shows all 216 cards across five pages, with its wordmark and w
 test('Android set shows its banner through refresh and hides it outside that set',()=>{
  const b=browser('/cards/android-saga/'),el=b.elements;
  assert.equal(el.set.value,'Androids Saga');
- assert.equal(el['collection-logo-android'].hidden,false);
- assert.equal(el['collection-logo-android'].src,'/assets/sets/androids-saga-logo-brushed-crimson.webp?v=20261205-androids');
+ assert.equal(el['collection-logo'].hidden,false);
+ assert.equal(el['collection-logo'].src,'/assets/sets/androids-booster-header.svg');
  assert.equal(el['collection-name'].hidden,true);
- for(const id of ['collection-logo','collection-logo-frieza','collection-logo-trunks'])assert.equal(el[id].hidden,true);
+ assert.equal(el['collection-logo'].alt,'Androids Saga');
  const expected=catalog.filter(c=>c.set==='Androids Saga').sort((a,b)=>a.number.localeCompare(b.number,undefined,{numeric:true})).slice(0,52).map(cardPath);
  assert.ok(expected.length>0);assert.deepEqual(grid(b).map(c=>c.href),expected);
- b.events.pageshow();assert.equal(el['collection-logo-android'].hidden,false);
- assert.equal(browser('/cards/').elements['collection-logo-android'].hidden,true);
- assert.equal(browser('/cards/trunks-saga/').elements['collection-logo-android'].hidden,true);
+ b.events.pageshow();assert.equal(el['collection-logo'].hidden,false);
+ assert.equal(browser('/cards/').elements['collection-logo'].hidden,true);
+ assert.equal(browser('/cards/trunks-saga/').elements['collection-logo'].alt,'Trunks Saga');
 });
 
 
@@ -506,7 +525,7 @@ test('GT Promotional Cards lists only GT releases across pages and preserves car
  for(let page=1;page<=Math.ceil(expected.length/52);page++){
   const b=browser('/cards/gt-promotional-cards/?page='+page);
   assert.equal(b.elements.set.value,GT_PROMOTIONAL_SET);
-  assert.equal(b.elements['collection-logo-gt'].hidden,false);
+  assert.equal(b.elements['collection-logo'].hidden,false);
   assert.equal(b.elements['subset-field'].hidden,false);
   assert.deepEqual(new Set(b.elements.subset.options.map(o=>o.value)),new Set(['',...expected.map(promoCategory)]));
   links.push(...grid(b).filter(el=>el.className==='catalog-card').map(el=>el.href));

@@ -1,0 +1,227 @@
+{
+  "sources": "Approved directory covers at native resolution. Paths use the bottom strip of each source. The five early headers are native SVG with the outlines from early-cover-labels.svg and separate emblem layers.",
+  "headers": {
+    "cell-games": {
+      "source": "public/assets/sets/cell-games-saga-cover-large.webp",
+      "sourceSHA256": "8d90336e7256b507f70cf3894f65261ddb47040ac747f87cd117e208998bac2e",
+      "stripHeight": 480,
+      "offsetY": 0,
+      "path": "M30 344L163 313L156 297H116Q94 297 103 274L140 198Q147 182 166 182H206Q201 175 206 163L253 66Q260 51 278 51H396Q421 51 410 78L406 87Q413 83 422 83H496Q508 83 513 92L535 45Q548 19 562 43L580 70L596 41Q608 23 618 43L635 70Q639 76 634 86L591 179Q588 190 577 190H541Q535 190 531 187Q527 190 522 190H483Q475 190 472 185Q464 190 456 190H368Q360 190 355 183Q346 190 334 190H266Q276 196 271 205H338Q345 205 352 211Q358 205 369 205H475Q483 205 487 213Q494 205 504 205H569Q578 205 581 211Q587 205 594 205H665Q686 205 675 225L665 241Q665 249 661 256L648 280Q642 293 631 294L631 300Q647 296 663 302Q678 292 687 301Q702 303 705 313L814 339L711 363Q699 405 664 406Q655 404 652 391H643Q632 423 594 389L416 433Z",
+      "file": "public/assets/sets/cell-games-booster-header.webp",
+      "width": 782,
+      "height": 402,
+      "sha256": "fd8b9cc0651ccac3a78f4e853f791753aecf6566d511fc09ff8cd85a65879dd4",
+      "changedVisiblePixels": 0
+    },
+    "world-games": {
+      "source": "public/assets/sets/world-games-saga-cover-large.webp",
+      "sourceSHA256": "fe01a841b81801d31d4e42a3c5ac0eec84ba29df8064ec5241f7ed329908aafe",
+      "stripHeight": 385,
+      "offsetY": 0,
+      "path": "M45 292Q85 231 183 197H90L56 137L92 91Q96 86 105 86H291L284 99Q393 44 635 64L667 10L721 91Q804 97 808 135Q810 155 775 171L817 255L743 220L719 262L721 268L701 307Q698 314 691 314H645L623 339L605 314H469L447 279H368Q479 318 583 329Q414 328 300 279H270L232 336L200 279H152L142 261L149 250Q93 258 45 292Z M280 109Q356 86 461 87L447 109H374Q365 109 360 116Q356 109 347 109Z M509 89L558 91L544 109H517Z M356 279L448 279L464 310Z",
+      "file": "public/assets/sets/world-games-booster-header.webp",
+      "width": 772,
+      "height": 329,
+      "sha256": "e5c14bdf706a53591325d8910da67992ce0e39bbcaae63d675cdae2d4078285e",
+      "changedVisiblePixels": 0
+    },
+    "babidi": {
+      "source": "public/assets/sets/babidi-saga-cover-large.webp",
+      "sourceSHA256": "6e88f07e0a8b963d787dfa81ae2c6329404c3f4219aabd75bcd23625324f4a97",
+      "stripHeight": 300,
+      "offsetY": 0,
+      "path": "M49 151Q49 113 175 88L183 76H280Q297 76 301 87L420 73L432 73Q596 54 699 76H775L760 102Q835 123 790 174Q726 234 571 247H496L482 264Q472 275 457 267L438 253L441 247H352L340 244L328 247H251Q158 232 101 199Q50 178 49 151Z",
+      "file": "public/assets/sets/babidi-booster-header.webp",
+      "width": 758,
+      "height": 207,
+      "sha256": "9b3261eecbf84c3376fb73778565929625f512474870c9afcd9049324be6b6a0",
+      "changedVisiblePixels": 0
+    },
+    "majin-buu": {
+      "source": "public/assets/sets/majin-buu-saga-cover-large.webp",
+      "sourceSHA256": "a6b2085fa0fd4b4d055cdbd9ebee44369ec03ded3ba4ead5114588a58dd937c9",
+      "stripHeight": 300,
+      "offsetY": 0,
+      "path": "M134 132Q132 110 244 94L268 34L371 32Q396 30 406 52H474L478 55H489L491 52H612L615 55H626L627 52H697Q703 52 700 60L685 95Q748 108 746 125Q728 210 576 231L426 262L255 230Q157 205 134 132Z",
+      "file": "public/assets/sets/majin-buu-booster-header.webp",
+      "width": 613,
+      "height": 231,
+      "sha256": "592d06a8428e08163ca89162f85844b730601c5a57d8677d5261f915805416e4",
+      "changedVisiblePixels": 0
+    },
+    "fusion": {
+      "source": "public/assets/sets/framed/fusion-saga-cover-large.webp",
+      "sourceSHA256": "a53ba4c1bae6e7c3e1b2a289ce28816f23a816382290f1fb56d6f11797b1ac03",
+      "stripHeight": 330,
+      "offsetY": 0,
+      "path": "M43 130L81 126L109 116Q144 80 183 84L197 64Q203 54 216 54L294 53Q306 52 308 65L295 85L316 89Q364 75 407 75Q421 75 432 87L482 81L487 73L505 68L511 77Q541 71 564 75L572 67Q576 63 599 76L596 81L637 76Q689 87 719 106L750 115H802Q793 144 755 167Q723 185 704 220Q673 238 609 252L561 277Q519 273 441 271L428 286L417 271L199 275L173 254L141 244L110 219L98 191Q52 157 42 130Z",
+      "file": "public/assets/sets/fusion-booster-header.webp",
+      "width": 760,
+      "height": 233,
+      "sha256": "05f726f3dbe9ac5a35138146e8b9cff4bb5357ac84fd5e66cf8d7c6fa23413be",
+      "changedVisiblePixels": 0
+    },
+    "kid-buu": {
+      "source": "public/assets/sets/framed/kid-buu-saga-cover-large.webp",
+      "sourceSHA256": "4f83e185aefa196f622072a2d196cfc6216989f14be0939a3ac10f7241c19fdd",
+      "stripHeight": 380,
+      "offsetY": -510,
+      "path": "M 143 778 L 243 619 Q 245 615 252 615 L 355.5 615 L 406 535 Q 409 531 415 531 L 436 531 Q 441 531 444 535 L 457 553.5 L 492 553.5 L 497 548 Q 500 544 507 544 L 535 544 Q 548 544 550 553.5 L 580.5 553.5 L 593 535 Q 597 528 603 528 L 619 528 Q 625 528 628 532 L 644 557 Q 647 561 644 565 L 607 621 Q 600 631.5 587 632 L 715 635 Q 720 635 717.5 640 L 665.5 731 Q 658 744 640 749 Q 653 751 646.5 761.5 L 626.5 796.5 Q 622.5 802 614 802 L 556 802 L 536 831 Q 531 837 526 830 L 507 802 L 344 802 Q 334 802 339.5 793 L 345.5 781 Q 332 785.5 307 784 L 147.5 784 Q 140.5 784 143 778 Z",
+      "file": "public/assets/sets/kid-buu-booster-header.webp",
+      "width": 577,
+      "height": 306,
+      "sha256": "012ebe716d7f65be0646e49c0e978c52420238bd8eca34dd691b2b1c90f5b9c9",
+      "changedVisiblePixels": 0
+    },
+    "promotional-cards": {
+      "source": "public/assets/sets/promotional-cards-cover-large.webp",
+      "sourceSHA256": "46b4d7dd1052461d4cf3e5ab206beeb056f144abbc3c271dd00186ffdcc8bb40",
+      "stripHeight": 150,
+      "offsetY": 0,
+      "path": "M70 37H777A46.8 46.8 0 0 1 777 130.6H70A46.8 46.8 0 0 1 70 37Z",
+      "file": "public/assets/sets/promotional-cards-booster-header.webp",
+      "width": 801,
+      "height": 94,
+      "sha256": "013f68bcadd6cc36b2747ee15093fdc7d01ed53133e5ef060d28db52ec75e24a",
+      "changedVisiblePixels": 0
+    },
+    "baby": {
+      "source": "public/assets/sets/baby-saga-cover-large.webp",
+      "sourceSHA256": "5af2f6cce39fe9dc1161d514f14ef5144c83bf69a6ecda41021609480e381435",
+      "stripHeight": 360,
+      "offsetY": 0,
+      "path": "M108 154H258Q294 154 293 184Q293 200 272 206Q297 220 270 252L341 178L309 154H417L435 249L467 181L429 152H564Q603 152 594 185Q593 197 575 205Q609 225 564 257L613 258L606 310H352L361 266L323 308L170 309L99 261L116 249L147 184Z M583 151H684L666 168L677 185L698 168L683 151H781L695 214L669 305L615 259L639 205L625 183Z",
+      "file": "public/assets/sets/baby-booster-header.webp",
+      "width": 681,
+      "height": 159,
+      "sha256": "eb1e0c4688e0ed10cfc44ac2ebbc2b4e0c91306684d79521b70bf8ba88af90f4",
+      "changedVisiblePixels": 0
+    },
+    "super-17": {
+      "source": "public/assets/sets/framed/super-17-saga-cover-large.webp",
+      "sourceSHA256": "16edfba12c09f04909678908e3402f81a0d3a74d5bbb7d4bd89f14ac8d9ffe29",
+      "stripHeight": 390,
+      "offsetY": 0,
+      "path": "M128 245L145 210H214L161 171Q138 145 172 126H282Q316 63 427 46L417 63L440 50L680 35Q611 83 578 127H684Q723 129 723 157Q725 184 686 201L717 245H686L714 312H456Q400 270 308 342L336 287Q252 285 183 341L244 245Z M201 158H254L264 202Z M422 162H462Q455 178 420 183Z M540 157H594L584 211H537L538 197H576L583 170H540Z M641 161H679Q673 173 639 182Z",
+      "file": "public/assets/sets/super-17-booster-header.webp",
+      "width": 596,
+      "height": 307,
+      "sha256": "0b2090b6d6332d24b885e30c06e4066421bf11281ebb8ba2e2eb304fd1a261e6",
+      "changedVisiblePixels": 0
+    },
+    "shadow-dragon": {
+      "source": "public/assets/sets/framed/shadow-dragon-saga-cover-large.webp",
+      "sourceSHA256": "513180cf9bd74168bb4371652d86cd5ea5ed897d55e1a5dd634cb71539bb1866",
+      "stripHeight": 370,
+      "offsetY": 0,
+      "path": "M81 309L128 233L104 245L111 203Q111 116 164 56Q163 111 173 137L181 120L182 104L200 87H673L680 114L679 57Q733 111 735 196L760 308L702 269H696L724 316H455L451 278L438 269L419 326L400 270H305L284 248L278 270H230L234 252L202 279L143 281Z",
+      "file": "public/assets/sets/shadow-dragon-booster-header.webp",
+      "width": 679,
+      "height": 268,
+      "sha256": "e8dd6aaf40073f2e78027c2975561eeb8f0757549c1c9a30c082789cbcfcf3ee",
+      "changedVisiblePixels": 0
+    },
+    "lost-episodes": {
+      "source": "public/assets/sets/framed/lost-episodes-saga-cover-large.webp",
+      "sourceSHA256": "65499021d5f0cdc89032e5b9c55b3703ca92ba4ff33344a68c7ecd108051bf85",
+      "stripHeight": 395,
+      "offsetY": 0,
+      "path": "M58 304L134 134H242L227 165H247L308 45H360L322 129L351 119L371 81Q381 63 403 63H444Q457 63 463 75Q470 65 490 65H541L553 45H605L598 61H614L598 94H582L565 127H584L569 161H572L587 132H642L628 167Q635 163 649 163H682Q698 163 703 175Q712 163 730 163H776Q798 163 792 184L780 216H769Q781 225 774 240L760 274Q752 287 735 287H669L656 341H453Q444 341 448 329L466 288H414Q405 287 401 279Q394 288 381 288L253 287L256 281Q249 289 234 289H218L204 325L141 329L152 300Z",
+      "file": "public/assets/sets/lost-episodes-booster-header.webp",
+      "width": 736,
+      "height": 296,
+      "sha256": "d0f8d959018c8fc1837e0a69dba55b6868218d06ebaaa87e72629cf86346306e",
+      "changedVisiblePixels": 0
+    },
+    "gt-promotional-cards": {
+      "source": "public/assets/sets/gt-promotional-cards-logo.webp",
+      "sourceSHA256": "321eb89c1adb71335894a9cff1ffb62e312b9d8fe762c96af8f1e07902fdcc35",
+      "crops": [
+        {
+          "left": 0,
+          "top": 0,
+          "width": 315,
+          "height": 143
+        },
+        {
+          "left": 335,
+          "top": 32,
+          "width": 665,
+          "height": 79
+        }
+      ],
+      "positions": [
+        [
+          175,
+          0
+        ],
+        [
+          0,
+          132
+        ]
+      ],
+      "file": "public/assets/sets/gt-promotional-cards-booster-header.webp",
+      "width": 665,
+      "height": 211,
+      "sha256": "80a300ca74b68b8c8dc109a7f9803d780359cadf26f5da57899d824daa199abd",
+      "changedVisiblePixels": 0
+    }
+  },
+  "vectorHeaders": [
+    {
+      "file": "public/assets/sets/saiyan-booster-header.svg",
+      "sha256": "5c33c223bfebba84394f4dde03235481239f6641c6cfadbb2d17201656b36675"
+    },
+    {
+      "file": "public/assets/sets/frieza-booster-header.svg",
+      "sha256": "fe939d4f72d40518a5f01f66db5a48981e3a617a0c891c0506af21d000646b34"
+    },
+    {
+      "file": "public/assets/sets/trunks-booster-header.svg",
+      "sha256": "719265dcbe92dcb3b5bed6b7cf32274221b2513cebda1c74aaeaf0db2101e976"
+    },
+    {
+      "file": "public/assets/sets/androids-booster-header.svg",
+      "sha256": "c4e52560d7fd2ede7650acccf49c0f9d977142736e289972953f1896093d73a4"
+    },
+    {
+      "file": "public/assets/sets/cell-booster-header.svg",
+      "sha256": "54837af73be8a5781dff86c7454c9f270227c84d527b9eadabc79c50e3951483"
+    }
+  ],
+  "verification": {
+    "raster": "Compared all visible RGBA values and the full alpha channel of the isolated artwork against decoded lossless WebP. Zero differences.",
+    "coverEdits": 0,
+    "cardEdits": 0,
+    "layout": [
+      {
+        "browser": "Chromium",
+        "widths": [
+          320,
+          390,
+          650,
+          651,
+          800,
+          1440
+        ],
+        "sets": 17,
+        "logoRequests": 17,
+        "overlaps": 0
+      },
+      {
+        "browser": "Firefox",
+        "widths": [
+          320,
+          390,
+          650,
+          651,
+          800,
+          1440
+        ],
+        "sets": 17,
+        "logoRequests": 17,
+        "overlaps": 0
+      }
+    ]
+  }
+}
