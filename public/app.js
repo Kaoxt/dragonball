@@ -20,7 +20,7 @@ import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261223-table-tools';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
-import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupCombatNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261223-table-tools';
+import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261223-phase-notices';
 import { setupArenaAudio } from './arena-audio.js?v=20261220-notices';
 import { afterTableDraws, animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261215-playmat';
 import { setupArenaHand } from './arena-hand.js?v=20261215-playmat';
@@ -63,17 +63,18 @@ let visiblePileCount = '', pileCountTimer;
 function hidePileCount() {
   clearTimeout(pileCountTimer);
   if (!visiblePileCount) return;
-  const badge = $('board').querySelector('[data-pile-count]:not([hidden])');
+  const badge = $('board').querySelector(`[data-pile-count="${visiblePileCount}"]`);
   if (badge) badge.hidden = true;
   visiblePileCount = '';
 }
 function showPileCount(button) {
   hidePileCount();
+  if (button.parentElement.dataset.zone === 'deck') return;
   visiblePileCount = button.dataset.showCount;
   button.parentElement.querySelector('[data-pile-count]').hidden = false;
   pileCountTimer = setTimeout(hidePileCount, 2000);
 }
-const combatNotices = setupCombatNotices(arenaAudio.play);
+const turnNotices = setupTurnNotices(arenaAudio.play);
 const turnConfirmation = setupTurnConfirmation(send, () => ({game, seat}));
 const handAttackPicker = setupHandAttack(send, () => ({game, seat}), cardImage);
 const senseiSetup = setupSenseiChoice(send, () => ({game, seat}), cardImage);
@@ -93,7 +94,7 @@ function disconnect() {
   clearTimeout(computerTimer); computerPausedAt = null;
   hidePileCount();
   automaticStepKey = automaticStepFailed = ''; turnConfirmation.close(); senseiSetup.close(); handAttackPicker.close();
-  results.close(); matchup.close(true); combatNotices.reset(); resetPlayMotion(); resetBattleEffects(); resetDeckShuffle(); resetTableEffects(); arenaAudio.stopAll();
+  results.close(); matchup.close(true); turnNotices.reset(); resetPlayMotion(); resetBattleEffects(); resetDeckShuffle(); resetTableEffects(); arenaAudio.stopAll();
   clearTimeout(reconnectTimer);
   if (socket) { socket.onclose = socket.onmessage = socket.onerror = null; socket.close(); socket = null; }
   connected = false;
@@ -191,7 +192,7 @@ function requestComputerMove(snapshot) {
   const ready = import('./arena-computer.js?v=20261221-final-physical').catch(() => null);
   computerTimer = setTimeout(async () => {
     if (game !== snapshot || !computerPlaying() || document.hidden) return;
-    if (snapshot.phase === 'Combat' && (combatNotices.showing ||
+    if (snapshot.phase === 'Combat' && (turnNotices.showing ||
         !$('arena-draw-layer').hidden || !$('arena-play-reveal').hidden || !$('arena-battle-layer').hidden)) {
       requestComputerMove(snapshot);
       return;
@@ -260,7 +261,7 @@ function connect() {
     }
   };
   socket.onclose = event => {
-    if (event.target === socket) combatNotices.reset();
+    if (event.target === socket) turnNotices.reset();
     handAttackPicker.close();
     connected = false;
     if (pendingLobbyLoad?.room === room) pendingLobbyLoad.sent = false;
@@ -350,10 +351,10 @@ function zoneHTML(p, owner, zone) {
     const image = concealed ? '/assets/dragon-ball-online-card-back.webp?v=burnt-red-1' : top && cardImage(top);
     cover = `<span class="pile-cover ${count > 1 ? 'stacked' : ''} ${count ? '' : 'empty-cover'}">${image ? `<img src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(top?.name || 'Empty')}</span>`}</span>`;
   }
-  const help = canInspect ? 'Show count. Activate again to view cards.' : 'Show count.';
+  const help = isDeck ? '' : canInspect ? ' Show count. Activate again to view cards.' : ' Show count.';
   return `<div class="zone ${isDeck ? '' : 'compact-pile'}" data-zone="${zone}" data-owner="${owner}">
-    <button type="button" class="pile-open${isDeck ? ' pile' : ''}" data-show-count="${key}" ${canInspect ? `data-pile="${key}" aria-haspopup="dialog"` : ''} aria-label="${name}, ${count} ${count === 1 ? 'card' : 'cards'}. ${help}">${cover}</button>
-    <span class="zone-label pile-count-badge" data-pile-count aria-hidden="true" ${visiblePileCount === key ? '' : 'hidden'}><svg viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="1.5" width="14" height="19" rx="2"/><path d="M5 5h8v7H5z"/></svg>${count}</span>
+    <button type="button" class="pile-open${isDeck ? ' pile' : ''}" data-show-count="${key}" ${canInspect ? `data-pile="${key}" aria-haspopup="dialog"` : ''} aria-label="${name}, ${count} ${count === 1 ? 'card' : 'cards'}.${help}">${cover}</button>
+    <span class="zone-label pile-count-badge" data-pile-count="${key}" aria-hidden="true" ${isDeck || visiblePileCount === key ? '' : 'hidden'}><svg viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="1.5" width="14" height="19" rx="2"/><path d="M5 5h8v7H5z"/></svg>${count}</span>
   </div>`;
 }
 function renderPile() {
@@ -594,7 +595,7 @@ function render() {
   styleCharacterPortraits($('board'));
   layoutPlayedCards();
   matchup.render(game, seat);
-  combatNotices.sync(game, seat);
+  turnNotices.sync(game, seat);
   $('concede').disabled = !playing || (computerMatch() && seat === 1);
   if ($('concede').disabled) $('concede-dialog').close();
   playmat.style.setProperty('--hand-count', p.zones.hand.length);
@@ -604,7 +605,7 @@ function render() {
   $('search-panel').hidden=!p.searchCards;$('search-cards').innerHTML=p.searchCards?p.searchCards.map(c=>cardHTML(c,seat,'deck')).join(''):'';
   battleLog.render(game, seat); renderInspector(); renderPile(); results.render(game,seat);
   const snapshot = game, viewingSeat = seat;
-  matchup.after(() => combatNotices.after(() => {
+  matchup.after(() => turnNotices.after(() => {
     const sameTable = () => game?.matchId === snapshot.matchId && seat === viewingSeat;
     if (!sameTable()) return;
     animateDeckShuffle(snapshot, arenaAudio.play);
@@ -616,11 +617,15 @@ function render() {
       // The defender reads this attack on the left until they answer.
       if (motion?.play.cue?.kind !== 'attack' || motion.mine) animatePlayMotion(motion, arenaAudio.play);
       animateBattleEffects(battle, snapshot, cardImage);
-      if (game === snapshot) requestComputerMove(snapshot);
+      if (game === snapshot) {
+        turnNotices.presentPhase();
+        requestComputerMove(snapshot);
+        requestAutomaticStep(snapshot);
+      }
     };
-    if (snapshot.phase === 'Combat') afterTableDraws(present);
+    // Let the last card land before a phase title or the computer's next move.
+    if (['Combat', 'Planning', 'Power Up'].includes(snapshot.phase)) afterTableDraws(present);
     else present();
-    requestAutomaticStep(snapshot);
   }));
 }
 function getSelected() {

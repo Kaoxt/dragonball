@@ -53,16 +53,25 @@ export function setupTurnConfirmation(send, current) {
   };
 }
 
-// Present committed room transitions before their associated draw or card reveal.
-export function setupCombatNotices(playSound) {
+// Only announce committed transitions, never an existing state on reconnect.
+export function setupTurnNotices(playSound) {
+  const phaseNotice = document.getElementById('arena-phase-notice');
+  const phaseTitle = phaseNotice.querySelector('strong');
   const notice = document.getElementById('arena-combat-notice');
   const title = notice.querySelector('.combat-notice-title');
   const detail = notice.querySelector('.combat-notice-detail');
   const waiting = [];
   const queue = [];
-  let previous, viewer, timer, sound;
+  let previous, viewer, timer, sound, pendingPhase, phaseTimer;
+
+  function clearPhase() {
+    clearTimeout(phaseTimer);
+    pendingPhase = null;
+    phaseNotice.hidden = true;
+  }
 
   function clear(discard = false) {
+    if (discard) clearPhase();
     clearTimeout(timer);
     sound?.cancel();
     sound = null;
@@ -73,6 +82,7 @@ export function setupCombatNotices(playSound) {
   }
 
   function show(kind, label, caption, owner) {
+    clearPhase();
     notice.dataset.kind = kind;
     notice.dataset.side = owner === viewer ? 'self' : 'opponent';
     title.textContent = label.replace(/ (?=\S+$)/, '\n');
@@ -95,6 +105,15 @@ export function setupCombatNotices(playSound) {
     get showing() { return !notice.hidden; },
     reset() { previous = null; clear(true); },
     after(run) { if (notice.hidden) run(); else waiting.push(run); },
+    // Use the existing pause before Power Up resolves and keep the controls live.
+    presentPhase() {
+      if (!pendingPhase || document.hidden) return;
+      phaseNotice.dataset.phase = pendingPhase;
+      phaseTitle.textContent = pendingPhase === 'Planning' ? 'Planning\nPhase' : 'Power\nUp';
+      pendingPhase = null;
+      phaseNotice.hidden = false;
+      phaseTimer = setTimeout(clearPhase, 900);
+    },
     sync(game, seat) {
       const before = previous;
       const sameTable = before && before.matchId === game.matchId && viewer === seat;
@@ -106,6 +125,10 @@ export function setupCombatNotices(playSound) {
       }
       if (game.version <= before.version) return;
       if (before.turnNumber !== game.turnNumber || (before.phase === 'Combat' && game.phase !== 'Combat')) clear(true);
+      if (game.phase !== before.phase || game.turnNumber !== before.turnNumber) {
+        clearPhase();
+        if (game.phase === 'Planning' || game.phase === 'Power Up') pendingPhase = game.phase;
+      }
       if (game.combatDeclared && !before.combatDeclared && before.phase === 'Declare' && before.turn === game.turn) {
         announce('entry', 'Entering Combat', game.players[game.turn].name, game.turn);
       }

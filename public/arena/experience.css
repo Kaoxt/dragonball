@@ -14,6 +14,9 @@
 }
 .arena-table-page .shared-playmat .arena-dock .pile-count-badge[hidden]{display:none}
 .pile-count-badge svg{width:.83em;height:1em;flex:none}
+@container (max-width:360px) {
+  .arena-table-page .shared-playmat .arena-dock .pile-count-badge{padding:3px 5px;gap:2px;min-height:0}
+}
 .arena-table-page .shared-playmat .arena-dock .card.has-image>img,
 .arena-table-page .shared-playmat .pile-cover>img{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:contain;border-radius:5%}
 .arena-table-page .shared-playmat .free-table .card.has-image>img{object-fit:contain}
@@ -508,6 +511,51 @@ body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-
 }
 #arena-results .results-heading h2 {letter-spacing:.065em;text-transform:uppercase}
 #arena-results .results-heading p,.mat-controls .phase-name {letter-spacing:.055em}
+
+/* Center on the seam even when the two fields have different heights. */
+#arena-phase-notice {
+  position:absolute;top:0;left:50%;translate:-50% -50%;width:min(54%,480px);
+  aspect-ratio:480/216;container-type:inline-size;display:grid;place-items:center;
+  pointer-events:none;user-select:none;filter:drop-shadow(0 3px 3px #05070bd9);
+}
+#arena-phase-notice[hidden],
+#arena-phase-notice[data-phase="Planning"] .phase-power,
+#arena-phase-notice[data-phase="Power Up"] .phase-planning {display:none}
+#arena-phase-notice svg {position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+#arena-phase-notice[data-phase="Planning"]::before {
+  content:"";position:absolute;inset:2% 9%;z-index:-1;transform:rotate(-5deg);
+  background:linear-gradient(125deg,#13d8bd,#09bca4 65%,#029b93);
+  mask:url('/arena/matchup-purple.webp') left center/86% 100% no-repeat,
+       url('/arena/matchup-purple.webp') right center/86% 86% no-repeat;
+}
+#arena-phase-notice strong {
+  color:#07090d;font:italic 900 14cqw/.82 var(--arena-headline);text-align:center;
+  text-transform:uppercase;letter-spacing:.12em;padding-left:.12em;white-space:pre-line;
+  -webkit-text-stroke:.025em #fff;paint-order:stroke fill;text-shadow:.028em .04em #fff;scale:1.12 1;
+}
+#arena-phase-notice[data-phase="Power Up"] strong {font-size:16cqw;letter-spacing:.16em;padding-left:.16em}
+@media(orientation:landscape) {
+  #arena-phase-notice {width:min(40%,340px)}
+}
+@media(orientation:portrait) {
+  @container (max-width:480px) {
+    #arena-phase-notice {width:62%;top:-20px;translate:-50% -100%}
+  }
+}
+@media(prefers-reduced-motion:no-preference) {
+  #arena-phase-notice {animation:phase-stamp .9s ease-out both}
+  #arena-phase-notice strong {animation:phase-lettering .18s cubic-bezier(.2,.8,.3,1.15) both}
+  @keyframes phase-stamp {
+    0% {opacity:0;transform:scale(.72)}
+    16% {opacity:1;transform:scale(1.04)}
+    27%,82% {opacity:1;transform:scale(1)}
+    100% {opacity:0;transform:scale(1.03)}
+  }
+  @keyframes phase-lettering {
+    from {clip-path:inset(0 48%);transform:scaleX(.55)}
+    to {clip-path:inset(-10%);transform:scaleX(1)}
+  }
+}
 
 #arena-combat-notice {
   position:absolute;z-index:12;top:50%;left:50%;transform:translate(-50%,-50%);
