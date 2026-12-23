@@ -440,7 +440,20 @@
       if(fromBottom)root.querySelector('.forum-topic-toolbar').scrollIntoView({block:'start'});
     }
     bindForumSearch(d,category?.id||'');$('new-topic').onclick=()=>newTopic(d);if(params.get('new')==='1'&&canWrite(d)&&(!category||!category.archived&&(!category.read_only||d.isAdmin)))newTopic(d);
-    if(category)$('follow-category').onclick=async()=>{const b=$('follow-category');b.disabled=true;try{const result=await api({},{action:'categoryFollow',id:category.id,following:!d.categoryFollow?.following});d.categoryFollow=result;b.setAttribute('aria-pressed',String(result.following));b.querySelector('[data-follow-label]').textContent=result.following?'Following':'Follow';b.querySelector('.forum-follow-count').textContent=result.follower_count;}catch(e){$('forum-error').textContent=e.message;}finally{b.disabled=false;}};
+    if(category)$('follow-category').onclick=async()=>{
+      const b=$('follow-category');
+      b.disabled=true;
+      try{
+        const result=await api({},{action:'categoryFollow',id:category.id,following:!d.categoryFollow?.following});
+        if(!b.isConnected)return;
+        if(params.get('filter')==='followed')return load();
+        d.categoryFollow=result;
+        b.setAttribute('aria-pressed',String(result.following));
+        b.querySelector('[data-follow-label]').textContent=result.following?'Following':'Follow';
+        b.querySelector('.forum-follow-count').textContent=result.follower_count;
+      }catch(e){if(b.isConnected)$('forum-error').textContent=e.message;}
+      finally{b.disabled=false;}
+    };
 
   }
   function replyHtml(r,d){

@@ -30,7 +30,9 @@ const categoryOverview = async db => (await db.prepare(`SELECT c.*,
  FROM forum_categories c ORDER BY c.position,c.id`).all()).results.map(protectCategory);
 const unreadSql=`(SELECT COUNT(*) FROM forum_replies ur WHERE ur.topic_id=t.id AND ur.hidden=0 AND ur.id>f.last_read_reply AND ur.member_id!=f.member_id)`;
 const latestReply = `(SELECT lr.id FROM forum_replies lr WHERE lr.topic_id=t.id AND lr.hidden=0 ORDER BY lr.id DESC LIMIT 1)`;
-const latestFields = `lm.id AS latest_member_id,COALESCE(NULLIF(lp.display_name,''),lm.author) AS latest_author,COALESCE(CASE WHEN la.url!='' THEN la.url WHEN la.id IS NOT NULL THEN '/api/avatars/'||la.id END,lm.avatar_url) AS latest_avatar_url,lm.avatar_color AS latest_avatar_color,COALESCE(last_reply.created_at,t.created_at) AS latest_posted_at,last_reply.id AS latest_reply_id`;
+const latestPostedAt = 'COALESCE(last_reply.created_at,t.created_at)';
+const replyCount = '(SELECT COUNT(*) FROM forum_replies r WHERE r.topic_id=t.id AND r.hidden=0)';
+const latestFields = `lm.id AS latest_member_id,COALESCE(NULLIF(lp.display_name,''),lm.author) AS latest_author,COALESCE(CASE WHEN la.url!='' THEN la.url WHEN la.id IS NOT NULL THEN '/api/avatars/'||la.id END,lm.avatar_url) AS latest_avatar_url,lm.avatar_color AS latest_avatar_color,${latestPostedAt} AS latest_posted_at,last_reply.id AS latest_reply_id`;
 const lastReplyJoin = `LEFT JOIN forum_replies last_reply ON last_reply.id=${latestReply}`;
 const latestJoins = `${lastReplyJoin} JOIN forum_members lm ON lm.id=COALESCE(last_reply.member_id,t.member_id) LEFT JOIN account_preferences lp ON lp.user_id=lm.user_id LEFT JOIN account_avatars la ON la.user_id=lm.user_id`;
 const memberLikes = counts.slice(counts.indexOf('(SELECT COUNT(*) FROM forum_likes'));
@@ -38,7 +40,7 @@ const memberGroup = `CASE (SELECT role FROM auth_accounts WHERE id=m.user_id)
   WHEN 'admin' THEN 'Administrator'
   WHEN 'moderator' THEN 'Moderator'
   ELSE 'Member' END AS member_group`;
-const topicFieldsFrom = `t.*,${memberLikes},${latestFields},c.name AS category_name,${memberSelect},((SELECT COUNT(*) FROM forum_topics ft WHERE ft.member_id=m.id AND ft.hidden=0)+(SELECT COUNT(*) FROM forum_replies fr JOIN forum_topics ft ON ft.id=fr.topic_id WHERE fr.member_id=m.id AND fr.hidden=0 AND ft.hidden=0)) AS post_count,(SELECT COUNT(*) FROM forum_replies r WHERE r.topic_id=t.id AND r.hidden=0) AS reply_count FROM forum_topics t JOIN forum_categories c ON c.id=t.category_id ${memberJoin} ${latestJoins}`;
+const topicFieldsFrom = `t.*,${memberLikes},${latestFields},c.name AS category_name,${memberSelect},((SELECT COUNT(*) FROM forum_topics ft WHERE ft.member_id=m.id AND ft.hidden=0)+(SELECT COUNT(*) FROM forum_replies fr JOIN forum_topics ft ON ft.id=fr.topic_id WHERE fr.member_id=m.id AND fr.hidden=0 AND ft.hidden=0)) AS post_count,${replyCount} AS reply_count FROM forum_topics t JOIN forum_categories c ON c.id=t.category_id ${memberJoin} ${latestJoins}`;
 const topicSelect = `SELECT ${topicFieldsFrom}`;
 const topicPages=async(db,from,values,current)=>{
   const {total}=await db.prepare(`SELECT COUNT(*) AS total ${from}`).bind(...values).first();
@@ -48,8 +50,8 @@ const topicPages=async(db,from,values,current)=>{
 // Only these expressions and literal directions can enter ORDER BY. The
 // latest visible post can differ from updated_at after moderating a reply.
 const topicSorts={
-  updated:'latest_posted_at',title:'t.title COLLATE NOCASE',start:'t.created_at',
-  views:'t.view_count',replies:'reply_count',
+  updated:latestPostedAt,title:'t.title COLLATE NOCASE',start:'t.created_at',
+  views:'t.view_count',replies:replyCount,
   helpful:"(SELECT COUNT(*) FROM forum_likes l WHERE l.kind='topic' AND l.post_id=t.id)"
 };
 function lastReplyCutoff(q,lastLogin){
@@ -96,9 +98,12 @@ function listQuery(q,session,me,admin,lastLogin){
     default:throw new IssueError('Invalid topic filter.');
   }
   const since=lastReplyCutoff(q,lastLogin);
-  if(since){filters.push('COALESCE(last_reply.created_at,t.created_at)>=?');values.push(since);}
+  if(since){filters.push(latestPostedAt+'>=?');values.push(since);}
   const where=filters.length?'WHERE '+filters.join(' AND '):'';
-  return {where,values,countJoin:since?lastReplyJoin:'',orderBy:`t.pinned DESC,${topicSorts[sort]} ${order},t.id ${order}`};
+  return {
+    where,values,countJoin:since?lastReplyJoin:'',pageJoin:since||sort==='updated'?lastReplyJoin:'',
+    sortKey:topicSorts[sort],orderBy:`t.pinned DESC,sort_key ${order},t.id ${order}`
+  };
 }
 export const onRequestGet = context => forumHandle(context,false,async({db,session,admin,reply})=>{
   const q=new URL(context.request.url).searchParams,view=q.get('view')||'list',current=page(q.get('page')),offset=(current-1)*20;
@@ -196,11 +201,18 @@ export const onRequestGet = context => forumHandle(context,false,async({db,sessi
   }
   if(view!=='list')throw new IssueError('Not found.',404);
   const lastLogin=await previousLogin(db,session);
-  const {where,values,countJoin,orderBy}=listQuery(q,session,me,admin,lastLogin);
+  const {where,values,countJoin,pageJoin,sortKey,orderBy}=listQuery(q,session,me,admin,lastLogin);
   const pagination=await topicPages(db,`FROM forum_topics t ${countJoin} ${where}`,values,current);
   const viewer=session?[session.id,me?.id||'']:[];
-  const rows=(await db.prepare(`SELECT ${session?topicUnreadSql:'0'} AS unread,${topicFieldsFrom}
-    ${where} ORDER BY ${orderBy} LIMIT 25 OFFSET ?`).bind(...viewer,...values,(pagination.page-1)*25).all()).results;
+  // Rank lightweight IDs first so deep pages only load author statistics
+  // and read positions for the selected topics.
+  const rows=(await db.prepare(`WITH topic_page AS (
+    SELECT t.id,${sortKey} AS sort_key FROM forum_topics t ${pageJoin}
+    ${where} ORDER BY ${orderBy} LIMIT ? OFFSET ?
+  )
+  SELECT ${session?topicUnreadSql:'0'} AS unread,${topicFieldsFrom}
+  JOIN topic_page ON topic_page.id=t.id ORDER BY ${orderBy}`)
+    .bind(...values,pagination.pageSize,(pagination.page-1)*pagination.pageSize,...viewer).all()).results;
   const categoryFollow=q.get('category')?await db.prepare('SELECT COUNT(*) AS follower_count,COALESCE(MAX(CASE WHEN member_id=? THEN 1 ELSE 0 END),0) AS following FROM forum_category_follows WHERE category_id=?').bind(me?.id||'',id(q.get('category'))).first():null;
   // Bodies are not needed on list pages.
   return reply({...common,categoryFollow,lastLogin,categories:await categories(db),topics:rows.map(({body,...t})=>t),...pagination});
