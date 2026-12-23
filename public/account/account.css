@@ -193,17 +193,17 @@ body .account-page .settings-content .account-links a { color:#e0e4e7; text-deco
 body .account-page #card-view .settings-toggle {
  display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:44px; cursor:pointer;
 }
-body .account-page #classic-artwork {
+body .account-page #restored-artwork {
  appearance:none; position:relative; box-sizing:border-box; flex:none; width:46px; height:26px; min-height:26px;
  margin:0; padding:2px; border:1px solid #788088; border-radius:20px; background:#363c42; cursor:pointer;
 }
-body .account-page #classic-artwork::before {
+body .account-page #restored-artwork::before {
  content:""; display:block; width:20px; height:20px; border-radius:50%; background:#fff; box-shadow:0 1px 3px #0006;
 }
-body .account-page #classic-artwork:checked { background:var(--action-red,#b50d1b); border-color:#c44d55; }
-body .account-page #classic-artwork:checked::before { transform:translateX(20px); }
-body .account-page #classic-artwork:focus-visible, .settings-nav a:focus-visible { outline:2px solid #fff; outline-offset:2px; }
-body .account-page #classic-artwork:disabled { cursor:wait; opacity:.7; }
+body .account-page #restored-artwork:checked { background:var(--action-red,#b50d1b); border-color:#c44d55; }
+body .account-page #restored-artwork:checked::before { transform:translateX(20px); }
+body .account-page #restored-artwork:focus-visible, .settings-nav a:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+body .account-page #restored-artwork:disabled { cursor:wait; opacity:.7; }
 body .account-page #card-view-help { font-size:14px; color:#bbc3cb; line-height:1.5; margin:4px 0 0; }
 #card-view .account-status:empty { display:none; }
 @media(max-width:600px){

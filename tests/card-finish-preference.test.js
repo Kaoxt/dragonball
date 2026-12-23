@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
+import {existsSync,readFileSync} from 'node:fs';
 import {createFinishPreference} from '../public/cards/finish-preference.js';
 
 test('the Cards page and finish controls share the same versioned viewer modules', () => {
@@ -64,23 +64,56 @@ test('offline loading never writes a choice to an unknown account', async () => 
   assert.equal(calls,1);assert.equal(p.state().finish,'regular');assert.match(p.state().error,/this visit/);
 });
 
-test('Classic Score maps both image sizes for each released card and restores canonical revisions',async()=>{
+test('Restored Score offers nonfoil fronts and downloads only for Saiyan #1–100',async()=>{
  const {cardViewImage}=await import('../public/cards/card-view.js');
  const {catalog}=await import('../public/cards/catalog.js');
+ const {finishForImage}=await import('../public/card-surface.js');
  const origin='https://dragonball.test';
- const supported=catalog.filter(c=>c.set==='Saiyan Saga'&&(+c.number>=1&&+c.number<=50||+c.number===158));
- assert.equal(supported.length,51);
+ const supported=catalog.filter(c=>c.set==='Saiyan Saga'&&+c.number>=1&&+c.number<=100);
+ assert.deepEqual(supported.map(c=>+c.number).sort((a,b)=>a-b),Array.from({length:100},(_,i)=>i+1));
  for(const card of supported)for(const path of [card.image,card.downloadImage]){
-  const classic=cardViewImage(path,'classic',origin);
-  assert.equal(classic,path.split('?')[0].replace('/assets/cards/','/assets/cards/classic/'));
-  assert.equal(cardViewImage(classic,'v3',origin),path);
-  const legacy=path.replace('.webp','.jpg');
-  assert.equal(cardViewImage(legacy,'classic',origin),classic);
-  assert.equal(cardViewImage(legacy,'v3',origin),path);
+  const restored=path.split('?')[0].replace('/assets/cards/','/assets/cards/restored/');
+  assert.equal(finishForImage(restored,origin,{includePrinted:true}),null);
+  assert.equal(cardViewImage(path,undefined,origin),path);
+  for(const source of [path,restored,path.replace('.webp','.jpg'),restored.replace('/restored/','/classic/')]){
+   assert.equal(cardViewImage(source,'classic',origin),restored);
+   assert.equal(cardViewImage(source,'v3',origin),path);
+  }
   assert.equal(cardViewImage('https://example.org'+path,'classic',origin),'https://example.org'+path);
  }
- for(const card of catalog.filter(c=>!supported.includes(c)))assert.equal(cardViewImage(card.image,'classic',origin),card.image);
+ for(const card of catalog.filter(c=>!supported.includes(c)))for(const path of [card.image,card.downloadImage]){
+  assert.equal(cardViewImage(path,'classic',origin),path);
+ }
  for(const path of ['', '/assets/dragon-ball-online-card-back.webp','/api/gt-backer?id=x'])assert.equal(cardViewImage(path,'classic',origin),path);
+});
+
+test('the restored release includes both lossless WebPs for each of the first 100 cards',async()=>{
+ const {cardViewImage}=await import('../public/cards/card-view.js');
+ const {catalog}=await import('../public/cards/catalog.js');
+ // On site-only builds the validated deployment manifest replaces the original bytes.
+ const manifest=new URL('../deployment/card-assets.json',import.meta.url);
+ const assets=existsSync(manifest)?JSON.parse(readFileSync(manifest,'utf8')).assets:null;
+ const released=catalog.filter(c=>c.set==='Saiyan Saga'&&+c.number>=1&&+c.number<=100);
+ for(const card of released)for(const [field,dims] of [['image',[1060,1484]],['downloadImage',[2500,3500]]]){
+  const path=cardViewImage(card[field],'classic','https://dragonball.test');
+  if(assets){assert.ok(Object.hasOwn(assets,path),path);continue;}
+  const bytes=readFileSync(new URL('../public'+path,import.meta.url));
+  assert.equal(bytes.toString('ascii',8,12),'WEBP',path);
+  const chunk=bytes.indexOf('VP8L');
+  assert.ok(chunk>=12&&bytes[chunk+8]===0x2f,path);
+  const size=bytes.readUInt32LE(chunk+9);
+  assert.deepEqual([(size&16383)+1,((size>>>14)&16383)+1],dims,path);
+ }
+});
+
+test('saved classic URLs for Saiyan #158 resolve to the current V3 image in both views',async()=>{
+ const {cardViewImage}=await import('../public/cards/card-view.js');
+ const {catalog}=await import('../public/cards/catalog.js');
+ const card=catalog.find(c=>c.id==='saiyan-158-goku');
+ for(const path of [card.image,card.downloadImage]){
+  const old=path.split('?')[0].replace('/assets/cards/','/assets/cards/classic/');
+  for(const view of ['classic','v3'])assert.equal(cardViewImage(old,view,'https://dragonball.test'),path);
+ }
 });
 
 test('saved Majin Buu Hi-Tech image URLs show the current powers and opened artwork in both card views', async () => {

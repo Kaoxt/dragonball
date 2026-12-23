@@ -14,6 +14,37 @@ test.beforeEach(async({page})=>{
  await page.route('**/api/auth/session',route=>route.fulfill({json:{user:null}}));
 });
 
+test('a saved Score preference switches the gallery, viewer and full-size download together',async({page})=>{
+ let user={id:'member',username:'reader',cardView:'classic'};
+ await page.route('**/api/auth/session',route=>route.fulfill({json:{user}}));
+ await page.route('**/api/auth/card-finish',route=>route.fulfill({json:{userId:user?.id||null,finish:'foil'}}));
+ await page.route('**/api/forum?*',route=>route.fulfill({json:{notifications:[]}}));
+ await page.goto('/cards/saiyan-saga/');
+ const cardAt=number=>catalog.find(c=>c.set==='Saiyan Saga'&&+c.number===number);
+ const front=card=>page.locator('#card-grid a[href="/cards/saiyan-saga/'+card.number.padStart(3,'0')+'"] img');
+ for(const number of [1,50,51,52]){
+  const card=cardAt(number);
+  await expect(front(card)).toHaveAttribute('src','/assets/cards/restored/'+card.id+'.webp');
+ }
+ await page.locator('#pagination-top').getByRole('link',{name:'Next page',exact:true}).click();
+ for(const number of [53,82,83,100]){
+  const card=cardAt(number);
+  await expect(front(card)).toHaveAttribute('src','/assets/cards/restored/'+card.id+'.webp');
+ }
+ await expect(front(cardAt(101))).toHaveAttribute('src',cardAt(101).image);
+ const last=cardAt(100);
+ await front(last).click();
+ await expect(page.locator('#detail-image')).toHaveAttribute('src','/assets/cards/restored/'+last.id+'.webp');
+ await expect(page.locator('#detail-image')).toHaveJSProperty('naturalWidth',1060);
+ await expect(page.locator('#download')).toHaveAttribute('href','/assets/cards/restored/downloads/'+last.id+'.webp');
+ await expect(page.locator('#card-finish-controls')).toBeHidden();
+ user=null;
+ await page.evaluate(()=>window.dispatchEvent(new Event('dragon:auth-signed-out')));
+ await expect(front(last)).toHaveAttribute('src',last.image);
+ await expect(page.locator('#detail-image')).toHaveAttribute('src',last.image);
+ await expect(page.locator('#download')).toHaveAttribute('href',last.downloadImage);
+});
+
 for(const width of [320,390,768,1280]) test(`database browsing at ${width}`,async({page})=>{
  await page.setViewportSize({width,height:900});
  await page.goto('/cards/all/');

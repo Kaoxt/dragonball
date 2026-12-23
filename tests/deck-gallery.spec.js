@@ -172,26 +172,65 @@ test('deck layouts group copies by type and keep the Sensei Deck separate',async
 
 test('account keeps card view and profile without loading a second deck library',async({page})=>{
  let requested=false;
+ const user={id:'member',displayName:'Reader',username:'reader',cardView:'v3'};
  await page.route('**/api/decks',route=>{requested=true;return route.abort();});
- await page.route('**/api/auth/session',route=>route.fulfill({json:{user:{id:'member',displayName:'Reader',username:'reader'}}}));
+ await page.route('**/api/auth/session',route=>route.fulfill({json:{user}}));
  await page.route('**/api/forum?*',route=>route.fulfill({json:{notifications:[]}}));
  await page.goto('/account/');
  await expect(page.locator('#overview')).toBeVisible();
  const nav=page.getByRole('navigation',{name:'Account settings'});
  await nav.getByRole('link',{name:'Card view'}).click();
- const toggle=page.getByRole('switch',{name:'Classic Score artwork'});
+ const toggle=page.getByRole('switch',{name:'Restored Score artwork'});
+ await expect(page.getByRole('switch',{name:'Classic Score artwork'})).toHaveCount(0);
+ await expect(toggle).toHaveAccessibleDescription(/Saiyan Saga cards #1–100\./);
  await expect(toggle).not.toBeChecked();
  await page.route('**/api/auth/card-view',route=>{
-  expect(route.request().postDataJSON()).toEqual({userId:'member',cardView:'classic'});
-  return route.fulfill({json:{userId:'member',cardView:'classic'}});
+  const expected=user.cardView==='classic'?'v3':'classic';
+  expect(route.request().postDataJSON()).toEqual({userId:user.id,cardView:expected});
+  user.cardView=expected;
+  return route.fulfill({json:{userId:user.id,cardView:expected}});
  });
  await toggle.check();
  await expect(page.locator('#card-view [role=status]')).toHaveText('Card view saved.');
  await expect(toggle).toBeChecked();
+ await page.reload();
+ await nav.getByRole('link',{name:'Card view'}).click();
+ await expect(toggle).toBeChecked();
+ await toggle.uncheck();
+ await expect(page.locator('#card-view [role=status]')).toHaveText('Card view saved.');
+ await expect(toggle).not.toBeChecked();
  await nav.getByRole('link',{name:'Profile',exact:true}).click();
  await expect(page.locator('#community-profile')).toBeVisible();
  await expect(page.locator('#my-decks,#account-decks')).toHaveCount(0);
  expect(requested).toBe(false);
+});
+
+test('restored deck views retire old Score URLs without changing saved decks',async({page})=>{
+ const data=sample(),deck=data.decks[0];
+ const first=byId.get('saiyan-001-orange-standing-fist-punch');
+ const last=byId.get('saiyan-100-vegetas-suprise-defense');
+ const next=byId.get('saiyan-101-goku-honor-duel');
+ const restored=card=>'/assets/cards/restored/'+card.id+'.webp';
+ deck.personalities[0].image='/assets/cards/classic/'+goku.id+'.webp';
+ deck.cards=[first,last,next].map(c=>({...snapshot(c),qty:1}));
+ deck.cards[0].image='/assets/cards/classic/'+first.id+'.webp';
+ const state=await account(page,data);
+ await page.route('**/api/auth/session',route=>route.fulfill({json:{user:{id:'test-user',username:'reader',cardView:'classic'}}}));
+ await page.route('**/api/forum?*',route=>route.fulfill({json:{notifications:[]}}));
+ await page.goto('/decks/?view=builder&deck='+deck.id);
+ const preview=card=>page.locator('#life-list').getByRole('button',{name:'Preview '+card.name,exact:true});
+ await expect(preview(first).locator('img')).toHaveAttribute('src',restored(first));
+ await expect(preview(last).locator('img')).toHaveAttribute('src',restored(last));
+ await expect(preview(next).locator('img')).toHaveAttribute('src',next.image);
+ await preview(last).click();
+ await expect(page.locator('#preview-image')).toHaveAttribute('src',restored(last));
+ expect(state.posts).toBe(0);
+ await page.route('**/api/decks?share=history',route=>route.fulfill({json:{deck}}));
+ await page.goto('/decks/shared.html?id=history');
+ await expect(page.getByAltText(goku.name,{exact:true})).toHaveJSProperty('src',new URL(goku.image,page.url()).href);
+ await expect(page.getByAltText(first.name,{exact:true})).toHaveAttribute('src',restored(first));
+ await expect(page.getByAltText(last.name,{exact:true})).toHaveAttribute('src',restored(last));
+ await expect(page.getByAltText(next.name,{exact:true})).toHaveJSProperty('src',new URL(next.image,page.url()).href);
 });
 
 test('deck advancement saves per deck and travels from Deck Builder into an Arena table',async({page})=>{
