@@ -52,6 +52,12 @@ const gtPromo=card=>card.game==='Dragon Ball GT'||card.subset==='GT Preview';
 const grid=b=>b.elements['card-grid'].children;
 const pageLink=(b,n)=>b.elements['pagination-top'].children.find(el=>el['aria-label']===`Page ${n}`);
 
+function assertAlphabeticalSubsets(options,cards){
+ const names=[...new Set(cards.map(promoCategory).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'en'));
+ assert.deepEqual(options.map(option=>option.text),['All subsets',...names]);
+ assert.deepEqual(options.map(option=>option.value),['',...names]);
+}
+
 test('each set loads only its own booster header, including both promo collections',()=>{
  const early=['saiyan','frieza','trunks','androids','cell'];
  const sets=promoDirectory(catalog).sets;
@@ -155,8 +161,7 @@ test('Subset chooser filters promotional categories and preserves selections thr
  const b=browser('/cards/promotional-cards/?page=3&sort=number');
  assert.equal(b.elements['subset-field'].hidden,false);
  assert.equal(b.elements.subset.disabled,false);
- assert.deepEqual(new Set(b.elements.subset.options.map(option=>option.value)),new Set(['',...catalog.filter(c=>!gtPromo(c)).map(promoCategory)]));
- assert.equal(b.elements.subset.options[1].text,'Movie 7');
+ assertAlphabeticalSubsets(b.elements.subset.options,catalog.filter(c=>!gtPromo(c)));
  b.elements.subset.value='Movie 7';b.elements.subset.onchange();
  assert.equal(b.elements['results-count'].textContent,'Showing 1–34 of 34 cards in Promotional Cards');
  assert.equal(b.elements['pagination-top'].hidden,true);
@@ -527,7 +532,7 @@ test('GT Promotional Cards lists only GT releases across pages and preserves car
   assert.equal(b.elements.set.value,GT_PROMOTIONAL_SET);
   assert.equal(b.elements['collection-logo'].hidden,false);
   assert.equal(b.elements['subset-field'].hidden,false);
-  assert.deepEqual(new Set(b.elements.subset.options.map(o=>o.value)),new Set(['',...expected.map(promoCategory)]));
+  assertAlphabeticalSubsets(b.elements.subset.options,expected);
   links.push(...grid(b).filter(el=>el.className==='catalog-card').map(el=>el.href));
  }
  assert.equal(links.length,expected.length);

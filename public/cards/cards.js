@@ -138,8 +138,8 @@ function syncRoute(){
   if(previous&&['set','all'].includes(previous.kind)){base=previous;url=previousURL;}
  }
  activeSet=base.set||'';
- const subsets=promos.categories.get(activeSet)||[];
- $('subset').replaceChildren(new Option('All subsets',''),...Array.from(subsets,category=>new Option(category,category)));
+ const subsets=Array.from(promos.categories.get(activeSet)||[]).sort((a,b)=>a.localeCompare(b,'en'));
+ $('subset').replaceChildren(new Option('All subsets',''),...subsets.map(category=>new Option(category,category)));
  resetFilters();
  for(const key of ['query','type','style','sort']){
   const value=url.searchParams.get(key);
