@@ -24,6 +24,7 @@ export function authSchema(db){
   db.prepare(`CREATE TABLE IF NOT EXISTS auth_sessions(token_hash TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES auth_accounts(id),password_version INTEGER NOT NULL,expires_at INTEGER NOT NULL,created_at INTEGER NOT NULL)`),
   db.prepare('CREATE INDEX IF NOT EXISTS auth_sessions_user ON auth_sessions(user_id,created_at)'),
   db.prepare('CREATE INDEX IF NOT EXISTS auth_sessions_expiry ON auth_sessions(expires_at)'),
+  db.prepare('CREATE TABLE IF NOT EXISTS auth_login_history(user_id TEXT PRIMARY KEY REFERENCES auth_accounts(id) ON DELETE CASCADE,current_login INTEGER NOT NULL,previous_login INTEGER)'),
   db.prepare(`CREATE TABLE IF NOT EXISTS auth_limits(key TEXT PRIMARY KEY,window_start INTEGER NOT NULL,count INTEGER NOT NULL)`),
   db.prepare('CREATE INDEX IF NOT EXISTS auth_limits_age ON auth_limits(window_start)'),
   db.prepare(`CREATE TABLE IF NOT EXISTS auth_settings(key TEXT PRIMARY KEY,value TEXT NOT NULL)`),
@@ -32,6 +33,13 @@ export function authSchema(db){
   db.prepare(`CREATE TABLE IF NOT EXISTS account_card_views(user_id TEXT PRIMARY KEY REFERENCES auth_accounts(id),design TEXT NOT NULL CHECK(design IN ('v3','classic')))`),
   db.prepare(`CREATE TABLE IF NOT EXISTS account_avatars(user_id TEXT PRIMARY KEY,id TEXT,url TEXT NOT NULL DEFAULT '',image TEXT NOT NULL DEFAULT '',updated_at TEXT NOT NULL)`)
  ]);
+ // Seed only dates still available from sessions created before login tracking.
+ if(!db.prepare('SELECT 1 FROM auth_login_history LIMIT 1').first()){
+  db.prepare(`INSERT INTO auth_login_history(user_id,current_login,previous_login)
+   SELECT s.user_id,MAX(s.created_at),
+    (SELECT created_at FROM auth_sessions WHERE user_id=s.user_id ORDER BY created_at DESC LIMIT 1 OFFSET 1)
+   FROM auth_sessions s GROUP BY s.user_id`).run();
+ }
 }
 function rate(db,key,max,seconds){
  const start=Math.floor(Date.now()/1000/seconds)*seconds;
@@ -39,9 +47,16 @@ function rate(db,key,max,seconds){
  if(!result.meta.changes)throw new IssueError('Too many attempts. Please try again later.',429);
 }
 function cookie(request,value,maxAge=duration/1000){return `dragon_session=${value}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${maxAge}${new URL(request.url).protocol==='https:'?'; Secure':''}`;}
-function issueSession(db,request,account){
+function issueSession(db,request,account,{login=true}={}){
  const token=secret(),now=Date.now();
- db.batch([db.prepare('DELETE FROM auth_sessions WHERE expires_at<=?').bind(now),db.prepare('INSERT INTO auth_sessions(token_hash,user_id,password_version,expires_at,created_at) VALUES(?,?,?,?,?)').bind(hash(token),account.id,account.password_version,now+duration,now),db.prepare('DELETE FROM auth_sessions WHERE user_id=? AND token_hash NOT IN (SELECT token_hash FROM auth_sessions WHERE user_id=? ORDER BY created_at DESC LIMIT 10)').bind(account.id,account.id)]);
+ const writes=[
+  db.prepare('DELETE FROM auth_sessions WHERE expires_at<=?').bind(now),
+  db.prepare('INSERT INTO auth_sessions(token_hash,user_id,password_version,expires_at,created_at) VALUES(?,?,?,?,?)').bind(hash(token),account.id,account.password_version,now+duration,now),
+  db.prepare('DELETE FROM auth_sessions WHERE user_id=? AND token_hash NOT IN (SELECT token_hash FROM auth_sessions WHERE user_id=? ORDER BY created_at DESC LIMIT 10)').bind(account.id,account.id)
+ ];
+ if(login)writes.push(db.prepare(`INSERT INTO auth_login_history(user_id,current_login) VALUES(?,?)
+  ON CONFLICT(user_id) DO UPDATE SET previous_login=current_login,current_login=excluded.current_login`).bind(account.id,now));
+ db.batch(writes);
  return cookie(request,token);
 }
 export async function authRequest(request,env){
@@ -133,7 +148,7 @@ export async function authRequest(request,env){
    if(!verifyPassword(body.currentPassword,account.password_hash))throw new IssueError('Current password is incorrect.',401);
    const encoded=passwordHash(validPassword(body.password)),recoveryCode=secret();
    db.transaction(()=>{db.prepare('UPDATE auth_accounts SET password_hash=?,recovery_hash=?,password_version=password_version+1 WHERE id=?').bind(encoded,hash(recoveryCode),user.id).run();db.prepare('DELETE FROM auth_sessions WHERE user_id=?').bind(user.id).run();});
-   return reply({ok:true,recoveryCode},200,issueSession(db,request,{id:user.id,password_version:account.password_version+1}));
+   return reply({ok:true,recoveryCode},200,issueSession(db,request,{id:user.id,password_version:account.password_version+1},{login:false}));
   }
   if(action==='claim-owner'){
    rate(db,'owner:'+ip,5,3600);

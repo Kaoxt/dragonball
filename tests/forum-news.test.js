@@ -114,6 +114,17 @@ function cachedApi(respond=async()=>({ok:true,json:async()=>({items:[1]})})){
 }
 const reuse={reuse:true};
 
+test('a signed-in topic read refreshes unread lists without losing the cached topic',async()=>{
+ const {api,calls}=cachedApi(async url=>({ok:true,json:async()=>url.includes('view=topic')?{authenticated:true,topic:{id:5}}:{topics:[]}}));
+ const list=()=>api({view:'list',category:1,filter:'unread'},undefined,reuse);
+ const followed=()=>api({view:'followed'},undefined,reuse);
+ const open=()=>api({view:'topic',id:5},undefined,reuse);
+ await list();await followed();await open();await list();await followed();await open();
+ assert.equal(calls.filter(c=>c.url.includes('view=list')).length,2);
+ assert.equal(calls.filter(c=>c.url.includes('view=followed')).length,2);
+ assert.equal(calls.filter(c=>c.url.includes('view=topic')).length,1);
+});
+
 test('route reads reuse cloned results briefly and expire without changing HTTP cache policy',async()=>{
  const {api,calls,advance}=cachedApi();
  const first=await api({view:'topic',id:5},undefined,reuse);first.items.push(2);
