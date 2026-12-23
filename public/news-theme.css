@@ -235,7 +235,7 @@
     overflow-wrap:anywhere;
     font:750 clamp(17px,1.7vw,23px)/1.35 var(--font-ui),sans-serif;letter-spacing:.01em;
   }
-  .latest-story-meta {display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 var(--story-inset);color:#c6c7cc;font:650 .79rem/1.25 var(--font-ui),sans-serif;font-variant-numeric:tabular-nums}
+  .latest-story-meta {--story-meta-color:#c6c7cc;display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 var(--story-inset);color:var(--story-meta-color);font:650 .79rem/1.25 var(--font-ui),sans-serif;font-variant-numeric:tabular-nums}
   .latest-comment-link:any-link {position:relative;z-index:1;display:inline-flex;align-items:center;min-height:24px;margin-inline-start:auto;color:#eee;white-space:nowrap;text-underline-offset:.18em}
   .latest-comment-link:focus-visible {outline:2px solid white;outline-offset:2px}
   .latest-category {max-width:100%;padding:2px 5px;background:#000;color:#ff4b64;font-size:.8rem;font-weight:750;line-height:1.1;overflow-wrap:anywhere}
@@ -683,7 +683,7 @@
   .latest-panel .latest-feature {display:flex;flex-direction:column}
   .latest-panel .latest-story-meta {margin-block-start:auto}
   .latest-panel .latest-comment-link:any-link {color:#bdbdbd;font-size:12px;font-weight:400;text-decoration:none}
-  .latest-panel .latest-comment-link .forum-stat-icon {color:#fff}
+  .latest-panel .latest-comment-link .forum-stat-icon {color:var(--story-meta-color)}
   .latest-story-meta .latest-comment-link {gap:.25em}
   .latest-category {white-space:nowrap}
   @container news-card (max-width: 345px) {
