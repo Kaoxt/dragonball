@@ -1,0 +1,122 @@
+[
+  {
+    "index": 1,
+    "id": "saiyan-001-orange-standing-fist-punch",
+    "path": "public/assets/cards/downloads/saiyan-001-orange-standing-fist-punch.webp",
+    "field": "downloadImage",
+    "source": "494aeafca1cf96a03b24f7b423ecae282ddfbdc83929f90e8a40f418b3564d91",
+    "final": "aec6fc0e585e1c8cb0c5d3fa70b10b6b4aa7571c15cc45d41680f001c52b0d6e",
+    "changedPixels": 562,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 562,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 3952296,
+    "originalRGBA": "a9f9f0df2713c8a738bf368d4831845c415784c3919fead8e54db9d3bd581bda",
+    "correctedRGBA": "822bbbfba909f01d80027482468877938bd5726e0c70bc2c38e4b2e9d32fa0cf",
+    "patch": "patches/1-downloadImage.png",
+    "patchOrigin": [
+      1162,
+      558
+    ],
+    "patchSHA256": "45298eeaa728d7475c2fda79e497ae119ebe0fd7246ae1a628216df21a76b87e",
+    "changedBounds": [
+      1162,
+      558,
+      1188,
+      589
+    ]
+  },
+  {
+    "index": 1,
+    "id": "saiyan-001-orange-standing-fist-punch",
+    "path": "public/assets/cards/saiyan-001-orange-standing-fist-punch.webp",
+    "field": "image",
+    "source": "b27f4e843bfffb367280db327e548298ed86cbaca834c2c4de0a039d2129412e",
+    "final": "6d1d7a008eda1469d33e1e7adf46d204dd4b36917a1bd204c35bf25795236564",
+    "changedPixels": 143,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 143,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1452550,
+    "originalRGBA": "b009401358e86469fa2d05fc98c930724d3b4af94df58dc0cbf177c408f37794",
+    "correctedRGBA": "dc2445223a0fd30e390ec020d4846b657fa061487d13f051ff991901bc38e629",
+    "patch": "patches/1-image.png",
+    "patchOrigin": [
+      581,
+      279
+    ],
+    "patchSHA256": "622e42c6fdd9b300c405d7ea9c0d1b13b7fc02586671a8717c2b604612d0d00f",
+    "changedBounds": [
+      581,
+      279,
+      594,
+      295
+    ]
+  },
+  {
+    "index": "1classic",
+    "id": "saiyan-001-orange-standing-fist-punch",
+    "path": "public/assets/cards/classic/downloads/saiyan-001-orange-standing-fist-punch.webp",
+    "field": "classicDownloadImage",
+    "source": "770ebaa67b69228768a8236b3e97fb8611bc53f85661a2221afc009377243925",
+    "final": "d27cc6e98dcaf596e4f47ba31e2db335bec5115bdf473e3a0dbf367c6a4c7b80",
+    "changedPixels": 476,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 476,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 2164868,
+    "originalRGBA": "a4528cd768b24006079b66d021e18bb6ca66d5662d84747bdfa4ded97620f46b",
+    "correctedRGBA": "853f1ee41df04a7bf1de4da2d0651dd1692d385f474121fba3e7b7ce186f14ee",
+    "patch": "patches/1classic-classicDownloadImage.png",
+    "patchOrigin": [
+      1141,
+      483
+    ],
+    "patchSHA256": "d352e96b56feccee92d4cb6ae12e61aaf070617c337c2c7a005344b072d83bad",
+    "changedBounds": [
+      1141,
+      483,
+      1165,
+      511
+    ]
+  },
+  {
+    "index": "1classic",
+    "id": "saiyan-001-orange-standing-fist-punch",
+    "path": "public/assets/cards/classic/saiyan-001-orange-standing-fist-punch.webp",
+    "field": "classicImage",
+    "source": "2abec182d8812a233bff175cdcf9dd02eb140be8e04769eba2d2687a35569903",
+    "final": "749e0a8213a2226de243129317d0fedb07559ac3b08986dc5ef46b9940b040ca",
+    "changedPixels": 118,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 118,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 863834,
+    "originalRGBA": "b094d35b2a9d4275366f2e687c9cb73f3559531fc3b109a43a18b199e31f2623",
+    "correctedRGBA": "027e13593d3d777e7c42cb33c9bfff1d262dfa1bb300ea0be883417ea6b61589",
+    "patch": "patches/1classic-classicImage.png",
+    "patchOrigin": [
+      571,
+      241
+    ],
+    "patchSHA256": "72151c2a26d6314827dcde207f977b58e8b5519be31ca5bb1a8636e85d3d300a",
+    "changedBounds": [
+      571,
+      241,
+      582,
+      256
+    ]
+  }
+]
