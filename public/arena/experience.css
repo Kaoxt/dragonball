@@ -395,10 +395,15 @@ body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-
  .arena-table-tools button:disabled {opacity:.5}
  .arena-table-tools button:hover:enabled {filter:brightness(1.25)}
  @media(max-width:530px) {
-   .arena-table-tools .fullscreen-label {display:none}
    html:root[data-site-variant=v3] body.arena-table-page #table .arena-table-tools button:is(#concede,#arena-sound,.arena-fullscreen-toggle) {
-     min-width:40px;padding:6px;font-size:12px
+     min-width:40px;padding:6px clamp(4px,calc(5vw - 12px),8px);font-size:12px
    }
+ }
+ @media(max-width:390px) {
+   .arena-expanded .arena-table-tools .fullscreen-label {display:none}
+ }
+ @media(max-width:319px) {
+   .arena-table-tools .fullscreen-label {display:none}
  }
  body.arena-table-page #concede-dialog {
    box-sizing:border-box;width:min(380px,92vw);padding:32px 20px 20px;text-align:center;
