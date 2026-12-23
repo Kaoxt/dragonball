@@ -1,7 +1,9 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {render, plainMentions} from '../public/forum/format.js';
+import vm from 'node:vm';
+import * as DragonForumFormat from '../public/forum/format.js';
+const {render, plainMentions} = DragonForumFormat;
 test('production image policy permits local upload decoding and attachment previews only as images',()=>{
  const headers=fs.readFileSync(new URL('../public/_headers',import.meta.url),'utf8');
  const policy=headers.match(/^\s*Content-Security-Policy:\s*(.+)$/m)[1];
@@ -24,6 +26,93 @@ test('HTML and link attributes are escaped and dangerous schemes stay text',()=>
 
 const memberId = '12345678-1234-1234-abcd-1234567890ab';
 const token = name => '@[' + name.replace(/[\\[\]]/g, '\\$&') + '](member:' + memberId + ')';
+
+function mockEditor(value='') {
+  const element = () => Object.assign(new EventTarget(), {
+    children: [], dataset: {}, append(...nodes) { this.children.push(...nodes); },
+    replaceChildren() { this.children = []; }, before() {}, prepend() {}, closest() {},
+    setAttribute() {}, removeAttribute() {}, getAttribute() {},
+  });
+  const input = element(), document = { createElement: element };
+  Object.assign(input, {
+    value, name:'body', maxLength:10000, form:element(), focus() { document.activeElement = input; },
+    setRangeText(text,start,end) {
+      this.value = this.value.slice(0,start) + text + this.value.slice(end);
+      this.selectionStart = this.selectionEnd = start + text.length;
+    },
+  });
+  input.form.querySelector = () => null;
+  let picker, lookup, finish;
+  input.after = node => { picker = node; };
+  const queries = [];
+  const window = { DragonForumFormat, DragonForum: { api({q}) {
+    queries.push(q);
+    return new Promise(resolve => { finish = resolve; });
+  } } };
+  vm.runInNewContext(fs.readFileSync(new URL('../public/forum/editor.js',import.meta.url),'utf8'), {
+    document, window, Event, setTimeout(fn) { lookup = fn; }, clearTimeout() { lookup = null; },
+  });
+  window.DragonForumEditor.attach({querySelectorAll: () => [input]});
+  document.activeElement = input;
+  const type = (value, caret = value.length) => {
+    input.value = value;
+    input.selectionStart = input.selectionEnd = caret;
+    input.dispatchEvent(new Event('input'));
+  };
+  const submit = () => {
+    const formData = new Map();
+    input.form.dispatchEvent(Object.assign(new Event('formdata'), {formData}));
+    return formData.get('body');
+  };
+  return {input,picker,queries,type,submit,get lookup() { return lookup; },finish: result => finish(result)};
+}
+
+test('member autocomplete searches only the active handle and discards late results after punctuation', async () => {
+  const editor = mockEditor();
+  const {type,queries,picker,finish} = editor;
+  type('Hey @Kaoxt');
+  const result = editor.lookup();
+  assert.deepEqual(queries, ['Kaoxt']);
+  type('Hey @Kaoxt, hello!');
+  finish({ members: [{member_id: memberId, author:'Kaoxt'}] });
+  await result;
+  assert.equal(picker.hidden,true);
+  assert.equal(editor.lookup,null);
+  for (const text of ['@Kaoxt ', '@Kaoxt please', 'email@Kaoxt', '> @Kaoxt', '`@Kaoxt', 'https://example.com/?@Kaoxt', token('Jamie Lee')]) {
+    type(text);
+    assert.equal(editor.lookup,null,text);
+  }
+  type('@Kaoxt',3);
+  assert.equal(editor.lookup,null);
+});
+
+test('selected tags keep their account ID through surrounding edits without exposing it in the draft', async () => {
+  const editor = mockEditor();
+  const {input,type,submit} = editor;
+  type('Hello @Jam');
+  const result = editor.lookup();
+  editor.finish({members:[{member_id:memberId,author:'Jamie Lee'}]});
+  await result;
+  input.dispatchEvent(Object.assign(new Event('keydown'), {key:'Enter'}));
+  assert.equal(input.value,'Hello @Jamie Lee ');
+  type('Hello @Jamie Lee today');
+  type('Say hello @Jamie Lee today',9);
+  const stored = 'Say hello ' + token('Jamie Lee') + ' today';
+  assert.equal(submit(),stored);
+  const reopened = mockEditor(stored);
+  assert.equal(reopened.input.value,'Say hello @Jamie Lee today');
+  assert.equal(reopened.submit(),stored);
+  reopened.type(reopened.input.value,'Say hello @Jamie'.length);
+  assert.equal(reopened.lookup,null,'a selected name must not reopen autocomplete');
+  reopened.type('Say hello **@Jamie Lee** today',10);
+  assert.equal(reopened.submit(),'Say hello **' + token('Jamie Lee') + '** today');
+  reopened.type('Say hello @Jamie Lee2 today',21);
+  assert.equal(reopened.submit(),'Say hello @Jamie Lee2 today');
+  type('Say hello @Other today');
+  assert.equal(submit(),'Say hello @Other today');
+  const multiple = token('Tom ` T') + ' ' + token('Jamie Lee');
+  assert.equal(mockEditor(multiple).submit(),multiple);
+});
 
 test('selected mentions render a clean label and a canonical internal member link', () => {
   const html = render('Hello ' + token('Jamie Lee') + '!');

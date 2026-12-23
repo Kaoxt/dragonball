@@ -1,4 +1,4 @@
-import { notificationLink, bindNotificationLinks } from './notification-links.js';
+import { notificationLink, bindNotificationLinks } from './notification-links.js?v=20261223-quote-tags';
 
 (() => {
  const {api,esc,date}=window.DragonForum;
