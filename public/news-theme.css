@@ -683,6 +683,7 @@
   .latest-panel .latest-feature {display:flex;flex-direction:column}
   .latest-panel .latest-story-meta {margin-block-start:auto}
   .latest-panel .latest-comment-link:any-link {color:#bdbdbd;font-size:12px;font-weight:400;text-decoration:none}
+  .latest-panel .latest-comment-link .forum-stat-icon {color:#fff}
   .latest-story-meta .latest-comment-link {gap:.25em}
   .latest-category {white-space:nowrap}
   @container news-card (max-width: 345px) {
