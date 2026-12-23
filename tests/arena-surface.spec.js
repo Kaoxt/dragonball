@@ -337,7 +337,7 @@ test('guest Playtest rejects incomplete opponent decks and supports a mirror mat
   expect(await page.evaluate(()=>localStorage.getItem('score-builder-v1'))).toBe(saved);
 });
 
-test('lobby selects a saved deck before setup; menu contains settings instead of table controls',async({page})=>{
+test('lobby selects a saved deck before setup; table tools stay outside the battle log',async({page})=>{
   await page.route('**/api/decks',r=>r.fulfill({status:401,json:{error:'Sign in required'}}));
   await page.goto('/arena/');
   await page.evaluate(async()=>{
@@ -354,17 +354,14 @@ test('lobby selects a saved deck before setup; menu contains settings instead of
   await expect(page.locator('#table-title,#open-deck')).toHaveCount(0);
   await expect(page.locator('.turn-bar,#advancement-choice')).toHaveCount(0);
   await expect(page.locator('.shared-playmat #setup-bar button')).toHaveText('Start');
-  await expect(page.locator('#arena-sound')).toBeHidden();
+  await expect(page.locator('.arena-table-tools #arena-sound')).toBeVisible();
+  await expect(page.locator('#concede')).toBeDisabled();
   await page.locator('#battle-log-toggle').click();
   await expect(page.locator('#arena-log-pane')).toBeVisible();
-  await page.locator('#arena-settings-tab').click();
-  await expect(page.locator('#arena-settings-pane')).toBeVisible();
-  await expect(page.locator('#arena-log-pane')).toBeHidden();
-  await expect(page.locator('#arena-sound')).toBeVisible();
-  await expect(page.locator('#leave')).toBeVisible();
-  await expect(page.locator('#battle-log-toggle')).toHaveAttribute('aria-expanded','true');
+  await expect(page.locator('#arena-settings-tab,#arena-settings-pane,#leave')).toHaveCount(0);
+  await expect(page.locator('#switch-seat')).toBeHidden();
   await page.locator('#battle-log-toggle').click();
-  await expect(page.locator('#arena-settings-pane')).toBeHidden();
+  await expect(page.locator('#arena-log-pane')).toBeHidden();
 });
 for(const width of [390,844,1440])test('all six dock cards use consistent spacing at '+width+'px',async({page})=>{
   await page.setViewportSize({width,height:844});

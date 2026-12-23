@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('practice refresh retains the current hand, deck count, counters and turn; Leave exits', async ({page}) => {
+test('practice refresh retains the current hand, deck count, counters and turn; confirmed concession returns to the lobby', async ({page}) => {
   await page.goto('/arena/');
   await page.getByRole('button', {name:'Playtest', exact:true}).click();
   await page.getByRole('button', {name:'Start', exact:true}).click();
@@ -18,10 +18,23 @@ test('practice refresh retains the current hand, deck count, counters and turn; 
   await expect(page.locator('.player-field:not(.opponent) [data-zone=deck] .zone-label')).toContainText('47');
   await expect(page.locator('#turn-bar')).toContainText('Declare');
   await expect(page.locator('#hand .card')).toHaveCount(3);
-  await page.locator('#battle-log-toggle').click();
-  await page.locator('#arena-settings-tab').click();
-  await expect(page.locator('#arena-settings-pane')).toBeVisible();
-  await page.getByRole('button', {name:'Leave Table', exact:true}).click();
+  const sound = page.locator('#arena-sound');
+  const initial = await sound.getAttribute('aria-pressed');
+  await sound.click();
+  await expect(sound).not.toHaveAttribute('aria-pressed',initial);
+  await page.locator('#concede').click();
+  await expect(page.locator('#cancel-concede')).toBeFocused();
+  await page.locator('#cancel-concede').click();
+  await expect(page.locator('#concede-dialog')).toBeHidden();
+  await page.locator('#concede').click();
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#concede-dialog')).toBeHidden();
+  await expect(page.locator('#turn-bar')).toContainText('Declare');
+  await page.locator('#concede').click();
+  await page.locator('#confirm-concede').click();
+  await page.locator('.results-proceed').click();
+  await page.locator('[data-results=close]').click();
+  await page.locator('[data-return-lobby]').click();
   await page.reload();
   await expect(page.locator('#lobby')).toBeVisible();
   await expect(page.locator('#table')).toBeHidden();

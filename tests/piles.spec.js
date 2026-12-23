@@ -22,7 +22,6 @@ for (const width of [390, 1280]) {
     await page.reload();
     const switchSeat = async () => {
       await page.locator('#battle-log-toggle').click();
-      await page.locator('#arena-settings-tab').click();
       await page.locator('#switch-seat').click();
     };
     const inspectPile = async pile => {

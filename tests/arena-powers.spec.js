@@ -60,3 +60,30 @@ test('Cell Blue appears in defenses, asks for a cost and applies the block',asyn
   await guest.locator('#power-response input[type=radio]').check();await guest.getByRole('button',{name:'Confirm Choice',exact:true}).click();await expect(guest.locator('#power-response')).toBeHidden();expect(run.game.lastDamage.life+run.game.lastDamage.stages).toBe(0);expect(run.game.players[1].zones.discard).toHaveLength(1);expect(run.errors).toEqual([]);
  }finally{await run.close();}
 });
+
+test('North Kai announces the Sensei and marks only the opposing Mastery until next turn',async({browser,baseURL})=>{
+ const run=await clients(browser,baseURL,g=>{
+  g.phase='Planning';g.turn=0;
+  g.players[0].sensei=card('world-games-140-north-kai-sensei');
+  g.players[1].mastery=card('trunks-145-black-style-mastery');
+ });
+ const [host,guest]=run.pages;
+ try {
+  await host.locator('[data-inspect-sensei="0"]').click();
+  await host.getByRole('button',{name:'Use Sensei Power',exact:true}).click();
+  for(const page of run.pages){
+   const banner=page.locator('#arena-combat-notice[data-kind=sensei]');
+   await expect(banner).toBeVisible();
+   await expect(banner).toContainText('Alice · North Kai');
+   await expect(page.locator('#board .power-disabled')).toHaveCount(1);
+   await expect(page.locator('[data-owner="1"][data-zone=mastery] .power-disabled svg')).toBeVisible();
+  }
+  await guest.locator('.shared-playmat').screenshot({path:test.info().outputPath('north-kai-mobile.png')});
+  await guest.locator('[data-owner="1"][data-zone=mastery] .card').click();
+  await expect(guest.locator('#inspect')).toContainText('rest of this turn');
+  await expect(guest.getByRole('button',{name:'Use Mastery Power'})).toHaveCount(0);
+  run.game.turnNumber++;run.game.version++;run.broadcast();
+  for(const page of run.pages)await expect(page.locator('#board .power-disabled')).toHaveCount(0);
+  expect(run.errors).toEqual([]);
+ }finally{await run.close();}
+});

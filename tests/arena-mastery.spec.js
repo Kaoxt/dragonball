@@ -40,6 +40,12 @@ for(const reduced of [false,true]) {
     await host.getByRole('button',{name:'Use Mastery Power',exact:true}).click();
    };
    await activate();
+   await Promise.all(pages.map(async page=>{
+    const banner=page.locator('#arena-combat-notice[data-kind=mastery]');
+    await expect(banner).toBeVisible();
+    await expect(banner).toContainText('Goku ·');
+    await banner.waitFor({state:'hidden'});
+   }));
    for(const page of pages){
     await expect(page.locator('#arena-anger-0 > strong')).toHaveText('2');
     await expect(page.locator('[data-owner="0"][data-zone="discard"] .zone-label')).toContainText('0');

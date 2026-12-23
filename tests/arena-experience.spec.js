@@ -157,11 +157,10 @@ test('the turn lights the acting player’s panel and long usernames fit both si
    .toBeGreaterThan(await page.locator('.player-hand').evaluate(el=>Number(getComputedStyle(el).zIndex)));
   if(width===390 || width===960) await page.locator('.shared-playmat').screenshot({path:testInfo.outputPath(`turn-panel-${width}.png`),animations:'disabled'});
  }
- await page.locator('#battle-log-toggle').click();await page.locator('#arena-settings-tab').click();
+ await page.locator('#battle-log-toggle').click();
  await page.locator('#switch-seat').click();
  await expect(page.locator('.player-field:not(.opponent) .player-badge')).toHaveAttribute('aria-current','true');
- await page.locator('#battle-log-toggle').click();await page.locator('#arena-settings-tab').click();
- page.once('dialog',d=>d.accept());await page.locator('#concede').click();
+ await page.locator('#concede').click();await page.locator('#confirm-concede').click();
  await expect(page.locator('#arena-results')).toBeVisible();await expect(active).toHaveCount(0);
 });
 
@@ -192,9 +191,11 @@ test('legal cards pulse, used Mastery stops, upright attacks show damage',async(
 });
 for(const win of [true,false])test(`match ${win?'victory':'defeat'} opens celebration then results and Battle Log`,async({page},testInfo)=>{
  await page.setViewportSize({width:390,height:844});await page.emulateMedia({reducedMotion:'reduce'});await start(page);
- if(win){await page.locator('#battle-log-toggle').click();await page.locator('#arena-settings-tab').click();await page.locator('#switch-seat').click();}
- await page.locator('#battle-log-toggle').click();await page.locator('#arena-settings-tab').click();
- page.once('dialog',d=>d.accept());await page.locator('#concede').click();
+ if(win){
+  await page.evaluate(()=>{const k='score-arena-session-v1',s=JSON.parse(sessionStorage.getItem(k));delete s.game.computerSeat;s.seat=1;sessionStorage.setItem(k,JSON.stringify(s));});
+  await page.reload();
+ }
+ await page.locator('#concede').click();await page.locator('#confirm-concede').click();
  // In practice the currently selected seat is the conceding player; switch to
  // the winning seat in the saved state to exercise the winner's live view too.
  if(win){await page.evaluate(()=>{const k='score-arena-session-v1',s=JSON.parse(sessionStorage.getItem(k));s.seat=0;sessionStorage.setItem(k,JSON.stringify(s));});await page.reload();}

@@ -1,4 +1,4 @@
-import {finishCardUse, runCardEffectJob, queueCardEffects} from '../public/card-effects.js';
+import {validateCardUse, finishCardUse, runCardEffectJob, queueCardEffects} from '../public/card-effects.js';
 import {finishFirstPlayer} from './arena-setup-fixture.js';
 import {attackDamage} from '../public/attack-damage.js';
 import {readFileSync} from 'node:fs';
@@ -426,7 +426,14 @@ test('North Kai suppresses all Mastery effects for the turn and only twice per g
   mastery(g, 'trunks-145-black-style-mastery', 1);
   g.phase = 'Planning';
   use(g, 0, 'sensei:north-kai');
+  for (const seat of [0, 1]) {
+    const {players, version} = view(g, seat);
+    assert.equal(players[0].sensei.lastPowerVersion, version);
+    assert.match(players[1].masteryDisabled, /rest of this turn/);
+    assert.equal(players[0].masteryDisabled, '');
+  }
   assert.equal(activeMastery(g, 1), '');
+  assert.throws(() => validateCardUse(g, 1, g.players[1].mastery, 'mastery'), /disabled/);
   assert.equal(tableDamageModifiers(g, {
     owner: 1,
     cardId: black,
@@ -434,6 +441,7 @@ test('North Kai suppresses all Mastery effects for the turn and only twice per g
   }).life, 0);
   g.turnNumber++;
   assert.equal(activeMastery(g, 1), 'trunks-145-black-style-mastery');
+  assert.equal(view(g, 1).players[1].masteryDisabled, '');
   use(g, 0, 'sensei:north-kai');
   assert.throws(() => use(g, 0, 'sensei:north-kai'), /twice/);
 });

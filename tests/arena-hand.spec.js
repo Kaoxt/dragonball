@@ -71,7 +71,6 @@ test('the default board lifts the selected card slightly inside the bottom fan',
   const cards = mat.locator('#hand .hand-slot button');
   await expect(page.locator('#arena-matchup')).toBeHidden();
   await expect(page.locator('#arena-draw-layer')).toBeHidden();
-  if (await cards.count() === 0) { await page.locator('#battle-log-toggle').click(); await page.locator('#arena-settings-tab').click(); await page.locator('#switch-seat').click(); }
   await expect(cards).toHaveCount(3);
   await expect(cards.first()).toBeVisible();
   for (const viewport of [{width:1007,height:643}, {width:390,height:844}]) {
@@ -298,7 +297,6 @@ test("Goku's Berserk replaces the final attack and keeps defenses available", as
   await page.getByRole('button',{name:/Block with Red Blocking Hand/}).click();
   await page.locator('#turn-bar [data-action=passAttack]').click();
   await page.locator('#battle-log-toggle').click();
-  await page.locator('#arena-settings-tab').click();
   await page.locator('#switch-seat').click();
 
   await expect(page.locator('#turn-bar [data-action=finalPhysicalAttack]')).toBeHidden();

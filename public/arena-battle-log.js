@@ -4,14 +4,6 @@ export function setupBattleLog(catalog = [], cardImage = card => card.image) {
   const toggle = document.getElementById('battle-log-toggle');
   const content = document.getElementById('battle-log-content');
   const log = document.getElementById('log');
-  const logTab = document.getElementById('arena-log-tab'), settingsTab = document.getElementById('arena-settings-tab');
-  function selectPane(settings) {
-    logTab.setAttribute('aria-pressed',String(!settings)); settingsTab.setAttribute('aria-pressed',String(settings));
-    document.getElementById('arena-log-pane').hidden=settings;
-    document.getElementById('arena-settings-pane').hidden=!settings;
-    if(!settings)log.scrollTop=log.scrollHeight;
-  }
-  logTab.addEventListener('click',()=>selectPane(false)); settingsTab.addEventListener('click',()=>selectPane(true));
   const compact = window.matchMedia('(max-width: 1000px)');
   const byWord = new Map();
   const names = new Map();
@@ -84,7 +76,7 @@ export function setupBattleLog(catalog = [], cardImage = card => card.image) {
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', `${open ? 'Close' : 'Open'} Arena Menu`);
     content.hidden = !open;
-    if (open) selectPane(false);
+    if (open) log.scrollTop = log.scrollHeight;
     if (restoreFocus) toggle.focus({preventScroll: true});
   }
 

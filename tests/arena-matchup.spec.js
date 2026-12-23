@@ -33,7 +33,11 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
     await expect(badge.locator('.hand-size')).toHaveCount(1);
     expect(await badge.evaluate(el=>getComputedStyle(el,'::before').maskImage)).toContain('navigation-title-v2-mask.svg');
   }
-  expect(await page.locator('#concede').evaluate(el=>el.nextElementSibling.id)).toBe('leave');
+  await expect(page.locator('#arena-sound + #concede + .arena-fullscreen-toggle')).toBeVisible();
+  const tools = await page.locator('.arena-table-tools').boundingBox();
+  const toggle = await page.locator('#battle-log-toggle').boundingBox();
+  expect(tools.x + tools.width).toBeLessThanOrEqual(width + 1);
+  if (width <= 1000) expect(tools.x).toBeGreaterThanOrEqual(toggle.x + toggle.width);
   await expect(page.locator('#concede')).toBeEnabled();
   await expect(page.locator('#arena-stages-0 > strong')).toHaveText('10');
   await expect(page.locator('#arena-stages-1 > strong')).toHaveText('2');
@@ -132,10 +136,8 @@ test(`shared coin ${winner?'tails':'heads'} at ${width}px${reduced?' with reduce
     }
     await pages[0].reload();await expect(pages[0].locator('#table')).toBeVisible();
     await expect(pages[0].locator('#arena-matchup')).toBeHidden();expect(g.firstPlayer).toEqual(result);expect(g.turn).toBe(winner);
-    await pages[0].locator('#battle-log-toggle').click();
-    await pages[0].locator('#arena-settings-tab').click();
-    await expect(pages[0].locator('#arena-settings-pane')).toBeVisible();
-    pages[0].once('dialog',d=>d.accept());await pages[0].getByRole('button',{name:'Concede',exact:true}).click();
+    await pages[0].locator('#concede').click();
+    await pages[0].locator('#confirm-concede').click();
     for(const page of pages)await expect(page.locator('#turn-bar')).toContainText('Opponent wins');
     expect(errors).toEqual([]);
   } finally {await Promise.all(pages.map(page=>page.close()));}

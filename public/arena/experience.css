@@ -288,7 +288,7 @@ body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-
 }
 
 /* Consolidated Arena controls: the shared navigation brush glyphs, not the
-   old luminous round button. Battle Log and Settings share one lined panel. */
+   old luminous round button. The Battle Log includes room and practice actions. */
 @media screen {
  .arena-table-page .lobby-deck-picker{margin:12px 0 18px;padding:10px 0;border-block:1px solid #ffffff16}
  .arena-table-page .lobby-deck-picker label{margin:0 0 6px}
@@ -356,7 +356,7 @@ body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-
  }
  .arena-fullscreen-toggle .fullscreen-icon {width:19px;height:19px;stroke:currentColor}
  .arena-table-page .play-column > .shared-playmat {margin-bottom:8px}
- .arena-table-tools {display:flex;justify-content:flex-end}
+ .arena-table-tools {display:flex;justify-content:flex-end;align-items:center;gap:6px}
  @container (max-width:570px) {
    .mat-controls .turn-commands {flex-direction:column;align-items:flex-end;gap:3px}
    html[data-site-design=v2] body.arena-table-page main .mat-controls :is(#setup-bar,#turn-bar) button.arena-command {
@@ -385,21 +385,39 @@ body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-
    background:var(--panel-stripes) #101114;border:1px solid #55565b;border-radius:0;
    padding:8px;gap:6px;box-shadow:0 8px 24px #0008
  }
- .arena-menu-tabs{display:flex;gap:5px;border-bottom:1px solid #54555b;padding:0 0 5px}
- html:root[data-site-variant=v3] body.arena-table-page .arena-menu-tabs button {
-   flex:1;min-width:0;min-height:36px;padding:6px;background:#101114;color:#fff;
-   border:0;border-bottom:2px solid transparent;border-radius:0;box-shadow:none;font-size:12px
- }
- html:root[data-site-variant=v3] body.arena-table-page .arena-menu-tabs button[aria-pressed=true]{border-bottom-color:var(--news-red);background:#232428}
+ .arena-log-tools {display:flex;align-items:center;justify-content:space-between;gap:6px;border-bottom:1px solid #54555b;padding-bottom:6px}
  .arena-table-page #arena-log-pane{display:flex;flex-direction:column;gap:7px;min-height:0;overflow:hidden}
- .arena-table-page :is(#arena-log-pane,#arena-settings-pane)[hidden]{display:none}
- .arena-settings-actions{display:grid;grid-template-columns:1fr;gap:6px;overflow:auto;max-height:min(48dvh,380px)}
- html:root[data-site-variant=v3] body.arena-table-page .arena-settings-actions button{
-   min-height:36px;padding:8px 12px;background:#15161a;color:#fff;border:1px solid #68696e;
-   border-radius:0;box-shadow:none;font-size:12px;text-align:left
+ html:root[data-site-variant=v3] body.arena-table-page :is(.arena-log-tools,.arena-table-tools) button:is(#concede,#arena-sound,#switch-seat,#copy-invite) {
+   min-height:40px;padding:7px 12px;font-size:13px;font-weight:750;white-space:nowrap;
+   background:#17191e;color:#fff;border:1px solid #68696e;border-radius:9px
  }
- html:root[data-site-variant=v3] body.arena-table-page .arena-settings-actions :is(#concede,#leave){border-color:var(--news-red)}
- html:root[data-site-variant=v3] body.arena-table-page .arena-settings-actions button:disabled{opacity:.45}
+ html:root[data-site-variant=v3] body.arena-table-page .arena-table-tools button#concede {border-color:#fa5366}
+ .arena-table-tools button:disabled {opacity:.5}
+ .arena-table-tools button:hover:enabled {filter:brightness(1.25)}
+ @media(max-width:530px) {
+   .arena-table-tools .fullscreen-label {display:none}
+   html:root[data-site-variant=v3] body.arena-table-page #table .arena-table-tools button:is(#concede,#arena-sound,.arena-fullscreen-toggle) {
+     min-width:40px;padding:6px;font-size:12px
+   }
+ }
+ body.arena-table-page #concede-dialog {
+   box-sizing:border-box;width:min(380px,92vw);padding:32px 20px 20px;text-align:center;
+   background:#1e2024;color:white;border:1px solid #555861;border-radius:18px;box-shadow:0 20px 70px #0009
+ }
+ #concede-dialog::backdrop {background:#05060a99}
+ #concede-dialog h2 {font:700 20px/1.35 var(--font-ui,sans-serif);margin:0 auto 28px;max-width:22ch;text-transform:none}
+ html:root[data-site-variant=v3] body.arena-table-page #concede-dialog button {
+   display:block;margin:auto;border-radius:99px;min-height:44px;background:#15171b;font-weight:750
+ }
+ html:root[data-site-variant=v3] body.arena-table-page #concede-dialog #confirm-concede {width:70%;color:#ff7585;border:2px solid #ff5268}
+ html:root[data-site-variant=v3] body.arena-table-page #concede-dialog #confirm-concede:hover {background:#b50d24;color:white}
+ html:root[data-site-variant=v3] body.arena-table-page #concede-dialog #cancel-concede {margin-top:18px;width:44px;padding:0;color:#eee;border:1px solid #777;font:26px/1 sans-serif}
+ #board .power-disabled {
+   position:absolute;inset:0;z-index:5;display:grid;place-items:center;background:#f6f7f9aa;
+   border-radius:inherit;pointer-events:none;color:#df1833
+ }
+ #board .power-disabled svg {width:65%;height:auto;filter:drop-shadow(0 1px 1px #fff)}
+ #inspect .power-disabled-detail {color:#ff9caa;text-align:center}
  html[data-site-variant=v3] .arena-table-page #log .battle-entry{
    border-radius:0;background:#121316b8;border-left:2px solid var(--news-red,#ca1033);
    border-bottom:1px solid #ffffff16;margin:0;padding:7px 6px;gap:7px
@@ -493,6 +511,8 @@ body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-
   gap:.4em;padding:clamp(12px,2.4cqw,27px) 8%;color:#111318;
 }
 #arena-combat-notice[data-kind=attack] .combat-notice-stamp {--notice-ink:#29cebd}
+#arena-combat-notice[data-kind=mastery] .combat-notice-stamp {--notice-ink:#ffbe38}
+#arena-combat-notice[data-kind=sensei] .combat-notice-stamp {--notice-ink:#78cbff}
 .combat-notice-stamp::before,.combat-notice-stamp::after {
   content:'';position:absolute;pointer-events:none;z-index:-1;
 }
@@ -517,7 +537,7 @@ body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-
 }
 @media(prefers-reduced-motion:no-preference) {
   #arena-combat-notice[data-kind=entry] .combat-notice-stamp {animation:combat-stamp-entry .16s ease-out both}
-  #arena-combat-notice[data-kind=attack] .combat-notice-stamp {animation:combat-stamp-attack .14s ease-out both}
+  #arena-combat-notice:is([data-kind=attack],[data-kind=mastery],[data-kind=sensei]) .combat-notice-stamp {animation:combat-stamp-attack .14s ease-out both}
   @keyframes combat-stamp-entry {from{opacity:.1;transform:translateX(-5%) scale(.93)}}
   @keyframes combat-stamp-attack {from{opacity:.1;transform:scale(1.09)}}
 }
