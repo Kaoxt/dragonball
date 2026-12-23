@@ -1,6 +1,6 @@
-import {cardRules} from './card-rules.js?v=20261221-final-physical';
+import {cardRules} from './card-rules.js?v=20261223-swordplay';
 import {requiresFusion} from './decks/eligibility.js';
-import {runCardEffectJob, afterCardAttack, captureDragonBall, cardPurBonus, ballEffect} from './card-effects.js?v=20261221-final-physical';
+import {runCardEffectJob, afterCardAttack, captureDragonBall, cardPurBonus, ballEffect} from './card-effects.js?v=20261223-swordplay';
 import {
   catalog
 } from './cards/catalog.js';

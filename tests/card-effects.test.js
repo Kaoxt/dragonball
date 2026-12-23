@@ -330,3 +330,250 @@ test('Cracked Dragon Ball 7 asks only its controller’s opponent to discard at 
   assert.equal(other.zones.hand.length,1);
   assert.equal(other.zones.discard.length,1);
 });
+
+const weaponsmaster = 'movie-9-bojack-unbound-003-trunks-the-weaponsmaster';
+const gohanDrill = 'majin-buu-065-gohan-s-swordplay-drill';
+const trunksDrill = 'movie7-m24-trunks-swordplay-drill';
+const swordAttack = 'trunks-088-trunks-sword-position-2';
+const swordSlice = 'tapkar-redemption-tr3-trunks-sword-slice';
+function enterCombat(g) {
+  g.phase='Declare';
+  act(g,g.turn,{type:'turnAction',expectedVersion:g.version,combat:true});
+}
+
+test('Weaponsmaster searches just the top eight, privately, after Freestyle Mastery on either side',()=>{
+  for(const seat of [0,1]){
+    const g=game(),p=g.players[seat],z=p.zones;
+    p.personalities[0]=card(weaponsmaster);
+    p.mastery=card('majin-buu-131-freestyle-mastery');
+    p.tokui='Freestyle';
+    const drill=card(gohanDrill),sword=card(swordAttack),ninth=card(swordSlice);
+    z.deck[0]=drill;z.deck[7]=sword;z.deck[8]=ninth;
+    const ids=z.deck.map(c=>c.uid);
+    enterCombat(g);
+    assert.equal(g.pendingPower.job.source.id,p.mastery.id);
+    answer(g,['no']);
+    const q=view(g,seat).pendingPower;
+    assert.equal(q.manual,false);
+    assert.deepEqual(q.options.map(o=>o.value),[drill.uid,sword.uid]);
+    assert.equal(view(g,1-seat).pendingPower.options,undefined);
+    assert.ok(!JSON.stringify(view(g,1-seat)).includes(sword.uid));
+    assert.throws(()=>act(g,1-seat,{type:'powerChoice',id:q.id,values:[sword.uid]}),/no longer yours/);
+    assert.throws(()=>answer(g,[ninth.uid]),/eligible/);
+    answer(g,[sword.uid]);
+    assert.ok(!g.pendingPower);
+    assert.equal(z.hand[0].id,swordAttack);
+    assert.equal(z.deck.length,39);
+    assert.ok(z.deck.every(c=>!ids.includes(c.uid)));
+    assert.deepEqual(g.lastShuffle.owners,[seat]);
+    assert.equal(view(g,1-seat).lastTableEffect.revealed.id,swordAttack);
+    assert.ok(!JSON.stringify(view(g,1-seat)).includes(z.hand[0].uid));
+    assert.throws(()=>act(g,seat,{type:'powerChoice',id:q.id,values:[ids[7]]}),/no longer yours/);
+  }
+});
+
+test('Weaponsmaster can put Swordplay straight into play or into hand and resume before the defender draw',()=>{
+  for(const to of ['play','hand']){
+    let g=game();
+    g.computerSeat=1;
+    g.players[1].personalities[0]=card(weaponsmaster);
+    const drill=card(gohanDrill);
+    g.players[1].zones.deck[1]=drill;
+    enterCombat(g);
+    answer(g,[drill.uid]);
+    assert.deepEqual(g.pendingPower.options.map(o=>o.value).sort(),['hand','play']);
+    assert.equal(g.players[1].zones.hand.length,0);
+    assert.equal(g.players[1].zones.deck.length,40);
+    g=JSON.parse(JSON.stringify(g));
+    answer(g,[to]);
+    const z=g.players[1].zones;
+    assert.equal(z.deck.length,36);
+    assert.equal(z.drills.length,to==='play'?1:0);
+    assert.equal(z.hand.length,to==='play'?3:4);
+    assert.equal(z[to==='play'?'drills':'hand'][0].id,gohanDrill);
+    assert.equal(g.combatActor,0);
+    assert.ok(!g.pendingPower);
+  }
+});
+
+test('Weaponsmaster shuffles a short deck without a match and excludes Swordsman',()=>{
+  const g=game(),p=g.players[0];
+  p.personalities[0]=card(weaponsmaster);
+  p.zones.deck=[card(red),card('trunks-186-trunks-the-swordsman')];
+  const ids=p.zones.deck.map(c=>c.uid);
+  enterCombat(g);
+  assert.ok(!g.pendingPower);
+  assert.deepEqual(g.lastShuffle.owners,[0]);
+  assert.ok(p.zones.deck.every(c=>!ids.includes(c.uid)));
+  assert.equal(p.zones.hand.length,0);
+  assert.ok(g.log.some(e=>/Weaponsmaster.*no .*card/i.test(e.text)));
+});
+
+test('Gohan’s Swordplay Drill can move HIT before defense or keep it conditional, never both',()=>{
+  for(const early of [true,false])for(const blocked of [true,false]){
+    const g=game(),defender=g.players[1];
+    const drill=add(g,gohanDrill,'drills');
+    const plan=view(g,0).players[0].cardPowers[drill.uid];
+    assert.deepEqual(plan.actions,[]);
+    assert.deepEqual(plan.exceptions,[]);
+    for(let i=0;i<4;i++)add(g,red,'discard',1);
+    const block=add(g,'frieza-p9-red-blocking-hand','hand',1);
+    const attack=play(g,swordAttack);
+    const q=view(g,0).pendingPower;
+    assert.equal(q.manual,false);
+    assert.equal(q.chooser,0);
+    assert.equal(view(g,1).pendingPower.options,undefined);
+    assert.throws(()=>take(g),/effect choice/);
+    answer(g,[early?'yes':'no']);
+    assert.equal(defender.zones.removed.length,early?2:0);
+    assert.equal(g.players[0].zones.combat[0].uid,attack.uid);
+    if(blocked)act(g,1,{type:'respond',choice:'card',from:'hand',uid:block.uid,attackVersion:g.pendingAttack.version});
+    else take(g);
+    assert.equal(defender.zones.removed.length,early||!blocked?2:0);
+    assert.equal(g.players[0].zones.discard.at(-1).id,swordAttack);
+    assert.ok(!g.pendingPower);
+  }
+});
+
+test('Swordplay bonuses stack for Sword attacks only, including energy and previews, with one timing choice',()=>{
+  const g=game(),p=g.players[0];
+  p.stages=10;g.players[1].stages=10;
+  const a=add(g,gohanDrill,'drills'),b=add(g,gohanDrill,'drills');
+  const energy=add(g,'trunks-089-trunks-sword-position-3');
+  const other=add(g,'frieza-005-red-energy-disk');
+  const preview=()=>view(g,0).attackPreviews;
+  assert.match(preview()[energy.uid],/4 stages \+ 4 life cards/);
+  assert.doesNotMatch(preview()[other.uid],/stages/);
+  a.faceDown=true;b.blankTurn=g.turnNumber;
+  assert.doesNotMatch(preview()[energy.uid],/stages/);
+  a.faceDown=false;delete b.blankTurn;
+  const recovered=add(g,red,'discard');
+  act(g,0,{type:'play',uid:energy.uid});
+  assert.equal(p.stages,8);
+  answer(g,['yes']);
+  answer(g,[g.pendingPower.options[0].value]);
+  assert.ok(!g.pendingPower);
+  assert.equal(p.zones.deck[0].id,recovered.id);
+  assert.equal(p.zones.discard.length,0);
+  take(g);
+  assert.equal(g.lastDamage.stages,4);
+  assert.equal(g.lastDamage.life,4);
+  assert.equal(p.zones.removed.at(-1).id,energy.id);
+  assert.ok(!g.pendingPower);
+});
+
+test('Inactive and opposing Swordplay Drills, non-Sword attacks and attacks without HIT never offer conversion',()=>{
+  for(const mode of ['faceDown','blank','opponent','other','noHit']){
+    const g=game(),d=add(g,gohanDrill,'drills',mode==='opponent'?1:0);
+    if(mode==='faceDown')d.faceDown=true;
+    if(mode==='blank')d.blankTurn=g.turnNumber;
+    play(g,mode==='other'?red:mode==='noHit'?'trunks-090-trunks-sword-position-4':swordAttack);
+    assert.ok(!g.pendingPower);
+    const notes=view(g,0).pendingAttack.damageEstimate.notes;
+    assert.equal(notes.some(n=>n.includes('Swordplay')),mode==='noHit');
+  }
+});
+
+test('Sword Slash and Sword Slice resolve their distinct title searches even when used before defense',()=>{
+  for(const slash of [true,false]){
+    const g=game(),z=g.players[0].zones;
+    g.players[1].stages=10;
+    add(g,gohanDrill,'drills');
+    const drill=card(trunksDrill),attack=card(swordAttack);
+    z.deck[9]=drill;z.deck[10]=attack;z.deck[11]=card(swordSlice);
+    play(g,slash?'majin-buu-013-gohan-s-sword-slash':swordSlice);
+    answer(g,['yes']);
+    assert.deepEqual(g.pendingPower.options.map(o=>o.value),[slash?drill.uid:attack.uid]);
+    answer(g,[slash?drill.uid:attack.uid]);
+    assert.deepEqual(g.lastShuffle.owners,[0]);
+    assert.equal(z[slash?'drills':'hand'].at(-1).id,slash?trunksDrill:swordAttack);
+    assert.equal(view(g,0).pendingAttack.damageEstimate.life,slash?2:0);
+    take(g);
+    assert.ok(!g.pendingPower);
+    assert.equal(z.deck.length,39);
+    if(slash)assert.equal(z.removed.at(-1).id,'majin-buu-013-gohan-s-sword-slash');
+  }
+});
+
+test('Trunks’ Swordplay Drill raises only Trunks’ PUR and adds life damage only to Sword attacks',()=>{
+  const g=game(),p=g.players[0],other=p.personalities[0];
+  const trunks=card(weaponsmaster);
+  p.personalities[0]=trunks;
+  const base=personalityPur(g,0),otherBase=personalityPur(g,0,other);
+  const drill=add(g,trunksDrill,'drills');
+  assert.equal(personalityPur(g,0),base+1);
+  assert.equal(personalityPur(g,0,other),otherBase);
+  assert.deepEqual(view(g,0).players[0].cardPowers[drill.uid].exceptions,[]);
+  const damage=id=>attackDamage(g,{owner:0,from:'hand',type:'physical',cardId:id,damage:'AT stages'}).life;
+  assert.equal(damage(swordAttack),2);
+  assert.equal(damage(red),0);
+  drill.blankTurn=g.turnNumber;
+  assert.equal(personalityPur(g,0),base);
+  assert.equal(damage(swordAttack),0);
+});
+
+test('Trunks the Swordsman adds two physical stages independently of Swordplay',()=>{
+  const g=game(),p=g.players[0];
+  g.players[1].stages=10;
+  p.personalities[1]=card('trunks-186-trunks-the-swordsman');
+  p.level=2;
+  const physical=cardId=>attackDamage(g,{owner:0,from:'hand',type:'physical',cardId,damage:'AT stages'}).stages;
+  p.personalities[1].blankTurn=g.turnNumber;
+  const base=physical(swordAttack);
+  delete p.personalities[1].blankTurn;
+  assert.equal(physical(swordAttack),base+2);
+  add(g,gohanDrill,'drills');
+  assert.equal(physical(swordAttack),base+4);
+  assert.equal(physical(red),base+2);
+  const energy=attackDamage(g,{owner:0,from:'hand',type:'energy',cardId:'trunks-089-trunks-sword-position-3',damage:'4 life cards'});
+  assert.equal(energy.stages,2);
+});
+
+test('Orange Sword Slash respects Tokui-Waza when its HIT is used before defense',()=>{
+  for(const tokui of ['Orange','']){
+    const g=game(),opponent=g.players[1].zones;
+    g.players[0].tokui=tokui;
+    add(g,gohanDrill,'drills');
+    add(g,trunksDrill,'drills',1);
+    add(g,gohanDrill,'drills',1);
+    play(g,'android-071-orange-sword-slash');
+    answer(g,['yes']);
+    assert.ok(!g.pendingPower);
+    assert.equal(opponent.drills.length,tokui?0:2);
+    assert.equal(opponent.discard.length,tokui?2:0);
+    assert.equal(g.players[0].zones.drills.length,1);
+    take(g);
+    assert.ok(!g.pendingPower);
+  }
+});
+
+test('Swordplay resolves the linked deck’s anger and target choices before a block',()=>{
+  for(const [id,targets] of [
+    ['majin-buu-012-focused-sword-strike',[]],
+    ['trunks-p06-king-colds-sword-trick',['drills']],
+    ['majin-buu-014-gohan-s-sword-sweep',['allies']],
+    ['majin-buu-015-gohan-s-sword-thrust',['noncombat','drills']]
+  ]){
+    let g=game();
+    g.players[1].anger=2;
+    const block=add(g,'frieza-p9-red-blocking-hand','hand',1);
+    add(g,gohanDrill,'drills');
+    add(g,trunksDrill,'drills',1);
+    add(g,'saiyan-171-raditz','allies',1);
+    add(g,'saiyan-023-burning-rage','noncombat',1);
+    play(g,id);
+    answer(g,['yes']);
+    if(targets.length){
+      g=JSON.parse(JSON.stringify(g));
+      const choices=g.pendingPower.options.filter(o=>o.value.startsWith('1:'));
+      assert.deepEqual(choices.map(o=>o.value.split(':')[1]).sort(),[...targets].sort());
+      answer(g,choices.map(o=>o.value));
+    }
+    const defender=g.players[1];
+    assert.equal(defender.anger,targets.length?2:0);
+    for(const zone of ['drills','allies','noncombat'])assert.equal(defender.zones[zone].length,targets.includes(zone)?0:1);
+    act(g,1,{type:'respond',choice:'card',from:'hand',uid:block.uid,attackVersion:g.pendingAttack.version});
+    assert.equal(g.lastDamage.blocked,true);
+    assert.ok(!g.pendingPower);
+  }
+});

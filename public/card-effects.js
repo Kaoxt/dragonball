@@ -1,10 +1,14 @@
-import { cardData, cardRules, cardName, compileCard, defenseShieldRule } from './card-rules.js?v=20261221-final-physical';
+import { cardData, cardRules, cardName, compileCard, defenseShieldRule } from './card-rules.js?v=20261223-swordplay';
 import { cardPlayPlan, handAttackRestriction } from './card-play.js?v=20261206-card-effects';
 import { personalityMetadata, personalityCharacter } from './cards/personality-identity.js';
 import {dragonBallEffects, dragonBallKey} from './dragon-ball-effects.js';
-import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261221-final-physical';
+import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261223-swordplay';
 const require=(ok,message)=>{if(!ok)throw new Error(message);};
 const mp=p=>p.personalities[p.level-1];
+const gohanSwordplay = 'majin-buu-065-gohan-s-swordplay-drill';
+const trunksSwordplay = 'movie7-m24-trunks-swordplay-drill';
+const activeDrills = (g,seat,id) => g.players[seat].zones.drills.filter(c=>c.id===id&&!c.faceDown&&c.blankTurn!==g.turnNumber);
+const swordTitle = c => /\bSword\b/i.test(cardName(c));
 const state=p=>p.cardEffects||(p.cardEffects={uses:{},modifiers:[]});
 const period=(g,limit)=>limit==='game'?0:limit==='turn'?g.turnNumber:g.combatId??g.turnNumber;
 const source=(c,zone)=>({...c,zone});
@@ -74,6 +78,9 @@ function condition(g,seat,text) {
 }
 function matches(c,filter) {
   const d=cardData(c), f=filter.toLowerCase().replace(/ style/g,'').replace(/ cards?$/,'').replace(/^(?:a|an|one) /,'');
+  if(f==='card with "sword" or "swordplay" in its title')return /\bSword(?:play)?\b/i.test(cardName(c));
+  if(f==='card with "swordplay" in its title')return /\bSwordplay\b/i.test(cardName(c));
+  if(f==='card with "sword" in its title other than trunks\' sword slice')return swordTitle(c)&&d.id!=='tapkar-redemption-tr3-trunks-sword-slice';
   if(/^(?:card|any card)$/.test(f))return d.type!=='Dragon Ball';
   if(/^(?:setup|drill|ally|allies|setups|drills)(?: (?:or|and) (?:setup|drill|ally|allies|setups|drills))*$/.test(f))return /setup/.test(f)&&d.type==='Setup'||/drill/.test(f)&&d.type==='Drill'||/all(?:y|ies)/.test(f)&&/Personality/.test(d.type);
   if((/^(black|blue|orange|red|namekian|saiyan)(?: (?:physical combat|energy combat|drill|setup|styled))?$/.test(f))) {const [s,...rest]=f.split(' ');return d.style?.toLowerCase()===s&&(!rest.length||rest[0]==='styled'||d.type?.toLowerCase()===rest.join(' '));}
@@ -165,6 +172,8 @@ export function activateCardPower(g,seat,a) {
 export function queueCardEffects(g,owner,c,zone,phase='immediate',context={}) {
   const program=compileCard(c),ops=structuredClone((program[phase]||[]).filter(op=>!op.entryRole||(/attacker|active player/.test(op.entryRole)?owner===g.turn:owner!==g.turn)).filter(op=>!op.ownTurn||owner===g.turn));
   if(context.attack&&program.empower.length){const costs=ops.filter(x=>['fixedLifeCost','lifeCost'].includes(x.op));for(const op of costs)ops.splice(ops.indexOf(op),1);ops.unshift(...costs,{op:'empower',choices:program.empower});}
+  if(context.attack && program.hit.length && swordTitle(c) && activeDrills(g,owner,gohanSwordplay).length)
+    ops.push({op:'swordplay'});
   if(context.optional&&!ops.length)return;
   if(context.optional)ops.unshift(...structuredClone(program.immediate.filter(x=>x.op==='require')));
   if(context.cleanup)ops.push({op:'cleanup'});
@@ -218,6 +227,57 @@ function performMove(g,job,op,key) {
   if(op.shuffle)shuffle(g,job.owner);
   return true;
 }
+function searchPlayZone(g,owner,c) {
+  const to=cardPlayPlan(c)?.to;
+  if(!['noncombat','drills','allies','dragonballs','location'].includes(to))return null;
+  if(to==='dragonballs'&&g.players.some(p=>p.zones.dragonballs.some(b=>dragonBallKey(cardName(b))===dragonBallKey(cardName(c)))))return null;
+  try {
+    validateTablePlay(g,owner,c,to);
+    validateCardPlacement(g,owner,c);
+    return to;
+  } catch {return null;}
+}
+
+function searchCards(g,job,op,key) {
+  const zone=g.players[job.owner].zones[op.from];
+  const pool=op.top ? zone.slice(0,op.top) : zone;
+  if(pool.some(c=>matches(c,op.filter)===null))
+    return manualChoice(g,job,key,'Search '+op.from+' for '+op.filter+' and place in '+op.to+'. Shuffle after searching your Life Deck.');
+  const candidates=pool.filter(c=>matches(c,op.filter)&&(op.to!=='play'||searchPlayZone(g,job.owner,c)));
+  const prompt=op.top ? 'Choose a '+op.filter+' from the top '+op.top+' cards of your Life Deck.' : 'Choose '+op.filter+'.';
+  const selected=pick(g,job,key,prompt,candidates,{min:op.optional?0:Math.min(op.amount,candidates.length),max:op.amount});
+  if(selected===null)return false;
+  if(op.top&&!selected.length)note(g,job,'No matching card in the top '+pool.length+' cards. Shuffled the Life Deck.');
+  for(const c of selected) {
+    let to=op.to;
+    // Keep the chosen card in the private search until its destination is settled.
+    if(op.playInstead && matches(c,op.playInstead) && searchPlayZone(g,job.owner,c)) {
+      const choice=choose(g,job,key+'Destination','Where should '+cardName(c)+' go?',[
+        {value:'play',label:'Put into play'}, {value:'hand',label:'Add to hand'}
+      ]);
+      if(choice===null)return false;
+      to=choice[0];
+    }
+    const play=to==='play';
+    if(play)to=cardPlayPlan(c).to;
+    validateTablePlay(g,job.owner,c,to);
+    if(op.from==='deck'&&to==='hand')event(g,job).revealed=cardOptions([c])[0].card;
+    note(g,job,'Found '+cardName(c)+'.');
+    moveForPower(g,job,job.owner,op.from,to,c);
+    if(play) {
+      if(to==='allies')c.stages=Math.min(3,c.maxStages||10);
+      if(to==='dragonballs')dragonBallPlayed(g,job.owner,c);
+      if(['noncombat','drills','allies'].includes(to))queuePassiveTriggers(g,job.owner,'onPlay',{playedCard:c});
+    }
+  }
+  if(op.from==='deck')shuffle(g,job.owner);
+  return true;
+}
+
+function hitEffects(c,attack) {
+  return structuredClone(compileCard(c).hit.filter(op=>attack.empowerIndex===undefined||op.index<attack.empowerIndex));
+}
+
 export function runCardEffectJob(g,job) {
   const p=g.players[job.owner];job.pc||=0;
   while(job.pc<job.ops.length) {
@@ -267,15 +327,21 @@ export function runCardEffectJob(g,job) {
         if(chosen)gainStages(g,job,chosen.owner,op.amount||0,{full:op.full,ally:chosen.card===mp(g.players[chosen.owner])?null:chosen.card});
       } else gainStages(g,job,seat,op.amount||0,{full:op.full,ally:target===mp(g.players[seat])?null:target});
     } else if(op.op==='move') {if(!performMove(g,job,op,key))return false;}
-    else if(op.op==='search') {
-      const all=p.zones[op.from];
-      if(all.some(c=>matches(c,op.filter)===null)){if(!manualChoice(g,job,key,'Search '+op.from+' for '+op.filter+' and place in '+op.to+'. Shuffle after searching your Life Deck.'))return false;}
-      else {
-        let candidates=all.filter(c=>matches(c,op.filter));
-        if(op.to==='play')candidates=candidates.filter(c=>{const to=cardPlayPlan(c)?.to;if(!['noncombat','drills','allies','dragonballs','location'].includes(to))return false;if(to==='dragonballs'&&g.players.some(p=>p.zones.dragonballs.some(b=>dragonBallKey(cardName(b))===dragonBallKey(cardName(c)))))return false;try{validateTablePlay(g,job.owner,c,to);validateCardPlacement(g,job.owner,c);return true;}catch{return false;}});
-        const r=pick(g,job,key,'Choose '+op.filter+'.',candidates,{min:op.optional?0:Math.min(op.amount,candidates.length),max:op.amount});if(r===null)return false;
-        for(const c of r){const to=op.to==='play'?cardPlayPlan(c)?.to:op.to;if(to){validateTablePlay(g,job.owner,c,to);note(g,job,'Found '+cardName(c)+'.');moveForPower(g,job,job.owner,op.from,to,c);if(op.to==='play'){if(to==='allies')c.stages=Math.min(3,c.maxStages||10);if(to==='dragonballs')dragonBallPlayed(g,job.owner,c);if(['noncombat','drills','allies'].includes(to))queuePassiveTriggers(g,job.owner,'onPlay',{playedCard:c});}}}
-        if(op.from==='deck')shuffle(g,job.owner);
+    else if(op.op==='search') {if(!searchCards(g,job,op,key))return false;}
+    else if(op.op==='swordplay') {
+      const attack=g.pendingAttack;
+      require(attack?.uid===job.source.uid,'This attack changed.');
+      const hit=hitEffects(job.source,attack);
+      if(hit.length) {
+        const timing=choose(g,job,'swordplay','Gohan’s Swordplay Drill — use this HIT effect before defense as a secondary effect?',[
+          {value:'yes',label:'Use before defense'},{value:'no',label:'Wait for a hit'}
+        ]);
+        if(timing===null)return false;
+        if(timing[0]==='yes') {
+          attack.hitAsSecondary=true;
+          job.ops.splice(job.pc+1,0,...hit);
+          note(g,job,'Used the HIT effect before defense with Gohan’s Swordplay Drill.');
+        }
       }
     } else if(op.op==='branch') {
       const r=choose(g,job,key,op.text,op.options.map((x,i)=>({value:String(i),label:x.label})));if(r===null)return false;
@@ -366,7 +432,7 @@ export function afterCardAttack(g,attack,blocked) {
   const seat=attack.owner,c=find(g,seat,attack.zone,attack.uid)||{id:attack.cardId,uid:attack.uid};
   if(!blocked){queuePassiveTriggers(g,seat,'afterHit',attack);if((attack.resolution?.stages||0)+(attack.resolution?.dealt||0)>0)queuePassiveTriggers(g,1-seat,'afterDamaged',attack);}
   else queuePassiveTriggers(g,1-seat,'afterBlock',attack);
-  const program=compileCard(c),ops=blocked?[]:structuredClone(program.hit).filter(op=>attack.empowerIndex===undefined||op.index<attack.empowerIndex);
+  const ops=blocked||attack.hitAsSecondary?[]:hitEffects(c,attack);
   if (ops.length && concealedMaskedAttack(g,attack)) {
     const hit = ops.splice(0);
     ops.push({op:'optional', text:'Use this Masked attack’s HIT effect?', ops:[...hit, {
@@ -440,13 +506,23 @@ export function cardPhaseTriggers(g,previous) {
   }
 }
 export function supportedConstant(text) {
+  if (['Your attacks with "Sword" in the title deal +2 stages of damage',
+       'You may use HIT effects on cards with "Sword" in the title as secondary effects',
+       'Your attacks with "Sword" in the title do +2 life cards',
+       'If you have Trunks in play, his PUR is +1'].includes(text)) return true;
   if (defenseShieldRule.test(text)) return true;
   return /^(?:(?:All (?:of )?)?Your (?:successful )?(?:physical |energy )?attacks (?:deal|do) \+\d+ (?:stages?|life cards?) of damage|(?:Your PUR|Your Main Personality's PUR) is \+\d+|Your opponents play with their hands revealed|Reduce damage from an? (?:physical|energy) attack against you (?:to|by) \d+ (?:life cards?|stages?)|Reduce (?:life card|stage) damage from all (?:physical|energy) attacks against you by \d+(?:, to a minimum of 0)?)$/i.test(text);
 }
-export function cardDamageModifiers(g,attack) {
+export function cardDamageModifiers(g,attack,card={id:attack.cardId}) {
   const p=g.players[attack.owner],mods=p.cardEffects?.modifiers||[];
   const active=mods.filter(x=>(x.duration==='turn'?x.turn===g.turnNumber:x.combat===(g.combatId??g.turnNumber))&&(!x.attackType||x.attackType===attack.type)&&(!x.next||x.afterAttack!==(attack.effectId||attack.version)));
   const out={stages:0,life:attack.empower||0,notes:attack.empower?['Empower +'+attack.empower+' life cards']:[]};
+  if(swordTitle(card)) {
+    for(const [id,unit,label] of [[gohanSwordplay,'stages','stages'],[trunksSwordplay,'life','life cards']]) {
+      const bonus=2*activeDrills(g,attack.owner,id).length;
+      if(bonus){out[unit]+=bonus;out.notes.push(cardName({id})+': +'+bonus+' '+label);}
+    }
+  }
   if(attack.type==='physical'&&ballEffect(g,attack.owner,'physical3')){out.stages+=3;out.notes.push('Alternate Dende Dragon Ball 2: +3 stages');}
   const crackedStages=4*ballEffectCount(g,attack.owner,'attackStages4');
   if(crackedStages){out.stages+=crackedStages;out.notes.push('Cracked Dragon Ball 1: +'+crackedStages+' stages');}
@@ -455,6 +531,7 @@ export function cardDamageModifiers(g,attack) {
 }
 export function cardPurBonus(g,seat,personality=mp(g.players[seat])) {
   const p=g.players[seat];let value=0;
+  if(personalityCharacter(personality)==='trunks')value+=activeDrills(g,seat,trunksSwordplay).length;
   for(const c of [...p.zones.drills,...p.zones.dragonballs].filter(c=>!c.faceDown&&c.blankTurn!==g.turnNumber&&c.ballPowerActive!==false))for(const x of compileCard(c).constants){const m=x.text.match(/^(?:Your PUR|Your Main Personality's PUR) is \+(\d+)$/i);if(m&&(!/Main Personality/i.test(x.text)||personality.uid===mp(p).uid))value+=Number(m[1]);}
   if (personality.uid === mp(p).uid && activeMastery(g,seat) === 'shadow-dragon-177-blue-amplified-mastery') value += 3;
   const opponent = g.players[1-seat];

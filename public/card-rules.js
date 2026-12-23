@@ -25,6 +25,7 @@ export function compileClause(input) {
     return [{op:'floatingStop',attackType:m[1]?.toLowerCase()||''}];
   if (/^Your opponent cannot use Defense Shields for the rest of Combat$/i.test(text)) return [{op:'disableShields'}];
   if (/^Banish all cards in all discard piles$/i.test(text)) return [{op:'move',target:'either',from:'discard',to:'removed',amount:Number.MAX_SAFE_INTEGER}];
+  if (/^Your opponent discards all their Drills in play$/i.test(text)) return [{op:'move',target:'opponent',from:'drills',to:'discard',amount:Number.MAX_SAFE_INTEGER}];
   if (/^(?:Then )?take the (?:top or bottom|bottom or top) card of your discard pile into your hand$/i.test(text)) {
     return [{op:'branch',text,options:['top','bottom'].map(edge=>({label:'Take the '+edge+' card',ops:[
       {op:'move',target:'self',from:'discard',to:'hand',amount:1,edge}
@@ -137,6 +138,8 @@ export function compileCard(card) {
   const sentences=rules.replace(/\(Limit ([^)]*)\)/gi,'Limit $1.').split(/\.\s+(?=[A-Z(])|\n/).map(x=>x.replace(/\.$/,'').trim()).filter(Boolean);
   for(let index=0;index<sentences.length;index++) {
     let text=sentences[index],m;
+    // Trunks, the Swordsman uses the abbreviated wording for stage damage.
+    if(text==='Your physical attacks deal +2 stages')text+=' of damage';
     if((m=text.match(/^Empower:? (\d+)$/i))){result.empower.push({amount:Number(m[1]),index});continue;}
     if(/^Use at the end of Combat$/i.test(text)){activationScope=scope='endCombat';trigger={};continue;}
     if(/^Use at the end of (?:any|each) turn$/i.test(text)){activationScope=scope='endTurn';trigger={};continue;}
@@ -167,6 +170,16 @@ export function compileCard(card) {
     const replacement=sentences[index+1]?.match(/^If (.+?), (.+) instead$/i);
     if(replacement){result[scope].push({op:'conditional',condition:replacement[1],yes:compileClause(replacement[2]),no:compileClause(text),text:text+'. '+sentences[index+1],index,...trigger});index++;}
     else result[scope].push(...compileClause(text).map(op=>({...op,index,...trigger}))); 
+  }
+  // The search, alternative destination and shuffle are one entering-Combat effect.
+  if (d.id === 'movie-9-bojack-unbound-003-trunks-the-weaponsmaster') {
+    result.entry = [{op:'search', from:'deck', top:8, amount:1, to:'hand',
+      filter:'card with "Sword" or "Swordplay" in its title', playInstead:'card with "Swordplay" in its title'}];
+  }
+  // Each eligible attack gets its own timing choice while the Drill is active.
+  if (d.id === 'majin-buu-065-gohan-s-swordplay-drill') {
+    result.immediate = [];
+    result.constants = sentences.map((text,index)=>({text,index}));
   }
   // These personalities grant a HIT to all attacks. The quotation is separate
   // from Zarbon's attack on level 1 and his entry/level-loss triggers on 2–3.

@@ -21,6 +21,52 @@ async function clients(browser,baseURL,configure){
  }
  return {game,pages,errors,broadcast,close:()=>Promise.all(pages.map(p=>p.close()))};
 }
+test('mobile Weaponsmaster entry and Swordplay searches stay private and complete before defense',async({browser,baseURL})=>{
+ const run=await clients(browser,baseURL,g=>{
+  g.phase='Declare';g.turn=1;g.combatDeclared=false;
+  g.players[0].stages=10;
+  const p=g.players[1];
+  p.personalities=['movie-9-bojack-unbound-003-trunks-the-weaponsmaster','trunks-186-trunks-the-swordsman','cell-175-trunks-the-mighty'].map(card);
+  p.zones.deck[7]=card('majin-buu-065-gohan-s-swordplay-drill');
+  p.zones.deck[9]=card('movie7-m24-trunks-swordplay-drill');
+  p.zones.hand=[card('majin-buu-013-gohan-s-sword-slash')];
+ });
+ const [defender,attacker]=run.pages;
+ const panel=attacker.locator('#power-response'), waiting=defender.locator('#power-response');
+ const chooseCard=async name=>{
+  await expect(panel).toContainText(name);
+  await expect(waiting).toContainText('Waiting for Bob');
+  await expect(waiting.locator('input')).toHaveCount(0);
+  const options=panel.locator('input[type=radio]');
+  await expect(options).toHaveCount(1);
+  await expect(panel.getByRole('button',{name:'Confirm Choice',exact:true})).toBeInViewport({ratio:0.95});
+  await options.check();
+  await panel.getByRole('button',{name:'Confirm Choice',exact:true}).click();
+ };
+ try {
+  await attacker.getByRole('button',{name:'Enter Combat',exact:true}).click();
+  await expect(panel).toContainText('top 8');
+  await chooseCard(/Gohan.*Swordplay Drill/);
+  await expect(panel).toContainText('Add to hand');
+  await attacker.reload();
+  await panel.getByRole('button',{name:'Put into play',exact:true}).click();
+  const drills=attacker.locator('[data-card^="1:drills:"]');
+  await expect(drills).toHaveCount(1);
+  await attacker.locator('#hand .can-attack').press('Shift+Enter');
+  await expect(panel).toContainText('Wait for a hit');
+  await expect(panel.getByRole('button',{name:'Wait for a hit'})).toBeInViewport({ratio:0.95});
+  await expect(defender.locator('#combat-response')).toBeHidden();
+  await attacker.screenshot({path:test.info().outputPath('swordplay-choice.png')});
+  await panel.getByRole('button',{name:'Use before defense',exact:true}).click();
+  await chooseCard(/Trunks.*Swordplay Drill/);
+  await expect(drills).toHaveCount(2);
+  await defender.locator('#take-hit').click();
+  await expect(panel).toBeHidden();
+  await expect(waiting).toBeHidden();
+  expect(run.game.lastDamage.life).toBe(2);
+  expect(run.errors).toEqual([]);
+ } finally {await run.close();}
+});
 test('mobile Setup power applies anger, recovery and banishment to both players',async({browser,baseURL})=>{
  const run=await clients(browser,baseURL,g=>{g.phase='Combat';g.combatActor=1;g.turn=1;g.players[1].zones.noncombat=[card('saiyan-023-burning-rage')];g.players[1].zones.discard=[card('saiyan-006-red-lunge-punch'),card('saiyan-007-red-reverse-punch')];});const guest=run.pages[1];
  try{

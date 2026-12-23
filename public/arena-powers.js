@@ -122,6 +122,10 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
       markHand();
       return;
     }
+    // On small screens the choice panel can start below the table controls.
+    requestAnimationFrame(() => {
+      if (id === currentId && key === lastView) panel.scrollIntoView({block:'nearest'});
+    });
     if (options.length <= 3 && options.every(o => !o.card) && power.min === 1 && power.max === 1) {
       const row = document.createElement('div');
       row.className = 'toolbar';
