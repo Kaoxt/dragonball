@@ -22,6 +22,31 @@ async function render(hash,data={},admin=false){
  return {html:root.innerHTML,handlers,requests,location};
 }
 const breadcrumb=html=>html.match(/<nav class="forum-breadcrumbs"[^>]*>(.*?)<\/nav>/s)[1];
+test('topic headers show sorting at any size and a second pager only above 25 topics',async()=>{
+ const topic={id:9,title:'A discussion',member_id:'alice',author:'Alice',created_at:'2026-12-21',unread:1};
+ const data={authenticated:true,canPost:true,postingOpen:true,page:1,pageSize:25,topics:[topic]};
+ const small=await render('#list?category=1',{...data,total:25,totalPages:1});
+ assert.match(small.html,/Start New Topic[\s\S]*Mark forum as read[\s\S]*Sort By[\s\S]*forum-unread[\s\S]*A discussion/);
+ assert.doesNotMatch(small.html,/forum-pagination/);
+ assert.deepEqual([...small.html.matchAll(/data-sort="(\w+)"/g)].map(m=>m[1]),['updated','title','start','views','helpful','replies','custom']);
+ assert.match(small.html,/data-sort="updated" aria-pressed="true"/);
+ const large=await render('#list?category=1&q=game&sort=start&page=2',{...data,total:26,totalPages:2,page:2});
+ assert.equal(large.html.match(/class="forum-pagination"/g).length,2);
+ assert.match(large.html,/forum-topic-toolbar[\s\S]*#list\?category=1&amp;q=game&amp;sort=start&amp;page=1[\s\S]*Page 2 of 2[\s\S]*Mark forum as read/);
+ assert.match(large.html,/data-sort="start" aria-pressed="true"/);
+ assert.equal(large.requests[0].sort,'start');
+ const empty=await render('#list?category=1&filter=unread&lastReply=7',{...data,total:0,totalPages:1,topics:[]});
+ assert.match(empty.html,/data-sort="custom" aria-pressed="true"/);
+ assert.match(empty.html,/No topics match these filters.*#list\?category=1&amp;sort=updated.*Clear filters/);
+ assert.doesNotMatch(empty.html,/forum-pagination/);
+});
+test('guests can sort a forum and follow a sign-in link for marking it read',async()=>{
+ const {html}=await render('#list?category=1',{totalPages:1,page:1});
+ assert.match(html,/<a class="forum-mark-read" href="\/account\/\?next=[^"]*%23list%3Fcategory%3D1"/);
+ assert.doesNotMatch(html,/<button[^>]*class="forum-mark-read"/);
+ assert.match(html,/<summary>Sort By<\/summary>/);
+});
+
 test('forum index groups forums by section order and escapes heading content',async()=>{
  const {html}=await render('');
  const groups=html.match(/<section class="issue-results forum-group".*?<\/section>/gs);

@@ -3,8 +3,14 @@
   // Short-lived, page-local reuse makes Back immediate without persisting account data.
   const readCache=new Map(),pendingReads=new Map();
   const reusableViews=new Set(['news','newsTopic','newsLegacy','categories','section','list','topic','member','followed']);
-  let readEpoch=0;
-  function clearReadCache(){readEpoch++;readCache.clear();pendingReads.clear();}
+  function clearReadCache(){readCache.clear();pendingReads.clear();}
+  function clearTopicLists(){
+    for(const cache of [readCache,pendingReads]){
+      for(const key of cache.keys()){
+        if(['list','followed'].includes(new URLSearchParams(key).get('view')))cache.delete(key);
+      }
+    }
+  }
   window.addEventListener('dragon:auth-signed-out',clearReadCache);
   window.addEventListener('dragon:auth-signed-in',clearReadCache);
   async function api(params={},data,{reuse=false}={}){
@@ -17,13 +23,15 @@
       readCache.delete(key);
       if(pendingReads.has(key))return structuredClone(await pendingReads.get(key));
     }
-    const epoch=readEpoch;
     const request=(async()=>{
       try{
         const response=await (window.DragonNetwork?.fetch || fetch)('/api/forum?'+key,{credentials:'same-origin',cache:'no-store',...(!data?{signal:AbortSignal.timeout(15000)}:{}),...(data?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}:{})});
         const result=await response.json().catch(()=>{throw Error('Unable to load the response. Please try again.');});
         if(!response.ok)throw Error(result.error||'Unable to connect. Please try again.');
-        if(data)clearReadCache(); // Also discard reads started while the write was in flight.
+        // Opening a topic also advances the reader's position. Back must
+        // recheck the unread filter, counts and dots on the previous list.
+        if(data)clearReadCache();
+        else if(result.authenticated&&result.topic)clearTopicLists();
         return result;
       }catch(error){
         if(['AbortError','TimeoutError'].includes(error.name))throw Error('The connection took too long. Please try again.');
@@ -34,7 +42,8 @@
     pendingReads.set(key,request);
     try{
       const value=await request;
-      if(epoch===readEpoch){
+      // Ignore late responses if this read was cleared or replaced.
+      if(pendingReads.get(key)===request){
         while(readCache.size>=8)readCache.delete(readCache.keys().next().value);
         readCache.set(key,{value:structuredClone(value),expires:Date.now()+15000});
       }
@@ -52,7 +61,7 @@
   };
   const statIcon=kind=>`<svg class="forum-stat-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${icons[kind]}</svg>`;
   const stat=(kind,value,label)=>`<span class="forum-icon-stat" title="${esc(label)}" aria-label="${Number(value)||0} ${esc(label)}">${statIcon(kind)}<span>${Number(value)||0}</span></span>`;
-  const rows=topics=>topics.length?topics.map(t=>`<article class="issue-row forum-topic-row"><a class="forum-topic-avatar" href="/forums/#member/${encodeURIComponent(t.member_id)}" aria-label="${esc(t.author)}">${window.DragonIssueMedia.avatar(t.author,t.avatar_url,t.avatar_color)}</a><div class="issue-row-main"><h3>${flags(t)}<a href="/forums/topic/${t.id}${t.first_unread?'?reply='+t.first_unread:''}">${esc(t.title)}</a>${t.unread_count?`<span class="issue-badge">${t.unread_count} new</span>`:''}</h3><div class="issue-meta forum-topic-started"><a href="/forums/#member/${encodeURIComponent(t.member_id)}">${esc(t.author)}</a><span>·</span><time datetime="${esc(t.created_at)}">${date(t.created_at)}</time></div></div><div class="forum-topic-counts">${stat('views',t.view_count,'views')}${stat('posts',t.reply_count,'replies')}</div></article>`).join(''):'<div class="issue-empty">No discussions yet.</div>';
+  const rows=topics=>topics.length?topics.map(t=>`<article class="issue-row forum-topic-row"><a class="forum-topic-avatar" href="/forums/#member/${encodeURIComponent(t.member_id)}" aria-label="${esc(t.author)}">${window.DragonIssueMedia.avatar(t.author,t.avatar_url,t.avatar_color)}</a><div class="issue-row-main"><h3>${flags(t)}<a href="/forums/topic/${t.id}${t.first_unread?'?reply='+t.first_unread:''}">${t.unread?'<span class="forum-unread" role="img" aria-label="Unread" title="Unread"></span>':''}${esc(t.title)}</a>${t.unread_count?`<span class="issue-badge">${t.unread_count} new</span>`:''}</h3><div class="issue-meta forum-topic-started"><a href="/forums/#member/${encodeURIComponent(t.member_id)}">${esc(t.author)}</a><span>·</span><time datetime="${esc(t.created_at)}">${date(t.created_at)}</time></div></div><div class="forum-topic-counts">${stat('views',t.view_count,'views')}${stat('posts',t.reply_count,'replies')}</div></article>`).join(''):'<div class="issue-empty">No discussions yet.</div>';
   async function submit(form,fn){
     if(form.dataset.busy)return;form.dataset.busy='1';const buttons=[...form.querySelectorAll('button')];buttons.forEach(b=>b.disabled=true);
     const status=form.querySelector('[data-status]');if(status)status.textContent='';

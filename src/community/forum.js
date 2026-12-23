@@ -45,6 +45,9 @@ export async function forumDb(env) {
     db.prepare(`CREATE TABLE IF NOT EXISTS forum_topics (id INTEGER PRIMARY KEY AUTOINCREMENT, member_id TEXT NOT NULL REFERENCES forum_members(id), category_id INTEGER NOT NULL REFERENCES forum_categories(id), title TEXT NOT NULL, body TEXT NOT NULL, github_release_url TEXT NOT NULL DEFAULT '', pinned INTEGER NOT NULL DEFAULT 0, locked INTEGER NOT NULL DEFAULT 0, hidden INTEGER NOT NULL DEFAULT 0, created_at TEXT NOT NULL, updated_at TEXT NOT NULL)`),
     db.prepare(`CREATE TABLE IF NOT EXISTS forum_replies (id INTEGER PRIMARY KEY AUTOINCREMENT, topic_id INTEGER NOT NULL REFERENCES forum_topics(id), member_id TEXT NOT NULL REFERENCES forum_members(id), body TEXT NOT NULL, hidden INTEGER NOT NULL DEFAULT 0, created_at TEXT NOT NULL)`),
     db.prepare("CREATE TABLE IF NOT EXISTS forum_follows (topic_id INTEGER NOT NULL REFERENCES forum_topics(id),member_id TEXT NOT NULL REFERENCES forum_members(id),last_read_reply INTEGER NOT NULL DEFAULT 0,PRIMARY KEY(topic_id,member_id))"),
+    db.prepare(`CREATE TABLE IF NOT EXISTS forum_topic_reads (
+      topic_id INTEGER NOT NULL REFERENCES forum_topics(id) ON DELETE CASCADE,
+      user_id TEXT NOT NULL, last_read_reply INTEGER NOT NULL, PRIMARY KEY(topic_id,user_id))`),
     db.prepare("CREATE TABLE IF NOT EXISTS forum_category_follows (category_id INTEGER NOT NULL REFERENCES forum_categories(id),member_id TEXT NOT NULL REFERENCES forum_members(id),PRIMARY KEY(category_id,member_id))"),
     db.prepare("CREATE INDEX IF NOT EXISTS forum_category_follows_member ON forum_category_follows(member_id,category_id)"),
     db.prepare("CREATE INDEX IF NOT EXISTS forum_follows_member ON forum_follows(member_id,topic_id)"),

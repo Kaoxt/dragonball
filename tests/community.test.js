@@ -8,7 +8,7 @@ import { authSchema,authRequest } from '../src/community/auth.js';
 import { forumDb } from '../src/community/forum.js';
 import { onRequestGet,onRequestPost } from '../src/community/forum-api.js';
 import { database } from '../src/community/database.js';
-import { hash } from '../src/community/session.js';
+import { hash,previousLogin } from '../src/community/session.js';
 import { migrateKurtUsername, migrateKaoxtIdentity, grantKaoxtAdministrator, grantJarrettAdministrator } from '../src/community/account-migrations.js';
 import { recordTopicView } from '../src/community/topic-views.js';
 function storage(){const db=new DatabaseSync(':memory:');return {sql:{exec(query,...args){const p=db.prepare(query);let values;try{values=p.all(...args);}catch(e){throw e;}return {toArray:()=>values};}},transactionSync(fn){db.exec('SAVEPOINT tx');try{const r=fn();db.exec('RELEASE tx');return r;}catch(e){db.exec('ROLLBACK TO tx; RELEASE tx');throw e;}}};}
@@ -80,6 +80,69 @@ test('topic views count visits, deduplicate refreshes, and ignore pagination and
  assert.equal((await f.forum(null,null,{view:'topic',id})).status,404);
  assert.equal((await f.forum('alice',null,{view:'topic',id})).data.topic.view_count,3);
 });
+test('mark forum read applies to the account across pages and only to visible topics in that forum',async()=>{
+ const f=await fixture(),db=f.env.DB;
+ for(const user of ['alice','bob','carol'])await f.register(user);
+ const reader=(await f.auth('bob','session')).data.user;
+ const id=(await f.forum('alice',topic)).data.id;
+ const other=(await f.forum('alice',{...topic,categoryId:2})).data.id;
+ const hidden=(await f.forum('alice',topic)).data.id;
+ db.prepare('UPDATE forum_topics SET hidden=1 WHERE id=?').bind(hidden).run();
+ for(let i=0;i<25;i++)db.prepare(`INSERT INTO forum_topics(member_id,category_id,title,body,created_at,updated_at)
+   SELECT member_id,category_id,title,body,created_at,updated_at FROM forum_topics WHERE id=?`).bind(id).run();
+ for(const topicId of [id,other]){
+   await f.forum('bob',{action:'follow',id:topicId,following:true});
+   await f.forum('alice',{action:'reply',id:topicId,body:`Hello @[bob](member:${reader.memberId})`});
+ }
+ const list=async (who,category=1,page=1)=>(await f.forum(who,null,{view:'list',category,page})).data.topics;
+ const follows=async ()=>(await f.forum('bob',null,{view:'self'})).data.follows.unread;
+ const mark={action:'markForumRead',id:1};
+ assert.equal((await f.forum(null,mark)).status,401);
+ assert.equal((await f.forum('bob',mark,{},'https://evil.test')).status,403);
+ assert.equal((await f.forum('bob',{...mark,id:99999})).status,404);
+ assert.equal(await follows(),2);
+ assert.ok((await list('bob')).every(t=>t.unread));
+ assert.ok((await list('bob',1,2))[0].unread);
+ assert.equal((await f.forum('bob',mark)).status,200);
+ assert.equal((await f.forum('bob',mark)).status,200);
+ assert.ok((await list('bob')).every(t=>!t.unread));
+ assert.equal((await list('bob',1,2))[0].unread,0);
+ assert.ok((await list('carol')).every(t=>t.unread));
+ assert.ok((await list('bob',2))[0].unread);
+ assert.equal(await follows(),1);
+ assert.equal((await f.forum('bob',null,{view:'alerts'})).data.notifications,2);
+ db.prepare('UPDATE forum_topics SET hidden=0 WHERE id=?').bind(hidden).run();
+ await f.forum('alice',{action:'reply',id,body:'One more reply'});
+ const next=(await f.forum('carol',topic)).data.id;
+ const unread=(await f.forum('bob',null,{view:'list',category:1,filter:'unread',page:2})).data;
+ assert.equal(unread.total,3);
+ assert.equal(unread.page,1);
+ assert.deepEqual(unread.topics.map(t=>t.id).sort(),[hidden,id,next].sort());
+});
+test('topic reads advance only through visible replies served, including accounts without a forum profile',async()=>{
+ const f=await fixture(),db=f.env.DB;
+ await f.register('alice');await f.register('bob');
+ db.prepare("DELETE FROM forum_members WHERE author='bob'").run();
+ const id=(await f.forum('alice',topic)).data.id;
+ const unread=async who=>(await f.forum(who,null,{view:'list',category:1})).data.topics[0].unread;
+ const read=async args=>(await f.forum('bob',null,{view:'topic',id,...args})).data;
+ assert.equal(await unread('alice'),0);
+ assert.equal(await unread('bob'),1);
+ await read();
+ assert.equal(await unread('bob'),0);
+ for(let i=1;i<=22;i++)db.prepare(`INSERT INTO forum_replies(topic_id,member_id,body,created_at,hidden)
+   SELECT id,member_id,body,created_at,? FROM forum_topics WHERE id=?`).bind(+(i===22),id).run();
+ const first=await read();
+ assert.equal(first.replies.length,20);
+ assert.equal(await unread('bob'),1);
+ await read({after:first.replies.at(-1).id});
+ await read();
+ assert.equal(await unread('bob'),0);
+ assert.equal((await f.forum('bob',{action:'markForumRead',id:1})).status,200);
+ db.prepare('UPDATE forum_replies SET hidden=0 WHERE topic_id=?').bind(id).run();
+ assert.equal(await unread('bob'),1);
+ assert.equal((await f.auth('bob','session')).data.user.memberId,null);
+});
 test('topic rows use the latest visible poster and preserve the original creation date',async()=>{
  const f=await fixture();await f.register('alice');await f.register('bob');
  const id=(await f.forum('alice',topic)).data.id;
@@ -125,6 +188,40 @@ test('accounts: registration, secure cookie, login, no leaked password/recovery,
  assert.equal((await f.auth('bob','register',{username:'ALICE',password:'My private password 123!'})).status,409);
  const stolen=f.cookies.alice;await f.auth('alice','logout',{});f.cookies.bob=stolen;assert.equal((await f.auth('bob','session')).data.user,null);
  assert.equal((await f.auth('alice','login',{username:'alice',password:'My private password 123!'})).status,200);
+});
+test('previous login is private, survives logout and changes only on a successful sign-in',async()=>{
+ const f=await fixture(),db=f.env.DB;
+ await f.register('alice');await f.register('bob');
+ const alice=(await f.auth('alice','session')).data.user,bob=(await f.auth('bob','session')).data.user;
+ const first=db.prepare('SELECT created_at FROM auth_sessions WHERE user_id=?').bind(alice.id).first('created_at');
+ const login={username:'alice',password:'My private password 123!'};
+ assert.equal(await previousLogin(db,alice),null);
+ await f.auth('alice','logout',{});
+ assert.equal((await f.auth('alice','login',{...login,password:'wrong'})).status,401);
+ assert.equal(await previousLogin(db,alice),null);
+ assert.equal((await f.auth('alice','login',login)).status,200);
+ const expected=new Date(first).toISOString();
+ assert.equal(await previousLogin(db,alice),expected);
+ assert.equal(await previousLogin(db,bob),null);
+ assert.equal(await previousLogin(db,null),null);
+ assert.deepEqual((await f.auth('alice','session')).data.user,alice);
+ assert.equal((await f.auth('alice','password',{currentPassword:login.password,password:'My replacement password'})).status,200);
+ authSchema(db);
+ assert.equal(await previousLogin(db,alice),expected,'rotating the session is not a new sign-in');
+});
+test('login tracking upgrades existing sessions once and preserves the last known login',async()=>{
+ const f=await fixture(),db=f.env.DB;
+ await f.register('alice');await f.register('bob');
+ const alice=(await f.auth('alice','session')).data.user,bob=(await f.auth('bob','session')).data.user;
+ const first=db.prepare('SELECT created_at FROM auth_sessions WHERE user_id=?').bind(alice.id).first('created_at');
+ await f.auth('other','login',{username:'alice',password:'My private password 123!'});
+ db.prepare('DROP TABLE auth_login_history').run();
+ authSchema(db);
+ assert.equal(await previousLogin(db,alice),new Date(first).toISOString());
+ assert.equal(await previousLogin(db,bob),null);
+ await f.auth('alice','logout',{});
+ authSchema(db);
+ assert.equal(await previousLogin(db,alice),new Date(first).toISOString());
 });
 test('password recovery rotates code, revokes sessions, requires new password',async()=>{
  const f=await fixture(),r=await f.register('alice');const original=f.cookies.alice;
@@ -896,4 +993,89 @@ test('post reports are private staff alerts with an optional message and individ
  assert.equal((await f.forum('author',report)).status,404);
  assert.equal((await f.forum('owner',{action:'topicDelete',id})).status,200);
  assert.deepEqual((await f.forum('owner',null,{view:'reports'})).data.reports,[]);
+});
+
+test('forum sorting keeps pins first and uses visible posts, topic likes and the current member',async t=>{
+ t.mock.timers.enable({apis:['Date'],now:Date.parse('2026-12-21T12:00:00Z')});
+ const f=await fixture(),db=f.env.DB;
+ const members={};
+ for(const name of ['alice','bob','carol']){
+   await f.register(name);
+   members[name]=(await f.auth(name,'session')).data.user.memberId;
+ }
+ const {alice,bob,carol}=members;
+ const daysAgo=n=>new Date(Date.now()-n*86400000).toISOString();
+ for(const [id,author,title,age,views] of [[1,carol,'Welcome',100,0],[2,alice,'Gamma',20,80],[3,bob,'Beta',1,10],[4,alice,'alpha',14,30]]){
+   db.prepare('INSERT INTO forum_topics(id,member_id,category_id,title,body,created_at,updated_at,pinned,view_count) VALUES(?,?,1,?,?,?,?,?,?)')
+     .bind(id,author,title,'Post',daysAgo(age),daysAgo(age),Number(id===1),views).run();
+ }
+ for(const [id,author,age,hidden] of [[4,alice,10,0],[4,carol,8,0],[2,bob,0.25,0],[3,alice,0,1]]){
+   db.prepare('INSERT INTO forum_replies(topic_id,member_id,body,created_at,hidden) VALUES(?,?,?,?,?)').bind(id,author,'Reply',daysAgo(age),hidden).run();
+   db.prepare('UPDATE forum_topics SET updated_at=? WHERE id=?').bind(daysAgo(age),id).run();
+ }
+ for(const [kind,id,member] of [['topic',3,alice],['topic',3,carol],['topic',2,bob],['reply',4,bob]]){
+   db.prepare('INSERT INTO forum_likes(kind,post_id,member_id) VALUES(?,?,?)').bind(kind,id,member).run();
+ }
+ db.prepare('INSERT INTO forum_follows(topic_id,member_id) VALUES(4,?)').bind(bob).run();
+ const ids=async(params,who=null)=>{
+   const {status,data}=await f.forum(who,null,{view:'list',category:1,...params});
+   assert.equal(status,200,data.error);
+   assert.equal(data.total,data.topics.length);
+   return data.topics.map(row=>row.id);
+ };
+ for(const [sort,expected] of Object.entries({
+   updated:[1,2,3,4],title:[1,4,3,2],start:[1,3,4,2],views:[1,2,4,3],helpful:[1,3,2,4],replies:[1,4,2,3]
+ }))assert.deepEqual(await ids({sort}),expected,sort);
+ assert.deepEqual(await ids({sort:'title',direction:'desc'}),[1,2,3,4]);
+ assert.deepEqual(await ids({sort:'views',direction:'asc',filter:'all'}),[1,3,4,2]);
+ assert.deepEqual(await ids({filter:'unanswered'}),[1,3]);
+ assert.deepEqual(await ids({filter:'mine'},'bob'),[3]);
+ assert.deepEqual(await ids({filter:'participated'},'bob'),[2,3]);
+ assert.deepEqual(await ids({filter:'participated'},'alice'),[2,4]);
+ assert.deepEqual(await ids({filter:'followed'},'bob'),[4]);
+ assert.deepEqual(await ids({filter:'followed'},'alice'),[]);
+ db.prepare('INSERT INTO forum_category_follows(category_id,member_id) VALUES(1,?)').bind(bob).run();
+ assert.deepEqual(await ids({filter:'followed',lastReply:10,sort:'views',direction:'asc'},'bob'),[3,4,2]);
+ assert.deepEqual(await ids({lastReply:'today'}),[2]);
+ assert.deepEqual(await ids({lastReply:'today',offset:480}),[]); // 06:00 UTC is yesterday in UTC−8.
+ for(const days of [5,7,10,15,20,25,30,60,90]){
+   assert.deepEqual(await ids({lastReply:days}),days<8?[2,3]:[2,3,4]);
+ }
+});
+
+test('forum sorting and filtering apply to the entire category before paging in groups of 25',async()=>{
+ const f=await fixture(),db=f.env.DB;
+ await f.register('alice');
+ const member=(await f.auth('alice','session')).data.user.memberId;
+ const add=(title,views,category=1,hidden=0)=>db.prepare(`INSERT INTO forum_topics
+   (member_id,category_id,title,body,created_at,updated_at,view_count,hidden) VALUES(?,?,?,'Post','2026-01-01','2026-01-01',?,?)`)
+   .bind(member,category,title,views,hidden).run().meta.last_row_id;
+ const list=async page=>(await f.forum(null,null,{view:'list',category:1,sort:'views',filter:'unanswered',q:'GUIDE',page})).data;
+ const best=add('Guide to the game',99);
+ const answered=add('Answered guide',100);
+ db.prepare("INSERT INTO forum_replies(topic_id,member_id,body,created_at) VALUES(?,?,'Reply','2026-01-02')").bind(answered,member).run();
+ add('Other topic',101);
+ add('Hidden guide',102,1,1);
+ add('Another forum guide',103,2);
+ const matching=[best];
+ for(let i=1;i<25;i++)matching.push(add('Guide '+i,10));
+ const single=await list(2);
+ assert.deepEqual([single.total,single.page,single.totalPages,single.hasMore],[25,1,1,false]);
+ matching.push(add('Guide 25',10));
+ const first=await list(1),second=await list(2);
+ assert.deepEqual([first.total,first.totalPages,first.topics.length,second.topics.length],[26,2,25,1]);
+ assert.equal(first.topics[0].id,best);
+ const ids=[...first.topics,...second.topics].map(row=>row.id);
+ assert.deepEqual(ids.toSorted((a,b)=>a-b),matching);
+ assert.deepEqual((await list(2)).topics.map(row=>row.id),ids.slice(25));
+});
+
+test('forum list rejects invalid sort parameters and requires a session for private filters',async()=>{
+ const f=await fixture();
+ const status=async params=>(await f.forum(null,null,{view:'list',category:1,...params})).status;
+ for(const filter of ['mine','participated','followed','unread'])assert.equal(await status({filter}),401,filter);
+ assert.equal(await status({lastReply:'login'}),401);
+ for(const params of [{sort:'invalid'},{direction:'sideways'},{filter:'unknown'},{lastReply:'2'},{lastReply:'today',offset:9999}]){
+   assert.equal(await status(params),400,JSON.stringify(params));
+ }
 });
