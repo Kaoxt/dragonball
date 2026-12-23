@@ -44,6 +44,23 @@ test('section, forum and topic breadcrumbs resolve current parent names and stab
  assert.match(breadcrumb(moved.html),/href="\/forums\/#section\/1">Community/);
  assert.doesNotMatch(breadcrumb(moved.html),/TCG/);
 });
+test('subforums appear above Start New Topic and include their parent in breadcrumbs',async()=>{
+ const parent={id:6,name:'Feedback and Suggestions',section_id:1};
+ const child={id:13,name:'Game Bugs and Issues',description:'Test <steps>',section_id:1,parent_id:6};
+ const data={categories:[...categories,parent,child],authenticated:true,canPost:true,postingOpen:true};
+ const index=await render('',data);
+ assert.doesNotMatch(index.html,/Game Bugs and Issues/);
+ const feedback=await render('#list?category=6',data);
+ assert.match(feedback.html,/aria-label="Subforums"[\s\S]*href="#list\?category=13"[\s\S]*Game Bugs and Issues[\s\S]*Test &lt;steps&gt;[\s\S]*Start New Topic/);
+ const bugs=await render('#list?category=13',data);
+ assert.doesNotMatch(bugs.html,/aria-label="Subforums"/);
+ assert.match(breadcrumb(bugs.html),/href="\/forums\/#list\?category=6">Feedback and Suggestions.*aria-current="page">Game Bugs and Issues/);
+ const topic={id:8,title:'Timer stalls',category_id:13,member_id:'member',body:'Steps to reproduce',created_at:'2026-12-23'};
+ const detail=await render('#topic/8',{...data,topic,replies:[]});
+ assert.match(breadcrumb(detail.html),/Feedback and Suggestions.*href="\/forums\/#list\?category=13">Game Bugs and Issues.*Timer stalls/);
+ const admin=await render('#categories',data,true);
+ assert.match(admin.html,/Subforum of Feedback and Suggestions/);
+});
 test('breadcrumb navigation retains design selection and respects modified clicks',async()=>{
  const result=await render('#list?category=1');
  let prevented=false;
@@ -59,6 +76,12 @@ test('admin exposes section creation, section editing, and forum assignment with
  assert.match(forumsPage.html,/<option value="2" selected>TCG &amp; Games/);assert.match(forumsPage.html,/>Save forum<\/button>/);
 });
 
+test('the Edited note only appears on posts with a visible edit',async()=>{
+ const post={id:1,title:'An edited topic',category_id:1,body:'Read this',created_at:'2026-12-21',edited_at:'2026-12-22'};
+ const detail=async edit_hidden=>(await render('#topic/1',{topic:{...post,edit_hidden},replies:[{...post,edit_hidden}]})).html;
+ assert.equal(((await detail(0)).match(/class="forum-edited-note"/g)||[]).length,2);
+ assert.doesNotMatch(await detail(1),/forum-edited-note/);
+});
 test('post and profile badges represent each author’s member group', async () => {
  const topic={id:5,member_id:'one',author:'One',member_group:'Administrator',title:'Roles',category_id:1,created_at:'2026-11-02',body:'Topic'};
  const reply={id:7,member_id:'two',author:'Two',member_group:'Member',created_at:'2026-11-03',body:'Reply'};

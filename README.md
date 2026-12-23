@@ -114,7 +114,11 @@ Deck checks reuse the tabletop importer's guidance and flag missing MP levels. T
 
 ## Dragon Ball community and accounts
 
-The forum at `/forums/` adapts the forum implementation from `Kaoxt/site` (The Kollection). The UI, editor, categories, topic/reply permissions, likes, follows, mentions, profiles and moderation are reused with a crimson theme. Kollection accounts and posts are not copied. Initial categories are Announcements (admin only), General, Decks & strategies, and Rules & rulings.
+The forum at `/forums/` adapts the forum implementation from `Kaoxt/site` (The Kollection). The UI, editor, categories, topic/reply permissions, likes, follows, mentions, profiles and moderation are reused with a crimson theme. Kollection accounts and posts are not copied. Initial categories are Announcements (admin only), General, Decks & Strategies, Rules & Rulings, and Feedback and Suggestions. Open Feedback and Suggestions to find the Game Bugs and Issues subforum above **Start New Topic**.
+
+**Follow** on a forum sends an in-app notification when another member starts a topic there. Each subforum has its own Follow button. Opening an alert in the forum or account inbox marks it as read. Unfollowing stops future alerts and keeps the existing history.
+
+Administrators and moderators can hide the **Edited** note when saving a topic or reply they have permission to edit. The timestamp stays in the database. The checkbox applies to that edit only.
 
 Registration and login live at `/account/`. Users register with a username and a 8–128 character password. Passwords use salted scrypt (N=32768, r=8, p=3). Only hashed session tokens and recovery codes are stored. Sessions use HttpOnly, SameSite=Lax, Secure cookies on HTTPS and expire after 30 days. Password changes/recovery revoke old sessions and rotate recovery codes. Recovery requires the code saved by the user; email recovery is not configured.
 

@@ -101,7 +101,15 @@
   const alerts=document.getElementById('forum-alerts');
   if(alerts){alerts.hidden=true;alerts.replaceChildren();}
  }
- document.addEventListener('click',e=>{if(!isMobileMenu()&&!e.target.closest('.account-dropdown'))document.querySelector('.account-dropdown')?.removeAttribute('open');});
+ document.addEventListener('click',e=>{
+  // Forum inbox links can change only the hash, leaving the open menu over the inbox.
+  const alert=e.target.closest('#community-nav-alerts a');
+  if(isMobileMenu()){
+   if(alert)document.querySelector('#nav-toggle[aria-expanded="true"]')?.click();
+  }else if(alert||!e.target.closest('.account-dropdown')){
+   document.querySelector('.account-dropdown')?.removeAttribute('open');
+  }
+ });
  document.addEventListener('keydown',e=>{const menu=document.querySelector('.account-dropdown[open]');if(e.key==='Escape'&&menu&&!isMobileMenu()){e.stopImmediatePropagation();menu.open=false;menu.querySelector('summary').focus();}},true);
  window.addEventListener('dragon:alerts',refreshAlerts);
  window.addEventListener('dragon:auth-signed-in',()=>{authVersion++;refreshSession(true);});
