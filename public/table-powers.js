@@ -1,6 +1,6 @@
-import {cardRules} from './card-rules.js?v=20261223-swordplay';
+import {cardRules} from './card-rules.js?v=20261223-combat-effects';
 import {requiresFusion} from './decks/eligibility.js';
-import {runCardEffectJob, afterCardAttack, captureDragonBall, cardPurBonus, ballEffect} from './card-effects.js?v=20261223-swordplay';
+import {runCardEffectJob, afterCardAttack, captureDragonBall, cardPurBonus, ballEffect, queueCardEffects} from './card-effects.js?v=20261223-combat-effects';
 import {
   catalog
 } from './cards/catalog.js';
@@ -269,6 +269,7 @@ export function choose(g, job, key, prompt, options, {
   max = 1,
   seat = job.owner,
   distinctNames = false,
+  ordered = false,
   ruling = false
 } = {}) {
   job.answers ||= {};
@@ -288,6 +289,7 @@ export function choose(g, job, key, prompt, options, {
     max: Math.min(max, options.length),
     seat,
     distinctNames,
+    ordered,
     ruling
   };
   return null;
@@ -493,7 +495,7 @@ export function publicPowerChoice(g, seat) {
     id: q.id,
     owner: q.job.owner,
     chooser: q.seat,
-    sourceName: name(q.job.source),
+    sourceName: q.job.source.zone==='deck'&&q.seat!==seat?'Life Deck':name(q.job.source),
     sourceType: q.job.source.zone,
     manual:!!q.manual,
     ...(q.ruling ? {ruling:true} : {}),
@@ -503,7 +505,8 @@ export function publicPowerChoice(g, seat) {
       min: q.min,
       max: q.max,
       options: q.options,
-      distinctNames: q.distinctNames
+      distinctNames: q.distinctNames,
+      ...(q.ordered?{ordered:true}:{})
     } : {
       prompt: 'Waiting for ' + g.players[q.seat].name + ' to resolve this power.'
     })
@@ -1023,7 +1026,7 @@ function runPower(g, job) {
 export function controlledPersonality(g, seat) {
   const p = g.players[seat],
     control = readState(p).allyControl;
-  return control && control.combat === (g.combatId ?? g.turnNumber) && (p.stages<=1 || has(g,seat,'baby-220-orange-aura-mastery') || ballEffect(g,seat,'ally4') && p.stages<=4) ? p.zones.allies.find(c => c.uid ===
+  return control && control.combat === (g.combatId ?? g.turnNumber) && (control.forced || p.stages<=1 || has(g,seat,'baby-220-orange-aura-mastery') || ballEffect(g,seat,'ally4') && p.stages<=4) ? p.zones.allies.find(c => c.uid ===
     control.uid) || mp(p) : mp(p);
 }
 // Current PUR includes permanent Mastery changes; printed PUR X copies the opposing printed rating.
@@ -1378,6 +1381,8 @@ export function phasePowerTriggers(g, previous) {
 export function beginGamePowers(g) {
   // Both players have closed their swap windows. Resolve setup before start-of-game Masteries.
   for (const [seat, player] of g.players.entries()) {
+    const victorious=player.zones.deck.find(c=>c.id==='scoring-zone-sz5-victorious-drill');
+    if(victorious)queueCardEffects(g,seat,victorious,'deck','beforeGame');
     if (activeSensei(g, seat) === 'lost-episodes-151-bulma-sensei' &&
         ['bulma','chi-chi','pan','bulla','mai','android 18','videl'].includes(personalityCharacter(mp(player)))) {
       enqueuePower(g, {key:'bulma-sensei-start', owner:seat, source:source(g, seat, 'sensei')});
@@ -1454,14 +1459,14 @@ export function advanceWithDiscard(g, seat) {
   });
   drainPowers(g);
 }
-export function validateTablePlay(g, seat, c, to) {
+export function validateTablePlay(g, seat, c, to, {extraLevel=0,supremeKai=false}={}) {
   const p = g.players[seat];
   if (to === 'dragonballs') require(!has(g, seat, 'baby-229-red-rush-mastery'),
     'Red Rush Mastery prevents playing Dragon Balls.');
   if (to === 'allies') {
     require(!requiresFusion(c), 'Only FUSION! can play Gogeta, Super Saiyan 4.');
     const level = personalityMetadata(c).level || 1;
-    require(level <= p.level || has(g, seat, 'baby-220-orange-aura-mastery'),
+    require(level <= p.level+extraLevel || supremeKai || has(g, seat, 'baby-220-orange-aura-mastery'),
       'This Ally is above your MP’s level.');
     require(personalityCharacter(c) !== personalityCharacter(mp(p)) && !p.zones.allies.some(a =>
       personalityCharacter(a) === personalityCharacter(c)), 'This Personality is already in play.');

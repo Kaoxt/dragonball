@@ -5,7 +5,7 @@ import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20
 import {printedAlignment} from './arena-setup-rules.js?v=20261208-coin-flip';
 import {setupMatchup} from './arena-matchup.js?v=20261220-versus-names';
 import {scouterHTML} from './arena-scouter.js?v=20261209-right-rail';
-import {setupTablePowerChoices} from './arena-powers.js?v=20261223-swordplay';
+import {setupTablePowerChoices} from './arena-powers.js?v=20261223-combat-effects';
 import {cardViewImage} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck, count as countCards} from './decks/store.js';
@@ -15,7 +15,7 @@ import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=202612
 import { catalog } from './cards/catalog.js';
 import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261214-battle';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261214-battle';
-import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261223-swordplay';
+import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261223-combat-effects';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261223-table-tools';

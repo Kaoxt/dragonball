@@ -1,9 +1,9 @@
 import {catalog} from './cards/catalog.js';
 import {cardPlayPlan, attackPower, defensePower, combatZones, combatCardsIn} from './card-play.js';
-import {compileCard} from './card-rules.js?v=20261223-swordplay';
-import {attackPhasePlacement, canPlaceInAttackPhase, validateCardUse, validateCardPlacement, setupUseCost, cardPowerPlan, allyControlPlan} from './card-effects.js?v=20261223-swordplay';
-import {powerPlan, validateTablePlay, tableAttackRestrictions, controlledPersonality, attackStageCost, blackFocusedDefense} from './table-powers.js?v=20261223-swordplay';
-import {sameDragonBall} from './attack-damage.js?v=20261223-swordplay';
+import {compileCard} from './card-rules.js?v=20261223-combat-effects';
+import {attackPhasePlacement, canPlaceInAttackPhase, validateCardUse, validateCardPlacement, setupUseCost, cardPowerPlan, allyControlPlan} from './card-effects.js?v=20261223-combat-effects';
+import {powerPlan, validateTablePlay, tableAttackRestrictions, controlledPersonality, attackStageCost, blackFocusedDefense} from './table-powers.js?v=20261223-combat-effects';
+import {sameDragonBall} from './attack-damage.js?v=20261223-combat-effects';
 const byId = new Map(catalog.map(c => [c.id,c]));
 const attempt = check => { try { return check() !== false; } catch { return false; } };
 

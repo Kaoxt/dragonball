@@ -152,6 +152,14 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
       const valid = selected.size >= power.min && selected.size <= power.max && (!power.distinctNames ||
         new Set([...selected].map(v => options.find(o => o.value === v)?.label)).size === selected.size);
       button.disabled = !valid;
+      if(power.ordered){
+        const order=[...selected];
+        for(const input of list.querySelectorAll('input')){
+          const n=order.indexOf(input.value);
+          input.parentElement.querySelector('[data-order]').textContent=n<0?'':(n+1)+'. ';
+        }
+      }
+      status.hidden=power.max===0;
       status.textContent = selected.size + ' selected · ' + (power.min === power.max ? 'Choose ' + power
         .min : 'Choose ' + power.min + '–' + power.max);
     };
@@ -174,6 +182,11 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
           update();
         };
         text.textContent = o.label;
+        if(power.ordered){
+          const rank=document.createElement('strong');
+          rank.dataset.order='';
+          text.prepend(rank);
+        }
         if(power.max!==0)label.append(input);
         if (o.card) {
           const img = document.createElement('img');
@@ -200,6 +213,7 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
       search.oninput = () => {
         query = search.value.toLocaleLowerCase();
         paint();
+        update();
       };
       form.append(search);
     }

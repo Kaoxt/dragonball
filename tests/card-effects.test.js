@@ -6,7 +6,7 @@ import {newGame,addPlayer,act,view} from '../public/game.js';
 import {practiceDeck} from '../public/practice-deck.js';
 import {compileCard,cardRules,compileClause} from '../public/card-rules.js';
 import {dragonBallEffects} from '../public/dragon-ball-effects.js';
-import {activeMastery,activeSensei,personalityPur,controlledPersonality,enqueuePower,drainPowers} from '../public/table-powers.js';
+import {activeMastery,activeSensei,personalityPur,controlledPersonality,enqueuePower,drainPowers,beginGamePowers} from '../public/table-powers.js';
 import {attackDamage,enduranceValue,sameDragonBall} from '../public/attack-damage.js';
 const data=id=>{const c=catalog.find(c=>c.id===id);assert.ok(c,id);return c;};
 const card=id=>({...data(id),uid:crypto.randomUUID(),stages:3,maxStages:10});
@@ -575,5 +575,522 @@ test('Swordplay resolves the linked deck’s anger and target choices before a b
     act(g,1,{type:'respond',choice:'card',from:'hand',uid:block.uid,attackVersion:g.pendingAttack.version});
     assert.equal(g.lastDamage.blocked,true);
     assert.ok(!g.pendingPower);
+  }
+});
+
+const treeOfMight='cosmic-anthology-ca20-tree-of-might';
+const blade='movie-9-bojack-unbound-011-the-sword-of-trunks';
+const expectant='trunks-091-expectant-trunks';
+const redHit='cell-games-084-red-overhand-slash';
+function nextAttack(g){
+  take(g);
+  assert.ok(!g.pendingPower);
+  act(g,1,{type:'passAttack'});
+}
+function onlyChoice(g,c){
+  const q=g.pendingPower;
+  assert.ok(q&&!q.manual&&!q.ruling,q?.prompt);
+  assert.deepEqual(q.options.map(o=>o.card?.id),[c.id],q.prompt);
+  assert.equal(view(g,1-q.seat).pendingPower.options,undefined);
+  answer(g,[q.options[0].value]);
+}
+
+test('Tree of Might offers both players private searches in turn order and adds two stages on both sides',()=>{
+  for(const owner of [0,1]){
+    let g=game();
+    const tree=add(g,treeOfMight,'location',owner);
+    const base=seat=>attackDamage(g,{cardId:red,owner:seat,type:'physical',damage:'AT stages'}).stages;
+    tree.blankTurn=g.turnNumber;
+    const ratings=[base(0),base(1)];
+    delete tree.blankTurn;
+    for(const p of g.players){
+      p.zones.deck[1]=card('frieza-065-red-energy-defense-drill');
+      p.zones.deck[12]=card(gohanDrill);
+    }
+    enterCombat(g);
+    assert.equal(g.pendingPower.seat,0);
+    answer(g,['yes']);
+    onlyChoice(g,data(gohanDrill));
+    g=JSON.parse(JSON.stringify(g));
+    assert.equal(g.pendingPower.seat,1);
+    answer(g,['no']);
+    assert.equal(g.players[0].zones.drills.length,1);
+    assert.equal(g.players[1].zones.drills.length,0);
+    assert.deepEqual(g.players.map(p=>p.zones.deck.length),[39,40]);
+    assert.deepEqual([base(0),base(1)],ratings.map(x=>x+2));
+    assert.ok(!g.pendingPower);
+  }
+});
+test('Expectant Trunks recovers and reveals one eligible discard or stays in play when skipped',()=>{
+  for(const skip of [true,false]){
+    const g=game(),z=g.players[0].zones;
+    add(g,expectant,'noncombat');
+    const attack=add(g,swordAttack,'discard');
+    add(g,'frieza-005-red-energy-disk','discard');
+    add(g,'frieza-030-time-is-a-warriors-tool','discard');
+    add(g,trunksDrill,'discard');
+    enterCombat(g);
+    answer(g,[skip?'no':'yes']);
+    if(!skip){
+      assert.deepEqual(g.pendingPower.options.map(o=>data(o.card.id).type),['Physical Combat','Energy Combat','Event']);
+      answer(g,[attack.uid]);
+      assert.equal(view(g,1).lastTableEffect.revealed.id,swordAttack);
+      assert.equal(z.hand[0].id,swordAttack);
+      assert.equal(z.discard.at(-1).id,expectant);
+    }
+    assert.equal(z.noncombat.length,skip?1:0);
+    assert.ok(!g.pendingPower);
+  }
+});
+test('Releasing the Sword reveals seven and rechecks legality after each placement, then shuffles and banishes',()=>{
+  const g=game(),z=g.players[0].zones;
+  const setup=card(expectant),drill=card(gohanDrill);
+  z.deck[0]=setup;z.deck[6]=drill;z.deck[7]=card(trunksDrill);
+  add(g,'irwin-toys-ir20-releasing-the-sword','noncombat');
+  enterCombat(g);answer(g,['yes']);
+  assert.deepEqual(g.pendingPower.options.map(o=>o.value),[setup.uid,drill.uid]);
+  assert.ok(view(g,1).log.some(x=>x.text.includes('Revealed Expectant Trunks')));
+  answer(g,[setup.uid]);onlyChoice(g,drill);
+  assert.deepEqual(z.noncombat.map(c=>c.id),[expectant]);
+  assert.equal(z.drills[0].id,gohanDrill);
+  assert.equal(z.removed[0].id,'irwin-toys-ir20-releasing-the-sword');
+  assert.equal(z.deck.length,38);
+  assert.deepEqual(g.lastShuffle.owners,[0]);
+  assert.ok(!g.pendingPower);
+});
+test('The Sword of Trunks is a single attachment and banishes damage only from Sword attacks',()=>{
+  const g=game(),p=g.players[0],def=g.players[1].zones;
+  g.phase='Planning';g.players[1].stages=10;
+  const sword=play(g,blade);
+  assert.deepEqual(view(g,0).players[0].cardPowers[sword.uid].actions,[]);
+  assert.deepEqual(view(g,0).players[0].cardPowers[sword.uid].exceptions,[]);
+  const duplicate=add(g,blade);
+  assert.throws(()=>act(g,0,{type:'play',uid:duplicate.uid}),/one copy/);
+  assert.ok(!view(g,0).players[0].availableCards.includes('hand:'+duplicate.uid));
+  enterCombat(g);
+  play(g,swordAttack);
+  assert.equal(view(g,0).pendingAttack.damageEstimate.life,3);
+  nextAttack(g);
+  assert.equal(def.removed.length,3);
+  assert.equal(def.discard.length,0);
+  play(g,'frieza-005-red-energy-disk');take(g);
+  assert.equal(def.removed.length,3);
+  assert.equal(def.discard.length,6);
+});
+test('Gohan the Bookworm only offers Gohan Named cards from twelve, shuffles, then banishes three opposing discards',()=>{
+  let g=game();
+  const p=g.players[0],gohan='saiyan-026-gohans-physical-attack';
+  p.personalities[0]=card('kid-buu-101-gohan-the-bookworm');
+  p.zones.deck[0]=card('trunks-170-gohan-the-furious');
+  p.zones.deck[11]=card(gohan);p.zones.deck[12]=card(gohan);
+  for(let i=0;i<4;i++)add(g,red,'discard',1);
+  enterCombat(g);
+  assert.equal(g.pendingPower.options[0].value,p.zones.deck[11].uid);
+  onlyChoice(g,data(gohan));
+  assert.deepEqual(g.lastShuffle.owners,[0]);
+  assert.equal(p.zones.hand[0].id,gohan);
+  g=JSON.parse(JSON.stringify(g));
+  answer(g,g.pendingPower.options.slice(0,3).map(o=>o.value));
+  assert.equal(g.players[1].zones.removed.length,3);
+  assert.ok(!g.pendingPower);
+});
+test('Orange Car Push and Blue Lunge order the remainder exactly at the specified end without a shuffle',()=>{
+  for(const bottom of [false,true])for(const found of [false,true]){
+    let g=game();
+    const z=g.players[0].zones,n=bottom?5:4;
+    if(found)z.deck[n-1]=card(gohanDrill);
+    z.deck[n]=card(trunksDrill);
+    const ids=z.deck.map(c=>c.uid);
+    play(g,bottom?'fusion-097-blue-lunge':'majin-buu-081-orange-car-push');
+    if(!bottom)answer(g,['none']);
+    if(found)onlyChoice(g,data(gohanDrill));
+    g=JSON.parse(JSON.stringify(g));
+    const selected=ids.slice(0,n-Number(found)).reverse();
+    assert.equal(g.pendingPower.min,selected.length);
+    assert.throws(()=>answer(g,[...selected.slice(1),ids[n]]),/eligible/);
+    answer(g,selected);
+    assert.deepEqual(g.players[0].zones.deck.map(c=>c.uid),bottom?[...ids.slice(n),...selected]:[...selected,...ids.slice(n)]);
+    assert.ok(!g.lastShuffle);
+    assert.ok(!g.pendingPower);
+    take(g);
+    if(bottom)assert.equal(g.players[0].zones.removed.at(-1).id,'fusion-097-blue-lunge');
+  }
+  const g=game();g.players[0].zones.deck[0]=card(gohanDrill);
+  play(g,'majin-buu-081-orange-car-push');answer(g,['0']);
+  assert.ok(!g.pendingPower);assert.equal(g.players[0].zones.drills.length,0);
+});
+test('Dr Myuu pays one Setup before the top-five search and cannot use a sixth card',()=>{
+  const g=game(),p=g.players[0];
+  p.personalities[0]=card('baby-284-dr-myuu');
+  add(g,expectant,'noncombat');p.zones.deck[4]=card(gohanDrill);p.zones.deck[5]=card(trunksDrill);
+  use(g,p.personalities[0],'mp');
+  onlyChoice(g,data(expectant));onlyChoice(g,data(gohanDrill));
+  assert.equal(p.zones.discard[0].id,expectant);
+  assert.equal(p.zones.drills[0].id,gohanDrill);
+  assert.deepEqual(g.lastShuffle.owners,[0]);
+});
+test('Blue Agile Evasion searches for Starburst only with three Dragon Balls and resumes defense',()=>{
+  for(const active of [false,true]){
+    const g=game(),z=g.players[1].zones;
+    if(active)for(const id of ['saiyan-015-earth-dragon-ball-1','saiyan-016-earth-dragon-ball-2','saiyan-075-earth-dragon-ball-3'])add(g,id,'dragonballs',1);
+    const star=card('baby-003-saiyan-lift');
+    z.deck[4]=star;z.deck[5]=card(star.id);
+    const c=add(g,'super-17-061-blue-agile-evasion','hand',1);
+    play(g,'frieza-005-red-energy-disk');
+    act(g,1,{type:'respond',choice:'card',from:'hand',uid:c.uid,attackVersion:g.pendingAttack.version});
+    if(active)onlyChoice(g,star);
+    assert.equal(z.hand.length,active?1:0);
+    assert.equal(g.lastDamage.life,0);
+    assert.equal(!!g.lastShuffle,active);
+    assert.ok(!g.pendingPower);
+  }
+});
+test('Combat entry searches distinguish title words, Named cards, card types and play restrictions',()=>{
+  const cases=[
+    ['babidi-032-android-18s-kneeing-drill','saiyan-054-red-knee-strike'],
+    ['babidi-034-android-18s-throwing-drill','saiyan-012-blue-hip-spring-throw'],
+    ['babidi-054-gokus-shifted-balance-drill','saiyan-036-straining-fake-left-move'],
+    ['babidi-055-gotens-flying-drill','saiyan-212-piccolos-flight'],
+    ['babidi-069-majin-vegetas-powerful-drill','saiyan-017-hidden-power-level'],
+    ['babidi-057-majin-vegeta-the-evil','world-games-044-black-majin-blast'],
+    ['kid-buu-pre5-goku-young-again','saiyan-018-saiyan-arm-throw'],
+    ['cell-165-gohan-the-swift',red],
+    ['cell-189-cell-stage-two','frieza-005-red-energy-disk'],
+    ['movie-8-broly-the-legendary-super-saiyan-022-heroic-drill','saiyan-078-roshis-training'],
+    ['movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill','saiyan-045-saiyan-city-destruction']
+  ];
+  for(const [id,match] of cases){
+    const g=game(),drill=data(id).type==='Drill',seat=drill&&id.startsWith('babidi')?1:0,p=g.players[seat];
+    if(drill)add(g,id,'drills',seat);else p.personalities[0]=card(id);
+    p.zones.deck=[card(data(match).type==='Physical Combat'&&match===red?trunksDrill:expectant),card(match),card(gohanDrill)];
+    enterCombat(g);
+    if(drill){assert.equal(g.pendingPower.seat,seat);answer(g,['yes']);}
+    onlyChoice(g,data(match));
+    assert.equal(p.zones.hand[0].id,match);
+    assert.ok(!g.pendingPower,id);
+  }
+});
+test('Red Torso Chop advances only the anger part of a mixed HIT and expires when Combat ends',()=>{
+  for(const blocked of [false,true]){
+    const g=game();
+    g.players[1].stages=10;
+    play(g,'babidi-pre6-red-torso-chop');nextAttack(g);
+    const top=g.players[0].zones.discard.at(-1);
+    g.players[1].anger=3;
+    play(g,'cell-094-namekian-side-kick');
+    assert.equal(g.players[1].anger,1);
+    assert.equal(g.players[0].zones.hand.length,0);
+    if(blocked){
+      const block=add(g,'frieza-p9-red-blocking-hand','hand',1);
+      act(g,1,{type:'respond',choice:'card',from:'hand',uid:block.uid,attackVersion:g.pendingAttack.version});
+    }else take(g);
+    assert.equal(g.players[1].anger,blocked?3:1);
+    assert.equal(g.players[0].zones.hand.length,blocked?0:1);
+    if(!blocked)assert.equal(g.players[0].zones.hand[0].id,top.id);
+    act(g,0,{type:'phase'});
+    assert.equal(g.players[0].cardEffects.earlyAnger,undefined);
+  }
+});
+test('Red Tooth Removal requires all five Sensei cards, waits for the next Red attack and applies once',()=>{
+  for(const paid of [false,true]){
+    let g=game();
+    const z=g.players[0].zones;
+    z.senseiDeck=Array.from({length:paid?6:4},()=>card(swordAttack));
+    play(g,'lost-episodes-139-red-tooth-removal');
+    if(paid){
+      assert.equal(view(g,1).pendingPower.options,undefined);
+      assert.throws(()=>answer(g,z.senseiDeck.slice(0,4).map(c=>c.uid)),/required number/);
+      answer(g,z.senseiDeck.slice(0,5).map(c=>c.uid));
+    }
+    assert.equal(z.removed.length,paid?5:0);
+    nextAttack(g);
+    play(g,swordAttack);nextAttack(g);
+    g=JSON.parse(JSON.stringify(g));
+    play(g,redHit);
+    assert.equal(g.players[0].anger,paid?2:0);
+    nextAttack(g);
+    assert.equal(g.players[0].anger,2);
+    play(g,redHit);
+    assert.equal(g.players[0].anger,2);
+    take(g);
+    assert.equal(g.players[0].anger,4);
+  }
+});
+test('Red Sword Cleave grants Sword to Red hand attacks only for this Combat with Tokui-Waza',()=>{
+  for(const tokui of ['Red','']){
+    const g=game();
+    g.players[0].tokui=tokui;
+    add(g,gohanDrill,'drills');
+    play(g,'kid-buu-077-red-sword-cleave');nextAttack(g);
+    play(g,redHit);
+    if(tokui){
+      assert.equal(g.pendingPower.key,'swordplay');
+      answer(g,['yes']);
+      assert.equal(g.players[0].anger,3);
+    }else assert.ok(!g.pendingPower);
+    assert.equal(view(g,0).pendingAttack.damageEstimate.notes.some(n=>n.includes('Swordplay')),!!tokui);
+    take(g);
+    assert.equal(g.players[0].anger,3);
+    act(g,0,{type:'phase'});
+    assert.equal(g.players[0].cardEffects.redSword,undefined);
+  }
+});
+test('Combat entry ordering is private and the reordered top card is drawn first',()=>{
+  const g=game(),p=g.players[0];
+  p.personalities[0]=card('cell-182-android-18');
+  const cards=p.zones.deck.slice(0,6);
+  cards[5].id=gohanDrill;
+  const next=p.zones.deck[6].uid;
+  enterCombat(g);
+  assert.equal(g.pendingPower.options.length,6);
+  assert.equal(view(g,1).pendingPower.options,undefined);
+  answer(g,cards.map(c=>c.uid).reverse());
+  assert.equal(p.zones.hand[0].id,gohanDrill);
+  assert.equal(p.zones.deck[5].uid,next);
+  assert.ok(!g.lastShuffle);
+});
+test('Trunks’ Speedy Flight can recover a Named card and Empower omits that effect',()=>{
+  for(const empower of [false,true]){
+    const g=game(),p=g.players[0];
+    p.personalities[0]=card(weaponsmaster);
+    add(g,red,'discard');const sword=add(g,swordAttack,'discard');
+    play(g,'z-judge-k5-trunks-speedy-flight');
+    answer(g,[empower?'0':'none']);
+    if(!empower)onlyChoice(g,sword);
+    assert.equal(p.zones.hand.length,empower?0:1);
+    assert.ok(!g.pendingPower);
+    take(g);
+  }
+});
+
+test('Hercule replaces the defender draw and rechecks both piles, levels and duplicate Allies after each pick',()=>{
+  let g=game();
+  g.computerSeat=1;
+  const z=g.players[1].zones;
+  add(g,'kid-buu-014-hercule-s-realization','noncombat',1);
+  z.deck[0]=card('saiyan-171-raditz');
+  z.deck[1]=card('saiyan-175-vegeta');
+  add(g,'saiyan-170-raditz','discard',1);
+  add(g,'trunks-170-gohan-the-furious','discard',1);
+  enterCombat(g);answer(g,['yes']);
+  assert.equal(g.pendingPower.seat,1);
+  assert.equal(g.pendingPower.options.length,3);
+  assert.equal(view(g,0).pendingPower.options,undefined);
+  answer(g,['deck:'+z.deck[0].uid]);
+  g=JSON.parse(JSON.stringify(g));
+  onlyChoice(g,data('trunks-170-gohan-the-furious'));
+  const result=g.players[1].zones;
+  assert.equal(result.hand.length,0);
+  assert.equal(result.deck.length,39);
+  assert.equal(result.allies.length,2);
+  assert.ok(result.allies.every(c=>c.stages===c.maxStages));
+  assert.deepEqual(g.lastShuffle.owners,[1]);
+  assert.ok(!g.pendingPower);
+});
+test('Supreme Kai’s Help lets a higher-level Mentor redraw after the defender draw and return at Combat end',()=>{
+  const g=game(),z=g.players[1].zones;
+  g.computerSeat=1;
+  add(g,'majin-buu-147-supreme-kai-s-help','noncombat',1);
+  const kai=z.deck[15]=card('babidi-121-supreme-kai-the-mentor');
+  enterCombat(g);answer(g,['yes']);onlyChoice(g,kai);
+  assert.equal(z.allies[0].stages,10);
+  assert.equal(z.hand.length,3);
+  assert.match(g.pendingPower.prompt,/Shuffle your hand/);
+  const original=z.hand.map(c=>c.uid);
+  answer(g,['yes']);
+  assert.equal(z.hand.length,3);
+  assert.ok(z.hand.every(c=>!original.includes(c.uid)));
+  assert.equal(controlledPersonality(g,1).uid,g.players[1].personalities[0].uid);
+  act(g,0,{type:'phase'});
+  assert.match(g.pendingPower.prompt,/Shuffle Supreme Kai/);
+  answer(g,['yes']);
+  assert.equal(z.allies.length,0);
+  assert.ok(z.deck.some(c=>c.id===kai.id));
+});
+test('What Was I Thinking gives the defending Ally control and its optional entry, Chazke Village serves only the attacker',()=>{
+  for(const forced of [true,false]){
+    const g=game(),seat=forced?1:0,z=g.players[seat].zones;
+    if(forced)add(g,'trunks-118-what-was-i-thinking','noncombat',1);
+    else add(g,'cell-games-117-chazke-village','location',1);
+    z.deck.length=12;
+    const ally=z.deck[0]=card('kid-buu-101-gohan-the-bookworm');
+    const named=z.deck[1]=card('saiyan-026-gohans-physical-attack');
+    enterCombat(g);
+    assert.equal(g.pendingPower.seat,seat);
+    answer(g,['yes']);onlyChoice(g,ally);
+    assert.equal(z.allies[0].stages,forced?10:3);
+    if(forced){
+      assert.equal(controlledPersonality(g,seat).uid,ally.uid);
+      answer(g,['yes']);
+      onlyChoice(g,named);
+    }
+    assert.ok(!g.pendingPower);
+  }
+});
+test('Gohan can name a Styled card only after a Gohan discard and the opponent privately finds the copy',()=>{
+  const g=game(),p=g.players[0],q=g.players[1];
+  p.personalities[0]=card('movie7-m15-gohan');
+  const c=add(g,'saiyan-026-gohans-physical-attack');
+  enterCombat(g);onlyChoice(g,c);
+  assert.ok(g.pendingPower.options.some(o=>o.value===data(red).name));
+  assert.ok(!g.pendingPower.options.some(o=>o.value===data(gohanDrill).name));
+  answer(g,[data(red).name]);
+  assert.equal(g.pendingPower.seat,1);
+  assert.equal(view(g,0).pendingPower.options,undefined);
+  answer(g,[q.zones.deck[0].uid]);
+  assert.equal(q.zones.discard.at(-1).id,red);
+  assert.deepEqual(g.lastShuffle.owners,[1]);
+});
+test('Yamcha banishes three first and retrieves only an eligible energy attack below six life cards',()=>{
+  const g=game(),p=g.players[0];
+  p.personalities[0]=card('fusion-092-yamcha-the-amazing');
+  for(let i=0;i<3;i++)add(g,red,'discard');
+  add(g,'frieza-005-red-energy-disk','discard');
+  const choice=add(g,'trunks-089-trunks-sword-position-3','discard');
+  enterCombat(g);answer(g,['yes']);
+  answer(g,g.pendingPower.options.slice(0,3).map(o=>o.value));
+  onlyChoice(g,choice);
+  assert.equal(p.zones.removed.length,3);assert.equal(p.zones.hand[0].id,choice.id);
+});
+test('Flight Training grants an additional Flight search and leaves with Goten’s Flying Drill',()=>{
+  const g=game(),z=g.players[0].zones;
+  g.phase='Planning';
+  const drill=play(g,'babidi-055-gotens-flying-drill');
+  play(g,'majin-buu-064-flight-training');
+  const flight=z.deck[15]=card('saiyan-212-piccolos-flight');
+  enterCombat(g);answer(g,['yes']);onlyChoice(g,flight);
+  assert.equal(z.hand[0].id,flight.id);
+  assert.equal(z.noncombat.length,1);
+  act(g,0,{type:'move',from:'drills',to:'discard',uid:drill.uid});
+  assert.equal(z.noncombat.length,0);
+  assert.equal(z.discard.at(-1).id,'majin-buu-064-flight-training');
+});
+test('Android 17 can find his Named attack on entry and shuffle a previous Named discard on use',()=>{
+  const g=game(),p=g.players[0],z=p.zones;
+  p.personalities[0]=card('super-17-054-android-17-empowered');
+  const attack=z.deck[0]=card('android-001-android-17s-neck-hold');
+  const discard=add(g,'android-037-android-17s-back-bash','discard');
+  add(g,red,'discard');
+  enterCombat(g);onlyChoice(g,attack);
+  act(g,0,{type:'play',uid:z.hand[0].uid});
+  onlyChoice(g,discard);
+  assert.equal(z.discard.length,1);
+  assert.equal(z.deck.length,40);
+  take(g);
+});
+test('Caterpy pays once, sets the named card aside and waits until the end of the turn',()=>{
+  let g=game();
+  const p=g.players[0];
+  p.personalities[0]=card('cosmic-anthology-ca14-caterpy-the-grappler');
+  const setup=add(g,expectant,'noncombat');
+  const target=p.zones.deck[1]=card(gohanDrill);
+  enterCombat(g);answer(g,['yes']);onlyChoice(g,setup);
+  answer(g,[target.name]);onlyChoice(g,target);
+  assert.equal(p.anger,2);
+  assert.equal(p.zones.drills.length,0);
+  assert.equal(p.zones.deck.length,39);
+  g=JSON.parse(JSON.stringify(g));g.phase='Rejuvenation';
+  act(g,0,{type:'phase'});
+  assert.equal(g.players[0].zones.drills[0].id,gohanDrill);
+  assert.ok(!g.players[0].cardEffects.setAside);
+});
+test('Broly, Goku and Trunks entry searches resolve their own follow-up clauses exactly once',()=>{
+  for(const [id,wanted,discard] of [
+    ['world-games-170-goku-the-warrior',gohanDrill,true],
+    ['broly-movie-promos-b2-broly-the-electrified','saiyan-018-saiyan-arm-throw',false],
+    ['baby-f1-broly',red,false],
+    ['lost-episodes-op56-trunks',swordAttack,false]
+  ]){
+    const g=game(),p=g.players[0],z=p.zones;
+    p.personalities[0]=card(id);
+    z.deck=[card(gohanDrill),card('saiyan-043-senzu-bean')];
+    const target=add(g,wanted,discard?'discard':'deck');
+    if(id==='baby-f1-broly')for(let i=0;i<5;i++)add(g,red);
+    g.players[1].anger=2;
+    enterCombat(g);
+    if(id==='lost-episodes-op56-trunks')answer(g,['yes']);
+    onlyChoice(g,target);
+    if(discard)assert.equal(g.players[1].anger,1);
+    if(id==='baby-f1-broly')assert.equal(p.level,2);
+    if(id==='lost-episodes-op56-trunks')assert.equal(z.discard[0].id,wanted);
+    else assert.equal(z.hand.at(-1).id,wanted);
+    assert.ok(!g.pendingPower);
+  }
+});
+test('Red Wishing Drill offers a legal Dragon Ball at two and stops at three',()=>{
+  for(const count of [2,3]){
+    const g=game(),z=g.players[0].zones;
+    add(g,'shadow-dragon-222-red-wishing-drill','drills');
+    for(const id of ['saiyan-015-earth-dragon-ball-1','saiyan-016-earth-dragon-ball-2','saiyan-075-earth-dragon-ball-3'].slice(0,count))add(g,id,'dragonballs');
+    z.deck[0]=card(z.dragonballs[0].id);
+    const ball=z.deck[2]=card('saiyan-076-earth-dragon-ball-4');
+    enterCombat(g);
+    if(count===2){answer(g,['yes']);onlyChoice(g,ball);resolve(g);}
+    assert.equal(z.dragonballs.length,3);
+    assert.ok(!g.pendingPower);
+  }
+});
+test('Victorious Drill has a private pregame offer and applies both entry effects in play',()=>{
+  const g=game(),p=g.players[0];
+  g.phase='Draw';
+  const c=p.zones.deck[1]=card('scoring-zone-sz5-victorious-drill');
+  beginGamePowers(g);
+  assert.equal(view(g,1).pendingPower.sourceName,'Life Deck');
+  answer(g,['yes']);onlyChoice(g,c);
+  assert.equal(p.zones.drills[0].id,c.id);
+  g.players[1].anger=3;
+  const stages=p.stages;
+  enterCombat(g);
+  assert.equal(p.stages,stages+2);
+  assert.equal(g.players[1].anger,1);
+  assert.ok(!g.pendingPower);
+});
+test('Abbreviated bonuses apply only to eligible attacks and skip conditional replacements',()=>{
+  const g=game(),p=g.players[0];
+  g.players[1].stages=10;
+  const energy=()=>attackDamage(g,{owner:0,type:'energy',from:'hand',cardId:'trunks-089-trunks-sword-position-3',damage:'4 life cards'});
+  add(g,'baby-062-orange-warm-up-drill','drills');
+  assert.equal(energy().life,6);
+  p.zones.drills[0].faceDown=true;
+  assert.equal(energy().life,4);
+  assert.ok(!compileCard(data('android-065-orange-aura-drill')).constants.some(x=>x.text.endsWith('of damage')));
+});
+test('Torso Chop preserves Tokui-Waza requirements on anger effects moved before defense',()=>{
+  for(const tokui of ['Red','']){
+    const g=game();
+    g.players[0].tokui=tokui;
+    play(g,'babidi-pre6-red-torso-chop');nextAttack(g);
+    g.players[1].anger=3;
+    play(g,'world-games-100-red-light-jab');
+    assert.equal(g.players[1].anger,tokui?0:3);
+    assert.ok(!g.pendingPower);
+    take(g);
+    assert.equal(g.players[1].anger,tokui?0:3);
+  }
+});
+test('All current Combat-entry searches and top-card searches have compiled choices',()=>{
+  const cards=catalog.filter(c=>!['Mastery','Sensei'].includes(c.type)&&
+    (/entering combat/i.test(cardRules(c))&&/search/i.test(cardRules(c))||/search the top \d+/i.test(cardRules(c))));
+  assert.ok(cards.filter(c=>/entering combat/i.test(cardRules(c))).length>=30);
+  assert.ok(cards.filter(c=>/search the top \d+/i.test(cardRules(c))).length>=6);
+  for(const c of cards){
+    const p=compileCard(c);
+    assert.deepEqual(p.warnings,[],c.id);
+    assert.ok(p.entry.length||p.immediate.length,c.id);
+    // A valid search clause can still reach manual resolution if the filter
+    // is missing at runtime. Exercise nested searches with a nonempty pile.
+    const inspect=ops=>{
+      for(const op of ops){
+        if(op.op==='search'){
+          const g=game();
+          add(g,red,'discard');
+          enqueuePower(g,{kind:'cardEffect',owner:0,source:card(c.id),ops:[structuredClone(op)]});
+          drainPowers(g);
+          assert.ok(!g.pendingPower?.manual,c.id+' / '+op.filter);
+        }
+        for(const nested of [op.ops,op.yes,op.no])if(nested)inspect(nested);
+      }
+    };
+    inspect([...p.entry,...p.immediate,...(p.beforeGame||[])]);
   }
 });

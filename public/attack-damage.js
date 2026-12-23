@@ -1,7 +1,7 @@
-import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261223-swordplay';
-import {cardRules,compileCard} from './card-rules.js?v=20261223-swordplay';
+import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261223-combat-effects';
+import {cardRules,compileCard} from './card-rules.js?v=20261223-combat-effects';
 import {dragonBallKey} from './dragon-ball-effects.js';
-import {cardDamageModifiers,ballEffect,ballEffectCount} from './card-effects.js?v=20261223-swordplay';
+import {cardDamageModifiers,ballEffect,ballEffectCount,hasSwordOfTrunks} from './card-effects.js?v=20261223-combat-effects';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
 import { personalityPower, powerChart } from './personality-power.js';
@@ -212,13 +212,13 @@ function addModifiers(g, attack, damage, notes, card) {
   }
 }
 export function damageTraits(g, attack) {
-  const p=g.players[attack.owner], rules=printedRules(attackCard(g,attack));
+  const p=g.players[attack.owner], card=attackCard(g,attack), rules=printedRules(card);
   const constants=passiveCards(p,g,attack.owner).filter(({card})=>!/^Physical attack|^Energy attack/.test(printedRules(card))).map(({card})=>printedRules(card)).join(' ');
   const unpreventable=/(?:^|\.\s+)(?:This attack cannot be stopped or prevented|(?:This )?[Dd]amage(?: from this attack)? cannot be (?:reduced or )?prevented)(?=[.;]|$)/.test(rules)
     || /CONSTANT: Damage from your attacks cannot be redirected, reduced or prevented/.test(constants);
   const unreducible=unpreventable || /CONSTANT: Damage from your attacks cannot be redirected(?:,| or) reduced/.test(constants);
   const noEndurance=unpreventable || /Your opponent cannot use Endurance|Damage from your attacks cannot be prevented by Endurance/i.test(constants) || /(?:Your opponent|The defending player) (?:cannot|may not) use Endurance|Damage(?: from this attack)? cannot be prevented (?:by|with) Endurance/i.test(rules);
-  const banish=masteryBanishesDamage(g,attack)||/Life cards of damage from your attacks are banished|Your attacks' life damage is Banished/i.test(constants);
+  const banish=masteryBanishesDamage(g,attack)||hasSwordOfTrunks(g,attack,card)||/Life cards of damage from your attacks are banished|Your attacks' life damage is Banished/i.test(constants);
   return {unpreventable,unreducible,noEndurance,banish};
 }
 function reductionPlan(g, attack, defense) {

@@ -1,14 +1,26 @@
-import { cardData, cardRules, cardName, compileCard, defenseShieldRule } from './card-rules.js?v=20261223-swordplay';
-import { cardPlayPlan, handAttackRestriction } from './card-play.js?v=20261206-card-effects';
+import { cardData, cardRules, cardName, compileCard, defenseShieldRule } from './card-rules.js?v=20261223-combat-effects';
+import { attackPower, cardPlayPlan, handAttackRestriction } from './card-play.js?v=20261206-card-effects';
+import { catalog } from './cards/catalog.js';
 import { personalityMetadata, personalityCharacter } from './cards/personality-identity.js';
 import {dragonBallEffects, dragonBallKey} from './dragon-ball-effects.js';
-import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261223-swordplay';
+import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, protectedDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261223-combat-effects';
 const require=(ok,message)=>{if(!ok)throw new Error(message);};
 const mp=p=>p.personalities[p.level-1];
 const gohanSwordplay = 'majin-buu-065-gohan-s-swordplay-drill';
 const trunksSwordplay = 'movie7-m24-trunks-swordplay-drill';
+const swordOfTrunks = 'movie-9-bojack-unbound-011-the-sword-of-trunks';
+const treeOfMight = 'cosmic-anthology-ca20-tree-of-might';
+const flightTraining='majin-buu-064-flight-training';
+const faceUp = (g,c) => !c.faceDown && c.blankTurn!==g.turnNumber;
 const activeDrills = (g,seat,id) => g.players[seat].zones.drills.filter(c=>c.id===id&&!c.faceDown&&c.blankTurn!==g.turnNumber);
 const swordTitle = c => /\bSword\b/i.test(cardName(c));
+function swordAttack(g,attack,c){
+  return swordTitle(c) || (attack.from==='hand' && cardData(c).style==='Red' &&
+    g.players[attack.owner].cardEffects?.redSword===(g.combatId??g.turnNumber));
+}
+export function hasSwordOfTrunks(g,attack,card){
+  return swordAttack(g,attack,card)&&g.players[attack.owner].zones.noncombat.some(c=>c.id===swordOfTrunks&&faceUp(g,c));
+}
 const state=p=>p.cardEffects||(p.cardEffects={uses:{},modifiers:[]});
 const period=(g,limit)=>limit==='game'?0:limit==='turn'?g.turnNumber:g.combatId??g.turnNumber;
 const source=(c,zone)=>({...c,zone});
@@ -65,6 +77,12 @@ function condition(g,seat,text) {
   if(t==='namekianheritage')return /^(?:piccolo|nail|cell|lord slug|dende|guru|cell jr)(?:[ .,-]|$)/.test(personalityCharacter(controlledPersonality(g,seat)));
   if(t==='hero'||t==='villain'){const alignment=p.alignment||cardData(mp(p)).alignment;return alignment?alignment.toLowerCase()===t:null;}
   if(/^you (?:have |declared )?(?:a )?tokui[- ]waza$/.test(t))return !!p.tokui;
+  if(t==='you declared a red tokui-waza')return p.tokui==='Red';
+  if(t==='your discard pile has more cards than theirs')return p.zones.discard.length>q.zones.discard.length;
+  if(t==='used by vegeta or majin vegeta')return ['vegeta','majin vegeta'].includes(personalityCharacter(controlledPersonality(g,seat)));
+  if(t==='trunks or kid trunks uses this')return ['trunks','kid trunks'].includes(personalityCharacter(controlledPersonality(g,seat)));
+  if((m=t.match(/^you then have at least (\d+) cards in hand$/)))return p.zones.hand.length>=Number(m[1]);
+  if((m=t.match(/^you control (\d+) or fewer dragon balls$/)))return p.zones.dragonballs.length<=Number(m[1]);
   if((m=t.match(/^your opponent has (\d+) or (fewer|more) cards in (?:their|his|her) (hand|life deck)$/)))return m[2]==='fewer'?q.zones[m[3]==='hand'?'hand':'deck'].length<=Number(m[1]):q.zones[m[3]==='hand'?'hand':'deck'].length>=Number(m[1]);
   if((m=t.match(/^you (?:have|control) at least (\d+) (dragon balls|(?:black|blue|red|orange|saiyan|namekian) setups)(?: in play)?$/))){const cards=m[2]==='dragon balls'?p.zones.dragonballs:p.zones.noncombat.filter(c=>cardData(c).style?.toLowerCase()===m[2].split(' ')[0]);return cards.length>=Number(m[1]);}
   if((m=t.match(/^your opponent's anger is (\d+)$/)))return q.anger===Number(m[1]);
@@ -72,18 +90,38 @@ function condition(g,seat,text) {
   if(t==='you have an ally in play')return p.zones.allies.length>0;
   if(t==='you have no cards in your hand')return p.zones.hand.length===0;
   if(t==='your opponent has no cards in their hand')return q.zones.hand.length===0;
-  if((m=t.match(/^(.+) is (?:anywhere )?in play$/))){const wanted=m[1];return g.players.some(x=>[...x.zones.drills,...x.zones.noncombat,...x.zones.dragonballs,...x.zones.allies].some(c=>!c.faceDown&&cardName(c).toLowerCase()===wanted));}
+  if((m=t.match(/^(.+) is (?:anywhere )?in play$/))){const wanted=m[1].replace(/^"|"$/g,'');return g.players.some(x=>[...x.zones.drills,...x.zones.noncombat,...x.zones.dragonballs,...x.zones.allies].some(c=>!c.faceDown&&cardName(c).toLowerCase()===wanted));}
   if((m=t.match(/^your (?:main personality|mp) is (?:a )?(hero|villain)$/)))return condition(g,seat,m[1]);
   return null;
 }
+function titleIncludes(c,phrase) {
+  const title=cardName(c).replace(/[’‘]/g,"'").toLowerCase();
+  return new RegExp('\\b'+phrase.replace(/[.*+?^$()|[\]\\]/g,'\\$&')+'\\b').test(title);
+}
 function matches(c,filter) {
   const d=cardData(c), f=filter.toLowerCase().replace(/ style/g,'').replace(/ cards?$/,'').replace(/^(?:a|an|one) /,'');
-  if(f==='card with "sword" or "swordplay" in its title')return /\bSword(?:play)?\b/i.test(cardName(c));
-  if(f==='card with "swordplay" in its title')return /\bSwordplay\b/i.test(cardName(c));
+  const title=f.match(/^(non-personality )?card with (["'])(.+?)\2(?: or "([^"]+)")? in its title$/);
+  if(title)return !(title[1]&&/Personality/.test(d.type)) && (titleIncludes(c,title[3])||!!title[4]&&titleIncludes(c,title[4]));
   if(f==='card with "sword" in its title other than trunks\' sword slice')return swordTitle(c)&&d.id!=='tapkar-redemption-tr3-trunks-sword-slice';
+  if(f.endsWith(' named'))return !/Personality|Mastery|Sensei|Dragon Ball/.test(d.type)&&f.slice(0,-6).split(' or ').some(name=>titleIncludes(c,name));
+  if(f==='physical combat or energy combat')return ['Physical Combat','Energy Combat'].includes(d.type);
+  if(f==='event, physical combat, or energy combat')return ['Event','Physical Combat','Energy Combat'].includes(d.type);
+  if(f==='starburst')return !!d.starburst;
+  if(f==='victorious drill')return d.id==='scoring-zone-sz5-victorious-drill';
+  if(f==='supreme kai ally')return /Personality/.test(d.type)&&personalityCharacter(c)==='supreme kai';
+  if(filter==='card with an energy attack below 6 life cards'){
+    const power=attackPower(c,/Personality/.test(d.type)?'allies':d.type==='Setup'?'noncombat':'hand');
+    const amount=power?.damage.match(/^(\d+) life cards?$/i);
+    return power?.type==='energy'&&!!amount&&Number(amount[1])<6;
+  }
+  if(f==='non-dragon ball')return d.type!=='Dragon Ball';
+  if(f==='freestyle drill')return d.type==='Drill'&&d.style==='Freestyle';
+  if(f==='location'||f==='battleground'||f==='battleground or location')return f.split(' or ').includes(d.type?.toLowerCase());
+  if(/^"?(heroes|villains|saiyan heritage) only"?$/.test(f))return compileCard(c).immediate.some(op=>op.op==='require'&&
+    op.condition===({heroes:'hero',villains:'villain',saiyan:'saiyanHeritage'})[f.replace(/"/g,'').split(' ')[0]]);
   if(/^(?:card|any card)$/.test(f))return d.type!=='Dragon Ball';
   if(/^(?:setup|drill|ally|allies|setups|drills)(?: (?:or|and) (?:setup|drill|ally|allies|setups|drills))*$/.test(f))return /setup/.test(f)&&d.type==='Setup'||/drill/.test(f)&&d.type==='Drill'||/all(?:y|ies)/.test(f)&&/Personality/.test(d.type);
-  if((/^(black|blue|orange|red|namekian|saiyan)(?: (?:physical combat|energy combat|drill|setup|styled))?$/.test(f))) {const [s,...rest]=f.split(' ');return d.style?.toLowerCase()===s&&(!rest.length||rest[0]==='styled'||d.type?.toLowerCase()===rest.join(' '));}
+  if((/^(black|blue|orange|red|namekian|saiyan)(?: (?:physical combat|energy combat|drills?|setup|styled))?$/.test(f))) {const [s,...rest]=f.split(' ');return d.style?.toLowerCase()===s&&(!rest.length||rest[0]==='styled'||d.type?.toLowerCase()===rest.join(' ').replace(/drills$/,'drill'));}
   if(/^level \d+ ally$/.test(f))return /Personality/.test(d.type)&&personalityMetadata(c).level===Number(f.match(/\d+/)[0]);
   if(f==='dragon ball')return d.type==='Dragon Ball';
   if(['physical combat','energy combat','event','combat','setup','drill'].includes(f))return d.type?.toLowerCase()===f;
@@ -104,7 +142,12 @@ export function takeAllyControl(g,seat,c) {
   const p=g.players[seat];p.tablePowers||={};p.tablePowers.allyControl={combat:g.combatId??g.turnNumber,uid:c.uid};
   note(g,{owner:seat,source:source(c,'allies')},'Takes control of Combat.');
 }
-export function validateCardPlacement(g,seat,c){for(const op of compileCard(c).immediate.filter(x=>x.op==='require'))require(condition(g,seat,op.condition)!==false,'This card requires: '+op.text);}
+export function validateCardPlacement(g,seat,c){
+  const program=compileCard(c);
+  if(program.unique)require(!g.players[seat].zones[cardPlayPlan(c).to].some(x=>x.id===c.id&&x.uid!==c.uid),'Only one copy of '+cardName(c)+' may be in play.');
+  if(program.attachesTo&&program.attachesTo!=='mp')require(g.players[seat].zones.drills.some(d=>d.id===program.attachesTo&&!d.faceDown),'Play '+cardName({id:program.attachesTo})+' first.');
+  for(const op of program.immediate.filter(x=>x.op==='require'))require(condition(g,seat,op.condition)!==false,'This card requires: '+op.text);
+}
 export function validateCardUse(g,seat,c,zone,{defense=false,attackType='',preview=false}={}) {
   if (zone === 'mastery') require(activeMastery(g,seat), 'This Mastery is currently disabled by a card effect.');
   const p=g.players[seat], program=compileCard(c);
@@ -148,6 +191,8 @@ export function cardPowerPlan(g,seat,c,zone) {
   const u=g.players[seat].cardEffects?.uses?.[c.uid];
   if(!reason&&['mp','allies','drills'].includes(zone)&&u?.period===period(g,program.limit)&&u.count>=program.uses)reason='Already used this '+program.limit+'.';
   if(!reason)reason=setupCostReason(g,seat,setupUseCost(g,seat,c,zone));
+  if(!reason&&program.immediate.some(op=>op.cost&&op.from==='table'&&targetsForMove(g,{owner:seat,source:c},op).length<op.amount))
+    reason='No eligible Setup or Drill to pay the cost.';
   if(!reason&&zone==='allies')reason=allyControlPlan(g,seat,c);
   if(active&&!/^(?:Physical|Energy) attack/i.test(program.rules)&&!/(?:^|\. )(?:Focused |Unstoppable )?(?:Physical|Energy) attack/i.test(program.rules))actions.push({key:'card',label:zone==='allies'?'Use Ally power':zone==='noncombat'?'Use Setup':'Use card power',reason,previousUse:c.lastPowerVersion||0});
   if(zone==='allies'&&controlledPersonality(g,seat).uid!==c.uid)actions.push({key:'control',label:'Take control of Combat',reason:allyControlPlan(g,seat,c),previousUse:c.lastPowerVersion||0});
@@ -170,15 +215,54 @@ export function activateCardPower(g,seat,a) {
   queueCardEffects(g,seat,c,a.from,'immediate',{cleanup:a.from==='noncombat',consume:true});drainPowers(g);
 }
 export function queueCardEffects(g,owner,c,zone,phase='immediate',context={}) {
-  const program=compileCard(c),ops=structuredClone((program[phase]||[]).filter(op=>!op.entryRole||(/attacker|active player/.test(op.entryRole)?owner===g.turn:owner!==g.turn)).filter(op=>!op.ownTurn||owner===g.turn));
+  const program=compileCard(c),ops=structuredClone((program[phase]||[]).filter(op=>!op.entryRole||
+    (/attacker|active player/.test(op.entryRole)?owner===g.turn:owner!==g.turn)||
+    op.defendingMP&&personalityCharacter(mp(g.players[owner]))===op.defendingMP).filter(op=>!op.ownTurn||owner===g.turn));
   if(context.attack&&program.empower.length){const costs=ops.filter(x=>['fixedLifeCost','lifeCost'].includes(x.op));for(const op of costs)ops.splice(ops.indexOf(op),1);ops.unshift(...costs,{op:'empower',choices:program.empower});}
-  if(context.attack && program.hit.length && swordTitle(c) && activeDrills(g,owner,gohanSwordplay).length)
-    ops.push({op:'swordplay'});
+  if(context.attack){
+    const effects=g.players[owner].cardEffects;
+    const nextRed=effects?.nextRedHit && cardData(c).style==='Red';
+    if(nextRed)delete effects.nextRedHit;
+    const earlyAnger=effects?.earlyAnger===period(g,'combat');
+    const swordplay=swordAttack(g,g.pendingAttack,c)&&activeDrills(g,owner,gohanSwordplay).length>0;
+    if(program.hit.length&&(nextRed||earlyAnger||swordplay))
+      ops.push({op:'hitTiming',nextRed,earlyAnger,swordplay});
+  }
   if(context.optional&&!ops.length)return;
   if(context.optional)ops.unshift(...structuredClone(program.immediate.filter(x=>x.op==='require')));
   if(context.cleanup)ops.push({op:'cleanup'});
   if(context.optional){const chosen=ops.splice(0);ops.push({op:'optional',setupUse:zone==='noncombat',text:'Use '+cardName(c)+' now?',ops:chosen});}
   if(ops.length||context.consume)enqueuePower(g,{kind:'cardEffect',key:'card-effect',owner,source:source(c,zone),ops,pc:0,context,consume:!!context.consume});
+  if(phase==='immediate'&&(context.attack||context.consume||context.cleanup))queueNamedUse(g,owner,c);
+}
+
+function queueNamedUse(g,owner,card){
+  const actor=controlledPersonality(g,owner);
+  const filter=faceUp(g,actor)&&compileCard(actor).onNamedUse;
+  if(!filter||card.uid===actor.uid||!matches(card,filter))return;
+  enqueuePower(g,{kind:'cardEffect',owner,source:source(actor,'mp'),ops:[
+    {op:'move',from:'discard',target:'self',to:'deck',filter,choose:true,amount:1,shuffle:true}
+  ]});
+}
+
+export function afterDefenderDraw(g,seat){
+  if(g.phase!=='Combat'||seat===g.turn||g.combatStarted)return;
+  const p=g.players[seat];
+  const actor=controlledPersonality(g,seat);
+  const c=[actor,...p.zones.allies.filter(a=>a.helpTurn===g.turnNumber)].find(c=>faceUp(g,c)&&compileCard(c).afterDefenderDraw);
+  if(!c||c.helpDraw===g.turnNumber)return;
+  c.helpDraw=g.turnNumber;
+  queueCardEffects(g,seat,c,c.uid===mp(p).uid?'mp':'allies','afterDefenderDraw');
+  drainPowers(g);
+}
+
+export function checkAttachments(g){
+  for(const [seat,p] of g.players.entries())for(const c of [...p.zones.noncombat]){
+    if(c.id!==flightTraining)continue;
+    if(!c.attachedTo)c.attachedTo=p.zones.drills.find(d=>d.id===compileCard(c).attachesTo&&!d.faceDown)?.uid;
+    if(!p.zones.drills.some(d=>d.uid===c.attachedTo))
+      moveForPower(g,{owner:seat,source:source(c,'noncombat')},seat,'noncombat','discard',c);
+  }
 }
 export function finishCardUse(g,job) {
   const zone=location(g,job.owner,job.source.uid),c=zone&&find(g,job.owner,zone,job.source.uid),plan=cardPlayPlan(c);
@@ -200,7 +284,8 @@ export function finishCardUse(g,job) {
 function targetsForMove(g,job,op) {
   return seats(job.owner,op.target).flatMap(seat=>{
     const p=g.players[seat],zones=op.from==='table'?['noncombat','drills','allies']:[op.from];
-    return zones.flatMap(zone=>p.zones[zone].filter(c=>c.uid!==job.source.uid||!['discard','removed'].includes(zone)).map(c=>({seat,zone,c})).filter(x=>!op.filter||matches(x.c,op.filter)));
+    return zones.flatMap(zone=>op.cost&&zone==='drills'&&op.to==='discard'&&protectedDrills(g,seat)?[]:
+      p.zones[zone].filter(c=>c.uid!==job.source.uid||!['discard','removed'].includes(zone)).map(c=>({seat,zone,c})).filter(x=>!op.filter||matches(x.c,op.filter)));
   });
 }
 function performMove(g,job,op,key) {
@@ -227,12 +312,12 @@ function performMove(g,job,op,key) {
   if(op.shuffle)shuffle(g,job.owner);
   return true;
 }
-function searchPlayZone(g,owner,c) {
+function searchPlayZone(g,owner,c,op={}) {
   const to=cardPlayPlan(c)?.to;
   if(!['noncombat','drills','allies','dragonballs','location'].includes(to))return null;
   if(to==='dragonballs'&&g.players.some(p=>p.zones.dragonballs.some(b=>dragonBallKey(cardName(b))===dragonBallKey(cardName(c)))))return null;
   try {
-    validateTablePlay(g,owner,c,to);
+    validateTablePlay(g,owner,c,to,op);
     validateCardPlacement(g,owner,c);
     return to;
   } catch {return null;}
@@ -243,11 +328,11 @@ function searchCards(g,job,op,key) {
   const pool=op.top ? zone.slice(0,op.top) : zone;
   if(pool.some(c=>matches(c,op.filter)===null))
     return manualChoice(g,job,key,'Search '+op.from+' for '+op.filter+' and place in '+op.to+'. Shuffle after searching your Life Deck.');
-  const candidates=pool.filter(c=>matches(c,op.filter)&&(op.to!=='play'||searchPlayZone(g,job.owner,c)));
+  const candidates=pool.filter(c=>matches(c,op.filter)&&(op.to!=='play'||searchPlayZone(g,job.owner,c,op)));
   const prompt=op.top ? 'Choose a '+op.filter+' from the top '+op.top+' cards of your Life Deck.' : 'Choose '+op.filter+'.';
   const selected=pick(g,job,key,prompt,candidates,{min:op.optional?0:Math.min(op.amount,candidates.length),max:op.amount});
   if(selected===null)return false;
-  if(op.top&&!selected.length)note(g,job,'No matching card in the top '+pool.length+' cards. Shuffled the Life Deck.');
+  if(op.top&&!selected.length)note(g,job,'No eligible card in the top '+pool.length+' cards.'+(op.order?'':' Shuffled the Life Deck.'));
   for(const c of selected) {
     let to=op.to;
     // Keep the chosen card in the private search until its destination is settled.
@@ -260,30 +345,164 @@ function searchCards(g,job,op,key) {
     }
     const play=to==='play';
     if(play)to=cardPlayPlan(c).to;
-    validateTablePlay(g,job.owner,c,to);
-    if(op.from==='deck'&&to==='hand')event(g,job).revealed=cardOptions([c])[0].card;
+    validateTablePlay(g,job.owner,c,to,op);
+    if((op.from==='deck'||op.reveal)&&to==='hand')event(g,job).revealed=cardOptions([c])[0].card;
     note(g,job,'Found '+cardName(c)+'.');
     moveForPower(g,job,job.owner,op.from,to,c);
     if(play) {
       if(to==='allies')c.stages=Math.min(3,c.maxStages||10);
+      if(op.supremeKai&&to==='allies'){
+        c.stages=c.maxStages||10;
+        c.helpTurn=g.turnNumber;
+        queueCardEffects(g,job.owner,c,'allies','entry',{optional:true});
+      }
+      if(op.control&&to==='allies'){
+        const player=g.players[job.owner];
+        c.stages=c.maxStages||10;
+        player.tablePowers||={};
+        player.tablePowers.allyControl={uid:c.uid,combat:period(g,'combat'),forced:true};
+        queueCardEffects(g,job.owner,c,'allies','entry',{optional:true});
+      }
       if(to==='dragonballs')dragonBallPlayed(g,job.owner,c);
       if(['noncombat','drills','allies'].includes(to))queuePassiveTriggers(g,job.owner,'onPlay',{playedCard:c});
     }
   }
-  if(op.from==='deck')shuffle(g,job.owner);
+  if(op.order)job.ops.splice(job.pc+1,0,{op:'orderDeck',amount:pool.length-selected.length,bottom:op.order==='bottom'});
+  else if(op.from==='deck')shuffle(g,job.owner);
   return true;
 }
 
+function orderDeck(g,job,op,key,seat){
+  const deck=g.players[seat].zones.deck,cards=deck.slice(0,op.allyCount?g.players[seat].zones.allies.length:op.amount);
+  if(!cards.length)return true;
+  if(op.chooseEnd){
+    const end=choose(g,job,key+'End','Where should these cards go? '+cards.map(cardName).join(', '),[
+      {value:'top',label:'On top'},{value:'bottom',label:'On the bottom'}]);
+    if(end===null)return false;
+    op.bottom=end[0]==='bottom';
+  }
+  const destination=op.bottom?'bottom':'top';
+  const ordered=pick(g,job,key,'Select cards in order for the '+destination+' of '+(seat===job.owner?'your':'your opponent’s')+
+    ' Life Deck, top card first.',cards,{min:cards.length,max:cards.length,ordered:true});
+  if(ordered===null)return false;
+  deck.splice(0,cards.length);
+  if(op.bottom)deck.push(...ordered);else deck.unshift(...ordered);
+  note(g,job,'Ordered '+ordered.length+' cards on the '+destination+' of the Life Deck.');
+  return true;
+}
+
+// Recheck each placement against the board left by the preceding choice.
+function revealPermanents(g,job,op,key) {
+  const cards=g.players[job.owner].zones.deck.slice(0,op.amount);
+  once(job,'revealed',()=>note(g,job,'Revealed '+cards.map(cardName).join(', ')+'.'));
+  const eligible=cards.filter(c=>['noncombat','drills'].includes(searchPlayZone(g,job.owner,c)));
+  const selected=pick(g,job,key,'Choose a revealed Setup or Drill to play, or continue to shuffle the rest.',eligible,{min:0,max:1});
+  if(selected===null)return false;
+  if(!selected.length)shuffle(g,job.owner);
+  else {
+    const c=selected[0];
+    moveForPower(g,job,job.owner,'deck',cardPlayPlan(c).to,c);
+    queuePassiveTriggers(g,job.owner,'onPlay',{playedCard:c});
+    job.ops.splice(job.pc+1,0,{...op,amount:cards.length-1});
+  }
+  return true;
+}
+
+function chooseAllyInsteadOfDraw(g,job,op,key){
+  const owner=job.owner,z=g.players[owner].zones;
+  delete g.defenderDraw;
+  once(job,'replacedDraw',()=>note(g,job,'Replaced the defender draw with an Ally search.'));
+  const options=['deck','discard'].flatMap(zone=>z[zone].filter(c=>/Personality/.test(cardData(c).type)&&
+    searchPlayZone(g,owner,c,{extraLevel:1})==='allies').map(c=>({
+      ...cardOptions([c])[0],label:cardName(c)+(zone==='deck'?' · Life Deck':' · Discard pile'),value:zone+':'+c.uid
+    })));
+  const choice=choose(g,job,key,'Choose an Ally to play at its highest stage ('+op.amount+' left), or continue to finish.',options,{min:0,max:1});
+  if(choice===null)return false;
+  if(choice.length){
+    const [zone,uid]=choice[0].split(':'),c=find(g,owner,zone,uid);
+    moveForPower(g,job,owner,zone,'allies',c);
+    c.stages=c.maxStages||10;
+    queuePassiveTriggers(g,owner,'onPlay',{playedCard:c});
+    if(op.amount>1){
+      job.ops.splice(job.pc+1,0,{...op,amount:op.amount-1});
+      return true;
+    }
+  }
+  shuffle(g,owner);
+  return true;
+}
+
+function nameAndSearch(g,job,key,setAside){
+  const owner=setAside?job.owner:1-job.owner;
+  const eligible=catalog.filter(c=>setAside?['Drill','Setup'].includes(c.type):c.style&&c.style!=='Freestyle');
+  const names=[...new Set(eligible.map(c=>c.name))].sort().map(label=>({label,value:label}));
+  const named=choose(g,job,key,setAside?'Name a Setup or Drill to set aside.':'Name a Styled card.',names);
+  if(named===null)return false;
+  once(job,key+'Named',()=>note(g,job,'Named '+named[0]+'.'));
+  const deck=g.players[owner].zones.deck;
+  const found=pick(g,job,key+'Copy','Search for '+named[0]+'.',deck.filter(c=>cardName(c)===named[0]),{seat:owner});
+  if(found===null)return false;
+  for(const c of found){
+    if(setAside){
+      deck.splice(deck.indexOf(c),1);
+      (state(g.players[owner]).setAside||=[]).push({card:c,source:job.source});
+      note(g,job,'Set aside '+cardName(c)+' until the end of the turn.');
+    }else moveForPower(g,job,owner,'deck','discard',c);
+  }
+  shuffle(g,owner);
+  return true;
+}
+
+function angerHit(op){
+  if(op.op==='if'||op.op==='optional')return op.ops.length>0&&op.ops.every(angerHit);
+  if(op.op==='angerSet')return op.target==='opponent'&&op.amount===0;
+  if(op.op==='angerCount')return op.amount>0;
+  return ['anger','angerChoice'].includes(op.op)&&
+    (op.target==='opponent'?(op.sign??op.amount)<0:(op.sign??op.amount)>0);
+}
 function hitEffects(c,attack) {
-  return structuredClone(compileCard(c).hit.filter(op=>attack.empowerIndex===undefined||op.index<attack.empowerIndex));
+  return structuredClone(compileCard(c).hit.filter(op=>
+    (attack.empowerIndex===undefined||op.index<attack.empowerIndex)&&!(attack.earlyAnger&&angerHit(op))));
+}
+function timeHitEffects(g,job,op){
+  const attack=g.pendingAttack;
+  require(attack?.uid===job.source.uid,'This attack changed.');
+  const hit=hitEffects(job.source,attack);
+  if(!hit.length)return true;
+  const anger=op.earlyAnger?hit.filter(angerHit):[];
+  let source=op.nextRed?'Red Tooth Removal':'';
+  if(!source&&op.swordplay&&anger.length<hit.length){
+    const timing=choose(g,job,'swordplay','Gohan’s Swordplay Drill — use this HIT effect before defense as a secondary effect?',[
+      {value:'yes',label:'Use before defense'},{value:'no',label:'Wait for a hit'}
+    ]);
+    if(timing===null)return false;
+    if(timing[0]==='yes')source='Gohan’s Swordplay Drill';
+  }
+  if(source){
+    attack.hitAsSecondary=true;
+    job.ops.splice(job.pc+1,0,...hit);
+    note(g,job,'Used the HIT effect before defense with '+source+'.');
+  }else if(anger.length){
+    attack.earlyAnger=true;
+    job.ops.splice(job.pc+1,0,...anger);
+    note(g,job,'Applied the anger effect before defense with Red Torso Chop.');
+  }
+  return true;
 }
 
 export function runCardEffectJob(g,job) {
   const p=g.players[job.owner];job.pc||=0;
+  // Another entry power can discard or blank this Setup before its turn.
+  if(!job.pc&&job.context.optional&&job.source.zone==='noncombat'){
+    const c=find(g,job.owner,'noncombat',job.source.uid);
+    if(!c||!faceUp(g,c))return true;
+  }
   while(job.pc<job.ops.length) {
     const op=job.ops[job.pc],key='op'+job.pc,seat=['opponent','opponentPerformer'].includes(op.target)?1-job.owner:job.owner;
     if(op.op==='manual'){if(!manualChoice(g,job,key,op.text))return false;note(g,job,'Resolved printed exception on the table.');}
     else if(op.op==='optional') {
+      if(op.minimumDiscard&&p.zones.discard.length<op.minimumDiscard||
+          op.requiresPermanent&&!targetsForMove(g,job,op.ops[0]).length){job.pc++;continue;}
       const cost=op.setupUse?setupUseCost(g,job.owner,job.source,job.source.zone):0;
       if(!setupCostReason(g,job.owner,cost)){
         const r=choose(g,job,key,op.text,[{value:'yes',label:'Use effect'},{value:'no',label:'Skip'}]);if(r===null)return false;
@@ -328,20 +547,54 @@ export function runCardEffectJob(g,job) {
       } else gainStages(g,job,seat,op.amount||0,{full:op.full,ally:target===mp(g.players[seat])?null:target});
     } else if(op.op==='move') {if(!performMove(g,job,op,key))return false;}
     else if(op.op==='search') {if(!searchCards(g,job,op,key))return false;}
-    else if(op.op==='swordplay') {
-      const attack=g.pendingAttack;
-      require(attack?.uid===job.source.uid,'This attack changed.');
-      const hit=hitEffects(job.source,attack);
-      if(hit.length) {
-        const timing=choose(g,job,'swordplay','Gohan’s Swordplay Drill — use this HIT effect before defense as a secondary effect?',[
-          {value:'yes',label:'Use before defense'},{value:'no',label:'Wait for a hit'}
-        ]);
-        if(timing===null)return false;
-        if(timing[0]==='yes') {
-          attack.hitAsSecondary=true;
-          job.ops.splice(job.pc+1,0,...hit);
-          note(g,job,'Used the HIT effect before defense with Gohan’s Swordplay Drill.');
-        }
+    else if(op.op==='orderDeck') {if(!orderDeck(g,job,op,key,seat))return false;}
+    else if(op.op==='revealPermanents') {if(!revealPermanents(g,job,op,key))return false;}
+    else if(op.op==='replaceDrawWithAllies') {if(!chooseAllyInsteadOfDraw(g,job,op,key))return false;}
+    else if(op.op==='inspectDeck'){
+      const cards=g.players[seat].zones.deck.slice(0,op.amount);
+      if(cards.length&&choose(g,job,key,'Top cards in order. Continue to leave them in place.',cardOptions(cards),{min:0,max:0})===null)return false;
+    }else if(op.op==='revealDraw'){
+      const [card]=drawCards(g,job,seat,1);
+      if(card){
+        event(g,job).revealed=cardOptions([card])[0].card;
+        note(g,job,'Revealed '+cardName(card)+'.');
+        if(matches(card,op.filter))job.ops.splice(job.pc+1,0,...op.ops);
+      }
+    }else if(op.op==='discardForName'){
+      const choice=pick(g,job,key,'Discard a card. A Gohan Named card lets you name a Styled card.',p.zones.hand);
+      if(choice===null)return false;
+      if(choice[0]){
+        moveForPower(g,job,job.owner,'hand','discard',choice[0]);
+        if(matches(choice[0],'Gohan Named card'))job.ops.splice(job.pc+1,0,{op:'nameStyled'});
+      }
+    }else if(op.op==='nameStyled'||op.op==='setAside'){
+      if(!nameAndSearch(g,job,key,op.op==='setAside'))return false;
+    }else if(op.op==='returnAlly'){
+      const ally=find(g,job.owner,'allies',job.source.uid);
+      if(ally){
+        moveForPower(g,job,job.owner,'allies','deck',ally);
+        shuffle(g,job.owner);
+      }
+    }else if(op.op==='redrawHand'){
+      const hand=[...p.zones.hand];
+      for(const c of hand)moveForPower(g,job,job.owner,'hand','deck',c);
+      shuffle(g,job.owner);
+      drawCards(g,job,job.owner,hand.length);
+    }
+    else if(op.op==='hitTiming'||op.op==='swordplay') {
+      if(!timeHitEffects(g,job,op.op==='swordplay'?{swordplay:true}:op))return false;
+    } else if(op.op==='combatRule') {
+      state(p)[op.rule]=period(g,'combat');
+      note(g,job,op.rule==='earlyAnger'?'Anger HIT effects resolve before defense this Combat.':'Red attacks from hand gain Sword this Combat.');
+    } else if(op.op==='payForEarlyHit'){
+      if(p.zones.senseiDeck.length>=op.amount){
+        const cost=pick(g,job,key,'Banish 5 Sensei Deck cards for the next Red attack’s HIT effects.',p.zones.senseiDeck,{min:op.amount,max:op.amount});
+        if(cost===null)return false;
+        for(const c of cost)moveForPower(g,job,job.owner,'senseiDeck','removed',c);
+        state(p).nextRedHit=true;
+        note(g,job,'The next Red attack uses its HIT effects before defense.');
+      }else{
+        note(g,job,'Fewer than 5 Sensei Deck cards. The next attack is unchanged.');
       }
     } else if(op.op==='branch') {
       const r=choose(g,job,key,op.text,op.options.map((x,i)=>({value:String(i),label:x.label})));if(r===null)return false;
@@ -489,16 +742,31 @@ export function cardPhaseTriggers(g,previous) {
       delete p.cardEffects.floatingStops;
       delete p.cardEffects.shieldsDisabled;
       delete p.cardEffects.shieldUses;
+      delete p.cardEffects.redSword;
+      delete p.cardEffects.earlyAnger;
     }
   }
   if(which==='entry'){const defender=g.players[1-g.turn];for(const c of defender.zones.dragonballs){const f=defender.cardEffects?.floating?.[c.uid];if(f?.skipCombat){delete f.skipCombat;g.phase='Discard';delete g.combatActor;g.powerQueue=[];delete g.pendingPower;note(g,{owner:1-g.turn,source:source(c,'dragonballs')},'Skipped the declared Combat.');return;}}}
   for(const seat of [g.turn,1-g.turn]) {
     const p=g.players[seat];
+    if(which==='endCombat')for(const c of p.zones.allies){
+      if(c.helpTurn!==g.turnNumber)continue;
+      delete c.helpTurn;
+      enqueuePower(g,{kind:'cardEffect',owner:seat,source:source(c,'allies'),ops:[
+        {op:'optional',text:'Shuffle Supreme Kai back into the Life Deck?',ops:[{op:'returnAlly'}]}
+      ]});
+    }
+    if(which==='entry')for(const player of g.players)for(const c of player.zones.location) {
+      if(faceUp(g,c)&&(seat===g.turn||compileCard(c).entryPlayers!=='attacker'))
+        queueCardEffects(g,seat,c,'location','entry');
+    }
     for(const [zone,cards] of [['mp',[mp(p)]],['noncombat',p.zones.noncombat],['drills',p.zones.drills],['dragonballs',p.zones.dragonballs]])for(const c of cards.filter(c=>c&&!c.faceDown)) {
       if(c.blankTurn===g.turnNumber||zone==='dragonballs'&&c.ballPowerActive===false)continue;
       const program=compileCard(c);if(which==='turnStart'&&program.ownTurn&&seat!==g.turn)continue;
       if(program[which].length){
-        if(zone==='noncombat')queueCardEffects(g,seat,c,zone,which,{optional:true,cleanup:true});
+        if(c.id===flightTraining){
+          if(p.zones.drills.some(d=>d.uid===c.attachedTo&&faceUp(g,d)))queueCardEffects(g,seat,c,zone,which);
+        }else if(zone==='noncombat')queueCardEffects(g,seat,c,zone,which,{optional:true,cleanup:true});
         else queueCardEffects(g,seat,c,zone,which);
       }
       if(zone==='dragonballs')for(const copied of ballPowers(g,seat).filter(x=>x.card.uid===c.uid&&x.id!==c.id)){const prog=dragonBallEffects[copied.id];if(prog?.[which]?.length&&(!prog.ownTurn||seat===g.turn))enqueuePower(g,{kind:'cardEffect',key:'card-effect',owner:seat,source:source(c,zone),ops:structuredClone(prog[which]),context:{}});}
@@ -506,6 +774,7 @@ export function cardPhaseTriggers(g,previous) {
   }
 }
 export function supportedConstant(text) {
+  if(['All attacks deal +2 stages','Your Allies gain +2 PUR'].includes(text))return true;
   if (['Your attacks with "Sword" in the title deal +2 stages of damage',
        'You may use HIT effects on cards with "Sword" in the title as secondary effects',
        'Your attacks with "Sword" in the title do +2 life cards',
@@ -517,11 +786,15 @@ export function cardDamageModifiers(g,attack,card={id:attack.cardId}) {
   const p=g.players[attack.owner],mods=p.cardEffects?.modifiers||[];
   const active=mods.filter(x=>(x.duration==='turn'?x.turn===g.turnNumber:x.combat===(g.combatId??g.turnNumber))&&(!x.attackType||x.attackType===attack.type)&&(!x.next||x.afterAttack!==(attack.effectId||attack.version)));
   const out={stages:0,life:attack.empower||0,notes:attack.empower?['Empower +'+attack.empower+' life cards']:[]};
-  if(swordTitle(card)) {
+  if(g.players.some(x=>x.zones.location.some(c=>c.id===treeOfMight&&faceUp(g,c)))){
+    out.stages+=2;out.notes.push('Tree of Might: +2 stages');
+  }
+  if(swordAttack(g,attack,card)) {
     for(const [id,unit,label] of [[gohanSwordplay,'stages','stages'],[trunksSwordplay,'life','life cards']]) {
       const bonus=2*activeDrills(g,attack.owner,id).length;
       if(bonus){out[unit]+=bonus;out.notes.push(cardName({id})+': +'+bonus+' '+label);}
     }
+    if(hasSwordOfTrunks(g,attack,card)){out.life+=3;out.notes.push('The Sword of Trunks: +3 life cards');}
   }
   if(attack.type==='physical'&&ballEffect(g,attack.owner,'physical3')){out.stages+=3;out.notes.push('Alternate Dende Dragon Ball 2: +3 stages');}
   const crackedStages=4*ballEffectCount(g,attack.owner,'attackStages4');
@@ -532,6 +805,7 @@ export function cardDamageModifiers(g,attack,card={id:attack.cardId}) {
 export function cardPurBonus(g,seat,personality=mp(g.players[seat])) {
   const p=g.players[seat];let value=0;
   if(personalityCharacter(personality)==='trunks')value+=activeDrills(g,seat,trunksSwordplay).length;
+  if(p.zones.allies.some(c=>c.uid===personality.uid))value+=2*activeDrills(g,seat,'shadow-dragon-138-orange-waiting-drill').length;
   for(const c of [...p.zones.drills,...p.zones.dragonballs].filter(c=>!c.faceDown&&c.blankTurn!==g.turnNumber&&c.ballPowerActive!==false))for(const x of compileCard(c).constants){const m=x.text.match(/^(?:Your PUR|Your Main Personality's PUR) is \+(\d+)$/i);if(m&&(!/Main Personality/i.test(x.text)||personality.uid===mp(p).uid))value+=Number(m[1]);}
   if (personality.uid === mp(p).uid && activeMastery(g,seat) === 'shadow-dragon-177-blue-amplified-mastery') value += 3;
   const opponent = g.players[1-seat];
@@ -545,6 +819,7 @@ export function cardPurBonus(g,seat,personality=mp(g.players[seat])) {
 export function revealedHand(g,seat) {return (g.players[1-seat]?.zones.drills||[]).some(c=>!c.faceDown&&/Your opponents play with their hands revealed/i.test(cardRules(c)));}
 
 export function queuePassiveTriggers(g,seat,phase,attack) {
+  if(phase==='onPlay')queueNamedUse(g,seat,attack.playedCard);
   const p=g.players[seat],cards=[{c:controlledPersonality(g,seat),zone:'mp'},...p.zones.drills.map(c=>({c,zone:'drills'}))];
   for(const {c,zone} of cards.filter(x=>x.c&&!x.c.faceDown&&x.c.blankTurn!==g.turnNumber)) {
     const ops=(compileCard(c)[phase]||[]).filter(x=>!x.triggerAttackType||x.triggerAttackType===attack.type).filter(x=>!x.playFilter||matches(attack.playedCard,x.playFilter));
@@ -568,6 +843,13 @@ export function cardEndTurnPowers(g) {
   }
   for(const owner of [g.turn,1-g.turn]) {
     const p=g.players[owner];
+    for(const {card,source} of p.cardEffects?.setAside||[]){
+      const zone=searchPlayZone(g,owner,card);
+      p.zones[zone||'discard'].push(card);
+      note(g,{owner,source},cardName(card)+(zone?' entered play.':' could not enter play and was discarded.'));
+      if(zone)queuePassiveTriggers(g,owner,'onPlay',{playedCard:card});
+    }
+    if(p.cardEffects)delete p.cardEffects.setAside;
     for(const {c,zone} of [{c:mp(p),zone:'mp'},...p.zones.noncombat.map(c=>({c,zone:'noncombat'})),...p.zones.drills.map(c=>({c,zone:'drills'})),...p.zones.dragonballs.map(c=>({c,zone:'dragonballs'}))])if(c&&!c.faceDown&&c.blankTurn!==g.turnNumber&&c.ballPowerActive!==false){const ops=compileCard(c).endTurn;if(zone==='noncombat'&&ops.length)queueCardEffects(g,owner,c,zone,'endTurn',{optional:true,cleanup:true});else queueCardEffects(g,owner,c,zone,'endTurn');}
   }
 }

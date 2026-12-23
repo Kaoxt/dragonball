@@ -20,11 +20,25 @@ export const defenseShieldRule = /(?:^|\. )(?:Defense Shield: )?(?:When defendin
 export function compileClause(input) {
   let text = normalize(input).replace(/[.]$/,'').trim().replace(/that opponent's/gi,"your opponent's"), m;
   if (!text) return [];
+  if ((m=text.match(/^Look at the top (\d+) cards of (your|your opponent's) Life Deck and return them (?:to the top )?in any order$/i)))
+    return [{op:'orderDeck',amount:Number(m[1]),target:m[2].toLowerCase()==='your'?'self':'opponent'}];
+  if (/^For this Combat, any HIT effects that raise your anger or lower your opponent's anger become secondary effects$/i.test(text))
+    return [{op:'combatRule',rule:'earlyAnger'}];
+  if (/^this Combat your Red attacks from hand gain Sword at the end of their titles while in use$/i.test(text))
+    return [{op:'combatRule',rule:'redSword'}];
+  if (/^Banish 5 cards from your Sensei Deck to make the HIT effects of your next Red attack secondary effects instead$/i.test(text))
+    return [{op:'payForEarlyHit',amount:5}];
+  if (/^advance your MP 1 level$/i.test(text))return [{op:'levelUp'}];
+  if (/^put a Trunks or Kid Trunks Named card from your discard pile into your hand$/i.test(text))
+    return [{op:'search',from:'discard',filter:'Trunks or Kid Trunks Named card',to:'hand',amount:1}];
+  if (/^search your Life Deck for a Dragon Ball and play it$/i.test(text))
+    return [{op:'search',from:'deck',filter:'Dragon Ball',to:'play',amount:1}];
   if (/^For this Combat, you cannot perform a Final Physical Attack, but you may discard a card from your hand to perform a physical attack$/i.test(text)) return [{op:'berserk'}];
   if ((m=text.match(/^Stops? all (?:(physical|energy) )?attacks(?: against you| from an opponent| your opponent performs)? for the (?:rest|remainder) of (?:this )?Combat$/i)))
     return [{op:'floatingStop',attackType:m[1]?.toLowerCase()||''}];
   if (/^Your opponent cannot use Defense Shields for the rest of Combat$/i.test(text)) return [{op:'disableShields'}];
   if (/^Banish all cards in all discard piles$/i.test(text)) return [{op:'move',target:'either',from:'discard',to:'removed',amount:Number.MAX_SAFE_INTEGER}];
+  if (/^Banish your opponent's discard pile$/i.test(text)) return [{op:'move',target:'opponent',from:'discard',to:'removed',amount:Number.MAX_SAFE_INTEGER}];
   if (/^Your opponent discards all their Drills in play$/i.test(text)) return [{op:'move',target:'opponent',from:'drills',to:'discard',amount:Number.MAX_SAFE_INTEGER}];
   if (/^(?:Then )?take the (?:top or bottom|bottom or top) card of your discard pile into your hand$/i.test(text)) {
     return [{op:'branch',text,options:['top','bottom'].map(edge=>({label:'Take the '+edge+' card',ops:[
@@ -127,6 +141,8 @@ export function compileClause(input) {
 }
 
 export function supportedCondition(text) {
+  if (/^(?:your discard pile has more cards than theirs|used by Vegeta or Majin Vegeta|"Namek Dragon Ball 2" is in play)$/i.test(text))return true;
+  if (/^(?:you then have at least \d+ cards in hand|you control \d+ or fewer Dragon Balls|you declared a Red Tokui-Waza|Trunks or Kid Trunks uses this)$/i.test(text))return true;
   return /^(?:hero|villain|(?:saiyan|namekian)Heritage|named:.+|you (?:have |declared )?(?:a )?tokui[- ]waza|your opponent has \d+ or (?:fewer|more) cards in (?:their|his|her) (?:hand|life deck)|(?:you|your opponent) (?:have|has) an ally in play|you have no cards in your hand|your opponent has no cards in their hand|your (?:main personality|mp) is (?:a )?(?:hero|villain|piccolo or nail|piccolo|nail|goku|gohan|vegeta|cell|majin buu)|your opponent's anger is \d+|you (?:have|control) at least \d+ (?:dragon balls|(?:black|blue|red|orange|saiyan|namekian) setups)(?: in play)?)$/i.test(text);
 }
 export function compileCard(card) {
@@ -138,8 +154,9 @@ export function compileCard(card) {
   const sentences=rules.replace(/\(Limit ([^)]*)\)/gi,'Limit $1.').split(/\.\s+(?=[A-Z(])|\n/).map(x=>x.replace(/\.$/,'').trim()).filter(Boolean);
   for(let index=0;index<sentences.length;index++) {
     let text=sentences[index],m;
-    // Trunks, the Swordsman uses the abbreviated wording for stage damage.
-    if(text==='Your physical attacks deal +2 stages')text+=' of damage';
+    // Some printings omit "of damage". Leave conditional replacements intact.
+    if (/^Your (?:physical |energy )?attacks (?:deal|do) \+\d+ (?:stages?|life cards?)$/i.test(text) &&
+        !/^If .+ instead$/i.test(sentences[index+1]||''))text+=' of damage';
     if((m=text.match(/^Empower:? (\d+)$/i))){result.empower.push({amount:Number(m[1]),index});continue;}
     if(/^Use at the end of Combat$/i.test(text)){activationScope=scope='endCombat';trigger={};continue;}
     if(/^Use at the end of (?:any|each) turn$/i.test(text)){activationScope=scope='endTurn';trigger={};continue;}
@@ -171,6 +188,138 @@ export function compileCard(card) {
     if(replacement){result[scope].push({op:'conditional',condition:replacement[1],yes:compileClause(replacement[2]),no:compileClause(text),text:text+'. '+sentences[index+1],index,...trigger});index++;}
     else result[scope].push(...compileClause(text).map(op=>({...op,index,...trigger}))); 
   }
+  // Keep dependent clauses in the same job. A search normally shuffles once,
+  // except when the card explicitly orders the remaining cards.
+  const search=(filter,to='hand',extra={})=>({op:'search',from:'deck',amount:1,filter,to,...extra});
+  switch(d.id){
+    case 'world-games-164-vegeta-the-dark-hero':
+      result.entry=[{op:'move',from:'discard',to:'deck',target:'self',filter:'Vegeta Named cards',amount:3,choose:true,shuffle:true},
+        {op:'anger',target:'opponent',amount:-2}];
+      break;
+    case 'android-053-black-studying-drill':
+      result.entry=[{op:'draw',amount:1},{op:'move',from:'hand',to:'deck',target:'self',choose:true,amount:1}];
+      break;
+    case 'cell-191-goku-earth-s-hero':
+      result.entry=[{op:'revealDraw',filter:'Physical Combat or Energy Combat card',ops:[
+        {op:'move',from:'deck',edge:'top',amount:3,target:'opponent',to:'discard'}]}];
+      break;
+    case 'movie7-m15-gohan':
+      result.entry=[{op:'discardForName'}];
+      break;
+    case 'fusion-092-yamcha-the-amazing':
+      result.entry=[{op:'optional',minimumDiscard:3,text:'Banish 3 discards to recover an energy attack with less than 6 base life damage?',ops:[
+        {op:'move',target:'self',from:'discard',to:'removed',choose:true,cost:true,amount:3},
+        search('card with an energy attack below 6 life cards','hand',{from:'discard'})
+      ]}];
+      break;
+    case 'kid-buu-014-hercule-s-realization':
+      result.entry=[{op:'replaceDrawWithAllies',amount:3,entryRole:'defender'}];
+      break;
+    case 'majin-buu-147-supreme-kai-s-help':
+      result.entry=[search('Supreme Kai Ally','play',{supremeKai:true})];
+      break;
+    case 'babidi-121-supreme-kai-the-mentor':
+      result.immediate=[];
+      result.afterDefenderDraw=[{op:'optional',text:'Shuffle your hand into your Life Deck and draw the same number of cards?',ops:[{op:'redrawHand'}]}];
+      break;
+    case 'majin-buu-064-flight-training':
+      result.immediate=[];
+      result.unique=true;
+      result.attachesTo='babidi-055-gotens-flying-drill';
+      result.entry=[{op:'optional',text:'Search your Life Deck for a card with “Flight” in its title?',ops:[
+        search('card with "Flight" in its title')
+      ]}];
+      break;
+    case 'super-17-054-android-17-empowered':
+      result.entry=result.entry.slice(0,1);
+      result.onNamedUse='Android 17 Named card';
+      break;
+    case 'scoring-zone-sz5-victorious-drill':
+      result.constants=[];
+      result.immediate=[];
+      result.entry=[{op:'anger',target:'opponent',amount:-2},{op:'stages',amount:2,target:'mp'}];
+      result.beforeGame=[{op:'optional',text:'Search for Victorious Drill and put it into play?',ops:[
+        search('Victorious Drill','play')
+      ]}];
+      break;
+    case 'majin-buu-025-orange-spy-drill':
+      result.entry=[{op:'optional',text:'Look at the top 5 cards of the opponent’s Life Deck?',ops:[
+        {op:'inspectDeck',target:'opponent',amount:5}
+      ]}];
+      break;
+    case 'babidi-pre4-namekian-knowledge-drill':
+      result.entry=[{op:'orderDeck',amount:2,chooseEnd:true}];
+      break;
+    case 'shadow-dragon-138-orange-waiting-drill':
+      result.immediate=[];
+      result.entry=result.turnStart=[{op:'orderDeck',allyCount:true}];
+      result.constants=[{text:'Your Allies gain +2 PUR'}];
+      break;
+    case 'shadow-dragon-t1-master-roshi':
+      result.immediate=[];
+      result.entry=result.turnStart=[{op:'orderDeck',amount:8}];
+      break;
+    case 'trunks-091-expectant-trunks':
+      result.entry=[search('Event, Physical Combat, or Energy Combat card','hand',{from:'discard',reveal:true})];
+      break;
+    case 'kid-buu-101-gohan-the-bookworm':
+      result.entry=[search('Gohan Named card','hand',{top:12}),
+        ...compileClause("Banish 3 cards from your opponent's discard pile")];
+      break;
+    case 'majin-buu-081-orange-car-push':
+      result.immediate=[search('Drill','play',{top:4,order:'top',index:3})];
+      break;
+    case 'fusion-097-blue-lunge':
+      result.immediate=[search('Setup or Drill','play',{top:5,order:'bottom'})];
+      break;
+    case 'baby-284-dr-myuu':
+      result.immediate=[{op:'move',from:'table',filter:'Setups or Drills',target:'self',amount:1,choose:true,cost:true,to:'discard'},
+        search('Setup or Drill','play',{top:5})];
+      break;
+    case 'super-17-061-blue-agile-evasion':
+      result.immediate=[{op:'if',condition:'you control at least 3 Dragon Balls',ops:[search('Starburst card','hand',{top:5})]}];
+      break;
+    case 'lost-episodes-op56-trunks':
+      result.entry=[{op:'optional',text:'Search for a Trunks Named card, then discard a random card?',ops:[
+        search('Trunks Named card'),{op:'move',from:'hand',to:'discard',target:'self',amount:1,random:true}
+      ]}];
+      break;
+    case 'movie-8-broly-the-legendary-super-saiyan-007-brolys-evil-drill':
+    case 'movie-8-broly-the-legendary-super-saiyan-022-heroic-drill':
+      result.entry=result.entry.slice(0,1);
+      result.unique=true;
+      if(d.id.endsWith('-brolys-evil-drill'))result.entry[0].defendingMP='broly';
+      break;
+    case 'cosmic-anthology-ca20-tree-of-might':
+      result.immediate=[];
+      result.constants=[{text:'All attacks deal +2 stages'}];
+      result.entry=[{op:'optional',text:'Search your Life Deck for a Freestyle Drill to put into play?',ops:[
+        search('Freestyle Drill','play')
+      ]}];
+      result.entryPlayers='both';
+      break;
+    case 'cell-games-117-chazke-village':
+      result.entry=[{op:'optional',text:'Search for an Ally to put into play at 3 stages?',ops:[search('Ally','play')]}];
+      result.entryPlayers='attacker';
+      break;
+    case 'babidi-p8-outer-space':
+      result.entry=[{op:'optional',minimumDiscard:3,text:'Banish the bottom 3 cards of your discard pile to shuffle the top 2 into your Life Deck?',ops:[
+        {op:'move',target:'self',from:'discard',to:'removed',edge:'bottom',cost:true,amount:3},
+        {op:'move',target:'self',from:'discard',to:'deck',edge:'top',amount:2,shuffle:true}
+      ]}];
+      break;
+    case 'trunks-118-what-was-i-thinking':
+      result.entry=[search('Ally','play',{entryRole:'defender',control:true})];
+      break;
+    case 'irwin-toys-ir20-releasing-the-sword':
+      result.entry=[{op:'revealPermanents',amount:7}];
+      break;
+    case 'movie-9-bojack-unbound-011-the-sword-of-trunks':
+      result.immediate=[];
+      result.unique=true;
+      result.attachesTo='mp';
+      break;
+  }
   // The search, alternative destination and shuffle are one entering-Combat effect.
   if (d.id === 'movie-9-bojack-unbound-003-trunks-the-weaponsmaster') {
     result.entry = [{op:'search', from:'deck', top:8, amount:1, to:'hand',
@@ -196,21 +345,15 @@ export function compileCard(card) {
       result.afterDamaged = [{op:'levelDown',target:'self',atZero:true}];
     }
   }
-  // Caterpy abbreviates the standard physical damage clause on all three levels.
-  if (d.set === 'Cosmic Anthology' && d.celestialFighter && /^Caterpy(?:,|$)/.test(d.name)) {
-    for (const clause of result.constants) {
-      if (/^Your physical attacks deal \+\d+ stages?$/.test(clause.text)) clause.text+=' of damage';
-    }
-  }
   if (d.id === 'cosmic-anthology-ca13-caterpy') result.immediate = [
     {op:'move',target:'self',from:'hand',to:'discard',random:true,cost:true,amount:1},
     {op:'draw',target:'self',amount:1},{op:'anger',target:'self',amount:1}
   ];
-  // Keep the search and delayed placement part of the optional payment.
   if (d.id === 'cosmic-anthology-ca14-caterpy-the-grappler') {
-    const [payment,...followUp] = result.entry;
-    payment.ops.push(...followUp);
-    result.entry = [payment];
+    result.entry=[{op:'optional',requiresPermanent:true,text:'Discard a Setup or Drill to gain 2 anger and set a card aside for the end of the turn?',ops:[
+      {op:'move',from:'table',filter:'Setups or Drills',target:'self',amount:1,choose:true,cost:true,to:'discard'},
+      {op:'anger',target:'self',amount:2},{op:'setAside'}
+    ]}];
   }
   if(!rules)result.immediate=[manual('This card has no recorded gameplay text. Check its printed power.')];
   const warnings=ops=>ops.flatMap(x=>x.op==='manual'?[x.text]:x.condition&&!supportedCondition(x.condition)?[x.text||x.condition]:x.ops?warnings(x.ops):x.yes?[...warnings(x.yes),...warnings(x.no)]:[]);

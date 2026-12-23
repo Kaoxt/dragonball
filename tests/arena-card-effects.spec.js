@@ -257,3 +257,37 @@ test('defender keeps a block, takes the hit, reconnects and blocks the next atta
     expect(run.errors).toEqual([]);
   } finally {await run.close();}
 });
+
+test('Tree of Might offers each seat a private search and the attacker sees the chosen deck order',async({browser,baseURL})=>{
+ const run=await clients(browser,baseURL,g=>{
+  g.phase='Declare';g.turn=1;g.combatDeclared=false;
+  g.players[1].personalities[0]=card('cell-182-android-18');
+  g.players[1].zones.deck[5]=card('majin-buu-065-gohan-s-swordplay-drill');
+  g.players[0].zones.location=[card('cosmic-anthology-ca20-tree-of-might')];
+  g.players[0].zones.deck[6]=card('movie7-m24-trunks-swordplay-drill');
+ });
+ const [defender,attacker]=run.pages;
+ const own=attacker.locator('#power-response'),other=defender.locator('#power-response');
+ try {
+  await attacker.getByRole('button',{name:'Enter Combat',exact:true}).click();
+  await expect(own).toContainText('Tree of Might');
+  await own.getByRole('button',{name:'Skip',exact:true}).click();
+  await expect(own).toContainText('top card first');
+  await expect(other.locator('input')).toHaveCount(0);
+  const boxes=own.getByRole('checkbox');
+  await expect(boxes).toHaveCount(6);
+  for(const i of [5,4,3,2,1,0])await boxes.nth(i).check();
+  await expect(own.locator('[data-order]')).toHaveText(['6.','5.','4.','3.','2.','1.']);
+  await own.getByRole('button',{name:'Confirm Choice',exact:true}).click();
+  await expect(other).toContainText('Tree of Might');
+  await other.getByRole('button',{name:'Use effect',exact:true}).click();
+  await expect(other).toContainText(/Trunks.*Swordplay Drill/);
+  await expect(own.locator('input')).toHaveCount(0);
+  await other.getByRole('radio').check();
+  await other.getByRole('button',{name:'Confirm Choice',exact:true}).click();
+  await expect(own).toBeHidden();
+  expect(run.game.players[0].zones.drills[0].id).toBe('movie7-m24-trunks-swordplay-drill');
+  expect(run.game.players[1].zones.hand[0].id).toBe('majin-buu-065-gohan-s-swordplay-drill');
+  expect(run.errors).toEqual([]);
+ }finally{await run.close();}
+});
