@@ -65,6 +65,7 @@
   html:root[data-site-variant=v3] body.arena-page :is(.filters,.account-auth-card)::before,
   html:root[data-site-variant=v3] body.arena-page :is(.filters,.account-auth-card)::after {content:none}
 
+  html[data-site-variant=v3] body.arena-page .forum-shell .forum-topic-toolbar,
   html[data-site-variant=v3] body.arena-page .forum-shell :is(.forum-section-title,.forum-post-author,.forum-post-bar)::before {
     background:rgb(0 0 0 / 28%);clip-path:none;
   }
