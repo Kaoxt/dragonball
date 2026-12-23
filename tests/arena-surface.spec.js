@@ -71,10 +71,7 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
     await expect(count).toHaveText(/^\d+$/);
     expect(await count.evaluate(el=>getComputedStyle(el).fontFamily)).toContain('Arena Battle Numerals');
   }
-  const lifeDeck = mat.locator('.player-field:not(.opponent) [data-zone=deck]');
-  await expect(lifeDeck.locator('[data-pile-count]')).toBeHidden();
-  await lifeDeck.locator('[data-show-count]').click();
-  await expect(lifeDeck.locator('[data-pile-count]')).toBeVisible();
+  await expect(mat.locator('[data-zone=deck] [data-pile-count]:visible')).toHaveText(['50','47']);
   await page.evaluate(()=>document.fonts.ready);
   expect(await page.evaluate(()=>document.fonts.check('20px "Arena Battle Numerals"'))).toBe(true);
   await expect(page.locator('[id^=arena-level-]')).toHaveCount(0);
@@ -111,6 +108,51 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   expect(await scouter.locator('.scouter-pointer').evaluate(el=>el.getBoundingClientRect().left>el.closest('.card-object').querySelector('img').getBoundingClientRect().right)).toBe(true);
   await page.getByRole('button',{name:'Close enlarged card',exact:true}).click();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});
+
+for(const width of [390,844,1440])test(`phase titles follow the draw and leave controls and Life Deck counts clear at ${width}px`,async({page})=>{
+  await page.setViewportSize({width,height:width===844?390:900});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/arena/');
+  await page.locator('#practice').click();
+  const counts=page.locator('[data-zone=deck] [data-pile-count]:visible');
+  await expect(counts).toHaveText(['50','50']);
+  const notice=page.locator('#arena-phase-notice');
+  await page.clock.install({time:new Date('2026-12-09T11:59:00Z')});
+  await page.clock.pauseAt(new Date('2026-12-09T12:00:00Z'));
+  await page.locator('#start-practice-match').click();
+  await page.clock.runFor(1500);
+  await expect(page.locator('#turn-bar .phase-name')).toHaveText('Planning');
+  await expect(counts).toHaveText(['50','47']);
+  await expect(notice).toBeHidden();
+  await page.clock.runFor(600);
+  await expect(notice).toHaveText('Planning Phase');
+  await expect(notice).toBeVisible();
+  await expect(notice).toHaveCSS('animation-name','none');
+  await expect(notice.locator('.phase-planning')).toBeVisible();
+  await expect(notice.locator('.phase-power')).toBeHidden();
+  const title=await notice.locator('strong').boundingBox();
+  for(const target of [...await counts.all(),page.locator('.turn-commands')]){
+    const box=await target.boundingBox();
+    expect(title.x+title.width<=box.x || box.x+box.width<=title.x ||
+      title.y+title.height<=box.y || box.y+box.height<=title.y).toBe(true);
+  }
+  await page.clock.runFor(1000);
+  await expect(notice).toBeHidden();
+  await page.reload();
+  await expect(page.locator('#turn-bar .phase-name')).toHaveText('Planning');
+  await expect(notice).toBeHidden();
+  await page.emulateMedia({reducedMotion:'no-preference'});
+  await page.locator('#turn-bar button').click();
+  await expect(notice).toBeVisible();
+  await expect(notice).toHaveText('Power Up');
+  await expect(notice.locator('.phase-power')).toBeVisible();
+  await expect(notice.locator('.phase-planning')).toBeHidden();
+  await expect(notice).toHaveCSS('animation-name','phase-stamp');
+  await page.clock.runFor(1000);
+  await expect(notice).toBeHidden();
+  await expect(page.locator('#turn-bar .phase-name')).toHaveText('Declare');
+  await expect(counts).toHaveText(['50','47']);
 });
 
 test('desktop hover, fine wheel, keyboard and large hands stay responsive without playing cards',async({page})=>{
