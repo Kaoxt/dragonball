@@ -170,6 +170,33 @@ test('posting, replies, likes, follows, profile, mentions and notification owner
  const member=await f.forum(null,null,{view:'member',id:b.memberId});assert.equal(member.data.member.author,'Vegeta fan');assert.equal(member.data.member.reply_count,1);
  assert.equal((await f.auth('bob','profile',{displayName:'Bad avatar',avatarUrl:'javascript:alert(1)'})).status,400);
 });
+test('only authorized staff edits can hide the note and the next normal edit restores it',async()=>{
+ const f=await fixture();
+ for(const who of ['owner','helper','author'])await f.register(who);
+ await f.auth('owner','claim-owner',{code:'test-owner-code'});
+ f.env.DB.prepare("UPDATE auth_accounts SET role='moderator' WHERE username='helper'").run();
+ const id=(await f.forum('author',topic)).data.id;
+ const replyId=(await f.forum('helper',{action:'reply',id,body:'First reply'})).data.id;
+ const edit={action:'topicEdit',id,title:'Title correction',body:'Corrected text',hideEdit:true};
+ const replyEdit={action:'replyEdit',id:replyId,body:'A corrected reply',hideEdit:true};
+ assert.equal((await f.forum('author',edit)).status,403);
+ assert.equal((await f.forum('helper',edit)).status,403);
+ assert.equal((await f.forum('owner',edit)).status,200);
+ assert.equal((await f.forum('helper',replyEdit)).status,200);
+ const detail=async who=>(await f.forum(who,null,{view:'topic',id})).data;
+ const {topic:post,replies,isStaff}=await detail('helper');
+ assert.equal(isStaff,true);
+ assert.equal((await detail('author')).isStaff,false);
+ for(const item of [post,replies[0]]){
+   assert.equal(item.edit_hidden,1);
+   assert.ok(Date.parse(item.edited_at));
+ }
+ assert.equal((await f.forum('author',{...edit,hideEdit:false})).status,200);
+ assert.equal((await detail(null)).topic.edit_hidden,0);
+ f.env.DB.prepare("UPDATE forum_members SET banned=1 WHERE author='helper'").run();
+ assert.equal((await detail('helper')).isStaff,false);
+ assert.equal((await f.forum('helper',replyEdit)).status,403);
+});
 test('member ownership, 24-hour editing, admin-only delete, moderation and locked replies',async()=>{
  const f=await fixture();await f.register('alice');await f.register('bob');await f.register('owner');await f.auth('owner','claim-owner',{code:'test-owner-code'});
  assert.equal((await f.forum('alice',{...topic,categoryId:4})).status,403);
@@ -292,6 +319,69 @@ test('private messages require login, isolate conversations, and mark only recei
  assert.equal((await f.forum('charlie',{action:'messageSend',member:a,body:'Blocked'})).status,403);
  assert.equal((await f.forum('alice',{action:'messageSend',member:b,body:'Bad origin'},{},'https://evil.test')).status,403);
 });
+test('following a forum notifies members of new topics and respects read state and unfollow',async()=>{
+ const f=await fixture();
+ for(const name of ['alice','bob','carol'])await f.register(name);
+ const follow=(name,following=true)=>f.forum(name,{action:'categoryFollow',id:1,following});
+ const inbox=async name=>(await f.forum(name,null,{view:'notifications'})).data;
+ const alerts=async name=>(await f.forum(name,null,{view:'alerts'})).data.notifications;
+ await f.forum('alice',topic);
+ await follow('alice');await follow('bob');await follow('bob');
+ await f.forum('alice',{...topic,categoryId:2});
+ assert.equal(await alerts('bob'),0);
+ const {data:{id}}=await f.forum('alice',topic);
+ assert.equal(await alerts('alice'),0);
+ assert.equal(await alerts('carol'),0);
+ assert.equal(await alerts('bob'),1);
+ const notices=await inbox('bob');
+ assert.equal(notices.unreadCount,1);
+ const [notice]=notices.notifications;
+ assert.equal(notice.followedForum,'General');
+ assert.equal(notice.actor.author,'alice');
+ assert.equal(notice.topicTitle,topic.title);
+ assert.equal(notice.url,`/forums/topic/${id}`);
+ assert.equal(notice.replyId,null);
+ await f.forum('carol',{action:'notificationsRead',ids:[notice.id]});
+ assert.equal(await alerts('bob'),1);
+ const read=await f.forum('bob',{action:'notificationsRead',ids:[notice.id]});
+ assert.equal(read.data.unreadCount,0);
+ await f.forum('alice',{action:'reply',id,body:'A reply, not a new topic.'});
+ await follow('bob',false);
+ await f.forum('alice',topic);
+ assert.equal(await alerts('bob'),0);
+ const history=await inbox('bob');
+ assert.equal(history.notifications.length,1);
+ assert.ok(history.notifications[0].readAt);
+});
+
+test('forum alerts survive mention edits, respect bans and disappear for hidden or deleted topics',async()=>{
+ const f=await fixture();
+ for(const name of ['owner','alice','bob','carol'])await f.register(name);
+ await f.auth('owner','claim-owner',{code:'test-owner-code'});
+ for(const name of ['alice','bob','carol'])await f.forum(name,{action:'categoryFollow',id:4,following:true});
+ const alice=(await f.auth('alice','session')).data.user.memberId;
+ f.env.DB.prepare("UPDATE forum_members SET banned=1 WHERE author='carol'").run();
+ const created=await f.forum('owner',{...topic,action:'news',body:`Hello @[alice](member:${alice})!`});
+ assert.equal(created.status,201);
+ const id=created.data.id;
+ const inbox=async name=>(await f.forum(name,null,{view:'notifications'})).data;
+ assert.equal((await inbox('alice')).notifications.length,1);
+ assert.equal((await inbox('bob')).notifications[0].followedForum,'Announcements');
+ f.env.DB.prepare("UPDATE forum_members SET banned=0 WHERE author='carol'").run();
+ assert.equal((await inbox('carol')).notifications.length,0);
+ assert.equal((await f.forum('owner',{...topic,action:'topicEdit',id})).status,200);
+ assert.equal((await inbox('alice')).unreadCount,1);
+ assert.equal((await inbox('bob')).unreadCount,1);
+ const moderate={action:'topicModerate',id,categoryId:4,pinned:false,locked:false};
+ await f.forum('owner',{...moderate,hidden:true});
+ assert.equal((await inbox('bob')).notifications.length,0);
+ assert.equal((await inbox('bob')).unreadCount,0);
+ await f.forum('owner',{...moderate,hidden:false});
+ assert.equal((await inbox('bob')).unreadCount,1);
+ assert.equal((await f.forum('owner',{action:'topicDelete',id})).status,200);
+ assert.equal((await inbox('bob')).notifications.length,0);
+});
+
 test('linked quotes notify the original author, deduplicate mentions, and skip hidden sources',async()=>{
  const f=await fixture();await f.register('alice');await f.register('bob');
  const t=(await f.forum('alice',topic)).data.id;
@@ -549,6 +639,50 @@ test('forum sections migrate existing forums without changing IDs or later assig
  await forumDb({DB:database(backing)});
  assert.deepEqual({...db.prepare('SELECT id,name,position,archived,section_id FROM forum_categories WHERE id=25').first()},{id:25,name:'Existing custom forum',position:37,archived:1,section_id:2});
  assert.equal(db.prepare('SELECT name FROM forum_sections WHERE id=1').first().name,'Community');
+});
+
+test('existing feedback forums gain one bug subforum without changing existing content or later edits',async()=>{
+ const backing=storage(),db=database(backing);
+ authSchema(db);
+ await forumDb({DB:db});
+ // Recreate the earlier schema with a custom forum at 6 and Feedback in another section.
+ db.prepare('DELETE FROM forum_categories WHERE parent_id IS NOT NULL').run();
+ db.prepare('ALTER TABLE forum_categories DROP COLUMN parent_id').run();
+ db.prepare("UPDATE forum_categories SET name='Custom forum' WHERE id=6").run();
+ db.prepare("INSERT INTO forum_sections(id,name) VALUES(3,'Community')").run();
+ db.prepare("INSERT INTO forum_categories(id,name,section_id) VALUES(14,'Feedback and Suggestions',3)").run();
+ db.prepare("INSERT INTO forum_members(id,user_id,author,created_at) VALUES('u','u','Member','2026-12-01')").run();
+ db.prepare("INSERT INTO forum_topics(member_id,category_id,title,body,created_at,updated_at) VALUES('u',14,'Existing topic','Text','2026-12-02','2026-12-02')").run();
+ db.prepare("INSERT INTO forum_category_follows(category_id,member_id) VALUES(14,'u')").run();
+ await forumDb({DB:database(backing)});
+ const child=db.prepare('SELECT * FROM forum_categories WHERE parent_id=14').first();
+ assert.equal(child.section_id,3);
+ assert.equal(child.name,'Game Bugs and Issues');
+ assert.equal(db.prepare('SELECT name FROM forum_categories WHERE id=6').first().name,'Custom forum');
+ assert.equal(db.prepare('SELECT category_id FROM forum_topics').first().category_id,14);
+ assert.equal(db.prepare('SELECT category_id FROM forum_category_follows').first().category_id,14);
+ db.prepare("UPDATE forum_categories SET name='Bug reports',archived=1 WHERE id=?").bind(child.id).run();
+ await forumDb({DB:database(backing)});
+ assert.deepEqual(db.prepare('SELECT id,name,archived FROM forum_categories WHERE parent_id=14').all().results.map(r=>({...r})),[{id:child.id,name:'Bug reports',archived:1}]);
+});
+
+test('bug reports are separate topics and stay attached when the feedback forum moves',async()=>{
+ const f=await fixture();await f.register('owner');await f.register('reader');
+ await f.auth('owner','claim-owner',{code:'test-owner-code'});
+ const list=async category=>(await f.forum(null,null,{view:'list',category})).data;
+ const bugs=(await list(6)).categories.find(c=>c.parent_id===6);
+ assert.equal(bugs.name,'Game Bugs and Issues');
+ const report=await f.forum('reader',{...topic,categoryId:bugs.id,title:'Cannot leave table after match'});
+ assert.equal(report.status,201);
+ assert.equal((await list(6)).topics.length,0);
+ assert.equal((await list(bugs.id)).topics[0].id,report.data.id);
+ await f.forum('owner',{action:'section',name:'Support',position:10});
+ const move={action:'category',sectionId:2,position:1,readOnly:false,archived:false};
+ assert.equal((await f.forum('owner',{...move,id:bugs.id,name:bugs.name})).status,400);
+ assert.equal((await f.forum('owner',{...move,id:6,name:'Feedback'})).status,200);
+ const moved=(await list(bugs.id)).categories.find(c=>c.id===bugs.id);
+ assert.equal(moved.parent_id,6);
+ assert.equal(moved.section_id,2);
 });
 
 test('only admins can manage sections; forum moves keep topics and hierarchy intact',async()=>{

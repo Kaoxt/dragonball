@@ -224,6 +224,39 @@ test('the home carousel scrolls through only the five newest stories and More Ne
   }
 });
 
+test('forum and account notifications distinguish new topics from mentions and mark the opened topic read',async({page})=>{
+  const user={id:'user',memberId:'reader',username:'reader',displayName:'Reader'};
+  const notice={id:9,actor:{author:'Alice'},followedForum:'Bugs & Issues',topicTitle:'Check <test> cards',createdAt:'2026-12-23T12:00:00Z',url:'/forums/topic/4'};
+  const mention={...notice,id:10,followedForum:null,topicTitle:'Strategy',url:'/forums/topic/5'};
+  const reads=[];
+  await page.route('**/api/auth/session',route=>route.fulfill({json:{user}}));
+  await page.route('**/api/forum**',route=>{
+    const req=route.request(),view=new URL(req.url()).searchParams.get('view');
+    if(req.method()==='POST'){reads.push(req.postDataJSON());return route.fulfill({json:{unreadCount:1}});}
+    if(view==='alerts')return route.fulfill({json:{notifications:2,messages:0}});
+    if(view==='categories')return route.fulfill({json:{categories:[],sections:[],topics:[]}});
+    return route.fulfill({json:{notifications:[notice,mention],unreadCount:2}});
+  });
+  await page.route('**/forums/topic/4',route=>route.fulfill({body:'Topic',contentType:'text/html'}));
+  await page.setViewportSize({width:390,height:844});
+  for(const path of ['/forums/','/account/#notifications']){
+    await page.goto(path);
+    const notifications=page.locator('#community-nav-alerts a[href$="#notifications"]');
+    await expect(notifications.locator('.account-badge')).toHaveText('2');
+    if(path==='/forums/'){
+      await page.locator('#nav-toggle').click();
+      await notifications.click();
+      await expect(page.locator('#nav-toggle')).toHaveAttribute('aria-expanded','false');
+    }
+    await expect(page.locator('[data-notification="10"]')).toHaveText('Alice mentioned or quoted you in Strategy');
+    const link=page.locator('[data-notification="9"]');
+    await expect(link).toHaveText('Alice started a new topic in Bugs & Issues · Check <test> cards');
+    await link.click();
+    await expect(page).toHaveURL(/\/forums\/topic\/4$/);
+    expect(reads.splice(0)).toEqual([{action:'notificationsRead',ids:[9]}]);
+  }
+});
+
 test('staff can open an unread post report from Notifications',async({page})=>{
   const report={id:18,topic_id:4,reply_id:3,reporter:'Reader',title:'Tournament rules',message:'Please check the reply.',created_at:'2026-10-08T12:00:00Z',unread:1};
   const reads=[];

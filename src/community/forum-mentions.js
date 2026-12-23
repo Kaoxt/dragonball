@@ -1,7 +1,7 @@
 import { IssueError } from './issues.js';
 
 export const notificationSchema = [
-  `CREATE TABLE IF NOT EXISTS forum_notifications (id INTEGER PRIMARY KEY AUTOINCREMENT, recipient_id TEXT NOT NULL REFERENCES forum_members(id), actor_id TEXT NOT NULL REFERENCES forum_members(id), kind TEXT NOT NULL CHECK(kind IN ('topic','reply')), post_id INTEGER NOT NULL, topic_id INTEGER NOT NULL REFERENCES forum_topics(id), reply_id INTEGER REFERENCES forum_replies(id), created_at TEXT NOT NULL, read_at TEXT, active INTEGER NOT NULL DEFAULT 1, UNIQUE(recipient_id,kind,post_id))`,
+  `CREATE TABLE IF NOT EXISTS forum_notifications (id INTEGER PRIMARY KEY AUTOINCREMENT, recipient_id TEXT NOT NULL REFERENCES forum_members(id), actor_id TEXT NOT NULL REFERENCES forum_members(id), kind TEXT NOT NULL CHECK(kind IN ('topic','reply')), post_id INTEGER NOT NULL, topic_id INTEGER NOT NULL REFERENCES forum_topics(id), reply_id INTEGER REFERENCES forum_replies(id), created_at TEXT NOT NULL, read_at TEXT, active INTEGER NOT NULL DEFAULT 1, followed_category_id INTEGER REFERENCES forum_categories(id), UNIQUE(recipient_id,kind,post_id))`,
   'CREATE INDEX IF NOT EXISTS forum_notifications_inbox ON forum_notifications(recipient_id,active,id DESC)',
   'CREATE INDEX IF NOT EXISTS forum_notifications_unread ON forum_notifications(recipient_id,read_at,active)',
   'CREATE INDEX IF NOT EXISTS forum_notifications_topic ON forum_notifications(topic_id)',
@@ -55,6 +55,23 @@ export function mentionedMembers(body, enforceLimit = true) {
   return [...ids];
 }
 
+// Run immediately after the topic INSERT. Keep the original forum even if a
+// moderator later moves the topic or the member stops following that forum.
+export function newTopicNotifications(db, mentions) {
+  return db.prepare(`WITH posted AS MATERIALIZED (
+      SELECT id,category_id,member_id,created_at FROM forum_topics
+      WHERE id=last_insert_rowid() AND changes()>0 AND hidden=0
+    ), recipients AS (
+      SELECT f.member_id,f.category_id FROM posted t JOIN forum_category_follows f ON f.category_id=t.category_id
+      ${mentions.length ? `UNION ALL VALUES ${mentions.map(() => '(?,NULL)').join(',')}` : ''}
+    )
+    INSERT INTO forum_notifications(recipient_id,actor_id,kind,post_id,topic_id,created_at,followed_category_id)
+    SELECT r.member_id,t.member_id,'topic',t.id,t.id,t.created_at,MAX(r.category_id)
+    FROM posted t CROSS JOIN recipients r JOIN forum_members m ON m.id=r.member_id
+    WHERE m.banned=0 AND m.id!=t.member_id
+    GROUP BY r.member_id`).bind(...mentions);
+}
+
 export function mentionInsert(db, { kind, postId, actorId, recipients, createdAt, newPost = false }) {
   if (!recipients.length) return null;
   const isReply = kind === 'reply', source = isReply ? 'r' : 't';
@@ -70,7 +87,7 @@ export function mentionInsert(db, { kind, postId, actorId, recipients, createdAt
 }
 
 export function syncMentionVisibility(db, kind, postId, recipients) {
-  return db.prepare(`UPDATE forum_notifications SET active=CASE WHEN recipient_id IN (${recipients.length ? recipients.map(() => '?').join(',') : 'NULL'}) THEN 1 ELSE 0 END WHERE kind=? AND post_id=?`)
+  return db.prepare(`UPDATE forum_notifications SET active=CASE WHEN recipient_id IN (${recipients.length ? recipients.map(() => '?').join(',') : 'NULL'}) THEN 1 ELSE 0 END WHERE kind=? AND post_id=? AND followed_category_id IS NULL`)
     .bind(...recipients, kind, postId);
 }
 
@@ -88,15 +105,16 @@ export async function unreadNotifications(db, member) {
 export async function notifications(db, member, cursor) {
   const unreadCount = await unreadNotifications(db, member);
   if (!member || member.banned) return { notifications: [], unreadCount, hasMore: false, nextCursor: null };
-  const rows = (await db.prepare(`SELECT n.id,n.topic_id,n.reply_id,n.created_at,n.read_at,t.title AS topic_title,
+  const rows = (await db.prepare(`SELECT n.id,n.topic_id,n.reply_id,n.created_at,n.read_at,t.title AS topic_title,c.name AS followed_forum,
     m.id AS member_id,COALESCE(NULLIF(p.display_name,''),m.author) AS author,
     COALESCE(CASE WHEN a.url!='' THEN a.url WHEN a.id IS NOT NULL THEN '/api/avatars/'||a.id END,m.avatar_url) AS avatar_url,m.avatar_color
-    ${visibleJoins} LEFT JOIN account_preferences p ON p.user_id=m.user_id LEFT JOIN account_avatars a ON a.user_id=m.user_id
+    ${visibleJoins} LEFT JOIN forum_categories c ON c.id=n.followed_category_id
+    LEFT JOIN account_preferences p ON p.user_id=m.user_id LEFT JOIN account_avatars a ON a.user_id=m.user_id
     WHERE ${visibleWhere} ${cursor ? 'AND n.id<?' : ''} ORDER BY n.id DESC LIMIT 21`)
     .bind(member.id, ...(cursor ? [cursor] : [])).all()).results;
   const page = rows.slice(0, 20);
   return {
-    notifications: page.map(row => ({ id: row.id, actor: { member_id: row.member_id, author: row.author, avatar_url: row.avatar_url, avatar_color: row.avatar_color }, topicId: row.topic_id, replyId: row.reply_id, topicTitle: row.topic_title, createdAt: row.created_at, readAt: row.read_at, url: `/forums/topic/${row.topic_id}${row.reply_id ? '?reply=' + row.reply_id : ''}` })),
+    notifications: page.map(row => ({ id: row.id, actor: { member_id: row.member_id, author: row.author, avatar_url: row.avatar_url, avatar_color: row.avatar_color }, topicId: row.topic_id, replyId: row.reply_id, topicTitle: row.topic_title, followedForum: row.followed_forum, createdAt: row.created_at, readAt: row.read_at, url: `/forums/topic/${row.topic_id}${row.reply_id ? '?reply=' + row.reply_id : ''}` })),
     unreadCount, hasMore: rows.length > 20, nextCursor: rows.length > 20 ? page.at(-1).id : null,
   };
 }

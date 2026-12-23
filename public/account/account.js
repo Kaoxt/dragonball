@@ -122,7 +122,24 @@
  }
  async function notifications(){
   const box=document.getElementById('account-notifications');
-  try{const r=await (window.DragonNetwork?.fetch || fetch)('/api/forum?view=notifications',{cache:'no-store'});const d=await r.json();if(!r.ok)throw Error(d.error);box.innerHTML=d.notifications.length?`<ul class="account-notification-list">${d.notifications.map(n=>`<li><a href="${esc(n.url)}">${esc(n.actor.author)} mentioned or quoted you in <strong>${esc(n.topicTitle)}</strong></a>${n.readAt?'':'<span class="account-badge">New</span>'}</li>`).join('')}</ul><button id="mark-notifications" type="button">Mark all as read</button>`:'<p>No notifications yet. Mentions and quotes will appear here.</p>';document.getElementById('mark-notifications')?.addEventListener('click',async()=>{await (window.DragonNetwork?.fetch || fetch)('/api/forum',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'notificationsRead',all:true})});notifications();window.dispatchEvent(new Event('dragon:auth-signed-in'));});}catch(e){box.textContent=e.message;}
+  const showError=error=>{box.textContent=error.message;};
+  const request=window.DragonNetwork?.fetch || fetch;
+  const markRead=async selection=>{
+   const response=await request('/api/forum',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'notificationsRead',...selection})});
+   if(!response.ok)throw Error((await response.json()).error || 'Could not mark notifications as read.');
+  };
+  try{
+   const r=await request('/api/forum?view=notifications',{cache:'no-store'});
+   const d=await r.json();if(!r.ok)throw Error(d.error);
+   if(!d.notifications.length){box.innerHTML='<p>No notifications yet. Mentions, quotes and new topics in forums you follow will appear here.</p>';return;}
+   const {notificationLink,bindNotificationLinks}=await import('/forum/notification-links.js');
+   box.innerHTML=`<ul class="account-notification-list">${d.notifications.map(n=>`<li>${notificationLink(n,esc)}${n.readAt?'':'<span class="account-badge">New</span>'}</li>`).join('')}</ul><button id="mark-notifications" type="button">Mark all as read</button>`;
+   bindNotificationLinks(box,id=>markRead({ids:[id]}),showError);
+   box.querySelector('#mark-notifications').onclick=async()=>{
+    try{await markRead({all:true});notifications();window.dispatchEvent(new Event('dragon:alerts'));}
+    catch(error){showError(error);}
+   };
+  }catch(error){showError(error);}
  }
  async function load(){try{user=(await api('session')).user;if(user)await account();else credentials();}catch(e){root.innerHTML=`<section class="account-card"><h1>Account</h1><p role="alert">${esc(e.message)}</p><button id="retry-account" type="button">Try again</button></section>`;document.getElementById('retry-account').onclick=load;}}
  load();

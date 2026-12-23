@@ -140,7 +140,7 @@
   });
   document.addEventListener('focusin',event=>closePostActions(event.target.closest('.forum-post-actions')));
   const focusPostActions=button=>button.closest('.forum-post-actions').querySelector('summary').focus();
-  const editedNote=(post,kind)=>post.edited_at&&!(kind==='topic'&&post.category_id===4)?`<p class="forum-edited-note">Edited <time datetime="${esc(post.edited_at)}">${esc(new Date(post.edited_at).toLocaleString(undefined,{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'}))}</time></p>`:'';
+  const editedNote=(post,kind)=>post.edited_at&&!post.edit_hidden&&!(kind==='topic'&&post.category_id===4)?`<p class="forum-edited-note">Edited <time datetime="${esc(post.edited_at)}">${esc(new Date(post.edited_at).toLocaleString(undefined,{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'}))}</time></p>`:'';
   const badgeWidths = {Administrator: 1079, Moderator: 815, Member: 584};
   function roleBadge(member) {
     const name = Object.hasOwn(badgeWidths, member.member_group) ? member.member_group : 'Member';
@@ -196,11 +196,11 @@
     const panel=button.closest('article').querySelector('.forum-post-main,.news-comment-body');if(panel.querySelector('.forum-edit-form'))return;
     const body=panel.querySelector('.forum-rich');body.hidden=true;button.hidden=true;
     const form=document.createElement('form');form.className='issue-form forum-edit-form';
-    form.innerHTML=`${kind==='topic'?`<label class="forum-title-field">Title<input name="title" minlength="5" maxlength="160" required value="${esc(post.title)}"></label>`:''}<label>Message<textarea name="body" minlength="2" maxlength="10000" rows="8" required>${esc(post.body)}</textarea></label>${kind==='topic'&&d.isAdmin&&post.category_id===4?newsField(post.news_category ?? 'site-updates')+releaseField(post.github_release_url):''}${d.isAdmin&&!(kind==='topic'&&post.category_id===4)?'<label class="forum-hide-edit"><input type="checkbox" name="hideEdit">Hide edited note</label>':''}${status}<div class="issue-form-actions"><button type="button" data-cancel-edit>Cancel</button><button class="issue-primary">Save changes</button></div>`;
+    form.innerHTML=`${kind==='topic'?`<label class="forum-title-field">Title<input name="title" minlength="5" maxlength="160" required value="${esc(post.title)}"></label>`:''}<label>Message<textarea name="body" minlength="2" maxlength="10000" rows="8" required>${esc(post.body)}</textarea></label>${kind==='topic'&&d.isAdmin&&post.category_id===4?newsField(post.news_category ?? 'site-updates')+releaseField(post.github_release_url):''}${d.isStaff&&!(kind==='topic'&&post.category_id===4)?'<label class="forum-hide-edit"><input type="checkbox" name="hideEdit">Hide the “Edited” note for this change</label>':''}${status}<div class="issue-form-actions"><button type="button" data-cancel-edit>Cancel</button><button class="issue-primary">Save changes</button></div>`;
     body.after(form);openEditor(form);form.querySelector('[name=body]').focus();
     form.querySelector('[data-cancel-edit]').onclick=()=>{form.remove();body.hidden=false;button.hidden=false;focusPostActions(button);};
     bindPost(form,f=>({...f,hideEdit:f.hideEdit==='on',action:kind+'Edit',id:post.id}),async result=>{
-      Object.assign(post,Object.fromEntries(new FormData(form)),{edited_at:result.edited_at});
+      Object.assign(post,Object.fromEntries(new FormData(form)),{edited_at:result.edited_at,edit_hidden:result.edit_hidden});
       panel.querySelector('[data-edited-note]').innerHTML=editedNote(post,kind);
       if(kind==='topic'&&d.isAdmin&&post.category_id===4){post.news_category=post.newsCategory;post.github_release_url=post.releaseUrl;panel.querySelector('[data-release-link]').innerHTML=releaseLink(post);}
       body.innerHTML=rich(post.body);body.hidden=false;form.remove();button.hidden=false;
@@ -214,6 +214,8 @@
     section=section||(d.sections||[]).find(s=>s.id===forum?.section_id);
     const crumbs=[{name:'Home',href:'/forums/'}];
     if(section)crumbs.push({name:section.name,href:'/forums/#section/'+section.id});
+    const parent=forum?.parent_id&&d.categories.find(c=>c.id===forum.parent_id);
+    if(parent)crumbs.push({name:parent.name,href:'/forums/#list?category='+parent.id});
     if(forum)crumbs.push({name:forum.name,href:'/forums/#list?category='+forum.id});
     if(title)crumbs.push({name:title});
     return `${!d.authenticated?`<p class="issue-note forum-sign-in-note">${note(d)}</p>`:''}<div class="forum-navigation-row"><nav class="forum-breadcrumbs" aria-label="Forum breadcrumb">${crumbs.map((c,i)=>`${i?'<span aria-hidden="true">&gt;</span>':''}${i===crumbs.length-1?`<span aria-current="page">${esc(c.name)}</span>`:`<a href="${c.href}">${esc(c.name)}</a>`}`).join('')}</nav><button type="button" class="forum-search-toggle" aria-label="Search forums" aria-haspopup="dialog">${searchIcon}</button></div>`;
@@ -235,10 +237,21 @@
   function newTopicButton(d,category){
     return `<button id="new-topic" class="forum-start-topic" ${!d.authenticated?'hidden':''} ${canWrite(d)&&(!category||!category.archived&&(!category.read_only||d.isAdmin))?'':'disabled'}>Start New Topic</button>`;
   }
+  function subforums(categories,parentId){
+    const children=categories.filter(c=>c.parent_id===parentId);
+    if(!children.length)return '';
+    return `<nav class="issue-results forum-subforums" aria-label="Subforums">${children.map(c=>`
+      <a class="issue-row forum-subforum" href="#list?category=${c.id}">
+        <img src="/favicon.svg?v=20261029-optical-star" width="34" height="34" alt="">
+        <span class="issue-row-main"><strong>${esc(c.name)}</strong>${c.archived?' <span class="issue-badge">Archived</span>':''}
+          ${c.description?`<span class="issue-note">${esc(c.description)}</span>`:''}</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </a>`).join('')}</nav>`;
+  }
   function forumHeader(d,category,title,description){
     const newTopic=newTopicButton(d,category);
-    const followCategory=category?`<button type="button" id="follow-category" aria-pressed="${!!d.categoryFollow?.following}" ${!d.canPost?'disabled':''} title="Follow this forum to include its topics in Followed topics"><span data-follow-label>${d.categoryFollow?.following?'Following':'Follow'}</span><span class="forum-follow-count">${d.categoryFollow?.follower_count||0}</span></button>`:'';
-    return `<header class="issue-card forum-list-heading"><div class="forum-list-title-row"><h2>${esc(title)}</h2>${category?followCategory:newTopic}</div>${description?`<p>${esc(description)}</p>`:''}${category?`<div class="forum-category-follow-row">${newTopic}</div>`:''}</header>`;
+    const followCategory=category?`<button type="button" id="follow-category" aria-pressed="${!!d.categoryFollow?.following}" ${!d.canPost?'disabled':''} title="Follow this forum to get notifications for new topics"><span data-follow-label>${d.categoryFollow?.following?'Following':'Follow'}</span><span class="forum-follow-count">${d.categoryFollow?.follower_count||0}</span></button>`:'';
+    return `<header class="issue-card forum-list-heading"><div class="forum-list-title-row"><h2>${esc(title)}</h2>${category?followCategory:newTopic}</div>${description?`<p>${esc(description)}</p>`:''}${category?`${subforums(d.categories,category.id)}<div class="forum-category-follow-row">${newTopic}</div>`:''}</header>`;
   }
   const memberStatistics=d=>`<section class="issue-results forum-member-statistics" aria-labelledby="member-statistics-heading"><div class="forum-section-title"><h2 id="member-statistics-heading">Member Statistics</h2></div><div class="forum-member-statistics-body"><dl class="forum-community-totals">${[['members','Total Members'],['topics','Topics'],['posts','Posts']].map(([key,label])=>`<div><dt>${label}</dt><dd>${(Number(d.stats?.[key])||0).toLocaleString()}</dd></div>`).join('')}</dl><div class="forum-newest-member">${d.newestMember?`<a class="forum-newest-avatar" href="#member/${encodeURIComponent(d.newestMember.member_id)}" aria-label="${esc(d.newestMember.author)}">${window.DragonIssueMedia.avatar(d.newestMember.author,d.newestMember.avatar_url,d.newestMember.avatar_color)}</a><div><p class="forum-newest-label">Newest Member</p><a class="forum-newest-name" href="#member/${encodeURIComponent(d.newestMember.member_id)}">${esc(d.newestMember.author)}</a><p class="issue-note">Joined <time datetime="${esc(d.newestMember.created_at)}">${date(d.newestMember.created_at)}</time></p></div>`:'<p class="issue-note">No members yet.</p>'}</div></div></section>`;
   const categoryRow=c=>`<article class="forum-category"><div class="forum-category-icon" aria-hidden="true"><img src="/favicon.svg?v=20261029-optical-star" width="36" height="36" alt=""></div><div class="forum-category-main"><h3><a href="#list?category=${c.id}">${esc(c.name)}</a>${c.archived?' <span class="issue-badge">Archived</span>':''}</h3><p>${esc(c.description)}</p></div><div class="forum-category-count"><strong>${c.topic_count+c.reply_count}</strong><span>posts</span></div>${c.latest_id?`<div class="forum-latest forum-category-activity"><a href="/forums/topic/${c.latest_id}" title="${esc(c.latest_title)}">${esc(c.latest_title)}</a><span>${date(c.latest_at)}</span></div>`:'<span class="issue-note forum-category-activity">No discussions yet</span>'}</article>`;
@@ -248,7 +261,7 @@
     const heading=d.section||!pageActions?forumHeader(d,null,d.section?.name||'Forums',d.section?.description):'';
     if(!d.section&&pageActions)pageActions.innerHTML=newTopicButton(d);
     root.innerHTML=`${forumNavigation(d)}${heading}${d.authenticated&&note(d)?`<p class="issue-note">${note(d)}</p>`:''}<div id="forum-list" class="forum-sections">${groups.map(section=>{
-      const forums=d.categories.filter(c=>(c.section_id||1)===section.id);
+      const forums=d.categories.filter(c=>!c.parent_id&&(c.section_id||1)===section.id);
       return `<section class="issue-results forum-group" aria-label="${esc(section.name)}">${d.section?'':`<div class="forum-section-title"><h2><a class="forum-section-link" href="#section/${section.id}">${esc(section.name)}</a></h2>${section.description?`<p class="forum-section-description">${esc(section.description)}</p>`:''}</div>`}${forums.map(categoryRow).join('')||'<p class="forum-section-empty issue-note">No forums in this section yet.</p>'}</section>`;
     }).join('')}</div>${d.section?'':memberStatistics(d)}`;
     $('new-topic').onclick=()=>newTopic(d);bindForumSearch(d);
