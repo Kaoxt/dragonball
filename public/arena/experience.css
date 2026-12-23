@@ -411,12 +411,16 @@ body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-
  }
  #concede-dialog::backdrop {background:#05060a99}
  #concede-dialog h2 {font:700 20px/1.35 var(--font-ui,sans-serif);margin:0 auto 28px;max-width:22ch;text-transform:none}
- html:root[data-site-variant=v3] body.arena-table-page #concede-dialog button {
-   display:block;margin:auto;border-radius:99px;min-height:44px;background:#15171b;font-weight:750
+ #concede-dialog button {
+   display:grid;place-items:center;box-sizing:border-box;margin-inline:auto;min-height:48px
  }
- html:root[data-site-variant=v3] body.arena-table-page #concede-dialog #confirm-concede {width:70%;color:#ff7585;border:2px solid #ff5268}
- html:root[data-site-variant=v3] body.arena-table-page #concede-dialog #confirm-concede:hover {background:#b50d24;color:white}
- html:root[data-site-variant=v3] body.arena-table-page #concede-dialog #cancel-concede {margin-top:18px;width:44px;padding:0;color:#eee;border:1px solid #777;font:26px/1 sans-serif}
+ #concede-dialog #confirm-concede {width:70%;font-size:16px;font-weight:750}
+ #concede-dialog #cancel-concede {margin-top:16px;width:48px;height:48px;padding:0}
+ #cancel-concede::before {
+   content:"";width:32px;height:32px;background:currentColor;
+   -webkit-mask:var(--nav-close-shape) center/contain no-repeat;
+   mask:var(--nav-close-shape) center/contain no-repeat
+ }
  #board .power-disabled {
    position:absolute;inset:0;z-index:5;display:grid;place-items:center;background:#f6f7f9aa;
    border-radius:inherit;pointer-events:none;color:#df1833

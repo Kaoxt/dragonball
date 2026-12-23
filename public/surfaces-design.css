@@ -192,7 +192,7 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
   #create,#join-form button,.arena-fullscreen-toggle,#start-practice-match,[data-action="start"],[data-action="flipFirst"],
   [data-action="ready"],[data-action="turnAction"],[data-action="passAttack"],[data-action="ascend"],
   #search-panel [data-action="shuffle"],#deck-form [type="submit"],[data-confirm-sensei],
-  [data-confirm-turn],#inspect .primary,#power-response [type="submit"],#use-endurance,#take-hit,
+  [data-confirm-turn],#confirm-concede,#inspect .primary,#power-response [type="submit"],#use-endurance,#take-hit,
   .results-proceed,.matchup-skip
  ),
  body.community-page .forum-shell :is(#new-topic,.forum-reply-shortcut),
@@ -205,7 +205,7 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
  html:root[data-site-design=v2] body.arena-table-page :is(
   #lobby button,#arena-resume button,#table .arena-fullscreen-toggle,#table #turn-bar .arena-command,
   #setup-bar .arena-command,#search-panel [data-action="shuffle"],.table-management button,
-  #deck-form .toolbar button,.sensei-setup-actions button,.turn-confirm-actions button,
+  #deck-form .toolbar button,.sensei-setup-actions button,.turn-confirm-actions button,#concede-dialog button,
   #inspect button,#power-response button,#combat-response button,#defense-picker button,
   .matchup-skip,#arena-results button,[data-edit-power]
  ),
