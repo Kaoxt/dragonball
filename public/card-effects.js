@@ -99,6 +99,7 @@ export function takeAllyControl(g,seat,c) {
 }
 export function validateCardPlacement(g,seat,c){for(const op of compileCard(c).immediate.filter(x=>x.op==='require'))require(condition(g,seat,op.condition)!==false,'This card requires: '+op.text);}
 export function validateCardUse(g,seat,c,zone,{defense=false,attackType='',preview=false}={}) {
+  if (zone === 'mastery') require(activeMastery(g,seat), 'This Mastery is currently disabled by a card effect.');
   const p=g.players[seat], program=compileCard(c);
   if (!defense && zone === 'hand') {
     const restriction = handAttackRestriction(g,c);

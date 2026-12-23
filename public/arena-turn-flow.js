@@ -59,14 +59,15 @@ export function setupCombatNotices(playSound) {
   const title = notice.querySelector('.combat-notice-title');
   const detail = notice.querySelector('.combat-notice-detail');
   const waiting = [];
-  let previous, viewer, timer, queuedAttack, sound;
+  const queue = [];
+  let previous, viewer, timer, sound;
 
   function clear(discard = false) {
     clearTimeout(timer);
     sound?.cancel();
     sound = null;
     notice.hidden = true;
-    queuedAttack = null;
+    queue.length = 0;
     const callbacks = waiting.splice(0);
     if (!discard) for (const run of callbacks) run();
   }
@@ -79,17 +80,14 @@ export function setupCombatNotices(playSound) {
     notice.hidden = false;
     sound = playSound(kind === 'entry' ? 'combatEntry' : 'attackNotice');
     timer = setTimeout(() => {
-      if (queuedAttack) {
-        const attack = queuedAttack;
-        queuedAttack = null;
-        showAttack(attack);
-      } else clear();
-    }, kind === 'entry' ? 1350 : 950);
+      if (queue.length) show(...queue.shift());
+      else clear();
+    }, kind === 'attack' ? 950 : 1350);
   }
 
-  function showAttack(attack) {
-    if (attack.from === 'rule') show('attack', attack.name, previous.players[attack.owner].name, attack.owner);
-    else show('attack', attack.label || 'Attack Played', attack.name, attack.owner);
+  function announce(...args) {
+    if (notice.hidden) show(...args);
+    else queue.push(args);
   }
 
   document.addEventListener('visibilitychange', () => { if (document.hidden) clear(true); });
@@ -102,21 +100,30 @@ export function setupCombatNotices(playSound) {
       const sameTable = before && before.matchId === game.matchId && viewer === seat;
       previous = game;
       viewer = seat;
-      if (!sameTable || document.hidden || game.status !== 'playing' || game.phase !== 'Combat' ||
-          before.turnNumber !== game.turnNumber) {
+      if (!sameTable || document.hidden || game.status !== 'playing') {
         clear(true);
         return;
       }
       if (game.version <= before.version) return;
+      if (before.turnNumber !== game.turnNumber || (before.phase === 'Combat' && game.phase !== 'Combat')) clear(true);
       if (game.combatDeclared && !before.combatDeclared && before.phase === 'Declare' && before.turn === game.turn) {
-        show('entry', 'Entering Combat', game.players[game.turn].name, game.turn);
-        return;
+        announce('entry', 'Entering Combat', game.players[game.turn].name, game.turn);
       }
+      // Each confirmed use updates the public card once, even for multi-step powers.
+      for (const [owner, player] of game.players.entries()) {
+        for (const zone of ['mastery', 'sensei']) {
+          const card = player[zone];
+          if (!(card?.lastPowerVersion > before.version)) continue;
+          const label = zone === 'mastery' ? 'Mastery Used' : 'Sensei Used';
+          announce(zone, label, player.name + ' · ' + (card.name || card.id), owner);
+        }
+      }
+      if (game.phase !== 'Combat') return;
       const play = game.lastPlay;
       const attack = game.pendingAttack;
       if (attack && play?.cue?.kind === 'attack' && play.uid === attack.uid && play.version > before.version) {
-        if (notice.hidden) showAttack(attack);
-        else queuedAttack = attack;
+        if (attack.from === 'rule') announce('attack', attack.name, game.players[attack.owner].name, attack.owner);
+        else announce('attack', attack.label || 'Attack Played', attack.name, attack.owner);
       } else if (before.pendingAttack && !attack && game.undonePlayVersion === before.lastPlay?.version &&
                  game.undonePlayVersion != null) {
         clear(true);
