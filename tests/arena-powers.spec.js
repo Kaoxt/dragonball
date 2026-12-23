@@ -23,16 +23,30 @@ async function clients(browser,baseURL,configure){
  }
  return {game,pages,errors,broadcast,close:()=>Promise.all(pages.map(p=>p.close()))};
 }
+async function selectVisibleCard(page,name) {
+ const list=page.locator('#power-response .arena-power-options');
+ const option=list.locator('label').filter({hasText:name});
+ // An oversized radio can push the name and image out of the list even
+ // though clicking the radio in an automated test still succeeds.
+ await expect(option.locator('span')).toBeInViewport({ratio:0.99});
+ await expect(option.locator('img')).toBeInViewport({ratio:0.99});
+ expect(await list.evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);
+ await option.locator('span').click();
+ await expect(option.getByRole('radio')).toBeChecked();
+ await page.getByRole('button',{name:'Confirm Choice',exact:true}).click();
+}
 test('Cell Black private choices survive reconnect without leaking the opposing hand',async({browser,baseURL})=>{
  const run=await clients(browser,baseURL,g=>{g.phase='Combat';g.combatActor=0;g.players[0].mastery=card('cell-129-black-style-mastery');g.players[0].zones.hand=[card('saiyan-006-red-lunge-punch')];g.players[1].zones.hand=[card('cell-001-blue-sliding-dodge'),card('frieza-p9-red-blocking-hand')];});
  const [host,guest]=run.pages;
  try{
   await host.locator('[data-owner="0"][data-zone="mastery"] .card').click();await host.getByRole('button',{name:'Use Mastery Power',exact:true}).click();
   await expect(host.locator('#power-response')).toContainText('Choose a card to discard');
-  await host.locator('#power-response input[type=radio]').check();await host.getByRole('button',{name:'Confirm Choice',exact:true}).click();
+  await selectVisibleCard(host,'Red Lunge Punch');
   await expect(host.locator('#power-response')).toContainText('Waiting for Bob');await expect(host.locator('#power-response input')).toHaveCount(0);
   await guest.reload();await expect(guest.locator('#power-response input[type=radio]')).toHaveCount(2);
-  await guest.locator('#power-response input[type=radio]').first().check();await guest.getByRole('button',{name:'Confirm Choice',exact:true}).click();
+  await selectVisibleCard(guest,'Red Blocking Hand');
+  await expect(guest.locator('#power-response')).toBeHidden();
+  expect(run.game.players[1].zones.discard.at(-1).id).toBe('frieza-p9-red-blocking-hand');
   for(const page of run.pages){await expect(page.locator('#power-response')).toBeHidden();await expect(page.locator('[data-owner="0"][data-zone="discard"] .zone-label')).toContainText('1');await expect(page.locator('[data-owner="1"][data-zone="discard"] .zone-label')).toContainText('1');}
   expect(run.game.players[0].zones.hand).toHaveLength(0);expect(run.game.combatActor).toBe(1);expect(run.errors).toEqual([]);
   await guest.screenshot({path:test.info().outputPath('mastery-opponent-choice-mobile.png')});
