@@ -205,6 +205,12 @@ html[data-theme=light] .forum-shell { --forum-post-link: #4f46e5; }
 .forum-list-title-row{display:flex;justify-content:space-between;align-items:center;gap:20px}
 .forum-list-heading :is(h1,h2){margin:0;font-size:24px!important;line-height:1.25!important;letter-spacing:-.025em;overflow-wrap:anywhere}
 .forum-list-heading>p{margin:12px 0 0;font-size:14px}
+.forum-subforums{margin-top:20px}
+.forum-shell .forum-subforum{align-items:center;color:inherit;overflow-wrap:anywhere}
+.forum-subforum .issue-note{display:block;margin:4px 0 0;font-size:14px;line-height:1.5}
+.forum-subforum svg{flex:none;color:var(--issue-muted)}
+.forum-subforum:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+.forum-subforums + .forum-category-follow-row{margin-top:0;border-top:0}
 .forum-shell .forum-start-topic{flex-shrink:0;min-height:44px;padding:10px 20px;border-radius:999px;background:#f4f4f6;border-color:#f4f4f6;color:#151518;font-size:14px}
 .forum-shell .forum-start-topic:hover:not(:disabled){background:#dddde2;border-color:#dddde2}
 .forum-category-follow-row{display:flex;justify-content:flex-end;border-top:1px solid var(--issue-line);margin-top:20px;padding-top:16px}

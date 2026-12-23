@@ -5,7 +5,7 @@ import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20
 import {printedAlignment} from './arena-setup-rules.js?v=20261208-coin-flip';
 import {setupMatchup} from './arena-matchup.js?v=20261220-versus-names';
 import {scouterHTML} from './arena-scouter.js?v=20261209-right-rail';
-import {setupTablePowerChoices} from './arena-powers.js?v=20261220-discard-preview';
+import {setupTablePowerChoices} from './arena-powers.js?v=20261223-combat-effects';
 import {cardViewImage} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck, count as countCards} from './decks/store.js';
@@ -15,7 +15,7 @@ import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=202612
 import { catalog } from './cards/catalog.js';
 import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261214-battle';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261214-battle';
-import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261223-table-tools';
+import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261223-combat-effects';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261223-table-tools';
@@ -323,7 +323,7 @@ function cardHTML(c, owner, zone, onMat = false) {
     (zone !== 'hand' || !handAttackRestriction(game, c));
   const landscape = (onMat && zone === 'location') ||
     ((onMat || zone === 'hand') && !hidden && landscapeCardIds.has(c.id));
-  const defense = mine && zone === 'hand' && !game.players[seat].finalPhysicalUsed && game.pendingAttack?.owner !== seat ? defensePower(c, zone, game.pendingAttack) : null;
+  const defense = mine && zone === 'hand' && !game.pendingPower && !game.players[seat].finalPhysicalUsed && game.pendingAttack?.owner !== seat ? defensePower(c, zone, game.pendingAttack) : null;
   const response = defense?.outcome === 'blocked' ? 'Block' : defense?.outcome === 'reduced' ? 'Reduce' : '';
   const canAttack = available && zone === 'hand' && (game.combatActor ?? game.turn) === seat && game.attackPreviews?.[c.uid];
   const hint = disabled ? ' · ' + disabled : response ? ' · Can ' + response.toLowerCase() + ' this attack' : canAttack ? ' · Can attack' : '';
@@ -662,7 +662,7 @@ $('hand').addEventListener('keydown', event => {
 
 // Inspecting a card, scrolling the hand or opening the defense picker never submits it.
 function combatAction(card, zone) {
-  if (game.status !== 'playing' || game.players[seat].finalPhysicalUsed) return null;
+  if (game.status !== 'playing' || game.pendingPower || game.players[seat].finalPhysicalUsed) return null;
   const attack = game.pendingAttack;
   if (attack) {
     const defense = attack.owner !== seat && defensePower(card, zone, attack,{ignoreFocused:game.players[seat].blackFocused&&catalog.find(c=>c.id===card.id)?.style==='Black'&&zone!=='drills'});
@@ -670,7 +670,7 @@ function combatAction(card, zone) {
     const label = defense.outcome === 'blocked' ? 'Block with this card' : defense.outcome === 'effect' ? 'Use for secondary effects' : 'Use defensive power';
     return {label, action:{type:'respond', choice:'card', attackVersion:attack.version, from:zone, uid:card.uid}};
   }
-  if(game.phase!=='Combat'||game.pendingPower||zone==='hand'&&handAttackRestriction(game,card))return null;
+  if(game.phase!=='Combat'||zone==='hand'&&handAttackRestriction(game,card))return null;
   const power = attackPower(card, zone);
   return power ? {label:'Use ' + power.label.toLowerCase(),preview:game.attackPreviews?.[card.uid],reason:game.players[seat].cardPowers?.[card.uid]?.attackReason||'', action:{type:'attack', from:zone, uid:card.uid, previousUse:card.lastCombatUse || 0}} : null;
 }

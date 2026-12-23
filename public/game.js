@@ -1,12 +1,12 @@
-import {availableCards} from './arena-availability.js?v=20261221-final-physical';
+import {availableCards} from './arena-availability.js?v=20261223-combat-effects';
 import {passiveDefense, consumePassiveDefense} from './arena-passive-defense.js';
 import {alignmentOptions, deckAlignment, prepareStartingPersonality, firstPlayerRule, publicFirstPlayer} from './arena-setup-rules.js?v=20261208-coin-flip';
 import {arenaAvatar} from './arena-identity.js';
-import {cardRules,compileCard} from './card-rules.js?v=20261221-final-physical';
-import {attackPhasePlacement,canPlaceInAttackPhase,useAttackPhasePlacement,cardPowerPlan,activateCardPower,validateCardUse,validateCardPlacement,markCardUse,queueCardEffects,dragonBallPlayed,cardPhaseTriggers,cardEndTurnPowers, cardHandLimit,queuePassiveTriggers,revealedHand} from './card-effects.js?v=20261223-table-tools';
-import {personalityPur, activateTablePower, powerPlan, choose, takePowerChoice, resolvePowerChoice, publicPowerChoice, drainPowers, activeMastery, activeSensei, discardDestination, protectedDrills, beginGamePowers, phasePowerTriggers, endTurnPowers, prepareAttackPowers, afterAttackPowers, afterDefensePowers, recordBanishedDamage, blackFocusedDefense, controlledPersonality, tableAttackRestrictions, advanceAttackPhase, afterRejuvenation, advanceWithDiscard, canAdvanceWithDiscard, validateTablePlay, moveEffectOptions, afterManualMovement, enqueuePower, moveForPower, note} from './table-powers.js?v=20261221-final-physical';
+import {cardRules,compileCard} from './card-rules.js?v=20261223-combat-effects';
+import {attackPhasePlacement,canPlaceInAttackPhase,useAttackPhasePlacement,cardPowerPlan,activateCardPower,validateCardUse,validateCardPlacement,markCardUse,queueCardEffects,dragonBallPlayed,cardPhaseTriggers,cardEndTurnPowers, cardHandLimit,queuePassiveTriggers,revealedHand,afterDefenderDraw,checkAttachments} from './card-effects.js?v=20261223-combat-effects';
+import {personalityPur, activateTablePower, powerPlan, choose, takePowerChoice, resolvePowerChoice, publicPowerChoice, drainPowers, activeMastery, activeSensei, discardDestination, protectedDrills, beginGamePowers, phasePowerTriggers, endTurnPowers, prepareAttackPowers, afterAttackPowers, afterDefensePowers, recordBanishedDamage, blackFocusedDefense, controlledPersonality, tableAttackRestrictions, advanceAttackPhase, afterRejuvenation, advanceWithDiscard, canAdvanceWithDiscard, validateTablePlay, moveEffectOptions, afterManualMovement, enqueuePower, moveForPower, note} from './table-powers.js?v=20261223-combat-effects';
 import { attackPower, cardPlayPlan, combatCardName, combatCardsIn, defensePower } from './card-play.js?v=20261206-card-effects';
-import { mainPowerRating, attackDamage, damageLabel, damageTraits, enduranceValue, retainsEnduranceCard, isDragonBall, sameDragonBall } from './attack-damage.js?v=20261221-final-physical';
+import { mainPowerRating, attackDamage, damageLabel, damageTraits, enduranceValue, retainsEnduranceCard, isDragonBall, sameDragonBall } from './attack-damage.js?v=20261223-combat-effects';
 import {gtBackers} from './cards/gt-backers.js';
 import { assertDeckEligible, assertPersonalityCharacters, requiresFusion } from './decks/eligibility.js';
 import { powerChart } from './personality-power.js';
@@ -455,6 +455,7 @@ function applyAction(g, seat, a) {
         if(seat===g.turn&&g.phase==='Draw'){g.drawStepCount=Math.min(3,(g.drawStepTurn===g.turnNumber?g.drawStepCount||0:0)+count);g.drawStepTurn=g.turnNumber;}
         // Both seats receive exactly this public event. Only the owner's view has hand cards.
         g.lastTableEffect = {type:'draw', version:g.version + 1, owner:seat, count};
+        if(count===3)afterDefenderDraw(g,seat);
         say(`drew ${count} card${count === 1 ? '' : 's'}.`);
         break;
       }
@@ -541,8 +542,10 @@ function applyAction(g, seat, a) {
     draw(defender, count);
     g.lastTableEffect = {type:'draw', version:g.version+1, owner, count};
     log(g, defender.name + ' drew ' + count + ' cards as the defender.');
+    afterDefenderDraw(g,owner);
   }
   continueTurn(g);
+  checkAttachments(g);
   if(g.status==='playing'){const empty=g.players.findIndex(player=>!player.zones.deck.length);if(empty>=0){g.status='finished';g.winner=1-empty;delete g.pendingAttack;delete g.pendingPower;g.powerQueue=[];log(g,g.players[1-empty].name+' wins by survival.');}}
   g.version++; g.updated = Date.now();
 }
@@ -630,6 +633,9 @@ function attackPreviews(g, seat, available) {
       const copy = forecastBoard(g, seat);
       const source = combatCardsIn(copy.players[seat], from).find(c => c.uid === uid);
       declareAttack(copy, seat, {previousUse:source.lastCombatUse || 0}, from, source, power, () => {});
+      // Show the current damage bonus without searching or choosing targets in the preview.
+      if (copy.pendingPower?.key === 'swordplay')
+        resolvePowerChoice(copy,seat,{id:copy.pendingPower.id,values:['no']});
       if (copy.pendingAttack && !copy.pendingPower && copy.status === 'playing') {
         const damage = attackDamage(copy, copy.pendingAttack);
         label = damage.reason ? 'Damage · ' + (power.damage || 'Resolve on the table') : 'If unblocked · ' + damageLabel(damage);

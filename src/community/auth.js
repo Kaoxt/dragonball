@@ -115,7 +115,7 @@ export async function authRequest(request,env){
   }
   if(action==='card-view'){
    if(body.userId!==user.id)throw new IssueError('Your account changed. Reload the page and try again.',409);
-   if(!['classic','v3'].includes(body.cardView))throw new IssueError('Choose V3 or Classic Score.');
+   if(!['classic','v3'].includes(body.cardView))throw new IssueError('Choose V3 or Restored Score.');
    db.prepare('INSERT INTO account_card_views(user_id,design) VALUES(?,?) ON CONFLICT(user_id) DO UPDATE SET design=excluded.design').bind(user.id,body.cardView).run();
    return reply({userId:user.id,cardView:body.cardView});
   }

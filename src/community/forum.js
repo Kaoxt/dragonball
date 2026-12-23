@@ -6,6 +6,35 @@ import { messageSchema } from './forum-messages.js';
 import { reportSchema } from './forum-reports.js';
 import { notificationSchema } from './forum-mentions.js';
 const schemas = new WeakMap();
+
+async function addColumns(db,table,definitions) {
+  const columns=(await db.prepare(`PRAGMA table_info(${table})`).all()).results;
+  for(const [name,type] of Object.entries(definitions)){
+    if(columns.some(c=>c.name===name))continue;
+    try{await db.prepare(`ALTER TABLE ${table} ADD COLUMN ${name} ${type}`).run();}
+    catch(e){if(!(await db.prepare(`PRAGMA table_info(${table})`).all()).results.some(c=>c.name===name))throw e;}
+  }
+}
+
+async function migrateSubforums(db) {
+  if((await db.prepare('PRAGMA table_info(forum_categories)').all()).results.some(c=>c.name==='parent_id'))return;
+  // Seed once in the same transaction as the column. Respect existing forum
+  // IDs and section assignments, and keep later admin renames and archives.
+  await db.batch([
+    db.prepare('ALTER TABLE forum_categories ADD COLUMN parent_id INTEGER REFERENCES forum_categories(id)'),
+    db.prepare(`INSERT OR IGNORE INTO forum_categories(id,name,description,position,section_id)
+      SELECT CASE WHEN NOT EXISTS(SELECT 1 FROM forum_categories WHERE id=6) THEN 6 END,
+        'Feedback and Suggestions','Share feedback and suggestions about the website.',40,
+        COALESCE((SELECT id FROM forum_sections WHERE name='Community'),1)
+      WHERE NOT EXISTS(SELECT 1 FROM forum_categories WHERE name='Feedback and Suggestions')`),
+    db.prepare(`INSERT INTO forum_categories(name,description,position,section_id,parent_id)
+      SELECT 'Game Bugs and Issues','Report gameplay bugs and card issues. Include what happened and how to reproduce it.',10,section_id,id
+      FROM forum_categories WHERE name='Feedback and Suggestions'
+      ON CONFLICT(name) DO UPDATE SET parent_id=excluded.parent_id,section_id=excluded.section_id
+        WHERE forum_categories.id!=4`),
+  ]);
+}
+
 export async function forumDb(env) {
   const db = await avatarDb(env);
   if (!schemas.has(db)) schemas.set(db, Promise.resolve(db.batch([
@@ -43,10 +72,9 @@ export async function forumDb(env) {
     db.prepare("UPDATE forum_categories SET name='Rules & Rulings' WHERE id=3 AND name COLLATE BINARY='Rules & rulings'"),
   ])).then(async()=>{
     // Existing forums retain their IDs, discussions and order in the original section.
-    if(!(await db.prepare('PRAGMA table_info(forum_categories)').all()).results.some(c=>c.name==='section_id')){
-      try{await db.prepare('ALTER TABLE forum_categories ADD COLUMN section_id INTEGER NOT NULL DEFAULT 1').run();}
-      catch(e){if(!(await db.prepare('PRAGMA table_info(forum_categories)').all()).results.some(c=>c.name==='section_id'))throw e;}
-    }
+    await addColumns(db,'forum_categories',{section_id:'INTEGER NOT NULL DEFAULT 1'});
+    await migrateSubforums(db);
+    await addColumns(db,'forum_notifications',{followed_category_id:'INTEGER REFERENCES forum_categories(id)'});
     await db.prepare('CREATE INDEX IF NOT EXISTS forum_categories_section ON forum_categories(section_id,position,id)').run();
     const columns=await db.prepare('PRAGMA table_info(forum_topics)').all();
     if(!columns.results.some(c=>c.name==='news_category')){
@@ -61,15 +89,9 @@ export async function forumDb(env) {
     }
     await db.prepare('CREATE INDEX IF NOT EXISTS forum_topics_news_category ON forum_topics(category_id,hidden,news_category,created_at DESC,id DESC)').run();
     if(!columns.results.some(c=>c.name==='view_count'))await db.prepare('ALTER TABLE forum_topics ADD COLUMN view_count INTEGER NOT NULL DEFAULT 0').run();
-    if(!columns.results.some(c=>c.name==='github_release_url')){
-      try{await db.prepare("ALTER TABLE forum_topics ADD COLUMN github_release_url TEXT NOT NULL DEFAULT ''").run();}
-      catch(e){if(!(await db.prepare('PRAGMA table_info(forum_topics)').all()).results.some(c=>c.name==='github_release_url'))throw e;}
-    }
+    if(!columns.results.some(c=>c.name==='github_release_url'))await addColumns(db,'forum_topics',{github_release_url:"TEXT NOT NULL DEFAULT ''"});
     for(const table of ['forum_topics','forum_replies']){
-      if(!(await db.prepare(`PRAGMA table_info(${table})`).all()).results.some(c=>c.name==='edited_at')){
-        try{await db.prepare(`ALTER TABLE ${table} ADD COLUMN edited_at TEXT`).run();}
-        catch(e){if(!(await db.prepare(`PRAGMA table_info(${table})`).all()).results.some(c=>c.name==='edited_at'))throw e;}
-      }
+      await addColumns(db,table,{edited_at:'TEXT',edit_hidden:'INTEGER NOT NULL DEFAULT 0'});
     }
   }).catch(e => { schemas.delete(db); throw e; }));
   await schemas.get(db); return db;

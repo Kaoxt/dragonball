@@ -1,9 +1,9 @@
-import { canReviewReports, reportPage, reportPost, unreadReports, readReport } from './forum-reports.js';
+import { isForumStaff, reportPage, reportPost, unreadReports, readReport } from './forum-reports.js';
 import { unreadMessages, messageView, sendMessage } from './forum-messages.js';
 import { recordTopicView } from './topic-views.js';
 import { ANNOUNCEMENTS_ID, importLegacyNews } from './forum-news.js';
 import { NEWS_CATEGORIES } from '../../public/forum/format.js';
-import { postRecipients, mentionedMembers, mentionInsert, syncMentionVisibility, notifications, unreadNotifications } from './forum-mentions.js';
+import { postRecipients, newTopicNotifications, mentionInsert, syncMentionVisibility, notifications, unreadNotifications } from './forum-mentions.js';
 import { limitForumWrites, forumHandle, forumInput, releaseUrl, IssueError, textField, id, page, requireAdmin, memberSelect, memberJoin, counts, selfMember, ensureMember, mayPost, validCategory } from './forum.js';
 const canEdit=(post,member,admin)=>admin||!!member&&!member.banned&&!post.hidden&&member.id===post.member_id&&Date.now()-Date.parse(post.created_at)<86400000;
 function newsCategory(value) {
@@ -49,7 +49,7 @@ export const onRequestGet = context => forumHandle(context,false,async({db,sessi
   const legacyId=isNews?await importLegacyNews(db):null;
   const me=await selfMember(db,session);
   if(view==='messages'){if(!session)throw new IssueError('Sign in to view messages.',401);return reply(await messageView(db,me,q));}
-  const staff=canReviewReports(session,me);
+  const staff=isForumStaff(session,me);
   if(view==='reports'){
     if(!staff)throw new IssueError('Staff access required.',403);
     return reply(await reportPage(db,session.id,q.has('before')?id(q.get('before')):null));
@@ -104,7 +104,7 @@ export const onRequestGet = context => forumHandle(context,false,async({db,sessi
     if(!topic)throw new IssueError('Discussion not found.',404);
     if(!topic.hidden&&!q.has('after'))topic.view_count=recordTopicView(db,context.request,session,topic.id);
     const after=q.get('reply')?id(q.get('reply'))-1:Math.max(0,Number(q.get('after'))||0);
-    const rows=(await db.prepare(`SELECT t.id,t.body,t.created_at,t.edited_at,t.hidden,${memberSelect},${memberGroup},${memberLikes},((SELECT COUNT(*) FROM forum_topics ft WHERE ft.member_id=m.id AND ft.hidden=0)+(SELECT COUNT(*) FROM forum_replies fr JOIN forum_topics ft ON ft.id=fr.topic_id WHERE fr.member_id=m.id AND fr.hidden=0 AND ft.hidden=0)) AS post_count FROM forum_replies t ${memberJoin} WHERE t.topic_id=? AND t.id>? ${admin?'':'AND t.hidden=0'} ORDER BY t.id LIMIT 21`).bind(topic.id,after).all()).results;
+    const rows=(await db.prepare(`SELECT t.id,t.body,t.created_at,t.edited_at,t.edit_hidden,t.hidden,${memberSelect},${memberGroup},${memberLikes},((SELECT COUNT(*) FROM forum_topics ft WHERE ft.member_id=m.id AND ft.hidden=0)+(SELECT COUNT(*) FROM forum_replies fr JOIN forum_topics ft ON ft.id=fr.topic_id WHERE fr.member_id=m.id AND fr.hidden=0 AND ft.hidden=0)) AS post_count FROM forum_replies t ${memberJoin} WHERE t.topic_id=? AND t.id>? ${admin?'':'AND t.hidden=0'} ORDER BY t.id LIMIT 21`).bind(topic.id,after).all()).results;
     const visible=rows.slice(0,20);
     const follow=await db.prepare('SELECT COUNT(*) AS follower_count,COALESCE(MAX(CASE WHEN member_id=? THEN 1 ELSE 0 END),0) AS following FROM forum_follows WHERE topic_id=?').bind(me?.id||'',topic.id).first();
     if(me&&follow.following&&visible.length)await db.prepare('UPDATE forum_follows SET last_read_reply=MAX(last_read_reply,?) WHERE topic_id=? AND member_id=?').bind(visible.at(-1).id,topic.id,me.id).run();
@@ -115,7 +115,7 @@ export const onRequestGet = context => forumHandle(context,false,async({db,sessi
       author:session.display_name||me?.author||session.username,
       avatar_url:session.avatar_url||me?.avatar_url||''
     } : null;
-    return reply({...common,replyAuthor,topic:{...reaction(topic,'topic'),...follow,can_edit:canEdit(topic,me,admin)},replies:visible.map(r=>({...reaction(r,'reply'),can_edit:!topic.hidden&&canEdit(r,me,admin)||admin})),hasMore:rows.length>20,categories:await categories(db)});
+    return reply({...common,isStaff:staff,replyAuthor,topic:{...reaction(topic,'topic'),...follow,can_edit:canEdit(topic,me,admin)},replies:visible.map(r=>({...reaction(r,'reply'),can_edit:!topic.hidden&&canEdit(r,me,admin)||admin})),hasMore:rows.length>20,categories:await categories(db)});
   }
   if(view==='admin'){
     requireAdmin(admin);
@@ -162,7 +162,7 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
     return reply({ok:true});
   }
   if(action==='reportRead'){
-    if(!canReviewReports(session,await selfMember(db,session)))throw new IssueError('Staff access required.',403);
+    if(!isForumStaff(session,await selfMember(db,session)))throw new IssueError('Staff access required.',403);
     await readReport(db,session.id,id(data.id));
     return reply({ok:true});
   }
@@ -184,11 +184,11 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
       // D1 permits 100 bound parameters per statement, including timestamp/owner.
       for(const chunk of chunks)writes.push(db.prepare(`UPDATE forum_notifications SET read_at=? WHERE recipient_id=? AND read_at IS NULL ${all?'':`AND id IN (${chunk.map(()=>'?').join(',')})`}`).bind(now,member.id,...chunk));
     }
-    if(all&&canReviewReports(session,member)){
+    if(all&&isForumStaff(session,member)){
       writes.push(db.prepare('INSERT OR IGNORE INTO forum_report_reads(report_id,user_id) SELECT id,? FROM forum_reports').bind(session.id));
     }
     if(writes.length)await db.batch(writes);
-    return reply({unreadCount:(await unreadNotifications(db,member))+(canReviewReports(session,member)?await unreadReports(db,session.id):0)});
+    return reply({unreadCount:(await unreadNotifications(db,member))+(isForumStaff(session,member)?await unreadReports(db,session.id):0)});
   }
 
   if(action==='categoryFollow'){
@@ -230,13 +230,16 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
     const targetId=id(data.id),isTopic=action==='topicEdit';
     const target=await db.prepare(isTopic?'SELECT * FROM forum_topics WHERE id=?':'SELECT * FROM forum_replies WHERE id=?').bind(targetId).first();
     if(!target)throw new IssueError(isTopic?'Discussion not found.':'Reply not found.',404);
-    const member=await selfMember(db,session),now=Date.now();
-    if(!canEdit(target,member,admin,now))throw new IssueError('You can edit your own visible posts within 24 hours.',403);
+    const member=await selfMember(db,session);
+    if(data.hideEdit!==undefined&&typeof data.hideEdit!=='boolean')throw new IssueError('Invalid edit note setting.');
+    if(data.hideEdit&&!isForumStaff(session,member))throw new IssueError('Staff access required.',403);
+    if(!canEdit(target,member,admin))throw new IssueError('You can edit your own visible posts within 24 hours.',403);
     if(!isTopic&&!admin){const parent=await db.prepare('SELECT hidden FROM forum_topics WHERE id=?').bind(target.topic_id).first();if(!parent||parent.hidden)throw new IssueError('Discussion not found.',404);}
     const body=textField(data.body,'Message',2,10000);
     const recipients=await postRecipients(db,body),previous=new Set(await postRecipients(db,target.body,false));
     const added=recipients.filter(recipient=>!previous.has(recipient));
-    const editedAt=isTopic&&target.category_id===ANNOUNCEMENTS_ID||admin&&data.hideEdit===true?null:new Date(now).toISOString();
+    const editedAt=new Date().toISOString();
+    const editHidden=data.hideEdit===true||(isTopic&&target.category_id===ANNOUNCEMENTS_ID);
     const statements=[];
     // Keep the original publication/activity dates: edits never reorder News.
     if(isTopic){
@@ -245,9 +248,9 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
       if(data.releaseUrl!==undefined&&!admin)requireAdmin(admin);
       if(url&&target.category_id!==ANNOUNCEMENTS_ID)throw new IssueError('GitHub release links are only available for Announcements.');
       const label=categoryForPost(data.newsCategory,target.category_id,admin,target.news_category);
-      statements.push(db.prepare('UPDATE forum_topics SET title=?,body=?,github_release_url=?,news_category=?,edited_at=? WHERE id=?').bind(title,body,url,label,editedAt,targetId));
+      statements.push(db.prepare('UPDATE forum_topics SET title=?,body=?,github_release_url=?,news_category=?,edited_at=?,edit_hidden=? WHERE id=?').bind(title,body,url,label,editedAt,+editHidden,targetId));
     }
-    else statements.push(db.prepare('UPDATE forum_replies SET body=?,edited_at=? WHERE id=?').bind(body,editedAt,targetId));
+    else statements.push(db.prepare('UPDATE forum_replies SET body=?,edited_at=?,edit_hidden=? WHERE id=?').bind(body,editedAt,+editHidden,targetId));
     const kind=isTopic?'topic':'reply';
     statements.push(syncMentionVisibility(db,kind,targetId,recipients));
     if(added.length){
@@ -255,7 +258,7 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
       statements.push(mentionInsert(db,{kind,postId:targetId,actorId:actor.id,recipients:added,createdAt:new Date().toISOString()}));
     }
     await db.batch(statements);
-    return reply({ok:true,edited_at:editedAt});
+    return reply({ok:true,edited_at:editedAt,edit_hidden:+editHidden});
   }
   if(action==='topicDelete'||action==='replyDelete'){
     requireAdmin(admin);
@@ -289,12 +292,16 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
       const name=textField(data.name,'Category name',1,60),description=textField(data.description??'','Description',0,240);
       if(!Number.isInteger(data.position)||Math.abs(data.position)>9999||typeof data.archived!=='boolean'||typeof data.readOnly!=='boolean')throw new IssueError('Invalid category settings.');
       const existing=data.id?id(data.id):null;
-      const previous=existing?await db.prepare('SELECT id,section_id FROM forum_categories WHERE id=?').bind(existing).first():null;
+      const previous=existing?await db.prepare('SELECT id,section_id,parent_id FROM forum_categories WHERE id=?').bind(existing).first():null;
       if(existing&&!previous)throw new IssueError('Forum not found.',404);
       const sectionId=data.sectionId===undefined?(previous?.section_id||1):id(data.sectionId);
+      if(previous?.parent_id && sectionId!==previous.section_id)throw new IssueError('A subforum belongs to the section of its parent forum.');
       if(!await db.prepare('SELECT id FROM forum_sections WHERE id=?').bind(sectionId).first())throw new IssueError('Choose an existing section.');
       if(await db.prepare('SELECT id FROM forum_categories WHERE name=? AND id!=?').bind(name,existing||0).first())throw new IssueError('A category with this name already exists.');
-      if(existing)await db.prepare('UPDATE forum_categories SET name=?,description=?,position=?,archived=?,read_only=?,section_id=? WHERE id=?').bind(name,description,data.position,+data.archived,existing===ANNOUNCEMENTS_ID?1:+data.readOnly,sectionId,existing).run();
+      if(existing)await db.batch([
+        db.prepare('UPDATE forum_categories SET name=?,description=?,position=?,archived=?,read_only=?,section_id=? WHERE id=?').bind(name,description,data.position,+data.archived,existing===ANNOUNCEMENTS_ID?1:+data.readOnly,sectionId,existing),
+        db.prepare('UPDATE forum_categories SET section_id=? WHERE parent_id=?').bind(sectionId,existing),
+      ]);
       else {
         const result=await db.prepare('INSERT INTO forum_categories(name,description,position,archived,read_only,section_id) SELECT ?,?,?,?,?,? WHERE (SELECT COUNT(*) FROM forum_categories)<100').bind(name,description,data.position,+data.archived,+data.readOnly,sectionId).run();
         if(!result.meta.changes)throw new IssueError('You can create up to 100 categories.');
@@ -338,8 +345,7 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
     if(githubUrl&&category!==ANNOUNCEMENTS_ID)throw new IssueError('GitHub release links are only available for Announcements.');
     const label=categoryForPost(data.newsCategory,category,admin);
     const insert=db.prepare(`INSERT INTO forum_topics(member_id,category_id,title,body,created_at,updated_at,github_release_url,news_category) SELECT ?,?,?,?,?,?,?,? WHERE (SELECT COUNT(*) FROM forum_topics WHERE member_id=? AND created_at>?)<10 AND EXISTS(SELECT 1 FROM forum_members WHERE id=? AND (banned=0 OR ?=1)) AND EXISTS(SELECT 1 FROM forum_settings WHERE posting_open=1 OR ?=1) AND EXISTS(SELECT 1 FROM forum_categories WHERE id=? AND archived=0 AND ((read_only=0 AND id!=4) OR ?=1))`).bind(member.id,category,title,body,now,now,githubUrl,label,member.id,since,member.id,+admin,+admin,category,+admin);
-    const notification=mentionInsert(db,{kind:'topic',actorId:member.id,recipients,createdAt:now,newPost:true});
-    const [result]=await db.batch([insert,...(notification?[notification]:[])]);
+    const [result]=await db.batch([insert,newTopicNotifications(db,recipients)]);
     if(!result.meta.changes)throw new IssueError('Unable to post: the forum settings changed or you reached the limit of 10 topics per day.',429);
     return reply({id:result.meta.last_row_id},201);
   }

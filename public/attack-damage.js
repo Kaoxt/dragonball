@@ -1,7 +1,7 @@
-import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261221-final-physical';
-import {cardRules,compileCard} from './card-rules.js?v=20261221-final-physical';
+import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261223-combat-effects';
+import {cardRules,compileCard} from './card-rules.js?v=20261223-combat-effects';
 import {dragonBallKey} from './dragon-ball-effects.js';
-import {cardDamageModifiers,ballEffect,ballEffectCount} from './card-effects.js?v=20261221-final-physical';
+import {cardDamageModifiers,ballEffect,ballEffectCount,hasSwordOfTrunks} from './card-effects.js?v=20261223-combat-effects';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
 import { personalityPower, powerChart } from './personality-power.js';
@@ -192,10 +192,10 @@ export function automaticReduction(card, zone) {
   return /attacks? (?:against|performed against)|damage from.*attacks? against|[Pp]revent [^.]*?damage from (?:all |each )?(?:your opponent's (?:physical |energy )?attacks|attacks against you|attack your opponent performs)|[Yy]our opponent's attacks (?:deal|do) -/.test(rules)
     && !/once per Combat|you may (?:prevent|reduce)|as a defense/i.test(rules);
 }
-function addModifiers(g, attack, damage, notes) {
+function addModifiers(g, attack, damage, notes, card) {
   const p=g.players[attack.owner];
-  if (/damage cannot be modified/i.test(printedRules(attackCard(g,attack)))) return;
-  const extra=cardDamageModifiers(g,attack);damage.stages+=extra.stages;damage.life+=extra.life;notes.push(...extra.notes);
+  if (/damage cannot be modified/i.test(printedRules(card))) return;
+  const extra=cardDamageModifiers(g,attack,card);damage.stages+=extra.stages;damage.life+=extra.life;notes.push(...extra.notes);
   const mastery=tableDamageModifiers(g,attack);damage.stages+=mastery.stages;damage.life+=mastery.life;if(mastery.stages||mastery.life)notes.push(mastery.name+': +'+damageLabel(mastery));
   for (const {card,zone} of passiveCards(p,g,attack.owner)) {
     // Exact, complete constant clauses only. Activated powers and HIT effects do
@@ -212,13 +212,13 @@ function addModifiers(g, attack, damage, notes) {
   }
 }
 export function damageTraits(g, attack) {
-  const p=g.players[attack.owner], rules=printedRules(attackCard(g,attack));
+  const p=g.players[attack.owner], card=attackCard(g,attack), rules=printedRules(card);
   const constants=passiveCards(p,g,attack.owner).filter(({card})=>!/^Physical attack|^Energy attack/.test(printedRules(card))).map(({card})=>printedRules(card)).join(' ');
   const unpreventable=/(?:^|\.\s+)(?:This attack cannot be stopped or prevented|(?:This )?[Dd]amage(?: from this attack)? cannot be (?:reduced or )?prevented)(?=[.;]|$)/.test(rules)
     || /CONSTANT: Damage from your attacks cannot be redirected, reduced or prevented/.test(constants);
   const unreducible=unpreventable || /CONSTANT: Damage from your attacks cannot be redirected(?:,| or) reduced/.test(constants);
   const noEndurance=unpreventable || /Your opponent cannot use Endurance|Damage from your attacks cannot be prevented by Endurance/i.test(constants) || /(?:Your opponent|The defending player) (?:cannot|may not) use Endurance|Damage(?: from this attack)? cannot be prevented (?:by|with) Endurance/i.test(rules);
-  const banish=masteryBanishesDamage(g,attack)||/Life cards of damage from your attacks are banished|Your attacks' life damage is Banished/i.test(constants);
+  const banish=masteryBanishesDamage(g,attack)||hasSwordOfTrunks(g,attack,card)||/Life cards of damage from your attacks are banished|Your attacks' life damage is Banished/i.test(constants);
   return {unpreventable,unreducible,noEndurance,banish};
 }
 function reductionPlan(g, attack, defense) {
@@ -259,7 +259,7 @@ export function attackDamage(g, attack, defense) {
   const damage=baseDamage(g,attack,card);
   if(damage.reason)return damage;
   const notes=[];
-  addModifiers(g,attack,damage,notes);
+  addModifiers(g,attack,damage,notes,card);
   const reductions=reductionPlan(g,{...attack,cardId:card.id},defense);
   if (reductions.reason) return reductions;
   for(const r of reductions.filter(r=>r.modifier)) {

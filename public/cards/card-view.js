@@ -15,13 +15,18 @@ for(const card of catalog){
   }
  }
  const number=Number(card.number);
- if(card.set!=='Saiyan Saga'||!(number>=1&&number<=50||number===158))continue;
+ // Old decks may reference the retired artwork for #1–50 and #158.
+ const hasRestoration=number>=1&&number<=100;
+ if(card.set!=='Saiyan Saga'||(!hasRestoration&&number!==158))continue;
  for(const original of [card.image,card.downloadImage]){
   if(!original)continue;
   const path=original.split('?')[0];
-  const classic=prefix+'classic/'+path.slice(prefix.length);
-  images.set(path,{original,classic});
-  images.set(classic,{original,classic});
+  const suffix=path.slice(prefix.length);
+  const restored=hasRestoration?prefix+'restored/'+suffix:null;
+  const pair={original,path,restored};
+  images.set(path,pair);
+  images.set(prefix+'classic/'+suffix,pair);
+  if(restored)images.set(restored,pair);
  }
 }
 
@@ -33,8 +38,9 @@ export function cardViewImage(source,view=globalThis.document?.documentElement?.
  if(updatedHiTechImages.has(canonicalPath))return updatedHiTechImages.get(canonicalPath);
  const pair=images.get(canonicalPath);
  if(!pair)return source;
- if(view==='classic')return pair.classic;
- return canonicalPath!==url.pathname||url.pathname.startsWith(prefix+'classic/')?pair.original:source;
+ // Retain the stored account preference while replacing the artwork it selects.
+ if(view==='classic'&&pair.restored)return pair.restored;
+ return url.pathname===pair.path?source:pair.original;
 }
 
 if(typeof window!=='undefined')window.addEventListener('dragon:card-view-change',()=>{
