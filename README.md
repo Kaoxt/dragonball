@@ -118,6 +118,8 @@ The forum at `/forums/` adapts the forum implementation from `Kaoxt/site` (The K
 
 **Follow** on a forum sends an in-app notification when another member starts a topic there. Each subforum has its own Follow button. Opening an alert in the forum or account inbox marks it as read. Unfollowing stops future alerts and keeps the existing history.
 
+Use **Quote** on a post or type `@name` to notify a member. A typed tag matches a unique public display name containing letters A–Z, numbers or underscores, regardless of case. Choose a suggestion to identify a member with a shared name, spaces or other characters. A quote and tag in the same post produce one alert per person. Tags inside quotes and code stay silent.
+
 Administrators and moderators can hide the **Edited** note when saving a topic or reply they have permission to edit. The timestamp stays in the database. The checkbox applies to that edit only.
 
 Registration and login live at `/account/`. Users register with a username and a 8–128 character password. Passwords use salted scrypt (N=32768, r=8, p=3). Only hashed session tokens and recovery codes are stored. Sessions use HttpOnly, SameSite=Lax, Secure cookies on HTTPS and expire after 30 days. Password changes/recovery revoke old sessions and rotate recovery codes. Recovery requires the code saved by the user; email recovery is not configured.

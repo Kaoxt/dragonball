@@ -2,7 +2,16 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import * as DragonForumFormat from '../public/forum/format.js';
+import { notificationLink } from '../public/forum/notification-links.js';
 import vm from 'node:vm';
+
+test('both inboxes label quote and tag alerts and preserve older notifications',()=>{
+ const link=(reason,followedForum)=>notificationLink({id:3,actor:{author:'Kai & Jo'},topicTitle:'Deck <ideas>',url:'/forums/topic/2?reply=7',reason,followedForum},DragonForumFormat.esc);
+ assert.equal(link('quote','General'),'<a data-notification="3" href="/forums/topic/2?reply=7">Kai &amp; Jo quoted you in <strong>Deck &lt;ideas&gt;</strong></a>');
+ assert.match(link('mention','General'),/tagged you in/);
+ assert.match(link(null,'General'),/started a new topic in General/);
+ assert.match(link(),/mentioned or quoted you in/);
+});
 
 const sections=[{id:2,name:'TCG & Games'},{id:1,name:'Community'}];
 const categories=[{id:1,name:'Gameplay',section_id:2,topic_count:2,reply_count:3},{id:2,name:'Introductions',section_id:1,topic_count:0,reply_count:0}];

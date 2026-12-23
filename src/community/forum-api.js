@@ -3,7 +3,7 @@ import { unreadMessages, messageView, sendMessage } from './forum-messages.js';
 import { recordTopicView } from './topic-views.js';
 import { ANNOUNCEMENTS_ID, importLegacyNews } from './forum-news.js';
 import { NEWS_CATEGORIES } from '../../public/forum/format.js';
-import { postRecipients, newTopicNotifications, mentionInsert, syncMentionVisibility, notifications, unreadNotifications } from './forum-mentions.js';
+import { preparePost, newTopicNotifications, mentionInsert, syncMentionVisibility, notifications, unreadNotifications } from './forum-mentions.js';
 import { limitForumWrites, forumHandle, forumInput, releaseUrl, IssueError, textField, id, page, requireAdmin, memberSelect, memberJoin, counts, selfMember, ensureMember, mayPost, validCategory } from './forum.js';
 import { markForumRead, markTopicRead, topicUnreadSql } from './forum-reads.js';
 import { previousLogin } from './session.js';
@@ -120,7 +120,13 @@ export const onRequestGet = context => forumHandle(context,false,async({db,sessi
   if(view==='alerts'){if(!session)throw new IssueError('Sign in to view alerts.',401);return reply({messages:await unreadMessages(db,me),notifications:(await unreadNotifications(db,me))+(staff?await unreadReports(db,session.id):0)});}
   if(view==='mentionMembers'){
     if(!session)throw new IssueError('Sign in to mention a member.',401);
-    const members=(await db.prepare(`SELECT ${memberSelect} FROM forum_members m LEFT JOIN account_preferences p ON p.user_id=m.user_id LEFT JOIN account_avatars a ON a.user_id=m.user_id WHERE m.banned=0 AND instr(lower(COALESCE(NULLIF(p.display_name,''),m.author)),lower(?))>0 ORDER BY lower(COALESCE(NULLIF(p.display_name,''),m.author)),m.id LIMIT 8`).bind((q.get('q')||'').trim().slice(0,80)).all()).results;
+    const query=(q.get('q')||'').trim().slice(0,80);
+    const members=(await db.prepare(`SELECT * FROM (
+      SELECT ${memberSelect} FROM forum_members m LEFT JOIN account_preferences p ON p.user_id=m.user_id
+      LEFT JOIN account_avatars a ON a.user_id=m.user_id WHERE m.banned=0
+    ) WHERE instr(lower(author),lower(?))>0
+    ORDER BY author=? COLLATE NOCASE DESC, instr(lower(author),lower(?))=1 DESC, lower(author),member_id LIMIT 8`)
+      .bind(query,query,query).all()).results;
     return reply({members});
   }
   if(view==='notifications'){
@@ -309,8 +315,8 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
     if(data.hideEdit&&!isForumStaff(session,member))throw new IssueError('Staff access required.',403);
     if(!canEdit(target,member,admin))throw new IssueError('You can edit your own visible posts within 24 hours.',403);
     if(!isTopic&&!admin){const parent=await db.prepare('SELECT hidden FROM forum_topics WHERE id=?').bind(target.topic_id).first();if(!parent||parent.hidden)throw new IssueError('Discussion not found.',404);}
-    const body=textField(data.body,'Message',2,10000);
-    const recipients=await postRecipients(db,body),previous=new Set(await postRecipients(db,target.body,false));
+    const {body,recipients,quoted}=await preparePost(db,textField(data.body,'Message',2,10000));
+    const previous=new Set((await preparePost(db,target.body,false)).recipients);
     const added=recipients.filter(recipient=>!previous.has(recipient));
     const editedAt=new Date().toISOString();
     const editHidden=data.hideEdit===true||(isTopic&&target.category_id===ANNOUNCEMENTS_ID);
@@ -326,13 +332,13 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
     }
     else statements.push(db.prepare('UPDATE forum_replies SET body=?,edited_at=?,edit_hidden=? WHERE id=?').bind(body,editedAt,+editHidden,targetId));
     const kind=isTopic?'topic':'reply';
-    statements.push(syncMentionVisibility(db,kind,targetId,recipients));
+    statements.push(syncMentionVisibility(db,kind,targetId,recipients,quoted));
     if(added.length){
       const actor=member||await ensureMember(db,session,context.env,data.profileId);
-      statements.push(mentionInsert(db,{kind,postId:targetId,actorId:actor.id,recipients:added,createdAt:new Date().toISOString()}));
+      statements.push(mentionInsert(db,{kind,postId:targetId,actorId:actor.id,recipients:added,quoted,createdAt:new Date().toISOString()}));
     }
     await db.batch(statements);
-    return reply({ok:true,edited_at:editedAt,edit_hidden:+editHidden});
+    return reply({ok:true,body,edited_at:editedAt,edit_hidden:+editHidden});
   }
   if(action==='topicDelete'||action==='replyDelete'){
     requireAdmin(admin);
@@ -402,8 +408,8 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
   }
   if(!['profile','topic','reply'].includes(action))throw new IssueError('Unknown action.');
   // Validate before creating a member or looking up profile data.
-  const body=action==='profile'?textField(data.about??'','About me',0,1000):textField(data.body,'Message',2,10000);
-  const recipients=action==='profile'?[]:await postRecipients(db,body);
+  const {body,recipients,quoted}=action==='profile'?{body:textField(data.about??'','About me',0,1000)}:
+    await preparePost(db,textField(data.body,'Message',2,10000));
   const title=action==='topic'?textField(data.title,'Title',5,160):'';
   const githubUrl=action==='topic'?releaseUrl(data.releaseUrl):'';
   if(githubUrl&&!admin)requireAdmin(admin);
@@ -419,7 +425,7 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
     if(githubUrl&&category!==ANNOUNCEMENTS_ID)throw new IssueError('GitHub release links are only available for Announcements.');
     const label=categoryForPost(data.newsCategory,category,admin);
     const insert=db.prepare(`INSERT INTO forum_topics(member_id,category_id,title,body,created_at,updated_at,github_release_url,news_category) SELECT ?,?,?,?,?,?,?,? WHERE (SELECT COUNT(*) FROM forum_topics WHERE member_id=? AND created_at>?)<10 AND EXISTS(SELECT 1 FROM forum_members WHERE id=? AND (banned=0 OR ?=1)) AND EXISTS(SELECT 1 FROM forum_settings WHERE posting_open=1 OR ?=1) AND EXISTS(SELECT 1 FROM forum_categories WHERE id=? AND archived=0 AND ((read_only=0 AND id!=4) OR ?=1))`).bind(member.id,category,title,body,now,now,githubUrl,label,member.id,since,member.id,+admin,+admin,category,+admin);
-    const [result]=await db.batch([insert,newTopicNotifications(db,recipients)]);
+    const [result]=await db.batch([insert,newTopicNotifications(db,recipients,quoted)]);
     if(!result.meta.changes)throw new IssueError('Unable to post: the forum settings changed or you reached the limit of 10 topics per day.',429);
     return reply({id:result.meta.last_row_id},201);
   }
@@ -427,7 +433,7 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
   if(!topic||topic.hidden)throw new IssueError('Discussion not found.',404);
   if(topic.locked&&!admin)throw new IssueError('This discussion is locked.',409);
   const insert=db.prepare(`INSERT INTO forum_replies(topic_id,member_id,body,created_at) SELECT ?,?,?,? WHERE (SELECT COUNT(*) FROM forum_replies WHERE member_id=? AND created_at>?)<50 AND EXISTS(SELECT 1 FROM forum_topics WHERE id=? AND hidden=0 AND (locked=0 OR ?=1)) AND EXISTS(SELECT 1 FROM forum_members WHERE id=? AND (banned=0 OR ?=1)) AND EXISTS(SELECT 1 FROM forum_settings WHERE posting_open=1 OR ?=1)`).bind(topicId,member.id,body,now,member.id,since,topicId,+admin,member.id,+admin,+admin);
-  const notification=mentionInsert(db,{kind:'reply',actorId:member.id,recipients,createdAt:now,newPost:true});
+  const notification=mentionInsert(db,{kind:'reply',actorId:member.id,recipients,quoted,createdAt:now,newPost:true});
   const [result]=await db.batch([insert,...(notification?[notification]:[]),db.prepare('UPDATE forum_topics SET updated_at=(SELECT MAX(created_at) FROM forum_replies WHERE topic_id=? AND hidden=0) WHERE id=? AND updated_at<(SELECT MAX(created_at) FROM forum_replies WHERE topic_id=? AND hidden=0)').bind(topicId,topicId,topicId)]);
   if(!result.meta.changes)throw new IssueError('Unable to reply: the discussion settings changed or you reached the limit of 50 replies per day.',429);
   return reply({id:result.meta.last_row_id},201);

@@ -132,7 +132,7 @@
    const r=await request('/api/forum?view=notifications',{cache:'no-store'});
    const d=await r.json();if(!r.ok)throw Error(d.error);
    if(!d.notifications.length){box.innerHTML='<p>No notifications yet. Mentions, quotes and new topics in forums you follow will appear here.</p>';return;}
-   const {notificationLink,bindNotificationLinks}=await import('/forum/notification-links.js');
+   const {notificationLink,bindNotificationLinks}=await import('/forum/notification-links.js?v=20261223-quote-tags');
    box.innerHTML=`<ul class="account-notification-list">${d.notifications.map(n=>`<li>${notificationLink(n,esc)}${n.readAt?'':'<span class="account-badge">New</span>'}</li>`).join('')}</ul><button id="mark-notifications" type="button">Mark all as read</button>`;
    bindNotificationLinks(box,id=>markRead({ids:[id]}),showError);
    box.querySelector('#mark-notifications').onclick=async()=>{

@@ -434,6 +434,7 @@ test('following a forum notifies members of new topics and respects read state a
  assert.equal(notices.unreadCount,1);
  const [notice]=notices.notifications;
  assert.equal(notice.followedForum,'General');
+ assert.equal(notice.reason,null);
  assert.equal(notice.actor.author,'alice');
  assert.equal(notice.topicTitle,topic.title);
  assert.equal(notice.url,`/forums/topic/${id}`);
@@ -462,12 +463,18 @@ test('forum alerts survive mention edits, respect bans and disappear for hidden 
  assert.equal(created.status,201);
  const id=created.data.id;
  const inbox=async name=>(await f.forum(name,null,{view:'notifications'})).data;
- assert.equal((await inbox('alice')).notifications.length,1);
+ const mentioned=await inbox('alice');
+ assert.equal(mentioned.notifications.length,1);
+ assert.equal(mentioned.notifications[0].reason,'mention');
+ assert.equal(mentioned.notifications[0].followedForum,'Announcements');
  assert.equal((await inbox('bob')).notifications[0].followedForum,'Announcements');
  f.env.DB.prepare("UPDATE forum_members SET banned=0 WHERE author='carol'").run();
  assert.equal((await inbox('carol')).notifications.length,0);
  assert.equal((await f.forum('owner',{...topic,action:'topicEdit',id})).status,200);
- assert.equal((await inbox('alice')).unreadCount,1);
+ const followed=await inbox('alice');
+ assert.equal(followed.unreadCount,1);
+ assert.equal(followed.notifications[0].reason,null);
+ assert.equal(followed.notifications[0].id,mentioned.notifications[0].id);
  assert.equal((await inbox('bob')).unreadCount,1);
  const moderate={action:'topicModerate',id,categoryId:4,pinned:false,locked:false};
  await f.forum('owner',{...moderate,hidden:true});
@@ -479,6 +486,85 @@ test('forum alerts survive mention edits, respect bans and disappear for hidden 
  assert.equal((await inbox('bob')).notifications.length,0);
 });
 
+test('plain tags resolve exact public names, deduplicate notifications and survive reply edits',async()=>{
+ const f=await fixture();
+ for(const name of ['alice','player','bob'])await f.register(name);
+ await f.auth('player','profile',{displayName:'Kaoxt'});
+ const player=(await f.auth('player','session')).data.user;
+ const tag=name=>`@[${name}](member:${player.memberId})`;
+ const inbox=async name=>(await f.forum(name,null,{view:'notifications'})).data.notifications;
+ const created=await f.forum('alice',{...topic,body:'Hi @kaoxt! @Kaoxt, any ideas?'});
+ assert.equal(created.status,201);
+ const id=created.data.id,detail=async()=>(await f.forum(null,null,{view:'topic',id})).data;
+ assert.equal((await detail()).topic.body,`Hi ${tag('kaoxt')}! ${tag('Kaoxt')}, any ideas?`);
+ const notices=await inbox('player');
+ assert.equal(notices.length,1);
+ assert.equal(notices[0].reason,'mention');
+ assert.equal(notices[0].url,`/forums/topic/${id}`);
+ const reply=await f.forum('bob',{action:'reply',id,body:'@KAOXT and @bob'});
+ assert.equal(reply.status,201);
+ assert.ok((await detail()).replies[0].body.startsWith(tag('KAOXT')+' and '));
+ const [notice]=await inbox('player');
+ assert.equal(notice.reason,'mention');
+ assert.equal(notice.url,`/forums/topic/${id}?reply=${reply.data.id}`);
+ assert.deepEqual(await inbox('bob'),[],'self tag');
+ assert.deepEqual(await inbox('alice'),[],'topic owner was not tagged');
+ const edit=body=>f.forum('bob',{action:'replyEdit',id:reply.data.id,body});
+ assert.equal((await edit('Removing the tag')).status,200);
+ assert.deepEqual(await inbox('player'),notices);
+ assert.equal((await edit('Thanks @Kaoxt!')).status,200);
+ assert.equal((await detail()).replies[0].body,`Thanks ${tag('Kaoxt')}!`);
+ assert.deepEqual((await inbox('player')).map(n=>n.id),[notice.id,notices[0].id]);
+ assert.equal((await edit('Thanks @Kaoxt and @alice!')).status,200);
+ assert.deepEqual((await inbox('alice')).map(n=>[n.reason,n.url]),[['mention',notice.url]]);
+});
+
+test('ambiguous, unknown and banned tags remain plain text and send no notifications',async()=>{
+ const f=await fixture();
+ for(const name of ['alice','bob','carol','dave'])await f.register(name);
+ await f.auth('bob','profile',{displayName:'Kaoxt'});
+ await f.auth('carol','profile',{displayName:'kaoxt'});
+ f.env.DB.prepare("UPDATE forum_members SET banned=1 WHERE author='dave'").run();
+ const body='Hi @Kaoxt, @unknown, @bob and @dave!';
+ const created=await f.forum('alice',{...topic,body});
+ assert.equal(created.status,201);
+ assert.equal((await f.forum(null,null,{view:'topic',id:created.data.id})).data.topic.body,body);
+ assert.equal(f.env.DB.prepare('SELECT COUNT(*) AS n FROM forum_notifications').first().n,0);
+});
+
+test('copied text, literal examples and partial names do not create tags or quote alerts',async()=>{
+ const f=await fixture();await f.register('alice');await f.register('kaoxt');
+ const id=(await f.forum('kaoxt',topic)).data.id;
+ const body=[
+  '> @Kaoxt in a quote', '`@Kaoxt` and \\@Kaoxt', 'mail@Kaoxt.com', 'https://example.com/@Kaoxt',
+  '[profile](https://example.com/@Kaoxt)', '@kaoxt_extra', '```md', '@Kaoxt',
+  `> [On Dec 21, 2026, 8:37 PM, kaoxt wrote:](/forums/topic/${id})`, '> Another example', '```'
+ ].join('\n');
+ assert.equal((await f.forum('alice',{action:'reply',id,body})).status,201);
+ assert.equal((await f.forum(null,null,{view:'topic',id})).data.replies[0].body,body);
+ assert.deepEqual((await f.forum('kaoxt',null,{view:'notifications'})).data.notifications,[]);
+});
+
+test('quoting a topic or a reply alerts its author and skips nested quotations',async()=>{
+ const f=await fixture();
+ for(const name of ['alice','bob','carol'])await f.register(name);
+ const id=(await f.forum('alice',topic)).data.id;
+ const inbox=async name=>(await f.forum(name,null,{view:'notifications'})).data.notifications;
+ const quote=(name,url,body)=>`> [On Dec 21, 2026, 8:37 PM, ${name} wrote:](${url})\n${body.split('\n').map(line=>'> '+line).join('\n')}`;
+ const url=`/forums/topic/${id}`;
+ const body=quote('alice',url,topic.body)+'\n\nGreat deck!';
+ const first=await f.forum('bob',{action:'reply',id,body});
+ assert.equal(first.status,201);
+ const second=await f.forum('carol',{action:'reply',id,body:quote('bob',url+'?reply='+first.data.id,body)+'\n\nAgreed!'});
+ assert.equal(second.status,201);
+ for(const [name,reply] of [['alice',first],['bob',second]]){
+  const notices=await inbox(name);
+  assert.equal(notices.length,1);
+  assert.equal(notices[0].reason,'quote');
+  assert.equal(notices[0].url,url+'?reply='+reply.data.id);
+ }
+});
+
 test('linked quotes notify the original author, deduplicate mentions, and skip hidden sources',async()=>{
  const f=await fixture();await f.register('alice');await f.register('bob');
  const t=(await f.forum('alice',topic)).data.id;
@@ -487,6 +573,7 @@ test('linked quotes notify the original author, deduplicate mentions, and skip h
  const r=await f.forum('bob',{action:'reply',id:t,body});assert.equal(r.status,201,JSON.stringify(r));
  const n=(await f.forum('alice',null,{view:'notifications'})).data;
  assert.equal(n.unreadCount,1);assert.equal(n.notifications[0].replyId,r.data.id);
+ assert.equal(n.notifications[0].reason,'quote');
  assert.equal(n.notifications[0].url,`/forums/topic/${t}?reply=${r.data.id}`);
  const self=await f.forum('alice',{action:'reply',id:t,body});assert.equal(self.status,201);
  assert.equal((await f.forum('alice',null,{view:'notifications'})).data.unreadCount,1);

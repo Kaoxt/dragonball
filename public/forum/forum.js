@@ -202,6 +202,7 @@
     form.querySelector('[data-cancel-edit]').onclick=()=>{form.remove();body.hidden=false;button.hidden=false;focusPostActions(button);};
     bindPost(form,f=>({...f,hideEdit:f.hideEdit==='on',action:kind+'Edit',id:post.id}),async result=>{
       Object.assign(post,Object.fromEntries(new FormData(form)),{edited_at:result.edited_at,edit_hidden:result.edit_hidden});
+      if(result.body!==undefined)post.body=result.body;
       panel.querySelector('[data-edited-note]').innerHTML=editedNote(post,kind);
       if(kind==='topic'&&d.isAdmin&&post.category_id===4){post.news_category=post.newsCategory;post.github_release_url=post.releaseUrl;panel.querySelector('[data-release-link]').innerHTML=releaseLink(post);}
       body.innerHTML=rich(post.body);body.hidden=false;form.remove();button.hidden=false;

@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const { render, memberIdPattern, IMAGE_PATH, MENTION, escapedAt } = window.DragonForumFormat;
+  const { render, plainMentions, memberIdPattern, IMAGE_PATH, MENTION, escapedAt } = window.DragonForumFormat;
   const icons = {
     Bold: '<path d="M6 4h7a4 4 0 0 1 0 8H6zm0 8h8a4 4 0 0 1 0 8H6z"/>',
     Italic: '<path d="M10 4h10M4 20h10M15 4 9 20"/>',
@@ -44,18 +44,87 @@
   const insideMention = (value, caret) => [...value.matchAll(new RegExp(MENTION, 'gi'))].some(match =>
     match[1].length <= 160 && caret > match.index && caret < match.index + match[0].length);
 
-  function mentionQuery(input) {
-    const start = input.selectionStart, end = input.selectionEnd, value = input.value;
-    if (start !== end || input.disabled || input.readOnly || input.form?.dataset.busy || insideMention(value, end) || !canMentionAt(value, end)) return null;
+  const mentionBoundary = /[\s([{,:;!?]/;
+  const mentionContinuation = /^(?:[\p{L}\p{M}\p{N}_@/]|[.-][\p{L}\p{N}_])/u;
+  function mentionQuery(input, value) {
+    const start = input.selectionStart, end = input.selectionEnd;
+    if (start !== end || input.disabled || input.readOnly || input.form?.dataset.busy) return null;
     const at = value.lastIndexOf('@', end - 1);
-    if (at < 0 || at >= end || escapedAt(value, at) || (at && !/[\s([{,:;!?]/.test(value[at - 1]))) return null;
+    if (at < 0 || at >= end || (at && !mentionBoundary.test(value[at - 1]))) return null;
+    // Only replace the word being typed. A space or punctuation finishes a
+    // plain @handle, and moving the caret into a word must not split it.
     const query = value.slice(at + 1, end);
-    if (query.length > 50 || /[\r\n@\[\]<>`\\]/.test(query)) return null;
-    return { start: at, end, query: query.trim(), value };
+    if (query.length > 50 || (query && !/^[\p{L}\p{M}\p{N}_]+(?:[.-][\p{L}\p{M}\p{N}_]+)*$/u.test(query))) return null;
+    if (mentionContinuation.test(value.slice(end)) || /(?:https?:\/\/|www\.)\S*$/i.test(value.slice(0, at))) return null;
+    if (insideMention(value, end) || !canMentionAt(value, end)) return null;
+    return { start: at, end, query, value: input.value };
   }
 
   const fits = (input, start, end, replacement) => input.maxLength < 0 || input.value.length - (end - start) + replacement.length <= input.maxLength;
   const memberToken = member => '@[' + member.author.replace(/[\\[\]]/g, '\\$&') + '](member:' + member.member_id + ')';
+
+  // Keep the textarea readable and retain the exact account selected, even for
+  // names with spaces or duplicates. Only the preview and submitted text need IDs.
+  function draftTags(input) {
+    let tags = [], previous = input.value || '';
+    const remember = (start, text, token) => {
+      const end = start + text.length;
+      tags = tags.filter(tag => tag.end <= start || tag.start >= end);
+      tags.push({start, end, token});
+    };
+    // Reopen saved tags for editing without changing literal examples or quotes.
+    let removed = 0;
+    previous = previous.replace(new RegExp(MENTION, 'gi'), (token, label, id, index, value) => {
+      if (label.length > 160 || escapedAt(value, index) || !canMentionAt(value, index)) return token;
+      const text = plainMentions(token);
+      remember(index - removed, text, token);
+      removed += token.length - text.length;
+      return text;
+    });
+    if (removed) input.value = previous;
+
+    function changed() {
+      const value = input.value;
+      if (previous === value) return;
+      // Shift tags after the edited range. Editing a name releases its old ID.
+      let start = 0, end = previous.length;
+      const delta = value.length - previous.length;
+      while (start < end && start < input.selectionStart && previous[start] === value[start]) start++;
+      while (end > start && end + delta > start && previous[end-1] === value[end+delta-1]) end--;
+      // Wrapping a selection in bold or italic moves its contents intact.
+      const original = previous.slice(start,end);
+      const replacement = value.slice(start,end+delta);
+      const wrap = original && replacement.length > original.length ? replacement.indexOf(original) : -1;
+      tags = tags.filter(tag => {
+        if (tag.start >= end) { tag.start += delta; tag.end += delta; }
+        else if (wrap >= 0 && tag.start >= start && tag.end <= end) { tag.start += wrap; tag.end += wrap; }
+        else if (tag.end > start) return false;
+        return (!tag.start || mentionBoundary.test(value[tag.start-1]) || /[*+]/.test(value[tag.start-1])) &&
+          !mentionContinuation.test(value.slice(tag.end));
+      });
+      previous = value;
+    }
+    // Names can themselves contain spaces, backticks and @ signs. Keep their
+    // offsets but exclude their contents from autocomplete and code detection.
+    const masked = () => {
+      let value = input.value;
+      for (const tag of tags) value = value.slice(0,tag.start) + ' '.repeat(tag.end-tag.start) + value.slice(tag.end);
+      return value;
+    };
+    const encoded = () => {
+      changed();
+      const prose = masked();
+      let value = input.value;
+      for (const tag of tags.slice().sort((a,b) => b.start - a.start)) {
+        if (canMentionAt(prose, tag.start)) value = value.slice(0,tag.start) + tag.token + value.slice(tag.end);
+      }
+      return value;
+    };
+    input.addEventListener('input', changed);
+    input.form?.addEventListener('reset', () => { tags = []; previous = input.defaultValue; });
+    input.form?.addEventListener('formdata', event => event.formData.set(input.name, encoded()));
+    return { encoded, masked, add(start, text, token) { changed(); remember(start, text, token); } };
+  }
 
   function attachImages(input, editor, bar) {
     const button = document.createElement('button');
@@ -155,7 +224,7 @@
     input.form?.addEventListener('reset', () => { status.textContent = ''; });
   }
 
-  function attachMentions(input, editor, bar) {
+  function attachMentions(input, editor, bar, tags) {
     const picker = document.createElement('div');
     picker.className = 'forum-mention-picker';
     picker.hidden = true;
@@ -176,7 +245,7 @@
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = '@';
-    button.title = 'Tag a member';
+    button.title = 'Tag a member with @name';
     button.setAttribute('aria-label', 'Tag a member');
     button.setAttribute('aria-controls', list.id);
     button.setAttribute('aria-expanded', 'false');
@@ -226,14 +295,15 @@
       }
       const following = input.value.slice(snapshot.end);
       const token = memberToken(member);
-      let replacement = token + (/^[\s.,!?;:)\]}]/.test(following) ? '' : ' ');
-      if (!fits(input, snapshot.start, snapshot.end, replacement) && fits(input, snapshot.start, snapshot.end, token)) replacement = token;
-      if (!fits(input, snapshot.start, snapshot.end, replacement)) {
+      const text = '@' + member.author;
+      const space = /^[\s.,!?;:)\]}]/.test(following) ? '' : ' ';
+      if (input.maxLength >= 0 && tags.encoded().length - (snapshot.end - snapshot.start) + token.length + space.length > input.maxLength) {
         showStatus('This tag does not fit in your post. Shorten your message first.');
         return;
       }
       clear();
-      input.setRangeText(replacement, snapshot.start, snapshot.end, 'end');
+      input.setRangeText(text + space, snapshot.start, snapshot.end, 'end');
+      tags.add(snapshot.start, text, token);
       input.focus();
       input.dispatchEvent(new Event('input', { bubbles: true }));
     };
@@ -266,20 +336,23 @@
         if (window.DragonIssueMedia?.avatar) avatar.innerHTML = window.DragonIssueMedia.avatar(member.author, member.avatar_url, member.avatar_color);
         else avatar.textContent = member.author[0].toUpperCase();
         const label = document.createElement('span');
-        label.textContent = member.author;
+        label.textContent = '@' + member.author;
         option.append(avatar, label);
+        option.onpointermove = event => {
+          if (event.pointerType === 'mouse' && index !== active) setActive(index);
+        };
         // Prevent the compatibility mouse event from moving the text caret.
         // Touch scrolling remains native because no touch/pointer start is cancelled.
         option.onmousedown = event => event.preventDefault();
         option.onclick = () => choose(index, snapshot, version);
         list.append(option);
       });
-      showStatus(members.length ? 'Choose a member to tag. Use ↑ and ↓, then Enter, or tap a name.' : 'No matching members. Try another name.');
+      showStatus(members.length ? 'Tap a name or use ↑ ↓ and Enter to tag a member.' : 'No matching members. Try another name.');
       setActive(members.length ? 0 : -1);
     };
     const update = () => {
       if (composing || input.isConnected === false || document.activeElement !== input) { clear(); return; }
-      const next = mentionQuery(input);
+      const next = mentionQuery(input, tags.masked());
       if (!next) { clear(); return; }
       if (current && current.value === next.value && current.start === next.start && current.end === next.end) return;
       clear();
@@ -307,19 +380,21 @@
         showStatus('Move outside the existing tag to add another member.');
         return;
       }
-      if (!canMentionAt(input.value, start)) {
+      if (!canMentionAt(tags.masked(), start)) {
         clear();
         showStatus('Move outside quoted text or code to tag a member.');
         return;
       }
-      const prefix = start && !/[\s([{,:;!?]/.test(input.value[start - 1]) ? ' ' : '';
-      const replacement = prefix + '@';
+      const prefix = start && !mentionBoundary.test(input.value[start - 1]) ? ' ' : '';
+      const separate = mentionContinuation.test(input.value.slice(end));
+      const replacement = prefix + '@' + (separate ? ' ' : '');
       if (!fits(input, start, end, replacement)) {
         clear();
         showStatus('Your post is at its character limit. Shorten it before adding a tag.');
         return;
       }
       input.setRangeText(replacement, start, end, 'end');
+      if (separate) input.setSelectionRange(start + prefix.length + 1, start + prefix.length + 1);
       input.dispatchEvent(new Event('input', { bubbles: true }));
     };
     input.addEventListener('input', update);
@@ -360,6 +435,7 @@
       if (input.dataset.editor) return;
       const focused = document.activeElement === input;
       const selection = focused && [input.selectionStart, input.selectionEnd, input.selectionDirection];
+      const tags = draftTags(input);
       input.dataset.editor = '1';
       input.id ||= 'message-' + Math.random().toString(36).slice(2);
       // Keep the real textarea for native validation, mobile selection and FormData.
@@ -409,9 +485,9 @@
           input.focus();
           input.dispatchEvent(new Event('input', { bubbles: true }));
         };
+        if (name === 'Underline') attachMentions(input, editor, bar, tags);
         if (name === 'Link') attachImages(input, editor, bar);
       });
-      attachMentions(input, editor, bar);
       const toggle = document.createElement('button');
       toggle.type = 'button';
       toggle.innerHTML = icon('Preview');
@@ -422,17 +498,17 @@
       toggle.onclick = () => {
         const show = preview.hidden;
         preview.hidden = !show;
-        preview.innerHTML = render(input.value) || '<p>Nothing to preview yet.</p>';
+        preview.innerHTML = render(tags.encoded()) || '<p>Nothing to preview yet.</p>';
         toggle.innerHTML = icon('Preview');
         toggle.title = show ? 'Close preview' : 'Preview';
         toggle.setAttribute('aria-label', show ? 'Close preview' : 'Preview');
         toggle.setAttribute('aria-pressed', String(show));
       };
-      input.addEventListener('input', () => { if (!preview.hidden) preview.innerHTML = render(input.value); });
+      input.addEventListener('input', () => { if (!preview.hidden) preview.innerHTML = render(tags.encoded()); });
       const hint = document.createElement('p');
       hint.id = input.id + '-hint';
       hint.className = 'issue-note forum-editor-hint';
-      hint.textContent = 'Select text to format it. Type @ and choose a member to tag them (up to 10 per post). Preview shows how your post will look.';
+      hint.textContent = 'Type @name to notify a member when you post. Choose a suggestion for names with spaces or symbols. Tag up to 10 members per post. Select text to format it.';
       editor.append(hint);
       if (focused) {
         input.focus({ preventScroll: true });
