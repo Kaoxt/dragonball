@@ -128,17 +128,18 @@
     return `<details class="forum-post-actions"><summary aria-label="Post actions" title="Post actions"><span class="forum-action-icon" aria-hidden="true"></span></summary>
       <div class="forum-action-menu" role="group" aria-label="Post actions">${report}<button type="button" data-share="${kind}" data-id="${post.id}">Share this post</button>${edit}${manage}</div></details>`;
   };
-  function closePostActions(except=null){root.querySelectorAll('.forum-post-actions[open]').forEach(menu=>{if(menu!==except)menu.open=false;});}
+  const menuSelector='.forum-post-actions, .forum-sort';
+  function closeMenus(except=null){root.querySelectorAll(menuSelector).forEach(menu=>{if(menu.open&&menu!==except)menu.open=false;});}
   document.addEventListener('click',event=>{
-    const menu=event.target.closest('.forum-post-actions');
-    closePostActions(menu);
+    const menu=event.target.closest(menuSelector);
+    closeMenus(menu);
     if(menu&&event.target.closest('button')){menu.open=false;if(menu.contains(document.activeElement))menu.querySelector('summary').focus();}
   });
   root.addEventListener('keydown',event=>{
-    const menu=event.target.closest('.forum-post-actions');
+    const menu=event.target.closest(menuSelector);
     if(menu&&event.key==='Escape'){event.preventDefault();menu.open=false;menu.querySelector('summary').focus();}
   });
-  document.addEventListener('focusin',event=>closePostActions(event.target.closest('.forum-post-actions')));
+  document.addEventListener('focusin',event=>closeMenus(event.target.closest(menuSelector)));
   const focusPostActions=button=>button.closest('.forum-post-actions').querySelector('summary').focus();
   const editedNote=(post,kind)=>post.edited_at&&!post.edit_hidden&&!(kind==='topic'&&post.category_id===4)?`<p class="forum-edited-note">Edited <time datetime="${esc(post.edited_at)}">${esc(new Date(post.edited_at).toLocaleString(undefined,{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'}))}</time></p>`:'';
   const badgeWidths = {Administrator: 1079, Moderator: 815, Member: 584};
@@ -162,7 +163,7 @@
   function openReport(button){
     const trigger=button.closest('details').querySelector('summary');
     const dialog=document.createElement('dialog');
-    dialog.className='forum-report-dialog';
+    dialog.className='forum-dialog forum-report-dialog';
     dialog.setAttribute('aria-labelledby','report-title');
     dialog.innerHTML=`<form>
       <header><h2 id="report-title">Report</h2><button type="button" data-close aria-label="Close report">×</button></header>
@@ -271,8 +272,18 @@
     if(!data.totalPages)return `<nav class="issue-pagination" aria-label="Discussion pages">${data.page>1?`<a href="${link(data.page-1)}">← Previous</a>`:''}<span>Page ${data.page}</span>${data.hasMore?`<a href="${link(data.page+1)}">Next →</a>`:''}</nav>`;
     if(data.totalPages<=1)return '';
     const current=data.page,total=data.totalPages,start=Math.max(1,Math.min(current-2,total-5));
-    const pageLink=(p,label,description)=>`<a href="${esc(link(p))}" aria-label="${description}" ${p===current?'aria-current="page"':''}>${label}</a>`;
-    return `<nav class="forum-pagination" aria-label="Topic pages"><div class="forum-page-links">${current>1?pageLink(1,'«','First page')+pageLink(current-1,'Previous','Previous page'):''}${Array.from({length:Math.min(6,total)},(_,i)=>pageLink(start+i,start+i,'Page '+(start+i))).join('')}${current<total?pageLink(current+1,'Next','Next page')+pageLink(total,'»','Last page'):''}</div><label class="forum-page-select"><span>Page ${current} of ${total}</span><select aria-label="Go to topic page">${Array.from({length:total},(_,i)=>`<option value="${esc(link(i+1))}" ${i+1===current?'selected':''}>Page ${i+1} of ${total}</option>`).join('')}</select></label></nav>`;
+    const mobileStart=Math.max(1,Math.min(current-1,total-2));
+    const pageLink=(p,label,description,style='')=>`<a href="${esc(link(p))}" aria-label="${description}"${style?` class="${style}"`:''}${p===current?' aria-current="page"':''}>${label}</a>`;
+    const numbers=Array.from({length:Math.min(6,total)},(_,i)=>{
+      const p=start+i;
+      return pageLink(p,p,'Page '+p,p<mobileStart||p>mobileStart+2?'forum-page-extra':'');
+    });
+    const previous=current>1?pageLink(1,'«','First page','forum-page-end')+pageLink(current-1,'<span>Previous</span>','Previous page','forum-page-prev'):'';
+    const next=current<total?pageLink(current+1,'<span>Next</span>','Next page','forum-page-next')+pageLink(total,'»','Last page','forum-page-end'):'';
+    return `<nav class="forum-pagination" aria-label="Topic pages">
+      <div class="forum-page-links">${previous}${numbers.join('')}${next}</div>
+      <label class="forum-page-select"><span>Page ${current} of ${total}</span><select aria-label="Go to topic page">${Array.from({length:total},(_,i)=>`<option value="${esc(link(i+1))}" ${i+1===current?'selected':''}>Page ${i+1} of ${total}</option>`).join('')}</select></label>
+    </nav>`;
   };
   root.addEventListener('change',event=>{if(event.target.matches('.forum-page-select select'))location.hash=event.target.value;});
   const status='<p data-status class="issue-error" role="alert" tabindex="-1"></p>';
@@ -301,13 +312,148 @@
     $('forum-list').before(section);$('cancel-topic').onclick=()=>section.remove();openEditor($('new-topic-form'));section.querySelector('[name=title]').focus();
     bindPost($('new-topic-form'),f=>({...f,action:newsPage?'news':'topic'}),r=>{location.hash='topic/'+r.id;});
   }
+  const topicSorts=[
+    ['updated','Recently Updated','Last post date'],['title','Title','Title'],
+    ['start','Start Date','Start date'],['views','Most Viewed','Views'],
+    ['helpful','Most Helpful','Topic likes'],['replies','Most Replies','Replies']
+  ];
+  const customSort=params=>['direction','filter','lastReply'].some(key=>params.has(key));
+  function sortLink(params,settings){
+    const query=new URLSearchParams(params);
+    for(const key of ['page','new','sort','direction','filter','lastReply'])query.delete(key);
+    for(const [key,value] of Object.entries(settings))query.set(key,value);
+    return '#list?'+query;
+  }
+  function topicToolbar(d,category,params,pages){
+    const selected=customSort(params)?'custom':params.get('sort')||'updated';
+    const check='<svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 4.5 4.5L17 5"/></svg>';
+    const label=check+'<span aria-live="polite">Mark forum as read</span>';
+    const mark=d.authenticated
+      ? `<button type="button" class="forum-mark-read" title="Mark every topic in this forum as read">${label}</button>`
+      : `<a class="forum-mark-read" href="/account/?next=${encodeURIComponent(location.pathname+location.search+location.hash)}" title="Sign in to mark this forum as read">${label}</a>`;
+    const choices=[...topicSorts,['custom','Custom']].map(([value,name])=>`
+      <button type="button" data-sort="${value}" aria-pressed="${value===selected}"${value==='custom'?' aria-haspopup="dialog"':''}>
+        ${value===selected?check:'<span aria-hidden="true"></span>'}${name}
+      </button>`).join('');
+    return `<div class="forum-topic-toolbar">
+      ${pages}
+      <div class="forum-topic-tools">
+        ${category?mark:''}
+        <details class="forum-sort"><summary>Sort By</summary>
+          <div class="forum-sort-options" role="group" aria-label="Sort topics">${choices}</div>
+        </details>
+      </div>
+    </div>`;
+  }
+  function openCustomSort(d,params,trigger){
+    const dialog=document.createElement('dialog');
+    dialog.className='forum-dialog forum-sort-dialog';
+    dialog.setAttribute('aria-labelledby','forum-sort-title');
+    const field=(label,key,choices)=>`<label>${label}<select name="${key}">${choices.map(([value,name,disabled])=>
+      `<option value="${value}"${disabled?' disabled':''}${params.get(key)===value?' selected':''}>${esc(name)}</option>`).join('')}</select></label>`;
+    const filters=[['all','All'],['unanswered','Topics with no replies']];
+    if(d.authenticated)filters.push(['unread','Unread topics'],['mine','Topics I started'],['participated','Topics I posted in'],['followed','Topics I follow']);
+    const ranges=[['any','Anytime'],['today','Today'],...[5,7,10,15,20,25,30,60,90].map(n=>[String(n),'Last '+n+' Days'])];
+    if(d.authenticated)ranges.push(['login',d.lastLogin?'My Last Login ('+date(d.lastLogin)+')':'My Last Login',!d.lastLogin]);
+    dialog.innerHTML=`<form>
+      <header><h2 id="forum-sort-title">Custom Sort</h2><button type="button" data-close aria-label="Close custom sort">×</button></header>
+      ${field('Filter','filter',filters)}
+      ${field('Sort By','sort',topicSorts.map(([key,,name])=>[key,name]))}
+      ${field('Sort Direction','direction',[['desc','Descending'],['asc','Ascending']])}
+      ${field('Last Reply','lastReply',ranges)}
+      <footer><button type="submit">Search</button></footer>
+    </form>`;
+    const form=dialog.querySelector('form'),{sort,direction}=form.elements;
+    function updateDirection(){
+      const [down,up]=sort.value==='title'?['Z to A','A to Z']:
+        ['updated','start'].includes(sort.value)?['newest first','oldest first']:['highest first','lowest first'];
+      direction.options[0].textContent='Descending ('+down+')';
+      direction.options[1].textContent='Ascending ('+up+')';
+    }
+    if(!params.has('direction')&&sort.value==='title')direction.value='asc';
+    sort.onchange=updateDirection;
+    updateDirection();
+    dialog.querySelector('[data-close]').onclick=()=>dialog.close();
+    dialog.onclick=event=>{if(event.target===dialog)dialog.close();};
+    dialog.onclose=()=>{dialog.remove();if(trigger.isConnected)trigger.focus({preventScroll:true});};
+    form.onsubmit=event=>{
+      event.preventDefault();
+      dialog.close();
+      location.hash=sortLink(params,Object.fromEntries(new FormData(form)));
+    };
+    root.append(dialog);
+    dialog.showModal();
+  }
+  function bindTopicToolbar(d,category,params){
+    const menu=root.querySelector('.forum-sort');
+    if(!menu)return;
+    menu.ontoggle=()=>{
+      if(menu.open)menu.querySelector('.forum-sort-options').scrollIntoView({block:'nearest'});
+    };
+    menu.querySelector('.forum-sort-options').onclick=event=>{
+      const choice=event.target.closest('[data-sort]');
+      if(!choice)return;
+      const sort=choice.dataset.sort;
+      if(sort==='custom')openCustomSort(d,params,menu.querySelector('summary'));
+      else location.hash=sortLink(params,{sort});
+    };
+    const mark=root.querySelector('button.forum-mark-read');
+    if(mark)mark.onclick=async()=>{
+      mark.disabled=true;
+      const current=version;
+      try{
+        await api({},{action:'markForumRead',id:category.id});
+        if(current!==version)return;
+        if(params.get('filter')==='unread'){
+          await load();
+          if(version!==current+1)return;
+        }
+        else root.querySelectorAll('.forum-unread').forEach(dot=>dot.remove());
+        const button=root.querySelector('button.forum-mark-read');
+        if(button){
+          button.querySelector('span').textContent='Forum marked as read';
+          button.removeAttribute('title');
+          button.disabled=true;
+        }
+      }catch(e){
+        if(mark.isConnected){mark.disabled=false;$('forum-error').textContent=e.message;$('forum-error').focus();}
+      }
+    };
+  }
   function listView(d,params){
     const category=d.categories.find(c=>c.id===Number(params.get('category')));d.selectedCategory=category?.id;
-    const link=p=>(d.followingView?'#followed?':'#list?')+new URLSearchParams({...Object.fromEntries(params),page:p});
+    const previousToolbar=root.querySelector('.forum-topic-toolbar');
+    const fromBottom=previousToolbar&&previousToolbar.getBoundingClientRect().bottom<0;
+    const pageParams=new URLSearchParams(params);
+    pageParams.delete('new');
+    const link=p=>(d.followingView?'#followed?':'#list?')+new URLSearchParams({...Object.fromEntries(pageParams),page:p});
+    const pages=d.totalPages>1?pager(d,link):'';
     const title=d.followingView?'Followed topics':category?.name||'All topics';
-    root.innerHTML=`${forumNavigation(d,category,category?'':title)}${forumHeader(d,category,title,d.followingView?'Topics you follow, including topics in followed forums.':category?.description||'The latest conversations from every category.')}${d.authenticated&&note(d)?`<p class="issue-note">${note(d)}</p>`:''}${params.get('q')?`<p class="issue-note">Search results for “${esc(params.get('q'))}”</p>`:''}<div id="forum-list" class="issue-results">${rows(d.topics)}</div>${pager(d,link)}`;
+    const toolbar=d.followingView?'':topicToolbar(d,category,params,pages);
+    const topics=!d.topics.length&&customSort(params)
+      ?`<div class="issue-empty">No topics match these filters. <a href="${esc(sortLink(params,{sort:'updated'}))}">Clear filters</a></div>`
+      :rows(d.topics);
+    root.innerHTML=`${forumNavigation(d,category,category?'':title)}${forumHeader(d,category,title,d.followingView?'Topics you follow, including topics in followed forums.':category?.description||'The latest conversations from every category.')}${d.authenticated&&note(d)?`<p class="issue-note">${note(d)}</p>`:''}${params.get('q')?`<p class="issue-note">Search results for “${esc(params.get('q'))}”</p>`:''}
+      <div id="forum-list" class="issue-results forum-topic-list">${toolbar}${topics}</div>${pages}`;
+    if(toolbar){
+      bindTopicToolbar(d,category,params);
+      if(fromBottom)root.querySelector('.forum-topic-toolbar').scrollIntoView({block:'start'});
+    }
     bindForumSearch(d,category?.id||'');$('new-topic').onclick=()=>newTopic(d);if(params.get('new')==='1'&&canWrite(d)&&(!category||!category.archived&&(!category.read_only||d.isAdmin)))newTopic(d);
-    if(category)$('follow-category').onclick=async()=>{const b=$('follow-category');b.disabled=true;try{const result=await api({},{action:'categoryFollow',id:category.id,following:!d.categoryFollow?.following});d.categoryFollow=result;b.setAttribute('aria-pressed',String(result.following));b.querySelector('[data-follow-label]').textContent=result.following?'Following':'Follow';b.querySelector('.forum-follow-count').textContent=result.follower_count;}catch(e){$('forum-error').textContent=e.message;}finally{b.disabled=false;}};
+    if(category)$('follow-category').onclick=async()=>{
+      const b=$('follow-category');
+      b.disabled=true;
+      try{
+        const result=await api({},{action:'categoryFollow',id:category.id,following:!d.categoryFollow?.following});
+        if(!b.isConnected)return;
+        if(params.get('filter')==='followed')return load();
+        d.categoryFollow=result;
+        b.setAttribute('aria-pressed',String(result.following));
+        b.querySelector('[data-follow-label]').textContent=result.following?'Following':'Follow';
+        b.querySelector('.forum-follow-count').textContent=result.follower_count;
+      }catch(e){if(b.isConnected)$('forum-error').textContent=e.message;}
+      finally{b.disabled=false;}
+    };
 
   }
   function replyHtml(r,d){
@@ -643,7 +789,13 @@
           renderNewsArticle(root,displayedArticle,{rich,date,esc,back,releaseLink},cached.thumbnail);
         }
       }
-      const data=await api({...Object.fromEntries(params),view:newsPage?(view==='topic'?'newsTopic':view==='archive'?'newsLegacy':'news'):(view==='topic'||view==='member'||view==='followed'||view==='section'?view:!view?'categories':'list'),...(key?{id:key}:{})},undefined,{reuse:current===1||view!=='topic'&&view!=='archive'});
+      const requestParams=Object.fromEntries(params);
+      if(view==='list'&&params.get('lastReply')==='today'){
+        const midnight=new Date();
+        midnight.setHours(0,0,0,0);
+        requestParams.offset=midnight.getTimezoneOffset();
+      }
+      const data=await api({...requestParams,view:newsPage?(view==='topic'?'newsTopic':view==='archive'?'newsLegacy':'news'):(view==='topic'||view==='member'||view==='followed'||view==='section'?view:!view?'categories':'list'),...(key?{id:key}:{})},undefined,{reuse:current===1||view!=='topic'&&view!=='archive'});
       if(current!==version)return;
       if (data.topic) updatePreview(data.topic);
       // Keep the old layout stable until the new route is ready to paint.
@@ -688,7 +840,9 @@
         newsHome.querySelector('.latest-track').replaceChildren(retry);
         for(const control of newsHome.querySelectorAll('.latest-prev,.latest-next'))control.hidden=true;
       }else{
-        root.innerHTML=back()+'<p><button id="retry-forum">Try again</button></p>';
+        const reset=view==='list'&&(customSort(params)||params.has('sort'))
+          ?`<a href="${esc(sortLink(params,{sort:'updated'}))}">Clear filters</a>`:'';
+        root.innerHTML=back()+'<p><button id="retry-forum">Try again</button> '+reset+'</p>';
         $('retry-forum').onclick=load;
       }
     }finally{if(current===version)busyRegion.removeAttribute('aria-busy');}
