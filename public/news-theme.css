@@ -679,13 +679,17 @@
   :is(.latest-arena,.latest-discord):focus-visible {outline:3px solid white;outline-offset:-4px}
   /* News cards use the same date, category and discussion link in all three layouts. */
   .latest-feature {container:news-card / inline-size}
+  /* The tallest headline sets the carousel height. Keep every discussion link on the bottom line. */
+  .latest-panel .latest-feature {display:flex;flex-direction:column}
+  .latest-panel .latest-story-meta {margin-block-start:auto}
+  .latest-panel .latest-comment-link:any-link {color:#bdbdbd;font-size:12px;font-weight:400;text-decoration:none}
   .latest-story-meta .latest-comment-link {gap:.25em}
   .latest-category {white-space:nowrap}
   @container news-card (max-width: 345px) {
     .latest-story-meta {gap:4px 7px;font-size:.75rem}
     .latest-story-meta .latest-category {font-size:.75rem}
-    .latest-comment-link span {display:none}
-    .latest-comment-link::before {
+    .news-archive .latest-comment-link span {display:none}
+    .news-archive .latest-comment-link::before {
       content:"";width:16px;height:14px;background:currentColor;
       clip-path:polygon(0 0,100% 0,100% 77%,48% 77%,21% 100%,21% 77%,0 77%,0 0,10% 12%,10% 65%,31% 65%,31% 77%,44% 65%,90% 65%,90% 12%,10% 12%);
     }

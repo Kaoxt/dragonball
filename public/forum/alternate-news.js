@@ -85,10 +85,15 @@ function storyCard(article, {rich, date}, layout, lead = false, eager = lead) {
   const count = article.reply_count ?? 0;
   comments.className = 'latest-comment-link';
   comments.href = link.pathname + '?comments=1';
-  const label = document.createElement('span');
-  label.textContent = count === 1 ? ' Comment' : ' Comments';
-  comments.append(String(count), label);
-  comments.setAttribute('aria-label', comments.textContent + ' on ' + article.title);
+  const label = count === 1 ? 'Comment' : 'Comments';
+  if (layout === 'home') {
+    comments.innerHTML = window.DragonForum.stat('posts', count, label);
+  } else {
+    const suffix = document.createElement('span');
+    suffix.textContent = ' ' + label;
+    comments.append(String(count), suffix);
+  }
+  comments.setAttribute('aria-label', `${count} ${label} on ${article.title}`);
   meta.append(category, comments);
   copy.append(link, meta);
   return card;
