@@ -1,0 +1,422 @@
+[
+  {
+    "index": 3133,
+    "id": "capsule-corp-power-pack-1-cp9-master-roshi",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp9-master-roshi.webp",
+    "field": "downloadImage",
+    "source": "ffa06a3e70a24dd1cbee0a85b9c14d4be71751f8e592a266f3126f47bb6ccef1",
+    "final": "0eec3ae58e1d6e218870c389074760812c103e42ee6a0e4540aefc3a0958fc8a",
+    "changedPixels": 2166291,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2166291,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4251704,
+    "originalRGBA": "773e650a413432be39555780ba59a7d0563c881bacd9d27b8f7d35f1dc293b2c",
+    "correctedRGBA": "0dfaeff175da9af53b3f95b78ee4864b71d485ecddd398a9ccbc3c54b3f91527",
+    "patch": "patches/3133-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "cae687f3f2d04107e3efeacf9b589301d44fe93cafe666b1852ebed79b920bcb",
+    "changedBounds": [
+      30,
+      292,
+      1626,
+      1702
+    ]
+  },
+  {
+    "index": 3133,
+    "id": "capsule-corp-power-pack-1-cp9-master-roshi",
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp9-master-roshi.webp",
+    "field": "image",
+    "source": "d7d50db272a33b2b714b7df7b45a1c65d047b2c527e5e375e35da7e834f02024",
+    "final": "b32b8006e1bc5b2f3c6de6e1693f72dff1a9f008b5ba75210adfa2a643babe56",
+    "changedPixels": 546139,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 546139,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1399236,
+    "originalRGBA": "72f30e9dcee710c1d26d447bfc7850f2341e1dc3c9b54ed0e6559d3e8e712364",
+    "correctedRGBA": "38a45392857fb8569d7887e4ea41c28c163eb89aced5268156fdad9fc8ab8ceb",
+    "patch": "patches/3133-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "2ff1476732604a6ecbbdbe8ccfddad1b327db89d51894081136a446bf6d32193",
+    "changedBounds": [
+      15,
+      146,
+      813,
+      851
+    ]
+  },
+  {
+    "index": 3134,
+    "id": "capsule-corp-power-pack-1-cp10-future-gohan",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp10-future-gohan.webp",
+    "field": "downloadImage",
+    "source": "ca9265567893f2e6e7d45cff47e61cb60dfce99328c5a9501026f3c2252e1f36",
+    "final": "38c33d742196c82abc2cdf7711611ed641c6c1a3f1f72a458554866dedcefddf",
+    "changedPixels": 2110541,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2110541,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4295124,
+    "originalRGBA": "488431a388f1a940b6d00b6ef5624acfbaf33a0de5d69518efbb27c824029738",
+    "correctedRGBA": "08c54b835105ef1c5f2c1af0e172723dfed6fdf8c4298b777e24e46cfef266f5",
+    "patch": "patches/3134-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "9874b12b738a08afd0a68dcd6344f673e83933c5c6fa88ff02b1819e01d0b840",
+    "changedBounds": [
+      30,
+      292,
+      1625,
+      1702
+    ]
+  },
+  {
+    "index": 3134,
+    "id": "capsule-corp-power-pack-1-cp10-future-gohan",
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp10-future-gohan.webp",
+    "field": "image",
+    "source": "8fdfecfee4a4e79f2b6dc2d9d8554e83a8df448b0222b13bae61886538595484",
+    "final": "21457acb661a30e7b1618fcadeb6148c8504c91ef0689b8a86b110f08576c973",
+    "changedPixels": 533477,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 533477,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1389520,
+    "originalRGBA": "3f864521fb24f03e06a133e936686c45d252d2a0dd849f817ac795ca3234fafd",
+    "correctedRGBA": "300e271c3b91d501492d68f1aa150a6924edd667c36e853bf8eae2df78c761ab",
+    "patch": "patches/3134-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "5a494db56d4514c0c7ccaf4875eeaea91b1f790ec26486c64585cf9f9ca969cc",
+    "changedBounds": [
+      15,
+      146,
+      812,
+      851
+    ]
+  },
+  {
+    "index": 3135,
+    "id": "capsule-corp-power-pack-1-cp11-future-gohan",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp11-future-gohan.webp",
+    "field": "downloadImage",
+    "source": "b2a90a4f8795ebcd99f6665c3368558ec64bf4e3cda7f009e5f8e6b200ac4f5a",
+    "final": "a95bf865b9acbc1f74fa66fc7c2d4c4372cea47026597ea635ca4d9497ff9e10",
+    "changedPixels": 2180499,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2180499,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4581936,
+    "originalRGBA": "3f417a1d92ac0289532a53596819b7f0c630fb0cfe1d7d765323793da36572de",
+    "correctedRGBA": "8ebc7ec2fd4c87da1f45ea1e99c851545640fb2168f9042e8cc320cd0bc53fbd",
+    "patch": "patches/3135-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "0b00e67350ef8b8731eddcc4e485b1e9e5980814a656de4ee29cf25506375b9a",
+    "changedBounds": [
+      30,
+      292,
+      1626,
+      1702
+    ]
+  },
+  {
+    "index": 3135,
+    "id": "capsule-corp-power-pack-1-cp11-future-gohan",
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp11-future-gohan.webp",
+    "field": "image",
+    "source": "0d9e91477cd997808969e4d8688d66c25e76e3d4c3eee27e771d3fa1252db502",
+    "final": "8a5789ffa1c38c0b2b307f3ff774cd4ba177f116a8b09f09bd29227e11b31e74",
+    "changedPixels": 545525,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 545525,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1443234,
+    "originalRGBA": "8016fc4ec9b8a8d2e69e1cf3c97d8e7ff781713cd5af11240fe91e2ba4e09c6d",
+    "correctedRGBA": "f74d373f206b884424c4bfc182aa2adb1119b6ec598d4fd40d9543a0dfb8e4b4",
+    "patch": "patches/3135-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "f57625731d470f1cc1a597d1e57cced4927b01ad5af201bae4beee63d5d1a184",
+    "changedBounds": [
+      15,
+      146,
+      813,
+      851
+    ]
+  },
+  {
+    "index": 3136,
+    "id": "capsule-corp-power-pack-1-cp12-future-gohan",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp12-future-gohan.webp",
+    "field": "downloadImage",
+    "source": "2d42759fbff40c56624e811ff55fed613c072ecbd2e49cafccf191e3c7172933",
+    "final": "c8b2c339822777189329ee86a7f35f9acd01342cb14f34541d6eceaf9f103516",
+    "changedPixels": 2183474,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2183474,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4391266,
+    "originalRGBA": "146b472a01f7dde47cacf104de6a6991aa0ef316001f94e5d885ebbbc34bff9d",
+    "correctedRGBA": "310a6d041190c759d885667d19d0d3921da781c11c23f48c7e991d2e1eaf59e6",
+    "patch": "patches/3136-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "ff32793cc28e2343577fdbe092bb9356fef59642e70bb573e6674c0cbdee294b",
+    "changedBounds": [
+      30,
+      292,
+      1626,
+      1702
+    ]
+  },
+  {
+    "index": 3136,
+    "id": "capsule-corp-power-pack-1-cp12-future-gohan",
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp12-future-gohan.webp",
+    "field": "image",
+    "source": "f10640e1ba36dfc28d4dcd69ed12d4e9e2fd4246d531df26399ba4028d551bfa",
+    "final": "7f39d5736d2f16337703a650856816a284ee78a11d8b377749658f0cbdf04918",
+    "changedPixels": 549836,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 549836,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1415610,
+    "originalRGBA": "34e0939da792f54f4541b793de77b8b584f7031869ee7cf8eadac81c57da53d8",
+    "correctedRGBA": "aa4ca7e9b0371fb0824900470c4c698a4445bbd01f955a290a9912feaf2d417f",
+    "patch": "patches/3136-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "1dd2694ec43c44a76b1a84564cc93b1d2d4ea86888162f514ba9bf193251f309",
+    "changedBounds": [
+      15,
+      146,
+      813,
+      851
+    ]
+  },
+  {
+    "index": 3137,
+    "id": "capsule-corp-power-pack-1-cp13-ginyu-force",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp13-ginyu-force.webp",
+    "field": "downloadImage",
+    "source": "3d9ff4b9f28833033917088a3dad18b64f646c5e4d27bad4734f4888f60f4f32",
+    "final": "72b165a07682ce24ebc325a2d07a3b4631f30c7c5a21c54b6e337d2d5589ee83",
+    "changedPixels": 2247360,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2247360,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4773488,
+    "originalRGBA": "c73efc2dc76fb079ee4915ecb98f9023959c3b2f31aa0ae75134b90c93d62ec0",
+    "correctedRGBA": "984b5a053ba98bcf103da56aed16860c117885545f13e42efe9ae6b9e2893d69",
+    "patch": "patches/3137-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "6e8ea30196f3201e8eb67d81ffb19c88ca33d839dc97c5a83d471ff1926a6b55",
+    "changedBounds": [
+      30,
+      292,
+      1626,
+      1702
+    ]
+  },
+  {
+    "index": 3137,
+    "id": "capsule-corp-power-pack-1-cp13-ginyu-force",
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp13-ginyu-force.webp",
+    "field": "image",
+    "source": "5f98b7e24314b0e3cfb9a1ee8a6a85547f6158ce182a623e93a3d6343a7f0d4c",
+    "final": "df42abbcfc28118160d1af3d41b065677a33fd8ea210b5292a5a8438675d36ca",
+    "changedPixels": 561918,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 561918,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1522576,
+    "originalRGBA": "d6731d5d3b57a0b6abfc9389c428e30ccf73d3373213e07da5ff2bc8c0f2eaab",
+    "correctedRGBA": "9240145139dc6b6f9f3d24031c8f16ec736746b656049f0abe21fb39a069d3a7",
+    "patch": "patches/3137-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "67e35d13faeec5e0da5cd7043f040baea6fb60502157fc426bc12461bc9aa2f1",
+    "changedBounds": [
+      15,
+      146,
+      813,
+      851
+    ]
+  },
+  {
+    "index": 3138,
+    "id": "capsule-corp-power-pack-1-cp14-ginyu-force",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp14-ginyu-force.webp",
+    "field": "downloadImage",
+    "source": "15992e14d716ca4f513d852b79a885cb84c565bd2e3bf6ab79d33fde922a0d1c",
+    "final": "0f976adf05eac00ecb1e72ab68b77eb3676916f9bbf85d2e72d082792755e9ac",
+    "changedPixels": 2095810,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2095810,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4584876,
+    "originalRGBA": "a45887503c1d371df2d50abc6f447311c5793a1ae33bb7ecabff8d5c730c6ace",
+    "correctedRGBA": "9fb0f1a608e44bd9053088b826fa48a056d70d9c89c30692310c8be78349eb64",
+    "patch": "patches/3138-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "8bbbe47b598c60fe4137cb490586770aae35a3afbe3242dfc3a398392e7cc2b1",
+    "changedBounds": [
+      30,
+      292,
+      1519,
+      1702
+    ]
+  },
+  {
+    "index": 3138,
+    "id": "capsule-corp-power-pack-1-cp14-ginyu-force",
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp14-ginyu-force.webp",
+    "field": "image",
+    "source": "38c5a18d012b428bc0420fd56d7aecbc5343321b5807929701864c4661708537",
+    "final": "6ee3cbe9db2a34bf7308a5035adbcfcf0af15de1d46785d3274c83ae57f23c65",
+    "changedPixels": 523601,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 523601,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1475098,
+    "originalRGBA": "da481c230d5d9a2b6311598507ab92d674da8558b91e79c963363c14d65f0fc9",
+    "correctedRGBA": "9ee8f38f3633cb9b8a5d341fe478a6f266cd2914b878e5c31e2089b991342516",
+    "patch": "patches/3138-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "bde7e358b8110ec5007fdc4f397ce3f2236595f69b676fd4ec0626a6bd5c4be8",
+    "changedBounds": [
+      15,
+      146,
+      760,
+      851
+    ]
+  },
+  {
+    "index": 3139,
+    "id": "capsule-corp-power-pack-1-cp15-ginyu-force",
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp15-ginyu-force.webp",
+    "field": "downloadImage",
+    "source": "da8a15fc52ec5c828c946dc70c1e9796f727725613fcc2d14b1e90ef25dbd4b4",
+    "final": "c37152d0e4416d8419f162582d258efe2faf8e7e26e8c0ca799341e03368f0c3",
+    "changedPixels": 1257704,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1257704,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4318124,
+    "originalRGBA": "66eb881d62213e8d94950431a6bac174388fdd907a18275121f85f62eead3395",
+    "correctedRGBA": "ac7b8908b766c99c6ef92ac5dd21290f5019c458a2e5dff6d3a28edb97ba9f24",
+    "patch": "patches/3139-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "ea38baddd74e112a971b62c1ef1443d843b2a2aa66e8fb69ca8395c06ab8e037",
+    "changedBounds": [
+      218,
+      292,
+      1456,
+      1702
+    ]
+  },
+  {
+    "index": 3139,
+    "id": "capsule-corp-power-pack-1-cp15-ginyu-force",
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp15-ginyu-force.webp",
+    "field": "image",
+    "source": "1845762de069b37deeb934eed677df5e74caaa90e7a52c167d582bd79682a124",
+    "final": "dd579b3414fb61703bc66657fc462a730378a4fbcace23ea36db7ebbfa219b3f",
+    "changedPixels": 316869,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 316869,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1351396,
+    "originalRGBA": "a7f89113da852822c26c1ff244750ac211be5333b0d3b6e90e32541e3ccf14ea",
+    "correctedRGBA": "d08e03436588153ea020e96d78907a6358dd3433535b29f5b64f9633920c51d3",
+    "patch": "patches/3139-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "870c55bba92dcf4ef7305dbdf640845a519bdcd1232501ea99bf9e56711270da",
+    "changedBounds": [
+      100,
+      146,
+      735,
+      851
+    ]
+  }
+]

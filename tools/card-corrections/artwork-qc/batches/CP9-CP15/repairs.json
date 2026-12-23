@@ -1,0 +1,128 @@
+{
+  "capsule-corp-power-pack-1-cp9-master-roshi": {
+    "index": 3133,
+    "x": 30,
+    "y": 292,
+    "description": "Centered the span of Roshi’s extended hand and continued the robe at the left.",
+    "check": "The little finger and thumb both clear the inner rails. Kept the expression, glasses and secondary portrait.",
+    "translation": [
+      43,
+      0
+    ],
+    "scale": 1,
+    "window": [
+      15,
+      146,
+      813,
+      851
+    ]
+  },
+  "capsule-corp-power-pack-1-cp10-future-gohan": {
+    "index": 3134,
+    "x": 30,
+    "y": 292,
+    "description": "Restored Future Gohan’s left arm and centered the pose between the frame and the stages.",
+    "check": "The original logo obscures his left arm. The reconstructed sleeve, bent forearm, wristband and clenched fist follow the shoulder, with the fist beside the hip. The face and raised fist remain intact.",
+    "translation": [
+      -8,
+      0
+    ],
+    "scale": 1,
+    "window": [
+      15,
+      146,
+      813,
+      851
+    ]
+  },
+  "capsule-corp-power-pack-1-cp11-future-gohan": {
+    "index": 3135,
+    "x": 30,
+    "y": 292,
+    "description": "Centered the head and waist above the wide stance.",
+    "check": "Both fists, ankle repairs, orange clothing, aura and scale are retained. The left boot continues to the edge.",
+    "translation": [
+      14,
+      0
+    ],
+    "scale": 1,
+    "window": [
+      15,
+      146,
+      813,
+      851
+    ]
+  },
+  "capsule-corp-power-pack-1-cp12-future-gohan": {
+    "index": 3136,
+    "x": 30,
+    "y": 292,
+    "description": "Centered the face and continued the cropped folds, boot and dust at the left.",
+    "check": "The overhead angle, hair, facial marks, shadowed sleeve and original foreground are retained. The extension follows the existing bent leg.",
+    "translation": [
+      190,
+      0
+    ],
+    "scale": 1,
+    "window": [
+      15,
+      146,
+      813,
+      851
+    ]
+  },
+  "capsule-corp-power-pack-1-cp13-ginyu-force": {
+    "index": 3137,
+    "x": 30,
+    "y": 292,
+    "description": "Centered Jeice and Guldo together, with the larger Ginyu portrait in the background.",
+    "check": "Kept the two foreground faces, raised fists and violet energy. Continued the left hair tips and lightning. The background shoulder continues behind the power column.",
+    "translation": [
+      198,
+      0
+    ],
+    "scale": 1,
+    "window": [
+      15,
+      146,
+      813,
+      851
+    ]
+  },
+  "capsule-corp-power-pack-1-cp14-ginyu-force": {
+    "index": 3138,
+    "x": 30,
+    "y": 292,
+    "description": "Centered the group and continued the cropped left edge of the armor and pose.",
+    "check": "The three faces, horns, scouters and crossed arms remain in the same relative positions. Burter’s shoulder guard, Jeice’s glove and bent leg now have room at the left.",
+    "translation": [
+      171,
+      0
+    ],
+    "scale": 1,
+    "window": [
+      15,
+      146,
+      813,
+      851
+    ]
+  },
+  "capsule-corp-power-pack-1-cp15-ginyu-force": {
+    "index": 3139,
+    "x": 30,
+    "y": 292,
+    "description": "Aligned the five faces with the center of the illustration window.",
+    "check": "Preserved both shoulder tips and the full stacked formation, including the eyes and existing armor details.",
+    "translation": [
+      9,
+      0
+    ],
+    "scale": 1,
+    "window": [
+      15,
+      146,
+      813,
+      851
+    ]
+  }
+}

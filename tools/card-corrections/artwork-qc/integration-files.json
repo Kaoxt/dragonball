@@ -354,7 +354,7 @@
     "before_file": "tools/card-corrections/artwork-qc/batches/A/before/public/cards/catalog.js.gz",
     "before_encoding": "gzip",
     "before_sha256": "c0c2b1539dce77f29b8d0137a06752277f9c4a6732e6a57eb8d960e88629e6ce",
-    "after_sha256": "a456a336b197d9a00a35b774f05a1dc66f3e0973a078cad37ade936fa0460334"
+    "after_sha256": "456a96b184b8a68171037cb0fce9a83e1da5dcb17a71a9385b146a50ce340c82"
   },
   {
     "path": "public/ultra-rare-profiles.js",
@@ -12100,28 +12100,28 @@
     "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-1-cp11-future-gohan.webp",
     "before_encoding": "raw",
     "before_sha256": "1c876af1c98a58d6f038a5a718d585abe8b8d5e6eb8fb0ea3c93c367f5a71ed8",
-    "after_sha256": "b2a90a4f8795ebcd99f6665c3368558ec64bf4e3cda7f009e5f8e6b200ac4f5a"
+    "after_sha256": "a95bf865b9acbc1f74fa66fc7c2d4c4372cea47026597ea635ca4d9497ff9e10"
   },
   {
     "path": "public/assets/cards/capsule-corp-power-pack-1-cp11-future-gohan.webp",
     "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-1-cp11-future-gohan.webp",
     "before_encoding": "raw",
     "before_sha256": "9884c9325332644f670e5c02d4f76c9f0eeae2186ddeb92df84880b9c32f42a3",
-    "after_sha256": "0d9e91477cd997808969e4d8688d66c25e76e3d4c3eee27e771d3fa1252db502"
+    "after_sha256": "8a5789ffa1c38c0b2b307f3ff774cd4ba177f116a8b09f09bd29227e11b31e74"
   },
   {
     "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp13-ginyu-force.webp",
     "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/downloads/capsule-corp-power-pack-1-cp13-ginyu-force.webp",
     "before_encoding": "raw",
     "before_sha256": "47740356c09ebf1784b74cd841d79433ef112572763e31feba6d7bfc2d52f7e7",
-    "after_sha256": "3d9ff4b9f28833033917088a3dad18b64f646c5e4d27bad4734f4888f60f4f32"
+    "after_sha256": "72b165a07682ce24ebc325a2d07a3b4631f30c7c5a21c54b6e337d2d5589ee83"
   },
   {
     "path": "public/assets/cards/capsule-corp-power-pack-1-cp13-ginyu-force.webp",
     "before_file": "tools/card-corrections/artwork-qc/batches/AI/before/public/assets/cards/capsule-corp-power-pack-1-cp13-ginyu-force.webp",
     "before_encoding": "raw",
     "before_sha256": "c60d52d2027cd139ce6c1480658f11a0d81b6238448f5c95ace7666f34ca330c",
-    "after_sha256": "5f98b7e24314b0e3cfb9a1ee8a6a85547f6158ce182a623e93a3d6343a7f0d4c"
+    "after_sha256": "df42abbcfc28118160d1af3d41b065677a33fd8ea210b5292a5a8438675d36ca"
   },
   {
     "path": "public/assets/cards/downloads/capsule-corp-power-pack-2-ccpp1-namekian-healing.webp",
@@ -16756,5 +16756,75 @@
     "before_encoding": "raw",
     "before_sha256": "8deb8f36c05301784a15f9508bcffeb57d1343a50ce91b978a9a0935464e8c70",
     "after_sha256": "4351798f67723ca6539d74c6770160b42fbec6cdb9f15fd2ee4b91fca5d4bbb1"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp9-master-roshi.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/CP9-CP15/before/public/assets/cards/downloads/capsule-corp-power-pack-1-cp9-master-roshi.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ffa06a3e70a24dd1cbee0a85b9c14d4be71751f8e592a266f3126f47bb6ccef1",
+    "after_sha256": "0eec3ae58e1d6e218870c389074760812c103e42ee6a0e4540aefc3a0958fc8a"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp9-master-roshi.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/CP9-CP15/before/public/assets/cards/capsule-corp-power-pack-1-cp9-master-roshi.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d7d50db272a33b2b714b7df7b45a1c65d047b2c527e5e375e35da7e834f02024",
+    "after_sha256": "b32b8006e1bc5b2f3c6de6e1693f72dff1a9f008b5ba75210adfa2a643babe56"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp10-future-gohan.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/CP9-CP15/before/public/assets/cards/downloads/capsule-corp-power-pack-1-cp10-future-gohan.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ca9265567893f2e6e7d45cff47e61cb60dfce99328c5a9501026f3c2252e1f36",
+    "after_sha256": "38c33d742196c82abc2cdf7711611ed641c6c1a3f1f72a458554866dedcefddf"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp10-future-gohan.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/CP9-CP15/before/public/assets/cards/capsule-corp-power-pack-1-cp10-future-gohan.webp",
+    "before_encoding": "raw",
+    "before_sha256": "8fdfecfee4a4e79f2b6dc2d9d8554e83a8df448b0222b13bae61886538595484",
+    "after_sha256": "21457acb661a30e7b1618fcadeb6148c8504c91ef0689b8a86b110f08576c973"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp12-future-gohan.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/CP9-CP15/before/public/assets/cards/downloads/capsule-corp-power-pack-1-cp12-future-gohan.webp",
+    "before_encoding": "raw",
+    "before_sha256": "2d42759fbff40c56624e811ff55fed613c072ecbd2e49cafccf191e3c7172933",
+    "after_sha256": "c8b2c339822777189329ee86a7f35f9acd01342cb14f34541d6eceaf9f103516"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp12-future-gohan.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/CP9-CP15/before/public/assets/cards/capsule-corp-power-pack-1-cp12-future-gohan.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f10640e1ba36dfc28d4dcd69ed12d4e9e2fd4246d531df26399ba4028d551bfa",
+    "after_sha256": "7f39d5736d2f16337703a650856816a284ee78a11d8b377749658f0cbdf04918"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp14-ginyu-force.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/CP9-CP15/before/public/assets/cards/downloads/capsule-corp-power-pack-1-cp14-ginyu-force.webp",
+    "before_encoding": "raw",
+    "before_sha256": "15992e14d716ca4f513d852b79a885cb84c565bd2e3bf6ab79d33fde922a0d1c",
+    "after_sha256": "0f976adf05eac00ecb1e72ab68b77eb3676916f9bbf85d2e72d082792755e9ac"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp14-ginyu-force.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/CP9-CP15/before/public/assets/cards/capsule-corp-power-pack-1-cp14-ginyu-force.webp",
+    "before_encoding": "raw",
+    "before_sha256": "38c5a18d012b428bc0420fd56d7aecbc5343321b5807929701864c4661708537",
+    "after_sha256": "6ee3cbe9db2a34bf7308a5035adbcfcf0af15de1d46785d3274c83ae57f23c65"
+  },
+  {
+    "path": "public/assets/cards/downloads/capsule-corp-power-pack-1-cp15-ginyu-force.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/CP9-CP15/before/public/assets/cards/downloads/capsule-corp-power-pack-1-cp15-ginyu-force.webp",
+    "before_encoding": "raw",
+    "before_sha256": "da8a15fc52ec5c828c946dc70c1e9796f727725613fcc2d14b1e90ef25dbd4b4",
+    "after_sha256": "c37152d0e4416d8419f162582d258efe2faf8e7e26e8c0ca799341e03368f0c3"
+  },
+  {
+    "path": "public/assets/cards/capsule-corp-power-pack-1-cp15-ginyu-force.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/CP9-CP15/before/public/assets/cards/capsule-corp-power-pack-1-cp15-ginyu-force.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1845762de069b37deeb934eed677df5e74caaa90e7a52c167d582bd79682a124",
+    "after_sha256": "dd579b3414fb61703bc66657fc462a730378a4fbcace23ea36db7ebbfa219b3f"
   }
 ]

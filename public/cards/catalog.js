@@ -118193,8 +118193,8 @@ export const catalog = [
       900,
       1000
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-1-cp9-master-roshi.webp?v=d7d50db272a3",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp9-master-roshi.webp?v=ffa06a3e70a2"
+    "image": "/assets/cards/capsule-corp-power-pack-1-cp9-master-roshi.webp?v=b32b8006e1bc",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp9-master-roshi.webp?v=0eec3ae58e1d"
   },
   {
     "id": "capsule-corp-power-pack-1-cp10-future-gohan",
@@ -118253,8 +118253,8 @@ export const catalog = [
       950000,
       1000000
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-1-cp10-future-gohan.webp?v=8fdfecfee4a4",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp10-future-gohan.webp?v=ca9265567893"
+    "image": "/assets/cards/capsule-corp-power-pack-1-cp10-future-gohan.webp?v=21457acb661a",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp10-future-gohan.webp?v=38c33d742196"
   },
   {
     "id": "capsule-corp-power-pack-1-cp11-future-gohan",
@@ -118315,8 +118315,8 @@ export const catalog = [
       1625000,
       1700000
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-1-cp11-future-gohan.webp?v=0d9e91477cd9",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp11-future-gohan.webp?v=b2a90a4f8795"
+    "image": "/assets/cards/capsule-corp-power-pack-1-cp11-future-gohan.webp?v=8a5789ffa1c3",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp11-future-gohan.webp?v=a95bf865b9ac"
   },
   {
     "id": "capsule-corp-power-pack-1-cp12-future-gohan",
@@ -118375,8 +118375,8 @@ export const catalog = [
       2375000,
       2450000
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-1-cp12-future-gohan.webp?v=f10640e1ba36",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp12-future-gohan.webp?v=2d42759fbff4"
+    "image": "/assets/cards/capsule-corp-power-pack-1-cp12-future-gohan.webp?v=7f39d5736d2f",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp12-future-gohan.webp?v=c8b2c3398227"
   },
   {
     "id": "capsule-corp-power-pack-1-cp13-ginyu-force",
@@ -118437,8 +118437,8 @@ export const catalog = [
       325000,
       345000
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-1-cp13-ginyu-force.webp?v=5f98b7e24314",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp13-ginyu-force.webp?v=3d9ff4b9f288"
+    "image": "/assets/cards/capsule-corp-power-pack-1-cp13-ginyu-force.webp?v=df42abbcfc28",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp13-ginyu-force.webp?v=72b165a07682"
   },
   {
     "id": "capsule-corp-power-pack-1-cp14-ginyu-force",
@@ -118499,8 +118499,8 @@ export const catalog = [
       505000,
       535000
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-1-cp14-ginyu-force.webp?v=38c5a18d012b",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp14-ginyu-force.webp?v=15992e14d716"
+    "image": "/assets/cards/capsule-corp-power-pack-1-cp14-ginyu-force.webp?v=6ee3cbe9db2a",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp14-ginyu-force.webp?v=0f976adf05ea"
   },
   {
     "id": "capsule-corp-power-pack-1-cp15-ginyu-force",
@@ -118561,8 +118561,8 @@ export const catalog = [
       625000,
       655000
     ],
-    "image": "/assets/cards/capsule-corp-power-pack-1-cp15-ginyu-force.webp?v=1845762de069",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp15-ginyu-force.webp?v=da8a15fc52ec"
+    "image": "/assets/cards/capsule-corp-power-pack-1-cp15-ginyu-force.webp?v=dd579b3414fb",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-1-cp15-ginyu-force.webp?v=c37152d0e441"
   },
   {
     "id": "capsule-corp-power-pack-2-cp16-bubbles",
