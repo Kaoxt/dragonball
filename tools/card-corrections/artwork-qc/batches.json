@@ -622,5 +622,18 @@
       "repairs.json": "95e7ab45ba2c8f2070cc5dad09ca0a9783cb60748ed4e5b3a547be4d056712f6",
       "catalog-edits.json": "499d577e8c52abc03c9fc0429f4c0162f382e66d6955bdd8ba566fd455d73e8d"
     }
+  },
+  {
+    "batch": "IR15-KB-R03",
+    "sourceCommit": "c0fcd835bfca0f91ae1006fd21e893aa0b16ada0",
+    "cards": 1,
+    "repairs": 1,
+    "exports": 2,
+    "files": {
+      "verification.json": "106e22ca7e98fcc1f2ee167b1b2bce5fa143648bc6fc70dd9e9271549b20ec0a",
+      "integration-files.json": "bc333299ee486b09f497fcad0cbf213aed9021637a61f4dba14f74f3a953d06a",
+      "repairs.json": "2c618d192c0a1796e4da53f22657cf3bc60f717538eb0a7890c53e9eb719be2e",
+      "catalog-edits.json": "9d289e3ff000e0f7d53a2c3a7ffea41528f7aa166954c511d86621290a5f1839"
+    }
   }
 ]

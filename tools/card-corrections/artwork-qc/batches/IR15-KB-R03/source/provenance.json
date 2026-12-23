@@ -1,0 +1,87 @@
+{
+  "commit": "c94bcfe6945efd9c914a735767c2d3dbdcacc22a",
+  "repository": "https://github.com/Kaoxt/dragonball",
+  "card": {
+    "id": "irwin-toys-ir15-z-warriors-band-together",
+    "name": "Z Warriors Band Together",
+    "number": "IR15",
+    "set": "Irwin Toys",
+    "subset": "Irwin Toys",
+    "promoCategory": "Irwin Toys",
+    "style": "Freestyle",
+    "type": "Setup",
+    "rarity": "Promo",
+    "rarityStars": 2,
+    "status": "Ready",
+    "rules": "Limit 1 per deck. Heroes only. POWER: Choose a number of cards in your discard pile equal to the number of your Allies in play, to a maximum of 5. Shuffle the chosen cards into your Life Deck.",
+    "source": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR15.jpg",
+    "sourceNumber": "IR15",
+    "crd": "Checked against the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/irwin-toys-ir15-z-warriors-band-together.webp?v=591f27a86649",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir15-z-warriors-band-together.webp?v=9ec028e2f75e",
+    "deckLimit": 1
+  },
+  "fullCardSource": [
+    {
+      "path": "public/assets/cards/downloads/irwin-toys-ir15-z-warriors-band-together.webp",
+      "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/downloads/irwin-toys-ir15-z-warriors-band-together.webp",
+      "before_encoding": "raw",
+      "before_sha256": "4bf6bce74db936cdc3fe0733e6ed67f8a3c8f848a502cd20cecba1fe259def47",
+      "after_sha256": "9ec028e2f75ec1ce5707bc5c1c621f439994dbecdf724351555d436a5d75ce2a"
+    },
+    {
+      "path": "public/assets/cards/irwin-toys-ir15-z-warriors-band-together.webp",
+      "before_file": "tools/card-corrections/artwork-qc/batches/X/before/public/assets/cards/irwin-toys-ir15-z-warriors-band-together.webp",
+      "before_encoding": "raw",
+      "before_sha256": "1df4805cd014251c4061e13c0479f9c41dc8189d995c6563768c5731c988aa90",
+      "after_sha256": "591f27a866492d9752d483d98d0e578207c82559566f4e44b82f69bb99d3d020"
+    }
+  ],
+  "printAndTemplateIn": "tools/card-templates/v3/physical-promos-04/",
+  "initialRelease": {
+    "id": "irwin-toys-ir15-z-warriors-band-together",
+    "number": "IR15",
+    "name": "Z Warriors Band Together",
+    "subset": "Irwin Toys",
+    "footerEmblem": "irwin-toys",
+    "rarityStars": 2,
+    "originalPrint": {
+      "path": "sources/original-printings/IR15.jpg",
+      "sha256": "e31b0f377aab69ff5544bdcbaf5051a6a230da4760de3d7383a041d4059767c4",
+      "url": "https://static.zbindr.io/cards/dbz-score/irwin-toy/IR15.jpg"
+    },
+    "illustration": {
+      "path": "native/assets/irwin-toys-ir15-z-warriors-band-together.png",
+      "width": 2066,
+      "height": 1412,
+      "sha256": "90ddeee35f8f796ebc2abeb8829dd68aa6137a0fcc85feb248bba1b5dd1c1d91"
+    },
+    "native": {
+      "path": "native/masters/irwin-toys-ir15-z-warriors-band-together.svg",
+      "sha256": "2c44c9514d1878a964d489d2dcc3591d5c90772934926468cd78e81e4b4dc800"
+    },
+    "exports": [
+      {
+        "path": "display/irwin-toys-ir15-z-warriors-band-together.webp",
+        "size": [
+          1060,
+          1484
+        ],
+        "sha256": "1df4805cd014251c4061e13c0479f9c41dc8189d995c6563768c5731c988aa90",
+        "lossless_verified": true
+      },
+      {
+        "path": "downloads/irwin-toys-ir15-z-warriors-band-together.webp",
+        "size": [
+          2120,
+          2968
+        ],
+        "sha256": "4bf6bce74db936cdc3fe0733e6ed67f8a3c8f848a502cd20cecba1fe259def47",
+        "lossless_verified": true
+      }
+    ]
+  }
+}

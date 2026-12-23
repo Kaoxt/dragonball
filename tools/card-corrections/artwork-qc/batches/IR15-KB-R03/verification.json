@@ -1,0 +1,62 @@
+[
+  {
+    "index": 3275,
+    "id": "irwin-toys-ir15-z-warriors-band-together",
+    "path": "public/assets/cards/irwin-toys-ir15-z-warriors-band-together.webp",
+    "field": "image",
+    "source": "591f27a866492d9752d483d98d0e578207c82559566f4e44b82f69bb99d3d020",
+    "final": "63b64b5ce0e26cd4badd4d0aa8012e006d2bdf3ae12167e8efe9f8d2523ed508",
+    "changedPixels": 726493,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 726495,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1431336,
+    "originalRGBA": "c33bd2e9a54a2a2add35176749402385492fa2af5c932e93fde710a120e3b265",
+    "correctedRGBA": "09f9963a3db222b877025d4d42dcb9837747929503a79872936e08bb05347c1f",
+    "patch": "patches/3275-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "9d83e33d9bc96a7f6ccf36495638657eb5274da2704ba7eebb507204dd47f08a",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3275,
+    "id": "irwin-toys-ir15-z-warriors-band-together",
+    "path": "public/assets/cards/downloads/irwin-toys-ir15-z-warriors-band-together.webp",
+    "field": "downloadImage",
+    "source": "9ec028e2f75ec1ce5707bc5c1c621f439994dbecdf724351555d436a5d75ce2a",
+    "final": "2040a167a11d934ad1d6354645fafac4a81f563f590136b491cc63132d9cc866",
+    "changedPixels": 2906041,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2906044,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4299302,
+    "originalRGBA": "6254f5bef149f98e77fbc9b91caf746b0c0ab0ffe47beabc0b74d51cb5a50142",
+    "correctedRGBA": "aa73a8f83cb2cc9c9396abb1e96869ea9d052b395eb8f783b76dce382598abe2",
+    "patch": "patches/3275-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "b5e2c4e04086ed9dadd70e498b22bbf660d9d0fc4c5db0fab1f652d0ab0853a6",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  }
+]

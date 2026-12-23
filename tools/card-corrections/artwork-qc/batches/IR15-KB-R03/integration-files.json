@@ -1,0 +1,23 @@
+[
+  {
+    "path": "public/assets/cards/irwin-toys-ir15-z-warriors-band-together.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/IR15-KB-R03/before/public/assets/cards/irwin-toys-ir15-z-warriors-band-together.webp",
+    "before_encoding": "raw",
+    "before_sha256": "591f27a866492d9752d483d98d0e578207c82559566f4e44b82f69bb99d3d020",
+    "after_sha256": "63b64b5ce0e26cd4badd4d0aa8012e006d2bdf3ae12167e8efe9f8d2523ed508"
+  },
+  {
+    "path": "public/assets/cards/downloads/irwin-toys-ir15-z-warriors-band-together.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/IR15-KB-R03/before/public/assets/cards/downloads/irwin-toys-ir15-z-warriors-band-together.webp",
+    "before_encoding": "raw",
+    "before_sha256": "9ec028e2f75ec1ce5707bc5c1c621f439994dbecdf724351555d436a5d75ce2a",
+    "after_sha256": "2040a167a11d934ad1d6354645fafac4a81f563f590136b491cc63132d9cc866"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/artwork-qc/batches/IR15-KB-R03/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "9d152da20ad1d0cd73d1521aaa07b90d443e62240b33a14db4da904c292b199a",
+    "after_sha256": "a456a336b197d9a00a35b774f05a1dc66f3e0973a078cad37ade936fa0460334"
+  }
+]

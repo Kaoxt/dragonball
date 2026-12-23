@@ -45450,8 +45450,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/irwin-toys-ir15-z-warriors-band-together.webp?v=591f27a86649",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir15-z-warriors-band-together.webp?v=9ec028e2f75e",
+    "image": "/assets/cards/irwin-toys-ir15-z-warriors-band-together.webp?v=63b64b5ce0e2",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir15-z-warriors-band-together.webp?v=2040a167a11d",
     "deckLimit": 1
   },
   {
