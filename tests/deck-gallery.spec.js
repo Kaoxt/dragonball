@@ -57,7 +57,8 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
  await page.screenshot({path:`test-results/decks-builder-${width}.png`,fullPage:true});
  if(width<=1000){
   await expect(page.locator('.site-footer')).toBeHidden();
-  const selectedFill='rgb(216, 222, 226)',selectedInk='rgb(21, 26, 30)';
+  const selectedFill='rgba(0, 0, 0, 0)',selectedInk='rgb(255, 75, 100)';
+  await expect(page.locator('#deck-tab')).toHaveCSS('box-shadow',/inset.*-4px|-4px.*inset/);
   await expect(page.locator('#deck-tab')).toHaveCSS('background-color',selectedFill);
   await expect(page.locator('#deck-tab')).toHaveCSS('color',selectedInk);
   await expect(page.locator('#cards-tab')).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
@@ -67,6 +68,8 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
   await expect(page.locator('#deck-panel')).toBeHidden();
   await expect(page.locator('#cards-tab')).toHaveCSS('background-color',selectedFill);
   await expect(page.locator('#cards-tab')).toHaveCSS('color',selectedInk);
+  await expect(page.locator('#cards-tab')).toHaveCSS('box-shadow',/inset.*-4px|-4px.*inset/);
+  await expect(page.locator('#deck-tab')).toHaveCSS('box-shadow','none');
   await expect(page.locator('#deck-tab')).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
  }
  await page.locator('#destination').selectOption('mastery');
@@ -254,4 +257,28 @@ test('deck advancement saves per deck and travels from Deck Builder into an Aren
  await expect(page.locator('#setup-bar button')).toHaveText('Start');
  const players=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players);
  expect(players.map(player=>player.advancement)).toEqual(['discard','anger']);
+});
+
+test('a visitor can download a shared PNG and import it as a new private deck',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ const deck=sample().decks[0];
+ deck.visibility='public';
+ const state=await account(page,{decks:[],active:null});
+ await page.route('**/api/decks?share=sample',route=>route.fulfill({json:{deck}}));
+ await page.goto('/decks/shared.html?id=sample');
+ await page.locator('.pd-export summary').click();
+ const [download]=await Promise.all([page.waitForEvent('download'),page.locator('.pd-export a[download]').click()]);
+ expect(download.suggestedFilename()).toMatch(/\.png$/);
+ expect(state.posts).toBe(0);
+ await page.getByRole('link',{name:'Import deck image'}).click();
+ const [chooser]=await Promise.all([page.waitForEvent('filechooser'),page.locator('#gallery-import').click()]);
+ await chooser.setFiles({name:download.suggestedFilename(),mimeType:'image/png',buffer:await readFile(await download.path())});
+ await page.locator('#confirm-image-import').click();
+ await expect.poll(()=>state.data.decks.length).toBe(1);
+ const copy=state.data.decks[0];
+ expect(copy.visibility).toBe('private');
+ expect(copy.id).not.toBe(deck.id);
+ expect(copy.name).toBe(deck.name);
+ expect(copy.personalities[0].id).toBe(goku.id);
+ expect(copy.mastery.id).toBe(mastery.id);
 });

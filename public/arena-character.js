@@ -28,7 +28,7 @@ const colors = [
  [/raditz|nappa|turles/,'#e0a255','#9a442b']
 ];
 const fallbackColors = [['#2fa8ff','#1766c3'],['#ba48ff','#7220ac'],['#ffbb26','#ca6a09'],['#37de94','#11945d']];
-function characterPalette(name) {
+export function characterPalette(name) {
  const match=colors.find(([pattern])=>pattern.test(name));
  if(match)return match.slice(1);
  let hash=0;for(const c of name)hash=(hash*31+c.charCodeAt(0))>>>0;

@@ -1313,3 +1313,101 @@ test('forum list rejects invalid sort parameters and requires a session for priv
    assert.equal(await status(params),400,JSON.stringify(params));
  }
 });
+
+test('public directory binds one discussion per owner, counts visible replies, and revokes shares',async()=>{
+ const f=await fixture();await f.register('alice');await f.register('bobby');
+ const call=async(who,query='',data)=>{
+  const r=await decksRequest(new Request('https://dragonball.test/api/decks'+query,{method:data?'POST':'GET',
+   headers:{Cookie:f.cookies[who]||'',Origin:'https://dragonball.test','Content-Type':'application/json'},
+   ...(data?{body:JSON.stringify(data)}:{})}),f.env);
+  return {status:r.status,...await r.json()};
+ };
+ const state={alice:await call('alice'),bobby:await call('bobby')};
+ const save=async(who,decks)=>{
+  const {userId,version}=state[who],r=await call(who,'',{userId,version,data:{active:null,decks},listPublic:true});
+  if(r.status===200)state[who].version=r.version;
+  return r;
+ };
+ const list=async(filter='')=>(await call(null,'?list=1'+filter)).decks;
+ const deck={id:'deck',name:'First player',visibility:'private',tokui:'',personalities:[{id:'saiyan-158-goku',name:'spoofed'},null,null,null,null],cards:[],senseiDeck:[]};
+ assert.equal((await save('alice',[deck])).status,200);
+ deck.visibility='unlisted';
+ const unlisted=await save('alice',[deck]);
+ assert.equal((await call(null,'?share='+unlisted.shares.deck)).deck.discussion,null);
+ assert.deepEqual(await list(),[]);
+ deck.visibility='public';
+ const a=await save('alice',[deck]),id=a.topics.deck;
+ assert.equal(typeof id,'number');
+ const b=await save('bobby',[{...deck,name:'Other player'}]);
+ assert.notEqual(id,b.topics.deck);
+ assert.equal((await list()).length,2);
+ assert.equal((await list('&q=alice'))[0].portrait,'/arena/portraits/goku.webp');
+ assert.equal((await list('&style=Blue')).length,0);
+ const topic=async()=>f.forum(null,null,{view:'topic',id});
+ const post=(await topic()).data.topic;
+ assert.equal(post.category_id,2);
+ assert.equal(post.deck.personalities[0].name,'Goku');
+ assert.equal(post.deck.share_id,a.shares.deck);
+ assert.equal(post.can_edit,false);
+ assert.equal((await f.forum('alice',{action:'topicEdit',id,title:'Hijack post',body:'Changed body'})).status,403);
+ assert.equal((await f.forum('bobby',{action:'reply',id,body:'How does it play?'})).status,201);
+ deck.name='Renamed by Alice';
+ const update=await save('alice',[deck]);
+ assert.equal(update.topics.deck,id);
+ assert.equal(update.shares.deck,a.shares.deck);
+ assert.equal((await topic()).data.topic.title,deck.name);
+ const rows=await list('&sort=comments');
+ assert.equal(rows.length,2);
+ assert.equal(rows[0].comments,1);
+ assert.equal(rows[0].topic_id,id);
+ assert.equal((await call(null,'?share='+a.shares.deck)).deck.discussion.comments,1);
+ f.env.DB.prepare('UPDATE forum_replies SET hidden=1 WHERE topic_id=?').bind(id).run();
+ assert.equal((await list('&q=Renamed'))[0].comments,0);
+ deck.visibility='private';
+ await save('alice',[deck]);
+ assert.equal((await topic()).status,404);
+ assert.equal((await call(null,'?share='+a.shares.deck)).status,404);
+ assert.equal((await list()).length,1);
+ deck.visibility='public';
+ const again=await save('alice',[deck]);
+ assert.notEqual(again.shares.deck,a.shares.deck);
+ assert.equal(again.topics.deck,id);
+ assert.equal((await topic()).status,200);
+ f.env.DB.prepare('UPDATE forum_topics SET hidden=1 WHERE id=?').bind(id).run();
+ await save('alice',[{...deck,visibility:'private'}]);await save('alice',[deck]);
+ assert.equal((await topic()).status,404);
+ assert.deepEqual(await list('&q=Renamed'),[]);
+ await save('bobby',[]);
+ assert.equal((await f.forum(null,null,{view:'topic',id:b.topics.deck})).status,404);
+ assert.deepEqual(await list(),[]);
+});
+
+test('legacy links remain unlisted and forum restrictions roll back failed publication',async()=>{
+ const f=await fixture();await f.register('alice');
+ const user=(await f.auth('alice','session')).data.user;
+ const call=async data=>{
+  const response=await decksRequest(new Request('https://dragonball.test/api/decks',{method:data?'POST':'GET',
+    headers:{Origin:'https://dragonball.test',Cookie:f.cookies.alice,'Content-Type':'application/json'},
+    ...(data?{body:JSON.stringify({userId:user.id,version:0,data,listPublic:true})}:{})}),f.env);
+  return {status:response.status,...await response.json()};
+ };
+ await call();
+ const deck={id:'deck',name:'Older link',visibility:'public',tokui:'',personalities:Array(5).fill(null),cards:[],senseiDeck:[]};
+ const data={active:null,decks:[deck]};
+ const db=f.env.DB;
+ db.prepare('INSERT INTO account_decks VALUES(?,?,0,?)').bind(user.id,JSON.stringify(data),new Date().toISOString()).run();
+ db.prepare("INSERT INTO public_decks VALUES('older',?,'deck',?)").bind(user.id,JSON.stringify(deck)).run();
+ assert.equal((await call()).data.decks[0].visibility,'unlisted');
+ db.prepare('UPDATE forum_settings SET posting_open=0').run();
+ assert.equal((await call(data)).status,403);
+ db.prepare('UPDATE forum_settings SET posting_open=1').run();
+ db.prepare('UPDATE forum_members SET banned=1 WHERE user_id=?').bind(user.id).run();
+ assert.equal((await call(data)).status,403);
+ db.prepare('UPDATE forum_members SET banned=0 WHERE user_id=?').bind(user.id).run();
+ assert.equal((await call({active:null,decks:Array.from({length:11},(_,i)=>({...deck,id:String(i)}))})).status,429);
+ assert.equal(db.prepare('SELECT COUNT(*) n FROM deck_discussions').first().n,0);
+ assert.equal((await call()).version,0);
+ const listed=await call(data);
+ assert.equal(listed.shares.deck,'older');
+ assert.ok(listed.topics.deck);
+});

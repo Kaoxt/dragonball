@@ -1,3 +1,4 @@
+import { deckSchema } from './deck-discussions.js';
 import { avatarDb } from './account-avatar.js';
 import { API_SECURITY_HEADERS } from './security.js';
 import { IssueError, profileIdentity, textField } from './issues.js';
@@ -60,6 +61,7 @@ export async function forumDb(env) {
     db.prepare('CREATE INDEX IF NOT EXISTS forum_replies_member ON forum_replies(member_id, created_at DESC)'),
     db.prepare('CREATE TABLE IF NOT EXISTS forum_topic_views (topic_id INTEGER NOT NULL,viewer_hash TEXT NOT NULL,last_viewed_at INTEGER NOT NULL,PRIMARY KEY(topic_id,viewer_hash))'),
     db.prepare('CREATE INDEX IF NOT EXISTS forum_topic_views_expiry ON forum_topic_views(last_viewed_at)'),
+    ...deckSchema.map(sql=>db.prepare(sql)),
     ...messageSchema.map(sql => db.prepare(sql)),
     ...reportSchema.map(sql => db.prepare(sql)),
     ...notificationSchema.map(sql => db.prepare(sql)),
