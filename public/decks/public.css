@@ -35,10 +35,12 @@ html body .pd-mastery .pd-emblem img {display:block;position:absolute;width:244%
 .pd-summary {padding:14px 28px;border-block:1px solid #ffffff26;flex-wrap:wrap;font-size:14px}
 .pd-summary button {margin-left:auto}
 #shared-deck button.deck-text-link {min-width:0;background:none;border:none;box-shadow:none}
-#shared-deck :is(.pd-export,.pd-grid) {padding:14px 28px;border-bottom:1px solid #ffffff26}
+#deck-workspace #shared-deck :is(.pd-export,.pd-grid) {padding:14px 28px;border-bottom:1px solid #ffffff26}
 #shared-deck details:is(.pd-export,.pd-grid)>summary {cursor:pointer;font-weight:650;font-size:16px;padding:4px 0}
 .pd-export[open] .pd-new {width:fit-content}
 .pd-export img {display:block;width:min(100%,340px);margin-top:18px;height:auto}
+#shared-deck .pd-export p {margin:10px 0 14px}
+#shared-deck .pd-export .deck-text-link {display:inline-block}
 #share-menu a:not([hidden]) {display:block;padding:9px 0;color:white;text-align:center;text-decoration:underline}
 .pd-post {font-family:var(--font-ui);line-height:1.35}
 .pd-post .pd-intro {background:#0006;border-block:1px solid #ffffff26;padding:9px 30px 9px 18px;gap:16px;--sz:86px}
@@ -112,7 +114,7 @@ html body .pd-face img.pd-placeholder {display:block;width:74%;height:74%;margin
  .pd-detail .pd-intro .pd-face {grid-area:1/3/3/4}
  #deck-workspace .pd-detail .pd-comments {justify-content:start;font-size:13px;grid-area:2/1}
  .pd-detail .pd-intro .pd-new {grid-area:3/1/4/4}
- #shared-deck .pd-summary,#shared-deck :is(.pd-export,.pd-grid) {padding:12px 14px}
+ #shared-deck .pd-summary,#deck-workspace #shared-deck :is(.pd-export,.pd-grid) {padding:12px 14px}
  .pd-summary {gap:10px;font-size:12px}
  .pd-summary .pd-emblem {display:none}
  .pd-post .pd-title strong {font-size:17px}
