@@ -25,7 +25,7 @@ export const deckSchema = [
 function summary(deck) {
   const mastery=byId.get(deck.mastery?.id);
   const mp=deck.personalities[2] || deck.personalities.find(Boolean);
-  return [mastery?.style || deck.tokui || 'Freestyle',deckSize(deck),mp?.id || null,mastery?.id || null];
+  return [mastery?.style || deck.tokui || 'Non-Tokui-Waza',deckSize(deck),mp?.id || null,mastery?.id || null];
 }
 
 export function ownerTopics(db, userId) {

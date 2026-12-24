@@ -1,7 +1,9 @@
 const params=new URLSearchParams(location.search);
-if(params.get('view')==='public'){
-  const {showDirectory}=await import('./directory.js');
-  showDirectory(params);
+const view=params.get('view');
+const accountAction=params.get('deck')||params.get('new')==='1'||params.get('import')==='1';
+if(view==='library'||view==='builder'||(!view&&accountAction)){
+  await import('./decks.js?v=20261224-public-default');
 }else{
-  await import('./decks.js?v=20261224-public');
+  const {showDirectory}=await import('./directory.js?v=20261224-public-default');
+  showDirectory(params);
 }

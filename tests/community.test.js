@@ -1411,3 +1411,47 @@ test('legacy links remain unlisted and forum restrictions roll back failed publi
  assert.equal(listed.shares.deck,'older');
  assert.ok(listed.topics.deck);
 });
+
+test('official OCG decks publish once with independent shares, PNG codes and discussions',async()=>{
+ const {publishOfficialDecks}=await import('../src/community/official-decks.js');
+ const {catalog}=await import('../public/cards/catalog.js');
+ const {encodeDeck,decodeDeck}=await import('../public/decks/deck-code.js');
+ const {exportDeck,deckSize}=await import('../public/decks/store.js');
+ const {parseDeck}=await import('../public/game.js');
+ const f=await fixture(),db=f.env.DB;
+ const get=async params=>{
+  const response=await decksRequest(new Request('https://dragonball.test/api/decks?'+params),f.env);
+  assert.equal(response.status,200);
+  return response.json();
+ };
+ db.prepare('UPDATE forum_settings SET posting_open=0').run();
+ assert.throws(()=>publishOfficialDecks(db),/unavailable/);
+ assert.equal(db.prepare('SELECT COUNT(*) AS n FROM forum_members').first().n,0);
+ db.prepare('UPDATE forum_settings SET posting_open=1').run();
+ assert.equal(publishOfficialDecks(db),true);
+ assert.equal(publishOfficialDecks(db),false);
+ assert.equal(db.prepare('SELECT COUNT(*) AS n FROM auth_accounts').first().n,0);
+ const {decks}=await get('list=1');
+ assert.equal(decks.length,10);
+ assert.deepEqual((await get('list=1&style=Non-Tokui-Waza')).decks.map(deck=>deck.title),['Mai Non-Tokui-Waza']);
+ for(const field of ['title','share_id','topic_id'])assert.equal(new Set(decks.map(d=>d[field])).size,10);
+ for(const info of decks){
+  assert.equal(info.author,'Dragon Ball OCG');
+  assert.match(info.portrait,/^\/arena\/portraits\//);
+  if(info.character==='goku')assert.equal(info.mastery.name,'Black Energetic Mastery');
+  const {deck}=await get('share='+info.share_id);
+  assert.equal(deck.discussion.topic_id,info.topic_id);
+  assert.equal(deck.name,info.title);
+  assert.equal(deckSize(deck),info.card_count);
+  assert.deepEqual(parseDeck(exportDeck(deck)).warnings,[]);
+  const imported=await decodeDeck(await encodeDeck(deck),catalog);
+  assert.equal(imported.visibility,'private');
+  assert.deepEqual(exportDeck(imported),exportDeck(deck));
+  const {data}=await f.forum(null,null,{view:'topic',id:info.topic_id});
+  assert.equal(data.topic.author,info.author);
+  assert.equal(data.topic.deck.share_id,info.share_id);
+ }
+ db.prepare('UPDATE forum_topics SET hidden=1 WHERE id=?').bind(decks[0].topic_id).run();
+ assert.equal(publishOfficialDecks(db),false);
+ assert.deepEqual((await get('list=1')).decks,decks.slice(1));
+});

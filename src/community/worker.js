@@ -1,6 +1,7 @@
 import { mailSchema, mailRequest } from './mail.js';
 import { uploadSchema, uploadRequest } from './uploads.js';
 import { decksRequest } from './decks-api.js';
+import { publishOfficialDecks } from './official-decks.js';
 import { avatarRequest } from './avatar-upload.js';
 import { DurableObject } from 'cloudflare:workers';
 import { database } from './database.js';
@@ -14,6 +15,8 @@ import { API_SECURITY_HEADERS } from './security.js';
 export class Community extends DurableObject{
  constructor(ctx,env){super(ctx,env);this.db=database(ctx.storage);this.communityEnv={...env,DB:this.db};ctx.blockConcurrencyWhile(async()=>{authSchema(this.db);uploadSchema(this.db);await forumDb(this.communityEnv);if(migrateKurtUsername(this.db)==='conflict')console.warn('Requested account rename could not run: username already in use.');if(migrateKaoxtIdentity(this.db)==='conflict')console.warn('Requested Kaoxt identity restore could not run: username already in use.');grantKaoxtAdministrator(this.db);
   if (grantJarrettAdministrator(this.db) === 'applied') console.info('Applied the requested Jarrett administrator grant.');
+  // A failed collection import must never take the community service offline.
+  try { publishOfficialDecks(this.db); } catch (error) { console.error('Official deck publication rolled back', error); }
   mailSchema(this.db);});}
  getPublicTopic(id, news){return publicTopic(this.db,id,news);}
  async fetch(request){

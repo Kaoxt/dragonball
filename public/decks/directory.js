@@ -19,7 +19,7 @@ export function showDirectory(params){
   root.innerHTML=`<div class="pd-tools">
     <input type="search" maxlength="100" aria-label="Search decks or players" placeholder="Search decks or players">
     <select aria-label="Filter by style"><option value="">All styles</option>
-      <option>Black</option><option>Blue</option><option>Freestyle</option><option>Namekian</option><option>Orange</option><option>Red</option><option>Saiyan</option>
+      <option>Black</option><option>Blue</option><option>Freestyle</option><option>Namekian</option><option>Non-Tokui-Waza</option><option>Orange</option><option>Red</option><option>Saiyan</option>
     </select>
     <select aria-label="Sort public decks"><option value="">Newest first</option><option value="comments">Most discussed</option><option value="name">Name</option></select>
     <a class="pd-new" href="/decks/?view=builder&amp;new=1">＋ New deck</a>

@@ -25,11 +25,25 @@ async function account(page,data=sample()){
  await page.route('**/api/auth/session',route=>route.fulfill({json:{user:null}}));
  return state;
 }
+for(const signedIn of [false,true])test(`Decks opens the public directory first when signed ${signedIn?'in':'out'}`,async({page})=>{
+ await page.setViewportSize({width:signedIn?1280:390,height:844});
+ const user=signedIn?{id:'test-user',username:'reader'}:null;
+ let privateLoads=0;
+ await page.route('**/api/auth/session',route=>route.fulfill({json:{user}}));
+ await page.route('**/api/forum?*',route=>route.fulfill({json:{notifications:[]}}));
+ await page.route('**/api/decks',route=>{privateLoads++;return route.abort();});
+ await page.route('**/api/decks?list=1*',route=>route.fulfill({json:{decks:[],page:1,hasMore:false}}));
+ await page.goto('/decks/');
+ await expect(page.locator('.deck-view-nav [aria-current=page]')).toHaveText('Public Decks');
+ await expect(page.locator('#public-gallery .pd-status')).toContainText('No public decks yet');
+ await expect(page.locator('#deck-access')).toBeHidden();
+ expect(privateLoads).toBe(0);
+});
 for(const width of [360,390,768,1280])test(`deck gallery and builder persist covers and share at ${width}px`,async({page})=>{
  await page.setViewportSize({width,height:850});
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const state=await account(page);
- await page.goto('/decks/');
+ await page.goto('/decks/?view=library');
  await expect(page.locator('.deck-tile')).toHaveCount(3);
  await expect(page.getByRole('link',{name:'Open Goku • Red Mastery',exact:true}).locator('img')).toHaveAttribute('src','/assets/deck-covers/red.webp');
  await expect(page.locator('#builder-view')).toBeHidden();
@@ -91,6 +105,8 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
  const download=page.waitForEvent('download');await page.locator('#download-deck-image').click();const image=await download;
  await page.locator('#close-deck-image').click();
  await page.locator('#library-tab').click();
+ await expect(page).toHaveURL(/\/decks\/\?view=library$/);
+ await expect(page.locator('.deck-view-nav [aria-current=page]')).toHaveText('My Decks');
  await page.locator('#gallery-import').click();
  await page.locator('#deck-image-file').setInputFiles({name:image.suggestedFilename(),mimeType:'image/png',buffer:await readFile(await image.path())});
  await expect(page.locator('#confirm-image-import')).toBeVisible();
@@ -105,7 +121,7 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
 test('empty accounts create, save, duplicate and delete decks without phantom decks',async({page})=>{
  await page.setViewportSize({width:390,height:850});
  const state=await account(page,{active:null,decks:[]});
- await page.goto('/decks/');await expect(page.locator('#empty-library')).toBeVisible();expect(state.posts).toBe(0);
+ await page.goto('/decks/?view=library');await expect(page.locator('#empty-library')).toBeVisible();expect(state.posts).toBe(0);
  await page.locator('#empty-new-deck').click();await page.locator('#deck-name').fill('My first deck');
  await page.locator('#choose-cover').click();await expect(page.locator('#cover-empty')).toBeVisible();await page.locator('#close-cover').click();
  await page.locator('#save-deck').click();await expect(page.locator('#save-status')).toHaveText('Saved to your account');
