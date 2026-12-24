@@ -1,3 +1,4 @@
+import {fetchSharedDeck,qrPanel} from './public-qr.js?v=20261224-qr';
 import {cardViewImage} from '../cards/card-view.js';
 import {gtBackers} from '../cards/gt-backers.js';
 import {element,link,portrait,byline,mastery,comments,deckList} from './presentation.js?v=20261224-public';
@@ -17,43 +18,10 @@ function gallery(deck,grid){
  }
 }
 
-function shareImage(deck){
- const block=element('details','pd-export');
- const summary=element('summary','','Share image');
- const status=element('p','','Open the image to create a copy.');
- block.append(summary,status);
- let url;
- block.ontoggle=async function createImage(){
-  if(!block.open||url)return;
-  block.ontoggle=null;
-  status.textContent='Creating deck image…';
-  try{
-   const {drawDeckImage}=await import('./deck-image.js');
-   const canvas=await drawDeckImage(deck);
-   const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
-   if(!blob)throw Error('Could not create the deck image.');
-   url=URL.createObjectURL(blob);
-   const download=link('Download deck image (PNG)',url,'pd-new');
-   download.download=(deck.name.replace(/[^a-z0-9_-]+/gi,'-')||'deck')+'-dragonball.png';
-   const img=element('img');img.src=url;img.alt='Import code for '+deck.name;
-   status.replaceChildren('Download this image, then select ',link('Import deck image','/decks/?view=library&import=1'),' in My Decks to save a new private copy.');
-   block.append(download,img);
-   window.addEventListener('pagehide',event=>{if(!event.persisted)URL.revokeObjectURL(url);});
-  }catch(error){
-   status.textContent=error.message||'Unable to generate this deck image.';
-   block.ontoggle=createImage;
-  }
- };
- return block;
-}
-
 try{
  const id=new URLSearchParams(location.search).get('id');
  if(!id)throw Error('No shared deck selected.');
- const response=await (window.DragonNetwork?.fetch||fetch)('/api/decks?share='+encodeURIComponent(id),{cache:'no-store'});
- const result=await response.json();
- if(!response.ok)throw Error(result.error||'Unable to load this deck.');
- const deck=result.deck,info=deck.discussion;
+ const deck=await fetchSharedDeck(id),info=deck.discussion;
  document.title=deck.name+' | Dragon Ball OCG';
  const panel=element('article','pd-surface pd-detail'),header=element('div','pd-intro');
  const title=element('div','pd-title');
@@ -70,7 +38,7 @@ try{
  const copy=element('button','deck-text-link','Copy link');
  copy.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);copy.textContent='Link copied';}catch{window.prompt('Copy deck link',location.href);}};
  bar.append(copy);
- panel.append(bar,shareImage(deck));
+ panel.append(bar,qrPanel(id,deck));
  if(info)panel.append(deckList(info));
  const grid=element('details','pd-grid');
  grid.append(el('summary','Card gallery'));

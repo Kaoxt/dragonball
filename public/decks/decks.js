@@ -5,7 +5,7 @@ import {gtBackers} from '../cards/gt-backers.js';
 import {cardTypeLabel} from '../cards/card-types.js';
 import {personalityStackError} from '../cards/personality-identity.js';
 import {deckAdditionError, hiTechAllies, assertDeckEligible, assertTokuiRestrictions} from './eligibility.js';
-import {setupDeckImages} from './deck-image.js';
+import {setupDeckImages} from './deck-image.js?v=20261224-qr';
 import {catalog} from '../cards/catalog.js';
 import {coverChoices, deckCover, masteryCoverImage, sortedDecks} from './gallery.js?v=20261205-mastery-covers';
 import {parseDeck} from '../game.js';
@@ -325,10 +325,11 @@ $('save-deck').onclick=()=>{save(false);clearTimeout(syncTimer);syncDecks();};
 $('choose-cover').onclick=$('tools-cover').onclick=openCover;
 $('close-cover').onclick=()=>$('cover-dialog').close();
 $('close-tile-actions').onclick=()=>$('tile-actions-dialog').close();
-for(const action of ['edit','cover','share','duplicate','delete'])$('tile-'+action).onclick=()=>{
+for(const action of ['edit','cover','share','qr','duplicate','delete'])$('tile-'+action).onclick=()=>{
  $('tile-actions-dialog').close();
  if(action==='edit')showView('builder');
  else if(action==='cover')openCover();
+ else if(action==='qr')$('export-deck-image').click();
  else if(action==='share'){showView('builder');$('share-menu').open=true;$('share-menu').querySelector('summary').focus();}
  else $(action+'-deck').click();
 };
@@ -360,8 +361,14 @@ if(new URLSearchParams(location.search).get('new')==='1'){
 else showView(requestedDeck||new URLSearchParams(location.search).get('view')==='builder'?'builder':'library',false);
 
 
-setupDeckImages({catalog,getDeck:()=>deck,onImport:imported=>{if(syncBlocked)throw Error('Account sync is paused. Export your changes and reload before importing.');if(data.decks.length>=100)throw Error('You have reached 100 decks. Remove a deck before importing another.');assertDeckEligible(imported);data.decks.push(imported);deck=imported;changed();library();showView('builder');$('deck-tab').click();message('Imported as a new private deck');}});
+const images=setupDeckImages({catalog,getDeck:()=>deck,onImport:imported=>{if(syncBlocked)throw Error('Account sync is paused. Export your changes and reload before importing.');if(data.decks.length>=100)throw Error('You have reached 100 decks. Remove a deck before importing another.');assertDeckEligible(imported);data.decks.push(imported);deck=imported;changed();library();showView('builder');$('deck-tab').click();message('Imported as a new private deck');}});
 
+const params=new URLSearchParams(location.search);
+if(params.get('view')==='library'&&params.get('copy')){
+ const id=params.get('copy');
+ history.replaceState(null,'','/decks/?view=library');
+ await images.previewSharedCopy(id);
+}
 }
 await initialize().catch(()=>showAccess('Unable to load your account decks. Please try again.'));
 
