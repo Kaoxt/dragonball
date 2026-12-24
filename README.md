@@ -38,6 +38,8 @@ The existing `dragonball` Worker serves [dragonballocg.com](https://dragonballoc
 
 ### Publish a site update
 
+For bug fixes requested by the site owner, automatically merge the fix into `main` once the relevant tests and required GitHub checks and reviews pass. Follow the release steps below and verify the fix on the live site. If the owner requests a preview or a hold, leave the change unmerged.
+
 For routine website UI changes requested by the site owner, deploy and verify the change as part of the request unless the owner asks for a preview or a hold. Run the relevant tests first, then follow the release steps below without waiting for a separate deployment request.
 
 1. Commit the reviewed source changes to `main`.
