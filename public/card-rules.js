@@ -121,6 +121,14 @@ export function compileClause(input) {
   if (/^(?:End Combat|Combat ends)$/i.test(text)) return [{op:'endCombat'}];
   if (/^Your opponent skips their next (?:Attack Phase|Attacker Attacks phase)$/i.test(text)) return [{op:'skipAttack',target:'opponent'}];
   if ((m=text.match(/^Capture (?:an opponent's|your opponent's|any other) Dragon Ball$/i))) return [{op:'capture'}];
+  if((m=text.match(/^Your opponent banishes the top (\d+) cards of their Life Deck$/i)))
+    return [{op:'move',target:'opponent',from:'deck',to:'removed',edge:'top',amount:Number(m[1])}];
+  if((m=text.match(/^Prevent (\d+) stages of damage from the next attack performed against you this Combat$/i)))
+    return [{op:'combatReduction',next:true,stages:Number(m[1])}];
+  if((m=text.match(/^For the rest of Combat, prevent (\d+) stages and (\d+) life cards of damage from your opponent's attacks$/i)))
+    return [{op:'combatReduction',stages:Number(m[1]),life:Number(m[2])}];
+  if((m=text.match(/^Your opponent's attacks deal -(\d+) stages(?: and -(\d+) life cards)? for the rest of Combat$/i)))
+    return [{op:'combatReduction',modifier:true,stages:Number(m[1]),life:Number(m[2]||0)}];
   if((m=text.match(/^Your opponent discards the top (?:(\d+) )?cards? of their Life Deck$/i)))return [{op:'move',target:'opponent',from:'deck',to:'discard',edge:'top',amount:Number(m[1]||1)}];
   if((m=text.match(/^(?:Prevent (?:up to )?\d+ (?:stages?|life cards?) of damage from (?:a physical|an energy) attack|Reduce damage from (?:a physical|an energy) attack (?:against you )?by \d+ (?:stages?|life cards?))$/i)))return [];
   if((m=text.match(/^(?:Lose|Pay) (\d+) stages?$/i)))return [{op:'stages',target:'performer',amount:-Number(m[1]),cost:/^Pay/i.test(text)}];
@@ -162,6 +170,15 @@ export function compileCard(card) {
     if(/^Use at the end of (?:any|each) turn$/i.test(text)){activationScope=scope='endTurn';trigger={};continue;}
     if(/^POWER:\s*/i.test(text)){scope=activationScope;trigger={};text=text.replace(/^POWER:\s*/i,'');}
     if(/^HIT:\s*/i.test(text)){scope='hit';trigger={};text=text.replace(/^HIT:\s*/i,'');}
+    // Expanded CRD, Personality Powers and Saiyan Energy Deflection. Even
+    // printings without a POWER header (Saibaimen) require a defense choice.
+    if (scope === 'immediate' && d.type === 'Main Personality' &&
+        (m = text.match(/^(?:OR (?:use as a defense to )?)?Reduce damage from an? (?:successful )?(physical|energy) attack(?: against you)? (by|to) (\d+) (stages?|life cards?)$/i))) {
+      result.defenseReduction = {attackType:m[1].toLowerCase(), mode:m[2].toLowerCase(),
+        value:Number(m[3]), unit:/stage/i.test(m[4]) ? 'stages' : 'life'};
+      result.limit = 'turn';
+      continue;
+    }
     if((m=text.match(/^(Shuffle|Place|Put) this(?: card)? (into|on the bottom of) your Life Deck after use$/i))) result.afterUse={to:'deck',bottom:/bottom/i.test(m[2]),shuffle:/shuffle/i.test(m[1]),index,scope};
     if(/^CONSTANT:\s*/i.test(text)){scope='constants';trigger={};text=text.replace(/^CONSTANT:\s*/i,'');}
     if((m=text.match(/^Use when entering Combat(?: as the (attacker|defender))?$/i))){activationScope=scope='entry';trigger={entryRole:m[1]||''};continue;}

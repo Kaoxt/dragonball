@@ -3,9 +3,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {catalog} from '../public/cards/catalog.js';
 import {newGame,addPlayer,act,view} from '../public/game.js';
+import {computerActions} from '../public/arena-computer.js';
 import {practiceDeck} from '../public/practice-deck.js';
 import {attackPower,defensePower} from '../public/card-play.js';
-import {attackTable,attackDamage,enduranceValue} from '../public/attack-damage.js';
+import {attackTable,attackDamage,enduranceValue,printedRules} from '../public/attack-damage.js';
 const lookup=id=>{const c=catalog.find(c=>c.id===id);assert.ok(c,id);return c;};
 const copy=id=>({...lookup(id),uid:crypto.randomUUID(),faceDown:false});
 function table(vegeta=false) {
@@ -32,27 +33,182 @@ test('Score AT uses rating bands, equal ratings, the I/A cap and Z special ratin
  assert.equal(attackTable(6000000,7300000),0);assert.equal(attackTable('Z',0),2);
  assert.equal(attackTable(null,1000),null);
 });
-test('Saiyan Vegeta L1 reduces an energy attack automatically without consuming a defense choice',()=>{
- const g=table(true),p=g.players[1],mp=p.personalities[0];
- attack(g,'frieza-005-red-energy-disk');
- assert.equal(defensePower(mp,'mp',g.pendingAttack),null);
- assert.equal(view(g,1).pendingAttack.damageEstimate.life,2);
- assert.equal(p.zones.deck.length,30,'wait for the defender');
- act(g,1,reply(g,'take'));
- assert.equal(p.zones.deck.length,28);assert.equal(p.stages,5);
- assert.equal(mp.lastCombatUse,undefined);assert.equal(g.lastDamage.life,2);
- assert.match(g.log.at(-1).text,/Vegeta: reduced to 2 life cards/);
- g.players[0].stages=10; // Refill between the independent attack scenarios.
- attack(g,'frieza-005-red-energy-disk');defend(g,'cell-001-blue-sliding-dodge');
- assert.equal(p.zones.deck.length,28,'a complete block takes zero damage');
- assert.equal(g.lastDamage.life,0);
+const doubleBarrel = 'baby-030-blue-double-barrel';
+test('Blue Double Barrel previews and deals 10 life cards for either seat, even against Vegeta',()=>{
+ for(const seat of [0,1]) {
+  const g=table(true),p=g.players[seat],q=g.players[1-seat],c=copy(doubleBarrel);
+  g.turn=g.combatActor=seat;
+  q.personalities[0]=copy('saiyan-173-vegeta');
+  p.zones.hand=[c];p.stages=0;
+  assert.equal(view(g,seat).attackPreviews[c.uid],'If unblocked · 10 life cards');
+  act(g,seat,{type:'attack',from:'hand',uid:c.uid});
+  assert.equal(p.stages,0);
+  for(const viewer of [0,1]) {
+   const state=view(g,viewer);
+   assert.equal(state.pendingAttack.damageEstimate.life,10);
+   assert.equal(state.lastPlay.cue.detail,'10 life cards');
+  }
+  assert.equal(q.zones.deck.length,30);
+  act(g,1-seat,reply(g,'take'));
+  assert.equal(q.zones.deck.length,20);assert.equal(q.zones.discard.length,10);
+  assert.equal(q.stages,5);assert.equal(g.lastDamage.life,10);
+  assert.equal(q.personalities[0].lastCombatUse,undefined);
+ }
 });
-test('Vegeta never increases a small energy attack or reduces a physical attack',()=>{
+test('Vegeta can choose Saiyan Energy Deflection once per turn, including after a reload',()=>{
+ const g=table(true),q=g.players[1],mp=q.personalities[0];
+ g.combatId=4;
+ const respond=game=>reply(game,'card',{from:'mp',uid:mp.uid});
+ const eligible=game=>view(game,1).players[1].availableCards.includes('mp:'+mp.uid);
+ attack(g,doubleBarrel);
+ assert.ok(eligible(g));
+ const computer=computerActions(view(g,1),1)[0];
+ assert.deepEqual(computer,respond(g));
+ act(g,1,computer);
+ assert.equal(q.zones.deck.length,28);assert.equal(g.lastDamage.life,2);
+ assert.match(g.log.at(-1).text,/reduced Blue Double Barrel with Vegeta/);
+ const restored=JSON.parse(JSON.stringify(g));
+ restored.combatId++;
+ attack(restored,doubleBarrel);
+ assert.equal(eligible(restored),false);
+ assert.equal(computerActions(view(restored,1),1)[0].choice,'take');
+ assert.throws(()=>act(restored,1,respond(restored)),/already been used/);
+ act(restored,1,reply(restored,'take'));
+ assert.equal(restored.players[1].zones.deck.length,18);
+ restored.turnNumber++;
+ attack(restored,doubleBarrel);
+ assert.ok(eligible(restored));
+ act(restored,1,respond(restored));assert.equal(restored.lastDamage.life,2);
+});
+test('single-attack personality reductions require the right defense and never trigger an alternate attack',()=>{
+ const cases=[
+  ...['170-raditz','172-raditz','173-vegeta','176-nappa','243-saibaimen','244-saibaimen','245-saibaimen'].map(id=>[id,'energy',2]),
+  ['087-bulma','energy',8],['160-goku','energy',8],['178-nappa','physical',2],
+  ['082-tien','physical',1],['163-piccolo','physical',1],['0P2-piccolo-silver-variant','physical',1]
+ ];
+ for(const [id,type,expected] of cases){
+  const g=table(),mp=copy('saiyan-'+id),energy=type==='energy',unit=energy?'life':'stages';
+  g.players[1].personalities[0]=mp;
+  attack(g,energy?doubleBarrel:'cell-054-saiyan-strike');
+  assert.equal(view(g,1).pendingAttack.damageEstimate[unit],energy?10:5,id);
+  assert.equal(defensePower(mp,'mp',{type:energy?'physical':'energy'}),null,id);
+  assert.ok(view(g,1).players[1].availableCards.includes('mp:'+mp.uid),id);
+  act(g,1,reply(g,'card',{from:'mp',uid:mp.uid}));
+  assert.equal(g.pendingPower,undefined,id);assert.equal(g.pendingAttack,undefined,id);
+  assert.equal(g.lastDamage[unit],expected,id);
+  assert.equal(g.lastDamage.blocked,false,id);
+ }
+});
+test('Vegeta’s chosen defense cannot increase a small attack or reduce a physical attack',()=>{
+ const g=table(true),mp=g.players[1].personalities[0];
+ const a={owner:0,from:'hand',cardId:doubleBarrel,type:'energy',damage:'1 life card'};
+ assert.equal(attackDamage(g,a,defensePower(mp,'mp',a)).life,1);
+ assert.equal(defensePower(mp,'mp',{...a,type:'physical'}),null);
+});
+test('the computer saves Vegeta’s defense against small or unreducible attacks',()=>{
+ for (const id of ['saiyan-115-yamchas-energy-attack','trunks-130-krillins-heat-seeking-blast']) {
+  const g=table(true),mp=g.players[1].personalities[0];
+  attack(g,id);
+  assert.equal(computerActions(view(g,1),1)[0].choice,'take');
+  if(id.startsWith('trunks-130')) {
+   assert.ok(!view(g,1).players[1].availableCards.includes('mp:'+mp.uid));
+   assert.throws(()=>act(g,1,reply(g,'card',{from:'mp',uid:mp.uid})),/cannot respond/);
+  }
+  act(g,1,reply(g,'take'));
+  attack(g,doubleBarrel);
+  assert.equal(computerActions(view(g,1),1)[0].uid,mp.uid);
+ }
+});
+test('all flat life-card energy attacks keep their printed base against an unused defense',()=>{
  const g=table(true);
- let a={...attackPower(lookup('frieza-005-red-energy-disk'),'hand'),owner:0,from:'hand',cardId:'frieza-005-red-energy-disk',damage:'1 life card'};
- assert.equal(attackDamage(g,a).life,1);
- a={...a,type:'physical',damage:'4 life cards'};assert.equal(attackDamage(g,a).life,4);
+ let checked=0;
+ for(const c of catalog) {
+  const from=c.type==='Main Personality'?'mp':'hand';
+  const power=attackPower(c,from);
+  if(power?.type!=='energy')continue;
+  const panels=printedRules(c).split('DAMAGE:');
+  const amount=panels.length===2 && panels[1].match(/^\s*(\d+) life cards?\./);
+  if(!amount)continue;
+  const damage=attackDamage(g,{...power,cardId:c.id,owner:0,from});
+  assert.equal(damage.life,Number(amount[1]),c.id);
+  assert.equal(damage.stages,0,c.id);
+  checked++;
+ }
+ assert.ok(checked>500,'scan the catalog, including GT attacks');
 });
+
+test('only the controlling, enabled personality can reduce damage and a new level refreshes the power',()=>{
+ const g=table(true),q=g.players[1],mp=q.personalities[0],ally=copy('saiyan-170-raditz');
+ q.stages=1;ally.stages=3;q.zones.allies=[ally];
+ const eligible=()=>view(g,1).players[1].availableCards;
+ attack(g,doubleBarrel);
+ assert.deepEqual(eligible(),['mp:'+mp.uid]);
+ mp.blankTurn=g.turnNumber;assert.deepEqual(eligible(),[]);
+ assert.throws(()=>act(g,1,reply(g,'card',{from:'mp',uid:mp.uid})),/disabled/);
+ delete mp.blankTurn;
+ act(g,1,reply(g,'card',{from:'mp',uid:mp.uid}));
+ act(g,1,{type:'counter',counter:'level',delta:1});
+ act(g,1,{type:'counter',counter:'level',delta:-1});
+ attack(g,doubleBarrel);
+ assert.deepEqual(eligible(),['mp:'+mp.uid]);
+ (q.tablePowers ||= {}).allyControl={combat:g.combatId??g.turnNumber,uid:ally.uid};
+ assert.deepEqual(eligible(),['allies:'+ally.uid]);
+ assert.throws(()=>act(g,1,reply(g,'card',{from:'mp',uid:mp.uid})),/controlling Combat/);
+ act(g,1,reply(g,'card',{from:'allies',uid:ally.uid}));
+ assert.equal(g.lastDamage.life,2);
+});
+
+const strike='cell-054-saiyan-strike';
+const incoming=(g,id)=>attackDamage(g,{...attackPower(lookup(id),'hand'),owner:0,from:'hand',cardId:id});
+test('Chapuchai protects against exactly the next attack after a hit, with no preview side effects',()=>{
+ for (const blocked of [true,false]) {
+  const g=table(),mp=copy('world-games-122-chapuchai');
+  g.players[1].personalities[0]=mp;g.combatActor=1;
+  assert.equal(incoming(g,strike).stages,5);
+  act(g,1,{type:'attack',from:'mp',uid:mp.uid});
+  const block=copy('frieza-p9-red-blocking-hand');g.players[0].zones.hand=[block];
+  act(g,0,blocked?reply(g,'card',{from:'hand',uid:block.uid}):reply(g,'take'));
+  const expected=blocked?5:1;
+  assert.equal(incoming(g,strike).stages,expected);
+  attack(g,strike);
+  assert.equal(view(g,1).pendingAttack.damageEstimate.stages,expected);
+  act(g,1,reply(g,'take'));assert.equal(g.lastDamage.stages,expected);
+  g.players[1].stages=5;
+  assert.equal(incoming(g,strike).stages,5);
+ }
+});
+test('Majin Buu’s temporary attack penalties follow the printed attack and expire with Combat',()=>{
+ for (const [id,life] of [['baby-140-majin-buu-the-cherub',10],['baby-210-majin-buu-the-benevolent',8]]){
+  const g=table(),mp=copy(id);
+  g.players[1].personalities[0]=mp;g.combatActor=1;
+  assert.equal(incoming(g,strike).stages,5);assert.equal(incoming(g,doubleBarrel).life,10);
+  act(g,1,{type:'attack',from:'mp',uid:mp.uid});
+  act(g,0,reply(g,'take'));
+  assert.equal(incoming(g,strike).stages,3);assert.equal(incoming(g,doubleBarrel).life,life);
+  act(g,0,{type:'passAttack'});act(g,1,{type:'passAttack'});
+  assert.equal(incoming(g,strike).stages,5);assert.equal(incoming(g,doubleBarrel).life,10);
+ }
+});
+test('Rage Shenron and Black Bracing Drill need their triggers, and three banished cards are one effect',()=>{
+ const g=table(),p=g.players[1],mp=copy('shadow-dragon-141-rage-shenron-puppeteer');
+ p.personalities[0]=mp;p.zones.drills=[copy('lost-episodes-004-black-bracing-drill')];
+ assert.equal(incoming(g,doubleBarrel).life,10);assert.equal(incoming(g,strike).stages,5);
+ g.combatActor=1;
+ act(g,1,{type:'usePower',key:'card',from:'mp',uid:mp.uid,previousUse:0});
+ assert.equal(g.players[0].zones.removed.length,3);
+ assert.equal(incoming(g,strike).stages,2);
+ assert.equal(incoming(g,doubleBarrel).life,3);
+ act(g,0,{type:'passAttack'});act(g,1,{type:'passAttack'});
+ assert.equal(incoming(g,doubleBarrel).life,10);
+});
+test('Super Saiyan Trunks Attack Drill prevents damage only with Trunks as MP',()=>{
+ const g=table(),q=g.players[1];
+ q.zones.drills=[copy('shadow-dragon-090-super-saiyan-trunks-attack-drill')];
+ assert.equal(incoming(g,doubleBarrel).life,10);
+ q.personalities[0]=copy('trunks-150-trunks-the-hero');
+ assert.equal(incoming(g,doubleBarrel).life,8);
+});
+
 test('regular energy damage is moved automatically exactly once and undo restores both players',()=>{
  const g=table();attack(g,'frieza-005-red-energy-disk');
  const before=structuredClone(g.players),response=reply(g,'take');
@@ -181,10 +337,10 @@ test('older pending attacks recover their current card rules after a saved game 
 
 test('negative damage modifiers apply before Vegeta’s cap, while prevention applies afterward',()=>{
  const g=table(true),p=g.players[1];p.zones.drills.push(copy('frieza-065-red-energy-defense-drill'));
- attack(g,'frieza-005-red-energy-disk');assert.equal(view(g,1).pendingAttack.damageEstimate.life,2);
+ attack(g,'frieza-005-red-energy-disk');assert.equal(view(g,1).pendingAttack.damageEstimate.life,5);
  p.zones.drills.push(copy('kid-buu-005-black-groveling-drill'));
- assert.equal(view(g,1).pendingAttack.damageEstimate.life,0);
- act(g,1,reply(g,'take'));assert.equal(g.lastDamage.life,0);
+ assert.equal(view(g,1).pendingAttack.damageEstimate.life,3);
+ act(g,1,reply(g,'card',{from:'mp',uid:p.personalities[0].uid}));assert.equal(g.lastDamage.life,0);
 });
 
 
@@ -277,20 +433,20 @@ test('previews match declared damage and remain private to the attacking seat', 
  }
 });
 
-test('energy preview applies passive Vegeta reduction and ignores hidden card identities', () => {
+test('energy preview excludes optional defenses and ignores hidden card identities', () => {
  const g=table(true), p=g.players[0], q=g.players[1];
  g.combatActor=0;
  const disk=copy('frieza-005-red-energy-disk');
  p.zones.hand=[disk];
  const preview=()=>view(g,0).attackPreviews[disk.uid];
- assert.equal(preview(),'If unblocked · 2 life cards');
+ assert.equal(preview(),'If unblocked · 6 life cards');
  q.zones.hand=[copy('frieza-p9-red-blocking-hand')];
  q.zones.deck.reverse();
- assert.equal(preview(),'If unblocked · 2 life cards');
+ assert.equal(preview(),'If unblocked · 6 life cards');
 });
 
 test('both seats see only the committed pile arrivals, including banishment and undo',()=>{
- const g=table(true), p=g.players[1], top=p.zones.deck.slice(0,2), secret=p.zones.deck[2];
+ const g=table(true), p=g.players[1], top=p.zones.deck.slice(0,6), secret=p.zones.deck[6];
  attack(g,'frieza-005-red-energy-disk');act(g,1,reply(g,'take'));
  const event=view(g,0).lastPileMoves;
  assert.deepEqual(event,view(g,1).lastPileMoves);

@@ -200,7 +200,7 @@ test('play an attack directly from the hand or use the orange combat Pass', asyn
   await page.mouse.up();
   await expect(zoom).toHaveClass(/table-card-preview/);
   await expect(zoom).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
-  await expect(zoom.locator('#inspect')).toHaveText('If unblocked · 2 life cards');
+  await expect(zoom.locator('#inspect')).toHaveText('If unblocked · 7 life cards');
   await expect(zoom.locator('#inspect :is(button,select,label,h2,.inspect-meta)')).toHaveCount(0);
   const image=await zoom.locator('#card-zoom-image').boundingBox();
   const damage=await zoom.locator('.attack-damage-preview').boundingBox();
@@ -216,7 +216,7 @@ test('play an attack directly from the hand or use the orange combat Pass', asyn
   await expect(card).toHaveCount(1);
   await page.mouse.move(x,y);await page.mouse.down();await page.mouse.move(x,y-45,{steps:5});
   const target=page.locator('#arena-play-target');await expect(target).toBeVisible();
-  await expect(target.locator('#play-target-damage')).toHaveText('If unblocked · 2 life cards');
+  await expect(target.locator('#play-target-damage')).toHaveText('If unblocked · 7 life cards');
   const drop=await target.boundingBox();
   await page.mouse.move(drop.x+drop.width/2,drop.y+drop.height/2);await page.mouse.up();
   await expect.poll(()=>page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.pendingAttack?.name)).toBe('Red Energy Disk');

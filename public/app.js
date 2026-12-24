@@ -10,12 +10,12 @@ import {cardViewImage} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck, count as countCards} from './decks/store.js';
 import { practiceDeck, playtestDeck } from './practice-deck.js?v=20261214-computer';
-import { attackPower, cardPlayPlan, defensePower, handAttackRestriction } from './card-play.js?v=20261206-card-effects';
-import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=20261221-final-physical';
+import { attackPower, cardPlayPlan, defensePower, handAttackRestriction } from './card-play.js?v=20261224-defense-powers';
+import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=20261224-defense-powers';
 import { catalog } from './cards/catalog.js';
 import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261214-battle';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261214-battle';
-import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261223-combat-effects';
+import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261224-defense-powers';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261223-table-tools';
@@ -189,7 +189,7 @@ function requestComputerMove(snapshot) {
   if (document.hidden || !computerPlaying() || game !== snapshot || decisionSeat(snapshot) !== 1 || computerPausedAt === practiceGame) return;
   const source = practiceGame;
   // Load during the notice and card animation, but keep the usual response delay.
-  const ready = import('./arena-computer.js?v=20261221-final-physical').catch(() => null);
+  const ready = import('./arena-computer.js?v=20261224-defense-powers').catch(() => null);
   computerTimer = setTimeout(async () => {
     if (game !== snapshot || !computerPlaying() || document.hidden) return;
     if (snapshot.phase === 'Combat' && (turnNotices.showing ||
@@ -666,7 +666,7 @@ function combatAction(card, zone) {
   const attack = game.pendingAttack;
   if (attack) {
     const defense = attack.owner !== seat && defensePower(card, zone, attack,{ignoreFocused:game.players[seat].blackFocused&&catalog.find(c=>c.id===card.id)?.style==='Black'&&zone!=='drills'});
-    if (!defense) return null;
+    if (!defense || !game.players[seat].availableCards.includes(`${zone}:${card.uid}`)) return null;
     const label = defense.outcome === 'blocked' ? 'Block with this card' : defense.outcome === 'effect' ? 'Use for secondary effects' : 'Use defensive power';
     return {label, action:{type:'respond', choice:'card', attackVersion:attack.version, from:zone, uid:card.uid}};
   }

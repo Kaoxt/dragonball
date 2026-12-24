@@ -89,7 +89,7 @@ test('hand attacks distinguish printed damage from a live forecast and never off
   a.game.phase = 'Combat';
   a.game.turn = a.game.combatActor = 0;
   a.refresh();
-  assert.match(a.elements.inspect.innerHTML, /If unblocked · 2 life cards/);
+  assert.match(a.elements.inspect.innerHTML, /If unblocked · 7 life cards/);
   assert.doesNotMatch(a.elements.inspect.innerHTML, /button|select|inspect-meta|inspect-name/);
   assert.ok(!a.game.pendingAttack);
 });

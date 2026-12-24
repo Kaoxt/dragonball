@@ -180,12 +180,12 @@ test('legal cards pulse, used Mastery stops, upright attacks show damage',async(
  await expect(mastery).not.toHaveClass(/is-available/);
  await page.evaluate(async()=>{const k='score-arena-session-v1',s=JSON.parse(sessionStorage.getItem(k));s.game.combatActor=0;sessionStorage.setItem(k,JSON.stringify(s));});await page.reload();
  await page.locator('#hand .card').click();
- await expect(page.locator('#inspect')).toHaveText('If unblocked · 2 life cards');
+ await expect(page.locator('#inspect')).toHaveText('If unblocked · 7 life cards');
  await page.locator('#close-card-zoom').click();
  await page.locator('#hand .can-attack').press('Shift+Enter');
  const reveal=page.locator('#arena-play-reveal');await expect(reveal).toBeVisible();
  const art=reveal.locator('.arena-play-reveal-art');expect(await art.evaluate(el=>getComputedStyle(el).transform)).toBe('none');
- await expect(reveal.locator('#arena-play-reveal-destination')).toHaveText('Damage · 2 life cards');
+ await expect(reveal.locator('#arena-play-reveal-destination')).toHaveText('Damage · 7 life cards');
  expect(await reveal.locator('.arena-play-reveal-caption').evaluate(el=>getComputedStyle(el).clipPath)).toBe('none');
  await reveal.screenshot({path:testInfo.outputPath('upright-play.png'),animations:'disabled'});
 });

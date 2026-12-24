@@ -1,6 +1,6 @@
-import { combatCardName, combatCardsIn, combatZones, defensePower } from './card-play.js?v=20261206-card-effects';
+import { combatCardName, combatCardsIn, combatZones, defensePower } from './card-play.js?v=20261224-defense-powers';
 
-import { damageLabel } from './attack-damage.js?v=20261221-final-physical';
+import { damageLabel } from './attack-damage.js?v=20261224-defense-powers';
 
 const $ = id => document.getElementById(id);
 const zones = {hand:'Hand', mp:'Main Personality', mastery:'Mastery', noncombat:'Setup', drills:'Drill', allies:'Ally', combat:'In play'};
@@ -84,7 +84,8 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     if (!current || !defending || current.resolution || player.finalPhysicalUsed) return;
     const options = combatZones.flatMap(from => combatCardsIn(player, from).flatMap(card => {
       const defense = defensePower(card, from, current,{ignoreFocused:player.blackFocused&&/^Black /.test(combatCardName(card))&&from!=='drills'});
-      return defense ? [{card, from, defense}] : [];
+      if (!defense || (defense.outcome !== 'manual' && !player.availableCards.includes(`${from}:${card.uid}`))) return [];
+      return [{card, from, defense}];
     }));
     const key = JSON.stringify([current.version, options.map(o => [o.from, o.card.uid])]);
     if (key === lastOptions) return;
