@@ -435,7 +435,8 @@
       if (input.dataset.editor) return;
       const focused = document.activeElement === input;
       const selection = focused && [input.selectionStart, input.selectionEnd, input.selectionDirection];
-      const tags = draftTags(input);
+      const privateMessage = input.closest('[data-private-message]');
+      const tags = privateMessage ? { encoded: () => input.value } : draftTags(input);
       input.dataset.editor = '1';
       input.id ||= 'message-' + Math.random().toString(36).slice(2);
       // Keep the real textarea for native validation, mobile selection and FormData.
@@ -485,6 +486,8 @@
           input.focus();
           input.dispatchEvent(new Event('input', { bubbles: true }));
         };
+        // Public post mentions and uploads do not have private message permissions.
+        if (privateMessage) return;
         if (name === 'Underline') attachMentions(input, editor, bar, tags);
         if (name === 'Link') attachImages(input, editor, bar);
       });
@@ -508,7 +511,7 @@
       const hint = document.createElement('p');
       hint.id = input.id + '-hint';
       hint.className = 'issue-note forum-editor-hint';
-      hint.textContent = 'Type @name to notify a member when you post. Choose a suggestion for names with spaces or symbols. Tag up to 10 members per post. Select text to format it.';
+      hint.textContent = privateMessage ? 'Select text to format it.' : 'Type @name to notify a member when you post. Choose a suggestion for names with spaces or symbols. Tag up to 10 members per post. Select text to format it.';
       editor.append(hint);
       if (focused) {
         input.focus({ preventScroll: true });

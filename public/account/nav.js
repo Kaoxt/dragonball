@@ -32,6 +32,7 @@
    const response=await (window.DragonNetwork?.fetch || fetch)('/api/auth/session',{credentials:'same-origin',cache:'no-store'});if(version!==authVersion)return;if(!response.ok)return;
    const {user}=await response.json();if(version!==authVersion)return;
    sessionKnown=true;
+   window.dispatchEvent(new CustomEvent('dragon:session-member',{detail:user?.memberId??null}));
    showCardView(user?.cardView);
    if(!user){showSignedOut(actions);return;}
    actions.classList.add('is-signed-in');
