@@ -255,7 +255,7 @@ test('account keeps card view and profile without loading a second deck library'
  await nav.getByRole('link',{name:'Card view'}).click();
  const toggle=page.getByRole('switch',{name:'Restored Score artwork'});
  await expect(page.getByRole('switch',{name:'Classic Score artwork'})).toHaveCount(0);
- await expect(toggle).toHaveAccessibleDescription(/Saiyan Saga cards #1–100\./);
+ await expect(toggle).toHaveAccessibleDescription(/Saiyan Saga cards #1–200\./);
  await expect(toggle).not.toBeChecked();
  await page.route('**/api/auth/card-view',route=>{
   const expected=user.cardView==='classic'?'v3':'classic';
@@ -281,8 +281,8 @@ test('account keeps card view and profile without loading a second deck library'
 test('restored deck views retire old Score URLs without changing saved decks',async({page})=>{
  const data=sample(),deck=data.decks[0];
  const first=byId.get('saiyan-001-orange-standing-fist-punch');
- const last=byId.get('saiyan-100-vegetas-suprise-defense');
- const next=byId.get('saiyan-101-goku-honor-duel');
+ const last=byId.get('saiyan-200-cutting-the-tail');
+ const next=byId.get('saiyan-201-the-tail-grows-back');
  const restored=card=>'/assets/cards/restored/'+card.id+'.webp';
  deck.personalities[0].image='/assets/cards/classic/'+goku.id+'.webp';
  deck.cards=[first,last,next].map(c=>({...snapshot(c),qty:1}));
@@ -300,7 +300,7 @@ test('restored deck views retire old Score URLs without changing saved decks',as
  expect(state.posts).toBe(0);
  await page.route('**/api/decks?share=history',route=>route.fulfill({json:{deck}}));
  await page.goto('/decks/shared.html?id=history');
- await expect(page.getByAltText(goku.name,{exact:true})).toHaveJSProperty('src',new URL(goku.image,page.url()).href);
+ await expect(page.getByAltText(goku.name,{exact:true})).toHaveAttribute('src',restored(goku));
  await expect(page.getByAltText(first.name,{exact:true})).toHaveAttribute('src',restored(first));
  await expect(page.getByAltText(last.name,{exact:true})).toHaveAttribute('src',restored(last));
  await expect(page.getByAltText(next.name,{exact:true})).toHaveJSProperty('src',new URL(next.image,page.url()).href);

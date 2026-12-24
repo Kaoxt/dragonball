@@ -64,15 +64,15 @@ test('offline loading never writes a choice to an unknown account', async () => 
   assert.equal(calls,1);assert.equal(p.state().finish,'regular');assert.match(p.state().error,/this visit/);
 });
 
-test('Restored Score offers nonfoil fronts and downloads only for Saiyan #1–100',async()=>{
+test('Restored Score offers nonfoil fronts and downloads only for Saiyan #1–200',async()=>{
  const {cardViewImage}=await import('../public/cards/card-view.js');
  const {catalog}=await import('../public/cards/catalog.js');
  const {finishForImage}=await import('../public/card-surface.js');
  const origin='https://dragonball.test';
- const supported=catalog.filter(c=>c.set==='Saiyan Saga'&&+c.number>=1&&+c.number<=100);
- assert.deepEqual(supported.map(c=>+c.number).sort((a,b)=>a-b),Array.from({length:100},(_,i)=>i+1));
+ const supported=catalog.filter(c=>c.set==='Saiyan Saga'&&+c.number>=1&&+c.number<=200);
+ assert.deepEqual(supported.map(c=>+c.number).sort((a,b)=>a-b),Array.from({length:200},(_,i)=>i+1));
  for(const card of supported)for(const path of [card.image,card.downloadImage]){
-  const restored=path.split('?')[0].replace('/assets/cards/','/assets/cards/restored/');
+  const restored='/assets/cards/restored/'+(path===card.downloadImage?'downloads/':'')+card.id+'.webp';
   assert.equal(finishForImage(restored,origin,{includePrinted:true}),null);
   assert.equal(cardViewImage(path,undefined,origin),path);
   for(const source of [path,restored,path.replace('.webp','.jpg'),restored.replace('/restored/','/classic/')]){
@@ -87,13 +87,13 @@ test('Restored Score offers nonfoil fronts and downloads only for Saiyan #1–10
  for(const path of ['', '/assets/dragon-ball-online-card-back.webp','/api/gt-backer?id=x'])assert.equal(cardViewImage(path,'classic',origin),path);
 });
 
-test('the restored release includes both lossless WebPs for each of the first 100 cards',async()=>{
+test('the restored release includes both lossless WebPs for each of the first 200 cards',async()=>{
  const {cardViewImage}=await import('../public/cards/card-view.js');
  const {catalog}=await import('../public/cards/catalog.js');
  // On site-only builds the validated deployment manifest replaces the original bytes.
  const manifest=new URL('../deployment/card-assets.json',import.meta.url);
  const assets=existsSync(manifest)?JSON.parse(readFileSync(manifest,'utf8')).assets:null;
- const released=catalog.filter(c=>c.set==='Saiyan Saga'&&+c.number>=1&&+c.number<=100);
+ const released=catalog.filter(c=>c.set==='Saiyan Saga'&&+c.number>=1&&+c.number<=200);
  for(const card of released)for(const [field,dims] of [['image',[1060,1484]],['downloadImage',[2500,3500]]]){
   const path=cardViewImage(card[field],'classic','https://dragonball.test');
   if(assets){assert.ok(Object.hasOwn(assets,path),path);continue;}
@@ -106,13 +106,20 @@ test('the restored release includes both lossless WebPs for each of the first 10
  }
 });
 
-test('saved classic URLs for Saiyan #158 resolve to the current V3 image in both views',async()=>{
+test('saved classic Goku and prior Saiyan Hi-Tech images follow the viewer’s choice at both sizes',async()=>{
  const {cardViewImage}=await import('../public/cards/card-view.js');
  const {catalog}=await import('../public/cards/catalog.js');
- const card=catalog.find(c=>c.id==='saiyan-158-goku');
- for(const path of [card.image,card.downloadImage]){
-  const old=path.split('?')[0].replace('/assets/cards/','/assets/cards/classic/');
-  for(const view of ['classic','v3'])assert.equal(cardViewImage(old,view,'https://dragonball.test'),path);
+ const origin='https://dragonball.test';
+ const cards=catalog.filter(c=>c.set==='Saiyan Saga'&&(+c.number===158||(+c.number>=179&&+c.number<=185)));
+ assert.equal(cards.length,8);
+ for(const card of cards)for(const path of [card.image,card.downloadImage]){
+  const suffix=(path===card.downloadImage?'downloads/':'')+card.id;
+  const saved=card.id==='saiyan-158-goku'?['/assets/cards/classic/'+suffix+'.webp']:['/assets/cards/'+suffix+'.jpg?v=old'];
+  if(path.includes('-paint.webp'))saved.push(path.split('?')[0].replace('-paint.webp','.webp'));
+  for(const old of saved){
+   assert.equal(cardViewImage(old,'classic',origin),'/assets/cards/restored/'+suffix+'.webp');
+   assert.equal(cardViewImage(old,'v3',origin),path);
+  }
  }
 });
 

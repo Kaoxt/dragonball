@@ -2,31 +2,31 @@ import {catalog} from './catalog.js';
 
 const prefix='/assets/cards/';
 const images=new Map();
-const updatedHiTechImages=new Map();
 for(const card of catalog){
- if(card.rarity==='Hi-Tech' || /(?:^|-)ht(?:-|$)/i.test(card.id)){
-  for(const current of [card.image,card.downloadImage]){
-   let path=current?.split('?')[0];
-   if(!/-(?:powers|opened|paint)\.webp$/.test(path))continue;
-   while(/-(?:opened|powers|art-review|no-silhouette|paint)\.webp$/.test(path)){
-    path=path.replace(/-(?:opened|powers|art-review|no-silhouette|paint)\.webp$/,'.webp');
-    updatedHiTechImages.set(path,current);
-   }
-  }
- }
  const number=Number(card.number);
- // Old decks may reference the retired artwork for #1–50 and #158.
- const hasRestoration=number>=1&&number<=100;
- if(card.set!=='Saiyan Saga'||(!hasRestoration&&number!==158))continue;
- for(const original of [card.image,card.downloadImage]){
+ const hasRestoration=card.set==='Saiyan Saga'&&number>=1&&number<=200;
+ const hiTech=card.rarity==='Hi-Tech'||/(?:^|-)ht(?:-|$)/i.test(card.id);
+ if(!hasRestoration&&!hiTech)continue;
+ for(const [original,folder] of [[card.image,''],[card.downloadImage,'downloads/']]){
   if(!original)continue;
   const path=original.split('?')[0];
-  const suffix=path.slice(prefix.length);
-  const restored=hasRestoration?prefix+'restored/'+suffix:null;
-  const pair={original,path,restored};
-  images.set(path,pair);
-  images.set(prefix+'classic/'+suffix,pair);
-  if(restored)images.set(restored,pair);
+  const pair={original,path};
+  if(hasRestoration){
+   // Restorations use the stable card ID, independent of V3 artwork revisions.
+   const suffix=folder+card.id+'.webp';
+   pair.restored=prefix+'restored/'+suffix;
+   images.set(path,pair);
+   images.set(prefix+'classic/'+suffix,pair);
+   images.set(pair.restored,pair);
+  }
+  // Saved Hi-Tech URLs must follow the selected view at either resolution.
+  if(hiTech&&(hasRestoration||/-(?:powers|opened|paint)\.webp$/.test(path))){
+   let previous=path;
+   while(/-(?:opened|powers|art-review|no-silhouette|paint)\.webp$/.test(previous)){
+    previous=previous.replace(/-(?:opened|powers|art-review|no-silhouette|paint)\.webp$/,'.webp');
+    images.set(previous,pair);
+   }
+  }
  }
 }
 
@@ -35,7 +35,6 @@ export function cardViewImage(source,view=globalThis.document?.documentElement?.
  let url;
  try{url=new URL(source,origin);if(url.origin!==origin)return source;}catch{return source;}
  const canonicalPath=url.pathname.replace(/\.jpg$/,'.webp');
- if(updatedHiTechImages.has(canonicalPath))return updatedHiTechImages.get(canonicalPath);
  const pair=images.get(canonicalPath);
  if(!pair)return source;
  // Retain the stored account preference while replacing the artwork it selects.

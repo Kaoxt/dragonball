@@ -22,17 +22,16 @@ test('a saved Score preference switches the gallery, viewer and full-size downlo
  await page.goto('/cards/saiyan-saga/');
  const cardAt=number=>catalog.find(c=>c.set==='Saiyan Saga'&&+c.number===number);
  const front=card=>page.locator('#card-grid a[href="/cards/saiyan-saga/'+card.number.padStart(3,'0')+'"] img');
- for(const number of [1,50,51,52]){
-  const card=cardAt(number);
-  await expect(front(card)).toHaveAttribute('src','/assets/cards/restored/'+card.id+'.webp');
+ const pages=[[1,50,51,52],[53,82,83,100,101,104],[105,156],[157,158,179,180,181,185,200]];
+ for(const [index,numbers] of pages.entries()){
+  if(index)await page.locator('#pagination-top').getByRole('link',{name:'Next page',exact:true}).click();
+  for(const number of numbers){
+   const card=cardAt(number);
+   await expect(front(card)).toHaveAttribute('src','/assets/cards/restored/'+card.id+'.webp');
+  }
  }
- await page.locator('#pagination-top').getByRole('link',{name:'Next page',exact:true}).click();
- for(const number of [53,82,83,100]){
-  const card=cardAt(number);
-  await expect(front(card)).toHaveAttribute('src','/assets/cards/restored/'+card.id+'.webp');
- }
- await expect(front(cardAt(101))).toHaveAttribute('src',cardAt(101).image);
- const last=cardAt(100);
+ await expect(front(cardAt(201))).toHaveAttribute('src',cardAt(201).image);
+ const last=cardAt(200);
  await front(last).click();
  await expect(page.locator('#detail-image')).toHaveAttribute('src','/assets/cards/restored/'+last.id+'.webp');
  await expect(page.locator('#detail-image')).toHaveJSProperty('naturalWidth',1060);
