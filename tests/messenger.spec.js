@@ -1,6 +1,7 @@
 import {test, expect} from '@playwright/test';
 
 test.use({viewport:{width:390,height:844}});
+const forumRed='rgb(202, 16, 51)';
 
 async function mockMessenger(page) {
   const me={member_id:'reader',author:'Reader',avatar_url:null};
@@ -58,7 +59,10 @@ async function fitsScreen(page) {
 test('compose opens a private conversation with forum typography and supports quoting a reply',async({page})=>{
   const posts=await mockMessenger(page);
   await page.goto('/forums/#messages');
-  await page.getByRole('button',{name:'Compose New'}).click();
+  const compose=page.getByRole('button',{name:'Compose New'});
+  await expect(compose).toHaveCSS('background-color',forumRed);
+  await expect(page.locator('.pm-activity b')).toHaveCSS('background-color',forumRed);
+  await compose.click();
   const dialog=page.getByRole('dialog');
   await dialog.getByLabel('New message to').fill('Shine');
   await dialog.getByRole('button',{name:'Find member'}).click();
@@ -76,6 +80,8 @@ test('compose opens a private conversation with forum typography and supports qu
   await expect(name).toHaveText('Shine');
   await expect.poll(()=>posts).toContainEqual({action:'messagesRead',member:'peer',expectedMemberId:'reader',through:17});
   const message=page.locator('article').filter({hasText:'Play a match tonight?'});
+  await expect(message).toHaveCSS('background-image',/repeating-linear-gradient/);
+  await expect(page.getByRole('link',{name:'Message List'})).toHaveCSS('background-image','none');
   await message.getByRole('button',{name:'Quote',exact:true}).click();
   const editor=page.locator('[data-private-message]');
   await expect(editor.locator('.forum-quoted-post')).toContainText('Play a match tonight?');
@@ -84,7 +90,9 @@ test('compose opens a private conversation with forum typography and supports qu
   await expect(editor.locator('input[type=file]')).toHaveCount(0);
   await editor.locator('textarea').fill('See you at eight.');
   await fitsScreen(page);
-  await editor.getByRole('button',{name:/send|submit reply/i}).click();
+  const send=editor.getByRole('button',{name:/send|submit reply/i});
+  await expect(send).toHaveCSS('background-color',forumRed);
+  await send.click();
   await expect(page.locator('article').filter({hasText:'See you at eight.'}).locator('blockquote')).toContainText('Play a match tonight?');
   expect(posts.find(p=>p.action==='messageSend').body).toContain('See you at eight.');
   await expect(editor.locator('textarea')).toHaveValue('');
@@ -101,6 +109,7 @@ test('mobile options update notifications and folders, and require confirmation 
   for(const [label,change] of [['Turn notifications off',{muted:true}],['Turn notifications on',{muted:false}],['New',{folder:'new'}],['Drafts',{folder:'drafts'}]]){
     await options.click();
     await expect(action(label)).toBeVisible();
+    await expect(dialog).toHaveCSS('background-image',/repeating-linear-gradient/);
     await expect.poll(()=>dialog.evaluate(el=>innerHeight-el.getBoundingClientRect().bottom)).toBeLessThan(44);
     await fitsScreen(page);
     await action(label).click();
