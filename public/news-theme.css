@@ -91,6 +91,12 @@
   html[data-site-variant=v3] body :is(main,#manual-top) h1.page-wordmark img {
     display:block;width:auto;max-width:100%;height:var(--heading-art-height);max-height:none;object-fit:contain;filter:none;
   }
+  /* Match the GT promo header's proportions, with the Z mark above the original title bar. */
+  .collection-brand .booster-cover[src="/assets/sets/promotional-cards-booster-header.webp"] {
+    aspect-ratio:665 / 211;
+    background:url('/assets/sets/dragon-ball-z.svg') center top / auto 62% no-repeat;
+    object-position:center bottom;
+  }
   /* Variable page titles use the same 900-weight face, 18° shear, outline and shadow as the vector titles. */
   html[data-site-variant=v3] body :is(main,#deck-access) :is(h1:not(.page-wordmark,.sr-only,.forum-accessible-title,.story-headline),
     .latest-archive-heading h2,#forum-content>.issue-card:first-child>h2:first-child) {
