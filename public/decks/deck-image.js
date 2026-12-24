@@ -9,6 +9,7 @@ export async function drawDeckQR(deck){
  const modules=qr.getModuleCount(),scale=Math.floor(940/(modules+8));
  const canvas=document.createElement('canvas');
  canvas.width=canvas.height=(modules+8)*scale;
+ canvas.dataset.qrGrid=String(modules+8);
  const ctx=canvas.getContext('2d');
  ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.fillStyle='#111';
  for(let row=0;row<modules;row++)for(let col=0;col<modules;col++)if(qr.isDark(row,col))ctx.fillRect((col+4)*scale,(row+4)*scale,scale,scale);

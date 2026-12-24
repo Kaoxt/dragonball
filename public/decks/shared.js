@@ -1,4 +1,4 @@
-import {fetchSharedDeck,qrPanel} from './public-qr.js?v=20261224-qr';
+import {fetchSharedDeck,qrPanel} from './public-qr.js?v=20261224-tabs-qr';
 import {cardViewImage} from '../cards/card-view.js';
 import {gtBackers} from '../cards/gt-backers.js';
 import {element,link,portrait,byline,mastery,comments,deckList} from './presentation.js?v=20261224-public';
@@ -38,13 +38,13 @@ try{
  const copy=element('button','deck-text-link','Copy link');
  copy.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);copy.textContent='Link copied';}catch{window.prompt('Copy deck link',location.href);}};
  bar.append(copy);
- panel.append(bar,qrPanel(id,deck));
+ panel.append(bar);
  if(info)panel.append(deckList(info));
  const grid=element('details','pd-grid');
  grid.append(el('summary','Card gallery'));
  if(deck.backer)grid.append(el('p','Backer: '+deck.backer.name+' · applies to all GT Hi-Tech levels'));
  if(info)grid.ontoggle=()=>{if(grid.open){gallery(deck,grid);grid.ontoggle=null;}};
  else{grid.open=true;gallery(deck,grid);}
- panel.append(grid);
+ panel.append(grid,qrPanel(id,deck));
  root.replaceChildren(link('‹ Public Decks','/decks/?view=public','pd-back'),panel);
 }catch(e){root.replaceChildren(el('h2','Shared deck'),el('p',e.message),link('Public Decks','/decks/?view=public'));}

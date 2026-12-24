@@ -35,7 +35,13 @@ for(const signedIn of [false,true])test(`Decks opens the public directory first 
  await page.route('**/api/decks',route=>{privateLoads++;return route.abort();});
  await page.route('**/api/decks?list=1*',route=>route.fulfill({json:{decks:[],page:1,hasMore:false}}));
  await page.goto('/decks/');
- await expect(page.locator('.deck-view-nav [aria-current=page]')).toHaveText('Public Decks');
+ const tabs=page.locator('.deck-view-nav'),current=tabs.locator('[aria-current=page]');
+ await expect(current).toHaveText('Public Decks');
+ await current.hover();
+ await expect(tabs).toHaveCSS('background-color','rgb(0, 0, 0)');
+ await expect(current).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
+ await expect(current).toHaveCSS('color','rgb(255, 75, 100)');
+ await expect(current).toHaveCSS('box-shadow',/inset.*-4px|-4px.*inset/);
  await expect(page.locator('#public-gallery .pd-status')).toContainText('No public decks yet');
  await expect(page.locator('#deck-access')).toBeHidden();
  expect(privateLoads).toBe(0);
@@ -60,7 +66,7 @@ for(const width of [390,1280])test(`public directory shows the selected deck's Q
   return route.abort();
  });
  await page.goto('/decks/');
- const buttons=page.locator('#public-gallery .pd-qr-open'),dialog=page.getByRole('dialog');
+ const buttons=page.locator('#public-gallery .pd-qr-open'),dialog=page.locator('dialog.pd-qr-dialog');
  await expect(buttons).toHaveCount(decks.length);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  for(const index of [1,0]){
@@ -69,6 +75,14 @@ for(const width of [390,1280])test(`public directory shows the selected deck's Q
   await expect(dialog).toHaveAccessibleName(decks[index].name);
   await expect(image).toBeVisible();
   await expect(download).toBeVisible();
+  expect((await image.boundingBox()).width).toBeLessThanOrEqual(180);
+  await dialog.getByRole('button',{name:/Enlarge Deck QR/}).click();
+  const zoom=page.locator('.pd-qr-zoom');
+  await expect(zoom).toBeVisible();
+  expect(await zoom.locator('img').getAttribute('src')).toBe(await image.getAttribute('src'));
+  await page.keyboard.press('Escape');
+  await expect(zoom).toHaveCount(0);
+  await expect(dialog).toBeVisible();
   await expect(download).toHaveAttribute('download',/\.png$/i);
   expect(await download.getAttribute('href')).toBe(await image.getAttribute('src'));
   await expect(dialog.getByRole('link',{name:'Add to My Decks'})).toHaveAttribute('href','/decks/?view=library&copy='+rows[index].share_id);
@@ -329,6 +343,34 @@ test('deck advancement saves per deck and travels from Deck Builder into an Aren
  expect(players.map(player=>player.advancement)).toEqual(['discard','anger']);
 });
 
+for(const width of [360,1280])test(`listed deck keeps its compact QR below the cards and expanded gallery at ${width}px`,async({page})=>{
+ await page.setViewportSize({width,height:844});
+ const deck=sample().decks[0];
+ deck.visibility='public';
+ deck.discussion={title:deck.name,author:'Test',created_at:'2026-12-24T00:00:00Z',comments:0,
+   topic_id:10,card_count:2,mastery:deck.mastery,masteryCard:{...deck.mastery,qty:1},
+   personalities:[{...deck.personalities[0],qty:1}],cards:[],senseiDeck:[]};
+ const state=await account(page);
+ await page.route('**/api/decks?share=listed',route=>route.fulfill({json:{deck}}));
+ await page.goto('/decks/shared.html?id=listed');
+ const qr=page.locator('.pd-list + .pd-grid + .pd-export:last-child img');
+ await expect(qr).toBeVisible();
+ expect((await qr.boundingBox()).width).toBeLessThanOrEqual(120);
+ const preview=page.locator('.pd-qr-preview');
+ await preview.click();
+ const zoom=page.locator('.pd-qr-zoom');
+ await expect(zoom).toBeVisible();
+ expect((await zoom.locator('img').boundingBox()).width).toBeGreaterThan(240);
+ await zoom.getByRole('button',{name:'Close QR code'}).click();
+ await expect(preview).toBeFocused();
+ await page.locator('.pd-grid summary').click();
+ await expect(page.locator('.pd-grid .account-card').last()).toBeVisible();
+ const gallery=await page.locator('.pd-grid').boundingBox();
+ expect((await qr.boundingBox()).y).toBeGreaterThanOrEqual(gallery.y+gallery.height);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ expect(state.posts).toBe(0);
+});
+
 test('Add to My Decks waits for confirmation and preserves the existing library',async({page})=>{
  const deck=sample().decks[0];
  deck.visibility='public';
@@ -362,7 +404,7 @@ test('a visitor can download a shared PNG and import it as a new private deck',a
  const state=await account(page,{decks:[],active:null});
  await page.route('**/api/decks?share=sample',route=>route.fulfill({json:{deck}}));
  await page.goto('/decks/shared.html?id=sample');
- await expect(page.locator('.pd-export img')).toBeVisible();
+ await expect(page.locator('.pd-grid + .pd-export:last-child img')).toBeVisible();
  await expect(page.locator('.pd-export a[download]')).toBeVisible();
  const [download]=await Promise.all([page.waitForEvent('download'),page.locator('.pd-export a[download]').click()]);
  expect(download.suggestedFilename()).toMatch(/\.png$/);

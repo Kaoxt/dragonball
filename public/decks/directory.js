@@ -1,4 +1,4 @@
-import {qrButton} from './public-qr.js?v=20261224-qr';
+import {qrButton} from './public-qr.js?v=20261224-tabs-qr';
 import {element,link,deckURL,portrait,byline,mastery,comments} from './presentation.js?v=20261224-public';
 
 function row(deck){

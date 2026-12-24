@@ -7,6 +7,35 @@ export async function fetchSharedDeck(id){
   return result.deck;
 }
 
+function closeButton(modal){
+  const close=element('button','site-close');
+  close.type='button';
+  close.setAttribute('aria-label','Close QR code');
+  close.innerHTML='<svg class="site-close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg>';
+  close.onclick=()=>modal.close();
+  return close;
+}
+
+// Keep a full-size view available for scanning dense decks on small screens.
+function qrPreview(image,grid){
+  const preview=element('button','pd-qr-preview');
+  preview.type='button';
+  preview.setAttribute('aria-haspopup','dialog');
+  preview.setAttribute('aria-label','Enlarge '+image.alt);
+  preview.append(image);
+  preview.onclick=()=>{
+    const zoom=element('dialog','pd-qr-zoom');
+    zoom.setAttribute('aria-label',image.alt);
+    zoom.style.setProperty('--qr-grid',grid+'px');
+    zoom.append(closeButton(zoom),image.cloneNode());
+    zoom.onclick=event=>{if(event.target===zoom||event.target.tagName==='IMG')zoom.close();};
+    zoom.onclose=()=>zoom.remove();
+    document.body.append(zoom);
+    zoom.showModal();
+  };
+  return preview;
+}
+
 // Fetch just the chosen share. Never put the entire public collection in the browser.
 export function qrPanel(id,deck){
   const panel=element('section','pd-export');
@@ -15,22 +44,22 @@ export function qrPanel(id,deck){
   const actions=element('div','pd-qr-actions');
   const add=link('Add to My Decks','/decks/?view=library&copy='+encodeURIComponent(id),'pd-qr-add');
   const tip=element('p','pd-qr-tip');
-  tip.append('Already saved the PNG? ',link('Import deck image','/decks/?view=library&import=1'));
+  tip.append('Have a PNG? ',link('Import deck image','/decks/?view=library&import=1'));
   const info=element('div','pd-qr-info');
   info.append(element('h3','','Deck QR code'),status,actions,tip);
   panel.append(info);
   async function render(){
     status.replaceChildren('Creating QR code…');
     try{
-      const [{drawDeckQR},source]=await Promise.all([import('./deck-image.js?v=20261224-qr'),deck||fetchSharedDeck(id)]);
+      const [{drawDeckQR},source]=await Promise.all([import('./deck-image.js?v=20261224-tabs-qr'),deck||fetchSharedDeck(id)]);
       const canvas=await drawDeckQR(source);
       const img=element('img','pd-qr-image');
       img.src=canvas.toDataURL('image/png');
       img.alt='Deck QR code for '+source.name;
       const download=link('Download QR code',img.src,'pd-qr-download');
       download.download=(source.name.replace(/[^a-z0-9_-]+/gi,'-')||'deck')+'-qr.png';
-      panel.prepend(img);
-      status.textContent='Download the PNG or save a private copy directly.';
+      panel.prepend(qrPreview(img,canvas.dataset.qrGrid));
+      status.textContent='Select the code to enlarge it for scanning.';
       actions.append(download,add);
     }catch(error){
       const retry=element('button','deck-text-link','Try again');
@@ -54,11 +83,7 @@ export function qrButton(deck){
     modal.setAttribute('aria-labelledby','pd-qr-title');
     const name=element('h2','',deck.title);
     name.id='pd-qr-title';
-    const close=element('button','site-close');
-    close.type='button';
-    close.setAttribute('aria-label','Close QR code');
-    close.innerHTML='<svg class="site-close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg>';
-    close.onclick=()=>modal.close();
+    const close=closeButton(modal);
     modal.onclose=()=>modal.remove();
     modal.append(close,name,qrPanel(deck.share_id));
     document.body.append(modal);

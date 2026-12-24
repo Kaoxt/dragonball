@@ -221,6 +221,12 @@ test('the home carousel scrolls through only the five newest stories and More Ne
     await expect(track.locator('.latest-feature').last()).toBeInViewport({ratio:0.95});
     await page.getByRole('link',{name:'More News'}).click();
     await expect(page.locator('.latest-archive-grid h3')).toHaveText(articles.map(t=>t.title));
+    const tabs=page.locator('.archive-tabs'),active=tabs.locator('[aria-selected=true]');
+    await active.hover();
+    await expect(tabs).toHaveCSS('background-color','rgb(0, 0, 0)');
+    await expect(active).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
+    await expect(active).toHaveCSS('color','rgb(255, 75, 100)');
+    await expect(active).toHaveCSS('box-shadow',/inset.*-4px|-4px.*inset/);
   }
 });
 
