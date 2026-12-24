@@ -195,7 +195,7 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
   [data-confirm-turn],#confirm-concede,#inspect .primary,#power-response [type="submit"],#use-endurance,#take-hit,
   .results-proceed,.matchup-skip
  ),
- body.community-page .forum-shell :is(#new-topic,.forum-reply-shortcut),
+ body.community-page .forum-shell :is(#new-topic,.forum-reply-shortcut,.pm-compose),
  .home-page .story-comments {
   --command-paper:#ca1033;--command-dots:#890a23;--command-ink:#fff;
   /* Keep the red textured face, without a contrasting white top rim. */
@@ -209,7 +209,7 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
   #inspect button,#power-response button,#combat-response button,#defense-picker button,
   .matchup-skip,#arena-results button,[data-edit-power]
  ),
- html:root[data-site-design=v2] body.community-page main .forum-shell :is(#new-topic,.forum-reply-shortcut):not([hidden]),
+ html:root[data-site-design=v2] body.community-page main .forum-shell :is(#new-topic,.forum-reply-shortcut,.pm-compose):not([hidden]),
  html:root[data-site-design=v2] body.home-page main .forum-shell .story-comments {
   color:var(--command-ink);background-color:var(--command-paper);
   background-image:
@@ -225,7 +225,7 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
   &:focus-visible {outline:2px solid #fff;outline-offset:2px}
   &:disabled {background:#52565c;color:#e1e3e5;box-shadow:none;opacity:1;filter:none;transform:none}
  }
- html:root[data-site-design=v2] body.community-page main .forum-shell :is(#new-topic,.forum-reply-shortcut):not([hidden]),
+ html:root[data-site-design=v2] body.community-page main .forum-shell :is(#new-topic,.forum-reply-shortcut,.pm-compose):not([hidden]),
  html:root[data-site-design=v2] body.home-page main .forum-shell .story-comments {
   display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;
   min-height:44px;padding:8px 18px;

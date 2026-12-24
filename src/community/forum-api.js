@@ -1,5 +1,5 @@
 import { isForumStaff, reportPage, reportPost, unreadReports, readReport } from './forum-reports.js';
-import { unreadMessages, messageView, sendMessage } from './forum-messages.js';
+import { unreadMessages, messageView, sendMessage, markMessagesRead, messageOptions } from './forum-messages.js';
 import { recordTopicView } from './topic-views.js';
 import { ANNOUNCEMENTS_ID, importLegacyNews } from './forum-news.js';
 import { NEWS_CATEGORIES } from '../../public/forum/format.js';
@@ -242,11 +242,13 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
     await readReport(db,session.id,id(data.id));
     return reply({ok:true});
   }
-  if(action==='messageSend'||action==='messagesRead'){
+  if(action==='messageSend'||action==='messagesRead'||action==='messageOptions'){
     const member=await ensureMember(db,session,context.env,data.profileId);
     if(member.banned)throw new IssueError('Messaging is disabled for this account.',403);
+    if(data.expectedMemberId!==undefined&&data.expectedMemberId!==member.id)throw new IssueError('Account changed. Reload your messages.',409);
     if(action==='messageSend'){await limitForumWrites(db,session.id,'messages',20,60);return reply(await sendMessage(db,member,data),201);}
-    await db.prepare('UPDATE forum_messages SET read_at=? WHERE recipient_id=? AND sender_id=? AND id<=? AND read_at IS NULL').bind(new Date().toISOString(),member.id,String(data.member||''),id(data.through)).run();
+    if(action==='messageOptions')await messageOptions(db,member,data);
+    else await markMessagesRead(db,member,String(data.member||''),id(data.through));
     return reply({ok:true});
   }
   if(action==='notificationsRead'){
