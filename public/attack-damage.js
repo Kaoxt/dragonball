@@ -1,10 +1,11 @@
-import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261223-combat-effects';
-import {cardRules,compileCard} from './card-rules.js?v=20261223-combat-effects';
+import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261224-defense-powers';
+import {cardRules,compileCard} from './card-rules.js?v=20261224-defense-powers';
 import {dragonBallKey} from './dragon-ball-effects.js';
-import {cardDamageModifiers,ballEffect,ballEffectCount,hasSwordOfTrunks} from './card-effects.js?v=20261223-combat-effects';
+import {cardDamageModifiers,ballEffect,ballEffectCount,hasSwordOfTrunks} from './card-effects.js?v=20261224-defense-powers';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
 import { personalityPower, powerChart } from './personality-power.js';
+import { personalityCharacter } from './cards/personality-identity.js';
 
 const byId = new Map(catalog.map(card => [card.id, card]));
 const current = card => byId.get(card?.id);
@@ -186,8 +187,10 @@ function passiveCards(p,g=null,seat=null) {
   return passiveZones.flatMap(zone => (zone==='mp'?[g?controlledPersonality(g,seat):mp(p)]:zone==='mastery'?[p.mastery]:zone==='sensei'?[p.sensei]:p.zones[zone]).filter(c=>c&&!c.faceDown&&(zone!=='mastery'||!g||activeMastery(g,seat))&&(zone!=='dragonballs'||c.ballPowerActive!==false)&&(!g||c.blankTurn!==g.turnNumber)).map(card=>({card,zone})));
 }
 export function automaticReduction(card, zone) {
-  if (card?.id === 'saiyan-173-vegeta' && zone === 'mp') return true;
-  if (!passiveZones.includes(zone)) return false;
+  if (!card || !passiveZones.includes(zone)) return false;
+  const program = compileCard(card);
+  if (program.defenseReduction || program.immediate.some(op=>op.op==='combatReduction') ||
+      program.hit.some(op=>op.op==='combatReduction') || card.id==='lost-episodes-004-black-bracing-drill') return false;
   const rules=printedRules(card);
   return /attacks? (?:against|performed against)|damage from.*attacks? against|[Pp]revent [^.]*?damage from (?:all |each )?(?:your opponent's (?:physical |energy )?attacks|attacks against you|attack your opponent performs)|[Yy]our opponent's attacks (?:deal|do) -/.test(rules)
     && !/once per Combat|you may (?:prevent|reduce)|as a defense/i.test(rules);
@@ -224,10 +227,19 @@ export function damageTraits(g, attack) {
 function reductionPlan(g, attack, defense) {
   const p=g.players[1-attack.owner], reductions=[];
   if (damageTraits(g,attack).unreducible) return reductions;
+  const fixedDamage = /damage cannot be modified/i.test(printedRules(attackCard(g,attack)));
+  for (const effect of p.cardEffects?.reductions || []) {
+    if (effect.combat !== (g.combatId ?? g.turnNumber)) continue;
+    if (effect.modifier ? fixedDamage : attack.focused) continue;
+    for (const unit of ['stages','life']) {
+      if (effect[unit]) reductions.push({mode:'by',unit,value:effect[unit],name:effect.name,modifier:effect.modifier});
+    }
+  }
   for (const {card,zone} of passiveCards(p,g,1-attack.owner)) {
     // Registered prevention below also handles powers copied from other Dragon Balls.
     if (zone === 'mastery' || card.id === 'shadow-dragon-186-cracked-dragon-ball-5') continue;
     if (!automaticReduction(card,zone)) continue;
+    if (card.id==='shadow-dragon-090-super-saiyan-trunks-attack-drill' && personalityCharacter(mp(p))!=='trunks') continue;
     const text=printedRules(card);
     if (!typeMatches(text,attack)) continue;
     if (/During your opponent's turn/i.test(text) && g.turn!==attack.owner) continue;
@@ -240,7 +252,7 @@ function reductionPlan(g, attack, defense) {
     const modifier=!!subtract && /(?:deal|do) -/.test(subtract[0]);
     if (!modifier && attack.focused && !/physical|energy/i.test(text)) continue;
     if (/[Pp]revent[^.]*first (?:physical |energy )?attack|stage or \d+ life card/i.test(text)) return {reason:`${current(card)?.name} needs its printed prevention choice or attack limit resolved on the table.`};
-    if (modifier && /damage cannot be modified/i.test(printedRules(attackCard(g,attack)))) continue;
+    if (modifier && fixedDamage) continue;
     let terms=cap||subtract ? [{value:Number((cap||subtract)[1]),unit:(cap||subtract)[2]}]
       : prevent ? [...prevent[1].matchAll(/(\d+) (life cards?|stages?)/g)].map(m=>({value:Number(m[1]),unit:m[2]})) : [];
     if (card.id==='kid-buu-040-blue-deviation-drill' && g.players[attack.owner].tokui==='Saiyan') terms=terms.map(t=>({...t,value:4}));

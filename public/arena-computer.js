@@ -1,6 +1,6 @@
-import {attackPower, cardPlayPlan, combatCardsIn, defensePower} from './card-play.js';
+import {attackPower, cardPlayPlan, combatCardsIn, defensePower} from './card-play.js?v=20261224-defense-powers';
 import {decisionSeat} from './arena-turn-flow.js?v=20261221-final-physical';
-import {compileCard} from './card-rules.js?v=20261221-final-physical';
+import {compileCard} from './card-rules.js?v=20261224-defense-powers';
 
 const permanentZones = new Set(['allies', 'noncombat', 'drills', 'dragonballs', 'location']);
 
@@ -89,6 +89,8 @@ export function computerActions(game, seat) {
     for (const {from, card} of options) {
       const defense = defensePower(card, from, attack, {ignoreFocused:player.blackFocused && /^Black /.test(card.name) && from !== 'drills'});
       if (!['blocked', 'reduced'].includes(defense?.outcome)) continue;
+      const damage = attack.damageEstimate;
+      if (defense.reduction?.mode === 'to' && damage && damage.stages + damage.life <= defense.reduction.value) continue;
       defenses.push({score:(defense.outcome === 'blocked' ? 4 : 0) + (from === 'hand' ? 0 : 1),
         action:respond('card', {from, uid:card.uid})});
     }

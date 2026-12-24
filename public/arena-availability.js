@@ -1,11 +1,19 @@
 import {catalog} from './cards/catalog.js';
-import {cardPlayPlan, attackPower, defensePower, combatZones, combatCardsIn} from './card-play.js';
-import {compileCard} from './card-rules.js?v=20261223-combat-effects';
-import {attackPhasePlacement, canPlaceInAttackPhase, validateCardUse, validateCardPlacement, setupUseCost, cardPowerPlan, allyControlPlan} from './card-effects.js?v=20261223-combat-effects';
-import {powerPlan, validateTablePlay, tableAttackRestrictions, controlledPersonality, attackStageCost, blackFocusedDefense} from './table-powers.js?v=20261223-combat-effects';
-import {sameDragonBall} from './attack-damage.js?v=20261223-combat-effects';
+import {cardPlayPlan, attackPower, defensePower, combatZones, combatCardsIn} from './card-play.js?v=20261224-defense-powers';
+import {compileCard} from './card-rules.js?v=20261224-defense-powers';
+import {attackPhasePlacement, canPlaceInAttackPhase, validateCardUse, validateCardPlacement, setupUseCost, cardPowerPlan, allyControlPlan} from './card-effects.js?v=20261224-defense-powers';
+import {powerPlan, validateTablePlay, tableAttackRestrictions, controlledPersonality, attackStageCost, blackFocusedDefense} from './table-powers.js?v=20261224-defense-powers';
+import {damageTraits, sameDragonBall} from './attack-damage.js?v=20261224-defense-powers';
 const byId = new Map(catalog.map(c => [c.id,c]));
 const attempt = check => { try { return check() !== false; } catch { return false; } };
+
+// Share the same eligibility check between the response picker and the room.
+export function combatDefense(game, seat, card, zone) {
+  const attack = game.pendingAttack;
+  const defense = defensePower(card,zone,attack,{ignoreFocused:blackFocusedDefense(game,seat,card,zone)});
+  if (defense?.outcome === 'reduced' && compileCard(card).defenseReduction && damageTraits(game,attack).unreducible) return null;
+  return defense;
+}
 
 // This view never runs effects, consumes resources, changes Ally control, or
 // exposes an opponent's private cards. Only the viewing seat receives the list.
@@ -36,7 +44,7 @@ export function availableCards(game, seat) {
   if (attack) {
     if (attack.owner === seat || attack.resolution) return [...available];
     for (const zone of combatZones) for (const card of combatCardsIn(player,zone)) {
-      const defense = defensePower(card,zone,attack,{ignoreFocused:blackFocusedDefense(game,seat,card,zone)});
+      const defense = combatDefense(game,seat,card,zone);
       if (defense && defense.outcome !== 'manual' && canPay(card,zone) &&
           attempt(() => validateCardUse(game,seat,card,zone,{defense:true,preview:true}))) add(zone,card);
     }

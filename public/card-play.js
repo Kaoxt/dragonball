@@ -1,4 +1,4 @@
-import { cardRules } from './card-rules.js';
+import { cardRules, compileCard } from './card-rules.js?v=20261224-defense-powers';
 import { isHiTechPersonality } from './decks/eligibility.js';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js?v=20261205-combat-response';
@@ -91,9 +91,14 @@ export function defensePower(card, zone, attack, {ignoreFocused=false} = {}) {
   if(zone==='mastery')return null;
   const rules = combatText(card, zone);
   if (!rules || !attack || attack.resolution) return null;
-  // These reductions are always applied by the damage resolver. They do not
-  // spend a defense choice, including the Arena's automatic Saiyan Vegeta L1.
-  if (card.id === 'saiyan-173-vegeta') return null;
+  if (zone === 'mp' || zone === 'allies') {
+    const power = compileCard(card).defenseReduction;
+    if (power) {
+      const {attackType, ...reduction} = power;
+      if (attack.type !== attackType) return null;
+      return {outcome:'reduced', label:'Defensive power', rules, reduction};
+    }
+  }
   if (zone !== 'hand' && !/\bstops? (?:a |an |any |one |all )|\b(?:POWER:|as (?:a )?defen[cs]e|once per Combat|you may (?:prevent|reduce))\b/i.test(rules)) return null;
   // Read the immediate defense clause. "HIT: stop the next attack" is a later effect.
   const stop = rules.match(/(?:^|[.!?)]\s*|\bPOWER:\s*|\bas (?:a )?defen[cs]e[:,]\s*|\bto )(?:(?:or|also) )?stops? (?:a |an |any |one |all )((?:(?:non-focused|focused|physical|energy|or|and|attack or an?) )*)attacks?\b/i);
