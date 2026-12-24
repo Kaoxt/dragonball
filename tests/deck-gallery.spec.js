@@ -1,5 +1,6 @@
 import {test, expect} from '@playwright/test';
 import {catalog} from '../public/cards/catalog.js';
+import {decodeDeck} from '../public/decks/deck-code.js';
 import {createDeck, snapshot} from '../public/decks/store.js';
 import {readFile} from 'node:fs/promises';
 
@@ -38,6 +39,59 @@ for(const signedIn of [false,true])test(`Decks opens the public directory first 
  await expect(page.locator('#public-gallery .pd-status')).toContainText('No public decks yet');
  await expect(page.locator('#deck-access')).toBeHidden();
  expect(privateLoads).toBe(0);
+});
+for(const width of [390,1280])test(`public directory shows the selected deck's QR code without saving at ${width}px`,async({page})=>{
+ await page.setViewportSize({width,height:844});
+ const decks=sample().decks.slice(0,2).map(deck=>({...deck,visibility:'public'}));
+ const rows=decks.map((deck,i)=>({
+  share_id:'share-'+i,title:deck.name,author:'Dragon Ball OCG',created_at:'2026-12-24T12:00:00Z',
+  style:deck.mastery?mastery.style:'Non-Tokui-Waza',mastery:deck.mastery?mastery:null,card_count:deck.mastery?2:1,comments:0,topic_id:i+1
+ }));
+ const unexpected=[];
+ await page.route('**/api/**',route=>{
+  const request=route.request(),{pathname,searchParams}=new URL(request.url());
+  if(request.method()==='GET'){
+   if(pathname==='/api/auth/session')return route.fulfill({json:{user:null}});
+   if(pathname==='/api/decks'&&searchParams.get('list')==='1')return route.fulfill({json:{decks:rows,page:1,hasMore:false}});
+   const index=rows.findIndex(row=>row.share_id===searchParams.get('share'));
+   if(pathname==='/api/decks'&&index>=0)return route.fulfill({json:{deck:decks[index]}});
+  }
+  unexpected.push(request.method()+' '+request.url());
+  return route.abort();
+ });
+ await page.goto('/decks/');
+ const buttons=page.locator('#public-gallery .pd-qr-open'),dialog=page.getByRole('dialog');
+ await expect(buttons).toHaveCount(decks.length);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ for(const index of [1,0]){
+  await buttons.nth(index).click();
+  const image=dialog.locator('img'),download=dialog.locator('a[download]');
+  await expect(dialog).toHaveAccessibleName(decks[index].name);
+  await expect(image).toBeVisible();
+  await expect(download).toBeVisible();
+  await expect(download).toHaveAttribute('download',/\.png$/i);
+  expect(await download.getAttribute('href')).toBe(await image.getAttribute('src'));
+  await expect(dialog.getByRole('link',{name:'Add to My Decks'})).toHaveAttribute('href','/decks/?view=library&copy='+rows[index].share_id);
+  // Decode the visible image so a stale QR from a different row fails the test.
+  const code=await image.evaluate(async img=>{
+   await img.decode();
+   const {default:jsQR}=await import('/decks/vendor/jsQR.js');
+   const canvas=document.createElement('canvas');
+   canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;
+   const ctx=canvas.getContext('2d');
+   ctx.drawImage(img,0,0);
+   const {data,width,height}=ctx.getImageData(0,0,canvas.width,canvas.height);
+   return jsQR(data,width,height)?.data;
+  });
+  const selected=await decodeDeck(code,catalog);
+  expect(selected.name).toBe(decks[index].name);
+  expect(selected.mastery?.id).toBe(decks[index].mastery?.id);
+  if(index)await dialog.getByRole('button',{name:/close/i}).click();
+  else await page.keyboard.press('Escape');
+  await expect(dialog).toBeHidden();
+  await expect(buttons.nth(index)).toBeVisible();
+ }
+ expect(unexpected).toEqual([]);
 });
 for(const width of [360,390,768,1280])test(`deck gallery and builder persist covers and share at ${width}px`,async({page})=>{
  await page.setViewportSize({width,height:850});
@@ -275,6 +329,32 @@ test('deck advancement saves per deck and travels from Deck Builder into an Aren
  expect(players.map(player=>player.advancement)).toEqual(['discard','anger']);
 });
 
+test('Add to My Decks waits for confirmation and preserves the existing library',async({page})=>{
+ const deck=sample().decks[0];
+ deck.visibility='public';
+ const existing=createDeck();
+ existing.name='Keep my private deck';
+ const state=await account(page,{decks:[existing],active:existing.id});
+ await page.route('**/api/decks?share=sample',route=>route.fulfill({json:{deck}}));
+ await page.goto('/decks/shared.html?id=sample');
+ await page.getByRole('link',{name:'Add to My Decks'}).click();
+ const confirm=page.locator('#confirm-image-import');
+ await expect(confirm).toBeVisible();
+ await expect(confirm).toHaveText('Save to My Decks');
+ await expect(page.locator('#deck-image-preview')).toContainText(deck.name);
+ expect(state.posts).toBe(0);
+ await confirm.click();
+ await expect.poll(()=>state.data.decks.length).toBe(2);
+ expect(state.posts).toBe(1);
+ expect(state.data.decks[0]).toEqual(existing);
+ const copy=state.data.decks[1];
+ expect(copy.id).not.toBe(deck.id);
+ expect(copy.visibility).toBe('private');
+ expect(copy.name).toBe(deck.name);
+ expect(copy.personalities[0].id).toBe(goku.id);
+ expect(copy.mastery.id).toBe(mastery.id);
+});
+
 test('a visitor can download a shared PNG and import it as a new private deck',async({page})=>{
  await page.setViewportSize({width:390,height:844});
  const deck=sample().decks[0];
@@ -282,7 +362,8 @@ test('a visitor can download a shared PNG and import it as a new private deck',a
  const state=await account(page,{decks:[],active:null});
  await page.route('**/api/decks?share=sample',route=>route.fulfill({json:{deck}}));
  await page.goto('/decks/shared.html?id=sample');
- await page.locator('.pd-export summary').click();
+ await expect(page.locator('.pd-export img')).toBeVisible();
+ await expect(page.locator('.pd-export a[download]')).toBeVisible();
  const [download]=await Promise.all([page.waitForEvent('download'),page.locator('.pd-export a[download]').click()]);
  expect(download.suggestedFilename()).toMatch(/\.png$/);
  expect(state.posts).toBe(0);
@@ -297,4 +378,32 @@ test('a visitor can download a shared PNG and import it as a new private deck',a
  expect(copy.name).toBe(deck.name);
  expect(copy.personalities[0].id).toBe(goku.id);
  expect(copy.mastery.id).toBe(mastery.id);
+});
+
+test('a missing or cancelled shared copy never changes My Decks',async({page})=>{
+ const state=await account(page);
+ await page.route('**/api/decks?share=gone',route=>route.fulfill({status:404,json:{error:'This deck is private or no longer available.'}}));
+ await page.goto('/decks/?view=library&copy=gone');
+ await expect(page.locator('#deck-image-status')).toHaveText('This deck is private or no longer available.');
+ await expect(page.locator('#confirm-image-import')).toBeHidden();
+ await page.locator('#close-deck-image').click();
+ await page.route('**/api/decks?share=live',route=>route.fulfill({json:{deck:sample().decks[0]}}));
+ await page.goto('/decks/?view=library&copy=live');
+ await expect(page.locator('#confirm-image-import')).toBeVisible();
+ await page.keyboard.press('Escape');
+ await page.reload();
+ await expect(page.locator('.deck-tile')).toHaveCount(3);
+ await expect(page.locator('#deck-image-dialog')).toBeHidden();
+ expect(state.posts).toBe(0);
+});
+
+test('a private deck can export a QR image from its options without publishing',async({page})=>{
+ const state=await account(page);
+ await page.goto('/decks/?view=library');
+ await page.getByRole('button',{name:'Options for Goku • Red Mastery'}).click();
+ await page.getByRole('button',{name:'Download QR code'}).click();
+ await expect(page.locator('#deck-image-preview canvas')).toBeVisible();
+ await expect(page.locator('#download-deck-image')).toHaveAttribute('download',/\.png$/);
+ expect(state.posts).toBe(0);
+ expect(state.data.decks[0].visibility).toBe('private');
 });

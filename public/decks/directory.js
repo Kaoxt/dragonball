@@ -1,10 +1,11 @@
+import {qrButton} from './public-qr.js?v=20261224-qr';
 import {element,link,deckURL,portrait,byline,mastery,comments} from './presentation.js?v=20261224-public';
 
 function row(deck){
   const item=element('article','pd-row');
   const info=element('div','pd-title');
   info.append(link(deck.title,deckURL(deck.share_id),'pd-open'),byline(deck));
-  item.append(info,mastery(deck),element('span','pd-count',deck.card_count),comments(deck),portrait(deck));
+  item.append(info,mastery(deck),element('span','pd-count',deck.card_count),comments(deck),qrButton(deck),portrait(deck));
   return item;
 }
 
@@ -47,7 +48,7 @@ export function showDirectory(params){
       status.textContent=data.decks.length?'':search.value||style.value?'No matching decks. Try another search or style.':'No public decks yet. Choose Public in the builder’s Share menu to list a deck.';
       if(data.decks.length){
         const table=element('div','pd-surface'),head=element('div','pd-row pd-head');
-        for(const label of ['Deck','Mastery','Cards','Discussion','Main Personality'])head.append(element('span','',label));
+        for(const label of ['Deck','Mastery','Cards','Discussion','Download','Main Personality'])head.append(element('span','',label));
         table.append(head,...data.decks.map(row));results.append(table);
       }
       for(const [label,target] of [['Previous',data.page-1],['Next',data.page+1]]){
