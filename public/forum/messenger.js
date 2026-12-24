@@ -1,14 +1,18 @@
 const {api,esc,date,submit}=window.DragonForum;
 const {render:rich,plainMentions}=window.DragonForumFormat;
 const folders={inbox:'Inbox',new:'New',drafts:'Drafts',all:'All messages'};
-const listLink=(folder,page=1)=>{
+const listLink=(folder,page=1,options={},member)=>{
   const query=new URLSearchParams();
+  if(member)query.set('member',member);
   if(folder!=='inbox')query.set('folder',folder);
   if(page>1)query.set('page',page);
+  if(options.sort&&options.sort!=='recent')query.set('sort',options.sort);
+  if(options.filter&&options.filter!=='all')query.set('filter',options.filter);
+  if(options.scope&&options.scope!=='all')query.set('scope',options.scope);
+  if(options.q)query.set('q',options.q);
   return '#messages'+(query.size?'?'+query:'');
 };
-const threadLink=(id,folder='inbox',page=1)=>'#messages?member='+encodeURIComponent(id)+
-  (folder==='inbox'?'':'&folder='+folder)+(page>1?'&page='+page:'');
+const threadLink=(id,folder='inbox',page=1,options)=>listLink(folder,page,options,id);
 const profile=id=>'#member/'+encodeURIComponent(id);
 const avatar=m=>window.DragonIssueMedia.avatar(m.author,m.avatar_url,m.avatar_color);
 const paths={
@@ -19,6 +23,10 @@ const paths={
   bell:'M10 21h4M5 13V9a7 7 0 0 1 14 0v4l2 4H3Z',
   mute:'M3 3l18 18M9 3a7 7 0 0 1 10 6v4M5 8v5l-2 4h14M10 21h4',
   chat:'M21 11.5a8.5 8.5 0 0 1-9 8.5 10 10 0 0 1-4.5-1L3 20.5l1.4-4.3A8 8 0 0 1 3 11.5a9 9 0 0 1 18 0Z',
+  settings:'M10 2h4l.5 2.5 2 .9L19 4l2 3.5-2 1.8.4 2.5L22 13l-1 4-2.8-.1-1.8 1.6.1 2.5-4 1-1.2-2.4-2.4-.4L7 21l-3-3 1.3-2.2-.9-2L2 13V9l2.7-.5L6 6.7 5.5 4 9 2.6 10 2ZM15.5 12a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0',
+  search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM15 15l6 6',
+  sliders:'M3 6h9m4 0h5M3 12h3m4 0h11M3 18h11m4 0h3M16 6a2 2 0 1 1-4 0 2 2 0 1 1 4 0ZM10 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0ZM18 18a2 2 0 1 1-4 0 2 2 0 1 1 4 0Z',
+  check:'m4 12 5 5L20 6',
   close:'M6 6l12 12M18 6 6 18'
 };
 const icon=name=>`<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[name]}"/></svg>`;
@@ -28,23 +36,154 @@ function time(value,inline=false){
   return `<time datetime="${esc(value)}" title="${esc(date(value))}">${esc(label)}</time>`;
 }
 
-function inbox(data,folder,page){
-  const entries=data.conversations.map(c=>`
-    <a class="pm-entry" href="${threadLink(c.member_id,folder,page)}">
-      ${avatar(c)}
-      <span class="pm-summary">
-        <strong>${esc(c.author)}${c.muted?'<span class="pm-muted">Muted</span>':''}</strong>
-        <span>${esc(plainMentions(c.body).slice(0,120))}</span>
-      </span>
-      <span class="pm-activity">${time(c.created_at)}${c.unread?`<b>${c.unread} new</b>`:''}</span>
-    </a>`).join('');
+const sorts={recent:'Most recent',oldest:'Oldest',replies:'Most replies',member:'Member'};
+const filters={all:'All messages',unread:'Unread',read:'Read',muted:'Muted'};
+const scopes={all:'Messages and members',messages:'Messages only',members:'Members only'};
+const choices=(name,values,selected,disabled=false)=>
+  `<select aria-label="${name}" ${disabled?'disabled':''}>${Object.entries(values).map(([key,label])=>
+    `<option value="${key}" ${key===selected?'selected':''}>${label}</option>`).join('')}</select>`;
+
+function activityTime(value){
+  const minutes=Math.floor((Date.now()-Date.parse(value))/60000);
+  const [size,unit]=[[525600,'yr'],[43200,'mo'],[10080,'wk'],[1440,'d'],[60,'hr'],[1,'min']].find(([size])=>minutes>=size)||[];
+  return `<time datetime="${esc(value)}" title="${esc(date(value))}">${size?Math.floor(minutes/size)+' '+unit:'Now'}</time>`;
+}
+
+// Conversations are one per member. Use the first visible line for the
+// subject and skip quoted material when previewing the latest reply.
+function excerpt(value){
+  const text=plainMentions(value).trim();
+  return (text.replace(/^>.*$/gm,'').trim()||text).replace(/\[([^\]\n]+)\]\(https?:\/\/[^\s)]+\)/gi,'$1')
+    .replace(/(\*\*|\+\+|\*|`)([^\n]+?)\1/g,'$2');
+}
+function inbox(data,folder,page,options){
+  const {sort,filter,scope,q}=options;
+  const disabled=!data.conversations.length;
+  const entries=data.conversations.map(c=>{
+    const opening=excerpt(c.first_body).split('\n')[0],body=excerpt(c.body);
+    const replies=c.reply_count??0;
+    const title=opening&&replies?opening:'Conversation with '+c.author;
+    const match=q&&scope!=='members'?body.toLowerCase().indexOf(q.toLowerCase()):-1;
+    const start=Math.max(0,match-36);
+    const preview=(start?'…':'')+body.slice(start,start+250);
+    return `<div class="pm-row${c.unread?' pm-unread':''}">
+      <a class="pm-entry" href="${esc(threadLink(c.member_id,folder,page,options))}">
+        ${avatar(c)}
+        <span class="pm-summary">
+          <strong>${esc(title)}</strong>
+          <span class="pm-preview">${esc(preview)}</span>
+          <span class="pm-activity">
+            ${activityTime(c.created_at)} · <span>You and ${esc(c.author)}</span>
+            ${c.muted?`<span class="pm-muted" title="Notifications off" aria-label="Notifications off" role="img">${icon('mute')}</span>`:''}
+            ${c.unread?`<b>${c.unread} new</b>`:''}
+            <span class="pm-replies" role="img" aria-label="${replies} ${replies===1?'reply':'replies'}">${icon('chat')}${replies}</span>
+          </span>
+        </span>
+      </a>
+      <label class="pm-check"><input type="checkbox" aria-label="Select conversation with ${esc(c.author)}"></label>
+    </div>`;
+  }).join('');
   return `<section class="pm-list" aria-label="Conversations">
-    ${entries||'<p class="pm-empty">No messages in this folder.</p>'}
+    <div class="pm-toolbar">
+      <div class="pm-pick" data-sort>${sort==='recent'?'Sort by':sorts[sort]}${icon('down')}${choices('Sort by',sorts,sort)}</div>
+      <div class="pm-pick" data-filter>${filter==='all'?'Filter by':filters[filter]}${icon('down')}${choices('Filter by',filters,filter)}</div>
+      <button class="pm-settings" aria-label="Message list options" title="Message list options" aria-haspopup="dialog" aria-expanded="false" ${disabled?'disabled':''}>
+        ${icon('settings')}${icon('down')}<span></span>
+      </button>
+      <div class="pm-select">
+        <label class="pm-check"><input type="checkbox" aria-label="Select all conversations on this page" ${disabled?'disabled':''}></label>
+        <div class="pm-pick" data-select>${icon('down')}${choices('Select conversations',{all:'All on this page',unread:'Unread',read:'Read',none:'None'},'',disabled)}</div>
+      </div>
+    </div>
+    <form role="search" class="pm-search">
+      <button aria-label="Search">${icon('search')}</button>
+      <input type="search" maxlength="120" enterkeyhint="search" autocomplete="off" aria-label="Search messages in this folder" placeholder="Search messages in this folder…" value="${esc(q)}">
+      <div class="pm-pick" data-scope title="${scopes[scope]}">${icon('sliders')}${choices('Search in',scopes,scope)}</div>
+    </form>
+    <div class="pm-notice" role="status"></div>
+    ${entries||(q||filter!=='all'?`<p class="pm-empty">No matching conversations. <a href="${listLink(folder)}">Clear filters</a></p>`:
+      '<p class="pm-empty">No messages in this folder.</p>')}
     ${page>1||data.hasMore?`<div class="pm-pages">
-      ${page>1?`<a href="${listLink(folder,page-1)}">Previous</a>`:''}
-      ${data.hasMore?`<a href="${listLink(folder,page+1)}">Next</a>`:''}
+      ${page>1?`<a href="${esc(listLink(folder,page-1,options))}">Previous</a>`:''}
+      ${data.hasMore?`<a href="${esc(listLink(folder,page+1,options))}">Next</a>`:''}
     </div>`:''}
   </section>`;
+}
+
+function bindInbox(root,data,folder,options,current,refresh){
+  const search=root.querySelector('.pm-search'),input=search.querySelector('input');
+  const scope=search.querySelector('select');
+  const navigate=change=>{location.hash=listLink(folder,1,{...options,scope:scope.value,q:input.value.trim(),...change});};
+  search.onsubmit=e=>{e.preventDefault();navigate();};
+  input.oninput=e=>{if(!input.value&&options.q&&!e.inputType)navigate();};
+  scope.onchange=()=>{
+    scope.parentElement.title=scopes[scope.value];
+    // Keep the field in place while the user refines the search.
+    input.focus();
+    input.select();
+  };
+  root.querySelector('[data-sort] select').onchange=e=>navigate({sort:e.target.value});
+  root.querySelector('[data-filter] select').onchange=e=>navigate({filter:e.target.value});
+
+  const rows=data.conversations,checks=[...root.querySelectorAll('.pm-row input')];
+  const all=root.querySelector('.pm-select input'),picker=root.querySelector('[data-select] select');
+  const toggle=root.querySelector('.pm-settings'),dialog=root.querySelector('#pm-options');
+  const selected=()=>rows.filter((_,i)=>checks[i].checked);
+  function update(){
+    const count=selected().length;
+    all.indeterminate=count>0&&count<rows.length;
+    all.checked=count>0&&count===rows.length;
+    toggle.querySelector('span').textContent=count||'';
+    toggle.title=count?count+' selected':'Message list options';
+    picker.selectedIndex=-1;
+  }
+  function select(which){
+    checks.forEach((box,i)=>{box.checked=which==='all'||(which==='unread'&&rows[i].unread>0)||(which==='read'&&!rows[i].unread);});
+    update();
+  }
+  picker.onchange=()=>select(picker.value);
+  all.onchange=()=>select(all.checked?'all':'none');
+  for(const box of checks)box.onchange=update;
+  update();
+  dialog.onclose=()=>toggle.setAttribute('aria-expanded','false');
+  toggle.onclick=()=>{
+    const picked=selected();
+    dialog.innerHTML=`<div class="pm-heading"><h3>${picked.length?picked.length+' selected':'Message list options'}</h3>
+      <button type="button" data-close aria-label="Close">${icon('close')}</button></div>
+      <form>
+        ${picked.length?`
+          ${picked.some(c=>c.unread)?`<button type="button" data-op="read">${icon('check')}Mark as read</button>`:''}
+          ${picked.some(c=>!c.muted)?`<button type="button" data-op="mute">${icon('mute')}Turn notifications off</button>`:''}
+          ${picked.some(c=>c.muted)?`<button type="button" data-op="unmute">${icon('bell')}Turn notifications on</button>`:''}
+          <hr>
+          ${Object.entries(folders).filter(([key])=>key!=='all'&&picked.some(c=>c.folder!==key)).map(([key,label])=>
+            `<button type="button" data-op="move" data-folder="${key}">${icon('folder')}Move to ${label}</button>`).join('')}
+          <hr><button type="button" data-pick="none">${icon('close')}Clear selection</button>`:`
+          <button type="button" data-pick="all">${icon('check')}Select all on this page</button>
+          ${rows.some(c=>c.unread)?`<button type="button" data-pick="unread">${icon('chat')}Select unread</button>`:''}`}
+        <p data-status role="alert" tabindex="-1"></p>
+      </form>`;
+    const form=dialog.querySelector('form');
+    form.onclick=e=>{
+      const button=e.target.closest('button');
+      if(!button)return;
+      const {op,pick,folder}=button.dataset;
+      if(pick){select(pick);dialog.close();return;}
+      submit(form,async()=>{
+        const conversations=picked.map(c=>({member:c.member_id,through:c.id}));
+        await api({},{action:'messageBulk',expectedMemberId:data.myMemberId,operation:op,conversations,folder});
+        window.dispatchEvent(new Event('dragon:alerts'));
+        if(!current())return;
+        await refresh();
+        if(!current())return;
+        root.querySelector('.pm-notice').textContent=op==='move'?'Moved to '+folders[folder]+'.':
+          op==='read'?'Marked as read.':'Notifications turned '+(op==='mute'?'off.':'on.');
+        root.querySelector('.pm-settings').focus({preventScroll:true});
+      });
+    };
+    toggle.setAttribute('aria-expanded','true');
+    dialog.showModal();
+  };
 }
 
 function conversation(data,back){
@@ -99,22 +238,29 @@ export async function renderMessenger(root,params,current,quotes){
   const requested=params.get('folder');
   const folder=Object.hasOwn(folders,requested)?requested:'inbox';
   const before=params.get('before');
-  const data=await api(member?{view:'messages',member,...(before?{before}:{})}:{view:'messages',folder,page});
+  const options={
+    sort:params.get('sort')||'recent',filter:params.get('filter')||'all',
+    scope:params.get('scope')||'all',q:(params.get('q')||'').trim().slice(0,120)
+  };
+  const data=await api(member?{view:'messages',member,...(before?{before}:{})}:{view:'messages',folder,page,...options});
   if(!current())return;
+  if(!member&&page>1&&!data.conversations.length){
+    location.replace(listLink(folder,1,options));
+    return;
+  }
   const selected=member?data.folder:folder;
-  const back=listLink(requested?folder:selected,page);
+  const back=listLink(requested?folder:selected,page,options);
   document.title='Messages | Dragon Ball OCG';
   root.innerHTML=`<div id="messenger" data-owner="${esc(data.myMemberId)}">
     <div class="pm-top">
       <div class="pm-folder">
         ${member?'<span data-folder-label>'+folders[selected]+'</span>':'<h2>'+folders[selected]+'</h2>'}
         ${icon('down')}
-        <select aria-label="Message folder">${Object.entries(folders).map(([key,label])=>
-          `<option value="${key}" ${key===selected?'selected':''}>${label}</option>`).join('')}</select>
+        ${choices('Message folder',folders,selected)}
       </div>
       <button type="button" class="pm-action pm-compose" aria-haspopup="dialog">${icon('compose')}Compose New</button>
     </div>
-    ${member?conversation(data,back):inbox(data,folder,page)}
+    ${member?conversation(data,esc(back)):inbox(data,folder,page,options)}
     <dialog class="pm-dialog" id="pm-compose" aria-labelledby="pm-compose-title">
       <div class="pm-heading"><h3 id="pm-compose-title">Compose New</h3><button type="button" data-close aria-label="Close">${icon('close')}</button></div>
       <form id="member-search">
@@ -124,7 +270,7 @@ export async function renderMessenger(root,params,current,quotes){
       </form>
       <div id="member-results" aria-live="polite"></div>
     </dialog>
-    ${member?'<dialog id="pm-options" class="pm-dialog" aria-label="Conversation options"></dialog>':''}
+    <dialog id="pm-options" class="pm-dialog" aria-label="${member?'Conversation':'Message list'} options"></dialog>
   </div>`;
   root.querySelector('.pm-folder select').onchange=e=>{location.hash=listLink(e.target.value);};
   for(const dialog of root.querySelectorAll('.pm-dialog')){
@@ -136,7 +282,8 @@ export async function renderMessenger(root,params,current,quotes){
     });
   }
   bindSearch(root,data.myMemberId,current);
-  if(member)bindConversation(root,member,data,before,current,quotes,threadLink(member,folder,page));
+  if(member)bindConversation(root,member,data,before,current,quotes,threadLink(member,folder,page,options));
+  else bindInbox(root,data,folder,options,current,()=>renderMessenger(root,params,current,quotes));
 }
 
 
