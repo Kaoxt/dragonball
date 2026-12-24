@@ -10,9 +10,15 @@ export const messageSchema = [
    PRIMARY KEY(member_id,peer_id))`,
 ];
 const folders=['inbox','new','drafts'];
-const profileFields=`m.id AS member_id,COALESCE(NULLIF(p.display_name,''),m.author) AS author,
+const displayName="COALESCE(NULLIF(p.display_name,''),m.author)";
+const profileFields=`m.id AS member_id,${displayName} AS author,
  COALESCE(CASE WHEN a.url!='' THEN a.url WHEN a.id IS NOT NULL THEN '/api/avatars/'||a.id END,m.avatar_url) AS avatar_url,m.avatar_color`;
 const profileJoins=`LEFT JOIN account_preferences p ON p.user_id=m.user_id LEFT JOIN account_avatars a ON a.user_id=m.user_id`;
+const sorts={
+ recent:'l.id DESC',oldest:'l.id ASC',replies:'l.reply_count DESC,l.id DESC',
+ member:`${displayName} COLLATE NOCASE,l.id DESC`
+};
+const filters={all:'1',read:'l.unread=0',unread:'l.unread>0',muted:'l.muted=1'};
 // The two directions share a message history, but only the requesting member's cutoff applies.
 const cutoff='COALESCE((SELECT deleted_through FROM forum_message_options WHERE member_id=? AND peer_id=?),0)';
 const visiblePair=`((sender_id=? AND recipient_id=?) OR (recipient_id=? AND sender_id=?)) AND id>${cutoff}`;
@@ -47,25 +53,85 @@ export async function messageView(db, me, q) {
  }
  const folder=q.get('folder')??'inbox';
  if(folder!=='all'&&!folders.includes(folder))throw new IssueError('Invalid message folder.');
+ const sort=q.get('sort')??'recent',filter=q.get('filter')??'all',scope=q.get('scope')??'all';
+ if(!Object.hasOwn(sorts,sort))throw new IssueError('Invalid message sort.');
+ if(!Object.hasOwn(filters,filter))throw new IssueError('Invalid message filter.');
+ if(!['all','members','messages'].includes(scope))throw new IssueError('Invalid message search scope.');
+ const query=(q.get('q')||'').trim().slice(0,120);
+ const inBodies=query&&scope!=='members',inNames=query&&scope!=='messages';
+ const matches=[];
+ if(inBodies)matches.push('l.match_id IS NOT NULL');
+ if(inNames)matches.push(`instr(lower(${displayName}),lower(?))>0`);
  const offset=Math.min(100000,Math.max(0,Math.floor(Number(q.get('page'))-1)||0))*50;
+ // Search within visible history without shrinking reply or unread counts.
+ // A matching older message changes the preview, never the latest ID used for actions.
  const rows=(await db.prepare(`WITH mine AS (
    SELECT recipient_id AS peer_id,id,0 AS unread FROM forum_messages WHERE sender_id=?
    UNION ALL SELECT sender_id,id,read_at IS NULL FROM forum_messages WHERE recipient_id=?
  ), latest AS (
-   SELECT x.peer_id,MAX(x.id) AS id,SUM(x.unread) AS unread,COALESCE(o.folder,'inbox') AS folder,COALESCE(o.muted,0) AS muted
+   SELECT x.peer_id,MIN(x.id) AS first_id,MAX(x.id) AS id,COUNT(*)-1 AS reply_count,
+     SUM(x.unread) AS unread,COALESCE(o.folder,'inbox') AS folder,COALESCE(o.muted,0) AS muted,
+     ${inBodies?'MAX(CASE WHEN instr(lower(msg.body),lower(?))>0 THEN x.id END)':'NULL'} AS match_id
    FROM mine x LEFT JOIN forum_message_options o ON o.member_id=? AND o.peer_id=x.peer_id
+   ${inBodies?'JOIN forum_messages msg ON msg.id=x.id':''}
    WHERE x.id>COALESCE(o.deleted_through,0) AND (?='all' OR COALESCE(o.folder,'inbox')=?)
-   GROUP BY x.peer_id ORDER BY id DESC LIMIT 51 OFFSET ?
+   GROUP BY x.peer_id
  )
- SELECT ${profileFields},l.folder,l.muted,l.unread,x.body,x.created_at,x.id FROM latest l
- JOIN forum_messages x ON x.id=l.id JOIN forum_members m ON m.id=l.peer_id ${profileJoins}
- ORDER BY x.id DESC`).bind(me.id,me.id,me.id,folder,folder,offset).all()).results;
+ SELECT ${profileFields},l.folder,l.muted,l.unread,l.reply_count,substr(first.body,1,160) AS first_body,
+   COALESCE(hit.body,x.body) AS body,x.created_at,x.id FROM latest l
+ JOIN forum_messages x ON x.id=l.id JOIN forum_messages first ON first.id=l.first_id
+ LEFT JOIN forum_messages hit ON hit.id=l.match_id
+ JOIN forum_members m ON m.id=l.peer_id ${profileJoins}
+ WHERE ${filters[filter]}${matches.length?' AND ('+matches.join(' OR ')+')':''}
+ ORDER BY ${sorts[sort]} LIMIT 51 OFFSET ?`)
+   .bind(me.id,me.id,...(inBodies?[query]:[]),me.id,folder,folder,...(inNames?[query]:[]),offset).all()).results;
  return {myMemberId:me.id,conversations:rows.slice(0,50).map(row=>({...row,muted:!!row.muted})),hasMore:rows.length>50};
 }
 
 export async function markMessagesRead(db,me,peer,through) {
  await db.prepare(`UPDATE forum_messages SET read_at=? WHERE recipient_id=? AND sender_id=?
    AND id<=? AND id>${cutoff} AND read_at IS NULL`).bind(new Date().toISOString(),me.id,peer,through,me.id,peer).run();
+}
+
+export function messageBulk(db,me,{operation,conversations,folder}) {
+ if(!['read','mute','unmute','move'].includes(operation))throw new IssueError('Invalid conversation action.');
+ if(operation==='move'?!folders.includes(folder):folder!==undefined)throw new IssueError('Invalid message folder.');
+ if(!Array.isArray(conversations)||!conversations.length||conversations.length>50)throw new IssueError('Select 1 to 50 conversations.');
+ const peers=new Set();
+ const selection=JSON.stringify(conversations.map(item=>{
+  const member=textField(item?.member,'Member',1,128),through=item.through;
+  if(member===me.id||member.includes('\0')||peers.has(member)||!Number.isSafeInteger(through)||through<1)
+   throw new IssueError('Invalid conversation selection.');
+  peers.add(member);
+  return {member,through};
+ }));
+ // A single JSON binding keeps a full page of 50 selections below the SQL parameter limit.
+ const selected=`WITH selected AS (
+   SELECT ? AS owner,json_extract(value,'$.member') AS peer,json_extract(value,'$.through') AS through_id
+   FROM json_each(?)
+ ), visible AS (
+   SELECT s.*,COALESCE(o.deleted_through,0) AS cutoff FROM selected s
+   LEFT JOIN forum_message_options o ON o.member_id=s.owner AND o.peer_id=s.peer
+   WHERE s.through_id>COALESCE(o.deleted_through,0)
+ )`;
+ // Validate all snapshots and apply the change in the same SQLite transaction.
+ db.transaction(()=>{
+  const count=db.prepare(`${selected} SELECT COUNT(*) AS n FROM visible v
+    JOIN forum_messages x ON x.id=v.through_id
+    WHERE (x.sender_id=v.owner AND x.recipient_id=v.peer) OR (x.recipient_id=v.owner AND x.sender_id=v.peer)`)
+    .bind(me.id,selection).first('n');
+  if(count!==conversations.length)throw new IssueError('One or more conversations are no longer available.',404);
+  if(operation==='read'){
+   db.prepare(`${selected} UPDATE forum_messages AS x SET read_at=? FROM visible v
+     WHERE x.recipient_id=v.owner AND x.sender_id=v.peer AND x.read_at IS NULL
+       AND x.id>v.cutoff AND x.id<=v.through_id`).bind(me.id,selection,new Date().toISOString()).run();
+  }else{
+   const column=operation==='move'?'folder':'muted',value=operation==='move'?folder:+(operation==='mute');
+   db.prepare(`${selected} INSERT INTO forum_message_options(member_id,peer_id,${column})
+     SELECT owner,peer,? FROM visible WHERE 1
+     ON CONFLICT(member_id,peer_id) DO UPDATE SET ${column}=excluded.${column}`).bind(me.id,selection,value).run();
+  }
+ });
 }
 
 export async function messageOptions(db,me,data) {

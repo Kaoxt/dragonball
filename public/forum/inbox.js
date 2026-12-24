@@ -1,4 +1,4 @@
-import { renderMessenger } from './messenger.js?v=20261224-messenger';
+import { renderMessenger } from './messenger.js?v=20261224-message-list';
 import { notificationLink, bindNotificationLinks } from './notification-links.js?v=20261223-quote-tags';
 
 (() => {

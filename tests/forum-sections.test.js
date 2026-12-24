@@ -139,3 +139,26 @@ test('post and profile badges represent each author’s member group', async () 
    assert.doesNotMatch(profile.html,/<dt>Member group<\/dt>/);
  }
 });
+
+test('Message List renders escaped previews and keeps folder, search and filters on links',async()=>{
+ const message={member_id:'peer',author:'Kai & Jo',created_at:'2026-12-24',id:18,unread:2,
+   first_body:'**League finals**\nSecond line',body:'> Quoted text\n\nNext <round> & final',reply_count:3};
+ const source=fs.readFileSync(new URL('../public/forum/messenger.js',import.meta.url),'utf8');
+ const context=vm.createContext({window:{DragonForumFormat,DragonIssueMedia:{avatar:()=>''},
+   DragonForum:{esc:DragonForumFormat.esc,date:value=>value}},URLSearchParams});
+ vm.runInContext(source.replace('export async function renderMessenger','async function renderMessenger'),context);
+ const options={sort:'replies',filter:'unread',scope:'messages',q:'Next <round> & final'};
+ const renderList=conversations=>context.inbox({conversations,hasMore:true},'new',2,options);
+ const html=renderList([message]);
+ assert.match(html,/<strong>League finals<\/strong>/);
+ assert.match(html,/Next &lt;round&gt; &amp; final/);
+ assert.doesNotMatch(html,/Quoted text|Second line|<round>/);
+ assert.match(html,/You and Kai &amp; Jo/);
+ assert.match(html,/aria-label="3 replies"/);
+ assert.match(html,/aria-label="Select conversation with Kai &amp; Jo"/);
+ const links=[...html.matchAll(/href="#messages\?([^"]*)"/g)].map(([,query])=>
+   Object.fromEntries(new URLSearchParams(query.replaceAll('&amp;','&'))));
+ assert.deepEqual(links,[{member:'peer',folder:'new',page:'2',...options},
+   {folder:'new',...options},{folder:'new',page:'3',...options}]);
+ assert.match(renderList([]),/No matching conversations.*#messages\?folder=new">Clear filters/);
+});
