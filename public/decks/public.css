@@ -1,6 +1,4 @@
 /* Deck directory, share page and the opening post of a Decks discussion. */
-body.deck-builder #deck-workspace .deck-view-nav { grid-template-columns:1.2fr 1fr 1fr; width:416px; }
-body.deck-builder #deck-workspace .deck-view-nav a {padding-inline:6px;font-size:14px}
 .deck-builder #deck-workspace:has(:is(#public-gallery,#shared-deck):not([hidden])) {max-width:1430px;padding:26px clamp(16px,5vw,76px) 42px}
 .pd-tools,.pd-summary,.pd-pages,.pd-intro,.pd-mastery,.pd-comments,.pd-new {display:flex;align-items:center;gap:12px}
 .pd-tools {margin-bottom:22px}
@@ -35,7 +33,7 @@ html body .pd-mastery .pd-emblem img {display:block;position:absolute;width:244%
 .pd-summary {padding:14px 28px;border-block:1px solid #ffffff26;flex-wrap:wrap;font-size:14px}
 .pd-summary button {margin-left:auto}
 #shared-deck button.deck-text-link {min-width:0;background:none;border:none;box-shadow:none}
-#deck-workspace #shared-deck :is(.pd-export,.pd-grid) {padding:14px 28px;border-bottom:1px solid #ffffff26}
+#deck-workspace #shared-deck .pd-grid {padding:14px 28px;border-bottom:1px solid #ffffff26}
 #shared-deck details.pd-grid>summary {cursor:pointer;font-weight:650;font-size:16px;padding:4px 0}
 
 /* Above the row’s stretched deck link, alongside the discussion link. */
@@ -46,15 +44,32 @@ body.deck-builder #deck-workspace #public-gallery .pd-qr-open {
 }
 body.deck-builder #deck-workspace #public-gallery .pd-qr-open:hover {background:#42494f}
 .pd-qr-open svg {flex:none}
-.pd-export {display:flex;align-items:center;gap:24px}
+/* Keep the footer compact. The PNG and its white margin stay at full resolution. */
+.pd-export {display:flex;align-items:center;gap:22px}
+.pd-detail .pd-export {
+ padding:18px 28px;
+ background:linear-gradient(105deg,#0006,#000a),var(--striped-panel);
+}
 .pd-export .pd-qr-info {min-width:0}
-html body .pd-export img.pd-qr-image {
- display:block;flex:none;width:164px;height:auto;aspect-ratio:1;margin:0;border:none;border-radius:6px;
+body.deck-builder #shared-deck .pd-qr-preview,
+body.deck-builder .pd-qr-dialog .pd-qr-preview {
+ display:block;flex:none;width:120px;max-width:100%;min-width:0;padding:0;margin:0;
+ border:0;border-radius:3px;background:#fff;box-shadow:0 3px 12px #0008;cursor:zoom-in;
+}
+html body :is(.pd-export,.pd-qr-zoom) img.pd-qr-image {
+ display:block;width:100%;height:auto;aspect-ratio:1;margin:0;border:none;border-radius:3px;
  box-shadow:none;background:#fff;image-rendering:pixelated;
 }
-body .pd-export .pd-qr-info h3 {margin:0;font:700 20px/1.25 var(--font-ui);text-transform:none;letter-spacing:normal}
-body .pd-export .pd-qr-info p {margin:6px 0 0;color:#c9cfd4;font:400 14px/1.45 var(--font-ui)}
-.pd-qr-actions {display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 10px}
+body .pd-export .pd-qr-info h3 {
+ display:flex;align-items:center;gap:10px;margin:0;color:#fff;
+ font:800 20px/1.25 var(--font-ui);text-transform:none;letter-spacing:normal;
+}
+.pd-export h3::before {
+ content:"";width:6px;height:1em;transform:skewX(-16deg);background:var(--news-red);
+}
+body .pd-export .pd-qr-info p {margin:5px 0 0;color:#c9cfd4;font:400 14px/1.45 var(--font-ui)}
+.pd-qr-actions {display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 8px}
+.pd-qr-actions:empty {display:none}
 html body .pd-export .pd-qr-actions a {
  display:inline-flex;justify-content:center;align-items:center;min-height:44px;
  padding:10px 20px;border-radius:28px;background:var(--action-red,#bd0e27);
@@ -64,18 +79,28 @@ html body .pd-export .pd-qr-actions a.pd-qr-add {color:#171c20;background:#d9dfe
 .pd-qr-actions a:hover {filter:brightness(1.1)}
 html body .pd-export .pd-qr-info .deck-text-link {color:#fff;text-decoration:underline;text-underline-offset:3px}
 body.deck-builder dialog.pd-qr-dialog {
- width:min(440px,94vw);max-height:92dvh;overflow:auto;padding:22px 24px 24px;
- margin:auto;border:1px solid #515960;border-radius:16px;background:#1e2328;color:white;
+ width:min(390px,94vw);max-height:92dvh;overflow:auto;padding:20px 22px;
+ margin:auto;border:0;border-top:4px solid var(--news-red);border-radius:6px;
+ background:var(--panel-stripes) #101113;color:white;
  box-shadow:0 18px 64px #000b;
 }
-.pd-qr-dialog::backdrop {background:#050708cf}
-body .pd-qr-dialog .site-close {position:absolute;top:10px;right:10px}
+body.deck-builder dialog.pd-qr-zoom {
+ width:min(480px,96vw,calc(96dvh - 42px));margin:auto;padding:42px 8px 8px;border:0;
+ border-radius:6px;background:var(--panel-stripes) #101113;cursor:zoom-out;
+}
+/* Whole pixels per QR module avoid uneven edges when a scanner reads the enlarged code. */
+html body .pd-qr-zoom img.pd-qr-image {
+ width:round(down,100%,var(--qr-grid));margin-inline:auto;
+}
+:is(.pd-qr-dialog,.pd-qr-zoom)::backdrop {background:#050708df}
+body :is(.pd-qr-dialog,.pd-qr-zoom) .site-close {position:absolute;top:6px;right:8px}
 body .pd-qr-dialog h2 {font:700 21px/1.3 var(--font-ui);margin:0 32px 20px 0;overflow-wrap:anywhere}
 .pd-qr-dialog .pd-export {flex-direction:column;text-align:center;gap:14px}
-html body .pd-qr-dialog .pd-export img.pd-qr-image {width:min(264px,100%)}
+body.deck-builder dialog.pd-qr-dialog .pd-qr-preview {width:180px}
+body .pd-qr-dialog .pd-qr-info h3 {justify-content:center}
 .pd-qr-dialog .pd-qr-actions {display:grid;grid-template-columns:1fr;gap:8px}
 .pd-qr-dialog .pd-qr-info {width:100%}
-.pd-qr-open:focus-visible,.pd-export a:focus-visible {outline:2px solid white;outline-offset:3px}
+.pd-qr-open:focus-visible,.pd-export :is(button,a):focus-visible {outline:2px solid white;outline-offset:3px}
 #share-menu a:not([hidden]) {display:block;padding:9px 0;color:white;text-align:center;text-decoration:underline}
 .pd-post {font-family:var(--font-ui);line-height:1.35}
 .pd-post .pd-intro {background:#0006;border-block:1px solid #ffffff26;padding:9px 30px 9px 18px;gap:16px;--sz:86px}
@@ -127,8 +152,6 @@ html body .pd-face img.pd-placeholder {display:block;width:74%;height:74%;margin
  body.deck-builder #deck-workspace #public-gallery .pd-qr-open {grid-area:3/1;justify-self:start;min-height:36px;padding:6px 12px;margin-top:4px}
  .pd-detail .pd-export {gap:16px}
  html body .pd-export .pd-qr-actions a {font-size:14px;padding:9px 13px}
- body.deck-builder #deck-workspace .deck-view-nav {width:100%;min-height:48px;padding:4px}
- body.deck-builder #deck-workspace .deck-view-nav a {padding:6px 2px;min-height:38px;font-size:13px}
  .deck-builder #deck-workspace:has(:is(#public-gallery,#shared-deck):not([hidden])) {padding:16px 14px 24px}
  .pd-tools {display:grid;grid-template-columns:minmax(0,1fr) 34%;gap:8px;margin-bottom:14px}
  .deck-builder #deck-workspace .pd-tools :is(input,select),body #deck-workspace a.pd-new {min-height:40px;padding:8px 11px;font-size:13px}
@@ -168,12 +191,27 @@ html body .pd-face img.pd-placeholder {display:block;width:74%;height:74%;margin
  .pd-tools {grid-template-columns:minmax(0,1fr) 38%}
 }
 
+@media(min-width:980px){
+ .pd-detail .pd-qr-info:has(.pd-qr-add) {
+  flex:1;display:grid;grid-template-columns:1fr auto;column-gap:22px;align-items:center;
+ }
+ .pd-detail .pd-qr-actions {grid-area:1/2;margin:0}
+ .pd-detail .pd-qr-tip {grid-area:2/2;text-align:center}
+}
 @media(max-width:640px){
- .pd-detail .pd-export {flex-direction:column;text-align:center;gap:12px}
- .pd-qr-actions {justify-content:center;gap:8px}
- .pd-detail .pd-qr-actions {display:grid;grid-template-columns:1fr 1fr}
- .pd-detail .pd-qr-info {width:100%}
+ .pd-detail .pd-export:has(.pd-qr-preview) {
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 14px;
+ }
+ .pd-detail .pd-qr-preview + .pd-qr-info {display:contents}
+ body.deck-builder #shared-deck .pd-detail .pd-qr-preview {width:clamp(96px,26vw,116px);grid-row:1/3}
+ body .pd-detail .pd-qr-info h3 {font-size:18px;align-self:end}
+ .pd-detail .pd-qr-status {align-self:start}
+ .pd-detail .pd-qr-actions:not(:empty) {grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 4px}
+ .pd-detail .pd-qr-tip {grid-column:1/-1;text-align:center}
  html body .pd-detail .pd-qr-actions a {font-size:13px;padding:8px 6px}
  body .pd-export .pd-qr-info p {font-size:13px}
  body.deck-builder dialog.pd-qr-dialog {padding:18px 16px}
+}
+@media(max-width:359px){
+ html body .pd-detail .pd-qr-actions a {font-size:12px;padding-inline:3px}
 }

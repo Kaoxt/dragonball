@@ -748,17 +748,30 @@
   .archive-dots button[aria-current=true]::after {background:white}
   .archive-tabs {
     display:flex;justify-content:center;overflow-x:auto;scrollbar-width:thin;
-    border:0;background:rgb(0 0 0 / 58%);
   }
   html[data-site-variant=v3] #forum-content .archive-tabs button {
-    flex:1 0 auto;padding:0 clamp(5px,1.5vw,20px);height:clamp(50px,6vw,66px);
+    flex:1 0 auto;padding:0 clamp(5px,1.5vw,20px);
+  }
+  html[data-site-variant=v3] #forum-content .archive-tabs,
+  html[data-site-variant=v3] body #deck-workspace .deck-view-nav {
+    background:#000;border:0;border-radius:0;box-shadow:none;
+  }
+  html[data-site-variant=v3] #forum-content .archive-tabs button,
+  html[data-site-variant=v3] body #deck-workspace .deck-view-nav a {
+    background:transparent;color:#f4f4f6;border:0;border-radius:0;box-shadow:none;
+    min-height:clamp(50px,6vw,66px);
     font:750 clamp(.75rem,3.72vw,1.15rem)/1.25 var(--font-ui),sans-serif;
     letter-spacing:0;text-transform:none;white-space:nowrap;
   }
-  html[data-site-variant=v3] #forum-content .archive-tabs button[aria-selected=true] {
+  html[data-site-variant=v3] #forum-content .archive-tabs button[aria-selected=true],
+  html[data-site-variant=v3] body #deck-workspace .deck-view-nav a[aria-current=page] {
     color:#ff4b64;box-shadow:inset 0 -4px var(--news-red);
   }
-  html[data-site-variant=v3] #forum-content .archive-tabs button:hover {background:#ffffff0d}
+  html[data-site-variant=v3] #forum-content .archive-tabs button:not([aria-selected=true]):hover,
+  html[data-site-variant=v3] body #deck-workspace .deck-view-nav a:not([aria-current=page]):hover {
+    color:#ff8798;
+  }
+  html[data-site-variant=v3] body #deck-workspace .deck-view-nav a:focus-visible,
   html[data-site-variant=v3] .home-page .news-archive :is(button,a,#news-results):focus-visible {
     outline:2px solid white;outline-offset:-2px;
   }

@@ -4,6 +4,6 @@ const accountAction=params.get('deck')||params.get('new')==='1'||params.get('imp
 if(view==='library'||view==='builder'||(!view&&accountAction)){
   await import('./decks.js?v=20261224-qr');
 }else{
-  const {showDirectory}=await import('./directory.js?v=20261224-qr');
+  const {showDirectory}=await import('./directory.js?v=20261224-tabs-qr');
   showDirectory(params);
 }
