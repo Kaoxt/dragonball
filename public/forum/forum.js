@@ -149,11 +149,11 @@
   }
   const postHtml=(post,d,kind)=>`<article class="forum-post" id="${kind}-${post.id}"><header class="forum-post-bar"><a class="forum-post-bar-author" href="/forums/#member/${encodeURIComponent(post.member_id)}">${esc(post.author)}</a><div class="forum-post-meta"><span>Posted ${date(post.created_at)}</span>${kind==='reply'&&post.hidden?'<span class="issue-badge">Hidden</span>':''}${postActions(post,d,kind)}</div></header><aside class="forum-post-author">${author(post,{avatarOnly:true})}<div class="forum-author-stats" data-author-stats="${esc(post.member_id)}">${stat('posts',post.post_count,'posts')}<span data-author-likes>${stat('likes',post.likes_received,'likes received')}</span></div>${roleBadge(post)}</aside><div class="forum-post-main">${kind==='topic'?`${d.isAdmin?`<section id="topic-management" class="forum-management" hidden><h3>Manage discussion</h3><form id="moderate-topic" class="issue-form"><label>Category<select name="categoryId">${options(d.categories,post.category_id)}</select></label><div class="forum-controls">${['pinned','locked','hidden'].map(k=>`<label><input type="checkbox" name="${k}" ${post[k]?'checked':''}>${k[0].toUpperCase()+k.slice(1)}</label>`).join('')}</div>${status}<button class="forum-management-save">Save changes</button></form></section>`:''}`:''}<div class="forum-rich">${rich(post.body)}</div>${kind==='topic'?`<div data-release-link>${releaseLink(post)}</div>`:''}<div data-edited-note>${editedNote(post,kind)}</div>${socialFooter(post,d,kind)}</div></article>`;
   const postUrl=(kind,id,topicId)=>location.origin+'/forums/topic/'+topicId+(kind==='reply'?'?reply='+id:'');
-  const quoteControls=(post,d,kind)=>!newsPage&&canReply(d)?`<div class="forum-quote-controls">
+  const quoteControls=(post,kind)=>`<div class="forum-quote-controls">
     <button type="button" data-multiquote="${kind}" data-id="${post.id}" aria-label="Select post by ${esc(post.author)} to quote" aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path class="quote-plus" d="M10 3v14M3 10h14"/><path class="quote-check" d="m3 10 4.5 4.5L17 5"/></g></svg></button>
-    <button type="button" data-quote="${kind}" data-id="${post.id}"><svg viewBox="0 0 20 16" width="15" height="12" fill="currentColor" aria-hidden="true"><path d="M8 1C3.6 2.6 1 5.7 1 10v4h7V7H5c.3-1.9 1.6-3.3 3.8-4.2Zm10 0c-4.4 1.6-7 4.7-7 9v4h7V7h-3c.3-1.9 1.6-3.3 3.8-4.2Z"/></svg> Quote</button></div>`:'';
+    <button type="button" data-quote="${kind}" data-id="${post.id}"><svg viewBox="0 0 20 16" width="15" height="12" fill="currentColor" aria-hidden="true"><path d="M8 1C3.6 2.6 1 5.7 1 10v4h7V7H5c.3-1.9 1.6-3.3 3.8-4.2Zm10 0c-4.4 1.6-7 4.7-7 9v4h7V7h-3c.3-1.9 1.6-3.3 3.8-4.2Z"/></svg> Quote</button></div>`;
   const likeButton=(post,d,kind)=>`<button type="button" class="forum-like" data-like="${kind}" data-id="${post.id}" aria-pressed="${!!post.liked}" ${!d.canPost||d.myMemberId===post.member_id?'disabled':''} title="${!d.authenticated?'Sign in to like posts':d.myMemberId===post.member_id?'Likes received on your post':'Like this post'}"><svg class="forum-like-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 10v10H3V10h4Zm0 0 4-8a3 3 0 0 1 3 3v4h5a2 2 0 0 1 2 2.4l-1.4 7A2 2 0 0 1 17.6 20H7"/></svg> <span data-like-label>${post.liked?'Liked':'Like'}</span> <span data-like-count>${post.like_count||0}</span></button>`;
-  const socialFooter=(post,d,kind)=>`<footer class="forum-post-footer">${quoteControls(post,d,kind)}${likeButton(post,d,kind)}</footer>`;
+  const socialFooter=(post,d,kind)=>`<footer class="forum-post-footer">${!newsPage&&canReply(d)?quoteControls(post,kind):''}${likeButton(post,d,kind)}</footer>`;
   function bindSocial(d){
     const find=(kind,id)=>kind==='topic'?d.topic:d.replies.find(r=>String(r.id)===String(id));
     root.querySelectorAll('[data-like]').forEach(b=>b.onclick=async()=>{b.disabled=true;try{const post=find(b.dataset.like,b.dataset.id),r=await api({},{action:'like',kind:b.dataset.like,id:post.id,liked:!post.liked});Object.assign(post,r);b.setAttribute('aria-pressed',String(r.liked));b.querySelector('[data-like-label]').textContent=r.liked?'Liked':'Like';b.querySelector('[data-like-count]').textContent=r.like_count;root.querySelectorAll('[data-author-stats]').forEach(stats=>{if(stats.dataset.authorStats===post.member_id)stats.querySelector('[data-author-likes]').innerHTML=stat('likes',r.likes_received,'likes received');});}catch(e){$('forum-error').textContent=e.message;}finally{b.disabled=false;}});
@@ -551,6 +551,7 @@
     const input=form.elements.body, tray=form.querySelector('.forum-multiquote-tray');
     const insert=tray.querySelector('[data-insert-quotes]'), cards=form.querySelector('.forum-quoted-posts');
     const status=form.querySelector('[data-status]');
+    const minLength=input.minLength;
     const message=(draft=input.value)=>[...included.values(),draft].filter(Boolean).join('\n\n');
     function updateSelection(){
       tray.hidden=!selected.size;
@@ -563,7 +564,7 @@
     function paintCards(){
       cards.innerHTML=[...included].map(([key,source])=>`<div class="forum-quoted-post">${rich(source)}
         <button type="button" data-remove-quote="${key}" aria-label="Remove quote">×</button></div>`).join('');
-      input.required=!included.size;input.minLength=included.size?0:2;
+      input.required=!included.size;input.minLength=included.size?0:minLength;
       updateSubmit();
     }
     function add(posts){
@@ -571,9 +572,10 @@
       const additions=new Map();
       for(const [key,{post,kind}] of posts){
         if(included.has(key))continue;
-        const url=postUrl(kind,post.id,d.topic.id).slice(location.origin.length);
         const name=post.author.replace(/[\[\]\r\n]/g,' ');
-        const header='> [On '+date(post.created_at)+', '+name+' wrote:]('+url+')';
+        const attribution='On '+date(post.created_at)+', '+name+' wrote:';
+        const header=kind==='message'?'> '+attribution:
+          '> ['+attribution+']('+postUrl(kind,post.id,d.topic.id).slice(location.origin.length)+')';
         additions.set(key,header+'\n'+post.body.split(/\r\n?|\n/).map(line=>'> '+line).join('\n'));
       }
       const combined=[...included.values(),...additions.values(),input.value].filter(Boolean).join('\n\n');
@@ -775,7 +777,7 @@
       if(!newsPage&&['messages','notifications'].includes(view)){
         await import('./inbox.js?v='+encodeURIComponent(pageKey || 'community'));
         if(current!==version)return;
-        applyLayout();await window.DragonInbox.render(root,view,params,()=>current===version);return;
+        applyLayout();await window.DragonInbox.render(root,view,params,()=>current===version,{bindQuoting,quoteControls});return;
       }
       // The public feed already contains the complete article. Show it while
       // the topic request checks for edits, deletion or a visibility change.
@@ -851,7 +853,15 @@
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshDiscussion?.();});
   window.addEventListener('pageshow',event=>{if(event.persisted)refreshDiscussion?.();});
   window.addEventListener('hashchange',locationChanged);window.addEventListener('popstate',locationChanged);
-  window.addEventListener('dragon:auth-signed-out',load);window.addEventListener('dragon:auth-signed-in',load);locationChanged();
+  function accountChanged(){
+    $('messenger')?.remove();
+    load();
+  }
+  window.addEventListener('dragon:session-member',event=>{
+    const messenger=$('messenger');
+    if(messenger&&messenger.dataset.owner!==event.detail)accountChanged();
+  });
+  window.addEventListener('dragon:auth-signed-out',accountChanged);window.addEventListener('dragon:auth-signed-in',accountChanged);locationChanged();
 })();
 
 

@@ -400,6 +400,10 @@ test('private messages require login, isolate conversations, and mark only recei
  const member=async who=>(await f.auth(who,'session')).data.user.memberId;
  const a=await member('alice'),b=await member('bob'),c=await member('charlie');
  assert.equal((await f.forum(null,null,{view:'messages'})).status,401);
+ for(const action of ['messageSend','messageOptions','messagesRead']){
+   const stale=await f.forum('alice',{action,expectedMemberId:c,member:b,body:'Stale tab',muted:true,through:1});
+   assert.equal(stale.status,409);
+ }
  const sent=await f.forum('alice',{action:'messageSend',member:b,body:'Private deck advice'});assert.equal(sent.status,201,JSON.stringify(sent));
  assert.equal((await f.forum('bob',null,{view:'alerts'})).data.messages,1);
  assert.equal((await f.forum('alice',null,{view:'messages'})).data.conversations[0].member_id,b);
@@ -415,6 +419,149 @@ test('private messages require login, isolate conversations, and mark only recei
  assert.equal((await f.forum('alice',{action:'messageSend',member:c,body:'Blocked'})).status,404);
  assert.equal((await f.forum('charlie',{action:'messageSend',member:a,body:'Blocked'})).status,403);
  assert.equal((await f.forum('alice',{action:'messageSend',member:b,body:'Bad origin'},{},'https://evil.test')).status,403);
+});
+test('private messages show public participant profiles and read times only for that conversation',async()=>{
+ const f=await fixture();await f.register('alice');await f.register('bob');
+ const alice=(await f.auth('alice','session')).data.user,bob=(await f.auth('bob','session')).data.user;
+ const a=alice.memberId,b=bob.memberId;
+ await f.auth('alice','profile',{displayName:'Alice Plays',avatarUrl:'https://example.com/alice.webp'});
+ f.env.DB.prepare('INSERT INTO account_avatars(user_id,id,updated_at) VALUES(?,?,?)').bind(bob.id,'bob-photo',new Date().toISOString()).run();
+ const thread=async()=>(await f.forum('bob',null,{view:'messages',member:a})).data;
+ const empty=await thread();
+ assert.equal(empty.latestId,null);
+ assert.equal(empty.myMemberId,b);
+ assert.deepEqual(empty.me,{member_id:b,author:'bob',avatar_color:'#842a40',avatar_url:'/api/avatars/bob-photo'});
+ assert.deepEqual(empty.member,{member_id:a,author:'Alice Plays',avatar_color:'#842a40',avatar_url:'https://example.com/alice.webp',banned:0});
+ const first=await f.forum('alice',{action:'messageSend',member:b,body:'First'});
+ const second=await f.forum('alice',{action:'messageSend',member:b,body:'Second'});
+ const inbox=(await f.forum('alice',null,{view:'messages'})).data;
+ assert.equal(inbox.myMemberId,a);
+ assert.equal(inbox.conversations[0].avatar_url,empty.me.avatar_url);
+ assert.equal(inbox.conversations[0].avatar_color,empty.me.avatar_color);
+ assert.equal((await thread()).latestId,second.data.id);
+ assert.deepEqual((await thread()).messages.map(row=>row.read_at),[null,null]);
+ await f.forum('bob',{action:'messagesRead',member:a,through:first.data.id});
+ const read=(await thread()).messages[0].read_at;
+ assert.ok(Number.isFinite(Date.parse(read)));
+ assert.deepEqual((await f.forum('alice',null,{view:'messages',member:b})).data.messages.map(row=>row.read_at),[read,null]);
+});
+
+test('message folders and mute persist per member without clearing unread counts or hiding other alerts',async()=>{
+ const f=await fixture();for(const name of ['alice','bob','carol'])await f.register(name);
+ const a=(await f.auth('alice','session')).data.user.memberId,b=(await f.auth('bob','session')).data.user.memberId;
+ const list=async(who,folder='inbox')=>(await f.forum(who,null,{view:'messages',folder})).data.conversations;
+ const alerts=async()=>(await f.forum('bob',null,{view:'alerts'})).data.messages;
+ const update=async data=>assert.equal((await f.forum('bob',{action:'messageOptions',member:a,...data})).status,200);
+ await f.forum('alice',{action:'messageSend',member:b,body:'Hello Bob'});
+ await f.forum('carol',{action:'messageSend',member:b,body:'From Carol'});
+ assert.equal(await alerts(),2);
+ await update({folder:'new'});await update({muted:true});
+ await f.forum('alice',{action:'messageSend',member:b,body:'Still muted'});
+ assert.equal(await alerts(),1);
+ assert.deepEqual((await list('bob')).map(r=>r.author),['carol']);
+ assert.deepEqual((await list('bob','all')).map(r=>r.body),['Still muted','From Carol']);
+ await f.auth('phone','login',{username:'bob',password:'My private password 123!'});
+ const [moved]=await list('phone','new');
+ assert.deepEqual([moved.member_id,moved.folder,moved.muted,moved.unread],[a,'new',true,2]);
+ const [other]=await list('alice');
+ assert.deepEqual([other.member_id,other.folder,other.muted,other.unread],[b,'inbox',false,0]);
+ await update({folder:'drafts'});
+ const thread=(await f.forum('bob',null,{view:'messages',member:a})).data;
+ assert.deepEqual([thread.folder,thread.muted],['drafts',true]);
+ assert.equal((await list('bob','new')).length,0);
+ await update({muted:false});
+ assert.equal(await alerts(),3);
+ assert.equal((await list('bob','drafts'))[0].muted,false);
+ await update({folder:'inbox'});
+ assert.equal((await f.forum('bob',null,{view:'messages'})).data.conversations.length,2);
+});
+
+test('deleting a conversation hides only my history through the selected message, even with a newer reply',async()=>{
+ const f=await fixture();await f.register('alice');await f.register('bob');
+ const a=(await f.auth('alice','session')).data.user.memberId,b=(await f.auth('bob','session')).data.user.memberId;
+ const update=data=>f.forum('bob',{action:'messageOptions',member:a,...data});
+ const send=async body=>(await f.forum('alice',{action:'messageSend',member:b,body})).data.id;
+ const thread=async params=>(await f.forum('bob',null,{view:'messages',member:a,...params})).data;
+ const all=async()=>(await f.forum('bob',null,{view:'messages',folder:'all'})).data.conversations;
+ const alerts=async()=>(await f.forum('bob',null,{view:'alerts'})).data.messages;
+ const first=await send('Original');
+ const sent=(await f.forum('bob',{action:'messageSend',member:a,body:'Reply'})).data.id;
+ await update({folder:'drafts'});await update({muted:true});
+ assert.equal((await thread({before:sent})).latestId,sent);
+ const raced=await send('Arrived during confirmation');
+ assert.equal((await update({deleteThrough:sent})).status,200);
+ assert.equal(await alerts(),1);
+ const [visible]=await all();
+ assert.deepEqual([visible.id,visible.unread,visible.folder,visible.muted],[raced,1,'inbox',false]);
+ assert.deepEqual((await thread()).messages.map(m=>m.id),[raced]);
+ assert.deepEqual((await thread({before:raced})).messages,[]);
+ assert.equal((await update({deleteThrough:first})).status,404);
+ assert.equal((await update({deleteThrough:raced})).status,200);
+ assert.deepEqual(await all(),[]);
+ assert.equal((await thread()).latestId,null);
+ assert.equal(await alerts(),0);
+ const next=await send('Fresh start');
+ assert.deepEqual((await thread()).messages.map(m=>m.id),[next]);
+ assert.equal((await all())[0].unread,1);
+ await f.forum('bob',{action:'messagesRead',member:a,through:next});
+ assert.equal(await alerts(),0);
+ const theirs=(await f.forum('alice',null,{view:'messages',member:b})).data.messages;
+ assert.deepEqual(theirs.map(m=>m.id),[first,sent,raced,next]);
+ assert.deepEqual(theirs.map(m=>!!m.read_at),[false,false,false,true]);
+});
+
+test('message pages apply folder and deletion filters before limiting results',async()=>{
+ const f=await fixture(),db=f.env.DB;await f.register('alice');
+ const a=(await f.auth('alice','session')).data.user.memberId;
+ const send=peer=>db.prepare("INSERT INTO forum_messages(sender_id,recipient_id,body,created_at) VALUES(?,?,'Hello','2026-12-24')").bind(peer,a).run().meta.last_row_id;
+ for(let i=0;i<51;i++){
+  const peer='peer-'+i;
+  db.prepare("INSERT INTO forum_members(id,user_id,author,created_at) VALUES(?,?,?,'2026-12-24')").bind(peer,peer,peer).run();
+  send(peer);
+ }
+ const messages=async params=>(await f.forum('alice',null,{view:'messages',...params})).data;
+ const member='peer-50';
+ const update=data=>f.forum('alice',{action:'messageOptions',member,...data});
+ assert.equal((await messages()).hasMore,true);
+ assert.equal((await messages({page:2})).conversations[0].member_id,'peer-0');
+ await update({folder:'new'});
+ const inbox=await messages();
+ assert.equal(inbox.conversations.length,50);
+ assert.equal(inbox.hasMore,false);
+ assert.equal((await messages({folder:'all'})).hasMore,true);
+ const ids=Array.from({length:51},()=>send(member));
+ const latest=await messages({member});
+ assert.equal(latest.hasMore,true);
+ assert.deepEqual(latest.messages.map(m=>m.id),ids.slice(1));
+ const older=await messages({member,before:latest.messages[0].id});
+ assert.equal(older.latestId,ids.at(-1));
+ assert.equal(older.messages.length,2);
+ await update({deleteThrough:ids[0]});
+ assert.equal((await messages({member})).hasMore,false);
+ assert.deepEqual((await messages({member,before:ids[1]})).messages,[]);
+});
+
+test('message options require a same-origin active participant and a valid operation and cutoff',async()=>{
+ const f=await fixture();for(const name of ['alice','bob','carol'])await f.register(name);
+ const a=(await f.auth('alice','session')).data.user.memberId,b=(await f.auth('bob','session')).data.user.memberId;
+ const first=(await f.forum('alice',{action:'messageSend',member:b,body:'Hello'})).data.id;
+ const c=(await f.auth('carol','session')).data.user.memberId;
+ const unrelated=(await f.forum('alice',{action:'messageSend',member:c,body:'Different recipient'})).data.id;
+ const update=(who,data,origin)=>f.forum(who,{action:'messageOptions',member:a,...data},{},origin);
+ assert.equal((await update(null,{muted:true})).status,401);
+ assert.equal((await update('bob',{muted:true},'https://evil.test')).status,403);
+ assert.equal((await update('bob',{member:c,muted:true})).status,404);
+ assert.equal((await update('bob',{deleteThrough:unrelated})).status,404);
+ assert.equal((await update('carol',{deleteThrough:first})).status,404);
+ for(const data of [{},{folder:'all'},{folder:'bogus'},{muted:1},{folder:'new',muted:false},{deleteThrough:0},{deleteThrough:1.5},{deleteThrough:'1'},{member:b,muted:true}]){
+  assert.equal((await update('bob',data)).status,400);
+ }
+ assert.equal((await f.forum('bob',null,{view:'messages',folder:'bogus'})).status,400);
+ assert.equal((await f.forum('bob',null,{view:'messages',member:a,before:-1})).status,400);
+ assert.equal((await f.forum('bob',null,{view:'alerts'})).data.messages,1);
+ f.env.DB.prepare('UPDATE forum_members SET banned=1 WHERE id=?').bind(b).run();
+ assert.equal((await update('bob',{deleteThrough:first})).status,403);
+ assert.equal((await f.forum('bob',null,{view:'messages',member:a})).status,403);
 });
 test('following a forum notifies members of new topics and respects read state and unfollow',async()=>{
  const f=await fixture();
