@@ -48,6 +48,8 @@ export async function plan(root, previous) {
   const assets = {fetch: async () => new Response(shell, {headers:{'content-type':'text/html'}})};
   const routes = new Set(['/cards/']);
   for (const card of catalog) {
+    if (changed.has('/assets/cards/restored/' + card.id + '.webp') ||
+        changed.has('/assets/cards/restored/downloads/' + card.id + '.webp')) routes.add(cardPath(card));
     for (const address of [card.image, card.downloadImage].filter(Boolean)) {
       const url = new URL(address, origin);
       if (url.origin !== origin || !changed.has(url.pathname)) continue;

@@ -4,7 +4,7 @@ The source repository contains many gigabytes of native card sources, historical
 
 ## Source and production
 
-`main` remains the complete, authoritative source repository. Do not delete card artwork, native SVGs, audit evidence, or rewrite its history. The source Worker still serves local card files when no `CARD_ASSETS` binding exists, so source development and the current production deployment remain compatible during rollout.
+`main` holds the code, card data, templates, historical artwork and release records. Keep the existing files and history intact. New Restored Score images go directly to private R2. The source Worker still serves local files when no `CARD_ASSETS` binding exists.
 
 `cloudflare-production` is generated from a verified source commit. It contains the site code, non-card public files, runtime tests and two matching image manifests. It excludes `public/assets/cards/` and production/editing archives. Its initial parent is the repository's original README-only commit, not `main`; subsequent releases append only small production commits. Never merge `main` into this branch.
 
@@ -46,11 +46,33 @@ The public release-version.json identifies both the site update and the source o
 
 Report an update as **finished** only after verifying the requested result on its public page. For an interactive change, exercise the changed behavior there. Report an earlier stage as committed, deploying or awaiting live verification. Include the page and what was checked.
 
+## Publish a Restored Score batch
+
+1. Save the originals, editable masters, approved renders and verification evidence in the private Dragon Ball OCG Drive archive. Keep the working folder outside Git. Use the same proof format as `tools/card-corrections/restored-score-saiyan-101-200/manifest.json`. Each record in `cards` needs a catalog `id`, plus `display` and `download` records with `sha256`, `bytes`, `width`, `height` and `lossless`. Verify the decoded pixels against the approved renders during artwork review.
+2. Place each lossless preview at `exports/<id>.webp` (1060 × 1484) and its lossless print file at `exports/downloads/<id>.webp` (2500 × 3500). Run the dry run from the repository root.
+
+   ```sh
+   node tools/deployment/upload-restored.mjs --dry-run ../batch/manifest.json ../batch/exports
+   ```
+
+3. Supply `CLOUDFLARE_API_TOKEN` through the publishing environment's secret manager. Use a token with read and write access for the card bucket only. The Cloudflare build has separate credentials. Keep tokens out of commands, chat, Drive archives, source files and logs.
+
+   ```sh
+   node tools/deployment/upload-restored.mjs --upload ../batch/manifest.json ../batch/exports
+   ```
+
+4. Review the diff of `tools/deployment/restored-score.json` and any account help text about set coverage. Commit the registry with the normal reviewed site changes. New WebPs under the local restored folder are ignored. Existing tracked exports for Saiyan Saga #1–200 stay in Git and must match the registry exactly. The uploader refuses to overwrite a registered card with different bytes.
+5. Check the public release marker and both URLs for each changed card after deployment. Verify the gallery, enlarged view and download with the saved Restored Score preference. The packaged viewer includes the additional IDs, so use the built package when testing new restorations. The source viewer alone includes the original 200.
+
+The upload command checks the whole batch before writing, skips existing objects and reads each object back. It saves the registry atomically after both files for every card pass. Retry the same command after an interruption. Uploading alone leaves the site unchanged. For previously published cards, `--adopt-live ../batch/manifest.json` checks the two public files against the approved hashes without writing to R2.
+
+Registry changes can reuse the previous Git artwork audit. Packaging reads the registry from the exact source commit and validates all pairs against the catalog and any overlapping Git exports. The Cloudflare build reads new and changed objects directly from R2 and checks the SHA-256, length, WebP format and dimensions before activating the release. It records the verified digest and size by URL in the R2 checkpoint. A missing or damaged new object stops deployment. Subsequent builds can skip unchanged immutable objects. Roll back with the previous reviewed registry and retained R2 keys.
+
 ## Image storage
 
 The private R2 bucket is `dragonball-card-assets`, bound as `CARD_ASSETS`. Every original `/assets/cards/...webp` and `/assets/cards/downloads/...webp` URL is preserved. Content-addressed keys use the complete SHA-256 of the exact original bytes. No resizing, recompression or native-source changes occur.
 
-The deployment script fetches missing images from the immutable source commit in this public repository, verifies SHA-256 and size, uploads them, then verifies R2's single-part MD5 ETag or reads the object back to check SHA-256. It checkpoints each batch and never deletes stored objects. Subsequent releases transfer only images not already recorded as verified. Preserve this bucket and its `_migration/verified-v1.json` checkpoint; do not manually alter immutable objects. If objects are manually removed, remove the corresponding receipt entries before deployment so they upload again.
+For legacy images outside the registry, the deployment script fetches missing files from the pinned Git commit. It verifies SHA-256 and size before upload and checks R2's single-part MD5 ETag or reads the object back to check SHA-256. It checkpoints each batch and retains the stored objects. Preserve the bucket and its `_migration/verified-v1.json` checkpoint. If an object is lost, restore the exact approved bytes and verify them before the next release.
 
 The first migration transfers approximately 5.4 GB. It may need more than one build: after 14 minutes it fails safely with a retry instruction, retaining verified progress. Wrangler deployment runs only after the entire image manifest is ready. No production code is replaced after a partial or failed transfer. The REST API client is rate-limited and retries transient failures; credentials are never written into the package or logs.
 

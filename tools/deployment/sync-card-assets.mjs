@@ -4,20 +4,87 @@ import { pathToFileURL } from 'node:url';
 
 const hash = (bytes, algorithm = 'sha256') => createHash(algorithm).update(bytes).digest('hex');
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+const restoredPath = /^\/assets\/cards\/restored\/(downloads\/)?([A-Za-z0-9_-]+\.webp)$/;
+
+function validDigest(asset) {
+  return typeof asset?.sha256 === 'string' && /^[a-f0-9]{64}$/.test(asset.sha256) &&
+    Number.isSafeInteger(asset.size) && asset.size > 0 && asset.size <= 25 * 1024 * 1024;
+}
+
 export function validateManifest(manifest) {
-  if (manifest.schema !== 1 || !/^[a-f0-9]{40}$/.test(manifest.sourceCommit) ||
+  if (manifest?.schema !== 1 || !/^[a-f0-9]{40}$/.test(manifest.sourceCommit) ||
       manifest.repository !== 'Kaoxt/dragonball' || !manifest.assets || !Object.keys(manifest.assets).length) {
     throw new Error('Invalid release manifest');
   }
+  const sizes = new Map();
   for (const [path, asset] of Object.entries(manifest.assets)) {
     if (!/^\/assets\/cards\/(?:[A-Za-z0-9_-]+\/)*[A-Za-z0-9_.-]+\.webp$/.test(path) ||
         path.split('/').some(s => s === '.' || s === '..') ||
-        !/^[a-f0-9]{64}$/.test(asset.sha256) || asset.key !== `sha256/${asset.sha256}.webp` ||
-        !Number.isSafeInteger(asset.size) || asset.size <= 0 || asset.size > 25 * 1024 * 1024) {
+        !validDigest(asset) || asset.key !== `sha256/${asset.sha256}.webp` ||
+        (sizes.has(asset.sha256) && sizes.get(asset.sha256) !== asset.size)) {
       throw new Error(`Invalid card asset: ${path}`);
+    }
+    sizes.set(asset.sha256, asset.size);
+  }
+  // Only explicitly listed pairs come from R2. Older restored files remain Git-backed.
+  if (manifest.restored !== undefined) {
+    if (!Array.isArray(manifest.restored)) throw new Error('Invalid restored image list');
+    const paths = new Set(manifest.restored);
+    if (paths.size !== manifest.restored.length) throw new Error('Duplicate restored image path');
+    for (const path of paths) {
+      const match = typeof path === 'string' && restoredPath.exec(path);
+      if (!match || !Object.hasOwn(manifest.assets, path)) throw new Error('Invalid restored image path');
+      const companion = '/assets/cards/restored/' + (match[1] ? '' : 'downloads/') + match[2];
+      if (!paths.has(companion)) throw new Error(`Missing restored image pair: ${path}`);
     }
   }
   return manifest;
+}
+
+// Walk the actual RIFF chunks. Metadata can contain arbitrary bytes, including
+// the string "VP8L", and an extended canvas can disagree with the image itself.
+export function verifyRestoredImage(path, bytes, asset) {
+  const match = typeof path === 'string' && restoredPath.exec(path);
+  if (!match || !validDigest(asset) ||
+      (asset.key !== undefined && asset.key !== `sha256/${asset.sha256}.webp`)) {
+    throw new Error(`Invalid restored image: ${path}`);
+  }
+  if (!(bytes instanceof Uint8Array) || bytes.length !== asset.size || hash(bytes) !== asset.sha256) {
+    throw new Error(`Restored image checksum mismatch: ${path}`);
+  }
+  const data = Buffer.isBuffer(bytes) ? bytes : Buffer.from(bytes);
+  const [width, height] = match[1] ? [2500, 3500] : [1060, 1484];
+  const invalid = () => { throw new Error(`Expected a lossless ${width}x${height} WebP: ${path}`); };
+  if (data.length < 12 || data.toString('latin1', 0, 4) !== 'RIFF' ||
+      data.readUInt32LE(4) !== data.length - 8 || data.toString('latin1', 8, 12) !== 'WEBP') invalid();
+  let image = false;
+  let flags = 0;
+  for (let offset = 12; offset < data.length;) {
+    if (offset + 8 > data.length) invalid();
+    const kind = data.toString('latin1', offset, offset + 4);
+    const size = data.readUInt32LE(offset + 4);
+    const start = offset + 8;
+    const end = start + size;
+    if (end > data.length || ((size & 1) && data[end] !== 0)) invalid();
+    if (kind === 'VP8X') {
+      // Only static WebP with optional ICC, alpha, EXIF or XMP flags.
+      if (offset !== 12 || size !== 10 || (data.readUInt32LE(start) & ~0x3c) ||
+          data.readUIntLE(start + 4, 3) + 1 !== width || data.readUIntLE(start + 7, 3) + 1 !== height) invalid();
+      flags = data[start] & 0x2c;
+    } else if (kind === 'VP8L') {
+      if (image || size <= 5 || data[start] !== 0x2f || (flags & 0x20)) invalid();
+      const bits = data.readUInt32LE(start + 1);
+      if ((bits >>> 29) !== 0 || (bits & 0x3fff) + 1 !== width || ((bits >>> 14) & 0x3fff) + 1 !== height) invalid();
+      image = true;
+    } else {
+      const flag = kind === 'ICCP' ? 0x20 : kind === 'EXIF' ? 0x08 : kind === 'XMP ' ? 0x04 : 0;
+      if (!(flags & flag) || (kind === 'ICCP' ? image : !image)) invalid();
+      flags &= ~flag;
+    }
+    offset = end + (size & 1);
+  }
+  if (!image || flags) invalid();
+  return asset;
 }
 
 // Only publish after upload bytes have been checked. Existing verified objects are immutable.
@@ -25,14 +92,37 @@ export async function syncAssets(manifest, storage, download, {
   concurrency = 6, budgetMs = 14 * 60 * 1000, log = console.log,
 } = {}) {
   validateManifest(manifest);
+  if (!Number.isSafeInteger(concurrency) || concurrency < 1) throw new Error('Invalid transfer concurrency');
   const started = Date.now();
   const receiptKey = '_migration/verified-v1.json';
   const saved = await storage.get(receiptKey);
   const receipt = saved ? JSON.parse(Buffer.from(saved).toString('utf8')) : { schema: 1, verified: {} };
-  if (receipt.schema !== 1 || !receipt.verified || typeof receipt.verified !== 'object') throw new Error('Invalid R2 checkpoint');
-  const unique = new Map(Object.entries(manifest.assets).map(([path, asset]) => [asset.key, { path, ...asset }]));
-  const pending = [...unique.values()].filter(a => receipt.verified[a.sha256] !== a.size);
-  log(`Card storage: ${unique.size - pending.length}/${unique.size} objects already verified; ${pending.length} to upload.`);
+  const isMap = value => value && typeof value === 'object' && !Array.isArray(value);
+  if (receipt?.schema !== 1 || !isMap(receipt.verified) ||
+      (receipt.restored !== undefined && !isMap(receipt.restored))) throw new Error('Invalid R2 checkpoint');
+  // Keep just the current digest for each restored URL. A rollback or re-add
+  // must read R2 again, even if its digest was once uploaded by Git migration.
+  const restored = new Set(manifest.restored);
+  const checked = receipt.restored ??= {};
+  let removed = false;
+  for (const path of Object.keys(checked)) {
+    const asset = manifest.assets[path];
+    if (!restored.has(path) || checked[path]?.sha256 !== asset.sha256 || checked[path]?.size !== asset.size) {
+      delete checked[path];
+      removed = true;
+    }
+  }
+  const unique = new Map();
+  for (const [path, asset] of Object.entries(manifest.assets)) {
+    if (!unique.has(asset.key)) unique.set(asset.key, { path, asset, restoredPaths: [] });
+    if (restored.has(path)) unique.get(asset.key).restoredPaths.push(path);
+  }
+  // A key shared with a Git alias is still read-only if any path is R2-only.
+  const pending = [...unique.values()].filter(({asset, restoredPaths}) => restoredPaths.length
+    ? restoredPaths.some(path => !Object.hasOwn(checked, path))
+    : receipt.verified[asset.sha256] !== asset.size);
+  log(`Card storage: ${unique.size - pending.length}/${unique.size} objects already verified; ${pending.length} to check.`);
+  if (removed && !pending.length) await storage.put(receiptKey, Buffer.from(JSON.stringify(receipt)), 'application/json');
   let completed = 0;
   for (let i = 0; i < pending.length; i += 24) {
     if (Date.now() - started >= budgetMs) throw new Error('Image migration checkpoint saved. Retry this build to resume; production has not changed.');
@@ -41,15 +131,23 @@ export async function syncAssets(manifest, storage, download, {
     let failure;
     await Promise.all(Array.from({ length: concurrency }, async () => {
       while (next < batch.length) {
-        const asset = batch[next++];
+        const { path, asset, restoredPaths } = batch[next++];
         try {
-          const bytes = Buffer.from(await download(asset.path));
-          if (bytes.length !== asset.size || hash(bytes) !== asset.sha256) throw new Error(`Source checksum mismatch: ${asset.path}`);
+          if (restoredPaths.length) {
+            const bytes = await storage.get(asset.key);
+            if (!bytes) throw new Error(`Missing restored image in R2: ${restoredPaths[0]}`);
+            for (const url of restoredPaths) verifyRestoredImage(url, bytes, asset);
+            for (const url of restoredPaths) checked[url] = { sha256: asset.sha256, size: asset.size };
+            completed++;
+            continue;
+          }
+          const bytes = Buffer.from(await download(path));
+          if (bytes.length !== asset.size || hash(bytes) !== asset.sha256) throw new Error(`Source checksum mismatch: ${path}`);
           const uploaded = await storage.put(asset.key, bytes, 'image/webp');
           // Single-part R2 object ETags are MD5. Fall back to a read-back if absent.
           if (uploaded?.etag?.replaceAll('"', '') !== hash(bytes, 'md5')) {
             const check = await storage.get(asset.key);
-            if (!check || hash(check) !== asset.sha256) throw new Error(`R2 checksum mismatch: ${asset.path}`);
+            if (!check || hash(check) !== asset.sha256) throw new Error(`R2 checksum mismatch: ${path}`);
           }
           receipt.verified[asset.sha256] = asset.size;
           completed++;

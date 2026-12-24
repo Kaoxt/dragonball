@@ -6,6 +6,8 @@ import { dirname, join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { packageRelease } from '../tools/deployment/package-release.mjs';
+import './upload-restored.test.mjs';
+import { registryPath, restoredAssets } from '../tools/deployment/restored-score.mjs';
 import { checkPackageSize } from '../tools/deployment/package-size.mjs';
 import { auditFingerprint, isSiteFile, nodeTests, readArtworkTests, recoverProductionAudit, releasePlan, saveAudit, siteTests, sourceRecords, validateAudit, withVerifiedImages } from '../tools/deployment/site-release.mjs';
 
@@ -195,6 +197,68 @@ test('image membership and Git blob checks reject incomplete or mismatched audit
     const audit = structuredClone(f.audit); mutate(audit);
     assert.throws(() => validateAudit(audit, records));
   }
+});
+
+test('R2 additions preserve the audited Git inventory and publish both resolutions without a Git image', async t => {
+  const f = await fixture(t);
+  const id = 'saiyan-201-test';
+  const pair = { id, display: { sha256: '1'.repeat(64), size: 101 }, download: { sha256: '2'.repeat(64), size: 202 } };
+  const later = { id: 'frieza-125-test', display: { sha256: '3'.repeat(64), size: 303 }, download: { sha256: '4'.repeat(64), size: 404 } };
+  const catalog = [pair, later].map(({id}) => ({id, image: '/assets/cards/a.webp', downloadImage: '/assets/cards/downloads/a.webp'}));
+  await f.write('public/cards/catalog.js', 'export const catalog = ' + JSON.stringify(catalog) + ';');
+  await f.write('public/cards/card-view.js', 'const extraRestorations=new Set([]);');
+  const register = cards => f.write(registryPath, JSON.stringify({ schema: 1, cards }));
+  await register([pair]);
+  const first = join(f.directory, 'first');
+  await packageRelease(f.root, first, f.commit());
+  const path = 'deployment/card-assets.json';
+  const audit = await saveAudit(f.root, join(first, path), f.auditPath);
+  assert.deepEqual(audit.manifest.assets, f.audit.manifest.assets);
+  assert.equal(audit.manifest.restored, undefined);
+  const branch = f.git('branch', '--show-current');
+  f.git('switch', '-c', 'deployed');
+  await f.write(path, await readFile(join(first, path)));
+  await f.write('public/release-version.json', await readFile(join(first, 'public/release-version.json')));
+  const deployed = f.commit();
+  f.git('switch', branch);
+  await register([pair, later]);
+  const source = f.commit();
+  assert.equal((await releasePlan(f.root, f.auditPath)).mode, 'site');
+  const recovered = join(f.directory, 'recovered.json');
+  assert.equal(await recoverProductionAudit(f.root, deployed, recovered), true);
+  assert.deepEqual(JSON.parse(await readFile(recovered)), audit);
+  const additions = restoredAssets({ schema: 1, cards: [pair, later] });
+  await withVerifiedImages(f.root, audit, async () => {
+    const images = JSON.parse(await readFile(join(f.root, path)));
+    assert.deepEqual(images.assets, { ...audit.manifest.assets, ...additions });
+  });
+  // An uncommitted registry must not enter the package.
+  await register([pair]);
+  const output = join(f.directory, 'second');
+  await packageRelease(f.root, output, source, { audit });
+  const release = JSON.parse(await readFile(join(output, path)));
+  assert.deepEqual(release.assets, { ...audit.manifest.assets, ...additions });
+  assert.deepEqual(release.restored, Object.keys(additions));
+  assert.equal(await readFile(join(output, 'public/cards/card-view.js'), 'utf8'),
+    'const extraRestorations=new Set(' + JSON.stringify([id, later.id]) + ');');
+  await assert.rejects(readFile(join(output, 'public/assets/cards/restored/' + id + '.webp')), { code: 'ENOENT' });
+  release.assets[release.restored[0]].size++;
+  await f.write(path, JSON.stringify(release));
+  await assert.rejects(saveAudit(f.root, join(f.root, path), recovered), /differs/);
+});
+
+test('the restored registry rejects unsafe, incomplete, unknown and conflicting images', async t => {
+  const f = await fixture(t);
+  const row = { id: 'example', display: { sha256: '1'.repeat(64), size: 123 }, download: { sha256: '2'.repeat(64), size: 345 } };
+  for (const cards of [[row, row], [{ ...row, id: '../bad' }], [{ ...row, download: null }],
+    [{ ...row, key: 'unrelated' }], [{ ...row, display: { ...row.display, size: 0 } }]]) {
+    assert.throws(() => restoredAssets({ schema: 1, cards }));
+  }
+  await f.write(registryPath, JSON.stringify({ schema: 1, cards: [row] }));
+  await assert.rejects(packageRelease(f.root, join(f.directory, 'unknown'), f.commit()), /Unrecognized/);
+  await f.write('public/cards/catalog.js', 'export const catalog = [{"id":"example","image":"a","downloadImage":"b"}];');
+  await f.write('public/assets/cards/restored/example.webp', 'unverified changes');
+  await assert.rejects(packageRelease(f.root, join(f.directory, 'collision'), f.commit()), /differs from audited Git image/);
 });
 
 test('valid image reuse still rejects dirty runtime files and incorrect source certification', async t => {

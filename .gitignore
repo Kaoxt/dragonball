@@ -5,6 +5,9 @@ node_modules/
 test-results/
 playwright-report/
 
+# Future Restored Score exports go directly to private R2.
+/public/assets/cards/restored/
+
 # Native card renderer caches
 __pycache__/
 *.pyc

@@ -5,6 +5,7 @@ import { dirname, join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { validateManifest } from './sync-card-assets.mjs';
+import { addRestored, gitManifest, readRestored, registryPath } from './restored-score.mjs';
 
 const git = (root, args) => execFileSync('git', args, { cwd: root, encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 });
 const digest = value => createHash('sha256').update(value).digest('hex');
@@ -26,6 +27,7 @@ const arenaPresentationSpecs = new Set([
 ]);
 
 export function isSiteFile(path) {
+  if (path === registryPath) return true;
   if (siteRegressionTests.has(path) || arenaPresentationSpecs.has(path)) return true;
   if (path === 'public/arena/battle-numerals.ttf' || /^public\/arena\/portrait-(?:dots|paint)\.svg$/.test(path)) return true;
   if (/^public\/arena\/portraits\/[a-z0-9-]+\.webp$/.test(path)) return true;
@@ -61,6 +63,8 @@ export function auditFingerprint(records) {
     if (isSiteRecord(record)) {
       // Test content runs afresh. Adding or losing a suite still changes the proof.
       if (record.path.startsWith('tests/')) inputs.push(`ui-test\t${record.path}\0`);
+      // The registry is independently checked against Git, the catalog and R2.
+      if (record.path === registryPath) inputs.push(`registry\t${record.path}\0`);
     } else {
       inputs.push(`${record.mode} ${record.type} ${record.oid}\t${record.path}\0`);
     }
@@ -73,6 +77,7 @@ export function validateAudit(audit, records) {
       audit.inputHash !== auditFingerprint(records) || !audit.cardBlobs ||
       audit.manifest?.sourceCommit !== audit.sourceCommit) throw new Error('Artwork audit does not match the current inputs');
   validateManifest(audit.manifest);
+  if (audit.manifest.restored) throw new Error('Reusable artwork audits must contain only Git images');
   const cards = records.filter(r => r.path.startsWith('public/assets/cards/'));
   if (!cards.length || Object.keys(audit.cardBlobs).length !== cards.length ||
       Object.keys(audit.manifest.assets).length !== cards.length) throw new Error('Artwork audit has an incomplete image manifest');
@@ -102,7 +107,8 @@ async function writeAudit(audit, output) {
 
 export async function saveAudit(root, manifestPath, output) {
   const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
-  return writeAudit(makeAudit(manifest, sourceRecords(root)), output);
+  const source = sourceRecords(root);
+  return writeAudit(makeAudit(gitManifest(root, source.records, manifest), source), output);
 }
 
 function fetchSourceIfMissing(root, source) {
@@ -124,7 +130,7 @@ export async function recoverProductionAudit(root, production, output) {
   const audited = sourceRecords(root, marker.cardSource);
   const current = sourceRecords(root);
   if (auditFingerprint(audited.records) !== auditFingerprint(current.records)) return false;
-  const audit = makeAudit(manifest, audited);
+  const audit = makeAudit(gitManifest(root, audited.records, manifest), audited);
   validateAudit(audit, current.records);
   await writeAudit(audit, output);
   return true;
@@ -227,13 +233,15 @@ export function siteTests(script, artworkTests, mode = 'batch') {
 
 export async function withVerifiedImages(root, audit, run) {
   if (!audit) return run();
-  validateAudit(audit, sourceRecords(root).records);
+  const { records } = sourceRecords(root);
+  validateAudit(audit, records);
+  const manifest = validateManifest(addRestored(audit.manifest, readRestored(root, records)));
   // Existing game tests already verify images through this production manifest.
   // Expose the verified list temporarily without changing tracked source files.
   const directory = resolve(root, 'deployment');
   const path = resolve(directory, 'card-assets.json');
   await mkdir(directory, { recursive: true });
-  await writeFile(path, JSON.stringify(audit.manifest) + '\n', { flag: 'wx' });
+  await writeFile(path, JSON.stringify(manifest) + '\n', { flag: 'wx' });
   try { return await run(); }
   finally {
     await unlink(path);
