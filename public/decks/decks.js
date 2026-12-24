@@ -33,7 +33,6 @@ function lockBuilder(){syncBlocked=true;syncDirty=false;clearTimeout(syncTimer);
 window.addEventListener('dragon:auth-signed-out',lockBuilder);
 const response=await (window.DragonNetwork?.fetch || fetch)('/api/decks',{credentials:'same-origin',cache:'no-store'});
 if(response.status===401){
- if(!location.search){location.replace('/decks/?view=public');return;}
  lockBuilder();return;
 }
 if(syncBlocked)return;
@@ -100,9 +99,9 @@ function showView(view,updateURL=true){
  }
  closeMenus();
  $('deck-gallery').hidden=view!=='library';$('builder-view').hidden=view!=='builder';
- for(const name of ['library','builder'])$(name+'-tab').setAttribute('aria-current',name===view?'page':'false');
+ for(const name of ['public','library','builder'])$(name+'-tab').setAttribute('aria-current',name===view?'page':'false');
  document.title=(view==='library'?'My Decks':deck.name||'Untitled deck')+' | Dragon Ball OCG';
- if(updateURL){const url=view==='library'?'/decks/':'/decks/?view=builder&deck='+encodeURIComponent(deck.id);history.pushState(null,'',url);window.scrollTo(0,0);}
+ if(updateURL){const url=view==='library'?'/decks/?view=library':'/decks/?view=builder&deck='+encodeURIComponent(deck.id);history.pushState(null,'',url);window.scrollTo(0,0);}
  if(view==='library')library();
 }
 function selectDeck(next){deck=next;renderDeck();renderCounts();}
