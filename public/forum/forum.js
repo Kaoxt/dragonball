@@ -514,6 +514,17 @@
         <div class="forum-topic-shortcuts"><button type="button" id="follow-topic" aria-pressed="${!!t.following}" ${!d.canPost||t.hidden?'disabled':''} title="${d.authenticated?'See new replies in your followed topics':'Sign in to follow this topic'}"><span data-follow-label>${t.following?'Following':'Follow'}</span><span class="forum-follow-count">${t.follower_count||0}</span></button></div>
         ${canReply(d)?`<button type="button" class="forum-reply-shortcut" id="jump-to-reply">${replyLabel}</button>`:''}</div>
       ${postHtml(t,d,'topic')}${discussionHtml(d,params)}`;
+    if(t.deck&&!newsPage){
+      const body=$('topic-'+t.id).querySelector('.forum-rich');
+      const view=document.createElement('a');
+      view.href='/decks/shared.html?id='+encodeURIComponent(t.deck.share_id);
+      view.textContent='View deck';
+      view.className='deck-text-link';
+      body.append(' · ',view);
+      import('/decks/presentation.js?v=20261224-public').then(({forumDeck})=>{
+        if(body.isConnected)body.replaceChildren(forumDeck(t.deck));
+      }).catch(()=>{}); // The plain link still works if the enhanced list cannot load.
+    }
     if(!newsPage)bindForumSearch(d,t.category_id);
     if($('manage-topic-toggle'))$('manage-topic-toggle').onclick=()=>{const panel=$('topic-management');panel.hidden=!panel.hidden;$('manage-topic-toggle').setAttribute('aria-expanded',String(!panel.hidden));};
     if($('jump-to-reply'))$('jump-to-reply').onclick=e=>{e.preventDefault();$('reply-form').scrollIntoView({block:'center',behavior:'smooth'});$('reply-form').querySelector('textarea').focus();};

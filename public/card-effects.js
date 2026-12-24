@@ -1,9 +1,9 @@
-import { cardData, cardRules, cardName, compileCard, defenseShieldRule } from './card-rules.js?v=20261223-combat-effects';
-import { attackPower, cardPlayPlan, handAttackRestriction } from './card-play.js?v=20261206-card-effects';
+import { cardData, cardRules, cardName, compileCard, defenseShieldRule } from './card-rules.js?v=20261224-defense-powers';
+import { attackPower, cardPlayPlan, handAttackRestriction } from './card-play.js?v=20261224-defense-powers';
 import { catalog } from './cards/catalog.js';
 import { personalityMetadata, personalityCharacter } from './cards/personality-identity.js';
 import {dragonBallEffects, dragonBallKey} from './dragon-ball-effects.js';
-import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, protectedDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261223-combat-effects';
+import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, protectedDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261224-defense-powers';
 const require=(ok,message)=>{if(!ok)throw new Error(message);};
 const mp=p=>p.personalities[p.level-1];
 const gohanSwordplay = 'majin-buu-065-gohan-s-swordplay-drill';
@@ -160,6 +160,7 @@ export function validateCardUse(g,seat,c,zone,{defense=false,attackType='',previ
   if(!defense&&attackType&&g.combatSequence!==undefined&&p.cardEffects?.forbiddenSequence===g.combatSequence)require(p.cardEffects.forbiddenAttack!==attackType,'This card effect prevents '+attackType+' attacks during this Attack Phase.');
   for(const op of program.immediate.filter(x=>x.op==='require'))require(condition(g,seat,op.condition)!==false,'This card requires: '+op.text);
   if(['mp','allies','drills'].includes(zone)||zone==='combat'&&program.remain) {
+    require(c.blankTurn !== g.turnNumber, 'This power is disabled for the rest of the turn.');
     const u=p.cardEffects?.uses?.[c.uid];
     require(!u||u.period!==period(g,program.limit)||u.count<(program.remain?program.remain+1:program.uses),'This power has already been used '+(program.uses===1?'once':program.uses+' times')+' this '+program.limit+'.');
     if(zone==='mp')require(c.uid===mp(p).uid&&controlledPersonality(g,seat).uid===c.uid,'Use the Personality currently controlling Combat.');
@@ -215,7 +216,10 @@ export function activateCardPower(g,seat,a) {
   queueCardEffects(g,seat,c,a.from,'immediate',{cleanup:a.from==='noncombat',consume:true});drainPowers(g);
 }
 export function queueCardEffects(g,owner,c,zone,phase='immediate',context={}) {
-  const program=compileCard(c),ops=structuredClone((program[phase]||[]).filter(op=>!op.entryRole||
+  const program=compileCard(c);
+  // Choosing the defensive mode of a personality never starts its alternative attack.
+  const effects=context.defense && program.defenseReduction ? [] : program[phase] || [];
+  const ops=structuredClone(effects.filter(op=>!op.entryRole||
     (/attacker|active player/.test(op.entryRole)?owner===g.turn:owner!==g.turn)||
     op.defendingMP&&personalityCharacter(mp(g.players[owner]))===op.defendingMP).filter(op=>!op.ownTurn||owner===g.turn));
   if(context.attack&&program.empower.length){const costs=ops.filter(x=>['fixedLifeCost','lifeCost'].includes(x.op));for(const op of costs)ops.splice(ops.indexOf(op),1);ops.unshift(...costs,{op:'empower',choices:program.empower});}
@@ -651,6 +655,9 @@ export function runCardEffectJob(g,job) {
     else if(op.op==='forbidAttack'){state(g.players[seat]).nextForbiddenAttack=op.attackType;}
     else if(op.op==='skipAttack'){g.players[seat].tablePowers||={};g.players[seat].tablePowers.skipNextAttack=true;}
     else if(op.op==='endCombat'){g.endCombatAfterAttack=true; if(!g.pendingAttack){g.phase='Discard';delete g.combatActor;delete g.endCombatAfterAttack;}}
+    else if(op.op==='combatReduction') {
+      (state(p).reductions ||= []).push({...op,name:cardName(job.source),combat:period(g,'combat')});
+    }
     else if(op.op==='modifier')state(p).modifiers.push({...op,sourceName:cardName(job.source),turn:g.turnNumber,combat:g.combatId??g.turnNumber,afterAttack:g.pendingAttack?.effectId||g.pendingAttack?.version||0});
     else if(op.op==='activateBall'){const c=find(g,job.owner,'dragonballs',job.source.uid);if(c)c.ballPowerActive=true;}
     else if(op.op==='lookHand') {const r=choose(g,job,key,'Your opponent’s hand (only you can see these cards).',[{value:'done',label:'Continue'},...g.players[1-job.owner].zones.hand.map(c=>({...cardOptions([c])[0],value:c.uid}))],{min:0,max:0});if(r===null)return false;}
@@ -681,7 +688,24 @@ export function runCardEffectJob(g,job) {
   }
   return true;
 }
+
+// Actual damage uses the separate Life Deck resolver. A multi-card effect
+// triggers each active Black Bracing Drill once, even across several moves.
+export function recordEffectDeckLoss(g, job, owner, from, to) {
+  if (g.phase !== 'Combat' || from !== 'deck' || !['discard','removed'].includes(to) || job.owner !== 1-owner) return;
+  const combat = period(g,'combat');
+  for (const drill of activeDrills(g,job.owner,'lost-episodes-004-black-bracing-drill')) {
+    const reductions = state(g.players[job.owner]).reductions ||= [];
+    const trigger = [drill.uid,job.source.uid,job.source.version ?? g.version+1].join(':');
+    if (!reductions.some(r=>r.combat===combat && r.trigger===trigger))
+      reductions.push({name:cardName(drill),life:4,combat,trigger});
+  }
+}
+
 export function afterCardAttack(g,attack,blocked) {
+  // A next-attack effect is consumed by the actual attack, never a preview.
+  const defender=g.players[1-attack.owner].cardEffects;
+  if (defender?.reductions) defender.reductions=defender.reductions.filter(r=>!r.next);
   const seat=attack.owner,c=find(g,seat,attack.zone,attack.uid)||{id:attack.cardId,uid:attack.uid};
   if(!blocked){queuePassiveTriggers(g,seat,'afterHit',attack);if((attack.resolution?.stages||0)+(attack.resolution?.dealt||0)>0)queuePassiveTriggers(g,1-seat,'afterDamaged',attack);}
   else queuePassiveTriggers(g,1-seat,'afterBlock',attack);
@@ -742,6 +766,7 @@ export function cardPhaseTriggers(g,previous) {
       delete p.cardEffects.floatingStops;
       delete p.cardEffects.shieldsDisabled;
       delete p.cardEffects.shieldUses;
+      delete p.cardEffects.reductions;
       delete p.cardEffects.redSword;
       delete p.cardEffects.earlyAnger;
     }
@@ -774,6 +799,8 @@ export function cardPhaseTriggers(g,previous) {
   }
 }
 export function supportedConstant(text) {
+  if (text === "If Trunks is your MP, prevent 2 life cards of damage from your opponent's attacks" ||
+      text === "When you discard or banish any number of cards from your opponent's Life Deck with a non-damage effect, prevent 4 life cards of damage from your opponent's attacks for the rest of Combat") return true;
   if(['All attacks deal +2 stages','Your Allies gain +2 PUR'].includes(text))return true;
   if (['Your attacks with "Sword" in the title deal +2 stages of damage',
        'You may use HIT effects on cards with "Sword" in the title as secondary effects',

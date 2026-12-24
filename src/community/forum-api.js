@@ -1,3 +1,4 @@
+import { discussion } from './deck-discussions.js';
 import { isForumStaff, reportPage, reportPost, unreadReports, readReport } from './forum-reports.js';
 import { unreadMessages, messageView, sendMessage, markMessagesRead, messageOptions, messageBulk } from './forum-messages.js';
 import { recordTopicView } from './topic-views.js';
@@ -171,6 +172,8 @@ export const onRequestGet = context => forumHandle(context,false,async({db,sessi
   if(view==='topic'||view==='newsTopic'||view==='newsLegacy'){
     const topic=await db.prepare(`SELECT ${memberGroup},${topicFieldsFrom} WHERE t.id=? ${admin?'':'AND t.hidden=0'} ${isNews?'AND t.category_id='+ANNOUNCEMENTS_ID:''}`).bind(view==='newsLegacy'?legacyId:id(q.get('id'))).first();
     if(!topic)throw new IssueError('Discussion not found.',404);
+    const generated=!!db.prepare('SELECT 1 FROM deck_discussions WHERE topic_id=?').bind(topic.id).first();
+    if(generated&&!q.has('after'))topic.deck=discussion(db,{topic:topic.id});
     if(!topic.hidden&&!q.has('after'))topic.view_count=recordTopicView(db,context.request,session,topic.id);
     const after=q.get('reply')?id(q.get('reply'))-1:Math.max(0,Number(q.get('after'))||0);
     const rows=(await db.prepare(`SELECT t.id,t.body,t.created_at,t.edited_at,t.edit_hidden,t.hidden,${memberSelect},${memberGroup},${memberLikes},((SELECT COUNT(*) FROM forum_topics ft WHERE ft.member_id=m.id AND ft.hidden=0)+(SELECT COUNT(*) FROM forum_replies fr JOIN forum_topics ft ON ft.id=fr.topic_id WHERE fr.member_id=m.id AND fr.hidden=0 AND ft.hidden=0)) AS post_count FROM forum_replies t ${memberJoin} WHERE t.topic_id=? AND t.id>? ${admin?'':'AND t.hidden=0'} ORDER BY t.id LIMIT 21`).bind(topic.id,after).all()).results;
@@ -187,7 +190,7 @@ export const onRequestGet = context => forumHandle(context,false,async({db,sessi
       author:session.display_name||me?.author||session.username,
       avatar_url:session.avatar_url||me?.avatar_url||''
     } : null;
-    return reply({...common,isStaff:staff,replyAuthor,topic:{...reaction(topic,'topic'),...follow,can_edit:canEdit(topic,me,admin)},replies:visible.map(r=>({...reaction(r,'reply'),can_edit:!topic.hidden&&canEdit(r,me,admin)||admin})),hasMore:rows.length>20,categories:await categories(db)});
+    return reply({...common,isStaff:staff,replyAuthor,topic:{...reaction(topic,'topic'),...follow,can_edit:!generated&&canEdit(topic,me,admin)},replies:visible.map(r=>({...reaction(r,'reply'),can_edit:!topic.hidden&&canEdit(r,me,admin)||admin})),hasMore:rows.length>20,categories:await categories(db)});
   }
   if(view==='admin'){
     requireAdmin(admin);
@@ -316,6 +319,7 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
     const member=await selfMember(db,session);
     if(data.hideEdit!==undefined&&typeof data.hideEdit!=='boolean')throw new IssueError('Invalid edit note setting.');
     if(data.hideEdit&&!isForumStaff(session,member))throw new IssueError('Staff access required.',403);
+    if(isTopic&&db.prepare('SELECT 1 FROM deck_discussions WHERE topic_id=?').bind(targetId).first())throw new IssueError('Edit this deck in the deck builder.',403);
     if(!canEdit(target,member,admin))throw new IssueError('You can edit your own visible posts within 24 hours.',403);
     if(!isTopic&&!admin){const parent=await db.prepare('SELECT hidden FROM forum_topics WHERE id=?').bind(target.topic_id).first();if(!parent||parent.hidden)throw new IssueError('Discussion not found.',404);}
     const {body,recipients,quoted}=await preparePost(db,textField(data.body,'Message',2,10000));
@@ -392,6 +396,8 @@ export const onRequestPost = context => forumHandle(context,true,async({db,sessi
     } else if(action==='topicModerate'){
       for(const key of ['pinned','locked','hidden'])if(typeof data[key]!=='boolean')throw new IssueError('Invalid topic settings.');
       const category=id(data.categoryId);if(!await db.prepare('SELECT id FROM forum_categories WHERE id=?').bind(category).first())throw new IssueError('Category not found.');
+      const linked=db.prepare('SELECT listed FROM deck_discussions WHERE topic_id=?').bind(id(data.id)).first();
+      if(linked&&(!linked.listed||category!==2))throw new IssueError('Only published deck discussions can be moderated, in the Decks forum.');
       const r=await db.prepare(`UPDATE forum_topics SET pinned=?,locked=?,hidden=?,category_id=?,
         github_release_url=CASE WHEN ?=4 THEN github_release_url ELSE '' END,
         news_category=CASE WHEN ?=4 THEN COALESCE(news_category,'site-updates') END WHERE id=?`)

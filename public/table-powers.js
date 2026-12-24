@@ -1,6 +1,6 @@
-import {cardRules} from './card-rules.js?v=20261223-combat-effects';
+import {cardRules} from './card-rules.js?v=20261224-defense-powers';
 import {requiresFusion} from './decks/eligibility.js';
-import {runCardEffectJob, afterCardAttack, captureDragonBall, cardPurBonus, ballEffect, queueCardEffects} from './card-effects.js?v=20261223-combat-effects';
+import {runCardEffectJob, afterCardAttack, recordEffectDeckLoss, captureDragonBall, cardPurBonus, ballEffect, queueCardEffects} from './card-effects.js?v=20261224-defense-powers';
 import {
   catalog
 } from './cards/catalog.js';
@@ -126,6 +126,7 @@ export function moveForPower(g, job, owner, from, to, c, {
   if (privateZones.has(to)) c.uid = crypto.randomUUID();
   if (to === 'deck' && !bottom) p.zones.deck.unshift(c);
   else p.zones[to].push(c);
+  recordEffectDeckLoss(g, job, owner, from, to);
   event(g, job).moves.push({
     owner,
     from,
@@ -1502,6 +1503,7 @@ export function afterManualMovement(g, seat, a, before, card) {
         zone: isType(effect, 'Mastery') ? 'mastery' : isType(effect, 'Sensei') ? 'sensei' : 'combat'
       }
     };
+  recordEffectDeckLoss(g, job, seat, a.from, a.to);
   if (a.from === 'deck' && a.to === 'discard' && owner !== seat && has(g, owner,
       'baby-187-black-science-mastery') && style(effect) === 'Black' && !isType(card, 'Dragon Ball')) {
     const p = g.players[seat];
