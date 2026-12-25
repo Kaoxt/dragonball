@@ -475,6 +475,22 @@ test('shared list and gallery keep the same tiltable card viewer without navigat
  await expect(close).toHaveCSS('width','50px');
  await expect(viewer.locator('img')).toHaveAttribute('src',goku.image);
  await expect.poll(()=>viewer.locator('img').evaluate(img=>img.naturalWidth)).toBeGreaterThan(0);
+ // A shared deck should remain visible around the card, including on tablets
+ // and in landscape, without shrinking the close target or cropping the art.
+ for(const [width,height] of [[390,844],[800,1147],[1280,900],[844,390]]){
+  await page.setViewportSize({width,height});
+  const card=await viewer.locator('img').boundingBox(),button=await close.boundingBox();
+  expect(card.width).toBeGreaterThan(150);
+  expect(card.width).toBeLessThanOrEqual(Math.min(450,width*.8)+1);
+  expect(card.height).toBeLessThanOrEqual(height*.65);
+  expect(card.width/card.height).toBeCloseTo(5/7,2);
+  expect(button.width).toBeCloseTo(50,2);
+  expect(button.height).toBeCloseTo(50,2);
+  expect(button.y).toBeGreaterThan(0);
+  expect(button.y+button.height).toBeLessThanOrEqual(card.y);
+  expect(card.y+card.height).toBeLessThan(height);
+ }
+ await page.setViewportSize({width:390,height:844});
  await viewer.locator('.card-motion-stage').press('ArrowRight');
  await expect(viewer.locator('.card-object')).toHaveAttribute('style',/rotateY/);
  await close.click();

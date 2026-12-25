@@ -9,6 +9,16 @@ import {isAdminUser} from './session.js';
 const byId = new Map(catalog.map(card => [card.id, card]));
 const DECKS = 2;
 const pageSize = 24;
+// Main ink and shadow for the paint behind a deck's Main Personality.
+const tokuiPalettes = new Map([
+  ['black', ['#777d85', '#15181e']],
+  ['blue', ['#3b9cde', '#164da4']],
+  ['freestyle', ['#ffffff', '#929cac']],
+  ['namekian', ['#21aaa5', '#07615f']],
+  ['orange', ['#f29216', '#b74909']],
+  ['red', ['#e91d27', '#8a1326']],
+  ['saiyan', ['#30b477', '#11633b']]
+]);
 
 // Keep forum links separate from revocable share tokens. A moderator deleting a
 // topic leaves a tombstone so an ordinary autosave cannot recreate that topic.
@@ -85,14 +95,18 @@ const directory=` FROM deck_discussions d
   JOIN forum_members m ON m.id=t.member_id AND m.user_id=d.user_id
   LEFT JOIN account_preferences a ON a.user_id=m.user_id WHERE d.listed=1`;
 const author="COALESCE(NULLIF(a.display_name,''),m.author)";
+// d.style prioritizes the Mastery for filters. Read the actual declaration
+// from the saved deck so existing listings also get the right portrait.
 const columns=`p.share_id,t.id AS topic_id,t.title,t.created_at,d.style,d.card_count,d.personality,d.mastery,
+  json_extract(p.data,'$.tokui') AS tokui,
   ${author} AS author,(SELECT COUNT(*) FROM forum_replies r WHERE r.topic_id=t.id AND r.hidden=0) AS comments`;
 
 function describe(row) {
-  const {personality,mastery,...info}=row;
+  const {personality,mastery,tokui,...info}=row;
   const card=byId.get(personality), character=portraitCharacter(card);
   const style=byId.get(mastery);
-  return {...info,portrait:portraitUrl(character),character,colors:characterPalette(character),
+  const colors=tokuiPalettes.get(String(tokui || '').trim().toLowerCase()) ?? characterPalette(character);
+  return {...info,portrait:portraitUrl(character),character,colors,
     mastery:style ? {name:style.name,set:style.set,style:style.style,type:style.type}:null};
 }
 

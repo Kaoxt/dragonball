@@ -1382,6 +1382,39 @@ test('public directory binds one discussion per owner, counts visible replies, a
  assert.deepEqual(await list(),[]);
 });
 
+test('deck portrait colors follow the declared Tokui-Waza independently of the Mastery',async()=>{
+ const f=await fixture();await f.register('alice');
+ const request=async(query='',body)=>{
+  const r=await decksRequest(new Request('https://dragonball.test/api/decks'+query,{
+   method:body?'POST':'GET',headers:{Cookie:f.cookies.alice,Origin:'https://dragonball.test','Content-Type':'application/json'},
+   body:JSON.stringify(body)
+  }),f.env);
+  assert.equal(r.status,200);return r.json();
+ };
+ const {userId,version}=await request();
+ const deck={id:'paint',name:'Goku',visibility:'public',tokui:'Red',personalities:[{id:'saiyan-158-goku',name:'Goku'},null,null,null,null],
+  mastery:{id:'cell-129-black-style-mastery',name:'Black Style Mastery'},cards:[],senseiDeck:[]};
+ const save=version=>request('',{userId,version,data:{active:deck.id,decks:[deck]},listPublic:true});
+ const listing=async()=>(await request('?list=1&style=Black')).decks[0];
+ const first=await save(version);
+ const red=await listing();
+ assert.equal(red.colors[0],'#e91d27');
+ deck.tokui='Saiyan';
+ const next=await save(first.version);
+ const green=await listing();
+ assert.equal(green.portrait,'/arena/portraits/goku.webp');
+ assert.equal(green.portrait,red.portrait);
+ assert.equal(green.colors[0],'#30b477');
+ const {deck:shared}=await request('?share='+red.share_id);
+ const {data}=await f.forum(null,null,{view:'topic',id:red.topic_id});
+ assert.deepEqual(shared.discussion.colors,green.colors);
+ assert.deepEqual(data.topic.deck.colors,green.colors);
+ deck.tokui='';
+ await save(next.version);
+ const {characterPalette}=await import('../public/arena-character.js');
+ assert.deepEqual((await listing()).colors,characterPalette('goku'));
+});
+
 test('legacy links remain unlisted and forum restrictions roll back failed publication',async()=>{
  const f=await fixture();await f.register('alice');
  const user=(await f.auth('alice','session')).data.user;

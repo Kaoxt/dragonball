@@ -1,9 +1,10 @@
 /* Bare card, with space above the image for the Arena close control. */
 html:has(#deck-card-lightbox[open]) {overflow:hidden}
 html[data-site-design=v2] body dialog#deck-card-lightbox {
-  --available-height:calc(92dvh - 54px);
+  /* Cap a standard card at 450 × 630. Keep the close button clear on short screens. */
+  --available-height:min(64dvh, 630px, calc(100dvh - 70px));
   position:fixed;inset:0;box-sizing:border-box;margin:auto;
-  width:min(92vw,calc(var(--available-height) * var(--preview-ratio, .714286)),1040px);
+  width:min(78vw,calc(var(--available-height) * var(--preview-ratio, .714286)),660px);
   max-width:none;max-height:none;height:fit-content;padding:0;overflow:visible;
   border:0;border-radius:0;background:transparent;box-shadow:none;
 }
