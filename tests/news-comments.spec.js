@@ -315,3 +315,54 @@ test('a direct topic keeps its regular title and retry link if the forum script 
   await expect(page.locator('#topic-2')).toContainText('Opening post');
   await expect(page).toHaveURL(/\/forums\/topic\/2\?comments=1$/);
 });
+
+test('mobile topic shortcuts, post links and share sheet stay on the current discussion',async({page})=>{
+  const topic={id:8,title:'A mobile topic',author:'Player',member_id:'a',created_at:'2026-12-24T11:10:00Z',
+    body:'This is the opening post.',category_id:1,category_name:'General',reply_count:1};
+  const replies=[{...topic,id:12,body:'First reply'}];
+  const writes=[];
+  await page.addInitScript(()=>{
+    Object.defineProperty(navigator,'clipboard',{value:{writeText:async url=>{window.copiedLink=url;}}});
+    Object.defineProperty(navigator,'share',{value:async data=>{window.shareRequest=data;}});
+  });
+  await page.route('**/forums/topic/8*',route=>serveForumTopic(route,topic));
+  await page.route('**/api/auth/session',route=>route.fulfill({json:{user:null}}));
+  await page.route('**/api/forum?*',route=>{
+    if(route.request().method()!=='GET')writes.push(route.request().method());
+    return route.fulfill({json:{topic,replies,sections:[],categories:[],authenticated:true,canPost:true,postingOpen:true}});
+  });
+  await page.setViewportSize({width:390,height:844});
+  await page.goto('/forums/topic/8?comments=1');
+  const share=page.locator('.forum-topic-shortcuts [data-share]'),sheet=page.locator('#forum-share-sheet');
+  await expect(share).toBeVisible();
+  const follow=await page.locator('#follow-topic').boundingBox();
+  expect((await share.boundingBox()).y).toBeCloseTo(follow.y,0);
+  expect((await page.locator('#jump-to-reply').boundingBox()).width).toBeGreaterThan(340);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(390);
+  await share.click();
+  await expect(sheet).toBeVisible();
+  await expect(sheet.locator('.share-channels a')).toHaveCount(5);
+  await sheet.getByRole('button',{name:'Copy link'}).click();
+  const url=new URL('/forums/topic/8',page.url()).href;
+  expect(await page.evaluate(()=>window.copiedLink)).toBe(url);
+  await sheet.press('Escape');
+  await expect(sheet).toHaveCount(0);
+  await expect(share).toBeFocused();
+  const menu=page.locator('#reply-12 .forum-post-actions');
+  await menu.locator('summary').click();
+  await menu.getByText('Share this post').click();
+  await expect(sheet.locator('.share-copy')).toContainText(url+'?reply=12');
+  await sheet.locator('.share-more').click();
+  await expect(sheet).toHaveCount(0);
+  expect(await page.evaluate(()=>window.shareRequest.url)).toBe(url+'?reply=12');
+  await page.locator('.topic-nav button').click();
+  await expect(page.locator('#topic-more')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await page.locator('#jump-to-reply').click();
+  await expect(page.locator('#reply-body')).toBeFocused();
+  await expect(page.locator('.topic-nav')).toBeHidden();
+  await page.setViewportSize({width:1280,height:800});
+  await expect(share).toBeHidden();
+  await expect(page.locator('#follow-topic')).toBeVisible();
+  expect(writes).toEqual([]);
+});

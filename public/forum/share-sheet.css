@@ -1,0 +1,59 @@
+html:has(#forum-share-sheet[open]),body:has(#forum-share-sheet[open]) {overflow:hidden}
+#forum-share-sheet {
+  position:fixed;inset:auto 0 0;margin:0 auto;width:100%;max-width:100%;
+  padding:0;border:0;border-radius:0;max-height:100dvh;overflow:auto;overscroll-behavior:contain;
+  background:transparent;color:#fff;box-shadow:none;
+  font:500 15px/1.4 var(--font-ui),sans-serif;transform:translateY(var(--share-drag,0));
+}
+#forum-share-sheet::backdrop {
+  background:rgb(0 0 0 / 68%);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
+}
+#forum-share-sheet .share-panel {
+  display:grid;gap:14px;grid-template-columns:minmax(0,1fr);
+  padding:14px max(14px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));
+  background:var(--panel-stripes) #15191d;border-radius:14px 14px 0 0;
+}
+#forum-share-sheet :is(button,a) {
+  display:flex;align-items:center;justify-content:center;gap:9px;min-height:44px;
+  padding:0 12px;min-width:0;border:0;border-radius:8px;box-shadow:none;
+  background:var(--surface-raised,#2b3238);color:inherit;cursor:pointer;
+  font:inherit;text-transform:none;text-decoration:none;text-shadow:none;
+}
+#forum-share-sheet :is(button,a):focus-visible {outline:2px solid #fff;outline-offset:2px}
+#forum-share-sheet button.share-handle {
+  width:100%;min-height:40px;background:transparent;touch-action:none;cursor:grab;
+}
+#forum-share-sheet .share-handle::before {
+  content:"";width:46px;height:5px;background:var(--news-red,#ca1033);border-radius:6px;
+}
+#forum-share-sheet .share-handle:focus-visible {outline-offset:-4px}
+#forum-share-sheet .share-copy {justify-content:flex-start;text-align:left}
+#forum-share-sheet .share-copy span {white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#forum-share-sheet svg {flex:none;display:block;width:22px;height:22px}
+#forum-share-sheet .share-copy svg {color:#cbd1d5;width:19px;height:19px}
+#forum-share-sheet :is(.share-channels,.share-links) {display:flex;justify-content:center;gap:clamp(6px,2.5vw,12px)}
+#forum-share-sheet [data-brand] {width:44px;padding:0}
+#forum-share-sheet [data-brand=x] {background:#000}
+#forum-share-sheet [data-brand=facebook] {background:#1877f2}
+#forum-share-sheet [data-brand=reddit] {background:#ff4500}
+#forum-share-sheet [data-brand=email] {background:#474c50}
+#forum-share-sheet [data-brand=pinterest] {background:#cc0024}
+#forum-share-sheet button.share-more {font-size:14px;font-weight:650}
+#forum-share-sheet .share-extra:not([hidden]) {display:grid;gap:10px}
+#forum-share-sheet .share-extra input {
+  width:100%;min-width:0;min-height:44px;padding:8px 10px;
+  font:400 16px/1.35 var(--font-ui),sans-serif;background:#101113;color:inherit;
+  border:1px solid #58616a;border-radius:8px;
+}
+#forum-share-sheet .share-links {flex-wrap:wrap}
+#forum-share-sheet .share-links a {flex:auto;padding:0 6px;font-size:14px}
+#forum-share-sheet.closing {transform:translateY(100%)}
+#forum-share-sheet.closing::backdrop {opacity:0}
+@media(prefers-reduced-motion:no-preference){
+  #forum-share-sheet[open]:not(.closing) {animation:share-rise .3s cubic-bezier(.25,.6,.35,1)}
+  #forum-share-sheet:not(.dragging,.closing) {transition:transform .18s ease-out}
+  #forum-share-sheet.closing {transition:transform .18s ease-in}
+  #forum-share-sheet[open]::backdrop {animation:share-dim .26s ease-out;transition:opacity .18s ease-in}
+  @keyframes share-rise {from {transform:translateY(100%)}}
+  @keyframes share-dim {from {opacity:0}}
+}

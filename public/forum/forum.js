@@ -147,7 +147,7 @@
     const name = Object.hasOwn(badgeWidths, member.member_group) ? member.member_group : 'Member';
     return `<img class="forum-role-badge" src="/assets/news/forum-badges/${name.toLowerCase()}.webp?v=20261221-clean" alt="${name}" width="${badgeWidths[name]}" height="138">`;
   }
-  const postHtml=(post,d,kind)=>`<article class="forum-post" id="${kind}-${post.id}"><header class="forum-post-bar"><a class="forum-post-bar-author" href="/forums/#member/${encodeURIComponent(post.member_id)}">${esc(post.author)}</a><div class="forum-post-meta"><span>Posted ${date(post.created_at)}</span>${kind==='reply'&&post.hidden?'<span class="issue-badge">Hidden</span>':''}${postActions(post,d,kind)}</div></header><aside class="forum-post-author">${author(post,{avatarOnly:true})}<div class="forum-author-stats" data-author-stats="${esc(post.member_id)}">${stat('posts',post.post_count,'posts')}<span data-author-likes>${stat('likes',post.likes_received,'likes received')}</span></div>${roleBadge(post)}</aside><div class="forum-post-main">${kind==='topic'?`${d.isAdmin?`<section id="topic-management" class="forum-management" hidden><h3>Manage discussion</h3><form id="moderate-topic" class="issue-form"><label>Category<select name="categoryId">${options(d.categories,post.category_id)}</select></label><div class="forum-controls">${['pinned','locked','hidden'].map(k=>`<label><input type="checkbox" name="${k}" ${post[k]?'checked':''}>${k[0].toUpperCase()+k.slice(1)}</label>`).join('')}</div>${status}<button class="forum-management-save">Save changes</button></form></section>`:''}`:''}<div class="forum-rich">${rich(post.body)}</div>${kind==='topic'?`<div data-release-link>${releaseLink(post)}</div>`:''}<div data-edited-note>${editedNote(post,kind)}</div>${socialFooter(post,d,kind)}</div></article>`;
+  const postHtml=(post,d,kind)=>`<article class="forum-post" id="${kind}-${post.id}"><header class="forum-post-bar"><a class="forum-post-bar-author" href="/forums/#member/${encodeURIComponent(post.member_id)}">${esc(post.author)}</a><div class="forum-post-meta"><span class="forum-post-date">${topicDate(post.created_at,'Posted ')}</span>${kind==='reply'&&post.hidden?'<span class="issue-badge">Hidden</span>':''}${postActions(post,d,kind)}</div></header><aside class="forum-post-author">${author(post,{avatarOnly:true})}<div class="forum-author-stats" data-author-stats="${esc(post.member_id)}">${stat('posts',post.post_count,'posts')}<span data-author-likes>${stat('likes',post.likes_received,'likes received')}</span></div>${roleBadge(post)}</aside><div class="forum-post-main">${kind==='topic'?`${d.isAdmin?`<section id="topic-management" class="forum-management" hidden><h3>Manage discussion</h3><form id="moderate-topic" class="issue-form"><label>Category<select name="categoryId">${options(d.categories,post.category_id)}</select></label><div class="forum-controls">${['pinned','locked','hidden'].map(k=>`<label><input type="checkbox" name="${k}" ${post[k]?'checked':''}>${k[0].toUpperCase()+k.slice(1)}</label>`).join('')}</div>${status}<button class="forum-management-save">Save changes</button></form></section>`:''}`:''}<div class="forum-rich">${rich(post.body)}</div>${kind==='topic'?`<div data-release-link>${releaseLink(post)}</div>`:''}<div data-edited-note>${editedNote(post,kind)}</div>${socialFooter(post,d,kind)}</div></article>`;
   const postUrl=(kind,id,topicId)=>location.origin+'/forums/topic/'+topicId+(kind==='reply'?'?reply='+id:'');
   const quoteControls=(post,kind)=>`<div class="forum-quote-controls">
     <button type="button" data-multiquote="${kind}" data-id="${post.id}" aria-label="Select post by ${esc(post.author)} to quote" aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path class="quote-plus" d="M10 3v14M3 10h14"/><path class="quote-check" d="m3 10 4.5 4.5L17 5"/></g></svg></button>
@@ -158,7 +158,23 @@
     const find=(kind,id)=>kind==='topic'?d.topic:d.replies.find(r=>String(r.id)===String(id));
     root.querySelectorAll('[data-like]').forEach(b=>b.onclick=async()=>{b.disabled=true;try{const post=find(b.dataset.like,b.dataset.id),r=await api({},{action:'like',kind:b.dataset.like,id:post.id,liked:!post.liked});Object.assign(post,r);b.setAttribute('aria-pressed',String(r.liked));b.querySelector('[data-like-label]').textContent=r.liked?'Liked':'Like';b.querySelector('[data-like-count]').textContent=r.like_count;root.querySelectorAll('[data-author-stats]').forEach(stats=>{if(stats.dataset.authorStats===post.member_id)stats.querySelector('[data-author-likes]').innerHTML=stat('likes',r.likes_received,'likes received');});}catch(e){$('forum-error').textContent=e.message;}finally{b.disabled=false;}});
     root.querySelectorAll('[data-report]').forEach(b=>b.onclick=()=>openReport(b));
-    root.querySelectorAll('[data-share]').forEach(b=>b.onclick=async()=>{const url=newsPage&&b.dataset.share==='topic'?location.origin+'/news/'+d.topic.id:postUrl(b.dataset.share,b.dataset.id,d.topic.id);try{if(navigator.share)await navigator.share({title:d.topic.title,url});else if(navigator.clipboard){await navigator.clipboard.writeText(url);b.textContent='Link copied';}else window.prompt('Copy this post link',url);}catch(e){if(e.name!=='AbortError')window.prompt('Copy this post link',url);}});
+    root.querySelectorAll('[data-share]').forEach(button=>button.onclick=async()=>{
+      const kind=button.dataset.share;
+      const url=newsPage&&kind==='topic'?location.origin+'/news/'+d.topic.id:postUrl(kind,button.dataset.id,d.topic.id);
+      const title=d.topic.title;
+      if(!newsPage&&matchMedia('(max-width:700px)').matches){
+        try{
+          const {openShareSheet}=await import('./share-sheet.js?v='+encodeURIComponent(pageKey||'20261224-mobile-topics'));
+          if(button.isConnected)openShareSheet({url,title,trigger:button});
+          return;
+        }catch{} // Keep native sharing usable when the mobile sheet cannot load.
+      }
+      try{
+        if(navigator.share)await navigator.share({title,url});
+        else if(navigator.clipboard){await navigator.clipboard.writeText(url);button.textContent='Link copied';}
+        else window.prompt('Copy this post link',url);
+      }catch(e){if(e.name!=='AbortError')window.prompt('Copy this post link',url);}
+    });
   }
   function openReport(button){
     const trigger=button.closest('details').querySelector('summary');
@@ -506,14 +522,46 @@
       <button type="button" id="more-replies" ${d.hasMore?'':'hidden'}>${newsPage?'Load more comments':'Load more replies'}</button>
       ${composer}`;
   }
+  const topicIcon=path=>`<svg class="topic-action-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>`;
+  const shareIcon=topicIcon('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10.5 6-3.8m-6 6.8 6 3.8"/>');
+  const followIcon=topicIcon('<path d="M12 2v2m6 6a6 6 0 0 0-12 0c0 4-1 6-2 7h16c-1-1-2-3-2-7ZM10 20q2 3 4 0"/>');
+  const replyIcon=topicIcon('<path fill="currentColor" stroke="none" d="M2 10 11 2v5c7 0 11 4 11 14-2-5-6-7-11-7v5Z"/>');
+  function topicDate(value,prefix=''){
+    const full=date(value);
+    if(newsPage)return `<time datetime="${esc(value)}">${prefix}${full}</time>`;
+    const short=new Date(value).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'});
+    return `<time datetime="${esc(value)}" title="${full}"><span class="topic-full-date">${prefix}${full}</span><span class="mobile-topic-only">${short}</span></time>`;
+  }
+  function mobileTopicNav(signedIn){
+    const accountLink=path=>signedIn?path:'/account/?next='+encodeURIComponent(path);
+    const home=topicIcon('<path d="m2 11 10-8 10 8M5 9v12h5v-7h4v7h5V9"/>');
+    const chat=topicIcon('<path d="M14 10a6 6 0 0 1-6 6H3l1-3a6 6 0 1 1 10-3ZM10 18a7 7 0 0 0 6 3h5l-1-3a6 6 0 0 0-3-9"/>');
+    const mail=topicIcon('<rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>');
+    const menu=topicIcon('<path d="M3 5h18M3 12h18M3 19h18"/>');
+    return `<nav class="topic-nav" aria-label="Forum shortcuts">
+      <a href="/">${home}Home</a>
+      <a href="/forums/" aria-current="true">${chat}Forums</a>
+      <a href="${accountLink('/forums/#notifications')}">${followIcon}Notifications</a>
+      <a href="${accountLink('/forums/#messages')}">${mail}Messages</a>
+      <button type="button" popovertarget="topic-more" aria-controls="topic-more">${menu}Menu</button>
+    </nav>
+    <nav id="topic-more" popover aria-label="More links">
+      <a href="/arena/">Arena</a><a href="/cards/">Cards</a><a href="/circuit/">Circuit</a>
+      <a href="/decks/">Decks</a><a href="/rulebook/">Rules</a><a href="/account/">Account</a>
+    </nav>`;
+  }
   function topicView(d,params){
     const t=d.topic;document.title=t.title+(newsPage?' | News':' | Forums')+' | Dragon Ball OCG';
     const replyLabel=newsPage?'Reply':'Reply to this topic';
-    root.innerHTML=`${newsPage?`<nav class="forum-breadcrumbs" aria-label="Discussion navigation">${back()}<span aria-hidden="true">/</span><a href="${newsPage?'/forums/topic/'+t.id:'#list?category='+t.category_id}">${newsPage?'View in Announcements':esc(t.category_name)}</a></nav>`:forumNavigation(d,{id:t.category_id,name:t.category_name},t.title)}<header class="forum-topic-heading"><div class="forum-topic-title"><h2 class="forum-topic-name">${esc(t.title)}</h2><div class="issue-meta">${flags(t)}</div></div><div class="forum-topic-details"><div class="forum-topic-byline">${window.DragonIssueMedia.avatar(t.author,t.avatar_url,t.avatar_color)}<div class="forum-topic-author-info"><span class="forum-topic-author-line"><a href="/forums/#member/${encodeURIComponent(t.member_id)}">${esc(t.author)}</a></span><span class="forum-topic-date"><time datetime="${esc(t.created_at)}">${date(t.created_at)}</time> in <a href="/forums/#list?category=${t.category_id}">${esc(t.category_name)}</a></span></div></div></div></header>
+    const signIn='/account/?next='+encodeURIComponent(location.pathname+location.search+location.hash);
+    const guestReply=!newsPage&&!d.authenticated&&!t.hidden&&!t.locked&&d.postingOpen;
+    const share=newsPage?'':`<button type="button" class="mobile-topic-only" data-share="topic" data-id="${t.id}" aria-haspopup="dialog">${shareIcon}Share</button>`;
+    root.innerHTML=`${newsPage?`<nav class="forum-breadcrumbs" aria-label="Discussion navigation">${back()}<span aria-hidden="true">/</span><a href="${newsPage?'/forums/topic/'+t.id:'#list?category='+t.category_id}">${newsPage?'View in Announcements':esc(t.category_name)}</a></nav>`:forumNavigation(d,{id:t.category_id,name:t.category_name},t.title)}<div class="topic-header-wrap"><header class="forum-topic-heading"><div class="forum-topic-title"><h2 class="forum-topic-name">${esc(t.title)}</h2><div class="issue-meta">${flags(t)}</div></div><div class="forum-topic-details"><div class="forum-topic-byline">${window.DragonIssueMedia.avatar(t.author,t.avatar_url,t.avatar_color)}<div class="forum-topic-author-info"><span class="forum-topic-author-line"><a href="/forums/#member/${encodeURIComponent(t.member_id)}">${esc(t.author)}</a></span><span class="forum-topic-date">${topicDate(t.created_at)} in <a href="/forums/#list?category=${t.category_id}">${esc(t.category_name)}</a></span></div></div></div></header>
       <div class="forum-topic-reply-row">
-        <div class="forum-topic-shortcuts"><button type="button" id="follow-topic" aria-pressed="${!!t.following}" ${!d.canPost||t.hidden?'disabled':''} title="${d.authenticated?'See new replies in your followed topics':'Sign in to follow this topic'}"><span data-follow-label>${t.following?'Following':'Follow'}</span><span class="forum-follow-count">${t.follower_count||0}</span></button></div>
-        ${canReply(d)?`<button type="button" class="forum-reply-shortcut" id="jump-to-reply">${replyLabel}</button>`:''}</div>
-      ${postHtml(t,d,'topic')}${discussionHtml(d,params)}`;
+        <div class="forum-topic-shortcuts">${share}<button type="button" id="follow-topic" aria-pressed="${!!t.following}" ${!d.canPost||t.hidden?'disabled':''} title="${d.authenticated?'See new replies in your followed topics':'Sign in to follow this topic'}">${newsPage?'':followIcon}<span data-follow-label>${t.following?'Following':'Follow'}</span><span class="forum-follow-count">${t.follower_count||0}</span></button></div>
+        ${canReply(d)?`<button type="button" class="forum-reply-shortcut" id="jump-to-reply">${newsPage?'':replyIcon}${replyLabel}</button>`:guestReply?`<a href="${signIn}" class="forum-reply-shortcut mobile-topic-only">${replyIcon}Sign in to reply</a>`:''}
+      </div></div>
+      ${postHtml(t,d,'topic')}${discussionHtml(d,params)}${newsPage?'':mobileTopicNav(d.authenticated)}`;
     if(t.deck&&!newsPage){
       const body=$('topic-'+t.id).querySelector('.forum-rich');
       const view=document.createElement('a');
@@ -521,7 +569,7 @@
       view.textContent='View deck';
       view.className='deck-text-link';
       body.append(' · ',view);
-      import('/decks/presentation.js?v=20261224-public').then(({forumDeck})=>{
+      import('/decks/presentation.js?v=20261224-lightbox').then(({forumDeck})=>{
         if(body.isConnected)body.replaceChildren(forumDeck(t.deck));
       }).catch(()=>{}); // The plain link still works if the enhanced list cannot load.
     }
@@ -774,6 +822,7 @@
     alternateView?.abort();
     refreshDiscussion=undefined;
     const current=++version;
+    if(!newsPage)document.querySelectorAll?.('#forum-share-sheet[open],#deck-card-lightbox[open]').forEach(dialog=>dialog.close());
     $('forum-error').textContent='';
     const {view,key,params}=readRoute(location);
     if(view!=='topic' && view!=='archive')updatePreview(null);

@@ -55,13 +55,29 @@ export function portrait(deck){
   return span;
 }
 
-function group(title,cards){
+// Keep a normal card URL for new tabs and when preview assets cannot load.
+export function previewLink(anchor,card,deck){
+  anchor.setAttribute('aria-haspopup','dialog');
+  anchor.addEventListener('click',async event=>{
+    if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.altKey||event.shiftKey)return;
+    event.preventDefault();
+    try{
+      const {listedCard,openCardPreview}=await import('./card-preview.js?v=20261224-lightbox');
+      if(!anchor.isConnected)return;
+      if(openCardPreview(deck?listedCard(card,deck):card,anchor))return;
+    }catch{} // Fall through to the card page.
+    location.assign(anchor.href);
+  });
+  return anchor;
+}
+
+function group(title,cards,deck){
   const section=element('section','pd-group'),heading=element('h3','',title);
   heading.append(element('span','',String(cards.reduce((n,c)=>n+c.qty,0))));
   const list=element('ul');
   for(const c of cards){
     const row=element('li'),label=c.name+(c.level?' Lv. '+c.level:'');
-    row.append(element('span','',c.qty+' ×'),c.set&&c.number!=null?link(label,cardPath(c)):element('span','',label));
+    row.append(element('span','',c.qty+' ×'),c.set&&c.number!=null?previewLink(link(label,cardPath(c)),c,deck):element('span','',label));
     list.append(row);
   }
   section.append(heading,list);
@@ -82,7 +98,7 @@ export function deckList(deck){
   const list=element('div','pd-list');
   for(const [name,items] of groups){
     const cards=items.filter(Boolean);
-    if(cards.length)list.append(group(name,cards));
+    if(cards.length)list.append(group(name,cards,deck));
   }
   if(!list.childElementCount)list.append(element('p','','No cards yet.'));
   return list;

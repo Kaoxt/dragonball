@@ -310,7 +310,10 @@ test('restored deck views retire old Score URLs without changing saved decks',as
  await expect(preview(last).locator('img')).toHaveAttribute('src',restored(last));
  await expect(preview(next).locator('img')).toHaveAttribute('src',next.image);
  await preview(last).click();
- await expect(page.locator('#preview-image')).toHaveAttribute('src',restored(last));
+ await expect(page.locator('#deck-card-image')).toHaveAttribute('src',restored(last));
+ await expect(page.locator('#card-preview')).toBeHidden();
+ await page.getByRole('button',{name:'Close card',exact:true}).click();
+ await expect(preview(last)).toBeFocused();
  expect(state.posts).toBe(0);
  await page.route('**/api/decks?share=history',route=>route.fulfill({json:{deck}}));
  await page.goto('/decks/shared.html?id=history');
@@ -448,4 +451,36 @@ test('a private deck can export a QR image from its options without publishing',
  await expect(page.locator('#download-deck-image')).toHaveAttribute('download',/\.png$/);
  expect(state.posts).toBe(0);
  expect(state.data.decks[0].visibility).toBe('private');
+});
+
+test('shared list and gallery keep the same tiltable card viewer without navigating or saving',async({page})=>{
+ const deck=sample().decks[0],state=await account(page);
+ deck.discussion={title:deck.name,author:'Player',created_at:'2026-12-24T00:00:00Z',comments:0,
+   topic_id:10,card_count:1,personalities:[{name:goku.name,set:goku.set,number:goku.number,qty:1}],cards:[],senseiDeck:[]};
+ await page.route('**/api/decks?share=cards',route=>route.fulfill({json:{deck}}));
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/decks/shared.html?id=cards');
+ const row=page.locator('.pd-list a').first();
+ await expect(row).toHaveAttribute('href','/cards/saiyan-saga/158');
+ await row.click();
+ const viewer=page.locator('#deck-card-lightbox'),close=viewer.locator('button');
+ await expect(viewer).toBeVisible();
+ await expect(viewer).toHaveCSS('border-top-width','0px');
+ await expect(viewer.locator('button')).toHaveCount(1);
+ await expect(close).toHaveAccessibleName('Close card');
+ await expect(close).toHaveCSS('width','50px');
+ await expect(viewer.locator('img')).toHaveAttribute('src',goku.image);
+ await expect.poll(()=>viewer.locator('img').evaluate(img=>img.naturalWidth)).toBeGreaterThan(0);
+ await viewer.locator('.card-motion-stage').press('ArrowRight');
+ await expect(viewer.locator('.card-object')).toHaveAttribute('style',/rotateY/);
+ await close.click();
+ await expect(row).toBeFocused();
+ await page.locator('.pd-grid summary').click();
+ await page.locator('.shared-card-grid a').first().click();
+ await expect(viewer).toBeVisible();
+ await expect(viewer.locator('img')).toHaveAttribute('src',goku.image);
+ await page.keyboard.press('Escape');
+ await expect(viewer).toBeHidden();
+ await expect(page).toHaveURL(/shared.html\?id=cards$/);
+ expect(state.posts).toBe(0);
 });

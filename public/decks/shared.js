@@ -1,7 +1,8 @@
 import {fetchSharedDeck,qrPanel} from './public-qr.js?v=20261224-tabs-qr';
 import {cardViewImage} from '../cards/card-view.js';
 import {gtBackers} from '../cards/gt-backers.js';
-import {element,link,portrait,byline,mastery,comments,deckList} from './presentation.js?v=20261224-public';
+import {element,link,portrait,byline,mastery,comments,deckList,previewLink} from './presentation.js?v=20261224-lightbox';
+import {cardPath} from '../cards/card-links.js';
 
 const root=document.getElementById('shared-deck');
 const el=(tag,text)=>element(tag,'',text);
@@ -12,7 +13,14 @@ function gallery(deck,grid){
   const list=el('div');list.className='shared-card-grid';
   for(const original of cards){let card=original;try{if(deck.personalities.some(p=>p?.id===original.id))card=gtBackers.preview(original,deck);}catch{}const figure=el('figure');
    try{const url=new URL(card.image,location.origin);if(url.protocol==='https:'||url.origin===location.origin){const img=el('img');img.src=cardViewImage(url.href);img.alt=card.name;img.loading='lazy';img.referrerPolicy='no-referrer';figure.append(img);}}catch{}
-   figure.append(el('figcaption',(card.qty||1)+' × '+card.name));list.append(figure);
+   const caption=el('figcaption',(card.qty||1)+' × '+card.name);
+   if(figure.firstChild){
+    const open=link('',card.set&&card.number!=null?cardPath(card):figure.firstChild.src,'gallery-card');
+    open.setAttribute('aria-label','Preview '+card.name);
+    open.append(figure.firstChild);
+    figure.append(previewLink(open,card));
+   }
+   figure.append(caption);list.append(figure);
   }
   section.append(cards.length?list:el('p','No cards.'));grid.append(section);
  }

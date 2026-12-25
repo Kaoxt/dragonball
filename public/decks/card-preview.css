@@ -1,0 +1,25 @@
+/* Bare card, with space above the image for the Arena close control. */
+html:has(#deck-card-lightbox[open]) {overflow:hidden}
+html[data-site-design=v2] body dialog#deck-card-lightbox {
+  --available-height:calc(92dvh - 54px);
+  position:fixed;inset:0;box-sizing:border-box;margin:auto;
+  width:min(92vw,calc(var(--available-height) * var(--preview-ratio, .714286)),1040px);
+  max-width:none;max-height:none;height:fit-content;padding:0;overflow:visible;
+  border:0;border-radius:0;background:transparent;box-shadow:none;
+}
+#deck-card-lightbox::backdrop {background:rgb(0 0 0 / 84%)}
+html body #deck-card-lightbox .card-view-close {
+  position:relative;inset:auto;display:grid;place-items:center;margin:0 0 4px auto;
+  border:0;box-shadow:none;background:none;color:white;
+}
+#deck-card-lightbox .card-motion-stage {padding:0;--card-motion-height:var(--available-height)}
+#deck-card-lightbox .card-motion-stage[hidden] {display:none}
+#deck-card-lightbox .card-object {width:100%;aspect-ratio:var(--preview-ratio)}
+#deck-card-lightbox [role=status] {color:white;text-align:center}
+#shared-deck .shared-card-grid figure {position:relative}
+#shared-deck .shared-card-grid a::after {content:"";position:absolute;inset:0}
+#shared-deck .shared-card-grid a {display:block;cursor:zoom-in;color:inherit;text-decoration:none}
+#shared-deck .shared-card-grid a:focus-visible {outline:2px solid white;outline-offset:3px}
+/* Search still needs the Add controls and the destination selector. */
+body.arena-page.deck-builder #card-preview {border:0;box-shadow:none;background:transparent}
+body.arena-page.deck-builder #card-preview::backdrop {background:#060709f5;backdrop-filter:blur(4px)}

@@ -1,0 +1,11 @@
+/* Use the Arena card viewer’s white brush X, including its touch target. */
+body button.site-close.card-view-close {
+  width:50px!important;height:50px!important;padding:4px!important;
+  border-radius:0;filter:drop-shadow(0 1px 2px #130406);
+}
+body button.card-view-close .site-close-icon {display:none!important}
+body button.card-view-close::before {
+  content:"";display:block;width:42px;height:42px;background:currentColor;
+  -webkit-mask:var(--nav-close-shape) center/contain no-repeat;
+  mask:var(--nav-close-shape) center/contain no-repeat;
+}
