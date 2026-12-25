@@ -5,6 +5,7 @@ import {gtBackers} from '../cards/gt-backers.js';
 import {cardTypeLabel} from '../cards/card-types.js';
 import {personalityStackError} from '../cards/personality-identity.js';
 import {deckAdditionError, hiTechAllies, assertDeckEligible, assertTokuiRestrictions} from './eligibility.js';
+import {openCardPreview} from './card-preview.js?v=20261224-lightbox';
 import {setupDeckImages} from './deck-image.js?v=20261224-qr';
 import {catalog} from '../cards/catalog.js';
 import {coverChoices, deckCover, masteryCoverImage, sortedDecks} from './gallery.js?v=20261205-mastery-covers';
@@ -123,7 +124,13 @@ function changed(){
  save();renderDeck();renderCounts();
 }
 function add(c){try{addCard(deck,c,$('destination').value);changed();const pair=gatefoldPair(c);const status=pair?'Added '+gatefoldLabel(pair)+' · Levels 1 and 2':'Added '+c.name;message(status);$('preview-status').textContent=status;}catch(e){message(e.message);$('preview-status').textContent=e.message;}}
-function openPreview(c){previewCard=c;let shown=c;try{if(deck.personalities.some(p=>p?.id===c.id))shown=gtBackers.preview(c,deck);}catch(e){message(e.message);}$('preview-image').src=cardViewImage(shown.image);$('preview-image').alt=c.name;$('preview-name').textContent=c.name;$('preview-meta').textContent=[c.set,c.number&&`#${c.number}`].filter(Boolean).join(' · ');$('preview-type').textContent=[cardTypeLabel(c.type),c.style,c.level&&`Level ${c.level}`].filter(Boolean).join(' · ');renderPersonalityRules($('preview-rules'),shown,document);renderGatefoldDetail($('preview-gatefold'),c,document);$('download-composite').hidden=!shown.backerId;$('download-composite').href=shown.backerId?shown.downloadImage:'#';$('download-composite').download=c.id+'-with-backer.svg';updatePreviewEligibility();$('card-preview').showModal();}
+function previewFace(card){
+ if(deck.personalities.some(p=>p?.id===card.id)){
+  try{return gtBackers.preview(card,deck);}catch(e){message(e.message);}
+ }
+ return card;
+}
+function openPreview(c){previewCard=c;const shown=previewFace(c);$('preview-image').src=cardViewImage(shown.image);$('preview-image').alt=c.name;$('preview-name').textContent=c.name;$('preview-meta').textContent=[c.set,c.number&&`#${c.number}`].filter(Boolean).join(' · ');$('preview-type').textContent=[cardTypeLabel(c.type),c.style,c.level&&`Level ${c.level}`].filter(Boolean).join(' · ');renderPersonalityRules($('preview-rules'),shown,document);renderGatefoldDetail($('preview-gatefold'),c,document);$('download-composite').hidden=!shown.backerId;$('download-composite').href=shown.backerId?shown.downloadImage:'#';$('download-composite').download=c.id+'-with-backer.svg';updatePreviewEligibility();$('card-preview').showModal();}
 function updatePreviewEligibility(){
  const error=deckAdditionError(previewCard,$('destination').value,deck.tokui,deck);
  const pair=gatefoldPair(previewCard);
@@ -180,7 +187,9 @@ function browse(){
 function remove(zone,c,index){if(zone==='personalities')removePersonality(deck,index);else if(['mastery','sensei'].includes(zone))deck[zone]=null;else{c.qty--;if(c.qty<=0)deck[zone]=deck[zone].filter(x=>x.id!==c.id);}changed();const pair=zone==='personalities'&&gatefoldPair(c);message(pair?'Removed '+gatefoldLabel(pair):'Removed one '+c.name);}
 function row(c,zone,index){
  const card=catalogById.get(c.id)||c;
- const el=node('div',undefined,'deck-row');const title=button('',`Preview ${c.name}`,()=>openPreview(card),'row-name');
+ const el=node('div',undefined,'deck-row');
+ const title=button('',`Preview ${c.name}`,event=>openCardPreview(previewFace(card),event.currentTarget),'row-name');
+ title.setAttribute('aria-haspopup','dialog');
  title.title=[c.name,card.set,card.number&&`#${card.number}`].filter(Boolean).join(' · ');
  if(card.image){
   const img=node('img',undefined,'row-thumbnail');
