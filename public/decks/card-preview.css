@@ -9,8 +9,12 @@ html[data-site-design=v2] body dialog#deck-card-lightbox {
   border:0;border-radius:0;background:transparent;box-shadow:none;
 }
 #deck-card-lightbox::backdrop {background:rgb(0 0 0 / 84%)}
+/* The perspective stage can paint a tilted corner beyond the card's bounds. */
+:is(#deck-card-lightbox,#card-preview) .card-view-close {
+  position:relative;z-index:1;
+}
 html body #deck-card-lightbox .card-view-close {
-  position:relative;inset:auto;display:grid;place-items:center;margin:0 0 4px auto;
+  inset:auto;display:grid;place-items:center;margin:0 0 4px auto;
   border:0;box-shadow:none;background:none;color:white;
 }
 #deck-card-lightbox .card-motion-stage {padding:0;--card-motion-height:var(--available-height)}
