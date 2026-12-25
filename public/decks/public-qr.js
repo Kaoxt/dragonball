@@ -51,7 +51,7 @@ export function qrPanel(id,deck){
   async function render(){
     status.replaceChildren('Creating QR code…');
     try{
-      const [{drawDeckQR},source]=await Promise.all([import('./deck-image.js?v=20261224-tabs-qr'),deck||fetchSharedDeck(id)]);
+      const [{drawDeckQR},source]=await Promise.all([import('./deck-image.js?v=20261225-dragon-qr'),deck||fetchSharedDeck(id)]);
       const canvas=await drawDeckQR(source);
       const img=element('img','pd-qr-image');
       img.src=canvas.toDataURL('image/png');
@@ -59,7 +59,7 @@ export function qrPanel(id,deck){
       const download=link('Download QR code',img.src,'pd-qr-download');
       download.download=(source.name.replace(/[^a-z0-9_-]+/gi,'-')||'deck')+'-qr.png';
       panel.prepend(qrPreview(img,canvas.dataset.qrGrid));
-      status.textContent='Select the code to enlarge it for scanning.';
+      status.textContent='Tap to enlarge or download the code to share this deck.';
       actions.append(download,add);
     }catch(error){
       const retry=element('button','deck-text-link','Try again');
@@ -85,7 +85,7 @@ export function qrButton(deck){
     name.id='pd-qr-title';
     const close=closeButton(modal);
     modal.onclose=()=>modal.remove();
-    modal.append(close,name,qrPanel(deck.share_id));
+    modal.append(element('div','pd-qr-label','Share deck'),name,qrPanel(deck.share_id),close);
     document.body.append(modal);
     modal.showModal();
   };

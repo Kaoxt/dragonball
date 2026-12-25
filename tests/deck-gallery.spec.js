@@ -75,7 +75,9 @@ for(const width of [390,1280])test(`public directory shows the selected deck's Q
   await expect(dialog).toHaveAccessibleName(decks[index].name);
   await expect(image).toBeVisible();
   await expect(download).toBeVisible();
-  expect((await image.boundingBox()).width).toBeLessThanOrEqual(180);
+  const size=(await image.boundingBox()).width;
+  expect(size).toBeGreaterThanOrEqual(280);
+  expect(size).toBeLessThanOrEqual(320);
   await dialog.getByRole('button',{name:/Enlarge Deck QR/}).click();
   const zoom=page.locator('.pd-qr-zoom');
   await expect(zoom).toBeVisible();
@@ -539,6 +541,16 @@ test('GT Backer appears separately and fills the same Hi-Tech in the builder, sh
  await expect(page.locator('#deck-card-image')).toHaveAttribute('src',composite);
  await page.keyboard.press('Escape');
  await expect.poll(()=>state.data.decks[0].backer?.id).toBe(backer.id);
+ // The same Backer and two separate Life Deck copies must survive a PNG round trip.
+ const pngCode=await page.evaluate(async saved=>{
+  const {drawDeckImage}=await import('/decks/deck-image.js');
+  const {default:jsQR}=await import('/decks/vendor/jsQR.js');
+  const canvas=await drawDeckImage(saved),{width,height}=canvas;
+  return jsQR(canvas.getContext('2d').getImageData(0,0,width,height).data,width,height)?.data;
+ },state.data.decks[0]);
+ const copy=await decodeDeck(pngCode,catalog);
+ expect(copy.backer?.id).toBe(backer.id);
+ expect(copy.cards.map(c=>[c.id,c.qty])).toEqual([[backer.id,2]]);
  await selected.getByRole('button',{name:'Clear GT Backer'}).click();
  await expect(selected).toHaveCount(0);
  await expect(page.locator('#deck-total')).toHaveText('3 cards');
