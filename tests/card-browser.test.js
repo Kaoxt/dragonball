@@ -52,6 +52,39 @@ const gtPromo=card=>card.game==='Dragon Ball GT'||card.subset==='GT Preview';
 const grid=b=>b.elements['card-grid'].children;
 const pageLink=(b,n)=>b.elements['pagination-top'].children.find(el=>el['aria-label']===`Page ${n}`);
 
+test('initial pageshow keeps the rendered grid and a cache restore resyncs the URL',()=>{
+ const b=browser('/cards/saiyan-saga/'),initial=grid(b);
+ assert.ok(initial.length);
+ b.events.pageshow({persisted:false});
+ assert.equal(grid(b),initial);
+ b.history.replaceState(null,'','/cards/trunks-saga/');
+ b.events.pageshow({persisted:true});
+ assert.match(grid(b)[0].href,/^\/cards\/trunks-saga\//);
+});
+
+test('card and deck pages preload their entry but wait for the session before importing it',async()=>{
+ for(const [page,entry] of [['cards/index','/cards/cards.js'],['decks/index','/decks/entry.js'],['decks/shared','/decks/shared.js']]){
+  const markup=readFileSync(new URL('../public/'+page+'.html',import.meta.url),'utf8');
+  const scripts=[...markup.matchAll(/<script [^>]*src="([^"?]+)/g)].map(match=>match[1]);
+  const nav=scripts.indexOf('/account/nav.js');
+  assert.ok(nav>=0&&nav<scripts.indexOf('/account/card-page.js'),page);
+  assert.ok(!scripts.includes(entry),page);
+  assert.ok(markup.includes('rel="modulepreload" data-card-page href="'+entry),page);
+ }
+ const loader=readFileSync(new URL('../public/account/card-page.js',import.meta.url),'utf8').replace('import(','load(');
+ const {promise:ready,resolve}=Promise.withResolvers();
+ const imports=[];
+ const run=vm.runInNewContext('(async()=>{'+loader+'})()',{
+  document:{querySelector:()=>({href:'/cards/cards.js'})},
+  window:{DragonSession:{ready}},load:url=>imports.push(url)
+ });
+ await new Promise(setImmediate);
+ assert.deepEqual(imports,[]);
+ resolve();
+ await run;
+ assert.deepEqual(imports,['/cards/cards.js']);
+});
+
 test('each set loads only its own booster header, including both promo collections',()=>{
  const early=['saiyan','frieza','trunks','androids','cell'];
  const sets=promoDirectory(catalog).sets;
@@ -87,7 +120,7 @@ test('Fusion Saga shows the ready cards in printed number order under its approv
   const view=page===1?b:browser('/cards/fusion-saga/?page='+page);
   assert.deepEqual(grid(view).map(card=>card.href),links.slice((page-1)*52,page*52));
  }
- b.events.pageshow();b.click(el.clear);
+ b.events.pageshow({persisted:true});b.click(el.clear);
  assert.equal(b.location.pathname,'/cards/fusion-saga/');
  assert.equal(el['collection-logo'].hidden,false);
  assert.equal(browser('/cards/').elements['collection-logo'].hidden,true);
@@ -287,7 +320,7 @@ test('Cards opens the set directory without fetching a card results grid',()=>{
  for(const set of browserSets(catalog))assert.equal(markup.includes(`href="${set.path}"`),set.directoryReady !== false,set.name);
  for(const slug of ['saiyan-saga','frieza-saga','trunks-saga'])assert.ok(markup.includes(`${slug}-cover.webp`));
  assert.equal(b.removed(),1);
- b.events.pageshow();assert.equal(grid(b).length,0);
+ b.events.pageshow({persisted:true});assert.equal(grid(b).length,0);
 });
 
 test('Find a card matches text anywhere in the displayed name only',()=>{
@@ -316,7 +349,7 @@ test('global card search finds matches across every set and keeps the search on 
  const matching=catalog.filter(c=>c.name.toLowerCase().includes('goku'));
  assert.ok(new Set(matching.map(c=>c.set)).size>1);
  assert.deepEqual(grid(b).map(c=>c.href),matching.sort((a,b)=>a.number.localeCompare(b.number,undefined,{numeric:true})).slice(0,52).map(cardPath));
- b.events.pageshow();assert.equal(el.query.value,'goku');
+ b.events.pageshow({persisted:true});assert.equal(el.query.value,'goku');
  b.click(grid(b)[0]);b.click(el['close-detail']);
  assert.equal(b.location.pathname,'/cards/all/');assert.equal(el.query.value,'goku');
 });
@@ -338,7 +371,7 @@ test('every page contains its 52-card slice without omissions or duplicates',()=
 
 test('page and filter URLs survive refresh and invalid pages are corrected',()=>{
  const b=browser('/cards/?page=2');const expected=grid(b).map(c=>c.href);
- b.events.pageshow();assert.deepEqual(grid(b).map(c=>c.href),expected);
+ b.events.pageshow({persisted:true});assert.deepEqual(grid(b).map(c=>c.href),expected);
  assert.deepEqual(grid(browser('/cards/?page=2')).map(c=>c.href),expected);
  for(const page of ['0','-2','NaN','1.5','Infinity','9007199254740992']){
   const invalid=browser('/cards/?page='+page);assert.equal(invalid.location.search,'');assert.equal(grid(invalid).length,52);
@@ -373,10 +406,10 @@ test('set pages and Reset stay within their set; small sets hide pagination',()=
  assert.deepEqual(grid(b).map(c=>c.href),expected);
  assert.equal(grid(b).length,Math.min(52,count));assert.equal(el['pagination-top'].hidden,count<=52);
  el.query.value='suspension';el.query.oninput();assert.equal(grid(b).length,1);
- b.events.pageshow();assert.equal(el.query.value,'suspension');
+ b.events.pageshow({persisted:true});assert.equal(el.query.value,'suspension');
  el.sort.value='name';el.sort.onchange();
  assert.equal(new URLSearchParams(b.location.search).get('sort'),'name');
- b.events.pageshow();assert.equal(el.sort.value,'name');
+ b.events.pageshow({persisted:true});assert.equal(el.sort.value,'name');
  b.click(el.clear);assert.equal(el.set.value,'Frieza Saga');assert.equal(el.sort.value,'number');
  assert.equal(b.location.search,'');assert.deepEqual(grid(b).map(c=>c.href),expected);
  el.set.value='Saiyan Saga';el.set.onchange();assert.equal(b.location.assigned,'/cards/saiyan-saga/');
@@ -450,7 +483,7 @@ test('Android set shows its banner through refresh and hides it outside that set
  assert.equal(el['collection-logo'].alt,'Androids Saga');
  const expected=catalog.filter(c=>c.set==='Androids Saga').sort((a,b)=>a.number.localeCompare(b.number,undefined,{numeric:true})).slice(0,52).map(cardPath);
  assert.ok(expected.length>0);assert.deepEqual(grid(b).map(c=>c.href),expected);
- b.events.pageshow();assert.equal(el['collection-logo'].hidden,false);
+ b.events.pageshow({persisted:true});assert.equal(el['collection-logo'].hidden,false);
  assert.equal(browser('/cards/').elements['collection-logo'].hidden,true);
  assert.equal(browser('/cards/trunks-saga/').elements['collection-logo'].alt,'Trunks Saga');
 });

@@ -22,7 +22,7 @@ import { setupBattleLog } from './arena-battle-log.js?v=20261223-table-tools';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
 import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261223-phase-notices';
 import { setupArenaAudio } from './arena-audio.js?v=20261220-notices';
-import { afterTableDraws, animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261215-playmat';
+import { afterTableDraws, animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261225-card-view';
 import { setupArenaHand } from './arena-hand.js?v=20261215-playmat';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
@@ -141,7 +141,8 @@ async function resumeTable(id) {
     $('resume-retry').hidden = false; status('Connection interrupted');
   }
 }
-function restoreTable() {
+async function restoreTable() {
+  await window.DragonSession?.ready;
   const saved = sessionToRestore(location.hash, readArenaSession());
   if (saved?.kind === 'room') { resumeTable(saved.room); return; }
   if (saved?.kind === 'practice') {
@@ -224,6 +225,7 @@ document.addEventListener('visibilitychange', () => {
   }
 });
 async function join(create) {
+  await window.DragonSession?.ready;
   let chosen;
   try { chosen = selectedLobbyDeck(); if(!chosen)throw Error('Choose your deck in the lobby first.'); } catch (e) { return toast(e.message); }
   const name = $('name').value.trim() || 'Player'; localStorage.setItem('score-name', name);
@@ -279,7 +281,8 @@ function connect() {
   socket.onerror = () => status('Connection interrupted');
 }
 setInterval(() => { if (socket?.readyState === WebSocket.OPEN) socket.send('ping'); }, 30000);
-function practice() {
+async function practice() {
+  await window.DragonSession?.ready;
   // Validate before leaving the lobby; a bad saved deck must not create a broken table.
   const next = newGame();
   const opponent = selectedComputerDeck();
@@ -1217,17 +1220,14 @@ $('card-zoom').addEventListener('close', () => {
 });
 restoreTable();
 
-
-
-
-async function loadArenaProfile() {
-  try {
-    const response=await fetch('/api/auth/session',{credentials:'same-origin',cache:'no-store'});
-    if(!response.ok)return;
-    arenaProfile=(await response.json()).user || null;
-    if(arenaProfile&&!game)$('name').value=arenaProfile.displayName || arenaProfile.username;
-  } catch { /* Guest tables remain available offline. */ }
+// Use the same account snapshot as the card art, including on a fast practice
+// start. Fetch saved decks in parallel while navigation checks the session.
+function syncArenaProfile(){
+  arenaProfile=window.DragonSession?.profile || null;
+  if(arenaProfile&&!game)$('name').value=arenaProfile.displayName || arenaProfile.username;
 }
-loadArenaProfile();refreshLobbyDecks();
-window.addEventListener('dragon:auth-signed-in',()=>{loadArenaProfile();refreshLobbyDecks();});
-window.addEventListener('dragon:auth-signed-out',()=>{lobbyDecks=[];lobbyDeck=null;refreshComputerDecks('@practice');$('lobby-deck').replaceChildren(new Option('Choose a deck…',''),new Option('Practice Deck','@practice',true,true));refreshLobbyDecks();});
+syncArenaProfile();
+window.addEventListener('dragon:session-member',syncArenaProfile);
+refreshLobbyDecks();
+window.addEventListener('dragon:auth-signed-in',refreshLobbyDecks);
+window.addEventListener('dragon:auth-signed-out',()=>{arenaProfile=null;lobbyDecks=[];lobbyDeck=null;refreshComputerDecks('@practice');$('lobby-deck').replaceChildren(new Option('Choose a deck…',''),new Option('Practice Deck','@practice',true,true));refreshLobbyDecks();});

@@ -200,7 +200,8 @@ $('close-detail').onclick=closeCard;
 $('card-detail').addEventListener('cancel',e=>{e.preventDefault();closeCard();});
 $('card-detail').addEventListener('click',e=>{if(e.target===$('card-detail')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeCard();}});
 window.addEventListener('popstate',()=>syncRoute());
-window.addEventListener('pageshow',()=>syncRoute());
+// The initial route is rendered below. Only rebuild when restoring a page.
+window.addEventListener('pageshow',event=>{if(event.persisted)syncRoute();});
 if(new URLSearchParams(location.search).has('query'))$('search-options').open=true;
 syncRoute();
 

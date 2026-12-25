@@ -11,33 +11,58 @@
  let sessionPending=false, sessionQueued=false, alertsPending=false, alertsQueued=false;
  const cachePreview=value=>{try{if(value)sessionStorage.setItem(cacheKey,JSON.stringify(value));else sessionStorage.removeItem(cacheKey);}catch{}};
  const safeAvatar=value=>{if(/^\/api\/avatars\/[0-9a-f-]{36}$/.test(value||''))return value;try{const url=new URL(value);if(url.protocol==='https:')return url.href;}catch{}return '/assets/default-avatar-dragonball.webp?v=20261103-card-back';};
+ // Share the first account check with card pages. A superseded request must
+ // never unblock them with the previous account's artwork.
+ let ready,profile=null;
+ window.DragonSession={
+  ready:new Promise(resolve=>{ready=resolve;}),
+  get profile(){return profile;}
+ };
+ function preview(){
+  try{return JSON.parse(sessionStorage.getItem(cacheKey));}catch{return null;}
+ }
  function showCardView(view){
+  ready();
+  clearTimeout(fallbackTimer);
   const design=view==='classic'?'classic':'v3';
   if(document.documentElement.dataset.cardView===design)return;
   document.documentElement.dataset.cardView=design;
   window.dispatchEvent(new Event('dragon:card-view-change'));
  }
- window.addEventListener('dragon:card-view-saved',event=>{authVersion++;showCardView(event.detail);refreshSession(true);});
+ // Keep public pages usable on a stalled connection. Only use a tab's
+ // preview on failure, never in place of a successful session response.
+ function fallback(){
+  if(!document.documentElement.dataset.cardView)showCardView(preview()?.cardView);
+ }
+ const fallbackTimer=setTimeout(fallback,6000);
+ window.addEventListener('dragon:card-view-saved',event=>{
+  authVersion++;
+  showCardView(event.detail);
+  const cached=preview();
+  if(cached?.name)cachePreview({...cached,cardView:event.detail});
+  refreshSession(true);
+ });
  function initialPreview(){
-  let cached;try{cached=JSON.parse(sessionStorage.getItem(cacheKey));}catch{}
+  const cached=preview();
   if(typeof cached?.name!=='string'||!cached.name.trim())return '<a id="account-nav" class="account-nav-link" href="/account/">Log In</a>';
   const name=cached.name.slice(0,100);
   return '<a class="account-loading-preview" href="/account/" aria-label="Checking account" aria-busy="true"><img src="'+esc(safeAvatar(cached?.avatar))+'" width="30" height="30" alt="" referrerpolicy="no-referrer"><span>'+esc(name)+'</span>'+chevron+'</a>';
  }
  async function refreshSession(changed=false){
-  const nav=document.getElementById('site-navigation');if(!nav)return;if(sessionPending){if(changed)sessionQueued=true;return;}sessionPending=true;const version=authVersion;
+  const nav=document.getElementById('site-navigation');if(!nav){fallback();return;}if(sessionPending){if(changed)sessionQueued=true;return;}sessionPending=true;const version=authVersion;
   let actions=document.getElementById('account-nav-actions');
   if(!actions){actions=document.createElement('div');actions.id='account-nav-actions';actions.className='account-nav-actions';actions.innerHTML=initialPreview();nav.append(actions);}
   try{
    const response=await (window.DragonNetwork?.fetch || fetch)('/api/auth/session',{credentials:'same-origin',cache:'no-store'});if(version!==authVersion)return;if(!response.ok)return;
    const {user}=await response.json();if(version!==authVersion)return;
    sessionKnown=true;
+   profile=user?{username:user.username,displayName:user.displayName,avatarUrl:user.avatarUrl}:null;
    window.dispatchEvent(new CustomEvent('dragon:session-member',{detail:user?.memberId??null}));
    showCardView(user?.cardView);
    if(!user){showSignedOut(actions);return;}
    actions.classList.add('is-signed-in');
    const raw=user.username||user.displayName||'',name=raw.charAt(0).toUpperCase()+raw.slice(1);
-   cachePreview({name,avatar:safeAvatar(user.avatarUrl)});
+   cachePreview({name,avatar:safeAvatar(user.avatarUrl),cardView:user.cardView});
    const key=JSON.stringify([user.id,user.username,user.displayName,user.avatarUrl,user.isAdmin]);
    if(identity!==key){
     identity=key;
@@ -58,6 +83,7 @@
   }catch{/* Keep the last usable account menu during a temporary failure. */}
   finally{
    sessionPending=false;
+   if(version===authVersion)fallback();
    const preview=actions.querySelector('.account-loading-preview');
    if(preview){preview.removeAttribute('aria-busy');preview.setAttribute('aria-label','Account');}
    if(sessionQueued){sessionQueued=false;queueMicrotask(()=>refreshSession());}
@@ -92,6 +118,7 @@
  }
  function showSignedOut(actions){
   identity='';
+  profile=null;
   cachePreview(null);
   showCardView('v3');
   if(actions){
@@ -113,7 +140,7 @@
  });
  document.addEventListener('keydown',e=>{const menu=document.querySelector('.account-dropdown[open]');if(e.key==='Escape'&&menu&&!isMobileMenu()){e.stopImmediatePropagation();menu.open=false;menu.querySelector('summary').focus();}},true);
  window.addEventListener('dragon:alerts',refreshAlerts);
- window.addEventListener('dragon:auth-signed-in',()=>{authVersion++;refreshSession(true);});
+ window.addEventListener('dragon:auth-signed-in',()=>{authVersion++;cachePreview(null);refreshSession(true);});
  window.addEventListener('dragon:auth-signed-out',()=>{
   authVersion++;
   showSignedOut(document.getElementById('account-nav-actions'));
@@ -127,7 +154,14 @@
  window.addEventListener('blur',()=>{away=true;});
  window.addEventListener('focus',resume);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)away=true;else resume();});
- window.addEventListener('pageshow',event=>{if(event.persisted){away=true;resume();}});
+ window.addEventListener('pageshow',event=>{
+  if(!event.persisted)return;
+  // Back/forward can restore a frozen page from before a preference change.
+  const cached=preview();
+  if(cached?.cardView)showCardView(cached.cardView);
+  away=true;
+  resume();
+ });
  setInterval(()=>{
   if(document.hidden)return;
   if(!sessionKnown)refreshSession();
