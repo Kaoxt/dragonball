@@ -83,10 +83,25 @@ function group(title,cards,deck){
   section.append(heading,list);
   return section;
 }
-export function deckList(deck){
-  const groups=[
-    ['Main Personality',deck.personalities],['Backer',[deck.backer]],['Mastery',[deck.masteryCard]],['Sensei',[deck.sensei]]
-  ];
+// The selected Backer belongs to the MP stack. Any Life Deck copies are
+// still listed with the ordinary cards and use the usual quantity controls.
+function backerGroup(deck){
+  const card=deck.backer;
+  const section=element('section','pd-group pd-backer'),heading=element('h3','','GT Backer');
+  heading.append(element('span','',card?'Excluded from total':'Required'));
+  section.append(heading);
+  if(!card)section.append(element('span','','No Backer selected'));
+  else if(card.set&&card.number!=null){
+    section.append(previewLink(link(card.name,cardPath(card)),card,deck),element('small','pd-by',card.set+' #'+card.number));
+  }else section.append(element('span','',card.name));
+  return section;
+}
+export function deckList(deck,needsBacker=false){
+  const list=element('div','pd-list');
+  const stack=deck.personalities.filter(Boolean);
+  if(stack.length)list.append(group('Main Personality',stack,deck));
+  if(deck.backer||needsBacker)list.append(backerGroup(deck));
+  const groups=[['Mastery',[deck.masteryCard]],['Sensei',[deck.sensei]]];
   const piles=new Map([['Allies',[]],['Setups',[]],['Drills',[]],['Events',[]],['Physical Combat',[]],['Energy Combat',[]]]);
   for(const c of deck.cards){
     const type=isPersonality(c)?'Allies':({Setup:'Setups',Drill:'Drills',Event:'Events'})[c.type]||c.type||'Other';
@@ -95,7 +110,6 @@ export function deckList(deck){
   }
   for(const [name,cards] of piles)groups.push([name,cards.sort((a,b)=>a.name.localeCompare(b.name))]);
   groups.push(['Sensei Deck',deck.senseiDeck]);
-  const list=element('div','pd-list');
   for(const [name,items] of groups){
     const cards=items.filter(Boolean);
     if(cards.length)list.append(group(name,cards,deck));

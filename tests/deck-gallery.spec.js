@@ -267,9 +267,9 @@ test('account keeps card view and profile without loading a second deck library'
  await expect(page.locator('#overview')).toBeVisible();
  const nav=page.getByRole('navigation',{name:'Account settings'});
  await nav.getByRole('link',{name:'Card view'}).click();
- const toggle=page.getByRole('switch',{name:'Restored Score artwork'});
+ const toggle=page.getByRole('switch',{name:'Score Original Cards', exact:true});
  await expect(page.getByRole('switch',{name:'Classic Score artwork'})).toHaveCount(0);
- await expect(toggle).toHaveAccessibleDescription(/Saiyan Saga cards #1–200\./);
+ await expect(toggle).toHaveAccessibleDescription('Use original Score designs where available. Turn off to use V3 artwork for all cards.');
  await expect(toggle).not.toBeChecked();
  await page.route('**/api/auth/card-view',route=>{
   const expected=user.cardView==='classic'?'v3':'classic';
@@ -490,8 +490,22 @@ test('shared list and gallery keep the same tiltable card viewer without navigat
   expect(button.y+button.height).toBeLessThanOrEqual(card.y);
   expect(card.y+card.height).toBeLessThan(height);
  }
+ // At full left tilt the top-right corner can extend over the close control.
+ await page.setViewportSize({width:800,height:1147});
+ const stage=viewer.locator('.card-motion-stage');
+ for(let i=0;i<5;i++)await stage.press('ArrowLeft');
+ await expect(viewer.locator('.card-object')).toHaveAttribute('style',/rotateY\(-30deg\)/);
+ expect(await close.evaluate(button=>{
+  const {x,y,width,height}=button.getBoundingClientRect();
+  const image=button.closest('dialog').querySelector('img');
+  // The face ignores clicks by default, even when it visually hides the X.
+  image.style.pointerEvents='auto';
+  const top=document.elementFromPoint(x+width/2,y+height/2);
+  image.style.removeProperty('pointer-events');
+  return top===button;
+ })).toBe(true);
  await page.setViewportSize({width:390,height:844});
- await viewer.locator('.card-motion-stage').press('ArrowRight');
+ await stage.press('ArrowRight');
  await expect(viewer.locator('.card-object')).toHaveAttribute('style',/rotateY/);
  await close.click();
  await expect(row).toBeFocused();
@@ -503,4 +517,57 @@ test('shared list and gallery keep the same tiltable card viewer without navigat
  await expect(viewer).toBeHidden();
  await expect(page).toHaveURL(/shared.html\?id=cards$/);
  expect(state.posts).toBe(0);
+});
+
+test('GT Backer appears separately and fills the same Hi-Tech in the builder, shared list and gallery',async({page})=>{
+ const deck=createDeck(),hi=snapshot(byId.get('shadow-dragon-273-goku-child-warrior')),backer=snapshot(byId.get('shadow-dragon-036-gokus-return'));
+ deck.personalities[1]=hi;
+ deck.cards=[{...backer,qty:2}];
+ const state=await account(page,{active:deck.id,decks:[deck]});
+ const art=route=>route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="1484"/>'});
+ await page.route('**/assets/cards/**',art);
+ await page.route('**/api/cards/gt-composite?*',art);
+ await page.goto('/decks/?view=builder&deck='+deck.id);
+ await page.locator('#gt-backer').selectOption(backer.id);
+ const selected=page.locator('#starting-extras .extra-row').filter({hasText:'GT Backer'});
+ await expect(selected).toContainText(backer.name);
+ await expect(page.locator('#deck-total')).toHaveText('3 cards');
+ await expect(page.locator('#starting-count')).toHaveText('1');
+ const composite=new RegExp('hiTech='+hi.id+'&backer='+backer.id);
+ await expect(page.locator('#personalities img')).toHaveAttribute('src',composite);
+ await page.locator('#personalities .deck-row .row-name').click();
+ await expect(page.locator('#deck-card-image')).toHaveAttribute('src',composite);
+ await page.keyboard.press('Escape');
+ await expect.poll(()=>state.data.decks[0].backer?.id).toBe(backer.id);
+ await selected.getByRole('button',{name:'Clear GT Backer'}).click();
+ await expect(selected).toHaveCount(0);
+ await expect(page.locator('#deck-total')).toHaveText('3 cards');
+ await expect(page.locator('#life-list .copies')).toHaveText('2');
+ await expect(page.locator('#personalities img')).toHaveAttribute('src',hi.image);
+
+ deck.backer=backer;
+ deck.discussion={title:deck.name,author:'Player',created_at:'2026-12-24T00:00:00Z',comments:0,
+   topic_id:10,card_count:3,personalities:[{name:hi.name,set:hi.set,number:hi.number,level:hi.level,qty:1}],
+   backer:{name:backer.name,set:backer.set,number:backer.number,qty:1},cards:deck.cards,senseiDeck:[]};
+ await page.route('**/api/decks?share=gt',route=>route.fulfill({json:{deck}}));
+ await page.goto('/decks/shared.html?id=gt');
+ await expect(page.locator('.pd-backer')).toContainText('Excluded from total');
+ await expect(page.locator('.pd-backer')).toContainText('Shadow Dragon Saga #36');
+ await expect(page.locator('.pd-total')).toHaveText('Total 3 cards');
+ await page.locator('.pd-backer a').click();
+ await expect(page.locator('#deck-card-image')).toHaveAttribute('src',backer.image);
+ await page.keyboard.press('Escape');
+ await page.locator('.pd-list a').first().click();
+ await expect(page.locator('#deck-card-image')).toHaveAttribute('src',composite);
+ await page.keyboard.press('Escape');
+ await page.locator('.pd-grid summary').click();
+ await expect(page.locator('.pd-grid h2').first()).toHaveText('Starting lineup · 1');
+ await expect(page.locator('.shared-card-grid img').first()).toHaveAttribute('src',composite);
+ await expect(page.locator('.shared-card-grid').first()).toContainText('GT Backer · '+backer.name);
+ deck.discussion=null;
+ await page.reload();
+ await expect(page.locator('.shared-card-grid').first()).toContainText('GT Backer · '+backer.name);
+ deck.backer=null;
+ await page.reload();
+ await expect(page.locator('.pd-grid')).toContainText('No Backer selected');
 });

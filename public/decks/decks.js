@@ -6,7 +6,7 @@ import {cardTypeLabel} from '../cards/card-types.js';
 import {personalityStackError} from '../cards/personality-identity.js';
 import {deckAdditionError, hiTechAllies, assertDeckEligible, assertTokuiRestrictions} from './eligibility.js';
 import {openCardPreview} from './card-preview.js?v=20261224-lightbox';
-import {setupDeckImages} from './deck-image.js?v=20261224-qr';
+import {setupDeckImages} from './deck-image.js?v=20261225-backers';
 import {catalog} from '../cards/catalog.js';
 import {coverChoices, deckCover, masteryCoverImage, sortedDecks} from './gallery.js?v=20261205-mastery-covers';
 import {parseDeck} from '../game.js';
@@ -87,6 +87,7 @@ function library(){
   const stamp=Date.parse(d.updatedAt||d.createdAt||'');
   if(Number.isFinite(stamp))copy.append(node('span',new Date(stamp).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'}),'deck-date'));
   copy.append(node('span',`${deckSize(d)} card${deckSize(d)===1?'':'s'} · ${d.visibility==='public'?'Public':d.visibility==='unlisted'?'Unlisted':'Private'}`,'deck-tile-meta'));
+  if(d.backer)copy.append(node('span','GT Backer · '+d.backer.name,'deck-tile-meta'));
   open.append(art,copy);
   const options=button('⋮',`Options for ${d.name||'Untitled deck'}`,()=>{selectDeck(d);$('tile-actions-title').textContent=d.name||'Untitled deck';$('tile-actions-dialog').showModal();},'deck-tile-options');
   tile.append(open,options);return tile;
@@ -184,7 +185,15 @@ function browse(){
   article.append(art,node('h2',c.name),node('p',`#${c.number} · ${cardTypeLabel(c.type)}${c.level?' · L'+c.level:''}`),actions);return article;
  }));renderCounts();
 }
-function remove(zone,c,index){if(zone==='personalities')removePersonality(deck,index);else if(['mastery','sensei'].includes(zone))deck[zone]=null;else{c.qty--;if(c.qty<=0)deck[zone]=deck[zone].filter(x=>x.id!==c.id);}changed();const pair=zone==='personalities'&&gatefoldPair(c);message(pair?'Removed '+gatefoldLabel(pair):'Removed one '+c.name);}
+function remove(zone,c,index){
+ if(zone==='personalities')removePersonality(deck,index);
+ else if(zone==='backer')selectBacker(deck,null);
+ else if(['mastery','sensei'].includes(zone))deck[zone]=null;
+ else{c.qty--;if(c.qty<=0)deck[zone]=deck[zone].filter(x=>x.id!==c.id);}
+ changed();
+ const pair=zone==='personalities'&&gatefoldPair(c);
+ message(zone==='backer'?'Cleared the GT Backer.':pair?'Removed '+gatefoldLabel(pair):'Removed one '+c.name);
+}
 function row(c,zone,index){
  const card=catalogById.get(c.id)||c;
  const el=node('div',undefined,'deck-row');
@@ -195,13 +204,13 @@ function row(c,zone,index){
   const img=node('img',undefined,'row-thumbnail');
   img.alt='';img.loading='lazy';img.decoding='async';
   img.onerror=()=>img.remove();
-  img.src=cardViewImage(card.image);title.append(img);
+  img.src=cardViewImage(zone==='personalities'?previewFace(card).image:card.image);title.append(img);
  }
  title.append(node('span',c.name,'row-title'));el.append(title);
  const controls=node('div',undefined,'quantity');
  if(zone==='cards'||zone==='senseiDeck'){
  controls.append(button('−',`Remove one ${c.name}`,()=>remove(zone,c,index),'small-control'),node('span',c.qty||1,'copies'),button('+',`Add one ${c.name}`,()=>{try{addCard(deck,c,zone);changed();}catch(e){message(e.message);}},'small-control'));
- }else controls.append(button('×',`Remove ${c.name}`,()=>remove(zone,c,index),'small-control'));
+ }else controls.append(button('×',zone==='backer'?'Clear GT Backer':`Remove ${c.name}`,()=>remove(zone,c,index),'small-control'));
  el.append(controls);return el;
 }
 function renderGroups(zone,container,empty){
@@ -243,7 +252,7 @@ function renderBacker(){
  const options=gtBackers.choices(deck),select=$('gt-backer');
  select.replaceChildren(new Option('Choose a Backer',''),...options.map(c=>new Option(c.name+' · '+c.set+' #'+c.number,c.id)));
  select.value=deck.backer?.id||'';
- $('gt-backer-note').textContent=deck.backer?'Applies to every GT Hi-Tech level. Excluded from deck size.':options.length?'Choose one Backer for all GT Hi-Tech levels before playing.':'No Backers match this Main Personality and Tokui-Waza.';
+ $('gt-backer-note').textContent=deck.backer?'One Backer applies to all GT Hi-Tech levels. Only copies in the Life Deck count toward deck size.':options.length?'Choose one Backer for all GT Hi-Tech levels before playing.':'No Backers match this Main Personality and Tokui-Waza.';
 }
 function renderDeck(){
  coverArt($('builder-cover'),deck);
@@ -263,7 +272,13 @@ function renderDeck(){
  senseiSection.dataset.deck=deck.id;
  $('sensei-count').textContent=side;
  $('personalities').replaceChildren(...deck.personalities.map((c,i)=>{const slot=node('div',undefined,'mp-slot');slot.append(node('span',i+1,'level-number'));slot.append(c?row(c,'personalities',i):button('Choose a personality',`Choose a level ${i+1} personality`,()=>chooseDestination('personalities',true),'row-name empty-slot'));return slot;}));
- $('starting-extras').replaceChildren(...['mastery','sensei'].map(k=>{const label=k==='mastery'?'Mastery':'Sensei',el=node('div',undefined,'extra-row');el.append(node('span',label,'extra-label'),deck[k]?row(deck[k],k):button(`Choose a ${k}`,`Choose a ${label}`,()=>chooseDestination(k,true),'row-name empty-slot'));return el;}));
+ const extras=[['mastery','Mastery'],['sensei','Sensei']];
+ if(deck.backer)extras.unshift(['backer','GT Backer · Excluded from total']);
+ $('starting-extras').replaceChildren(...extras.map(([key,label])=>{
+  const el=node('div',undefined,'extra-row');
+  el.append(node('span',label,'extra-label'),deck[key]?row(deck[key],key):button(`Choose a ${key}`,`Choose a ${label}`,()=>chooseDestination(key,true),'row-name empty-slot'));
+  return el;
+ }));
  renderGroups('cards',$('life-list'),'Add cards from Search to start your Life Deck.');
  renderGroups('senseiDeck',$('sensei-list'),'Choose “Sensei Deck” above the collection to add cards here.');
  const checks=hiTechAllies(deck).map(({card,zone})=>`${card.name}: remove this Hi-Tech Personality from the ${zone==='cards'?'Life Deck':'Sensei Deck'}; it cannot be an Ally.`);

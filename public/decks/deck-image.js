@@ -27,6 +27,7 @@ export async function drawDeckImage(deck){
  ctx.fillStyle='#ffba55';ctx.font='600 26px sans-serif';ctx.fillText('BUILD • SHARE • BATTLE',540,237);
  ctx.fillStyle='#fff';ctx.font='bold 42px sans-serif';ctx.fillText(deck.name||'Untitled deck',540,326,930);
  ctx.fillStyle='#dbc5cd';ctx.font='25px sans-serif';ctx.fillText(`${deckSize(deck)} cards · ${count(deck.senseiDeck)} Sensei Deck · ${deck.tokui||'No Tokui-Waza'}`,540,379,930);
+ if(deck.backer)ctx.fillText(`GT Backer · ${deck.backer.name} · ${deck.backer.set} #${deck.backer.number}`,540,419,930);
  ctx.drawImage(qr,Math.floor((1080-qr.width)/2),447);
  ctx.fillStyle='#fff';ctx.font='24px sans-serif';ctx.fillText('Import deck image at dragonballocg.com/decks',540,1432);
  return canvas;
@@ -45,6 +46,11 @@ export function setupDeckImages({catalog,getDeck,onImport}){
  function showCopy(imported){
    pending=imported;
    const title=document.createElement('h3');title.textContent=imported.name;const detail=document.createElement('p');detail.textContent=`${deckSize(imported)} cards · ${count(imported.senseiDeck)} Sensei Deck · ${imported.tokui||'No Tokui-Waza'}`;preview.append(title,detail);
+   if(imported.backer){
+    const backer=document.createElement('p');
+    backer.textContent=`GT Backer · ${imported.backer.name} · ${imported.backer.set} #${imported.backer.number}`;
+    preview.append(backer);
+   }
    status.textContent='Save this as a new private deck? Your existing decks will be kept. Review deck checks after importing.';$('confirm-image-import').hidden=false;
  }
  // Both the PNG and the shortcut pass through the same catalog checks,
