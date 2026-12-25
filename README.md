@@ -1,7 +1,7 @@
 # Dragon Ball production package
 
-Generated from [f089a06c83aa7beed1a8a535b522f116cc1a7f93](https://github.com/Kaoxt/dragonball/commit/f089a06c83aa7beed1a8a535b522f116cc1a7f93).
+Generated from [96f11cd4dbddfc3febf44125258351337fceaacb](https://github.com/Kaoxt/dragonball/commit/96f11cd4dbddfc3febf44125258351337fceaacb).
 
-Do not edit this branch directly. Full-resolution images, native SVGs and production evidence remain in the source repository. See `docs/small-deployments.md` on the source branch. The private R2 bucket serves original image bytes at unchanged URLs.
+Do not edit this branch directly. The source repository retains historical card assets and the approved R2 image registry. New Restored Score masters and proofs remain in the private Drive archive. See `docs/small-deployments.md` on the source branch. The private R2 bucket serves original image bytes at unchanged URLs.
 
 Cloudflare build command: `npm ci --include=optional && npm test && npm run check`. Deploy command: `npm run deploy`. Production branch: `cloudflare-production`. Disable builds for other branches. Keep `SKIP_DEPENDENCY_INSTALL=1`.

@@ -1,10 +1,12 @@
 import {catalog} from './catalog.js';
 
 const prefix='/assets/cards/';
+// Packaging fills this set with verified R2 additions beyond the original 200.
+const extraRestorations=new Set([]);
 const images=new Map();
 for(const card of catalog){
  const number=Number(card.number);
- const hasRestoration=card.set==='Saiyan Saga'&&number>=1&&number<=200;
+ const hasRestoration=(card.set==='Saiyan Saga'&&number>=1&&number<=200)||extraRestorations.has(card.id);
  const hiTech=card.rarity==='Hi-Tech'||/(?:^|-)ht(?:-|$)/i.test(card.id);
  if(!hasRestoration&&!hiTech)continue;
  for(const [original,folder] of [[card.image,''],[card.downloadImage,'downloads/']]){
