@@ -1,8 +1,9 @@
 import {fetchSharedDeck,qrPanel} from './public-qr.js?v=20261224-tabs-qr';
 import {cardViewImage} from '../cards/card-view.js';
 import {gtBackers} from '../cards/gt-backers.js';
-import {element,link,portrait,byline,mastery,comments,deckList,previewLink} from './presentation.js?v=20261224-lightbox';
+import {element,link,portrait,byline,comments,deckList,previewLink} from './presentation.js?v=20261224-lightbox';
 import {cardPath} from '../cards/card-links.js';
+import {deckSize} from './store.js';
 
 const root=document.getElementById('shared-deck');
 const el=(tag,text)=>element(tag,'',text);
@@ -40,19 +41,19 @@ try{
  header.append(link('Open deck builder','/decks/?view=builder','pd-new'));
  if(info)header.append(portrait(info));
  panel.append(header);
- const bar=element('div','pd-summary');
- if(info)bar.append(mastery(info),element('span','',info.card_count+' cards'));
- else bar.append(element('span','',deck.tokui||'Shared deck'));
- const copy=element('button','deck-text-link','Copy link');
- copy.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);copy.textContent='Link copied';}catch{window.prompt('Copy deck link',location.href);}};
- bar.append(copy);
- panel.append(bar);
- if(info)panel.append(deckList(info));
+ const size=info?.card_count??deckSize(deck);
+ const total=element('div','pd-total','Total ');
+ total.append(el('strong',size+(size===1?' card':' cards')));
  const grid=element('details','pd-grid');
  grid.append(el('summary','Card gallery'));
  if(deck.backer)grid.append(el('p','Backer: '+deck.backer.name+' · applies to all GT Hi-Tech levels'));
- if(info)grid.ontoggle=()=>{if(grid.open){gallery(deck,grid);grid.ontoggle=null;}};
- else{grid.open=true;gallery(deck,grid);}
- panel.append(grid,qrPanel(id,deck));
+ if(info){
+  grid.ontoggle=()=>{if(grid.open){gallery(deck,grid);grid.ontoggle=null;}};
+  panel.append(deckList(info),total,grid);
+ }else{
+  grid.open=true;gallery(deck,grid);
+  panel.append(grid,total);
+ }
+ panel.append(qrPanel(id,deck));
  root.replaceChildren(link('‹ Public Decks','/decks/?view=public','pd-back'),panel);
 }catch(e){root.replaceChildren(el('h2','Shared deck'),el('p',e.message),link('Public Decks','/decks/?view=public'));}

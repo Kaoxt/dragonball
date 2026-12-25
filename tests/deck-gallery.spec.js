@@ -356,7 +356,10 @@ for(const width of [360,1280])test(`listed deck keeps its compact QR below the c
  const state=await account(page);
  await page.route('**/api/decks?share=listed',route=>route.fulfill({json:{deck}}));
  await page.goto('/decks/shared.html?id=listed');
- const qr=page.locator('.pd-list + .pd-grid + .pd-export:last-child img');
+ await expect(page.locator('.pd-summary')).toHaveCount(0);
+ await expect(page.getByRole('button',{name:'Copy link'})).toHaveCount(0);
+ await expect(page.locator('.pd-intro + .pd-list + .pd-total')).toHaveText('Total 2 cards');
+ const qr=page.locator('.pd-total + .pd-grid + .pd-export:last-child img');
  await expect(qr).toBeVisible();
  expect((await qr.boundingBox()).width).toBeLessThanOrEqual(120);
  const preview=page.locator('.pd-qr-preview');
@@ -407,7 +410,8 @@ test('a visitor can download a shared PNG and import it as a new private deck',a
  const state=await account(page,{decks:[],active:null});
  await page.route('**/api/decks?share=sample',route=>route.fulfill({json:{deck}}));
  await page.goto('/decks/shared.html?id=sample');
- await expect(page.locator('.pd-grid + .pd-export:last-child img')).toBeVisible();
+ await expect(page.locator('.pd-grid[open] + .pd-total')).toHaveText('Total 2 cards');
+ await expect(page.locator('.pd-total + .pd-export:last-child img')).toBeVisible();
  await expect(page.locator('.pd-export a[download]')).toBeVisible();
  const [download]=await Promise.all([page.waitForEvent('download'),page.locator('.pd-export a[download]').click()]);
  expect(download.suggestedFilename()).toMatch(/\.png$/);
