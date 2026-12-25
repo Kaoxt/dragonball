@@ -268,7 +268,7 @@
   }
   function forumHeader(d,category,title,description){
     const newTopic=newTopicButton(d,category);
-    const followCategory=category?`<button type="button" id="follow-category" aria-pressed="${!!d.categoryFollow?.following}" ${!d.canPost?'disabled':''} title="Follow this forum to get notifications for new topics"><span data-follow-label>${d.categoryFollow?.following?'Following':'Follow'}</span><span class="forum-follow-count">${d.categoryFollow?.follower_count||0}</span></button>`:'';
+    const followCategory=category?`<button type="button" id="follow-category" aria-pressed="${!!d.categoryFollow?.following}" ${!d.canPost?'disabled':''} title="Follow this forum to get notifications for new topics">${followIcon}<span data-follow-label>${d.categoryFollow?.following?'Following':'Follow'}</span><span class="forum-follow-count">${d.categoryFollow?.follower_count||0}</span></button>`:'';
     return `<header class="issue-card forum-list-heading"><div class="forum-list-title-row"><h2>${esc(title)}</h2>${category?followCategory:newTopic}</div>${description?`<p>${esc(description)}</p>`:''}${category?`${subforums(d.categories,category.id)}<div class="forum-category-follow-row">${newTopic}</div>`:''}</header>`;
   }
   const memberStatistics=d=>`<section class="issue-results forum-member-statistics" aria-labelledby="member-statistics-heading"><div class="forum-section-title"><h2 id="member-statistics-heading">Member Statistics</h2></div><div class="forum-member-statistics-body"><dl class="forum-community-totals">${[['members','Total Members'],['topics','Topics'],['posts','Posts']].map(([key,label])=>`<div><dt>${label}</dt><dd>${(Number(d.stats?.[key])||0).toLocaleString()}</dd></div>`).join('')}</dl><div class="forum-newest-member">${d.newestMember?`<a class="forum-newest-avatar" href="#member/${encodeURIComponent(d.newestMember.member_id)}" aria-label="${esc(d.newestMember.author)}">${window.DragonIssueMedia.avatar(d.newestMember.author,d.newestMember.avatar_url,d.newestMember.avatar_color)}</a><div><p class="forum-newest-label">Newest Member</p><a class="forum-newest-name" href="#member/${encodeURIComponent(d.newestMember.member_id)}">${esc(d.newestMember.author)}</a><p class="issue-note">Joined <time datetime="${esc(d.newestMember.created_at)}">${date(d.newestMember.created_at)}</time></p></div>`:'<p class="issue-note">No members yet.</p>'}</div></div></section>`;
@@ -508,7 +508,15 @@
           <textarea id="reply-body" placeholder="Reply to this topic…" aria-label="${label}" name="body" minlength="2" maxlength="10000" rows="8" required></textarea>
         </div>
         ${status}
-        ${newsPage?'':'<div class="forum-multiquote-tray" hidden><button type="button" data-insert-quotes>Quote selected posts</button><button type="button" data-clear-quotes aria-label="Clear quote selection">×</button></div>'}
+        ${newsPage?'':`<div class="forum-multiquote-tray" hidden>
+          <button type="button" data-insert-quotes>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 3C4.6 3 1 5.9 1 9.5c0 1.8.9 3.4 2.4 4.6L2 18l5-2.2 2 .2c4.4 0 8-2.9 8-6.5S13.4 3 9 3Z"/><path d="M18.6 9.1c.4 4.9-4.3 8.5-9.5 8.5A8.6 8.6 0 0 0 15 20l2.2-.2L22 22l-1.4-3.9c4-3.2 2.7-7.3-2-9Z"/></svg>
+            <span data-quote-count aria-live="polite">Quote selected posts</span>
+          </button>
+          <button type="button" data-clear-quotes aria-label="Clear quote selection">
+            <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+          </button>
+        </div>`}
         <div class="forum-reply-actions">
           <label class="forum-reply-follow"><input type="checkbox" role="switch" id="reply-follow" ${t.following?'checked':''}>Follow topic</label>
           <button type="submit" class="forum-reply-submit" disabled>${newsPage?'Post Comment':'Submit Reply'}</button>
@@ -525,30 +533,11 @@
   const topicIcon=path=>`<svg class="topic-action-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>`;
   const shareIcon=topicIcon('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10.5 6-3.8m-6 6.8 6 3.8"/>');
   const followIcon=topicIcon('<path d="M12 2v2m6 6a6 6 0 0 0-12 0c0 4-1 6-2 7h16c-1-1-2-3-2-7ZM10 20q2 3 4 0"/>');
-  const replyIcon=topicIcon('<path fill="currentColor" stroke="none" d="M2 10 11 2v5c7 0 11 4 11 14-2-5-6-7-11-7v5Z"/>');
   function topicDate(value,prefix=''){
     const full=date(value);
     if(newsPage)return `<time datetime="${esc(value)}">${prefix}${full}</time>`;
     const short=new Date(value).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'});
     return `<time datetime="${esc(value)}" title="${full}"><span class="topic-full-date">${prefix}${full}</span><span class="mobile-topic-only">${short}</span></time>`;
-  }
-  function mobileTopicNav(signedIn){
-    const accountLink=path=>signedIn?path:'/account/?next='+encodeURIComponent(path);
-    const home=topicIcon('<path d="m2 11 10-8 10 8M5 9v12h5v-7h4v7h5V9"/>');
-    const chat=topicIcon('<path d="M14 10a6 6 0 0 1-6 6H3l1-3a6 6 0 1 1 10-3ZM10 18a7 7 0 0 0 6 3h5l-1-3a6 6 0 0 0-3-9"/>');
-    const mail=topicIcon('<rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>');
-    const menu=topicIcon('<path d="M3 5h18M3 12h18M3 19h18"/>');
-    return `<nav class="topic-nav" aria-label="Forum shortcuts">
-      <a href="/">${home}Home</a>
-      <a href="/forums/" aria-current="true">${chat}Forums</a>
-      <a href="${accountLink('/forums/#notifications')}">${followIcon}Notifications</a>
-      <a href="${accountLink('/forums/#messages')}">${mail}Messages</a>
-      <button type="button" popovertarget="topic-more" aria-controls="topic-more">${menu}Menu</button>
-    </nav>
-    <nav id="topic-more" popover aria-label="More links">
-      <a href="/arena/">Arena</a><a href="/cards/">Cards</a><a href="/circuit/">Circuit</a>
-      <a href="/decks/">Decks</a><a href="/rulebook/">Rules</a><a href="/account/">Account</a>
-    </nav>`;
   }
   function topicView(d,params){
     const t=d.topic;document.title=t.title+(newsPage?' | News':' | Forums')+' | Dragon Ball OCG';
@@ -559,9 +548,9 @@
     root.innerHTML=`${newsPage?`<nav class="forum-breadcrumbs" aria-label="Discussion navigation">${back()}<span aria-hidden="true">/</span><a href="${newsPage?'/forums/topic/'+t.id:'#list?category='+t.category_id}">${newsPage?'View in Announcements':esc(t.category_name)}</a></nav>`:forumNavigation(d,{id:t.category_id,name:t.category_name},t.title)}<div class="topic-header-wrap"><header class="forum-topic-heading"><div class="forum-topic-title"><h2 class="forum-topic-name">${esc(t.title)}</h2><div class="issue-meta">${flags(t)}</div></div><div class="forum-topic-details"><div class="forum-topic-byline">${window.DragonIssueMedia.avatar(t.author,t.avatar_url,t.avatar_color)}<div class="forum-topic-author-info"><span class="forum-topic-author-line"><a href="/forums/#member/${encodeURIComponent(t.member_id)}">${esc(t.author)}</a></span><span class="forum-topic-date">${topicDate(t.created_at)} in <a href="/forums/#list?category=${t.category_id}">${esc(t.category_name)}</a></span></div></div></div></header>
       <div class="forum-topic-reply-row">
         <div class="forum-topic-shortcuts">${share}<button type="button" id="follow-topic" aria-pressed="${!!t.following}" ${!d.canPost||t.hidden?'disabled':''} title="${d.authenticated?'See new replies in your followed topics':'Sign in to follow this topic'}">${newsPage?'':followIcon}<span data-follow-label>${t.following?'Following':'Follow'}</span><span class="forum-follow-count">${t.follower_count||0}</span></button></div>
-        ${canReply(d)?`<button type="button" class="forum-reply-shortcut" id="jump-to-reply">${newsPage?'':replyIcon}${replyLabel}</button>`:guestReply?`<a href="${signIn}" class="forum-reply-shortcut mobile-topic-only">${replyIcon}Sign in to reply</a>`:''}
+        ${canReply(d)?`<button type="button" class="forum-reply-shortcut" id="jump-to-reply">${replyLabel}</button>`:guestReply?`<a href="${signIn}" class="forum-reply-shortcut mobile-topic-only">Sign in to reply</a>`:''}
       </div></div>
-      ${postHtml(t,d,'topic')}${discussionHtml(d,params)}${newsPage?'':mobileTopicNav(d.authenticated)}`;
+      ${postHtml(t,d,'topic')}${discussionHtml(d,params)}`;
     if(t.deck&&!newsPage){
       const body=$('topic-'+t.id).querySelector('.forum-rich');
       const view=document.createElement('a');
@@ -609,12 +598,13 @@
     const selected=new Map(), included=new Map();
     const input=form.elements.body, tray=form.querySelector('.forum-multiquote-tray');
     const insert=tray.querySelector('[data-insert-quotes]'), cards=form.querySelector('.forum-quoted-posts');
+    const countLabel=insert.querySelector('[data-quote-count]')||insert;
     const status=form.querySelector('[data-status]');
     const minLength=input.minLength;
     const message=(draft=input.value)=>[...included.values(),draft].filter(Boolean).join('\n\n');
     function updateSelection(){
       tray.hidden=!selected.size;
-      insert.textContent='Quote '+selected.size+' '+(selected.size===1?'post':'posts');
+      countLabel.textContent='Quote '+selected.size+' '+(selected.size===1?'post':'posts');
       root.querySelectorAll('[data-multiquote]').forEach(b=>{
         const active=selected.has(b.dataset.multiquote+'-'+b.dataset.id);
         b.setAttribute('aria-pressed',String(active));
@@ -662,7 +652,7 @@
     insert.onclick=()=>add(selected);
     tray.querySelector('[data-clear-quotes]').onclick=()=>{
       const first=root.querySelector('[data-multiquote][aria-pressed=true]');
-      selected.clear();updateSelection();first?.focus();
+      selected.clear();updateSelection();first?.focus({preventScroll:true});
     };
     cards.onclick=e=>{
       const b=e.target.closest('[data-remove-quote]');if(!b||form.dataset.busy)return;
@@ -831,6 +821,7 @@
     busyRegion.setAttribute('aria-busy','true');
     const applyLayout=()=>{
       forumPage?.classList.toggle('forum-topic-page',view==='topic');
+      forumPage?.classList.toggle('forum-list-page',view==='list'||view==='followed');
       if(newsPage)document.body.classList.toggle('news-detail-page',view==='topic'||view==='archive');
     };
     try{
