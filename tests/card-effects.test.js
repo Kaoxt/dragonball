@@ -357,6 +357,14 @@ test('both seats get ordered Personality entry notices even when the computer ma
   for(const seat of [0,1])assert.equal(view(g,seat).lastTriggers,null);
 });
 
+test('entry effects moving cards announce the zones and count to both seats',()=>{
+  const g=game();
+  add(g,'saiyan-221-vegetas-quickness-drill','drills');
+  add(g,red,'discard');
+  enterCombat(g);
+  for(const seat of [0,1])assert.equal(view(g,seat).lastTriggers.notices[0].detail,'Discard → Hand (1)');
+});
+
 test('only accepting the defender’s optional entry effect produces a public notice',()=>{
   for(const accept of [false,true]){
     const g=game();

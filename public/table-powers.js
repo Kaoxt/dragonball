@@ -527,6 +527,19 @@ export function drainPowers(g, resume = null) {
   }
 }
 
+// Describe zone changes without naming hidden cards or private choices.
+function describeMoves(g, job, moves) {
+  const zones = {deck:'Life Deck', hand:'Hand', discard:'Discard', removed:'Banished',
+    noncombat:'Setups', senseiDeck:'Sensei Deck', dragonballs:'Dragon Balls'};
+  const counts = new Map();
+  for (const {owner, from, to} of moves) {
+    const route = (owner === job.owner ? '' : g.players[owner].name + ' · ') +
+      (zones[from] || from) + ' → ' + (zones[to] || to);
+    counts.set(route, (counts.get(route) || 0) + 1);
+  }
+  return Array.from(counts, ([route, n]) => route + ' (' + n + ')').join(' · ');
+}
+
 // The animation event batches a whole action. Keep each triggered card's
 // public result separate, even when the defender's draw replaces that event.
 function runTriggeredEffect(g, job) {
@@ -550,6 +563,7 @@ function runTriggeredEffect(g, job) {
       (owner === job.owner ? '' : g.players[owner].name + ' ') +
       (after > before ? '+' : '') + (after - before) + ' ' + counter);
     if (detail) results.push(detail);
+    else if (moved.length) results.push(describeMoves(g, job, moved));
     g.lastTriggers.notices.push({owner: job.owner, trigger: job.trigger,
       sourceName: name(job.source), detail: results.join(' · ')});
     // Retain the combined animations, without attributing this card's

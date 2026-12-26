@@ -247,7 +247,7 @@ function queueNamedUse(g,owner,card){
   const actor=controlledPersonality(g,owner);
   const filter=faceUp(g,actor)&&compileCard(actor).onNamedUse;
   if(!filter||card.uid===actor.uid||!matches(card,filter))return;
-  enqueuePower(g,{kind:'cardEffect',owner,source:source(actor,'mp'),ops:[
+  enqueuePower(g,{kind:'cardEffect',owner,source:source(actor,'mp'),trigger:'onPlay',ops:[
     {op:'move',from:'discard',target:'self',to:'deck',filter,choose:true,amount:1,shuffle:true}
   ]});
 }
@@ -760,7 +760,7 @@ export function cardPhaseTriggers(g,previous) {
   if (which === 'turnStart' && activeSensei(g,g.turn) === 'shadow-dragon-194-kabito-kai-sensei') {
     const player = g.players[g.turn];
     if (player.zones.discard.length) enqueuePower(g,{kind:'cardEffect', key:'card-effect', owner:g.turn,
-      source:source(player.sensei,'sensei'), context:{}, ops:[{op:'optional',
+      source:source(player.sensei,'sensei'), trigger:which, context:{}, ops:[{op:'optional',
         text:'Put your bottom discard on the bottom of your Life Deck?',
         ops:[{op:'move',target:'self',from:'discard',to:'deck',edge:'bottom',bottom:true,amount:1}]}]});
   }
@@ -783,7 +783,7 @@ export function cardPhaseTriggers(g,previous) {
     if(which==='endCombat')for(const c of p.zones.allies){
       if(c.helpTurn!==g.turnNumber)continue;
       delete c.helpTurn;
-      enqueuePower(g,{kind:'cardEffect',owner:seat,source:source(c,'allies'),ops:[
+      enqueuePower(g,{kind:'cardEffect',owner:seat,source:source(c,'allies'),trigger:which,ops:[
         {op:'optional',text:'Shuffle Supreme Kai back into the Life Deck?',ops:[{op:'returnAlly'}]}
       ]});
     }
@@ -869,7 +869,7 @@ export function cardEndTurnPowers(g) {
   g.cardEndTurn=g.turnNumber;
   for (const {card,id} of ballPowers(g,g.turn)) {
     if (dragonBallEffects[id]?.continuous !== 'rejuvenationDiscard') continue;
-    enqueuePower(g,{kind:'cardEffect', key:'card-effect', owner:g.turn, source:source(card,'dragonballs'), context:{},
+    enqueuePower(g,{kind:'cardEffect', key:'card-effect', owner:g.turn, source:source(card,'dragonballs'), trigger:'endTurn', context:{},
       ops:[{op:'conditional', condition:'your opponent has 2 or more cards in their hand', no:[], yes:[
         {op:'move',target:'opponent',chooser:'opponent',from:'hand',to:'discard',choose:true,amount:1}
       ]}]});
