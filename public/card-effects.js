@@ -3,7 +3,7 @@ import { attackPower, cardPlayPlan, handAttackRestriction } from './card-play.js
 import { catalog } from './cards/catalog.js';
 import { personalityMetadata, personalityCharacter } from './cards/personality-identity.js';
 import {dragonBallEffects, dragonBallKey} from './dragon-ball-effects.js';
-import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, protectedDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261226-arena-effects';
+import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, protectedDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261226-power-reveal';
 const require=(ok,message)=>{if(!ok)throw new Error(message);};
 const mp=p=>p.personalities[p.level-1];
 const gohanSwordplay = 'majin-buu-065-gohan-s-swordplay-drill';
@@ -207,6 +207,7 @@ export function activateCardPower(g,seat,a) {
   if(a.key==='control'){takeAllyControl(g,seat,c);return;}
   if(a.key==='endBallCombat') {
     const action=cardPowerPlan(g,seat,c,a.from)?.actions.find(x=>x.key===a.key);require(action&&!action.reason,action?.reason||'This power is not available.');
+    g.lastPlay={version:g.version+1,owner:seat,uid:c.uid,from:a.from,to:a.from};
     delete state(g.players[seat]).floating[c.uid].endCombat;
     enqueuePower(g,{kind:'cardEffect',key:'card-effect',owner:seat,source:source(c,a.from),ops:[{op:'endCombat'},{op:'stages',target:'mp',full:true}],context:{}});drainPowers(g);return;
   }

@@ -12,7 +12,7 @@ export function setupMatchResults(imageFor) {
     if(!game || game.status !== 'finished' || !game.players[game.winner]) return close();
     const winner = game.players[game.winner], won = game.winner === seat;
     const card = winner.personalities[winner.level-1], art = card && imageFor(card);
-    const outcome = won ? 'Victory!' : 'Defeat';
+    const outcome = won ? 'WIN' : 'LOSE';
     const ending = [...game.log].reverse().find(e => /wins by|conceded the game/i.test(e.text));
     dialog.className = `match-results ${won ? 'is-victory' : 'is-defeat'} results-${page}`;
     if (page === 'log') {
@@ -23,7 +23,11 @@ export function setupMatchResults(imageFor) {
       list.scrollTop = list.scrollHeight;
       return;
     }
-    dialog.innerHTML = `<div class="results-sparks" aria-hidden="true"></div><div class="results-heading">${characterHTML(game.players[seat],imageFor)}<p>${esc(game.players[seat].name)}</p><h2 id="match-result-title">${outcome}</h2><span>${esc(game.players[seat].name)} vs ${esc(game.players[1-seat].name)}</span></div>
+    dialog.innerHTML = `<div class="results-sparks" aria-hidden="true"></div><div class="results-heading">
+        <h2 id="match-result-title"><span>${outcome}</span><img src="/arena/result-${outcome.toLowerCase()}.svg" alt="" draggable="false"></h2>
+        ${characterHTML(game.players[seat],imageFor)}<p>${esc(game.players[seat].name)}</p>
+        <b>VS</b><span class="results-rival">${esc(game.players[1-seat].name)}</span>${characterHTML(game.players[1-seat],imageFor)}
+      </div>
       <div class="results-card">${art ? `<img src="${esc(art)}" alt="${esc(card.name)}" draggable="false">` : ''}${page === 'summary' ? `<p>Winning Personality · ${esc(card?.name || winner.name)}</p>` : ''}</div>
       ${page === 'summary' ? `<div class="results-details"><p>${esc(ending?.text || winner.name + ' wins the game.')}</p><dl><div><dt>Turns played</dt><dd>${esc(game.turnNumber)}</dd></div><div><dt>Your turn order</dt><dd>${game.firstPlayer?.winner === seat ? 'First' : game.firstPlayer?.winner === 1-seat ? 'Second' : '—'}</dd></div></dl></div><div class="results-actions"><button type="button" data-results="log">Battle Log</button><button type="button" data-results="close">Return to Table</button></div>` : '<button class="results-proceed" type="button" data-results="summary">Tap to Continue</button>'}`;
     styleCharacterPortraits(dialog);

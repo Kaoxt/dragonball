@@ -59,9 +59,13 @@ const triggerLabels = {
   afterBlock: 'After Block', turnStart: 'Turn Start', endTurn: 'Turn End',
   endCombat: 'Combat End', rejuvenation: 'Rejuvenation Effect'
 };
+const powerLabels = {
+  mastery:'Mastery Used', sensei:'Sensei Used', mp:'Personality Power',
+  allies:'Ally Power', drills:'Drill Power', dragonballs:'Dragon Ball Power', noncombat:'Setup Used'
+};
 
 // Only announce committed transitions, never an existing state on reconnect.
-export function setupTurnNotices(playSound) {
+export function setupTurnNotices(playSound, revealPower) {
   const phaseNotice = document.getElementById('arena-phase-notice');
   const phaseTitle = phaseNotice.querySelector('strong');
   const notice = document.getElementById('arena-combat-notice');
@@ -69,7 +73,8 @@ export function setupTurnNotices(playSound) {
   const detail = notice.querySelector('.combat-notice-detail');
   const waiting = [];
   const queue = [];
-  let previous, viewer, timer, sound, pendingPhase, phaseTimer;
+  let previous, viewer, timer, sound, pendingPhase, phaseTimer, cancelPower;
+  const showing = () => !!cancelPower || !notice.hidden;
 
   function clearPhase() {
     clearTimeout(phaseTimer);
@@ -79,39 +84,52 @@ export function setupTurnNotices(playSound) {
 
   function clear(discard = false) {
     if (discard) clearPhase();
+    cancelPower?.();
+    cancelPower = null;
     clearTimeout(timer);
     sound?.cancel();
     sound = null;
     notice.hidden = true;
     queue.length = 0;
     const callbacks = waiting.splice(0);
-    if (!discard) for (const run of callbacks) run();
+    for (const {run, cancel} of callbacks) {
+      if (discard) cancel?.();
+      else run();
+    }
   }
 
-  function show(kind, label, caption, owner) {
+  function next() {
+    cancelPower = null;
+    notice.hidden = true;
+    if (queue.length) show(...queue.shift());
+    else clear();
+  }
+
+  function show(kind, label, caption, owner, power) {
     clearPhase();
+    if (power?.source) {
+      cancelPower = revealPower({kind, label, ...power}, next);
+      return;
+    }
     notice.dataset.kind = kind;
     notice.dataset.side = owner === viewer ? 'self' : 'opponent';
     title.textContent = label.replace(/ (?=\S+$)/, '\n');
     detail.textContent = caption;
     notice.hidden = false;
     sound = playSound(kind === 'entry' ? 'combatEntry' : 'attackNotice');
-    timer = setTimeout(() => {
-      if (queue.length) show(...queue.shift());
-      else clear();
-    }, kind === 'attack' ? 950 : kind === 'trigger' ? 2100 : 1350);
+    timer = setTimeout(next, kind === 'attack' ? 950 : kind === 'trigger' ? 2100 : 1350);
   }
 
   function announce(...args) {
-    if (notice.hidden) show(...args);
+    if (!showing()) show(...args);
     else queue.push(args);
   }
 
   document.addEventListener('visibilitychange', () => { if (document.hidden) clear(true); });
   return {
-    get showing() { return !notice.hidden; },
+    get showing() { return showing(); },
     reset() { previous = null; clear(true); },
-    after(run) { if (notice.hidden) run(); else waiting.push(run); },
+    after(run, cancel) { if (showing()) waiting.push({run, cancel}); else run(); },
     // Use the existing pause before Power Up resolves and keep the controls live.
     presentPhase() {
       if (!pendingPhase || document.hidden) return;
@@ -132,7 +150,7 @@ export function setupTurnNotices(playSound) {
       }
       if (game.version <= before.version) return;
       if (before.turnNumber !== game.turnNumber || (before.phase === 'Combat' && game.phase !== 'Combat') ||
-          (before.lastTriggers && !game.lastTriggers)) clear(true);
+          (before.lastTriggers && !game.lastTriggers) || (before.lastTableEffect && !game.lastTableEffect)) clear(true);
       if (game.phase !== before.phase || game.turnNumber !== before.turnNumber) {
         clearPhase();
         if (game.phase === 'Planning' || game.phase === 'Power Up') pendingPhase = game.phase;
@@ -140,23 +158,39 @@ export function setupTurnNotices(playSound) {
       if (game.combatDeclared && !before.combatDeclared && before.phase === 'Declare' && before.turn === game.turn) {
         announce('entry', 'Entering Combat', game.players[game.turn].name, game.turn);
       }
+      const play = game.lastPlay, effect = game.lastTableEffect;
+      const revealed = new Set();
+      function power(owner, zone, card) {
+        if (!card || card.faceDown) return;
+        const player = game.players[owner].name, name = card.name || card.id;
+        const detail = effect?.version > before.version && effect.sourceUid === card.uid
+          ? effect.detail.replace(/^Used power\.\s*/, '') : '';
+        announce(zone, powerLabels[zone], player + ' · ' + name, owner, {player, source:card, name, detail});
+        revealed.add(card.uid);
+      }
       // Each confirmed use updates the public card once, even for multi-step powers.
       for (const [owner, player] of game.players.entries()) {
         for (const zone of ['mastery', 'sensei']) {
           const card = player[zone];
           if (!(card?.lastPowerVersion > before.version)) continue;
-          const label = zone === 'mastery' ? 'Mastery Used' : 'Sensei Used';
-          announce(zone, label, player.name + ' · ' + (card.name || card.id), owner);
+          power(owner, zone, card);
         }
+      }
+      // An activated table card can move as a cost or change level. Resolve
+      // its face from the public table just before the action, never a hand.
+      if (play?.version > before.version && !play.cue && powerLabels[play.from]) {
+        const player = before.players[play.owner];
+        const cards = play.from === 'mp' ? player.personalities : player.zones[play.from];
+        power(play.owner, play.from, cards?.find(c => c.uid === play.uid));
       }
       if (game.lastTriggers?.version > before.version) {
-        for (const {owner, trigger, sourceName, detail} of game.lastTriggers.notices) {
-          const caption = game.players[owner].name + ' · ' + sourceName;
-          announce('trigger', triggerLabels[trigger] || 'Card Effect', detail ? caption + '\n' + detail : caption, owner);
+        for (const {owner, trigger, sourceName, source, detail} of game.lastTriggers.notices) {
+          const player = game.players[owner].name, caption = player + ' · ' + sourceName;
+          announce('trigger', triggerLabels[trigger] || 'Card Effect', detail ? caption + '\n' + detail : caption,
+            owner, {player, source, name:sourceName, detail});
         }
       }
-      if (game.phase !== 'Combat') return;
-      const play = game.lastPlay;
+      if (game.phase !== 'Combat') return revealed;
       const attack = game.pendingAttack;
       if (attack && play?.cue?.kind === 'attack' && play.uid === attack.uid && play.version > before.version) {
         if (attack.from === 'rule') announce('attack', attack.name, game.players[attack.owner].name, attack.owner);
@@ -165,6 +199,7 @@ export function setupTurnNotices(playSound) {
                  game.undonePlayVersion != null) {
         clear(true);
       }
+      return revealed;
     }
   };
 }

@@ -11,8 +11,15 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
   let discard = null;
   function markHand() {
     for (const card of document.querySelectorAll('#hand [data-card]')) {
-      if (discard) card.setAttribute('aria-pressed', String(selected.has(card.dataset.card)));
-      else card.removeAttribute('aria-pressed');
+      if (discard) {
+        card.setAttribute('aria-pressed', String(selected.has(card.dataset.card)));
+        card.setAttribute('aria-keyshortcuts', 'Shift+Enter');
+        card.setAttribute('aria-description', 'Enter to view. Shift+Enter to add or remove this discard.');
+      } else if (card.hasAttribute('aria-pressed')) {
+        card.removeAttribute('aria-pressed');
+        card.removeAttribute('aria-keyshortcuts');
+        card.removeAttribute('aria-description');
+      }
     }
   }
   function selectDiscard(value, fromDrop = false) {
@@ -83,7 +90,10 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
       const icon = $('arena-play-target').querySelector('svg').cloneNode(true);
       const label = document.createElement('strong');
       label.textContent = 'Discard Here';
-      description.textContent = 'Drag or select ' + power.max + (power.max === 1 ? ' card' : ' cards') + ' from your hand.';
+      const hint = document.createElement('small');
+      hint.textContent = 'Tap a card in this box to remove it.';
+      label.append(hint);
+      description.textContent = 'Drag ' + power.max + (power.max === 1 ? ' card' : ' cards') + ' here. Tap a card in hand to view it.';
       const preview = document.createElement('ul');
       preview.className = 'discard-preview';
       preview.setAttribute('aria-label', 'Cards selected for discard');
@@ -100,19 +110,27 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
         for (const value of selected) {
           const option = eligible.get(value);
           const item = document.createElement('li');
+          const remove = document.createElement('button');
+          remove.type = 'button';
+          remove.setAttribute('aria-label', 'Remove ' + option.label + ' from discard selection');
+          remove.onclick = () => {
+            if (discard?.id === id && selected.has(value)) selectDiscard(value);
+          };
+          item.append(remove);
           const src = option.card && imageFor(option.card);
           if (src) {
             const img = document.createElement('img');
             img.alt = option.label;
-            img.onerror = () => { item.textContent = option.label; };
+            img.onerror = () => { remove.textContent = option.label; };
             if (isLandscapeCard(option.card)) img.classList.add('arena-landscape-thumb');
             img.src = src;
-            item.append(img);
-          } else item.textContent = option.label;
+            remove.append(img);
+          } else remove.textContent = option.label;
           items.push(item);
         }
         preview.replaceChildren(...items);
         preview.hidden = selected.size === 0;
+        hint.hidden = selected.size === 0;
         if (revealLatest) preview.scrollLeft = preview.scrollWidth;
         status.textContent = selected.size + ' of ' + power.max + ' selected';
         confirm.disabled = selected.size !== power.max;
