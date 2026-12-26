@@ -222,7 +222,12 @@ test('combat offers gray Pass and orange Final Physical Attack alongside hand at
   expect(damage.y+damage.height).toBeLessThan(844);
   await page.locator('#close-card-zoom').click();
   await expect(card).toHaveCount(1);
+  // Keep the second gesture a drag even if a slow browser takes longer
+  // than the 300 ms hold threshold between the two input events.
+  await page.clock.install({time:new Date('2026-12-26T11:59:00Z')});
+  await page.clock.pauseAt(new Date('2026-12-26T12:00:00Z'));
   await page.mouse.move(x,y);await page.mouse.down();await page.mouse.move(x,y-45,{steps:5});
+  await page.clock.resume();
   const target=page.locator('#arena-play-target');await expect(target).toBeVisible();
   await expect(target.locator('#play-target-damage')).toHaveText('If unblocked · 7 life cards');
   const drop=await target.boundingBox();

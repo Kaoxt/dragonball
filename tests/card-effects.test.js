@@ -365,6 +365,18 @@ test('entry effects moving cards announce the zones and count to both seats',()=
   for(const seat of [0,1])assert.equal(view(g,seat).lastTriggers.notices[0].detail,'Discard → Hand (1)');
 });
 
+test('Vegeta’s entry notice says a hand was seen without identifying any cards',()=>{
+  const g=game();
+  const vegeta=g.players[0].personalities[0]=card('cell-193-vegeta-the-last-prince');
+  add(g,'frieza-005-red-energy-disk','hand',1);
+  enterCombat(g);
+  assert.equal(view(g,1).lastTriggers,null);
+  answer(g,[]);
+  for(const seat of [0,1])assert.deepEqual(view(g,seat).lastTriggers.notices,[
+    {owner:0,trigger:'entry',sourceName:vegeta.name,detail:'Looked at the opponent’s hand.'}
+  ]);
+});
+
 test('only accepting the defender’s optional entry effect produces a public notice',()=>{
   for(const accept of [false,true]){
     const g=game();
