@@ -110,6 +110,99 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
 
+test('level arrows browse either MP stack outside the card without changing the match',async({page})=>{
+  await page.goto('/arena/');
+  await page.locator('#practice').click();
+  const dialog=page.locator('#card-zoom'), art=dialog.locator('#card-zoom-image');
+  const previous=dialog.getByRole('button',{name:'Previous level'});
+  const next=dialog.getByRole('button',{name:'Next level'});
+  const saved=()=>page.evaluate(()=>sessionStorage.getItem('score-arena-session-v1'));
+  const before=await saved();
+  for(const [owner,width] of [[0,320],[1,1440]]){
+    await page.setViewportSize({width,height:844});
+    await page.locator('#board [data-card^="'+owner+':mp:"]').click();
+    await expect(previous).toBeDisabled();
+    await expect(dialog.locator('.personality-scouter')).toBeVisible();
+    await next.click();
+    await expect(dialog).toHaveAccessibleName(/Level 2 of 4/);
+    await expect(art).toHaveAttribute('src',owner ? /saiyan-174-vegeta/ : /saiyan-159-goku/);
+    await expect(dialog.locator('.personality-scouter,[data-card-action]')).toHaveCount(0);
+    const [left,card,right]=await Promise.all([previous,art,next].map(el=>el.boundingBox()));
+    expect(left.x).toBeGreaterThanOrEqual(0);
+    expect(left.x+left.width).toBeLessThanOrEqual(card.x);
+    expect(right.x).toBeGreaterThanOrEqual(card.x+card.width);
+    expect(right.x+right.width).toBeLessThanOrEqual(width);
+    await next.press('ArrowRight');
+    await next.click();
+    await expect(next).toBeDisabled();
+    await previous.click();
+    await expect(dialog).toHaveAccessibleName(/Level 3 of 4/);
+    await dialog.getByRole('button',{name:'View All Levels'}).click();
+    await page.locator('#pile-dialog [data-mp-preview="'+owner+':0"]').click();
+    await expect(previous).toBeDisabled();
+    await expect(dialog.locator('.personality-scouter')).toBeVisible();
+    await page.locator('#close-card-zoom').click();
+  }
+  expect(await saved()).toBe(before);
+  await page.locator('#board [data-card^="0:mastery:"]').click();
+  await expect(dialog.locator('.level-arrow:visible')).toHaveCount(0);
+});
+
+for(const width of [390,1440])test(`scouter follows the displayed Score and V3 artwork on the mat and in zoom at ${width}px`,async({page})=>{
+  await page.setViewportSize({width,height:844});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/arena/');
+  await page.locator('#practice').click();
+  await page.evaluate(async()=>{
+    const {catalog}=await import('/cards/catalog.js');
+    const key='score-arena-session-v1',saved=JSON.parse(sessionStorage.getItem(key));
+    const [self,opponent]=saved.game.players;
+    self.stages=10;
+    const gt=catalog.find(c=>c.id==='baby-101-baby-gohan');
+    opponent.personalities[0]={...gt,uid:crypto.randomUUID(),maxStages:16};
+    opponent.stages=16;
+    sessionStorage.setItem(key,JSON.stringify(saved));
+  });
+  await page.reload();
+  const goku=page.locator('#board [data-card^="0:mp:"]'),gt=page.locator('#board [data-card^="1:mp:"]');
+  const zoom=page.locator('#card-zoom .card-object');
+  // Compare painted coordinates in the card's own frame, before board perspective or zoom tilt.
+  async function checkRow(container,art,stages,centerX,centerY,boxWidth,boxHeight){
+    await expect(container.locator('img').first()).toHaveAttribute('src',art);
+    const svg=container.locator('.personality-scouter');
+    await expect(svg).toBeVisible();
+    await expect(svg).toHaveAttribute('aria-label',new RegExp('Scouter: '+stages+' stages'));
+    const row=await svg.evaluate(el=>{
+      const box=el.querySelector('.scouter-row').getBBox(),pointer=el.querySelector('.scouter-pointer').getBBox();
+      const {width,height}=el.viewBox.baseVal;
+      return {x:(box.x+box.width/2)*1060/width,y:(box.y+box.height/2)*1484/height,
+        width:box.width*1060/width,height:box.height*1484/height,pointerY:(pointer.y+pointer.height/2)*1484/height};
+    });
+    expect(Math.abs(row.x-centerX)).toBeLessThan(5);
+    expect(Math.abs(row.y-centerY)).toBeLessThan(4);
+    expect(Math.abs(row.width-boxWidth)).toBeLessThan(5);
+    expect(Math.abs(row.height-boxHeight)).toBeLessThan(4);
+    expect(row.pointerY).toBeCloseTo(row.y,1);
+  }
+  const changeView=view=>page.evaluate(view=>{
+    document.documentElement.dataset.cardView=view;
+    window.dispatchEvent(new Event('dragon:card-view-change'));
+  },view);
+  await goku.click();
+  for(const view of ['classic','v3']){
+    await changeView(view);
+    for(const container of [goku,zoom]){
+      if(view==='classic')await checkRow(container,/\/restored\/saiyan-158-goku/,10,894,190,216,82);
+      else await checkRow(container,/\/cards\/saiyan-158-goku/,10,930,176,226,54);
+    }
+  }
+  await page.locator('#close-card-zoom').click();
+  await gt.click();
+  await changeView('classic');
+  // No Score restoration exists for this 17-row card. Its V3 rail must stay in place.
+  for(const container of [gt,zoom])await checkRow(container,/\/cards\/baby-101-baby-gohan/,16,930,167,226,36);
+});
+
 for(const width of [390,844,1440])test(`phase titles follow the draw and leave controls and Life Deck counts clear at ${width}px`,async({page})=>{
   await page.setViewportSize({width,height:width===844?390:900});
   await page.emulateMedia({reducedMotion:'reduce'});
@@ -435,6 +528,9 @@ test('compact lobby commands, striped player panels and Arena controls at '+view
  await page.locator('#practice').press('Enter');
  const start=page.locator('#start-practice-match');
  await expect(start).toBeVisible();
+ await expect(start).toHaveCSS('font-family',/Arena Headline/);
+ await expect(start).toHaveCSS('font-style','italic');
+ await expect(start).toHaveCSS('color','rgb(21, 21, 24)');
  const command=await start.evaluate(el=>{
    const c=getComputedStyle(el);return {color:c.backgroundColor,shadow:c.boxShadow,border:c.borderTopColor};
  });

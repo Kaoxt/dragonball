@@ -3,7 +3,7 @@ import { attackPower, cardPlayPlan, handAttackRestriction } from './card-play.js
 import { catalog } from './cards/catalog.js';
 import { personalityMetadata, personalityCharacter } from './cards/personality-identity.js';
 import {dragonBallEffects, dragonBallKey} from './dragon-ball-effects.js';
-import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, protectedDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261224-defense-powers';
+import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, protectedDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261226-arena-effects';
 const require=(ok,message)=>{if(!ok)throw new Error(message);};
 const mp=p=>p.personalities[p.level-1];
 const gohanSwordplay = 'majin-buu-065-gohan-s-swordplay-drill';
@@ -236,7 +236,10 @@ export function queueCardEffects(g,owner,c,zone,phase='immediate',context={}) {
   if(context.optional)ops.unshift(...structuredClone(program.immediate.filter(x=>x.op==='require')));
   if(context.cleanup)ops.push({op:'cleanup'});
   if(context.optional){const chosen=ops.splice(0);ops.push({op:'optional',setupUse:zone==='noncombat',text:'Use '+cardName(c)+' now?',ops:chosen});}
-  if(ops.length||context.consume)enqueuePower(g,{kind:'cardEffect',key:'card-effect',owner,source:source(c,zone),ops,pc:0,context,consume:!!context.consume});
+  // Only public, triggered powers get a notice. A card in the Life Deck can
+  // offer a private pre-game choice before either player has seen it.
+  const trigger=phase==='immediate'||phase==='beforeGame'?undefined:phase;
+  if(ops.length||context.consume)enqueuePower(g,{kind:'cardEffect',key:'card-effect',owner,source:source(c,zone),trigger,ops,pc:0,context,consume:!!context.consume});
   if(phase==='immediate'&&(context.attack||context.consume||context.cleanup))queueNamedUse(g,owner,c);
 }
 
@@ -244,7 +247,7 @@ function queueNamedUse(g,owner,card){
   const actor=controlledPersonality(g,owner);
   const filter=faceUp(g,actor)&&compileCard(actor).onNamedUse;
   if(!filter||card.uid===actor.uid||!matches(card,filter))return;
-  enqueuePower(g,{kind:'cardEffect',owner,source:source(actor,'mp'),ops:[
+  enqueuePower(g,{kind:'cardEffect',owner,source:source(actor,'mp'),trigger:'onPlay',ops:[
     {op:'move',from:'discard',target:'self',to:'deck',filter,choose:true,amount:1,shuffle:true}
   ]});
 }
@@ -557,6 +560,7 @@ export function runCardEffectJob(g,job) {
     else if(op.op==='inspectDeck'){
       const cards=g.players[seat].zones.deck.slice(0,op.amount);
       if(cards.length&&choose(g,job,key,'Top cards in order. Continue to leave them in place.',cardOptions(cards),{min:0,max:0})===null)return false;
+      if(job.trigger&&cards.length)note(g,job,'Checked the top '+cards.length+' cards of the Life Deck.');
     }else if(op.op==='revealDraw'){
       const [card]=drawCards(g,job,seat,1);
       if(card){
@@ -660,7 +664,9 @@ export function runCardEffectJob(g,job) {
     }
     else if(op.op==='modifier')state(p).modifiers.push({...op,sourceName:cardName(job.source),turn:g.turnNumber,combat:g.combatId??g.turnNumber,afterAttack:g.pendingAttack?.effectId||g.pendingAttack?.version||0});
     else if(op.op==='activateBall'){const c=find(g,job.owner,'dragonballs',job.source.uid);if(c)c.ballPowerActive=true;}
-    else if(op.op==='lookHand') {const r=choose(g,job,key,'Your opponent’s hand (only you can see these cards).',[{value:'done',label:'Continue'},...g.players[1-job.owner].zones.hand.map(c=>({...cardOptions([c])[0],value:c.uid}))],{min:0,max:0});if(r===null)return false;}
+    else if(op.op==='lookHand') {const r=choose(g,job,key,'Your opponent’s hand (only you can see these cards).',[{value:'done',label:'Continue'},...g.players[1-job.owner].zones.hand.map(c=>({...cardOptions([c])[0],value:c.uid}))],{min:0,max:0});if(r===null)return false;
+      if(job.trigger)note(g,job,'Looked at the opponent’s hand.');
+    }
     else if(op.op==='fixedLifeCost') {
       const stamina=g.pendingAttack?.type==='energy'&&p.zones.drills.some(c=>!c.faceDown&&c.id==='frieza-072-black-energy-stamina-drill');
       if(!stamina){require(p.zones.deck.length>op.amount,'Not enough Life Deck cards to pay this cost.');for(let i=0;i<op.amount;i++)moveForPower(g,job,job.owner,'deck','discard',p.zones.deck[0]);}
@@ -754,7 +760,7 @@ export function cardPhaseTriggers(g,previous) {
   if (which === 'turnStart' && activeSensei(g,g.turn) === 'shadow-dragon-194-kabito-kai-sensei') {
     const player = g.players[g.turn];
     if (player.zones.discard.length) enqueuePower(g,{kind:'cardEffect', key:'card-effect', owner:g.turn,
-      source:source(player.sensei,'sensei'), context:{}, ops:[{op:'optional',
+      source:source(player.sensei,'sensei'), trigger:which, context:{}, ops:[{op:'optional',
         text:'Put your bottom discard on the bottom of your Life Deck?',
         ops:[{op:'move',target:'self',from:'discard',to:'deck',edge:'bottom',bottom:true,amount:1}]}]});
   }
@@ -777,7 +783,7 @@ export function cardPhaseTriggers(g,previous) {
     if(which==='endCombat')for(const c of p.zones.allies){
       if(c.helpTurn!==g.turnNumber)continue;
       delete c.helpTurn;
-      enqueuePower(g,{kind:'cardEffect',owner:seat,source:source(c,'allies'),ops:[
+      enqueuePower(g,{kind:'cardEffect',owner:seat,source:source(c,'allies'),trigger:which,ops:[
         {op:'optional',text:'Shuffle Supreme Kai back into the Life Deck?',ops:[{op:'returnAlly'}]}
       ]});
     }
@@ -794,7 +800,7 @@ export function cardPhaseTriggers(g,previous) {
         }else if(zone==='noncombat')queueCardEffects(g,seat,c,zone,which,{optional:true,cleanup:true});
         else queueCardEffects(g,seat,c,zone,which);
       }
-      if(zone==='dragonballs')for(const copied of ballPowers(g,seat).filter(x=>x.card.uid===c.uid&&x.id!==c.id)){const prog=dragonBallEffects[copied.id];if(prog?.[which]?.length&&(!prog.ownTurn||seat===g.turn))enqueuePower(g,{kind:'cardEffect',key:'card-effect',owner:seat,source:source(c,zone),ops:structuredClone(prog[which]),context:{}});}
+      if(zone==='dragonballs')for(const copied of ballPowers(g,seat).filter(x=>x.card.uid===c.uid&&x.id!==c.id)){const prog=dragonBallEffects[copied.id];if(prog?.[which]?.length&&(!prog.ownTurn||seat===g.turn))enqueuePower(g,{kind:'cardEffect',key:'card-effect',owner:seat,source:source(c,zone),trigger:which,ops:structuredClone(prog[which]),context:{}});}
     }
   }
 }
@@ -854,7 +860,7 @@ export function queuePassiveTriggers(g,seat,phase,attack) {
     const limit=ops[0].triggerLimit,key=c.uid+':'+phase,s=state(p);s.triggers||={};
     if(limit&&s.triggers[key]===period(g,limit))continue;
     if(limit)s.triggers[key]=period(g,limit);
-    enqueuePower(g,{kind:'cardEffect',key:'card-effect',owner:seat,source:source(c,zone),ops:structuredClone(ops),context:{attack}});
+    enqueuePower(g,{kind:'cardEffect',key:'card-effect',owner:seat,source:source(c,zone),trigger:phase,ops:structuredClone(ops),context:{attack}});
   }
 }
 
@@ -863,7 +869,7 @@ export function cardEndTurnPowers(g) {
   g.cardEndTurn=g.turnNumber;
   for (const {card,id} of ballPowers(g,g.turn)) {
     if (dragonBallEffects[id]?.continuous !== 'rejuvenationDiscard') continue;
-    enqueuePower(g,{kind:'cardEffect', key:'card-effect', owner:g.turn, source:source(card,'dragonballs'), context:{},
+    enqueuePower(g,{kind:'cardEffect', key:'card-effect', owner:g.turn, source:source(card,'dragonballs'), trigger:'endTurn', context:{},
       ops:[{op:'conditional', condition:'your opponent has 2 or more cards in their hand', no:[], yes:[
         {op:'move',target:'opponent',chooser:'opponent',from:'hand',to:'discard',choose:true,amount:1}
       ]}]});

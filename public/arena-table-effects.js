@@ -264,7 +264,7 @@ export function animateTableEffect(game, seat, sound, cardImage) {
   if (event.type === 'mastery') {
     const source=event.sourceType==='sensei'?player.sensei:player.mastery;
     const art=event.sourceImage?{image:event.sourceImage}:source;
-    showNotice(actor + ' used', event.sourceName||source?.name||'Card power', event.detail, art&&cardImage(art));
+    if (!event.triggered) showNotice(actor + ' used', event.sourceName||source?.name||'Card power', event.detail, art&&cardImage(art));
     animateMasteryEffect(event, player, cardImage);
     const card = document.querySelector(`[data-card="${CSS.escape(owner + ':' + (event.sourceType||'mastery') + ':' + (event.sourceUid||source?.uid))}"]`);
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {

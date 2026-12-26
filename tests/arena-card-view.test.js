@@ -1,6 +1,7 @@
 import {isLandscapeCard} from '../public/cards/card-view.js';
 import {renderGatefoldDetail} from '../public/cards/gatefold-detail.js';
 import {scouterHTML, scouterPosition} from '../public/arena-scouter.js';
+import {gtBackers} from '../public/cards/gt-backers.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -29,7 +30,7 @@ function arena() {
     showModal() {this.open = true;}, close() {this.open = false; this.handlers.close?.();},
     getBoundingClientRect:()=>({left:100,top:100,right:300,bottom:300,width:200,height:200}),
     classList:{toggle(name,value){this[name]=value;},add(){},remove(){}}, setAttribute(){}, removeAttribute(){}, remove(){}, cloneNode:() => node()});
-  const ids = ['hand','card-zoom','card-zoom-image','card-zoom-art','card-zoom-placeholder','arena-gatefold','inspect','pile-dialog','pile-title','pile-cards','pile-help','destination','arena-play-target','play-target-damage','power-response'];
+  const ids = ['hand','card-zoom','card-zoom-image','card-zoom-art','card-zoom-placeholder','mp-previous','mp-next','arena-gatefold','inspect','pile-dialog','pile-title','pile-cards','pile-help','destination','arena-play-target','play-target-damage','power-response'];
   const elements = Object.fromEntries(ids.map(id => [id, node()]));
   elements['arena-play-target'].hidden=true;
   elements['pile-dialog'].querySelector = () => elements['pile-help'];
@@ -342,4 +343,57 @@ test('Arena presents wide faces upright on the table, in hand and in visible pil
   assert.doesNotMatch(vm.runInContext("cardHTML(c,0,'hand')",a.context),/data-orientation/);
   assert.doesNotMatch(vm.runInContext("cardHTML(c,0,'location',true)",a.context),/data-orientation/,
     'a portrait manually dropped into a location area stays upright');
+});
+
+test('Score scouters follow the displayed print, including Hi-Tech and irregularly spaced rows', () => {
+  // Independent measurements in 1060 × 1484 display artwork coordinates.
+  for (const [id, max, centers] of [
+    ['saiyan-158-goku', 10, [190,690,1190]],
+    ['saiyan-179-goku-lvl-1-ht', 10, [172,687,1203]],
+    ['frieza-037-jeice', 10, [190,691,1193]],
+    ['frieza-125-super-saiyan-goku', 10, [184,682,1180]],
+    ['trunks-191-frieza-the-master', 10, [180,680,1180]],
+    ['android-114-android-16', 10, [187,686,1195]],
+    ['cell-161-goku-the-hero', 10, [176,684,1208]],
+    ['cell-162-goku-the-saiyan', 11, [172,662,1246]],
+    ['cell-090-android-19', 12, [174,712,1249]],
+    ['cell-192-gohan-super-saiyan', 11, [164,652,1236]]
+  ]) {
+    const card = {id, image:'/assets/cards/restored/' + id + '.webp'};
+    for (const [i,stage] of [max, Math.ceil(max / 2), 0].entries()) {
+      const row = scouterPosition(card,stage);
+      assert.ok(Math.abs(row.top * 14.84 - centers[i]) < 3, id + ' stage ' + stage);
+      assert.equal(row.value,scouterPosition({id},stage).value);
+    }
+  }
+  const id = 'saiyan-158-goku';
+  const restored = scouterPosition({id, image:'/assets/cards/restored/downloads/' + id + '.webp?v=test'}, 10);
+  assert.ok(Math.abs(restored.left * 10.6 - 785) < 3);
+  assert.ok(Math.abs((restored.left+restored.width) * 10.6 - 1002) < 3);
+  assert.ok(restored.height * 14.84 > 75 && restored.height * 14.84 < 89);
+  assert.deepEqual(scouterPosition({image:'/assets/cards/classic/' + id + '.webp'}, 10), restored);
+});
+
+test('V3 stage markers use the actual chart size and GT Backer slots in top-to-bottom order', () => {
+  for (const [id,max,first,last] of [
+    ['saiyan-158-goku',10,176,822],
+    ['world-games-130-gohan-the-energized',12,171,827],
+    ['baby-m11-broly',10,178,819],
+    ['super-17-080-maron',16,166,830]
+  ]) {
+    const high = scouterPosition({id},max), low = scouterPosition({id},0);
+    assert.ok(Math.abs(high.top * 14.84 - first) < 2, id);
+    assert.ok(Math.abs(low.top * 14.84 - last) < 2, id);
+    assert.ok(high.height < (low.top - high.top) / max);
+  }
+  const backerId = 'baby-046-goku-s-chin-break';
+  for (const id of ['baby-290-goku','shadow-dragon-272-goku']) {
+    const {powerLevels,render} = gtBackers.resolve(id,backerId);
+    for (const [i,slot] of render.stageSlots.entries()) {
+      const stage = powerLevels.length - 1 - i;
+      const row = scouterPosition({id,backerId,powerLevels},stage);
+      assert.equal(row.value,powerLevels[stage]);
+      assert.ok(Math.abs(row.top * 14.84 - (slot.y + slot.height / 2)) < .01);
+    }
+  }
 });
