@@ -1,3 +1,4 @@
+import {isLandscapeCard} from './cards/card-view.js';
 // Keep the existing log and chat mounted while the panel is tucked away.
 export function setupBattleLog(catalog = [], cardImage = card => card.image) {
   const panel = document.getElementById('battle-log');
@@ -59,6 +60,7 @@ export function setupBattleLog(catalog = [], cardImage = card => card.image) {
       const card = known?.length === 1 ? known[0] : variants?.length === 1 ? variants[0] : null;
       if (card && cardImage(card)) {
         const art = document.createElement('img'); art.className = 'battle-entry-art';
+        if (isLandscapeCard(card)) art.classList.add('arena-landscape-thumb');
         art.src = cardImage(card); art.alt = ''; art.loading = 'lazy'; art.referrerPolicy = 'no-referrer';
         item.append(art);
       } else {

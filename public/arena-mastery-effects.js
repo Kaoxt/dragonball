@@ -1,3 +1,4 @@
+import {isLandscapeCard} from './cards/card-view.js';
 // Animate public movement metadata. Unrevealed draws always use the card back.
 const byId = id => document.getElementById(id);
 const back = '/assets/dragon-ball-online-card-back.webp?v=burnt-red-1';
@@ -156,6 +157,7 @@ export function animateMasteryEffect(event, player, cardImage) {
     img.src = move.hidden ? back : cardImage?.({
       id: move.id
     }) || back;
+    if (isLandscapeCard(img.src)) img.classList.add('arena-landscape-thumb');
     label.textContent = move.to === 'removed' ? 'Banished' : move.to === 'hand' ? 'Drawn' : move.to ===
       'discard' ? 'Discarded' : move.to === 'deck' ? 'Rejuvenated' : 'In play';
     ghost.append(img, label);
@@ -193,6 +195,7 @@ export function animateMasteryEffect(event, player, cardImage) {
       y: innerHeight / 2
     });
     img.src = cardImage?.(event.revealed) || event.revealed.image;
+    if (isLandscapeCard(event.revealed)) img.classList.add('arena-landscape-thumb');
     img.alt = event.revealed.name;
     label.textContent = 'Revealed';
     reveal.append(img, label);

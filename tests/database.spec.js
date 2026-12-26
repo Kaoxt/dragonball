@@ -44,6 +44,62 @@ test('a saved Score preference switches the gallery, viewer and full-size downlo
  await expect(page.locator('#download')).toHaveAttribute('href',last.downloadImage);
 });
 
+test('wide cards remain upright in the gallery and detail view when switching editions',async({page})=>{
+ const card=catalog.find(c=>c.id==='android-007-blasted-land');
+ // Packaging normally supplies the R2 card list. Simulate its two file shapes
+ // without depending on production storage in the static browser test.
+ const source=await readFile(new URL('../public/cards/card-view.js',import.meta.url),'utf8');
+ await page.route('**/cards/card-view.js*',route=>route.fulfill({
+  contentType:'application/javascript',body:source.replace('const extraRestorations=new Set([]);',
+   'const extraRestorations=new Set('+JSON.stringify([card.id])+');')
+ }));
+ await page.route(/\/assets\/cards\/(?:restored\/)?android-007-blasted-land\.webp/,route=>{
+  const restored=route.request().url().includes('/restored/');
+  const width=restored?1060:1484,height=restored?1484:1060;
+  return route.fulfill({contentType:'image/svg+xml',body:`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}"><rect width="100%" height="100%" fill="teal"/></svg>`});
+ });
+ await page.setViewportSize({width:800,height:1280});
+ await page.goto('/cards/androids-saga/');
+ const thumb=page.locator('.catalog-card[href="/cards/androids-saga/007"] img');
+ const image=page.locator('#detail-image');
+ const checkWide=async locator=>{
+  const bounds=await locator.boundingBox();
+  expect(bounds.width/bounds.height).toBeCloseTo(1.4,2);
+ };
+ await expect(thumb).toHaveJSProperty('naturalWidth',1484);
+ await checkWide(thumb);
+ await thumb.click();
+ await expect(image).toHaveJSProperty('naturalWidth',1484);
+ await checkWide(image);
+ await page.evaluate(()=>{
+  document.documentElement.dataset.cardView='classic';
+  window.dispatchEvent(new Event('dragon:card-view-change'));
+ });
+ for(const locator of [thumb,image]){
+  await expect(locator).toHaveJSProperty('naturalWidth',1060);
+  await expect.poll(()=>locator.evaluate(img=>new DOMMatrix(getComputedStyle(img).transform).b)).toBeCloseTo(1);
+  await checkWide(locator);
+ }
+ await expect(page.locator('#download')).toHaveAttribute('href','/assets/cards/restored/downloads/'+card.id+'.webp');
+ for(const [width,height] of [[800,1280],[390,844],[1280,800],[844,390]]){
+  await page.setViewportSize({width,height});
+  await checkWide(image);
+  const art=await image.boundingBox();
+  const name=await page.locator('#detail-name').boundingBox();
+  if(width<height)expect(name.y).toBeGreaterThan(art.y+art.height);
+  else expect(name.x).toBeGreaterThan(art.x+art.width);
+  for(const selector of ['#close-detail','#detail-meta','#download','#share-card']){
+   await expect(page.locator(selector)).toBeInViewport({ratio:1});
+  }
+ }
+ await page.evaluate(()=>{
+  document.documentElement.dataset.cardView='standard';
+  window.dispatchEvent(new Event('dragon:card-view-change'));
+ });
+ await expect(image).toHaveJSProperty('naturalWidth',1484);
+ await checkWide(image);
+});
+
 for(const width of [320,390,768,1280]) test(`database browsing at ${width}`,async({page})=>{
  await page.setViewportSize({width,height:900});
  await page.goto('/cards/all/');

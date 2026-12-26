@@ -1,3 +1,4 @@
+import {isLandscapeCard} from '../public/cards/card-view.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -5,7 +6,7 @@ import vm from 'node:vm';
 import {newGame, addPlayer, act, view, cardImage} from '../public/game.js';
 import {practiceDeck} from '../public/practice-deck.js';
 import {catalog} from '../public/cards/catalog.js';
-const source=fs.readFileSync(new URL('../public/arena-play-motion.js',import.meta.url),'utf8').replaceAll('export function','function');
+const source=fs.readFileSync(new URL('../public/arena-play-motion.js',import.meta.url),'utf8').replace("import {isLandscapeCard} from './cards/card-view.js';", '').replaceAll('export function','function');
 function harness({reduced=false,hidden=false,offscreen=false,missing=false,loaded=true}={}) {
   const animations=[],ghosts=[],timers=new Map(),events={},classes=new Set();
   let now=0, nextTimer=0, scrolls=0;
@@ -27,7 +28,7 @@ function harness({reduced=false,hidden=false,offscreen=false,missing=false,loade
   const destination={...node(),getBoundingClientRect:()=>offscreen?{...rect,top:-200,bottom:-102}:rect,
     scrollIntoView(){scrolls++;offscreen=false;}};
   const document={hidden,addEventListener:(name,fn)=>{events[name]=fn;},getElementById:id=>elements[id],querySelector:()=>missing?null:destination,querySelectorAll:()=>[destination]};
-  const context=vm.createContext({document,CSS:{escape:s=>s},matchMedia:()=>({matches:reduced}),innerHeight:900,innerWidth:390,
+  const context=vm.createContext({document,isLandscapeCard,CSS:{escape:s=>s},matchMedia:()=>({matches:reduced}),innerHeight:900,innerWidth:390,
     setTimeout(fn,delay){const id=++nextTimer;timers.set(id,{fn,at:now+delay});return id;},clearTimeout:id=>timers.delete(id)});
   vm.runInContext(source,context);
   const present=(game,seat=0)=>context.animatePlayMotion(context.capturePlayMotion(game,seat,cardImage));
@@ -72,6 +73,7 @@ test('banishment and every persistent area are announced, including Setup use',(
     const uid=g.players[0].zones.hand[0].uid;act(g,0,{type:'play',uid});h.present(view(g,1),1);
     assert.equal(text(h,'destination'),label);
     assert.equal(reveal(h).attributes.has('data-pile'),label==='Banished');
+    assert.equal(reveal(h).attributes.has('data-landscape'),id==='android-008-gravity-chamber');
     if(label==='Next: Setups'){
       h.advance(2750);g.phase='Combat';act(g,0,{type:'resolve',from:'noncombat',uid});h.present(view(g,1),1);
       assert.equal(text(h,'player'),'Alice used');assert.equal(text(h,'destination'),'Banished');

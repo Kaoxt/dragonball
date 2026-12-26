@@ -1,4 +1,4 @@
-import {setupCardSurface} from './card-surface.js?v=20261214-silver-foil';
+import {setupCardSurface} from './card-surface.js?v=20261226-landscape';
 
 const controllers = new WeakMap();
 
@@ -22,7 +22,8 @@ export function setupCardMotion(stage) {
       // per gesture, before style writes, and use only the latest pointer point.
       if (!bounds) {
         const rect = stage.getBoundingClientRect();
-        const width = image.offsetWidth, height = image.offsetHeight;
+        const width = surface.element.offsetWidth || image.offsetWidth;
+        const height = surface.element.offsetHeight || image.offsetHeight;
         if (!width || !height) {pendingPoint = null; return;}
         bounds = {cx: rect.left + rect.width / 2, cy: rect.top + rect.height / 2, width, height};
       }

@@ -20,6 +20,6 @@ test('all catalog Hi-Tech middle and PUR exclusions match the native brush geome
 test('all live viewers load the silver surface stylesheet', () => {
   for (const page of ['cards', 'decks', 'arena', 'foil-test']) {
     const html = readFileSync(new URL(`../public/${page}/index.html`, import.meta.url), 'utf8');
-    assert.ok(html.includes('/card-surface.css?v=20261214-silver-foil'), page);
+    assert.ok(html.includes('/card-surface.css?v=20261226-landscape'), page);
   }
 });

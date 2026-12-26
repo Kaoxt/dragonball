@@ -5,7 +5,7 @@ import vm from 'node:vm';
 import {promoDirectory,GT_PROMOTIONAL_SET} from '../public/cards/promo-collections.js';
 import {setDirectoryHTML,setHeader} from '../public/cards/set-directory.js';
 import {renderGatefoldDetail} from '../public/cards/gatefold-detail.js';
-import {cardViewImage} from '../public/cards/card-view.js';
+import {cardViewImage,isLandscapeCard} from '../public/cards/card-view.js';
 import {cardTypeLabel} from '../public/cards/card-types.js';
 import {catalog} from '../public/cards/catalog.js';
 import {cardPath,setPath,catalogRoute,catalogSets,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories} from '../public/cards/card-links.js';
@@ -40,7 +40,7 @@ function browser(path='/cards/',navigatorOverrides={}) {
     replaceState(state,unused,path){entries[position]={path,state};setLocation(path);},
     back(){if(position){position--;move();}},forward(){if(position<entries.length-1){position++;move();}}};
   const document={getElementById:id=>elements[id],createElement:tag=>new Element(tag),title:''};
-  const context=vm.createContext({promoDirectory,renderGatefoldDetail,cardViewImage,cardTypeLabel,catalog,cardPath,setPath,catalogRoute,catalogSets,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories,document,window,location,history,URL,URLSearchParams,setDirectoryHTML,setHeader,
+  const context=vm.createContext({promoDirectory,renderGatefoldDetail,cardViewImage,isLandscapeCard,cardTypeLabel,catalog,cardPath,setPath,catalogRoute,catalogSets,browserSets,PROMOTIONAL_SET,promoCategory,cardInSet,comparePromoCategories,document,window,location,history,URL,URLSearchParams,setDirectoryHTML,setHeader,
     Option:class{constructor(text,value){this.text=text;this.value=value;}},
     localStorage:{removeItem(){removed++;}},navigator:{clipboard:{writeText:async value=>{copied=value;}},...navigatorOverrides}});
   vm.runInContext(source,context);
@@ -307,6 +307,20 @@ test('Androids Saga includes 125 numbered cards, P1â€“P11 and Cell previews C1â€
   assert.equal(c.type,'Main Personality');assert.equal(c.powerStages.length,11);
   assert.equal(c.powerStages.at(-1),0);assert.ok(c.downloadImage);
  }
+});
+
+test('the gallery and reused detail panel follow the orientation of each card',()=>{
+ const b=browser('/cards/androids-saga/');
+ const open=(number,layout)=>{
+  const tile=grid(b).find(item=>item.href==='/cards/androids-saga/'+number);
+  assert.equal(tile.children[0].className.includes('landscape'),layout==='landscape');
+  b.click(tile);
+  assert.equal(b.elements['card-detail'].dataset.layout,layout);
+  b.click(b.elements['close-detail']);
+ };
+ open('007','landscape');
+ open('001','portrait');
+ open('008','landscape');
 });
 
 test('Cards opens the set directory without fetching a card results grid',()=>{

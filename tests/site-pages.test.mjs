@@ -7,7 +7,7 @@ import {cardPage} from '../src/card-pages.js';
 
 test('every card viewer loads the same silver surface and lighting code', () => {
   const read = path => readFileSync(new URL('../public/' + path, import.meta.url), 'utf8');
-  const revision = '20261214-silver-foil';
+  const revision = '20261226-landscape';
   assert.match(read('card-surface.css'), /\.card-silver-foil/);
   assert.match(read('card-surface.js'), /import \{createLiveFoil\} from '\.\/live-card-foil\.js'/);
   assert.match(read('live-card-foil.js'), /from '\.\/silver-foil\.js'/);

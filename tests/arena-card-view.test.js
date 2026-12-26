@@ -1,3 +1,4 @@
+import {isLandscapeCard} from '../public/cards/card-view.js';
 import {renderGatefoldDetail} from '../public/cards/gatefold-detail.js';
 import {scouterHTML, scouterPosition} from '../public/arena-scouter.js';
 import test from 'node:test';
@@ -33,7 +34,7 @@ function arena() {
   elements['arena-play-target'].hidden=true;
   elements['pile-dialog'].querySelector = () => elements['pile-help'];
   const document = {createElement:node,addEventListener:(type, handler) => {events[type] = handler;},querySelectorAll:() => [],body:{append(){}},elementFromPoint:() => null};
-  const context = vm.createContext({renderGatefoldDetail,selected:null, openPile:null, seat:0, game:view(game,0), labels, scouterHTML, cardImage, cardPlayPlan, attackPower, defensePower, handAttackRestriction, needsSenseiChoice,
+  const context = vm.createContext({isLandscapeCard,renderGatefoldDetail,selected:null, openPile:null, seat:0, game:view(game,0), labels, scouterHTML, cardImage, cardPlayPlan, attackPower, defensePower, handAttackRestriction, needsSenseiChoice,
     ResizeObserver: class {observe() {}}, powerChoices:{discardId:()=>null},
     $:id => elements[id], esc:value => String(value ?? '').replaceAll('<','&lt;'), document,
     innerWidth:900, innerHeight:900, setTimeout:fn => timers.push(fn), requestAnimationFrame(){}, window:{scrollBy(){},addEventListener:(type,handler)=>{events['window:'+type]=handler;}},
@@ -321,4 +322,24 @@ test('scouter tracks the printed row, including repeated values and longer GT ch
   }
   assert.notEqual(scouterPosition({id:'super-17-080-maron'},1).top,scouterPosition({id:'super-17-080-maron'},2).top);
   assert.equal(scouterHTML({id:'unknown-import'},5),'');
+});
+
+
+test('Arena presents wide faces upright on the table, in hand and in visible piles', () => {
+  const a = arena();
+  for (const id of ['android-008-gravity-chamber', 'cell-pr2-cells-arena', 'fusion-061-majin-buus-stomach']) {
+    a.context.c = {uid:'wide',id,name:'Wide card'};
+    for (const [zone,onMat] of [['location',true],['hand',false],['discard',false],['senseiDeck',false],['deck',false]]) {
+      const markup = vm.runInContext(`cardHTML(c,0,'${zone}',${onMat})`,a.context);
+      assert.match(markup,/data-orientation="landscape"/);
+      assert.doesNotMatch(markup,/sideways/);
+    }
+    a.context.c.faceDown = true;
+    const hidden = vm.runInContext("cardHTML(c,1,'discard')",a.context);
+    assert.doesNotMatch(hidden,/data-orientation|<img|Wide card/);
+  }
+  a.context.c = {uid:'regular',id:'frieza-013-empowerment',name:'Regular card'};
+  assert.doesNotMatch(vm.runInContext("cardHTML(c,0,'hand')",a.context),/data-orientation/);
+  assert.doesNotMatch(vm.runInContext("cardHTML(c,0,'location',true)",a.context),/data-orientation/,
+    'a portrait manually dropped into a location area stays upright');
 });

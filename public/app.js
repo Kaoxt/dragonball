@@ -1,29 +1,29 @@
 import {renderGatefoldDetail} from './cards/gatefold-detail.js';
 import {characterHTML, styleCharacterPortraits, powerIcon} from './arena-character.js?v=20261212-power-bar';
 import {setupMatchResults} from './arena-results.js?v=20261209-ink-portraits';
-import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20261209';
+import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20261226-wide-cards';
 import {printedAlignment} from './arena-setup-rules.js?v=20261208-coin-flip';
 import {setupMatchup} from './arena-matchup.js?v=20261220-versus-names';
 import {scouterHTML} from './arena-scouter.js?v=20261209-right-rail';
-import {setupTablePowerChoices} from './arena-powers.js?v=20261223-combat-effects';
-import {cardViewImage} from './cards/card-view.js';
+import {setupTablePowerChoices} from './arena-powers.js?v=20261226-wide-cards';
+import {cardViewImage, isLandscapeCard} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck, count as countCards} from './decks/store.js';
 import { practiceDeck, playtestDeck } from './practice-deck.js?v=20261214-computer';
 import { attackPower, cardPlayPlan, defensePower, handAttackRestriction } from './card-play.js?v=20261224-defense-powers';
 import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=20261224-defense-powers';
 import { catalog } from './cards/catalog.js';
-import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261214-battle';
-import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261214-battle';
+import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261226-wide-cards';
+import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261226-wide-cards';
 import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261224-defense-powers';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
-import { setupBattleLog } from './arena-battle-log.js?v=20261223-table-tools';
+import { setupBattleLog } from './arena-battle-log.js?v=20261226-wide-cards';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
 import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261223-phase-notices';
 import { setupArenaAudio } from './arena-audio.js?v=20261220-notices';
-import { afterTableDraws, animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261225-card-view';
-import { setupArenaHand } from './arena-hand.js?v=20261215-playmat';
+import { afterTableDraws, animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261226-wide-cards';
+import { setupArenaHand } from './arena-hand.js?v=20261226-wide-cards';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
 const battleLog = setupBattleLog(catalog, cardImage);
@@ -303,10 +303,6 @@ async function practice() {
   resumeAttempt++; intentional = true; disconnect(); room = ''; location.hash = ''; seat = 0; pendingLobbyLoad = null;
   practiceGame = next; game = view(practiceGame, seat); selected = null; practiceStatus(); render();
 }
-// Arena snapshots retain the catalog ID even when they omit the printed type.
-const landscapeCardIds = new Set(catalog
-  .filter(card => card.type === 'Battleground' || card.type === 'Location')
-  .map(card => card.id));
 const labels = { deck: 'Life Deck', hand: 'Hand', combat: 'Combat cards', noncombat: 'Setups', drills: 'Drills', allies: 'Allies', dragonballs: 'Dragon Balls', location: 'Battleground / Location', discard: 'Discard', removed: 'Banished', senseiDeck: 'Sensei Deck', mp: 'Main Personality', mastery: 'Mastery', sensei: 'Sensei' };
 function startPracticeMatch() {
   if (!practiceGame || practiceGame.status !== 'setup') return;
@@ -324,13 +320,12 @@ function cardHTML(c, owner, zone, onMat = false) {
   const disabled = zone === 'mastery' && game.players[owner].masteryDisabled;
   const available = !disabled && mine && game?.players[owner]?.availableCards?.includes(`${zone}:${c.uid}`) &&
     (zone !== 'hand' || !handAttackRestriction(game, c));
-  const landscape = (onMat && zone === 'location') ||
-    ((onMat || zone === 'hand') && !hidden && landscapeCardIds.has(c.id));
+  const landscape = hidden ? onMat && zone === 'location' : isLandscapeCard(c);
   const defense = mine && zone === 'hand' && !game.pendingPower && !game.players[seat].finalPhysicalUsed && game.pendingAttack?.owner !== seat ? defensePower(c, zone, game.pendingAttack) : null;
   const response = defense?.outcome === 'blocked' ? 'Block' : defense?.outcome === 'reduced' ? 'Reduce' : '';
   const canAttack = available && zone === 'hand' && (game.combatActor ?? game.turn) === seat && game.attackPreviews?.[c.uid];
   const hint = disabled ? ' · ' + disabled : response ? ' · Can ' + response.toLowerCase() + ' this attack' : canAttack ? ' · Can attack' : '';
-  const orientation = landscape ? ` data-orientation="${onMat ? 'landscape' : 'sideways'}"` : '';
+  const orientation = landscape ? ' data-orientation="landscape"' : '';
   const scouter = !hidden && (zone === 'mp' && game?.players[owner]?.personalities[game.players[owner].level-1]?.uid === c.uid || zone === 'allies' && onMat) ? scouterHTML(c, zone === 'mp' ? game.players[owner].stages : c.stages) : '';
   const position = onMat && Number.isFinite(Number(c.position?.x)) && Number.isFinite(Number(c.position?.y)) ? ` data-x="${esc(c.position.x)}" data-y="${esc(c.position.y)}"` : '';
   return `<button class="card ${available ? 'is-available' : ''} ${response ? 'can-defend' : canAttack ? 'can-attack' : ''} ${c.rested ? 'rested' : ''} ${selected === key ? 'selected' : ''} ${hidden ? 'back' : ''} ${c.image && !hidden ? 'has-image' : ''}" data-card="${esc(key)}"${orientation}${position} ${mine && !['mp','mastery','sensei'].includes(zone) ? 'data-movable="true"' : ''} ${canAttack ? 'aria-keyshortcuts="Shift+Enter" aria-description="Press Shift+Enter to play this attack."' : ''} title="${esc(hidden ? 'Face-down card' : c.name + (disabled ? hint : ''))}" aria-label="${esc(hidden ? 'Face-down card' : c.name + hint)}">${disabled ? disabledMark : ''}${response ? `<span class="hand-defense-label">${response}</span>` : ''}${hidden ? '' : `${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer">` : ''}<strong>${esc(c.name)}</strong><small>${esc(c.id)}${c.faceDown ? ' · Face down' : ''}${c.rested ? ' · Used' : ''}${zone === 'allies' ? `<br>Stages: ${c.stages}` : ''}</small>${scouter}${zone === 'allies' && onMat ? `<span class="ally-stage-counter" aria-label="${c.stages} stages above zero">${powerIcon}<b>${c.stages}</b></span>` : ''}${c.image&&(c.faceDown||c.rested)?`<span class="card-state">${c.faceDown?'Face down':''}${c.rested?' · Used':''}</span>`:''}`}</button>`;
@@ -340,7 +335,7 @@ function zoneHTML(p, owner, zone) {
   if (zone === 'senseiDeck') {
     const top = p.sensei || (!hidden ? data.at(-1) : null), image = top && cardImage(top);
     const inspectSensei = p.sensei && !(owner === seat && needsSenseiChoice(game, seat));
-    const cover = top ? image ? `<img src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(top.name)}</span>` : count ? '<img src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="">' : '<span>Empty</span>';
+    const cover = top ? image ? `<img${isLandscapeCard(image) ? ' class="arena-landscape-thumb"' : ''} src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(top.name)}</span>` : count ? '<img src="/assets/dragon-ball-online-card-back.webp?v=burnt-red-1" alt="">' : '<span>Empty</span>';
     return `<div class="zone compact-pile sensei-pile" data-zone="senseiDeck" data-owner="${owner}"><button class="pile-open ${p.sensei && owner === seat && p.availableCards?.includes(`sensei:${p.sensei.uid}`) ? 'is-available' : ''}" ${inspectSensei ? `data-inspect-sensei="${owner}"` : `data-pile="${owner}:senseiDeck"`} aria-haspopup="dialog" aria-label="View ${owner === seat ? 'your' : 'opponent’s'} ${inspectSensei ? 'Sensei' : 'Sensei Deck, ' + count + ' deck cards'}${p.senseiDisabled ? ' · ' + esc(p.senseiDisabled) : ''}"><span class="pile-cover ${(p.sensei && count || count > 1) ? 'stacked' : ''} ${!top && !count ? 'empty-cover' : ''}">${cover}${p.senseiDisabled ? disabledMark : ''}</span></button></div>`;
   }
   const key = `${owner}:${zone}`, isDeck = zone === 'deck', canInspect = !isDeck && !hidden && count > 0;
@@ -352,7 +347,7 @@ function zoneHTML(p, owner, zone) {
   } else {
     const top = !hidden && data.at(-1), concealed = top?.faceDown && owner !== seat;
     const image = concealed ? '/assets/dragon-ball-online-card-back.webp?v=burnt-red-1' : top && cardImage(top);
-    cover = `<span class="pile-cover ${count > 1 ? 'stacked' : ''} ${count ? '' : 'empty-cover'}">${image ? `<img src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(top?.name || 'Empty')}</span>`}</span>`;
+    cover = `<span class="pile-cover ${count > 1 ? 'stacked' : ''} ${count ? '' : 'empty-cover'}">${image ? `<img${isLandscapeCard(image) ? ' class="arena-landscape-thumb"' : ''} src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(top?.name || 'Empty')}</span>`}</span>`;
   }
   const help = isDeck ? '' : canInspect ? ' Show count. Activate again to view cards.' : ' Show count.';
   return `<div class="zone ${isDeck ? '' : 'compact-pile'}" data-zone="${zone}" data-owner="${owner}">

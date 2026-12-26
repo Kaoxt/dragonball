@@ -1,11 +1,11 @@
 import {renderGatefoldDetail, renderPersonalityRules} from '../cards/gatefold-detail.js';
 import {gatefoldPair, gatefoldLabel, gatefoldStackError} from '../cards/gatefolds.js';
-import {cardViewImage} from '../cards/card-view.js';
+import {cardViewImage,isLandscapeCard} from '../cards/card-view.js';
 import {gtBackers} from '../cards/gt-backers.js';
 import {cardTypeLabel} from '../cards/card-types.js';
 import {personalityStackError} from '../cards/personality-identity.js';
 import {deckAdditionError, hiTechAllies, assertDeckEligible, assertTokuiRestrictions} from './eligibility.js';
-import {openCardPreview} from './card-preview.js?v=20261224-lightbox';
+import {openCardPreview} from './card-preview.js?v=20261226-landscape';
 import {setupDeckImages} from './deck-image.js?v=20261225-dragon-qr';
 import {catalog} from '../cards/catalog.js';
 import {coverChoices, deckCover, masteryCoverImage, sortedDecks} from './gallery.js?v=20261205-mastery-covers';
@@ -131,7 +131,7 @@ function previewFace(card){
  }
  return card;
 }
-function openPreview(c){previewCard=c;const shown=previewFace(c);$('preview-image').src=cardViewImage(shown.image);$('preview-image').alt=c.name;$('preview-name').textContent=c.name;$('preview-meta').textContent=[c.set,c.number&&`#${c.number}`].filter(Boolean).join(' · ');$('preview-type').textContent=[cardTypeLabel(c.type),c.style,c.level&&`Level ${c.level}`].filter(Boolean).join(' · ');renderPersonalityRules($('preview-rules'),shown,document);renderGatefoldDetail($('preview-gatefold'),c,document);$('download-composite').hidden=!shown.backerId;$('download-composite').href=shown.backerId?shown.downloadImage:'#';$('download-composite').download=c.id+'-with-backer.svg';updatePreviewEligibility();$('card-preview').showModal();}
+function openPreview(c){previewCard=c;const shown=previewFace(c);$('card-preview').dataset.layout=isLandscapeCard(shown)?'landscape':'portrait';$('preview-image').src=cardViewImage(shown.image);$('preview-image').alt=c.name;$('preview-name').textContent=c.name;$('preview-meta').textContent=[c.set,c.number&&`#${c.number}`].filter(Boolean).join(' · ');$('preview-type').textContent=[cardTypeLabel(c.type),c.style,c.level&&`Level ${c.level}`].filter(Boolean).join(' · ');renderPersonalityRules($('preview-rules'),shown,document);renderGatefoldDetail($('preview-gatefold'),c,document);$('download-composite').hidden=!shown.backerId;$('download-composite').href=shown.backerId?shown.downloadImage:'#';$('download-composite').download=c.id+'-with-backer.svg';updatePreviewEligibility();$('card-preview').showModal();}
 function updatePreviewEligibility(){
  const error=deckAdditionError(previewCard,$('destination').value,deck.tokui,deck);
  const pair=gatefoldPair(previewCard);
@@ -178,7 +178,8 @@ function browse(){
  $('results').textContent=`${cards.length} card${cards.length===1?'':'s'}`;$('empty-results').hidden=cards.length>0;$('more-cards').hidden=cards.length<=visible;
  $('card-grid').replaceChildren(...cards.slice(0,visible).map(c=>{
   const article=node('article',undefined,'browse-card'),art=button('',`Preview ${c.name}, ${c.set} #${c.number}`,()=>openPreview(c),'card-art');
-  const img=node('img');img.src=cardViewImage(c.image);img.alt=c.name;img.loading='lazy';img.width=1070;img.height=1470;art.append(img);
+  const img=node('img');if(isLandscapeCard(c))art.dataset.layout='landscape';
+  img.src=cardViewImage(c.image);img.alt=c.name;img.loading='lazy';img.width=1070;img.height=1470;art.append(img);
   const addButton=button('+ Add',`Add ${c.name}, ${c.set} #${c.number}`,()=>add(c),'add-card');addButton.dataset.id=c.id;
   const removeButton=button('− Remove',`Remove one ${c.name}, ${c.set} #${c.number}`,()=>removeFromBrowser(c),'remove-card');removeButton.dataset.id=c.id;
   const actions=node('div',undefined,'browse-card-actions');actions.append(removeButton,addButton);
@@ -204,6 +205,7 @@ function row(c,zone,index){
   const img=node('img',undefined,'row-thumbnail');
   img.alt='';img.loading='lazy';img.decoding='async';
   img.onerror=()=>img.remove();
+  if(isLandscapeCard(card))title.dataset.layout='landscape';
   img.src=cardViewImage(zone==='personalities'?previewFace(card).image:card.image);title.append(img);
  }
  title.append(node('span',c.name,'row-title'));el.append(title);

@@ -4,7 +4,13 @@ const prefix='/assets/cards/';
 // Packaging fills this set with verified R2 additions beyond the original 200.
 const extraRestorations=new Set([]);
 const images=new Map();
+const landscapeIds=new Set(),landscapeSources=new Set();
 for(const card of catalog){
+ if(card.width>card.height){
+  landscapeIds.add(card.id);
+  for(const path of [card.image,card.downloadImage])if(path)landscapeSources.add(path.split('?')[0]);
+  for(const folder of ['','downloads/'])landscapeSources.add(prefix+'restored/'+folder+card.id+'.webp');
+ }
  const number=Number(card.number);
  const hasRestoration=(card.set==='Saiyan Saga'&&number>=1&&number<=200)||extraRestorations.has(card.id);
  const hiTech=card.rarity==='Hi-Tech'||/(?:^|-)ht(?:-|$)/i.test(card.id);
@@ -30,6 +36,24 @@ for(const card of catalog){
    }
   }
  }
+}
+
+// Layout belongs to the printed card. The native V3 file is already wide,
+// while Score Original exports retain the print's portrait storage dimensions.
+export function isLandscapeCard(card){
+ if(!card)return false;
+ if(typeof card!=='string')return landscapeIds.has(card.id)||isLandscapeCard(card.image);
+ if(landscapeIds.has(card))return true;
+ if(!card.includes(prefix))return false;
+ try{
+  const origin=globalThis.location?.origin||'https://dragonballocg.com';
+  const url=new URL(card,origin);
+  return url.origin===origin&&landscapeSources.has(url.pathname.replace(/\.jpg$/,'.webp'));
+ }catch{return false;}
+}
+
+export function needsLandscapeRotation(source){
+ return isLandscapeCard(source)&&typeof source==='string'&&source.includes(prefix+'restored/');
 }
 
 export function cardViewImage(source,view=globalThis.document?.documentElement?.dataset?.cardView,origin=globalThis.location?.origin){

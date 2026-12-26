@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {catalog} from '../public/cards/catalog.js';
-import {cardViewImage} from '../public/cards/card-view.js';
+import {cardViewImage,isLandscapeCard} from '../public/cards/card-view.js';
 import {cardTypeLabel} from '../public/cards/card-types.js';
 import {gtBackers} from '../public/cards/gt-backers.js';
 import * as gatefolds from '../public/cards/gatefolds.js';
@@ -45,7 +45,7 @@ async function builder(){
   querySelector:selector=>selector==='.builder-layout'?layout:note,
   querySelectorAll:selector=>selector.startsWith('.')?all().filter(el=>el.className?.split(' ').includes(selector.slice(1))):[]};
  const deck=store.createDeck(),data={active:deck.id,decks:[deck]};
- const context=vm.createContext({...gatefolds,renderGatefoldDetail,renderPersonalityRules,...store,...eligibility,...personalityIdentity,...gallery,catalog,cardViewImage,cardTypeLabel,gtBackers,document,navigator:{},history:{pushState(){}},
+ const context=vm.createContext({...gatefolds,renderGatefoldDetail,renderPersonalityRules,...store,...eligibility,...personalityIdentity,...gallery,catalog,cardViewImage,isLandscapeCard,cardTypeLabel,gtBackers,document,navigator:{},history:{pushState(){}},
   window:{addEventListener(){},scrollTo(){}},localStorage:{getItem(){return null;}},
   location:{pathname:'/decks/',search:''},URLSearchParams,structuredClone,
   Option:class{constructor(text,value){this.text=text;this.value=value;}},

@@ -1,7 +1,7 @@
 import {fetchSharedDeck,qrPanel} from './public-qr.js?v=20261225-dragon-qr';
-import {cardViewImage} from '../cards/card-view.js';
+import {cardViewImage,isLandscapeCard} from '../cards/card-view.js';
 import {gtBackers} from '../cards/gt-backers.js';
-import {element,link,portrait,byline,comments,deckList,previewLink} from './presentation.js?v=20261225-backers';
+import {element,link,portrait,byline,comments,deckList,previewLink} from './presentation.js?v=20261226-landscape';
 import {cardPath} from '../cards/card-links.js';
 import {deckSize} from './store.js';
 
@@ -24,6 +24,7 @@ function gallery(deck,grid){
    if(figure.firstChild){
     const open=link('',card.set&&card.number!=null?cardPath(card):figure.firstChild.src,'gallery-card');
     open.setAttribute('aria-label','Preview '+card.name);
+    if(isLandscapeCard(card))open.dataset.layout='landscape';
     open.append(figure.firstChild);
     figure.append(previewLink(open,card));
    }

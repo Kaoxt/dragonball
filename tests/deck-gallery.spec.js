@@ -583,3 +583,49 @@ test('GT Backer appears separately and fills the same Hi-Tech in the builder, sh
  await page.reload();
  await expect(page.locator('.pd-grid')).toContainText('No Backer selected');
 });
+
+test('wide cards stay upright in shared decks and builder previews in either edition',async({page})=>{
+ const card=byId.get('android-007-blasted-land');
+ const state=await account(page),deck=state.data.decks[0];
+ deck.cards=[{...snapshot(card),qty:1}];
+ await page.route('**/api/decks?share=wide',route=>route.fulfill({json:{deck}}));
+ const view=await readFile(new URL('../public/cards/card-view.js',import.meta.url),'utf8');
+ await page.route('**/cards/card-view.js*',route=>route.fulfill({contentType:'application/javascript',
+  body:view.replace('const extraRestorations=new Set([]);','const extraRestorations=new Set(["'+card.id+'"]);')}));
+ await page.route(/\/assets\/cards\/(?:restored\/)?android-007-blasted-land\.webp/,route=>{
+  const classic=route.request().url().includes('/restored/');
+  return route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="'+(classic?1060:1484)+'" height="'+(classic?1484:1060)+'"/>'});
+ });
+ const setEdition=edition=>page.evaluate(value=>{
+  document.documentElement.dataset.cardView=value;
+  window.dispatchEvent(new Event('dragon:card-view-change'));
+ },edition);
+ const check=async(img,classic)=>{
+  await expect(img).toHaveJSProperty('naturalWidth',classic?1060:1484);
+  await expect.poll(()=>img.evaluate(el=>{
+   const b=el.getBoundingClientRect();
+   return b.width/b.height;
+  })).toBeCloseTo(1.4,2);
+  expect(await img.evaluate(el=>new DOMMatrix(getComputedStyle(el).transform).b)).toBeCloseTo(classic?1:0);
+ };
+ await page.setViewportSize({width:800,height:1280});
+ await page.goto('/decks/shared.html?id=wide');
+ const gallery=page.locator('.shared-card-grid img[alt="Blasted Land"]');
+ await expect(gallery).toBeVisible();
+ await check(gallery,false);
+ await setEdition('classic');await check(gallery,true);
+ await gallery.locator('..').click();
+ const image=page.locator('#deck-card-image');
+ await check(image,true);
+ await setEdition('v3');await check(image,false);
+ await page.keyboard.press('Escape');
+ await page.goto('/decks/?view=builder&deck='+deck.id);
+ await page.locator('#cards-tab').click();
+ await page.locator('#query').fill(card.name);
+ const tile=page.locator('.card-art img[alt="Blasted Land"]');
+ await check(tile,false);await setEdition('classic');await check(tile,true);
+ await tile.click();
+ await check(page.locator('#preview-image'),true);
+ await expect(page.locator('#preview-name')).toHaveText(card.name);
+ await expect(page.locator('#close-preview')).toBeInViewport();
+});
