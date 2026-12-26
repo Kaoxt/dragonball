@@ -80,6 +80,44 @@ test('topic views count visits, deduplicate refreshes, and ignore pagination and
  assert.equal((await f.forum(null,null,{view:'topic',id})).status,404);
  assert.equal((await f.forum('alice',null,{view:'topic',id})).data.topic.view_count,3);
 });
+test('forum NEW badges follow member reads and the last seven days of visible posts for guests',async()=>{
+ const f=await fixture(),db=f.env.DB;
+ await f.register('alice');await f.register('bob');
+ const badge=async who=>(await f.forum(who,null,{view:'categories'})).data.categories.find(c=>c.id===1).has_new;
+ const id=(await f.forum('alice',topic)).data.id;
+ const daysAgo=n=>new Date(Date.now()-n*86400000).toISOString();
+ db.prepare('UPDATE forum_topics SET created_at=? WHERE id=?').bind(daysAgo(6),id).run();
+ assert.equal(await badge(null),1);
+ // A recent edit or moderation timestamp does not make an old post new.
+ db.prepare('UPDATE forum_topics SET created_at=? WHERE id=?').bind(daysAgo(8),id).run();
+ assert.equal(await badge(null),0);
+ assert.equal(await badge('alice'),0);
+ assert.equal(await badge('bob'),1);
+ await f.forum('bob',null,{view:'topic',id});
+ assert.equal(await badge('bob'),0);
+ const reply=(await f.forum('alice',{action:'reply',id,body:'One more idea.'})).data.id;
+ assert.equal(await badge('alice'),0);
+ assert.equal(await badge('bob'),1);
+ assert.equal(await badge(null),1);
+ db.prepare('UPDATE forum_replies SET hidden=1 WHERE id=?').bind(reply).run();
+ const hidden=(await f.forum('alice',topic)).data.id;
+ db.prepare('UPDATE forum_topics SET hidden=1 WHERE id=?').bind(hidden).run();
+ assert.equal(await badge('bob'),0);
+ assert.equal(await badge(null),0);
+});
+test('subforum NEW badges agree across the index, section and parent listing',async()=>{
+ const f=await fixture();await f.register('alice');await f.register('bob');
+ const categories=async params=>(await f.forum('bob',null,params)).data.categories;
+ const index={view:'categories'},parent={view:'list',category:6};
+ const child=(await categories(index)).find(c=>c.parent_id===6);
+ await f.forum('alice',{...topic,categoryId:child.id});
+ const views=[index,{view:'section',id:child.section_id},parent];
+ const badges=()=>Promise.all(views.map(async params=>(await categories(params)).find(c=>c.id===child.id).has_new));
+ assert.deepEqual(await badges(),[1,1,1]);
+ assert.equal((await categories(index)).find(c=>c.id===6).has_new,0);
+ await f.forum('bob',{action:'markForumRead',id:child.id});
+ assert.deepEqual(await badges(),[0,0,0]);
+});
 test('mark forum read applies to the account across pages and only to visible topics in that forum',async()=>{
  const f=await fixture(),db=f.env.DB;
  for(const user of ['alice','bob','carol'])await f.register(user);

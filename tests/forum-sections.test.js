@@ -64,6 +64,18 @@ test('forum index groups forums by section order and escapes heading content',as
  assert.match(groups[1],/Introductions/);assert.doesNotMatch(groups[1],/Gameplay/);
  assert.match(html,/href="#section\/2"/);
 });
+test('NEW appears beside only active forum names, including activity in a subforum',async()=>{
+ const child={id:3,parent_id:2,name:'Game reports',has_new:1,section_id:1};
+ const data={categories:[...categories,child]};
+ const index=await render('',data);
+ const tag='<span class="latest-new">New</span>';
+ assert.equal(index.html.split(tag).length-1,1);
+ assert.ok(index.html.includes('Introductions&nbsp;'+tag));
+ const parent=await render('#list?category=2',data);
+ assert.ok(parent.html.includes('Game reports&nbsp;'+tag));
+ const section=await render('#section/2',{section:sections[0],categories:[{...categories[0],has_new:1}]});
+ assert.ok(section.html.includes('Gameplay&nbsp;'+tag));
+});
 test('section, forum and topic breadcrumbs resolve current parent names and stable links',async()=>{
  const section=await render('#section/2',{section:sections[0],categories:[categories[0]]});
  assert.equal(section.requests[0].view,'section');assert.equal(section.requests[0].id,'2');

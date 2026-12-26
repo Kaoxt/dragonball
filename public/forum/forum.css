@@ -205,6 +205,8 @@ html[data-theme=light] .forum-shell { --forum-post-link: #4f46e5; }
 .forum-list-title-row{display:flex;justify-content:space-between;align-items:center;gap:20px}
 .forum-list-heading :is(h1,h2){margin:0;font-size:24px!important;line-height:1.25!important;letter-spacing:-.025em;overflow-wrap:anywhere}
 .forum-list-heading>p{margin:12px 0 0;font-size:14px}
+/* Keep the NEW tag beside the name on narrow screens. */
+.forum-category h3:has(.latest-new),.forum-subforum .issue-row-main:has(.latest-new){text-wrap:balance}
 .forum-subforums{margin-top:20px}
 .forum-shell .forum-subforum{align-items:center;color:inherit;overflow-wrap:anywhere}
 .forum-subforum .issue-note{display:block;margin:4px 0 0;font-size:14px;line-height:1.5}
