@@ -116,7 +116,20 @@ test('the Edited note only appears on posts with a visible edit',async()=>{
  assert.equal(((await detail(0)).match(/class="forum-edited-note"/g)||[]).length,2);
  assert.doesNotMatch(await detail(1),/forum-edited-note/);
 });
-test('post and profile badges represent each author’s member group', async () => {
+test('mobile post dates omit only the current year and preserve full timestamps', async () => {
+ const year=new Date().getFullYear();
+ const topic={id:5,member_id:'one',author:'One',title:'Dates',category_id:1,body:'Topic'};
+ for(const y of [year,year-1]){
+   const date=new Date(y,11,2,12);
+   const detail=await render('#topic/5',{topic:{...topic,created_at:date.toISOString()},replies:[]});
+   const short=date.toLocaleDateString(undefined,y===year?{month:'short',day:'numeric'}:{month:'short',day:'numeric',year:'numeric'});
+   const postDate=detail.html.match(/<span class="forum-post-date">(.*?)<\/time>/)[1];
+   assert.ok(postDate.includes(`<span class="mobile-topic-only">${short}</span>`));
+   assert.ok(postDate.includes(`datetime="${date.toISOString()}"`));
+   assert.match(postDate,/class="topic-full-date">Posted /);
+ }
+});
+test('posts show staff badges only while profiles show every member group', async () => {
  const topic={id:5,member_id:'one',author:'One',member_group:'Administrator',title:'Roles',category_id:1,created_at:'2026-11-02',body:'Topic'};
  const reply={id:7,member_id:'two',author:'Two',member_group:'Member',created_at:'2026-11-03',body:'Reply'};
  const moderator={...reply,id:8,member_id:'three',author:'Three',member_group:'Moderator'};
@@ -130,12 +143,14 @@ test('post and profile badges represent each author’s member group', async () 
    const width=1+(image.readUInt16LE(21)&0x3fff);
    const height=1+((image.readUInt32LE(21)>>>14)&0x3fff);
    assert.equal(height,138);
-   const badge=badges[index][1].match(/<img class="forum-role-badge"[^>]+>/)[0];
-   assert.ok(badges[index][1].indexOf(badge)>badges[index][1].indexOf('forum-author-stats'));
+   const profile=await render('#member/'+member.member_id,{member,isAdmin:true});
+   const badge=profile.html.match(/<img class="forum-role-badge"[^>]+>/)[0];
    assert.ok(badge.includes('/assets/news/forum-badges/'+asset));
    assert.ok(badge.includes(`alt="${member.member_group}" width="${width}" height="${height}"`));
-   const profile=await render('#member/'+member.member_id,{member,isAdmin:true});
-   assert.ok(profile.html.includes(badge));
+   const sidebar=badges[index][1];
+   assert.match(sidebar,/forum-author-stats/);
+   if(member.member_group==='Member')assert.doesNotMatch(sidebar,/forum-role-badge/);
+   else assert.ok(sidebar.indexOf(badge)>sidebar.indexOf('forum-author-stats'));
    assert.doesNotMatch(profile.html,/<dt>Member group<\/dt>/);
  }
 });
