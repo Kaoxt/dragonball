@@ -119,9 +119,14 @@ test('a signed-in topic read refreshes unread lists without losing the cached to
  const list=()=>api({view:'list',category:1,filter:'unread'},undefined,reuse);
  const followed=()=>api({view:'followed'},undefined,reuse);
  const open=()=>api({view:'topic',id:5},undefined,reuse);
- await list();await followed();await open();await list();await followed();await open();
- assert.equal(calls.filter(c=>c.url.includes('view=list')).length,2);
- assert.equal(calls.filter(c=>c.url.includes('view=followed')).length,2);
+ const categories=()=>api({view:'categories'},undefined,reuse);
+ const section=()=>api({view:'section',id:1},undefined,reuse);
+ for(let i=0;i<2;i++){
+   await categories();await section();await list();await followed();await open();
+ }
+ for(const view of ['categories','section','list','followed']){
+   assert.equal(calls.filter(c=>c.url.includes('view='+view)).length,2);
+ }
  assert.equal(calls.filter(c=>c.url.includes('view=topic')).length,1);
 });
 
