@@ -4,7 +4,7 @@ import {setupMatchResults} from './arena-results.js?v=20261209-ink-portraits';
 import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20261226-wide-cards';
 import {printedAlignment} from './arena-setup-rules.js?v=20261208-coin-flip';
 import {setupMatchup} from './arena-matchup.js?v=20261220-versus-names';
-import {scouterHTML} from './arena-scouter.js?v=20261209-right-rail';
+import {scouterHTML} from './arena-scouter.js?v=20261226-arena-effects';
 import {setupTablePowerChoices} from './arena-powers.js?v=20261226-wide-cards';
 import {cardViewImage, isLandscapeCard} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
@@ -15,14 +15,14 @@ import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=202612
 import { catalog } from './cards/catalog.js';
 import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261226-wide-cards';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261226-wide-cards';
-import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261224-defense-powers';
+import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261226-arena-effects';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261226-wide-cards';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
-import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261223-phase-notices';
+import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261226-arena-effects';
 import { setupArenaAudio } from './arena-audio.js?v=20261220-notices';
-import { afterTableDraws, animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261226-wide-cards';
+import { afterTableDraws, animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261226-arena-effects';
 import { setupArenaHand } from './arena-hand.js?v=20261226-wide-cards';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
@@ -700,7 +700,15 @@ function renderInspector() {
   }
   const {owner, zone, c} = s, mine = owner === seat, hidden = c.faceDown && !mine;
   const tableCard = zone === 'mastery' || zone === 'sensei';
-  const isCurrent = zone !== 'mp' || game.players[owner].personalities[game.players[owner].level-1]?.uid === c.uid;
+  const stack = game.players[owner].personalities;
+  const level = zone === 'mp' && !hidden ? stack.findIndex(card => card.uid === c.uid) + 1 : 0;
+  const isCurrent = zone !== 'mp' || level === game.players[owner].level;
+  // Reuse the level picker's preview targets. Browsing never changes the live MP.
+  for (const [button, index] of [[$('mp-previous'), level - 2], [$('mp-next'), level]]) {
+    button.hidden = !level || stack.length < 2;
+    button.disabled = !stack[index];
+    button.dataset.mpPreview = owner + ':' + index;
+  }
   const combat = !tableCard && mine && isCurrent ? combatAction(c, zone) : null;
   // A dual-purpose card must still offer its defense when responding to an attack.
   const handAttack = zone === 'hand' && mine && combat?.action.type !== 'respond' && attackPower(c, zone);
@@ -737,8 +745,7 @@ function renderInspector() {
   const quick = !handRestriction && !game.pendingAttack && plan && (zone === 'hand' || plan.resolve && ['noncombat','combat'].includes(zone));
   const target = zone === 'hand' ? plan?.to : plan?.afterUse;
   const mastery = mine && !locked && isCurrent && !combat ? game.players[owner].cardPowers?.[c.uid] : null;
-  const level = zone === 'mp' ? game.players[owner].personalities.findIndex(card => card.uid === c.uid) + 1 : 0;
-  if (level && !hidden) dialog.ariaLabel = c.name + ', Level ' + level;
+  if (level) dialog.ariaLabel = c.name + ', Level ' + level + ' of ' + stack.length;
   const showDetails = !source || (zone !== 'mp' && zone !== 'allies');
   const details = showDetails ? `<span class="eyebrow">${esc(labels[zone])}${level ? ` · Level ${level}` : ''}</span><h2 id="inspect-name">${esc(hidden ? 'Face-down card' : c.name)}</h2><p class="inspect-meta">${esc(hidden ? 'Hidden card' : c.id)}${c.rested && !hidden ? ' · Used' : ''}${mine && c.faceDown ? ' · Face down' : ''}</p>` : '';
   $('inspect').hidden = false;
@@ -1208,11 +1215,21 @@ document.addEventListener('error', e => { if (e.target.tagName === 'IMG') { e.ta
 document.addEventListener('change', e => { if(e.target.id==='alignment-choice')send({type:'alignment',alignment:e.target.value}); });
 
 $('close-card-zoom').onclick=()=>$('card-zoom').close();
+$('card-zoom').addEventListener('keydown', event => {
+  // The focused card handles its own arrow keys for tilt.
+  if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
+  const button = event.key === 'ArrowLeft' ? $('mp-previous') : event.key === 'ArrowRight' ? $('mp-next') : null;
+  if (!button || button.hidden) return;
+  event.preventDefault();
+  button.click();
+});
 
 $('card-zoom').addEventListener('close', () => {
   if ($('card-zoom').open) return;
   selected = null; $('inspect').innerHTML = ''; highlightSelectedCard();
 });
+// The artwork can change after Arena restores the board and open preview.
+window.addEventListener('dragon:card-view-change', () => { if (game) render(); });
 restoreTable();
 
 // Use the same account snapshot as the card art, including on a fast practice

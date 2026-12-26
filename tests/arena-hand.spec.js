@@ -186,12 +186,20 @@ async function resumeCombat(page, hand, opponent = []) {
   await page.reload();
 }
 
-test('play an attack directly from the hand or use the orange combat Pass', async ({page}) => {
+test('combat offers gray Pass and orange Final Physical Attack alongside hand attacks', async ({page}) => {
   await resumeCombat(page, ['frieza-005-red-energy-disk']);
   const commands=page.locator('#turn-bar .turn-commands');
   await expect(commands.locator('button')).toHaveCount(2);
-  await expect(commands.getByRole('button',{name:'Pass',exact:true})).toHaveCSS('background-color','rgb(243, 102, 43)');
-  await expect(commands.getByRole('button',{name:'Final Physical Attack',exact:true})).toBeEnabled();
+  const pass=commands.getByRole('button',{name:'Pass',exact:true});
+  const finish=commands.getByRole('button',{name:'Final Physical Attack',exact:true});
+  await expect(pass).toHaveCSS('background-color','rgb(213, 214, 216)');
+  await expect(finish).toHaveCSS('background-color','rgb(243, 102, 43)');
+  await expect(finish).toBeEnabled();
+  for(const button of [pass,finish]){
+    await expect(button).toHaveCSS('font-family',/Arena Headline/);
+    await expect(button).toHaveCSS('font-style','italic');
+    await expect(button).toHaveCSS('color','rgb(21, 21, 24)');
+  }
   const card=page.locator('#hand .card'), rect=await card.boundingBox();
   const x=rect.x+rect.width/2,y=rect.y+rect.height/3;
   await page.mouse.move(x,y);await page.mouse.down();

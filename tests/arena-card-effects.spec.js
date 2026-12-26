@@ -179,6 +179,42 @@ for (const owner of [0,1]) test('combat entry names seat ' + owner + ' before ei
  } finally {await run.close();}
 });
 
+test('both players see each Personality entry result once, in order, before the attack',async({browser,baseURL})=>{
+ test.slow(); // Both clients load the catalog again on reconnect.
+ const attack=card('frieza-005-red-energy-disk');
+ const run=await clients(browser,baseURL,g=>{
+  g.phase='Declare';g.turn=1;g.combatDeclared=false;
+  g.players[1].personalities[0]=card('saiyan-185-nappa-lvl-1-ht');
+  g.players[1].zones.hand=[attack];
+  g.players[0].personalities[0]=card('saiyan-182-krillin-lvl-1-ht');
+ });
+ try {
+  await run.pages[1].emulateMedia({reducedMotion:'reduce'});
+  await run.pages[1].getByRole('button',{name:'Enter Combat',exact:true}).click();
+  await Promise.all(run.pages.map(page=>expect(page.locator('#arena-combat-notice')).toHaveAttribute('data-kind','entry')));
+  run.broadcast();
+  act(run.game,1,{type:'attack',uid:attack.uid,from:'hand'});run.broadcast();
+  await Promise.all(run.pages.map(async(page,seat)=>{
+   const cue=page.locator('#arena-combat-notice');
+   await expect(cue).toHaveAttribute('data-kind','trigger');
+   await expect(cue.locator('strong')).toHaveText('Entry Effect');
+   await expect(cue.locator('span')).toHaveText('Bob · Nappa +2 stages');
+   await expect(cue).toHaveAttribute('data-side',seat===1?'self':'opponent');
+   await expect(cue).toBeInViewport();
+   await expect(cue).toHaveCSS('pointer-events','none');
+   await page.screenshot({path:test.info().outputPath('trigger-seat-'+seat+'.png')});
+   await expect(cue.locator('span')).toHaveText('Alice · Krillin Drew 1 card.');
+   await expect(cue).toHaveAttribute('data-side',seat===0?'self':'opponent');
+   await expect(cue).toHaveAttribute('data-kind','attack');
+   await expect(cue).toBeHidden();
+   await expect(page.locator('#arena-effect-notice')).toBeHidden();
+   await page.reload();await expect(page.locator('#table')).toBeVisible();
+   await expect(cue).toBeHidden();
+  }));
+  expect(run.errors).toEqual([]);
+ } finally {await run.close();}
+});
+
 test('undo cancels a combat splash and passing skips it',async({browser,baseURL})=>{
  const run=await clients(browser,baseURL,g=>{g.phase='Declare';g.turn=0;g.combatDeclared=false;});
  try {

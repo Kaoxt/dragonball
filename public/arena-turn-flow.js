@@ -53,6 +53,13 @@ export function setupTurnConfirmation(send, current) {
   };
 }
 
+const triggerLabels = {
+  entry: 'Entry Effect', afterDefenderDraw: 'Defender Draw', onPlay: 'On Play',
+  onAttack: 'On Attack', afterHit: 'After Hit', afterDamaged: 'After Damage',
+  afterBlock: 'After Block', turnStart: 'Turn Start', endTurn: 'Turn End',
+  endCombat: 'Combat End', rejuvenation: 'Rejuvenation Effect'
+};
+
 // Only announce committed transitions, never an existing state on reconnect.
 export function setupTurnNotices(playSound) {
   const phaseNotice = document.getElementById('arena-phase-notice');
@@ -92,7 +99,7 @@ export function setupTurnNotices(playSound) {
     timer = setTimeout(() => {
       if (queue.length) show(...queue.shift());
       else clear();
-    }, kind === 'attack' ? 950 : 1350);
+    }, kind === 'attack' ? 950 : kind === 'trigger' ? 2100 : 1350);
   }
 
   function announce(...args) {
@@ -124,7 +131,8 @@ export function setupTurnNotices(playSound) {
         return;
       }
       if (game.version <= before.version) return;
-      if (before.turnNumber !== game.turnNumber || (before.phase === 'Combat' && game.phase !== 'Combat')) clear(true);
+      if (before.turnNumber !== game.turnNumber || (before.phase === 'Combat' && game.phase !== 'Combat') ||
+          (before.lastTriggers && !game.lastTriggers)) clear(true);
       if (game.phase !== before.phase || game.turnNumber !== before.turnNumber) {
         clearPhase();
         if (game.phase === 'Planning' || game.phase === 'Power Up') pendingPhase = game.phase;
@@ -139,6 +147,12 @@ export function setupTurnNotices(playSound) {
           if (!(card?.lastPowerVersion > before.version)) continue;
           const label = zone === 'mastery' ? 'Mastery Used' : 'Sensei Used';
           announce(zone, label, player.name + ' · ' + (card.name || card.id), owner);
+        }
+      }
+      if (game.lastTriggers?.version > before.version) {
+        for (const {owner, trigger, sourceName, detail} of game.lastTriggers.notices) {
+          const caption = game.players[owner].name + ' · ' + sourceName;
+          announce('trigger', triggerLabels[trigger] || 'Card Effect', detail ? caption + '\n' + detail : caption, owner);
         }
       }
       if (game.phase !== 'Combat') return;

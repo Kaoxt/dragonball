@@ -341,6 +341,36 @@ function enterCombat(g) {
   act(g,g.turn,{type:'turnAction',expectedVersion:g.version,combat:true});
 }
 
+test('both seats get ordered Personality entry notices even when the computer match draws for defense',()=>{
+  const g=game();
+  g.computerSeat=1;
+  g.players[0].personalities[0]=card('saiyan-185-nappa-lvl-1-ht');
+  g.players[1].personalities[0]=card('saiyan-182-krillin-lvl-1-ht');
+  enterCombat(g);
+  assert.equal(g.lastTableEffect.type,'draw');
+  assert.equal(g.players[1].zones.hand.length,4);
+  for(const seat of [0,1])assert.deepEqual(view(g,seat).lastTriggers,{version:g.version,notices:[
+    {owner:0,trigger:'entry',sourceName:'Nappa',detail:'+2 stages'},
+    {owner:1,trigger:'entry',sourceName:'Krillin',detail:'Drew 1 card.'}
+  ]});
+  act(g,0,{type:'undo'});
+  for(const seat of [0,1])assert.equal(view(g,seat).lastTriggers,null);
+});
+
+test('only accepting the defender’s optional entry effect produces a public notice',()=>{
+  for(const accept of [false,true]){
+    const g=game();
+    for(const seat of [0,1])add(g,'saiyan-144-red-coordination-drill','drills',seat);
+    enterCombat(g);
+    assert.equal(g.pendingPower.seat,1);
+    assert.equal(view(g,0).lastTriggers,null);
+    answer(g,[accept?'yes':'no']);
+    for(const seat of [0,1])assert.deepEqual(view(g,seat).lastTriggers,accept?{version:g.version,notices:[
+      {owner:1,trigger:'entry',sourceName:'Red Coordination Drill',detail:'Drew 1 card.'}
+    ]}:null);
+  }
+});
+
 test('Weaponsmaster searches just the top eight, privately, after Freestyle Mastery on either side',()=>{
   for(const seat of [0,1]){
     const g=game(),p=g.players[seat],z=p.zones;
@@ -686,11 +716,16 @@ test('Gohan the Bookworm only offers Gohan Named cards from twelve, shuffles, th
   for(let i=0;i<4;i++)add(g,red,'discard',1);
   enterCombat(g);
   assert.equal(g.pendingPower.options[0].value,p.zones.deck[11].uid);
+  assert.equal(view(g,1).lastTriggers,null);
   onlyChoice(g,data(gohan));
   assert.deepEqual(g.lastShuffle.owners,[0]);
   assert.equal(p.zones.hand[0].id,gohan);
+  const notice=view(g,1).lastTriggers;
+  assert.equal(notice.version,g.version);
+  assert.deepEqual(notice.notices.map(n=>n.sourceName),[p.personalities[0].name]);
   g=JSON.parse(JSON.stringify(g));
   answer(g,g.pendingPower.options.slice(0,3).map(o=>o.value));
+  assert.deepEqual(view(g,1).lastTriggers,notice,'resuming the same effect must not announce it again');
   assert.equal(g.players[1].zones.removed.length,3);
   assert.ok(!g.pendingPower);
 });
@@ -1036,8 +1071,10 @@ test('Victorious Drill has a private pregame offer and applies both entry effect
   const c=p.zones.deck[1]=card('scoring-zone-sz5-victorious-drill');
   beginGamePowers(g);
   assert.equal(view(g,1).pendingPower.sourceName,'Life Deck');
+  assert.equal(view(g,1).lastTriggers,null);
   answer(g,['yes']);onlyChoice(g,c);
   assert.equal(p.zones.drills[0].id,c.id);
+  assert.equal(view(g,1).lastTriggers,null);
   g.players[1].anger=3;
   const stages=p.stages;
   enterCombat(g);

@@ -1,6 +1,6 @@
 import {cardRules} from './card-rules.js?v=20261224-defense-powers';
 import {requiresFusion} from './decks/eligibility.js';
-import {runCardEffectJob, afterCardAttack, recordEffectDeckLoss, captureDragonBall, cardPurBonus, ballEffect, queueCardEffects} from './card-effects.js?v=20261224-defense-powers';
+import {runCardEffectJob, afterCardAttack, recordEffectDeckLoss, captureDragonBall, cardPurBonus, ballEffect, queueCardEffects} from './card-effects.js?v=20261226-arena-effects';
 import {
   catalog
 } from './cards/catalog.js';
@@ -527,8 +527,41 @@ export function drainPowers(g, resume = null) {
   }
 }
 
+// The animation event batches a whole action. Keep each triggered card's
+// public result separate, even when the defender's draw replaces that event.
+function runTriggeredEffect(g, job) {
+  const version = g.version + 1;
+  const before = g.lastTableEffect?.version === version && g.lastTableEffect.type === 'mastery'
+    ? g.lastTableEffect : null;
+  const moves = before?.moves.length || 0, counters = before?.counters.length || 0;
+  const previousDetail = before?.detail || '';
+  const complete = runCardEffectJob(g, job);
+  const effect = g.lastTableEffect;
+  if (effect?.version !== version || effect.type !== 'mastery') return complete;
+  const detail = effect.detail.slice(previousDetail.length).trim();
+  const changes = effect.counters.slice(counters).filter(c => c.before !== c.after);
+  const moved = effect.moves.slice(moves);
+  // Offering or skipping a power does not activate it. A resumed job may
+  // have already announced its first result before pausing for a choice.
+  if (!detail && !changes.length && !moved.length) return complete;
+  once(job, 'notified', () => {
+    if (g.lastTriggers?.version !== version) g.lastTriggers = {version, notices: []};
+    const results = changes.map(({owner, counter, before, after}) =>
+      (owner === job.owner ? '' : g.players[owner].name + ' ') +
+      (after > before ? '+' : '') + (after - before) + ' ' + counter);
+    if (detail) results.push(detail);
+    g.lastTriggers.notices.push({owner: job.owner, trigger: job.trigger,
+      sourceName: name(job.source), detail: results.join(' · ')});
+    // Retain the combined animations, without attributing this card's
+    // message to a different source or showing the same message twice.
+    if (before) effect.detail = previousDetail;
+    else effect.triggered = true;
+  });
+  return complete;
+}
+
 function runPower(g, job) {
-  if(job.kind==='cardEffect')return runCardEffectJob(g,job);
+  if(job.kind==='cardEffect')return job.trigger ? runTriggeredEffect(g, job) : runCardEffectJob(g,job);
   const seat = job.owner,
     p = g.players[seat],
     other = 1 - seat,
