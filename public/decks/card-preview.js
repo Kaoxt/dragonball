@@ -1,5 +1,5 @@
-import {setupCardMotion} from '../card-motion.js?v=20261214-silver-foil';
-import {cardViewImage} from '../cards/card-view.js';
+import {setupCardMotion} from '../card-motion.js?v=20261226-landscape';
+import {cardViewImage,needsLandscapeRotation} from '../cards/card-view.js';
 import {cardFromPath,cardPath} from '../cards/card-links.js';
 import {catalog} from '../cards/catalog.js';
 import {gtBackers} from '../cards/gt-backers.js';
@@ -39,7 +39,8 @@ function createViewer(){
     previous=null;
   });
   image.onload=()=>{
-    dialog.style.setProperty('--preview-ratio',String(image.naturalWidth/image.naturalHeight));
+    const ratio=image.naturalWidth/image.naturalHeight;
+    dialog.style.setProperty('--preview-ratio',String(needsLandscapeRotation(image.src)?1/ratio:ratio));
   };
   image.onerror=()=>{
     if(!dialog.open||!image.hasAttribute('src'))return;

@@ -1,3 +1,4 @@
+import {isLandscapeCard} from './cards/card-view.js';
 const $ = id => document.getElementById(id);
 export function setupTablePowerChoices(send, switchSeat, imageFor) {
   const panel = document.createElement('section');
@@ -104,6 +105,7 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
             const img = document.createElement('img');
             img.alt = option.label;
             img.onerror = () => { item.textContent = option.label; };
+            if (isLandscapeCard(option.card)) img.classList.add('arena-landscape-thumb');
             img.src = src;
             item.append(img);
           } else item.textContent = option.label;
@@ -192,6 +194,7 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
           const img = document.createElement('img');
           img.alt = '';
           img.loading = 'lazy';
+          if (isLandscapeCard(o.card)) img.classList.add('arena-landscape-thumb');
           img.src = imageFor(o.card);
           label.append(img);
         }

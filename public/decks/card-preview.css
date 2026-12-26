@@ -28,3 +28,28 @@ html body #deck-card-lightbox .card-view-close {
 /* Search still needs the Add controls and the destination selector. */
 body.arena-page.deck-builder #card-preview {border:0;box-shadow:none;background:transparent}
 body.arena-page.deck-builder #card-preview::backdrop {background:#060709f5;backdrop-filter:blur(4px)}
+
+/* Use the same wide face for the catalog, saved rows and shared galleries. */
+.deck-builder .card-art[data-layout=landscape],
+.deck-builder #deck-panel[data-layout=grid] .row-name[data-layout=landscape],
+#shared-deck .shared-card-grid a[data-layout=landscape] {
+  position:relative;aspect-ratio:7/5;
+}
+.deck-builder .card-art[data-layout=landscape] img,
+#shared-deck .shared-card-grid [data-layout=landscape] img {
+  display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:contain;
+}
+.deck-builder .card-art[data-layout=landscape] img[src*="/assets/cards/restored/"],
+.deck-builder #deck-panel[data-layout=grid] .row-name[data-layout=landscape] img[src*="/assets/cards/restored/"],
+#shared-deck .shared-card-grid [data-layout=landscape] img[src*="/assets/cards/restored/"] {
+  position:absolute;left:50%;top:50%;width:calc(100% * 5 / 7);height:140%;max-width:none;
+  transform:translate(-50%,-50%) rotate(90deg);
+}
+#card-preview[data-layout=landscape] .preview-layout {grid-template-columns:minmax(0,1.8fr) minmax(200px,1fr)}
+@media (max-width:850px) and (orientation:portrait) {
+  #card-preview[data-layout=landscape] .preview-layout {grid-template-columns:1fr;gap:8px}
+  #card-preview[data-layout=landscape] .card-motion-stage {padding-block:10px}
+}
+@media (max-width:580px) {
+  #card-preview[data-layout=landscape] .preview-layout {grid-template-columns:1fr;gap:8px}
+}

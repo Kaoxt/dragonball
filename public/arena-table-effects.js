@@ -1,4 +1,5 @@
-import { animateMasteryEffect, syncMasteryEffect, resetMasteryEffects } from './arena-mastery-effects.js?v=20261206-card-effects';
+import {isLandscapeCard} from './cards/card-view.js';
+import { animateMasteryEffect, syncMasteryEffect, resetMasteryEffects } from './arena-mastery-effects.js?v=20261226-wide-cards';
 
 // Present only confirmed actions. A fresh connection or a practice seat change
 // starts at the current version and never replays a previous private draw.
@@ -42,6 +43,7 @@ function showNotice(player, title, detail, image) {
   byId('arena-effect-player').textContent = player;
   byId('arena-effect-title').textContent = title;
   byId('arena-effect-detail').textContent = detail || '';
+  art.classList.toggle('arena-landscape-thumb', isLandscapeCard(image));
   art.hidden = !image;
   if (image) art.src = image; else art.removeAttribute('src');
   clearTimeout(noticeTimer);
@@ -116,7 +118,7 @@ function drawArtwork(card) {
   if (!src) return null;
   const image = new Image();
   image.alt = ''; image.referrerPolicy = 'no-referrer';
-  if (card.dataset.orientation === 'sideways') image.className = 'sideways';
+  if (card.dataset.orientation === 'landscape') image.className = 'landscape';
   return new Promise(resolve => {
     image.onload = async () => {
       try { await image.decode?.(); resolve(image); }
@@ -153,7 +155,7 @@ function flyCard(state, job) {
   const deckRect = deck?.getBoundingClientRect();
   const handCard = job.uid && ownHandCard(state.owner, job.uid);
   if (state.mine && !handCard) { finishCard(state, job); return; }
-  const angle = handCard?.dataset.orientation === 'sideways' ? -90 : 0;
+  const angle = handCard?.dataset.orientation === 'landscape' ? 90 : 0;
   const ghost = document.createElement('div'), turn = document.createElement('div');
   ghost.className = 'arena-draw-card'; turn.className = 'arena-draw-turn';
   const reverse = document.createElement('img');
@@ -182,13 +184,15 @@ function flyCard(state, job) {
     if (centerJob !== job) return;
     const target = state.mine ? ownHandCard(state.owner, job.uid) : byId('arena-hand-count-' + state.owner);
     const rect = target?.getBoundingClientRect();
-    const end = endpoint(rect, state.mine ? rect?.width || 56 : 21, true, state.mine, visibleViewport());
+    const shortEdge = angle ? rect?.height : rect?.width;
+    const end = endpoint(rect, state.mine ? shortEdge || 56 : 21, true, state.mine, visibleViewport());
     // A large hand can scroll past this card. Land at the visible edge of its fan.
     if (state.mine && rect) {
       const fan = byId('hand').getBoundingClientRect();
-      end.x = Math.max(fan.left + end.width / 2, Math.min(fan.right - end.width / 2, end.x));
+      const half = end.width * (angle ? .7 : .5);
+      end.x = Math.max(fan.left + half, Math.min(fan.right - half, end.x));
     }
-    const landing = transform(end, width, state.mine ? 0 : -4);
+    const landing = transform(end, width, state.mine ? angle : -4);
     ghost.style.transform = landing;
     ghost.animate([
       {transform:centered, opacity:1},

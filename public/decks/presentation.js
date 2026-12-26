@@ -62,7 +62,7 @@ export function previewLink(anchor,card,deck){
     if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.altKey||event.shiftKey)return;
     event.preventDefault();
     try{
-      const {listedCard,openCardPreview}=await import('./card-preview.js?v=20261224-lightbox');
+      const {listedCard,openCardPreview}=await import('./card-preview.js?v=20261226-landscape');
       if(!anchor.isConnected)return;
       if(openCardPreview(deck?listedCard(card,deck):card,anchor))return;
     }catch{} // Fall through to the card page.

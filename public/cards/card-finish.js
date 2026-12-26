@@ -1,6 +1,6 @@
 // Match the page's module URLs so initialization reuses its motion controller.
-import {setupCardMotion} from '../card-motion.js?v=20261214-silver-foil';
-import {finishForImage} from '../card-surface.js?v=20261214-silver-foil';
+import {setupCardMotion} from '../card-motion.js?v=20261226-landscape';
+import {finishForImage} from '../card-surface.js?v=20261226-landscape';
 import {silverDownload} from '../live-card-foil.js';
 import {createFinishPreference} from './finish-preference.js?v=20261103';
 

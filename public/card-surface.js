@@ -1,5 +1,6 @@
 import {gtBackers} from './cards/gt-backers.js';
 import {catalog} from './cards/catalog.js';
+import {needsLandscapeRotation} from './cards/card-view.js';
 import {createLiveFoil} from './live-card-foil.js';
 
 // Resolve the actual catalog image, including legacy saved-deck URLs. Never
@@ -107,7 +108,11 @@ export function setupCardSurface(image) {
       foil.refresh(card);
     } else foil?.clear();
     element.hidden = !source;
-    const width = image.naturalWidth || card?.width || 1060, height = image.naturalHeight || card?.height || 1484;
+    const rotated = needsLandscapeRotation(source);
+    if (rotated) element.dataset.rotateLandscape = 'true';
+    else delete element.dataset.rotateLandscape;
+    const width = rotated ? image.naturalHeight || 1484 : image.naturalWidth || card?.width || 1060;
+    const height = rotated ? image.naturalWidth || 1060 : image.naturalHeight || card?.height || 1484;
     element.style.setProperty('--card-ratio', String(width / height));
     naturalWidth = width; naturalHeight = height; resize();
     reflect(tiltX,tiltY);

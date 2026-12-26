@@ -1,3 +1,4 @@
+import {isLandscapeCard} from './cards/card-view.js';
 export function needsSenseiChoice(game, seat) {
   const player = game?.players?.[seat];
   const cards = player?.zones?.senseiDeck;
@@ -37,6 +38,7 @@ export function setupSenseiChoice(send, current, cardImage) {
       const source = cardImage(card);
       if (source) {
         const image = document.createElement('img');
+        if (isLandscapeCard(card)) image.classList.add('arena-landscape-thumb');
         image.src = source; image.alt = ''; image.loading = 'lazy'; image.referrerPolicy = 'no-referrer';
         label.append(image);
       }

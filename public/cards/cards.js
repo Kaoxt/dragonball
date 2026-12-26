@@ -1,6 +1,6 @@
 import {promoDirectory} from './promo-collections.js?v=20261214-gt-promos';
 import {renderGatefoldDetail} from './gatefold-detail.js';
-import {cardViewImage} from './card-view.js';
+import {cardViewImage,isLandscapeCard} from './card-view.js';
 import {cardTypeLabel} from './card-types.js';
 import {catalog} from './catalog.js';
 import {cardPath,setPath,promoCategory,comparePromoCategories} from './card-links.js?v=20261213-ffd443f5';
@@ -106,7 +106,7 @@ function render(){
   }
   const button=document.createElement('a');button.className='catalog-card';button.href=cardPath(c);button.setAttribute('aria-label',`View ${c.name}, card ${c.number}`);
   const img=document.createElement('img');img.src=cardViewImage(c.image);img.alt=c.name;img.loading='lazy';img.width=c.width||1070;img.height=c.height||1470;
-  const art=document.createElement('span');art.className='catalog-card-art'+(['Battleground','Location'].includes(c.type)?' catalog-card-art-sideways':'');art.append(img);
+  const art=document.createElement('span');art.className='catalog-card-art'+(isLandscapeCard(c)?' catalog-card-art-landscape':'');art.append(img);
   const title=document.createElement(promotional?'h3':'h2');title.textContent=c.name;
   const meta=document.createElement('p');meta.textContent=`#${c.number} · ${cardTypeLabel(c.type)}`;
   button.append(art,title,meta);
@@ -119,6 +119,7 @@ function render(){
 }
 function openCard(c){
  currentCard=c;
+ $('card-detail').dataset.layout=isLandscapeCard(c)?'landscape':'portrait';
  renderGatefoldDetail($('detail-gatefold'),c,document);
  document.title=`${c.name} · ${c.set} #${c.number} | Dragon Ball OCG`;
  $('detail-image').src=cardViewImage(c.image);$('detail-image').alt=c.name;$('detail-name').textContent=c.name;$('detail-status').textContent=[c.status==='Preview'?'DESIGN PREVIEW':'',c.banned?'BANNED FROM DECKS':''].filter(Boolean).join(' · ');

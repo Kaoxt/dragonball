@@ -165,11 +165,27 @@ body.arena-table-page .hand-panel {padding: 18px; border-radius: 14px}
 .arena-table-page #hand:has(> .empty) {height: auto; min-height: 38px}
 @media (any-pointer: coarse), (prefers-reduced-motion: reduce) { .arena-table-page #hand .card {transition: none} }
 .arena-table-page #arena-sound {text-transform: capitalize}
-/* Match the clockwise Cards gallery thumbnail inside a normal hand slot. */
-.arena-table-page .card[data-orientation="sideways"] img {
-  position: absolute; left: 50%; top: 50%;
-  width: 140%; max-width: none; height: calc(100% / 1.4);
+/* Locations and Battlegrounds fill a wide slot. Keep the hand's horizontal
+   spacing and center a shorter card inside it. The source selector also
+   responds to an artwork preference change while a card is on the table. */
+.arena-table-page #hand .hand-slot > .card[data-orientation="landscape"] {
+  top: calc(var(--hand-width) * .19); height: calc(var(--hand-width) / 1.4);
+}
+:is(#pile-cards,#search-cards) .card[data-orientation="landscape"] {
+  align-self: center; min-height: 0; height: auto; aspect-ratio: 7 / 5;
+}
+.arena-table-page .card[data-orientation="landscape"] > img[src*="/assets/cards/restored/"] {
+  position: absolute; left: 50%; top: 50%; width: calc(100% / 1.4); height: 140%;
   object-fit: contain; transform: translate(-50%, -50%) rotate(90deg);
+}
+/* Compact dock, log and choice thumbnails stay within their portrait slots. */
+.arena-table-page img.arena-landscape-thumb[src*="/assets/cards/restored/"] {
+  object-fit: contain; rotate: 90deg; scale: calc(5 / 7);
+}
+#hand-preview[data-landscape] {container-type: size}
+#hand-preview[data-landscape] img {width: min(78cqw, 140cqh); height: auto}
+#hand-preview[data-landscape] img[src*="/assets/cards/restored/"] {
+  width: min(calc(78cqw / 1.4), 100cqh); rotate: 90deg;
 }
 .arena-table-page .drag-ghost {will-change: transform; left: 0; top: 0}
 .arena-table-page .drag-ghost[data-orientation="landscape"] {
@@ -494,6 +510,16 @@ html[data-site-design=v2] body.arena-table-page #inspect button.arena-play-card:
 .arena-play-reveal-art{min-width:0;min-height:0;display:flex;align-items:center;justify-content:center}
 .arena-play-reveal-art img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;border-radius:5%}
 .arena-play-reveal-art img[hidden]{display:none}
+#arena-play-reveal[data-landscape] .arena-play-reveal-panel {
+  width: min(700px, 82vw, 98dvh); height: auto; aspect-ratio: 7 / 5;
+}
+#arena-play-reveal[data-landscape] .arena-play-ghost {display:flex;align-items:center;justify-content:center}
+#arena-play-reveal[data-landscape] :is(.arena-play-ghost,.arena-play-reveal-art) > img {
+  flex: none; width: 100%; height: 100%; max-height: none; object-fit: contain;
+}
+#arena-play-reveal[data-landscape] :is(.arena-play-ghost,.arena-play-reveal-art) > img[src*="/assets/cards/restored/"] {
+  width: calc(100% / 1.4); height: 140%; rotate: 90deg;
+}
 .arena-play-reveal.is-flying .arena-play-reveal-panel{visibility:hidden}
 .arena-play-pending{visibility:hidden!important}
 .arena-play-reveal-back{position:fixed;pointer-events:none;overflow:hidden;border-radius:5%;backface-visibility:hidden;transform-origin:center;will-change:transform}
@@ -521,7 +547,12 @@ html[data-site-design=v2] body.arena-table-page #inspect button.arena-play-card:
 .arena-draw-back, .arena-draw-face {position:absolute; inset:0; width:100%; height:100%; border-radius:5%; backface-visibility:hidden; -webkit-backface-visibility:hidden}
 .arena-draw-face {overflow:hidden; background:#17191d; transform:rotateY(180deg)}
 .arena-draw-face img {position:absolute; inset:0; width:100%; height:100%; object-fit:contain}
-.arena-draw-face img.sideways {inset:50% auto auto 50%; width:140%; max-width:none; height:calc(100% / 1.4); transform:translate(-50%,-50%) rotate(90deg)}
+/* The draw turns the whole card clockwise, including the back. Only the
+   native landscape image needs a counter-rotation inside that card. */
+.arena-draw-face img.landscape:not([src*="/assets/cards/restored/"]) {
+  inset:50% auto auto 50%; width:140%; max-width:none; height:calc(100% / 1.4);
+  transform:translate(-50%,-50%) rotate(-90deg);
+}
 #arena-effect-notice {inset:max(16px, env(safe-area-inset-top)) auto auto 50%; transform:translateX(-50%); z-index:1110; display:flex; align-items:center; gap:12px; width:max-content; max-width:min(430px, calc(100vw - 28px)); padding:10px 16px; border:1px solid #545057; border-left:3px solid #b43742; border-radius:10px; color:#f5f5f6; background:#1c1d21; box-shadow:0 5px 20px #0006; text-align:left}
 #arena-effect-art {width:43px; height:auto; aspect-ratio:5/7; object-fit:contain; border-radius:3px}
 #arena-effect-notice strong, #arena-effect-notice span, #arena-effect-notice small {display:block}

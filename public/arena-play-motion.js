@@ -1,3 +1,4 @@
+import {isLandscapeCard} from './cards/card-view.js';
 let initialized = false, lastVersion = -1, currentGame, active = null;
 const queue = [];
 const $ = id => document.getElementById(id);
@@ -35,7 +36,7 @@ export function capturePlayMotion(game, seat, imageFor = card => card.image) {
   if (!areas[play.to] || !card?.name || card.faceDown) return null;
   const from = cardNode(play.owner,play.from,play.uid);
   const origin = from?.getBoundingClientRect();
-  return {origin:visible(origin) ? {left:origin.left,top:origin.top,width:origin.width,height:origin.height} : null, play:{...play}, name:card.name, image:imageFor(card), player:game.players[play.owner].name, mine:play.owner === seat};
+  return {origin:visible(origin) ? {left:origin.left,top:origin.top,width:origin.width,height:origin.height} : null, play:{...play}, name:card.name, image:imageFor(card), landscape:isLandscapeCard(card), player:game.players[play.owner].name, mine:play.owner === seat};
 }
 
 function syncDestinations() {
@@ -94,8 +95,12 @@ function flyToDestination(state) {
   }
   const end = destination.getBoundingClientRect();
   if (!visible(end)) { finish(state); return; }
-  const ghost = image.cloneNode(false);
-  ghost.className = 'arena-play-ghost'; ghost.alt = ''; ghost.setAttribute('aria-hidden','true');
+  // Animate the footprint independently of the rotation on a restored face.
+  const face = image.cloneNode(false);
+  face.removeAttribute('id'); face.alt = '';
+  const ghost = state.motion.landscape ? document.createElement('div') : face;
+  if (ghost !== face) ghost.append(face);
+  ghost.className = 'arena-play-ghost'; ghost.setAttribute('aria-hidden','true');
   Object.assign(ghost.style,{left:`${start.left}px`,top:`${start.top}px`,width:`${start.width}px`,height:`${start.height}px`});
   $('arena-play-reveal').append(ghost); state.ghost = ghost;
   $('arena-play-reveal').classList.add('is-flying');
@@ -125,6 +130,7 @@ function showNext() {
   const state = active = {motion, sounds:[]};
   const overlay = $('arena-play-reveal'), panel = $('arena-play-reveal-panel'), image = $('arena-play-reveal-image');
   const cue = motion.play.cue, who = motion.mine ? 'You' : motion.player;
+  overlay.toggleAttribute('data-landscape', motion.landscape);
   overlay.toggleAttribute('data-pile', !cue && ['discard','removed'].includes(motion.play.to));
   if (cue) overlay.setAttribute('data-combat', cue.kind);
   else overlay.removeAttribute('data-combat');

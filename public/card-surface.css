@@ -10,6 +10,12 @@
 .card-stock-12{background:#555b63;box-shadow:0 12px 28px #0008,0 2px 5px #0008}
 .card-object .card-face>:is(img,#detail-image,#preview-image,#card-zoom-image){display:block;width:100%;height:auto;max-width:100%;max-height:none;margin:0;border:0;border-radius:inherit;object-fit:contain;pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none}
 .is-interacting .card-object,.card-object.is-interacting{will-change:transform;transition:none}
+/* Rotate the print inside the face. The edge, hit area and tilt stay wide. */
+.card-object[data-rotate-landscape] .card-face{aspect-ratio:7/5}
+.card-object[data-rotate-landscape] .card-face>:is(img,#detail-image,#preview-image,#card-zoom-image){
+  position:absolute;left:50%;top:50%;width:calc(100% * 5 / 7);height:140%;
+  transform:translate(-50%,-50%) rotate(90deg);border-radius:0;
+}
 .card-finish,.card-silver-foil{position:absolute;inset:0;width:100%;height:100%;border-radius:inherit;pointer-events:none}
 .card-finish{opacity:var(--foil-strength,1)}
 .card-finish[hidden],.card-silver-foil[hidden]{display:none}

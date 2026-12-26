@@ -1,3 +1,4 @@
+import {isLandscapeCard} from './cards/card-view.js';
 import {damageLabel} from './attack-damage.js?v=20261210-rules';
 
 const byId = id => document.getElementById(id);
@@ -83,6 +84,7 @@ function pileFlight(layer, move, card, imageFor, delay, count) {
   front.alt = reverse.alt = ''; front.referrerPolicy = 'no-referrer';
   front.onerror = () => { front.onerror = null; front.src = back; };
   front.src = card.faceDown ? back : imageFor(card) || back;
+  if (isLandscapeCard(front.src)) front.classList.add('arena-landscape-thumb');
   reverse.src = back; reverse.className = 'pile-flight-back';
   const hiddenOrigin = ['deck','senseiDeck'].includes(move.from) || (move.from === 'hand' && (move.fromOwner ?? move.owner) !== viewer);
   turn.className = 'pile-flight-turn'; turn.append(front, reverse);
