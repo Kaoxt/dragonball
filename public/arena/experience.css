@@ -85,6 +85,11 @@ body.arena-table-page :is(.shared-playmat,#arena-matchup,#arena-results) :is(.ch
 /* A single, opacity-only light layer. No filter or shadow is repainted per frame. */
 .arena-table-page :is(.card,.pile-open).is-available{isolation:isolate;overflow:visible}
 .arena-table-page :is(.card,.pile-open).is-available::after{content:'';position:absolute;inset:-3px;border:2px solid #ff5268;border-radius:6%;box-shadow:0 0 8px #fa264999,inset 0 0 5px #ff8b9a77;pointer-events:none;z-index:4;animation:available-card-pulse 1.7s ease-in-out infinite}
+/* Keep the Planning highlight inside the clipped fan, like an attack. */
+#hand .card.can-place::after {
+  inset:0;border:3px solid #ff4059;border-radius:inherit;opacity:1;animation:none;
+  box-shadow:inset 0 0 0 1px #720f22,inset 0 0 7px #ff405980
+}
 .arena-table-page .pile-open.is-available::after{transform:perspective(1000px) rotateX(12deg)}
 @keyframes available-card-pulse{0%,100%{opacity:.25}50%{opacity:.95}}
 .arena-table-page .drag-ghost{transform-origin:center;transition:none}
@@ -96,30 +101,58 @@ body.arena-table-page :is(.shared-playmat,#arena-matchup,#arena-results) :is(.ch
 .arena-play-reveal .arena-play-reveal-art img{object-fit:contain;filter:drop-shadow(0 10px 12px #0008)}
 .arena-play-reveal[data-combat] :is(.arena-play-reveal-player,.arena-play-reveal-caption){position:absolute;inset:auto;width:1px;height:1px;min-width:0;min-height:0;overflow:hidden;clip-path:inset(50%);padding:0;white-space:nowrap;animation:none!important;transform:none}
 .arena-play-reveal[data-combat] .arena-play-reveal-caption::before{content:none}
-.arena-play-reveal[data-combat="attack"] .arena-play-reveal-panel {position:relative}
-.arena-play-reveal[data-combat="attack"] .arena-play-reveal-player {
+.arena-play-reveal:is([data-combat="attack"],[data-combat="power"]) .arena-play-reveal-panel {position:relative}
+.arena-play-reveal:is([data-combat="attack"],[data-combat="power"]) .arena-play-reveal-player {
  position:absolute;inset:10% auto auto 0;width:auto;height:auto;max-width:95%;overflow:visible;clip-path:none;
  padding:.28em .9em;white-space:normal;background:#171316ed;color:#ffda84;border:0;
  font:800 clamp(.74rem,2.3vw,1rem)/1.25 var(--font-ui);transform:rotate(-5deg)
 }
-.arena-play-reveal[data-combat="attack"] .arena-play-reveal-caption {
+.arena-play-reveal:is([data-combat="attack"],[data-combat="power"]) .arena-play-reveal-caption {
  position:absolute;inset:auto 0 14%;width:100%;height:auto;min-height:0;box-sizing:border-box;overflow:visible;
  clip-path:none;white-space:normal;padding:.5rem .8rem;gap:.1em;transform:rotate(-5deg);
  background:linear-gradient(105deg,#a50b28,#dd3026 52%,#f2901d);border-block:2px solid #ffcf70;
  box-shadow:0 4px 0 #29191de6,0 6px 12px #0008;text-align:center
 }
-.arena-play-reveal[data-combat="attack"] #arena-play-reveal-name {
+.arena-play-reveal:is([data-combat="attack"],[data-combat="power"]) #arena-play-reveal-name {
  color:#fff9ed;font:italic 900 clamp(1.32rem,5.5vw,2.65rem)/1.04 var(--font-ui);
  overflow-wrap:anywhere;text-shadow:0 2px 2px #641223
 }
-.arena-play-reveal[data-combat="attack"] #arena-play-reveal-destination {font-weight:800;color:white}
+.arena-play-reveal:is([data-combat="attack"],[data-combat="power"]) #arena-play-reveal-destination {font-weight:800;color:white}
+/* Leave the printed power box readable during a table power or trigger. */
+#arena-play-reveal[data-combat=power] .arena-play-reveal-panel {
+ height:min(610px,65dvh,114.8vw);margin:0;
+}
+#arena-play-reveal[data-combat=power][data-landscape] .arena-play-reveal-panel {
+ height:auto;width:min(700px,82vw,91dvh)
+}
+#arena-play-reveal[data-combat=power] .arena-play-reveal-player {
+ inset:auto auto 98% 50%;translate:-50%;width:max-content;max-width:100%;
+ transform:rotate(-3deg);border-bottom:2px solid #ffbe38;overflow-wrap:anywhere
+}
+#arena-play-reveal[data-combat=power] .arena-play-reveal-caption {
+ inset:calc(100% - min(3dvh,20px)) auto auto 50%;translate:-50%;width:min(90vw,520px);max-width:none;
+ padding:clamp(4px,1dvh,9px) .8rem;overflow-wrap:anywhere;transform:rotate(-3deg)
+}
+#arena-play-reveal[data-combat=power] #arena-play-reveal-name {
+ font:italic 900 clamp(18px,min(6.4vw,4dvh),34px)/1.05 var(--arena-headline)
+}
+#arena-play-reveal[data-combat=power] #arena-play-reveal-destination {
+ font-size:clamp(12px,2dvh,16px);line-height:1.25
+}
+#arena-play-reveal[data-combat=power] #arena-play-reveal-destination:empty {display:none}
+#arena-play-reveal[data-combat=power]:has(#arena-play-reveal-image[hidden]) .arena-play-reveal-panel {
+ height:40px;aspect-ratio:auto
+}
+@media(max-height:500px) {
+ #arena-play-reveal[data-combat=power] .arena-play-reveal-caption {top:89%}
+}
 .arena-play-reveal[data-pile] .arena-play-reveal-caption {
  position:absolute;bottom:7%;justify-self:center;width:auto;height:auto;clip-path:none;padding:.35em 1em;
  background:#191b24ed;color:white;border-bottom:2px solid #f2ac49;font-weight:800
 }
 .arena-play-reveal[data-pile] #arena-play-reveal-name {display:none}
 @media(prefers-reduced-motion:no-preference){
- .arena-play-reveal[data-combat="attack"].is-revealing .arena-play-reveal-caption {
+ .arena-play-reveal:is([data-combat="attack"],[data-combat="power"]).is-revealing .arena-play-reveal-caption {
   animation:arena-attack-ribbon 310ms 100ms cubic-bezier(.16,.82,.24,1) both!important
  }
 }
@@ -147,29 +180,53 @@ body.arena-table-page :is(.shared-playmat,#arena-matchup,#arena-results) :is(.ch
 #arena-matchup.matchup-coin-phase .character-avatar{width:48px;height:48px}
 #arena-matchup.matchup-coin-phase .matchup-banner>strong{max-width:52%;font-size:19px}
 #arena-matchup.matchup-coin-phase .matchup-banner>span{width:auto;max-width:25%;margin:0;font-size:10px}
-/* Victory has a celebration and a separate, reviewable result screen. */
-body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dvh);max-height:95dvh;padding:clamp(18px,4vw,34px);border:1px solid #943247;border-radius:12px;background:radial-gradient(ellipse at 65% 34%,#56192b,#17181e 70%);box-shadow:0 20px 70px #000b;color:#fff;overflow:auto}
+/* Use the Arena's red and black brushwork around the winning card. */
+body.arena-table-page #arena-results {
+  width:min(760px,96vw);height:min(830px,95dvh);max-height:95dvh;box-sizing:border-box;
+  padding:clamp(12px,3.6vw,30px);border:2px solid #110e10;border-radius:14px;
+  background:linear-gradient(180deg,#08070ac9,transparent 34%,#0c0b1024 58%,#08070ad9),
+    url('/assets/crimson-shatter-playmat.webp') center/100% 100% no-repeat #151416;
+  box-shadow:inset 0 0 0 1px #f054483d,inset 0 0 45px #080708ac,0 20px 70px #000b;
+  isolation:isolate;position:fixed;color:#fff;overflow:auto;
+}
 #arena-results::backdrop{background:#06070deb}
-#arena-results{isolation:isolate;position:fixed}
-.results-heading{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 14px;height:auto;padding:0;border:0;text-align:center}
-.results-heading .character-avatar{width:48px;height:48px;flex:0 0 48px}
-.results-heading p{margin:0;font:700 italic 20px/1.2 'Arena Display',sans-serif;color:#fff;overflow-wrap:anywhere;max-width:70%}
-.results-heading h2{flex-basis:100%;margin:4px 0;font:700 italic clamp(42px,10vw,72px)/1.12 'Arena Display',sans-serif;color:#fff;-webkit-text-stroke:2px #100d16;paint-order:stroke fill;text-shadow:3px 4px #bd253a}
-.results-heading>span:not(.character-avatar){flex-basis:100%;font-size:12px;color:#dccbd1;overflow-wrap:anywhere}
-.results-card{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;margin:18px auto;text-align:center}
-.results-card img{max-width:80%;width:auto;height:auto;max-height:48dvh;object-fit:contain;border-radius:5%;filter:drop-shadow(0 9px 20px #0008)}
-.results-card p{margin:10px 0 0;font-size:12px;color:#efe3e6}
-.results-proceed{display:block;margin:16px auto 0}
-.results-summary .results-heading h2{font-size:clamp(36px,7vw,50px)}
-.results-summary .results-card{margin:12px auto}
-.results-summary .results-card img{max-height:30dvh}
-.results-details{margin:12px auto;max-width:480px;font-size:13px}
-.results-details>p{text-align:center;color:#f2d9df}
+#arena-results[open]:not(.results-log){
+  display:grid;grid-template-columns:minmax(0,1fr);align-content:safe center;gap:clamp(9px,2dvh,22px)
+}
+.results-heading{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px clamp(5px,1.5vw,12px);
+  height:auto;padding:0;border:0;text-align:center;text-shadow:0 2px 3px #000;
+}
+.results-heading h2{flex-basis:100%;margin:0;position:relative}
+.results-heading h2 span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.results-heading h2 img{
+  display:block;width:100%;height:min(18dvh,34vw,148px);margin:auto;object-fit:contain;
+  filter:drop-shadow(0 5px 3px #09060ace)
+}
+.results-heading .character-avatar{width:46px;height:46px;flex:0 0 46px}
+.results-heading :is(p,.results-rival){
+  margin:0;max-width:32%;overflow-wrap:anywhere;color:white;
+  font:italic 900 clamp(17px,4.8vw,24px)/1.1 var(--arena-headline);
+}
+.results-heading b{color:#ffb13d;font:italic 900 17px/1 var(--arena-headline)}
+.results-card{display:flex;flex-direction:column;align-items:center;min-height:0;text-align:center}
+.results-card img{
+  width:auto;height:min(48dvh,96vw,388px);max-width:100%;object-fit:contain;
+  border-radius:5%;filter:drop-shadow(0 8px 12px #000c)
+}
+.results-card p{margin:8px 0 0;font-size:12px;color:#fff}
+.results-proceed{display:block;margin:0 auto}
+#arena-results[open].results-summary{gap:clamp(5px,1.3dvh,14px)}
+.results-summary .results-heading h2 img{height:min(12dvh,25vw,100px)}
+.results-summary .results-card img{height:min(30dvh,244px)}
+#arena-results.results-log{background-image:linear-gradient(#0b0c11ce,#0b0c11ed),url('/assets/crimson-shatter-playmat.webp')}
+.results-details{margin:0 auto;width:min(100%,480px);font-size:13px}
+.results-details>p{text-align:center;margin:0 0 10px;color:#fff;text-shadow:0 2px 3px #000}
 .results-details dl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0}
-.results-details dl>div{padding:10px 14px;background:#0c0e13ad;border-left:2px solid #c62d46}
+.results-details dl>div{padding:10px 14px;background:#0c0e13e0;border-left:2px solid #ee4930}
 .results-details dt{font-size:11px;color:#c9bec4}
 .results-details dd{margin:2px 0 0;font:700 20px/1.2 'Arena Display',sans-serif}
-.results-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:18px}
+.results-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:0}
 .results-sparks{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
 .results-celebration.is-victory .results-sparks::before,.results-celebration.is-victory .results-sparks::after{content:'';position:absolute;inset:-20%;background:radial-gradient(ellipse at center,#fff9e0 0 1px,transparent 3px) 0 0/54px 70px;transform:rotate(-12deg);opacity:.25;animation:victory-sparks 2.5s ease-in-out 2}
 .results-celebration.is-victory .results-sparks::after{background-size:82px 96px;animation-delay:.6s}
@@ -220,7 +277,11 @@ body.arena-table-page #arena-results{width:min(780px,96vw);height:min(830px,95dv
  #arena-results .results-card img{max-height:64dvh;max-width:100%}
  #arena-results .results-details{margin:0}
  #arena-results .results-actions{grid-column:1/-1;margin:0}
- #arena-results .results-heading h2{font-size:38px}
+ #arena-results .results-heading h2 img{height:24dvh}
+ #arena-results.results-summary .results-heading h2 img{height:16dvh}
+ #arena-results .results-heading .character-avatar{width:32px;height:32px;flex-basis:32px}
+ #arena-results .results-heading :is(p,.results-rival){font-size:17px}
+ #arena-results .results-details dl>div{padding:5px 10px}
  #arena-results .results-proceed{margin:0 auto;align-self:center}
 }
 @media(prefers-reduced-motion:reduce){.arena-table-page .is-available::after{animation:none;opacity:.8}.results-sparks::before,.results-sparks::after,.arena-play-reveal-art::after{animation:none!important}}
@@ -268,6 +329,23 @@ body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-
 #inspect .attack-damage-preview {margin:0 0 6px}
 #arena-play-target .attack-damage-preview:not(:empty) {padding:3px 10px;background:#101614ed;border-radius:3px}
 .attack-damage-preview:empty {display:none}
+
+/* A dropped card stays in hand until confirmation. Remove it from the
+   selection on its thumbnail, leaving the hand free for inspection. */
+#power-response.discard-target strong small:not([hidden]) {
+ display:block;margin-top:3px;font-weight:600;color:#c8ffd9
+}
+#power-response.discard-target .discard-preview button {
+ position:relative;display:block;width:100%;height:100%;min-height:0;min-width:0;
+ margin:0;padding:0;border:0;border-radius:inherit;background:transparent;box-shadow:none;
+ color:inherit;font:inherit;overflow-wrap:anywhere;cursor:pointer
+}
+#power-response.discard-target .discard-preview button::after {
+ content:'×' / '';position:absolute;inset:1px 1px auto auto;display:grid;place-items:center;
+ width:18px;height:18px;border-radius:50%;background:#131419ed;color:white;border:1px solid #fff;
+ font:700 16px/1 var(--font-ui);pointer-events:none
+}
+#power-response.discard-target .discard-preview button:focus-visible {outline:2px solid #ffbe38;outline-offset:-3px}
 
 /* The paper face and ink border are shared by Arena commands.
    State changes use red. Navigation and alternate actions use grey. */
@@ -510,12 +588,10 @@ html[data-site-design=v2] #card-zoom .level-arrow:not([hidden]) {
 #card-zoom .level-arrow:disabled {opacity:.35}
 #card-zoom .level-arrow:focus-visible {outline:2px solid #ffc14b;outline-offset:-3px}
 #arena-matchup .matchup-banner>:is(strong,span),
-#arena-results .results-heading :is(h2,p),
 .mat-controls .turn-status p:has(.phase-name),.mat-controls .turn-auto-status {
   font-family:var(--arena-headline);font-style:italic;font-weight:900;
 }
-#arena-results .results-heading h2 {letter-spacing:.065em;text-transform:uppercase}
-#arena-results .results-heading p,.mat-controls .phase-name {letter-spacing:.055em}
+.mat-controls .phase-name {letter-spacing:.055em}
 
 /* Center on the seam even when the two fields have different heights. */
 #arena-phase-notice {
@@ -615,7 +691,9 @@ html[data-site-design=v2] #card-zoom .level-arrow:not([hidden]) {
   background:transparent;box-shadow:none;
 }
 .shared-playmat #combat-response[hidden],.shared-playmat #combat-response [hidden] {display:none}
-.shared-playmat:has(#arena-combat-notice:not([hidden])) #combat-response {visibility:hidden}
+.shared-playmat:has(#arena-combat-notice:not([hidden])) #combat-response,
+.arena-table-page:has(#arena-play-reveal[data-combat=power]:not([hidden])) #combat-response,
+.arena-table-page:has(#arena-play-reveal[data-combat=attack]:not([hidden])) #combat-response[data-defending] {visibility:hidden}
 .shared-playmat #combat-response[data-defending] {
   background:linear-gradient(105deg,#0a0a1266,transparent 48%,#0a0a124d);
 }
@@ -637,6 +715,7 @@ html[data-site-design=v2] #card-zoom .level-arrow:not([hidden]) {
 #combat-response #combat-switch-seat {margin-top:8px}
 /* Setup, turn and defense choices share the same lettering and paper face. */
 html:root[data-site-design=v2] body.arena-table-page #table .mat-controls :is(#setup-bar,#turn-bar) button.arena-command,
+html:root[data-site-design=v2] body.arena-table-page #arena-results :is(.results-proceed,.results-actions button),
 html:root[data-site-design=v2] body.arena-table-page #table #combat-response button {
   --command-paper:#d5d6d8;--command-dots:#babcc0;--command-ink:#151518;
   padding:7px 10px;border-radius:999px;min-height:44px;
@@ -647,6 +726,7 @@ html:root[data-site-design=v2] body.arena-table-page #table .mat-controls :is(#s
   --command-shadow:none;min-width:75px;max-width:100%;text-wrap:balance;
 }
 html:root[data-site-design=v2] body.arena-table-page #table .mat-controls :is(#setup-bar,#turn-bar) button.arena-command:not([data-action="passAttack"],[data-combat="false"]),
+html:root[data-site-design=v2] body.arena-table-page #arena-results button:is(.results-proceed,[data-results="close"]),
 html:root[data-site-design=v2] body.arena-table-page #table #combat-response :is(#choose-defense,#use-endurance) {
   --command-paper:#f3662b;--command-dots:#ba491a;
 }

@@ -1,28 +1,28 @@
 import {renderGatefoldDetail} from './cards/gatefold-detail.js';
 import {characterHTML, styleCharacterPortraits, powerIcon} from './arena-character.js?v=20261212-power-bar';
-import {setupMatchResults} from './arena-results.js?v=20261209-ink-portraits';
+import {setupMatchResults} from './arena-results.js?v=20261226-match-results';
 import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20261226-wide-cards';
 import {printedAlignment} from './arena-setup-rules.js?v=20261208-coin-flip';
 import {setupMatchup} from './arena-matchup.js?v=20261220-versus-names';
 import {scouterHTML} from './arena-scouter.js?v=20261226-arena-effects';
-import {setupTablePowerChoices} from './arena-powers.js?v=20261226-wide-cards';
+import {setupTablePowerChoices} from './arena-powers.js?v=20261226-hand-preview';
 import {cardViewImage, isLandscapeCard} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck, count as countCards} from './decks/store.js';
 import { practiceDeck, playtestDeck } from './practice-deck.js?v=20261214-computer';
-import { attackPower, cardPlayPlan, defensePower, handAttackRestriction } from './card-play.js?v=20261224-defense-powers';
+import { attackPower, cardPlayPlan, defensePower, handAttackRestriction, isHandDefense } from './card-play.js?v=20261226-hand-preview';
 import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=20261224-defense-powers';
 import { catalog } from './cards/catalog.js';
 import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261226-wide-cards';
-import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261226-wide-cards';
-import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261226-arena-effects';
+import { capturePlayMotion, animatePlayMotion, resetPlayMotion, revealPower } from './arena-play-motion.js?v=20261226-power-reveal';
+import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261226-power-reveal';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261226-wide-cards';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
-import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261226-arena-effects';
+import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261226-defender-draw';
 import { setupArenaAudio } from './arena-audio.js?v=20261220-notices';
-import { afterTableDraws, animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261226-arena-effects';
+import { afterTableDraws, captureTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261226-defender-draw';
 import { setupArenaHand } from './arena-hand.js?v=20261226-wide-cards';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
@@ -74,7 +74,8 @@ function showPileCount(button) {
   button.parentElement.querySelector('[data-pile-count]').hidden = false;
   pileCountTimer = setTimeout(hidePileCount, 2000);
 }
-const turnNotices = setupTurnNotices(arenaAudio.play);
+const turnNotices = setupTurnNotices(arenaAudio.play, (power, done) =>
+  revealPower(power, cardImage, arenaAudio.play, done));
 const turnConfirmation = setupTurnConfirmation(send, () => ({game, seat}));
 const handAttackPicker = setupHandAttack(send, () => ({game, seat}), cardImage);
 const senseiSetup = setupSenseiChoice(send, () => ({game, seat}), cardImage);
@@ -263,7 +264,7 @@ function connect() {
     }
   };
   socket.onclose = event => {
-    if (event.target === socket) turnNotices.reset();
+    if (event.target === socket) { turnNotices.reset(); resetTableEffects(); }
     handAttackPicker.close();
     connected = false;
     if (pendingLobbyLoad?.room === room) pendingLobbyLoad.sent = false;
@@ -324,11 +325,12 @@ function cardHTML(c, owner, zone, onMat = false) {
   const defense = mine && zone === 'hand' && !game.pendingPower && !game.players[seat].finalPhysicalUsed && game.pendingAttack?.owner !== seat ? defensePower(c, zone, game.pendingAttack) : null;
   const response = defense?.outcome === 'blocked' ? 'Block' : defense?.outcome === 'reduced' ? 'Reduce' : '';
   const canAttack = available && zone === 'hand' && (game.combatActor ?? game.turn) === seat && game.attackPreviews?.[c.uid];
-  const hint = disabled ? ' · ' + disabled : response ? ' · Can ' + response.toLowerCase() + ' this attack' : canAttack ? ' · Can attack' : '';
+  const canPlace = available && zone === 'hand' && game.turn === seat && ['Planning','Non-Combat'].includes(game.phase);
+  const hint = disabled ? ' · ' + disabled : response ? ' · Can ' + response.toLowerCase() + ' this attack' : canAttack ? ' · Can attack' : canPlace ? ' · Can put into play' : '';
   const orientation = landscape ? ' data-orientation="landscape"' : '';
   const scouter = !hidden && (zone === 'mp' && game?.players[owner]?.personalities[game.players[owner].level-1]?.uid === c.uid || zone === 'allies' && onMat) ? scouterHTML(c, zone === 'mp' ? game.players[owner].stages : c.stages) : '';
   const position = onMat && Number.isFinite(Number(c.position?.x)) && Number.isFinite(Number(c.position?.y)) ? ` data-x="${esc(c.position.x)}" data-y="${esc(c.position.y)}"` : '';
-  return `<button class="card ${available ? 'is-available' : ''} ${response ? 'can-defend' : canAttack ? 'can-attack' : ''} ${c.rested ? 'rested' : ''} ${selected === key ? 'selected' : ''} ${hidden ? 'back' : ''} ${c.image && !hidden ? 'has-image' : ''}" data-card="${esc(key)}"${orientation}${position} ${mine && !['mp','mastery','sensei'].includes(zone) ? 'data-movable="true"' : ''} ${canAttack ? 'aria-keyshortcuts="Shift+Enter" aria-description="Press Shift+Enter to play this attack."' : ''} title="${esc(hidden ? 'Face-down card' : c.name + (disabled ? hint : ''))}" aria-label="${esc(hidden ? 'Face-down card' : c.name + hint)}">${disabled ? disabledMark : ''}${response ? `<span class="hand-defense-label">${response}</span>` : ''}${hidden ? '' : `${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer">` : ''}<strong>${esc(c.name)}</strong><small>${esc(c.id)}${c.faceDown ? ' · Face down' : ''}${c.rested ? ' · Used' : ''}${zone === 'allies' ? `<br>Stages: ${c.stages}` : ''}</small>${scouter}${zone === 'allies' && onMat ? `<span class="ally-stage-counter" aria-label="${c.stages} stages above zero">${powerIcon}<b>${c.stages}</b></span>` : ''}${c.image&&(c.faceDown||c.rested)?`<span class="card-state">${c.faceDown?'Face down':''}${c.rested?' · Used':''}</span>`:''}`}</button>`;
+  return `<button class="card ${available ? 'is-available' : ''} ${response ? 'can-defend' : canAttack ? 'can-attack' : canPlace ? 'can-place' : ''} ${c.rested ? 'rested' : ''} ${selected === key ? 'selected' : ''} ${hidden ? 'back' : ''} ${c.image && !hidden ? 'has-image' : ''}" data-card="${esc(key)}"${orientation}${position} ${mine && !['mp','mastery','sensei'].includes(zone) ? 'data-movable="true"' : ''} ${canAttack ? 'aria-keyshortcuts="Shift+Enter" aria-description="Press Shift+Enter to play this attack."' : ''} title="${esc(hidden ? 'Face-down card' : c.name + (disabled ? hint : ''))}" aria-label="${esc(hidden ? 'Face-down card' : c.name + hint)}">${disabled ? disabledMark : ''}${response ? `<span class="hand-defense-label">${response}</span>` : ''}${hidden ? '' : `${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer">` : ''}<strong>${esc(c.name)}</strong><small>${esc(c.id)}${c.faceDown ? ' · Face down' : ''}${c.rested ? ' · Used' : ''}${zone === 'allies' ? `<br>Stages: ${c.stages}` : ''}</small>${scouter}${zone === 'allies' && onMat ? `<span class="ally-stage-counter" aria-label="${c.stages} stages above zero">${powerIcon}<b>${c.stages}</b></span>` : ''}${c.image&&(c.faceDown||c.rested)?`<span class="card-state">${c.faceDown?'Face down':''}${c.rested?' · Used':''}</span>`:''}`}</button>`;
 }
 function zoneHTML(p, owner, zone) {
   const data = p.zones[zone], hidden = !Array.isArray(data), count = hidden ? data.count : data.length;
@@ -593,11 +595,12 @@ function render() {
   styleCharacterPortraits($('board'));
   layoutPlayedCards();
   matchup.render(game, seat);
-  turnNotices.sync(game, seat);
+  const revealed = turnNotices.sync(game, seat);
   $('concede').disabled = !playing || (computerMatch() && seat === 1);
   if ($('concede').disabled) $('concede-dialog').close();
   playmat.style.setProperty('--hand-count', p.zones.hand.length);
   arenaHand.render(p.zones.hand, seat, cardHTML);
+  const tableEffect = captureTableEffect(game, seat, arenaAudio.play, cardImage, revealed);
   powerChoices.markHand();
   layoutDiscardTarget();
   $('search-panel').hidden=!p.searchCards;$('search-cards').innerHTML=p.searchCards?p.searchCards.map(c=>cardHTML(c,seat,'deck')).join(''):'';
@@ -605,15 +608,17 @@ function render() {
   const snapshot = game, viewingSeat = seat;
   matchup.after(() => turnNotices.after(() => {
     const sameTable = () => game?.matchId === snapshot.matchId && seat === viewingSeat;
-    if (!sameTable()) return;
+    if (!sameTable()) return tableEffect?.cancel?.();
     animateDeckShuffle(snapshot, arenaAudio.play);
-    animateTableEffect(snapshot, viewingSeat, arenaAudio.play, cardImage);
+    tableEffect?.present();
     const present = () => {
       if (!sameTable()) return;
       if (snapshot.phase === 'Combat' && game.status === 'playing' &&
           (game.turnNumber !== snapshot.turnNumber || game.phase !== 'Combat')) return;
-      // The defender reads this attack on the left until they answer.
-      if (motion?.play.cue?.kind !== 'attack' || motion.mine) animatePlayMotion(motion, arenaAudio.play);
+      // The defender already sees hand attacks beside their response options.
+      // Show table attacks to both seats, and never replay an activated power.
+      const handResponse = motion?.play.from === 'hand' && motion.play.cue?.kind === 'attack' && !motion.mine;
+      animatePlayMotion(handResponse || revealed?.has(motion?.play.uid) ? null : motion, arenaAudio.play);
       animateBattleEffects(battle, snapshot, cardImage);
       if (game === snapshot) {
         turnNotices.presentPhase();
@@ -624,7 +629,7 @@ function render() {
     // Let the last card land before a phase title or the computer's next move.
     if (['Combat', 'Planning', 'Power Up'].includes(snapshot.phase)) afterTableDraws(present);
     else present();
-  }));
+  }, tableEffect?.cancel));
 }
 function getSelected() {
   if (!selected) return null;
@@ -646,11 +651,13 @@ function openArenaCard(key) {
   highlightSelectedCard();
   if (getSelected() && !$('card-zoom').open) $('card-zoom').showModal();
 }
-// Keyboard alternative to dragging a highlighted attack. Enter alone still inspects.
+// Shift+Enter is the keyboard alternative to dragging. Enter alone inspects.
 $('hand').addEventListener('keydown', event => {
-  if (event.key !== 'Enter' || !event.shiftKey || !event.target.matches('.can-attack')) return;
+  if (event.key !== 'Enter' || !event.shiftKey || !event.target.matches('[data-card]')) return;
   event.preventDefault();
-  if (event.repeat || dragging || powerChoices.discardId()) return;
+  if (event.repeat || dragging) return;
+  if (powerChoices.discardId()) return powerChoices.selectDiscard(event.target.dataset.card);
+  if (!event.target.matches('.can-attack')) return;
   const [owner, zone, uid] = event.target.dataset.card.split(':');
   const card = game.players[seat].zones.hand.find(c => c.uid === uid);
   if (+owner !== seat || zone !== 'hand' || !card || !game.attackPreviews?.[uid]) return;
@@ -710,9 +717,11 @@ function renderInspector() {
     button.dataset.mpPreview = owner + ':' + index;
   }
   const combat = !tableCard && mine && isCurrent ? combatAction(c, zone) : null;
-  // A dual-purpose card must still offer its defense when responding to an attack.
-  const handAttack = zone === 'hand' && mine && combat?.action.type !== 'respond' && attackPower(c, zone);
-  dialog.classList.toggle('table-card-preview', !!handAttack || tableCard || zone === 'mp' || zone === 'allies');
+  const inHand = zone === 'hand' && mine;
+  const responding = combat?.action.type === 'respond';
+  const handAttack = inHand && !responding && attackPower(c, zone);
+  const handPreview = inHand && (handAttack || responding || powerChoices.discardId() || isHandDefense(c));
+  dialog.classList.toggle('table-card-preview', !!handPreview || tableCard || zone === 'mp' || zone === 'allies');
   dialog.ariaLabel = hidden ? 'Face-down card' : c.name;
   const fixed = zone === 'mp' || tableCard;
   const scouter = $('card-zoom-scouter');
@@ -737,6 +746,15 @@ function renderInspector() {
     const damage = combat?.preview || (handAttack.damage ? 'Printed damage · ' + handAttack.damage : 'Damage depends on card effects');
     $('inspect').hidden = false;
     $('inspect').innerHTML = `<p class="attack-damage-preview" role="status">${esc(damage)}</p>`;
+    return;
+  }
+  if (handPreview) {
+    // Keep the legal response on a dual-purpose card, without offering a
+    // generic play or manual move when the player is just reading a block.
+    $('inspect').hidden = !responding && !!source;
+    $('inspect').innerHTML = responding
+      ? `<div class="inspect-actions"><button type="button" class="primary arena-play-card" data-card-action="combatPower">${esc(combat.label)}</button></div>`
+      : source ? '' : `<p class="attack-damage-preview">${esc(c.name)}</p>`;
     return;
   }
   const locked = game.players[owner].finalPhysicalUsed;
@@ -787,8 +805,7 @@ document.addEventListener('click', e => {
   }
   const card = e.target.closest('[data-card]');
   if (card) {
-    if (card.closest('#hand') && powerChoices.discardId()) powerChoices.selectDiscard(card.dataset.card);
-    else openArenaCard(card.dataset.card);
+    openArenaCard(card.dataset.card);
     return;
   }
   if (e.target.closest('#view-mp-levels')) {

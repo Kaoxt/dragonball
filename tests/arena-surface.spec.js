@@ -148,11 +148,18 @@ test('level arrows browse either MP stack outside the card without changing the 
   await expect(dialog.locator('.level-arrow:visible')).toHaveCount(0);
 });
 
+// The lobby can shift as Firefox finishes loading fonts and the profile.
+// Activate the focused button and wait for the saved table before inspecting it.
+async function openPracticeTable(page) {
+  await page.goto('/arena/');
+  await page.locator('#practice').press('Enter');
+  await expect(page.locator('#start-practice-match')).toBeVisible();
+}
+
 for(const width of [390,1440])test(`scouter follows the displayed Score and V3 artwork on the mat and in zoom at ${width}px`,async({page})=>{
   await page.setViewportSize({width,height:844});
   await page.emulateMedia({reducedMotion:'reduce'});
-  await page.goto('/arena/');
-  await page.locator('#practice').click();
+  await openPracticeTable(page);
   await page.evaluate(async()=>{
     const {catalog}=await import('/cards/catalog.js');
     const key='score-arena-session-v1',saved=JSON.parse(sessionStorage.getItem(key));
@@ -206,8 +213,7 @@ for(const width of [390,1440])test(`scouter follows the displayed Score and V3 a
 for(const width of [390,844,1440])test(`phase titles follow the draw and leave controls and Life Deck counts clear at ${width}px`,async({page})=>{
   await page.setViewportSize({width,height:width===844?390:900});
   await page.emulateMedia({reducedMotion:'reduce'});
-  await page.goto('/arena/');
-  await page.locator('#practice').click();
+  await openPracticeTable(page);
   const counts=page.locator('[data-zone=deck] [data-pile-count]:visible');
   await expect(counts).toHaveText(['50','50']);
   const notice=page.locator('#arena-phase-notice');
@@ -250,7 +256,8 @@ for(const width of [390,844,1440])test(`phase titles follow the draw and leave c
 
 test('desktop hover, fine wheel, keyboard and large hands stay responsive without playing cards',async({page})=>{
   await page.setViewportSize({width:1440,height:900});await page.emulateMedia({reducedMotion:'reduce'});
-  await page.goto('/arena/');await page.locator('#practice').click();await page.locator('#start-practice-match').click();await expect(page.locator('#arena-matchup')).toBeHidden();
+  await openPracticeTable(page);
+  await page.locator('#start-practice-match').click();await expect(page.locator('#arena-matchup')).toBeHidden();
   await expect(page.locator('#hand .card')).toHaveCount(3);
   await page.evaluate(async()=>{
     const {act}=await import('/game.js');const key='score-arena-session-v1',saved=JSON.parse(sessionStorage.getItem(key));

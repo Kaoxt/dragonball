@@ -7,7 +7,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {newGame, addPlayer, act, view, cardImage} from '../public/game.js';
-import {attackPower, cardPlayPlan, defensePower, handAttackRestriction} from '../public/card-play.js';
+import {attackPower, cardPlayPlan, defensePower, handAttackRestriction, isHandDefense} from '../public/card-play.js';
 import {practiceDeck} from '../public/practice-deck.js';
 import {needsSenseiChoice} from '../public/arena-sensei-setup.js';
 
@@ -36,7 +36,7 @@ function arena() {
   elements['pile-dialog'].querySelector = () => elements['pile-help'];
   const document = {createElement:node,addEventListener:(type, handler) => {events[type] = handler;},querySelectorAll:() => [],body:{append(){}},elementFromPoint:() => null};
   const context = vm.createContext({isLandscapeCard,renderGatefoldDetail,selected:null, openPile:null, seat:0, game:view(game,0), labels, scouterHTML, cardImage, cardPlayPlan, attackPower, defensePower, handAttackRestriction, needsSenseiChoice,
-    ResizeObserver: class {observe() {}}, powerChoices:{discardId:()=>null},
+    isHandDefense, ResizeObserver: class {observe() {}}, powerChoices:{discardId:()=>null},
     $:id => elements[id], esc:value => String(value ?? '').replaceAll('<','&lt;'), document,
     innerWidth:900, innerHeight:900, setTimeout:fn => timers.push(fn), requestAnimationFrame(){}, window:{scrollBy(){},addEventListener:(type,handler)=>{events['window:'+type]=handler;}},
     send(action) {act(game, context.seat, action);context.game = view(game,context.seat);vm.runInContext('renderInspector()',context);}
@@ -66,7 +66,7 @@ test('one tap immediately opens enlarged hand, Sensei, Mastery and current MP ca
   }
 });
 
-test('non-attacks keep manual actions and moving a card closes its old selection', () => {
+test('Setups keep manual actions and moving a card closes its old selection', () => {
   const a = arena(), card = a.game.players[0].zones.hand[0];
   card.id = 'frieza-013-empowerment';
   a.refresh();
@@ -80,6 +80,37 @@ test('non-attacks keep manual actions and moving a card closes its old selection
   a.click('[data-card-action]',{cardAction:'flip'});
   assert.equal(a.game.players[0].zones.combat[0].faceDown,true);
   assert.equal(a.elements['card-zoom-image'].alt,card.name,'owner retains access to own card');
+});
+
+test('blocks open like attacks and only offer a response against an eligible attack', () => {
+  const a = arena(), [p, q] = a.game.players;
+  const block = p.zones.hand[0];
+  block.id = 'frieza-p9-red-blocking-hand';
+  a.refresh(); a.tap('hand', block);
+  assert.equal(a.elements['card-zoom'].classList['table-card-preview'], true);
+  assert.equal(a.elements.inspect.hidden, true);
+  assert.equal(a.elements.inspect.innerHTML, '');
+  a.game.phase = 'Combat';
+  a.game.turn = a.game.combatActor = 1;
+  const attack = {id:'saiyan-006-red-lunge-punch',uid:'attack',name:'Red Lunge Punch'};
+  q.zones.hand = [attack];
+  act(a.game,1,{type:'attack',from:'hand',uid:attack.uid});
+  a.refresh();
+  assert.equal(a.elements['card-zoom'].classList['table-card-preview'], true);
+  assert.equal(a.elements.inspect.hidden, false);
+  assert.match(a.elements.inspect.innerHTML,/Block with this card/);
+  assert.doesNotMatch(a.elements.inspect.innerHTML,/Move Card|Play card|inspect-meta|inspect-name/);
+  assert.ok(a.game.pendingAttack,'viewing the card does not submit a defense');
+});
+
+test('a Setup in the discard step is read-only even if it normally has Play and Move actions', () => {
+  const a = arena(), card = a.game.players[0].zones.hand[0];
+  card.id = 'frieza-013-empowerment';
+  a.context.powerChoices.discardId = () => 'discard';
+  a.refresh(); a.tap('hand',card);
+  assert.equal(a.elements['card-zoom'].classList['table-card-preview'], true);
+  assert.equal(a.elements.inspect.hidden, true);
+  assert.equal(a.elements.inspect.innerHTML,'');
 });
 
 test('hand attacks distinguish printed damage from a live forecast and never offer manual moves', () => {

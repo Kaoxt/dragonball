@@ -68,9 +68,11 @@ test('mobile Weaponsmaster entry and Swordplay searches stay private and complet
  } finally {await run.close();}
 });
 test('mobile Setup power applies anger, recovery and banishment to both players',async({browser,baseURL})=>{
- const run=await clients(browser,baseURL,g=>{g.phase='Combat';g.combatActor=1;g.turn=1;g.players[1].zones.noncombat=[card('saiyan-023-burning-rage')];g.players[1].zones.discard=[card('saiyan-006-red-lunge-punch'),card('saiyan-007-red-reverse-punch')];});const guest=run.pages[1];
+ const setup=card('saiyan-023-burning-rage');
+ const run=await clients(browser,baseURL,g=>{g.phase='Combat';g.combatActor=1;g.turn=1;g.players[1].zones.noncombat=[setup];g.players[1].zones.discard=[card('saiyan-006-red-lunge-punch'),card('saiyan-007-red-reverse-punch')];});const guest=run.pages[1];
  try{
   await guest.locator('[data-card*="1:noncombat:"]').first().click();await guest.getByRole('button',{name:'Use Setup',exact:true}).click();
+  await Promise.all(run.pages.map(page=>checkPower(page,'noncombat','Bob · Setup Used',setup)));
   expect(run.game.players[1].anger).toBe(2);expect(run.game.players[1].zones.removed).toHaveLength(1);expect(run.game.players[1].zones.deck).toHaveLength(42);
   for(const page of run.pages){await expect(page.locator('#power-response')).toBeHidden();await expect(page.locator('[data-owner="1"][data-zone="removed"] .zone-label')).toContainText('1');}
   await guest.screenshot({path:test.info().outputPath('setup-effects-mobile.png')});expect(run.errors).toEqual([]);
@@ -80,6 +82,11 @@ test('Ally inspector can attack, pays Ally stages, and waits for the opponent',a
  const run=await clients(browser,baseURL,g=>{g.phase='Combat';g.combatActor=0;g.combatSequence=0;g.players[0].level=2;g.players[0].stages=1;g.players[0].zones.allies=[card('saiyan-171-raditz')];});const [host,guest]=run.pages;
  try{
   await host.locator('[data-card*="0:allies:"]').first().click();await host.getByRole('button',{name:'Use energy attack',exact:true}).click();
+  await Promise.all(run.pages.map(async page=>{
+   const art=page.locator('#arena-play-reveal[data-combat=attack] #arena-play-reveal-image');
+   await expect(art).toBeVisible();
+   await expect(art).toHaveAttribute('src',/saiyan-171-raditz/);
+  }));
   await expect(guest.locator('#combat-response')).toBeVisible();expect(run.game.players[0].zones.allies[0].stages).toBe(2);expect(run.game.players[0].stages).toBe(1);expect(run.game.players[1].zones.deck).toHaveLength(40);
   await Promise.all(run.pages.map(async page=>{
    const ribbon=page.locator(page===host?'[data-combat="attack"] #arena-play-reveal-name':'#combat-response-name');
@@ -179,38 +186,144 @@ for (const owner of [0,1]) test('combat entry names seat ' + owner + ' before ei
  } finally {await run.close();}
 });
 
-test('both players see each Personality entry result once, in order, before the attack',async({browser,baseURL})=>{
+async function checkPower(page,kind,player,source,detail) {
+ const panel=page.locator('#arena-play-reveal[data-combat=power][data-power="'+kind+'"]');
+ await expect(panel.locator('#arena-play-reveal-name')).toHaveText(source.name);
+ await expect(panel).toBeVisible();
+ await expect(panel).toHaveCSS('pointer-events','none');
+ await expect(panel.locator('#arena-play-reveal-player')).toHaveText(player);
+ const art=panel.locator('#arena-play-reveal-image');
+ await expect(art).toHaveAttribute('src',source.image);
+ await expect.poll(()=>art.evaluate(img=>img.complete && img.naturalWidth>0)).toBe(true);
+ await expect(art).toBeVisible();
+ if(detail)await expect(panel.locator('#arena-play-reveal-destination')).toHaveText(detail);
+ await expect(page.locator('#arena-combat-notice')).toBeHidden();
+}
+
+async function pauseArenaClock(page) {
+ await page.clock.install({time:new Date('2026-12-26T11:59:00Z')});
+ await page.clock.pauseAt(new Date('2026-12-26T12:00:00Z'));
+}
+
+test('both players see each Personality and Drill entry result once, in order, before the attack',async({browser,baseURL})=>{
  test.slow(); // Both clients load the catalog again on reconnect.
  const attack=card('frieza-005-red-energy-disk');
+ const nappa=card('saiyan-185-nappa-lvl-1-ht'), krillin=card('saiyan-182-krillin-lvl-1-ht');
+ const drill=card('saiyan-221-vegetas-quickness-drill');
  const run=await clients(browser,baseURL,g=>{
   g.phase='Declare';g.turn=1;g.combatDeclared=false;
-  g.players[1].personalities[0]=card('saiyan-185-nappa-lvl-1-ht');
+  g.players[1].personalities[0]=nappa;
   g.players[1].zones.hand=[attack];
-  g.players[0].personalities[0]=card('saiyan-182-krillin-lvl-1-ht');
+  g.players[1].zones.drills=[drill];
+  g.players[1].zones.discard=[card('saiyan-006-red-lunge-punch')];
+  g.players[0].personalities[0]=krillin;
  });
  try {
   await run.pages[1].emulateMedia({reducedMotion:'reduce'});
+  // Advance each reading pause separately so polling and screenshots
+  // cannot skip a card on a busy browser runner.
+  await Promise.all(run.pages.map(pauseArenaClock));
   await run.pages[1].getByRole('button',{name:'Enter Combat',exact:true}).click();
   await Promise.all(run.pages.map(page=>expect(page.locator('#arena-combat-notice')).toHaveAttribute('data-kind','entry')));
   run.broadcast();
   act(run.game,1,{type:'attack',uid:attack.uid,from:'hand'});run.broadcast();
   await Promise.all(run.pages.map(async(page,seat)=>{
+   await page.clock.fastForward(1400);
+   await checkPower(page,'trigger','Bob · Entry Effect',nappa,'+2 stages');
+   await page.clock.fastForward(2150);
+   await checkPower(page,'trigger','Bob · Entry Effect',drill,'Discard → Hand (1)');
+   await page.screenshot({path:test.info().outputPath('drill-seat-'+seat+'.png')});
+   await page.clock.fastForward(2150);
+   await checkPower(page,'trigger','Alice · Entry Effect',krillin,'Drew 1 card.');
+   await page.clock.fastForward(2150);
    const cue=page.locator('#arena-combat-notice');
-   await expect(cue).toHaveAttribute('data-kind','trigger');
-   await expect(cue.locator('strong')).toHaveText('Entry Effect');
-   await expect(cue.locator('span')).toHaveText('Bob · Nappa +2 stages');
-   await expect(cue).toHaveAttribute('data-side',seat===1?'self':'opponent');
-   await expect(cue).toBeInViewport();
-   await expect(cue).toHaveCSS('pointer-events','none');
-   await page.screenshot({path:test.info().outputPath('trigger-seat-'+seat+'.png')});
-   await expect(cue.locator('span')).toHaveText('Alice · Krillin Drew 1 card.');
-   await expect(cue).toHaveAttribute('data-side',seat===0?'self':'opponent');
    await expect(cue).toHaveAttribute('data-kind','attack');
+   await page.clock.resume();
    await expect(cue).toBeHidden();
    await expect(page.locator('#arena-effect-notice')).toBeHidden();
    await page.reload();await expect(page.locator('#table')).toBeVisible();
    await expect(cue).toBeHidden();
+   await expect(page.locator('#arena-play-reveal')).toBeHidden();
   }));
+  expect(run.errors).toEqual([]);
+ } finally {await run.close();}
+});
+
+for(const seat of [0,1])test('defender draw reaches seat '+seat+' once after the entry notices',async({browser,baseURL})=>{
+ const reduced=seat===1, attack=card('saiyan-006-red-lunge-punch'), block=card('frieza-p9-red-blocking-hand');
+ const krillin=card('saiyan-182-krillin-lvl-1-ht');
+ const run=await clients(browser,baseURL,g=>{
+  g.phase='Declare';g.turn=1-seat;g.combatDeclared=false;g.computerSeat=1;
+  g.players[1-seat].zones.hand=[attack];
+  g.players[seat].zones.hand=[block];
+  g.players[seat].personalities[0]=krillin;
+ });
+ const defender=run.pages[seat],attacker=run.pages[1-seat];
+ const hand=defender.locator('#hand'), pending=hand.locator('.arena-draw-pending');
+ try {
+  await defender.emulateMedia({reducedMotion:reduced?'reduce':'no-preference'});
+  await pauseArenaClock(defender);
+  // Record every visible hand change, including any early flash or repeated deal.
+  const history=await hand.evaluateHandle(el=>{
+   const states=[];
+   const observe=()=>{
+    const visible=[...el.querySelectorAll('[data-card]')].filter(c=>getComputedStyle(c).visibility==='visible').map(c=>c.dataset.card);
+    if(visible.join()!==states.at(-1)?.join())states.push(visible);
+   };
+   observe();
+   new MutationObserver(observe).observe(el,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
+   return states;
+  });
+  await attacker.getByRole('button',{name:'Enter Combat',exact:true}).click();
+  await expect(defender.locator('#arena-combat-notice')).toHaveAttribute('data-kind','entry');
+  const ids=run.game.players[seat].zones.hand.map(c=>seat+':hand:'+c.uid);
+  expect(ids).toHaveLength(5); // Existing block, Krillin's draw, then the three defender cards.
+  await expect(hand.locator('[data-card]')).toHaveCount(5);
+  const queued=async()=>{
+   await expect(defender.locator('#arena-draw-layer')).toBeHidden();
+   await expect(pending).toHaveCount(reduced?0:3);
+   if(!reduced)expect(await pending.evaluateAll(cards=>cards.map(c=>c.dataset.card))).toEqual(ids.slice(2));
+  };
+  await queued();
+  // The first attack rebuilds the hand with block highlights while the deal is queued.
+  run.broadcast();
+  act(run.game,1-seat,{type:'attack',uid:attack.uid,from:'hand'});run.broadcast();
+  await expect(hand.locator('.can-defend')).toBeVisible();
+  await defender.clock.fastForward(1400);
+  await checkPower(defender,'trigger',run.game.players[seat].name+' · Entry Effect',krillin,'Drew 1 card.');
+  await queued();
+  await defender.clock.fastForward(2150);
+  await expect(defender.locator('#arena-combat-notice')).toHaveAttribute('data-kind','attack');
+  await defender.clock.fastForward(1000);
+  const layer=defender.locator('#arena-draw-layer');
+  if(reduced)await expect(layer).toBeHidden();
+  else await expect(layer).toBeVisible();
+  await defender.clock.resume();
+  await expect(layer).toBeHidden({timeout:15000});
+  await expect(hand.locator('[data-card]:visible')).toHaveCount(5);
+  expect(await history.jsonValue()).toEqual((reduced?[1,5]:[1,2,3,4,5]).map(n=>ids.slice(0,n)));
+  await expect(attacker.locator('#arena-draw-layer .arena-draw-face')).toHaveCount(0);
+  expect(run.errors).toEqual([]);
+ } finally {await run.close();}
+});
+
+test('activated Personality power shows its card on both screens and Undo cancels it',async({browser,baseURL})=>{
+ const gohan=card('saiyan-0P5-gohan-silver-variant');
+ const run=await clients(browser,baseURL,g=>{
+  g.phase='Combat';g.combatActor=0;g.combatSequence=0;
+  g.players[0].personalities[0]=gohan;
+  g.players[0].zones.discard=[card('saiyan-006-red-lunge-punch')];
+ });
+ try {
+  await run.pages[0].locator('[data-card^="0:mp:"]').click();
+  await run.pages[0].locator('#inspect [data-power-key=card]').click();
+  await Promise.all(run.pages.map(page=>checkPower(page,'mp','Alice · Personality Power',gohan)));
+  act(run.game,0,{type:'undo'});run.broadcast();
+  for(const page of run.pages){
+   await expect(page.locator('#arena-play-reveal')).toBeHidden();
+   await expect(page.locator('#arena-effect-notice')).toBeHidden();
+   await expect(page.locator('[data-card^="0:mp:"]')).toBeVisible();
+  }
   expect(run.errors).toEqual([]);
  } finally {await run.close();}
 });
