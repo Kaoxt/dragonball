@@ -1,6 +1,6 @@
 import {cardRules} from './card-rules.js?v=20261224-defense-powers';
 import {requiresFusion} from './decks/eligibility.js';
-import {runCardEffectJob, afterCardAttack, recordEffectDeckLoss, captureDragonBall, cardPurBonus, ballEffect, queueCardEffects} from './card-effects.js?v=20261226-arena-effects';
+import {runCardEffectJob, afterCardAttack, recordEffectDeckLoss, captureDragonBall, cardPurBonus, ballEffect, queueCardEffects} from './card-effects.js?v=20261226-power-reveal';
 import {
   catalog
 } from './cards/catalog.js';
@@ -540,6 +540,13 @@ function describeMoves(g, job, moves) {
   return Array.from(counts, ([route, n]) => route + ' (' + n + ')').join(' · ');
 }
 
+// A card may leave play before the notice appears. Keep just the public
+// fields cardImage needs to reconstruct its artwork.
+function triggerSource({id, image, backerId, backerTokui}) {
+  if (backerId) return {id, backerId, backerTokui};
+  return image && image !== byId.get(id)?.image ? {id, image} : {id};
+}
+
 // The animation event batches a whole action. Keep each triggered card's
 // public result separate, even when the defender's draw replaces that event.
 function runTriggeredEffect(g, job) {
@@ -550,7 +557,8 @@ function runTriggeredEffect(g, job) {
   const previousDetail = before?.detail || '';
   const complete = runCardEffectJob(g, job);
   const effect = g.lastTableEffect;
-  if (effect?.version !== version || effect.type !== 'mastery') return complete;
+  if (effect?.version !== version || effect.type !== 'mastery' ||
+      job.source.faceDown || privateZones.has(job.source.zone)) return complete;
   const detail = effect.detail.slice(previousDetail.length).trim();
   const changes = effect.counters.slice(counters).filter(c => c.before !== c.after);
   const moved = effect.moves.slice(moves);
@@ -565,12 +573,12 @@ function runTriggeredEffect(g, job) {
     if (detail) results.push(detail);
     else if (moved.length) results.push(describeMoves(g, job, moved));
     g.lastTriggers.notices.push({owner: job.owner, trigger: job.trigger,
-      sourceName: name(job.source), detail: results.join(' · ')});
-    // Retain the combined animations, without attributing this card's
-    // message to a different source or showing the same message twice.
-    if (before) effect.detail = previousDetail;
-    else effect.triggered = true;
+      sourceName: name(job.source), source: triggerSource(job.source), detail: results.join(' · ')});
   });
+  // Keep the combined animations, but suppress duplicate power notices
+  // even when this job resumes in a new action after a choice.
+  if (before) effect.detail = previousDetail;
+  else effect.triggered = true;
   return complete;
 }
 

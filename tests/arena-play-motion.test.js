@@ -90,6 +90,40 @@ test('rapid consecutive plays are shown in order without interrupting the first 
   h.advance(2750);assert.equal(reveal(h).hidden,true);assert.equal(h.timers.size,0);
 });
 
+test('power reveals wait behind a play and never hide, move or scroll the public source',()=>{
+  const g=table(),h=harness({reduced:true,offscreen:true});
+  h.present(view(g,0));
+  const card=g.players[0].zones.hand[0];
+  act(g,0,{type:'play',uid:card.uid});
+  h.present(view(g,0));
+  const source=g.players[0].mastery;
+  let completed=0;
+  const power={kind:'mastery',player:'Alice',name:source.name,source,label:'Mastery Used',detail:'Drew 1 card.'};
+  const enqueue=()=>h.context.revealPower(power,cardImage,null,()=>completed++);
+  const cancel=enqueue();
+  cancel();
+  enqueue();
+  assert.equal(text(h,'name'),card.name);
+  h.advance(2200);
+  assert.equal(text(h,'name'),source.name);
+  assert.equal(text(h,'player'),'Alice · Mastery Used');
+  assert.equal(text(h,'destination'),'Drew 1 card.');
+  assert.equal(h.elements['arena-play-reveal-image'].src,cardImage(source));
+  assert.equal(h.destination.classList.values.has('arena-play-pending'),false);
+  h.advance(2099);
+  assert.equal(completed,0);
+  h.advance(1);
+  assert.equal(completed,1);
+  assert.equal(reveal(h).hidden,true);
+  assert.equal(h.scrolls(),0);
+  assert.equal(h.ghosts.length,0);
+  const stop=enqueue();
+  stop();
+  h.advance(3000);
+  assert.equal(completed,1);
+  assert.equal(reveal(h).hidden,true);
+});
+
 test('Undo and moving a card privately cancel its reveal and restore the destination',()=>{
   for(const undo of [true,false]){
     const g=table(),h=harness();h.present(view(g,1),1);const uid=g.players[0].zones.hand[0].uid;

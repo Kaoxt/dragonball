@@ -14,15 +14,15 @@ import { attackPower, cardPlayPlan, defensePower, handAttackRestriction } from '
 import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=20261224-defense-powers';
 import { catalog } from './cards/catalog.js';
 import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261226-wide-cards';
-import { capturePlayMotion, animatePlayMotion, resetPlayMotion } from './arena-play-motion.js?v=20261226-wide-cards';
-import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261226-arena-effects';
+import { capturePlayMotion, animatePlayMotion, resetPlayMotion, revealPower } from './arena-play-motion.js?v=20261226-power-reveal';
+import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261226-power-reveal';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261226-wide-cards';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
-import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261226-arena-effects';
+import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261226-power-reveal';
 import { setupArenaAudio } from './arena-audio.js?v=20261220-notices';
-import { afterTableDraws, animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261226-arena-effects';
+import { afterTableDraws, animateTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261226-power-reveal';
 import { setupArenaHand } from './arena-hand.js?v=20261226-wide-cards';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
@@ -74,7 +74,8 @@ function showPileCount(button) {
   button.parentElement.querySelector('[data-pile-count]').hidden = false;
   pileCountTimer = setTimeout(hidePileCount, 2000);
 }
-const turnNotices = setupTurnNotices(arenaAudio.play);
+const turnNotices = setupTurnNotices(arenaAudio.play, (power, done) =>
+  revealPower(power, cardImage, arenaAudio.play, done));
 const turnConfirmation = setupTurnConfirmation(send, () => ({game, seat}));
 const handAttackPicker = setupHandAttack(send, () => ({game, seat}), cardImage);
 const senseiSetup = setupSenseiChoice(send, () => ({game, seat}), cardImage);
@@ -593,7 +594,7 @@ function render() {
   styleCharacterPortraits($('board'));
   layoutPlayedCards();
   matchup.render(game, seat);
-  turnNotices.sync(game, seat);
+  const revealed = turnNotices.sync(game, seat);
   $('concede').disabled = !playing || (computerMatch() && seat === 1);
   if ($('concede').disabled) $('concede-dialog').close();
   playmat.style.setProperty('--hand-count', p.zones.hand.length);
@@ -607,13 +608,15 @@ function render() {
     const sameTable = () => game?.matchId === snapshot.matchId && seat === viewingSeat;
     if (!sameTable()) return;
     animateDeckShuffle(snapshot, arenaAudio.play);
-    animateTableEffect(snapshot, viewingSeat, arenaAudio.play, cardImage);
+    animateTableEffect(snapshot, viewingSeat, arenaAudio.play, cardImage, revealed);
     const present = () => {
       if (!sameTable()) return;
       if (snapshot.phase === 'Combat' && game.status === 'playing' &&
           (game.turnNumber !== snapshot.turnNumber || game.phase !== 'Combat')) return;
-      // The defender reads this attack on the left until they answer.
-      if (motion?.play.cue?.kind !== 'attack' || motion.mine) animatePlayMotion(motion, arenaAudio.play);
+      // The defender already sees hand attacks beside their response options.
+      // Show table attacks to both seats, and never replay an activated power.
+      const handResponse = motion?.play.from === 'hand' && motion.play.cue?.kind === 'attack' && !motion.mine;
+      animatePlayMotion(handResponse || revealed?.has(motion?.play.uid) ? null : motion, arenaAudio.play);
       animateBattleEffects(battle, snapshot, cardImage);
       if (game === snapshot) {
         turnNotices.presentPhase();

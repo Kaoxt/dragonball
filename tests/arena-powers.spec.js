@@ -85,13 +85,23 @@ test('North Kai announces the Sensei and marks only the opposing Mastery until n
  try {
   await host.locator('[data-inspect-sensei="0"]').click();
   await host.getByRole('button',{name:'Use Sensei Power',exact:true}).click();
-  for(const page of run.pages){
-   const banner=page.locator('#arena-combat-notice[data-kind=sensei]');
-   await expect(banner).toBeVisible();
-   await expect(banner).toContainText('Alice · North Kai');
+  await Promise.all(run.pages.map(async page=>{
+   const reveal=page.locator('#arena-play-reveal[data-combat=power][data-power=sensei]');
+   const art=reveal.locator('#arena-play-reveal-image');
+   await expect(reveal).toBeVisible();
+   await expect(reveal).toHaveCSS('pointer-events','none');
+   await expect(reveal.locator('#arena-play-reveal-player')).toHaveText('Alice · Sensei Used');
+   await expect(reveal.locator('#arena-play-reveal-name')).toHaveText('North Kai Sensei');
+   await expect(art).toHaveAttribute('src',run.game.players[0].sensei.image);
+   await expect(art).toBeInViewport({ratio:0.99});
+   await expect.poll(()=>art.evaluate(img=>{
+    const box=img.getBoundingClientRect();
+    return Math.max(Math.abs(box.x+box.width/2-innerWidth/2),Math.abs(box.y+box.height/2-innerHeight/2));
+   })).toBeLessThan(2);
+   await expect(page.locator('#arena-combat-notice')).toBeHidden();
    await expect(page.locator('#board .power-disabled')).toHaveCount(1);
    await expect(page.locator('[data-owner="1"][data-zone=mastery] .power-disabled svg')).toBeVisible();
-  }
+  }));
   await guest.locator('.shared-playmat').screenshot({path:test.info().outputPath('north-kai-mobile.png')});
   await guest.locator('[data-owner="1"][data-zone=mastery] .card').click();
   await expect(guest.locator('#inspect')).toContainText('rest of this turn');

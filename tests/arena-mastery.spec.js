@@ -7,6 +7,7 @@ import {catalog} from '../public/cards/catalog.js';
 // at the socket boundary, without creating public test rooms.
 for(const reduced of [false,true]) {
  test(`Mastery banishment and anger reach both seats${reduced?' with reduced motion':''}`,async({browser,baseURL})=>{
+  test.slow(); // Load the catalog in two seats and reconnect one during a second use.
   const game=newGame(), errors=[], sockets=new Map(), room='a'.repeat(32);
   addPlayer(game,'a','Goku');addPlayer(game,'b','Vegeta');
   for(let seat=0;seat<2;seat++)act(game,seat,{type:'load',deck:practiceDeck(!!seat)});
@@ -35,16 +36,35 @@ for(const reduced of [false,true]) {
     await expect(page.locator('#arena-mastery-layer')).toBeHidden();
    }
    const host=pages[0], guest=pages[1];
+   // Hold the reading pause and the much shorter banishment animation
+   // independently of the time it takes to capture two browser screenshots.
+   await Promise.all(pages.map(async page=>{
+    await page.clock.install({time:new Date('2026-12-26T11:59:00Z')});
+    await page.clock.pauseAt(new Date('2026-12-26T12:00:00Z'));
+   }));
    const activate=async()=>{
     await host.locator('[data-owner="0"][data-zone="mastery"] .card').click();
     await host.getByRole('button',{name:'Use Mastery Power',exact:true}).click();
    };
    await activate();
-   await Promise.all(pages.map(async page=>{
-    const banner=page.locator('#arena-combat-notice[data-kind=mastery]');
-    await expect(banner).toBeVisible();
-    await expect(banner).toContainText('Goku ·');
-    await banner.waitFor({state:'hidden'});
+   await Promise.all(pages.map(async (page,seat)=>{
+    const reveal=page.locator('#arena-play-reveal[data-combat=power][data-power=mastery]');
+    const art=reveal.locator('#arena-play-reveal-image');
+    await expect(reveal).toBeVisible();
+    await expect(reveal).toHaveCSS('pointer-events','none');
+    await expect(reveal.locator('#arena-play-reveal-player')).toHaveText('Goku · Mastery Used');
+    await expect(reveal.locator('#arena-play-reveal-name')).toHaveText('Red Style Mastery');
+    await expect(art).toHaveAttribute('src',game.players[0].mastery.image);
+    await expect(art).toBeInViewport({ratio:0.99});
+    await expect.poll(()=>art.evaluate(img=>{
+     const box=img.getBoundingClientRect();
+     return Math.max(Math.abs(box.x+box.width/2-innerWidth/2),Math.abs(box.y+box.height/2-innerHeight/2));
+    })).toBeLessThan(2);
+    if(reduced)await expect(reveal.locator('#arena-play-reveal-panel')).toHaveCSS('transform','none');
+    await expect(page.locator('#arena-combat-notice')).toBeHidden();
+    await page.screenshot({path:test.info().outputPath(`mastery-reveal-${seat}.png`)});
+    await page.clock.runFor(2150);
+    await expect(reveal).toBeHidden();
    }));
    for(const page of pages){
     await expect(page.locator('#arena-anger-0 > strong')).toHaveText('2');
@@ -65,11 +85,15 @@ for(const reduced of [false,true]) {
     await expect(page.locator('#arena-mastery-layer')).toBeHidden();
     await expect(page.locator('.arena-mastery-arriving')).toHaveCount(0);
    }
+   await Promise.all(pages.map(page=>page.clock.resume()));
    await activate();
-   await expect(guest.locator('.arena-anger-gain')).toHaveCount(1);
+   // Reconnect during the reveal. A fresh view keeps the result without replaying it.
+   await expect(guest.locator('#arena-play-reveal[data-power=mastery]')).toBeVisible();
    await guest.reload();
    await expect(guest.locator('#arena-anger-0 > strong')).toHaveText('2');
+   await expect(guest.locator('#arena-play-reveal')).toBeHidden();
    await expect(guest.locator('#arena-mastery-layer')).toBeHidden();
+   await expect(host.locator('#arena-play-reveal')).toBeHidden();
    await expect(host.locator('#arena-mastery-layer')).toBeHidden();
    await expect(host.locator('.arena-mastery-arriving')).toHaveCount(0);
    await host.locator('[data-owner="0"][data-zone="mastery"] .card').click();

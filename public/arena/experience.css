@@ -96,30 +96,58 @@ body.arena-table-page :is(.shared-playmat,#arena-matchup,#arena-results) :is(.ch
 .arena-play-reveal .arena-play-reveal-art img{object-fit:contain;filter:drop-shadow(0 10px 12px #0008)}
 .arena-play-reveal[data-combat] :is(.arena-play-reveal-player,.arena-play-reveal-caption){position:absolute;inset:auto;width:1px;height:1px;min-width:0;min-height:0;overflow:hidden;clip-path:inset(50%);padding:0;white-space:nowrap;animation:none!important;transform:none}
 .arena-play-reveal[data-combat] .arena-play-reveal-caption::before{content:none}
-.arena-play-reveal[data-combat="attack"] .arena-play-reveal-panel {position:relative}
-.arena-play-reveal[data-combat="attack"] .arena-play-reveal-player {
+.arena-play-reveal:is([data-combat="attack"],[data-combat="power"]) .arena-play-reveal-panel {position:relative}
+.arena-play-reveal:is([data-combat="attack"],[data-combat="power"]) .arena-play-reveal-player {
  position:absolute;inset:10% auto auto 0;width:auto;height:auto;max-width:95%;overflow:visible;clip-path:none;
  padding:.28em .9em;white-space:normal;background:#171316ed;color:#ffda84;border:0;
  font:800 clamp(.74rem,2.3vw,1rem)/1.25 var(--font-ui);transform:rotate(-5deg)
 }
-.arena-play-reveal[data-combat="attack"] .arena-play-reveal-caption {
+.arena-play-reveal:is([data-combat="attack"],[data-combat="power"]) .arena-play-reveal-caption {
  position:absolute;inset:auto 0 14%;width:100%;height:auto;min-height:0;box-sizing:border-box;overflow:visible;
  clip-path:none;white-space:normal;padding:.5rem .8rem;gap:.1em;transform:rotate(-5deg);
  background:linear-gradient(105deg,#a50b28,#dd3026 52%,#f2901d);border-block:2px solid #ffcf70;
  box-shadow:0 4px 0 #29191de6,0 6px 12px #0008;text-align:center
 }
-.arena-play-reveal[data-combat="attack"] #arena-play-reveal-name {
+.arena-play-reveal:is([data-combat="attack"],[data-combat="power"]) #arena-play-reveal-name {
  color:#fff9ed;font:italic 900 clamp(1.32rem,5.5vw,2.65rem)/1.04 var(--font-ui);
  overflow-wrap:anywhere;text-shadow:0 2px 2px #641223
 }
-.arena-play-reveal[data-combat="attack"] #arena-play-reveal-destination {font-weight:800;color:white}
+.arena-play-reveal:is([data-combat="attack"],[data-combat="power"]) #arena-play-reveal-destination {font-weight:800;color:white}
+/* Leave the printed power box readable during a table power or trigger. */
+#arena-play-reveal[data-combat=power] .arena-play-reveal-panel {
+ height:min(610px,65dvh,114.8vw);margin:0;
+}
+#arena-play-reveal[data-combat=power][data-landscape] .arena-play-reveal-panel {
+ height:auto;width:min(700px,82vw,91dvh)
+}
+#arena-play-reveal[data-combat=power] .arena-play-reveal-player {
+ inset:auto auto 98% 50%;translate:-50%;width:max-content;max-width:100%;
+ transform:rotate(-3deg);border-bottom:2px solid #ffbe38;overflow-wrap:anywhere
+}
+#arena-play-reveal[data-combat=power] .arena-play-reveal-caption {
+ inset:calc(100% - min(3dvh,20px)) auto auto 50%;translate:-50%;width:min(90vw,520px);max-width:none;
+ padding:clamp(4px,1dvh,9px) .8rem;overflow-wrap:anywhere;transform:rotate(-3deg)
+}
+#arena-play-reveal[data-combat=power] #arena-play-reveal-name {
+ font:italic 900 clamp(18px,min(6.4vw,4dvh),34px)/1.05 var(--arena-headline)
+}
+#arena-play-reveal[data-combat=power] #arena-play-reveal-destination {
+ font-size:clamp(12px,2dvh,16px);line-height:1.25
+}
+#arena-play-reveal[data-combat=power] #arena-play-reveal-destination:empty {display:none}
+#arena-play-reveal[data-combat=power]:has(#arena-play-reveal-image[hidden]) .arena-play-reveal-panel {
+ height:40px;aspect-ratio:auto
+}
+@media(max-height:500px) {
+ #arena-play-reveal[data-combat=power] .arena-play-reveal-caption {top:89%}
+}
 .arena-play-reveal[data-pile] .arena-play-reveal-caption {
  position:absolute;bottom:7%;justify-self:center;width:auto;height:auto;clip-path:none;padding:.35em 1em;
  background:#191b24ed;color:white;border-bottom:2px solid #f2ac49;font-weight:800
 }
 .arena-play-reveal[data-pile] #arena-play-reveal-name {display:none}
 @media(prefers-reduced-motion:no-preference){
- .arena-play-reveal[data-combat="attack"].is-revealing .arena-play-reveal-caption {
+ .arena-play-reveal:is([data-combat="attack"],[data-combat="power"]).is-revealing .arena-play-reveal-caption {
   animation:arena-attack-ribbon 310ms 100ms cubic-bezier(.16,.82,.24,1) both!important
  }
 }
@@ -615,7 +643,9 @@ html[data-site-design=v2] #card-zoom .level-arrow:not([hidden]) {
   background:transparent;box-shadow:none;
 }
 .shared-playmat #combat-response[hidden],.shared-playmat #combat-response [hidden] {display:none}
-.shared-playmat:has(#arena-combat-notice:not([hidden])) #combat-response {visibility:hidden}
+.shared-playmat:has(#arena-combat-notice:not([hidden])) #combat-response,
+.arena-table-page:has(#arena-play-reveal[data-combat=power]:not([hidden])) #combat-response,
+.arena-table-page:has(#arena-play-reveal[data-combat=attack]:not([hidden])) #combat-response[data-defending] {visibility:hidden}
 .shared-playmat #combat-response[data-defending] {
   background:linear-gradient(105deg,#0a0a1266,transparent 48%,#0a0a124d);
 }

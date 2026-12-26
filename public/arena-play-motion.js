@@ -15,7 +15,10 @@ function cardsAt(play) {
 function currentPublicZone(play) {
   return Object.keys(areas).find(to=>cardsAt({...play,to})?.some(c=>c.uid===play.uid&&!c.faceDown));
 }
-const stillPublic = motion => motion.play.version !== currentGame?.undonePlayVersion && !!currentPublicZone(motion.play);
+// A power snapshots the public source at activation. It can finish resolving
+// after the Personality levels up or the Drill leaves play.
+const stillPublic = motion => !!motion.power ||
+  (motion.play.version !== currentGame?.undonePlayVersion && !!currentPublicZone(motion.play));
 const destinationFor = play => {
   const to=currentPublicZone(play)||play.to;
   return cardNode(play.owner,to,play.uid)||document.querySelector(`[data-owner="${play.owner}"][data-zone="${to}"] .pile-cover`);
@@ -42,12 +45,13 @@ export function capturePlayMotion(game, seat, imageFor = card => card.image) {
 function syncDestinations() {
   document.querySelectorAll('.arena-play-pending').forEach(node => node.classList.remove('arena-play-pending'));
   for (const motion of [...(active ? [active.motion] : []), ...queue]) {
+    if (motion.power) continue;
     const {play} = motion, card = cardNode(play.owner, play.to, play.uid);
     // A pile can already have another card on top while this reveal is queued.
     if (card || cardsAt(play)?.at(-1)?.uid === play.uid) destinationFor(play)?.classList.add('arena-play-pending');
   }
 }
-function finish(state) {
+function finish(state, completed = true) {
   if (active !== state) return;
   active = null;
   clearTimeout(state.timer); clearTimeout(state.fallback);
@@ -61,11 +65,12 @@ function finish(state) {
   $('arena-play-reveal').hidePopover?.();
   $('arena-play-reveal').hidden = true;
   syncDestinations();
+  if (completed) state.motion.onFinish?.();
   showNext();
 }
 function clearVisuals() {
   queue.length = 0;
-  if (active) finish(active);
+  if (active) finish(active, false);
   syncDestinations();
 }
 export function resetPlayMotion() {
@@ -134,6 +139,8 @@ function showNext() {
   overlay.toggleAttribute('data-pile', !cue && ['discard','removed'].includes(motion.play.to));
   if (cue) overlay.setAttribute('data-combat', cue.kind);
   else overlay.removeAttribute('data-combat');
+  if (motion.power) overlay.setAttribute('data-power', motion.power);
+  else overlay.removeAttribute('data-power');
   $('arena-play-reveal-player').textContent = cue ? `${who} · ${cue.label}` : `${who} ${motion.play.from === 'hand' ? 'played' : 'used'}`;
   $('arena-play-reveal-name').textContent = motion.name;
   $('arena-play-reveal-destination').textContent = cue
@@ -156,7 +163,9 @@ function showNext() {
       ],{duration:380,easing:'cubic-bezier(.18,.7,.22,1)'});
       overlay.classList.add('is-revealing');
     }
-    state.timer = setTimeout(() => flyToDestination(state), cue ? 1650 : 2200);
+    // An activated card stays on the table. Only a played card flies to a zone.
+    state.timer = motion.power ? setTimeout(() => finish(state), 2100)
+      : setTimeout(() => flyToDestination(state), cue ? 1650 : 2200);
   };
   image.onload = hold;
   image.onerror = () => { image.hidden = true; hold(); };
@@ -172,6 +181,22 @@ function showNext() {
 export function animatePlayMotion(motion, sound) {
   if (motion) queue.push({...motion, sound});
   syncDestinations(); showNext();
+}
+
+// Share the attack reveal and its reading queue with the turn notices. Do
+// not advance the notice queue until this card has actually been shown.
+export function revealPower({kind, label, player, source, name, detail}, imageFor, sound, onFinish) {
+  const motion = {power:kind, name, player, image:imageFor(source), landscape:isLandscapeCard(source),
+    play:{cue:{kind:'power', label, detail}}, sound, onFinish};
+  queue.push(motion);
+  showNext();
+  return () => {
+    if (active?.motion === motion) finish(active, false);
+    else {
+      const index = queue.indexOf(motion);
+      if (index >= 0) queue.splice(index, 1);
+    }
+  };
 }
 document.addEventListener('visibilitychange', () => { if (document.hidden) clearVisuals(); });
 

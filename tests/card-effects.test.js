@@ -2,7 +2,8 @@ import {finishFirstPlayer} from './arena-setup-fixture.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {catalog} from '../public/cards/catalog.js';
-import {newGame,addPlayer,act,view} from '../public/game.js';
+import {newGame,addPlayer,act,view,cardImage} from '../public/game.js';
+import {gtBackers} from '../public/cards/gt-backers.js';
 import {practiceDeck} from '../public/practice-deck.js';
 import {compileCard,cardRules,compileClause} from '../public/card-rules.js';
 import {dragonBallEffects} from '../public/dragon-ball-effects.js';
@@ -350,19 +351,42 @@ test('both seats get ordered Personality entry notices even when the computer ma
   assert.equal(g.lastTableEffect.type,'draw');
   assert.equal(g.players[1].zones.hand.length,4);
   for(const seat of [0,1])assert.deepEqual(view(g,seat).lastTriggers,{version:g.version,notices:[
-    {owner:0,trigger:'entry',sourceName:'Nappa',detail:'+2 stages'},
-    {owner:1,trigger:'entry',sourceName:'Krillin',detail:'Drew 1 card.'}
+    {owner:0,trigger:'entry',sourceName:'Nappa',source:{id:'saiyan-185-nappa-lvl-1-ht'},detail:'+2 stages'},
+    {owner:1,trigger:'entry',sourceName:'Krillin',source:{id:'saiyan-182-krillin-lvl-1-ht'},detail:'Drew 1 card.'}
   ]});
   act(g,0,{type:'undo'});
   for(const seat of [0,1])assert.equal(view(g,seat).lastTriggers,null);
 });
 
-test('entry effects moving cards announce the zones and count to both seats',()=>{
+test('entry effects moving cards show the public Drill artwork and count to both seats',()=>{
   const g=game();
-  add(g,'saiyan-221-vegetas-quickness-drill','drills');
+  const drill=add(g,'saiyan-221-vegetas-quickness-drill','drills');
+  drill.image='https://example.com/alternate.webp';
   add(g,red,'discard');
   enterCombat(g);
-  for(const seat of [0,1])assert.equal(view(g,seat).lastTriggers.notices[0].detail,'Discard → Hand (1)');
+  for(const seat of [0,1]){
+    const [notice]=view(g,seat).lastTriggers.notices;
+    assert.equal(notice.detail,'Discard → Hand (1)');
+    assert.deepEqual(notice.source,{id:drill.id,image:drill.image});
+    assert.equal(cardImage(notice.source),drill.image);
+  }
+});
+
+test('a confirmed GT Hi-Tech entry notice uses its selected Backer without sending the power or choices',()=>{
+  const g=game(),id='shadow-dragon-275-nouva-shenron';
+  const backerId='shadow-dragon-040-nouva-shenrons-entrance-drill',backerTokui='Black';
+  const {power}=gtBackers.resolve(id,backerId,backerTokui);
+  const image=gtBackers.imageURL(id,backerId,backerTokui);
+  g.players[0].personalities[0]={...card(id),gtPower:power,backerId,backerTokui,image};
+  add(g,red,'discard');
+  enterCombat(g);
+  assert.equal(view(g,1).lastTriggers,null);
+  answer(g,['yes']);
+  for(const seat of [0,1]){
+    const [notice]=view(g,seat).lastTriggers.notices;
+    assert.deepEqual(notice.source,{id,backerId,backerTokui});
+    assert.equal(cardImage(notice.source),image);
+  }
 });
 
 test('Vegeta’s entry notice says a hand was seen without identifying any cards',()=>{
@@ -373,7 +397,7 @@ test('Vegeta’s entry notice says a hand was seen without identifying any cards
   assert.equal(view(g,1).lastTriggers,null);
   answer(g,[]);
   for(const seat of [0,1])assert.deepEqual(view(g,seat).lastTriggers.notices,[
-    {owner:0,trigger:'entry',sourceName:vegeta.name,detail:'Looked at the opponent’s hand.'}
+    {owner:0,trigger:'entry',sourceName:vegeta.name,source:{id:vegeta.id},detail:'Looked at the opponent’s hand.'}
   ]);
 });
 
@@ -386,7 +410,7 @@ test('only accepting the defender’s optional entry effect produces a public no
     assert.equal(view(g,0).lastTriggers,null);
     answer(g,[accept?'yes':'no']);
     for(const seat of [0,1])assert.deepEqual(view(g,seat).lastTriggers,accept?{version:g.version,notices:[
-      {owner:1,trigger:'entry',sourceName:'Red Coordination Drill',detail:'Drew 1 card.'}
+      {owner:1,trigger:'entry',sourceName:'Red Coordination Drill',source:{id:'saiyan-144-red-coordination-drill'},detail:'Drew 1 card.'}
     ]}:null);
   }
 });
@@ -743,9 +767,15 @@ test('Gohan the Bookworm only offers Gohan Named cards from twelve, shuffles, th
   const notice=view(g,1).lastTriggers;
   assert.equal(notice.version,g.version);
   assert.deepEqual(notice.notices.map(n=>n.sourceName),[p.personalities[0].name]);
+  assert.deepEqual(notice.notices[0].source,{id:p.personalities[0].id});
   g=JSON.parse(JSON.stringify(g));
   answer(g,g.pendingPower.options.slice(0,3).map(o=>o.value));
   assert.deepEqual(view(g,1).lastTriggers,notice,'resuming the same effect must not announce it again');
+  for(const seat of [0,1]){
+    const effect=view(g,seat).lastTableEffect;
+    assert.equal(effect.version,g.version);
+    assert.equal(effect.triggered,true,'a resumed effect must also suppress the generic power notice');
+  }
   assert.equal(g.players[1].zones.removed.length,3);
   assert.ok(!g.pendingPower);
 });
@@ -1091,6 +1121,7 @@ test('Victorious Drill has a private pregame offer and applies both entry effect
   const c=p.zones.deck[1]=card('scoring-zone-sz5-victorious-drill');
   beginGamePowers(g);
   assert.equal(view(g,1).pendingPower.sourceName,'Life Deck');
+  assert.ok(!JSON.stringify(view(g,1).pendingPower).includes(c.id));
   assert.equal(view(g,1).lastTriggers,null);
   answer(g,['yes']);onlyChoice(g,c);
   assert.equal(p.zones.drills[0].id,c.id);
@@ -1101,6 +1132,7 @@ test('Victorious Drill has a private pregame offer and applies both entry effect
   assert.equal(p.stages,stages+2);
   assert.equal(g.players[1].anger,1);
   assert.ok(!g.pendingPower);
+  assert.deepEqual(view(g,1).lastTriggers.notices[0].source,{id:c.id});
 });
 test('Abbreviated bonuses apply only to eligible attacks and skip conditional replacements',()=>{
   const g=game(),p=g.players[0];

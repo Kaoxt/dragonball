@@ -224,7 +224,7 @@ function flyCard(state, job) {
   }, arrivalDuration);
 }
 
-export function animateTableEffect(game, seat, sound, cardImage) {
+export function animateTableEffect(game, seat, sound, cardImage, revealed) {
   const event = game.lastTableEffect;
   if (viewingSeat !== seat || lastVersion < 0 || game.version < lastVersion) {
     resetTableEffects(); viewingSeat = seat; lastVersion = game.version; return;
@@ -264,14 +264,15 @@ export function animateTableEffect(game, seat, sound, cardImage) {
   if (event.type === 'mastery') {
     const source=event.sourceType==='sensei'?player.sensei:player.mastery;
     const art=event.sourceImage?{image:event.sourceImage}:source;
-    if (!event.triggered) showNotice(actor + ' used', event.sourceName||source?.name||'Card power', event.detail, art&&cardImage(art));
+    const presented = event.triggered || revealed?.has(event.sourceUid);
+    if (!presented) showNotice(actor + ' used', event.sourceName||source?.name||'Card power', event.detail, art&&cardImage(art));
     animateMasteryEffect(event, player, cardImage);
     const card = document.querySelector(`[data-card="${CSS.escape(owner + ':' + (event.sourceType||'mastery') + ':' + (event.sourceUid||source?.uid))}"]`);
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       card?.animate?.([{filter:'brightness(1)'},{filter:'brightness(1.45)',offset:.4},{filter:'brightness(1)'}],
         {duration:680, easing:'ease-out'});
     }
-    sound?.('reveal');
+    if (!presented) sound?.('reveal');
     return;
   }
   if (event.type !== 'draw' || ![1, 3].includes(event.count)) return;
