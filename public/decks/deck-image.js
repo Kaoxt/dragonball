@@ -2,17 +2,81 @@ import {encodeDeck,decodeDeck} from './deck-code.js';
 import {count,deckSize} from './store.js';
 
 const $=id=>document.getElementById(id);
+function drawDragonBall(ctx,x,y,r){
+ ctx.save();
+ ctx.translate(x,y);
+ ctx.scale(r,r);
+ const glass=ctx.createRadialGradient(-.36,-.44,.06,0,0,1);
+ glass.addColorStop(0,'#fff492');
+ glass.addColorStop(.45,'#ffc32e');
+ glass.addColorStop(.83,'#ff8806');
+ glass.addColorStop(1,'#d64904');
+ ctx.beginPath();
+ ctx.arc(0,0,1,0,2*Math.PI);
+ ctx.fillStyle=glass;
+ ctx.fill();
+ ctx.lineWidth=.045;
+ ctx.strokeStyle='#912006';
+ ctx.stroke();
+ ctx.fillStyle='#b5160c';
+ for(const u of [-.32,.32])for(const v of [-.29,.29]){
+  ctx.beginPath();
+  for(let i=0;i<10;i++){
+   const a=i*Math.PI/5,dist=i%2?.12:.265;
+   ctx.lineTo(u+Math.sin(a)*dist,v-Math.cos(a)*dist);
+  }
+  ctx.closePath();
+  ctx.fill();
+ }
+ ctx.fillStyle='#fff9d5';
+ ctx.beginPath();
+ ctx.ellipse(-.42,-.62,.25,.086,-.57,0,2*Math.PI);
+ ctx.fill();
+ ctx.restore();
+}
+
 export async function drawDeckQR(deck){
  const [{default:qrcode},code]=await Promise.all([import('./vendor/qrcode.js'),encodeDeck(deck)]);
- const qr=qrcode(0,'M');qr.addData(code,'Byte');qr.make();
- // Use whole pixel modules and preserve the four-module quiet zone on every side.
- const modules=qr.getModuleCount(),scale=Math.floor(940/(modules+8));
+ // Extra redundancy for the center mark. Retain the original capacity for large codes.
+ const qr=qrcode(0,code.length<=1600?'Q':'M');
+ qr.addData(code,'Byte');
+ qr.make();
+ const modules=qr.getModuleCount(),grid=modules+8,scale=Math.floor(940/grid);
  const canvas=document.createElement('canvas');
- canvas.width=canvas.height=(modules+8)*scale;
- canvas.dataset.qrGrid=String(modules+8);
+ canvas.width=canvas.height=grid*scale;
+ canvas.dataset.qrGrid=String(grid);
  const ctx=canvas.getContext('2d');
- ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.fillStyle='#111';
- for(let row=0;row<modules;row++)for(let col=0;col<modules;col++)if(qr.isDark(row,col))ctx.fillRect((col+4)*scale,(row+4)*scale,scale,scale);
+ ctx.scale(scale,scale);
+ ctx.fillStyle='#fff';
+ ctx.fillRect(0,0,grid,grid);
+ ctx.translate(4,4);
+ const ink=ctx.createLinearGradient(0,0,modules*.35,modules);
+ ink.addColorStop(0,'#ae3805');
+ ink.addColorStop(.5,'#910d23');
+ ink.addColorStop(1,'#370f28');
+ ctx.fillStyle=ink;
+ const last=modules-7;
+ for(let y=0;y<modules;y++)for(let x=0;x<modules;x++){
+  if((y<7&&(x<7||x>=last))||(y>=last&&x<7)||!qr.isDark(y,x))continue;
+  ctx.beginPath();
+  ctx.roundRect(x,y,1,1,.36);
+  ctx.fill();
+ }
+ // Preserve the 1:1:3:1:1 finder pattern and four blank modules around the code.
+ for(const [x,y] of [[0,0],[last,0],[0,last]]){
+  for(let i=0;i<3;i++){
+   ctx.beginPath();
+   ctx.roundRect(x+i,y+i,7-2*i,7-2*i,[1.4,.75,.5][i]);
+   ctx.fillStyle=i===1?'white':ink;
+   ctx.fill();
+  }
+ }
+ const mid=modules/2,r=modules*.074;
+ ctx.beginPath();
+ ctx.arc(mid,mid,r+1.1,0,2*Math.PI);
+ ctx.fillStyle='white';
+ ctx.fill();
+ drawDragonBall(ctx,mid,mid,r);
  return canvas;
 }
 
@@ -59,7 +123,7 @@ export function setupDeckImages({catalog,getDeck,onImport}){
   const token=open('Add to My Decks');
   status.textContent='Loading shared deck…';
   try{
-   const {fetchSharedDeck}=await import('./public-qr.js?v=20261224-qr');
+   const {fetchSharedDeck}=await import('./public-qr.js?v=20261225-dragon-qr');
    const source=await fetchSharedDeck(id);
    const imported=await decodeDeck(await encodeDeck(source),catalog);
    if(token===generation)showCopy(imported);

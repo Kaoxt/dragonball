@@ -6,7 +6,7 @@ import {cardTypeLabel} from '../cards/card-types.js';
 import {personalityStackError} from '../cards/personality-identity.js';
 import {deckAdditionError, hiTechAllies, assertDeckEligible, assertTokuiRestrictions} from './eligibility.js';
 import {openCardPreview} from './card-preview.js?v=20261224-lightbox';
-import {setupDeckImages} from './deck-image.js?v=20261225-backers';
+import {setupDeckImages} from './deck-image.js?v=20261225-dragon-qr';
 import {catalog} from '../cards/catalog.js';
 import {coverChoices, deckCover, masteryCoverImage, sortedDecks} from './gallery.js?v=20261205-mastery-covers';
 import {parseDeck} from '../game.js';
