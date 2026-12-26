@@ -64,6 +64,16 @@ Report an update as **finished** only after verifying the requested result on it
 4. Review the diff of `tools/deployment/restored-score.json` and any account help text about set coverage. Commit the registry with the normal reviewed site changes. New WebPs under the local restored folder are ignored. Existing tracked exports for Saiyan Saga #1–200 stay in Git and must match the registry exactly. The uploader refuses to overwrite a registered card with different bytes.
 5. Check the public release marker and both URLs for each changed card after deployment. Verify the gallery, enlarged view and download with the saved Restored Score preference. The packaged viewer includes the additional IDs, so use the built package when testing new restorations. The source viewer alone includes the original 200.
 
+### Correct existing Restored Score artwork
+
+For a correction to an R2-only card, retain the two previous exports and the exact records for the reviewed cards from `tools/deployment/restored-score.json` in a separate `expected-pair.json` with the same schema. Check the printed reference, both finished images and any small portraits as described in [the artwork review](original-anatomy-and-perspective.md). Keep the replacement proof separate from new cards.
+
+```sh
+node tools/deployment/upload-restored.mjs --dry-run --replace-from ../batch/expected-pair.json ../batch/manifest.json ../batch/exports
+```
+
+For an approved release, use the same arguments with `--upload` in the publishing environment. The default command still rejects changed pairs. Explicit replacement requires the same IDs in both files and exact previous sizes and hashes in the registry. If a record changed, review the newer artwork first. This option excludes the Git-backed Saiyan Saga 1–200 and live adoption. Continue with the normal registry review and both live checks above.
+
 The upload command checks the whole batch before writing, skips existing objects and reads each object back. It saves the registry atomically after both files for every card pass. Retry the same command after an interruption. Uploading alone leaves the site unchanged. For previously published cards, `--adopt-live ../batch/manifest.json` checks the two public files against the approved hashes without writing to R2.
 
 Registry changes can reuse the previous Git artwork audit. Packaging reads the registry from the exact source commit and validates all pairs against the catalog and any overlapping Git exports. The Cloudflare build reads new and changed objects directly from R2 and checks the SHA-256, length, WebP format and dimensions before activating the release. It records the verified digest and size by URL in the R2 checkpoint. A missing or damaged new object stops deployment. Subsequent builds can skip unchanged immutable objects. Roll back with the previous reviewed registry and retained R2 keys.

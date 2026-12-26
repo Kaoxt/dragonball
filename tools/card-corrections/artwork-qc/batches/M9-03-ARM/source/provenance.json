@@ -1,0 +1,139 @@
+{
+  "repository": "https://github.com/Kaoxt/dragonball",
+  "commit": "4a1cf901e50e559f8b7a95e0ccf7e7201ac13cd5",
+  "card": {
+    "id": "movie-9-bojack-unbound-003-trunks-the-weaponsmaster",
+    "name": "Trunks, the Weaponsmaster",
+    "number": "3",
+    "set": "Movie 9: Bojack Unbound",
+    "subset": "Movie 9: Bojack Unbound",
+    "promoCategory": "Movie 9",
+    "style": "Freestyle",
+    "type": "Main Personality",
+    "rarity": "Promo",
+    "rarityStars": 2,
+    "status": "Ready",
+    "rules": "POWER: When entering Combat, search the top 8 cards of your Life Deck for a card with \"Sword\" or \"Swordplay\" in its title. Put it into your hand and shuffle the rest into your Life Deck. You may put a \"Swordplay\" card you found into play instead.",
+    "source": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/3.jpg",
+    "sourceNumber": "3",
+    "crd": "Reviewed the original printing with the supplied Expanded CRD.",
+    "templateVersion": 3,
+    "width": 1060,
+    "height": 1484,
+    "image": "/assets/cards/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.webp?v=83a2f033b76f",
+    "downloadImage": "/assets/cards/downloads/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.webp?v=87c2b20d027a",
+    "level": 1,
+    "pur": 2,
+    "alignment": "Hero",
+    "originalHeadshotCharacter": "Trunks",
+    "powerStages": [
+      1300000,
+      1250000,
+      1200000,
+      1150000,
+      1100000,
+      1050000,
+      1000000,
+      950000,
+      900000,
+      850000,
+      0
+    ],
+    "powerLevels": [
+      0,
+      850000,
+      900000,
+      950000,
+      1000000,
+      1050000,
+      1100000,
+      1150000,
+      1200000,
+      1250000,
+      1300000
+    ]
+  },
+  "initialRelease": {
+    "id": "movie-9-bojack-unbound-003-trunks-the-weaponsmaster",
+    "number": "3",
+    "name": "Trunks, the Weaponsmaster",
+    "subset": "Movie 9: Bojack Unbound",
+    "footerEmblem": "bojack-unbound",
+    "rarityStars": 2,
+    "originalPrint": {
+      "path": "sources/original-printings/M9-03.jpg",
+      "sha256": "a09c610716ffce1608d0dd4585f881e7a1289cca146a7db6fc849657c8c57154",
+      "url": "https://static.zbindr.io/cards/dbz-score/bojack-unbound/3.jpg"
+    },
+    "illustration": {
+      "path": "native/assets/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.png",
+      "width": 2066,
+      "height": 1412,
+      "sha256": "50ac1b4a1cab315ecd1026a5481a15d8c3375d145ca4827fb85edcf1bb0af7c5"
+    },
+    "native": {
+      "path": "native/masters/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.svg",
+      "sha256": "4e3c71c4caf21375cbd48ed6465eb9fbeb24503111d56263128c731567432a07"
+    },
+    "exports": [
+      {
+        "path": "display/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.webp",
+        "size": [
+          1060,
+          1484
+        ],
+        "sha256": "83a2f033b76fc35750203460d16e5d0041fe326814bafcb559adf68d9c671ac3",
+        "lossless_verified": true
+      },
+      {
+        "path": "downloads/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.webp",
+        "size": [
+          2120,
+          2968
+        ],
+        "sha256": "87c2b20d027a9eed202fea0966fe46e28b0e5192bbf14aa615baa014eafd8a78",
+        "lossless_verified": true
+      }
+    ]
+  },
+  "printAndTemplateIn": "tools/card-templates/v3/physical-promos-03",
+  "filmReference": {
+    "title": "Dragon Ball Z: Bojack Unbound",
+    "credit": "Dragon Ball Perfect Shots",
+    "url": "https://x.com/DBPerfectShots/status/1603608358120001538",
+    "still": "https://pbs.twimg.com/media/FkENCnnWIAI6mKx?format=jpg&name=orig",
+    "size": [
+      1924,
+      1040
+    ],
+    "sha256": "ccc404c139305b584abc85bd5c14c6b9752ec1b462388b2e0967a946e367507b",
+    "features": "Downward gaze, raised collar, forearm drawn back at belt height, large near fist, green tree line, flower meadow and drifting petals."
+  },
+  "printSHA256": "a09c610716ffce1608d0dd4585f881e7a1289cca146a7db6fc849657c8c57154",
+  "guide": {
+    "width": 2100,
+    "offset": [
+      -282,
+      124
+    ],
+    "window": [
+      2066,
+      1412
+    ],
+    "sha256": "8af50ed64440ac44d74547d3f92664876e08bfced32a36243d1dfda0bef33c43"
+  },
+  "illustration": {
+    "sourceSize": [
+      1517,
+      1037
+    ],
+    "sourceSHA256": "78c6b7e2ec1e87671d61619b205b7dde0344e360880f559e8f8653c6f1a6f110",
+    "nativeSize": [
+      2066,
+      1412
+    ],
+    "repairedIllustrationSHA256": "95001f4d8d0b82440e211398043aa135b379f1ef4f03e43473a26e86a7b63fd9",
+    "masterSVG": "4e3c71c4caf21375cbd48ed6465eb9fbeb24503111d56263128c731567432a07"
+  },
+  "method": "Image generation used only for a clean cel redraw of the registered movie still and continuation at the top, bottom and right edges of the art window. Resized proportionally and placed beneath the retained native V3 overlays. All other linked assets and the SVG are byte-identical to the source. Each export has its own lossless patch. The alpha channel marks only changed pixels."
+}

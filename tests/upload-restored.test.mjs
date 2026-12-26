@@ -104,3 +104,66 @@ test('a concurrent change to the registry survives an otherwise successful uploa
   await assert.rejects(f.run({ mode: '--upload' }), /Registry changed/);
   assert.equal(await f.read(), concurrent);
 });
+
+const previousPair = id => ({
+  id,
+  display: { sha256: checksum('old display'), size: 100 },
+  download: { sha256: checksum('old download'), size: 200 },
+});
+
+test('replacement preflights without writes and changes only the pinned pair after verified read-back', async t => {
+  const f = await fixture(t);
+  const other = previousPair('saiyan-202-other');
+  const before = JSON.stringify({ schema: 1, cards: [previousPair(id), other] });
+  await writeFile(f.registry, before);
+  const replaceFrom = { schema: 1, cards: [previousPair(id)] };
+  await assert.rejects(f.run(), /Refusing to replace/);
+  await f.run({ replaceFrom });
+  assert.deepEqual(f.writes, []);
+  assert.equal(await f.read(), before);
+
+  const upload = () => f.run({ mode: '--upload', replaceFrom });
+  const key = 'sha256/' + checksum(download) + '.webp';
+  f.objects.set(key, Buffer.from('damaged'));
+  await assert.rejects(upload(), /checksum/);
+  assert.equal(await f.read(), before);
+  f.objects.delete(key);
+  await upload();
+  const record = bytes => ({ sha256: checksum(bytes), size: bytes.length });
+  assert.deepEqual(JSON.parse(await f.read()).cards, [{ id, display: record(display), download: record(download) }, other]);
+  await assert.rejects(upload(), /baseline differs/);
+  assert.equal(f.writes.length, 2);
+});
+
+test('replacement requires an exact registered baseline for every proof, without adoption or additions', async t => {
+  const f = await fixture(t);
+  const old = previousPair(id);
+  const before = JSON.stringify({ schema: 1, cards: [old] });
+  await writeFile(f.registry, before);
+  const replace = (cards, options) => f.run({ mode: '--upload', replaceFrom: { schema: 1, cards }, ...options });
+  await assert.rejects(replace([old], { mode: '--adopt-live' }), /Cannot replace artwork/);
+  await assert.rejects(replace([old], { catalog: [] }), /Unknown catalog/);
+  await assert.rejects(replace([]), /proof card IDs/);
+  await assert.rejects(replace([previousPair('other')]), /proof card IDs/);
+  await assert.rejects(replace([old, old]), /Duplicate/);
+  await assert.rejects(replace([{ id, display: old.display }]), /Invalid Restored Score/);
+  await assert.rejects(replace([{ ...old, display: { ...old.display, size: 101 } }]), /baseline differs/);
+  await assert.rejects(replace([{ ...old, download: { ...old.download, sha256: checksum('other') } }]), /baseline differs/);
+  const cards = [old, previousPair('new')];
+  const proof = { cards: cards.map(({ id }) => ({ ...f.proof.cards[0], id })) };
+  await assert.rejects(replace(cards, { catalog: cards, proof }), /baseline differs/);
+  assert.deepEqual(f.writes, []);
+  assert.equal(await f.read(), before);
+});
+
+test('the Git-backed Saiyan restorations cannot be replaced through the registry', async t => {
+  const f = await fixture(t);
+  for (const id of ['saiyan-001-first', 'saiyan-150-middle', 'saiyan-200-last']) {
+    const replaceFrom = { schema: 1, cards: [previousPair(id)] };
+    await writeFile(f.registry, JSON.stringify(replaceFrom));
+    const proof = { cards: [{ ...f.proof.cards[0], id }] };
+    await assert.rejects(f.run({ mode: '--upload', replaceFrom, proof, catalog: [{ id }] }), /Git-backed/);
+    assert.deepEqual(JSON.parse(await f.read()), replaceFrom);
+  }
+  assert.deepEqual(f.writes, []);
+});

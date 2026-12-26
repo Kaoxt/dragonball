@@ -1,0 +1,23 @@
+[
+  {
+    "path": "public/assets/cards/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/M9-03-ARM/before/public/assets/cards/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.webp",
+    "before_encoding": "raw",
+    "before_sha256": "83a2f033b76fc35750203460d16e5d0041fe326814bafcb559adf68d9c671ac3",
+    "after_sha256": "0296e3de296fe92d12b8c66df7be29f489b6ffd762d12e9f6154f5357a74eb50"
+  },
+  {
+    "path": "public/assets/cards/downloads/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/M9-03-ARM/before/public/assets/cards/downloads/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.webp",
+    "before_encoding": "raw",
+    "before_sha256": "87c2b20d027a9eed202fea0966fe46e28b0e5192bbf14aa615baa014eafd8a78",
+    "after_sha256": "84ee1da334f7f3d22777ee003d57d3493674f098fd651359b55373d8109b026c"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/artwork-qc/batches/M9-03-ARM/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "456a96b184b8a68171037cb0fce9a83e1da5dcb17a71a9385b146a50ce340c82",
+    "after_sha256": "681d2e7cb95737573e6fac02e5be810733f329c0f579875a3c64db317c201f70"
+  }
+]

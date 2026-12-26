@@ -49,7 +49,7 @@ async function saveRegistry(path, before, cards) {
   }
 }
 
-export async function registerRestored({ mode = '--dry-run', proof, catalog, exportsDir, registry, storage, fetcher = fetch }) {
+export async function registerRestored({ mode = '--dry-run', proof, catalog, exportsDir, registry, storage, fetcher = fetch, replaceFrom }) {
   if (!['--dry-run', '--upload', '--adopt-live'].includes(mode)) throw new Error('Unknown upload mode');
   if (!Array.isArray(proof?.cards) || !proof.cards.length) throw new Error('Expected approved card proofs');
   const incoming = proof.cards.map(approvedPair);
@@ -59,9 +59,25 @@ export async function registerRestored({ mode = '--dry-run', proof, catalog, exp
   restoredAssets(current);
   const known = new Set(catalog.map(card => card.id));
   const byId = new Map(current.cards.map(card => [card.id, card]));
+  // A replacement is a compare-and-swap of complete pairs, never a mixed add/update.
+  let expected;
+  if (replaceFrom !== undefined) {
+    if (mode === '--adopt-live') throw new Error('Cannot replace artwork with --adopt-live');
+    restoredAssets(replaceFrom);
+    expected = new Map(replaceFrom.cards.map(card => [card.id, card]));
+    if (expected.size !== incoming.length || incoming.some(pair => !expected.has(pair.id))) {
+      throw new Error('Replacement baseline must match the proof card IDs');
+    }
+  }
   for (const pair of incoming) {
     if (!known.has(pair.id)) throw new Error(`Unknown catalog card: ${pair.id}`);
-    if (byId.has(pair.id) && !isDeepStrictEqual(pair, byId.get(pair.id))) {
+    if (expected) {
+      // The first 200 Saiyan restorations must match the images audited in Git.
+      if (/^saiyan-(?:[01]\d\d|200)-/.test(pair.id)) throw new Error(`Cannot replace Git-backed artwork: ${pair.id}`);
+      if (!isDeepStrictEqual(byId.get(pair.id), expected.get(pair.id))) {
+        throw new Error(`Replacement baseline differs from registry: ${pair.id}`);
+      }
+    } else if (byId.has(pair.id) && !isDeepStrictEqual(pair, byId.get(pair.id))) {
       throw new Error(`Refusing to replace registered artwork: ${pair.id}`);
     }
     byId.set(pair.id, pair);
@@ -98,18 +114,21 @@ export async function registerRestored({ mode = '--dry-run', proof, catalog, exp
 }
 
 async function main(args) {
-  const mode = args[0]?.startsWith('--') ? args.shift() : '--dry-run';
-  if (!['--dry-run', '--upload', '--adopt-live'].includes(mode) || args.length !== (mode === '--adopt-live' ? 1 : 2)) {
-    throw new Error('Usage: node tools/deployment/upload-restored.mjs [--dry-run|--upload] proof.json exports-dir\n       node tools/deployment/upload-restored.mjs --adopt-live proof.json');
+  const mode = args[0]?.startsWith('--') && args[0] !== '--replace-from' ? args.shift() : '--dry-run';
+  const baselinePath = args[0] === '--replace-from' ? args.splice(0, 2)[1] : undefined;
+  if (!['--dry-run', '--upload', '--adopt-live'].includes(mode) || args.length !== (mode === '--adopt-live' ? 1 : 2) ||
+      (baselinePath !== undefined && mode === '--adopt-live')) {
+    throw new Error('Usage: node tools/deployment/upload-restored.mjs [--dry-run|--upload] [--replace-from expected-pair.json] proof.json exports-dir\n       node tools/deployment/upload-restored.mjs --adopt-live proof.json');
   }
   const [proofPath, exportsDir] = args;
+  const replaceFrom = baselinePath === undefined ? undefined : JSON.parse(await readFile(baselinePath, 'utf8'));
   const proof = JSON.parse(await readFile(proofPath, 'utf8'));
   const { catalog } = await import('../../public/cards/catalog.js');
   const registry = fileURLToPath(new URL('./restored-score.json', import.meta.url));
   const storage = mode === '--upload' ? cloudflareStorage({
     accountId: 'c258dd1982f4b993816f209b2b7b57b5', bucket: 'dragonball-card-assets', token: process.env.CLOUDFLARE_API_TOKEN,
   }) : undefined;
-  await registerRestored({ mode, proof, catalog, exportsDir, registry, storage });
+  await registerRestored({ mode, proof, catalog, exportsDir, registry, storage, replaceFrom });
   console.log(`Verified ${proof.cards.length} Restored Score pairs. ` +
     (mode === '--dry-run' ? 'Dry run completed without writes.' : 'Review tools/deployment/restored-score.json before committing.'));
 }

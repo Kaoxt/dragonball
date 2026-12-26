@@ -648,5 +648,18 @@
       "repairs.json": "2445a039e822db94dfa1386f964e7482ea5ac0df1bb73311327e169cd4169ccf",
       "catalog-edits.json": "f6e7adbdbb9de3f2d0c56a24cd84ba7972f08d0865d251516dc72178af14a36a"
     }
+  },
+  {
+    "batch": "M9-03-ARM",
+    "sourceCommit": "4a1cf901e50e559f8b7a95e0ccf7e7201ac13cd5",
+    "cards": 1,
+    "repairs": 1,
+    "exports": 2,
+    "files": {
+      "verification.json": "b47888abfa0bcdf9372321a62d95232821352b7b70a88a30142a962cd12ccf14",
+      "integration-files.json": "b6122c0cf70ab0404c76e0759eb1e80de04edc3cfd2a1584e62544b145a031d0",
+      "repairs.json": "85ae091ec5b3bae09e695a9ae65eaf498f170396b0dec65b327eeb55ae7c2cd0",
+      "catalog-edits.json": "5686c28eb25f1921d4f0c73521b2f89f67cad4a68c7bef4c8d315ca5778e508a"
+    }
   }
 ]

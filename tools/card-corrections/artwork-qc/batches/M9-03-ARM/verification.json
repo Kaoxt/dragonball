@@ -1,0 +1,64 @@
+[
+  {
+    "index": 2116,
+    "id": "movie-9-bojack-unbound-003-trunks-the-weaponsmaster",
+    "path": "public/assets/cards/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.webp",
+    "field": "image",
+    "source": "83a2f033b76fc35750203460d16e5d0041fe326814bafcb559adf68d9c671ac3",
+    "final": "0296e3de296fe92d12b8c66df7be29f489b6ffd762d12e9f6154f5357a74eb50",
+    "changedPixels": 579498,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 579498,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1530002,
+    "originalRGBA": "9bd3e4f5eef88ff1cf57dc86af4355c2e086393d9233d9247e82733af8d7bbb0",
+    "correctedRGBA": "7bcf9d112304ca29cab8702acf03f6882736ac49505900c627a58e59b9555f17",
+    "patch": "patches/2116-image.png",
+    "patchOrigin": [
+      14,
+      146
+    ],
+    "patchSHA256": "6b89d3d0360dbe690654656c8fbbab2db5bc659a7a8fa92df4272bafea2fe0f0",
+    "changedBounds": [
+      14,
+      146,
+      1047,
+      852
+    ],
+    "identicalDecodedPNG": true
+  },
+  {
+    "index": 2116,
+    "id": "movie-9-bojack-unbound-003-trunks-the-weaponsmaster",
+    "path": "public/assets/cards/downloads/movie-9-bojack-unbound-003-trunks-the-weaponsmaster.webp",
+    "field": "downloadImage",
+    "source": "87c2b20d027a9eed202fea0966fe46e28b0e5192bbf14aa615baa014eafd8a78",
+    "final": "84ee1da334f7f3d22777ee003d57d3493674f098fd651359b55373d8109b026c",
+    "changedPixels": 2309343,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2309343,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4806516,
+    "originalRGBA": "716f0a758066ab030cc2f213907a3f1bbecb03c0b658112b0c8c9d1e7e63fa65",
+    "correctedRGBA": "693fdb7dfe01ad955287550d8356aaf6ae062c4e8cc9496fc820859afc15ba26",
+    "patch": "patches/2116-downloadImage.png",
+    "patchOrigin": [
+      29,
+      292
+    ],
+    "patchSHA256": "71f5a5e5692a0c67a0f33138ce567fec4bb31e5f3d3aaed9b567fc483354e496",
+    "changedBounds": [
+      29,
+      292,
+      2093,
+      1703
+    ],
+    "identicalDecodedPNG": true
+  }
+]
