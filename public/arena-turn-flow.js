@@ -92,7 +92,10 @@ export function setupTurnNotices(playSound, revealPower) {
     notice.hidden = true;
     queue.length = 0;
     const callbacks = waiting.splice(0);
-    if (!discard) for (const run of callbacks) run();
+    for (const {run, cancel} of callbacks) {
+      if (discard) cancel?.();
+      else run();
+    }
   }
 
   function next() {
@@ -126,7 +129,7 @@ export function setupTurnNotices(playSound, revealPower) {
   return {
     get showing() { return showing(); },
     reset() { previous = null; clear(true); },
-    after(run) { if (showing()) waiting.push(run); else run(); },
+    after(run, cancel) { if (showing()) waiting.push({run, cancel}); else run(); },
     // Use the existing pause before Power Up resolves and keep the controls live.
     presentPhase() {
       if (!pendingPhase || document.hidden) return;

@@ -23,6 +23,47 @@ test('Planning glow is private and validates duplicate cards and turn ownership'
  assert.deepEqual(view(g,1).players[0].availableCards,[]);assert.deepEqual(view(g,1).players[0].zones.hand,{count:3});
  g.turn=1;assert.deepEqual(availableCards(g,0),[]);
 });
+const handOptions=(g,seat)=>view(g,seat).players[seat].availableCards.filter(key=>key.startsWith('hand:'));
+test('both seats see only legal hand placements during Planning, including Locations and Battlegrounds',()=>{
+ for(const seat of [0,1]){
+  const g=game(),p=g.players[seat];
+  const placeable=['saiyan-023-burning-rage','frieza-065-red-energy-defense-drill','saiyan-015-earth-dragon-ball-1',
+    'android-008-gravity-chamber','android-007-blasted-land','trunks-154-krillin'].map(card);
+  // The other cards attack, block, exceed the MP level, or need an attached Drill.
+  p.zones.hand=[...placeable,...['saiyan-006-red-lunge-punch','frieza-p9-red-blocking-hand',
+    'saiyan-171-raditz','majin-buu-064-flight-training'].map(card)];
+  g.turn=seat;
+  const before=structuredClone(g);
+  assert.deepEqual(handOptions(g,seat),placeable.map(c=>'hand:'+c.uid));
+  assert.deepEqual(view(g,1-seat).players[seat].availableCards,[]);
+  assert.deepEqual(g,before);
+  for(const c of placeable){
+   const copy=structuredClone(g);
+   act(copy,seat,{type:'play',uid:c.uid});
+   assert.ok(!handOptions(copy,seat).includes('hand:'+c.uid));
+  }
+  act(g,seat,{type:'turnAction',expectedVersion:g.version});
+  assert.deepEqual(handOptions(g,seat),[]);
+ }
+});
+test('Planning excludes alternate Dragon Ball printings on either side and pauses during a placement choice',()=>{
+ const g=game(),p=g.players[0];
+ const ball=card('saiyan-075-earth-dragon-ball-3'),location=card('android-008-gravity-chamber');
+ p.zones.hand=[ball,location];
+ for(const player of g.players){
+  player.zones.dragonballs=[card('world-games-015-earth-dragon-ball-3')];
+  assert.deepEqual(handOptions(g,0),['hand:'+location.uid]);
+  player.zones.dragonballs=[];
+ }
+ p.mastery=card('baby-229-red-rush-mastery');
+ assert.deepEqual(handOptions(g,0),['hand:'+location.uid]);
+ p.mastery=null;
+ assert.deepEqual(handOptions(g,0),['hand:'+ball.uid,'hand:'+location.uid]);
+ act(g,0,{type:'play',uid:ball.uid});
+ assert.deepEqual(handOptions(g,0),[]);
+ act(g,0,{type:'powerChoice',id:g.pendingPower.id,values:['no']});
+ assert.deepEqual(handOptions(g,0),['hand:'+location.uid]);
+});
 test('attack reminders honor costs, once-per-Combat use and pending choices without mutating state',()=>{
  const g=game(),p=g.players[0];g.phase='Combat';g.combatActor=0;p.stages=0;
  const mp=p.personalities[0];assert.ok(!availableCards(g,0).includes('mp:'+mp.uid));

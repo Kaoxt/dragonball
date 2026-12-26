@@ -101,6 +101,7 @@ function finishCard(state, job) {
 function startNextDraw() {
   if (centerJob || document.hidden) return;
   for (const state of draws) {
+    if (!state.ready) return;
     const job = state.jobs.find(card => !card.started && !card.done);
     if (!job) continue;
     job.started = true; centerJob = job;
@@ -224,7 +225,9 @@ function flyCard(state, job) {
   }, arrivalDuration);
 }
 
-export function animateTableEffect(game, seat, sound, cardImage, revealed) {
+// The hand is already rendered, but entry effects may hold presentation for
+// several seconds. Reserve the exact incoming cards before the first paint.
+export function captureTableEffect(game, seat, sound, cardImage, revealed) {
   const event = game.lastTableEffect;
   if (viewingSeat !== seat || lastVersion < 0 || game.version < lastVersion) {
     resetTableEffects(); viewingSeat = seat; lastVersion = game.version; return;
@@ -243,6 +246,36 @@ export function animateTableEffect(game, seat, sound, cardImage, revealed) {
   const owner = event.owner, player = game.players[owner], mine = seat === owner;
   if (!player) return;
   const actor = mine ? 'You' : player.name;
+  if (event.type !== 'draw') {
+    return {present: () => presentEffect(event, owner, player, actor, sound, cardImage, revealed)};
+  }
+  if (![1, 2, 3].includes(event.count)) return;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches || !Element.prototype.animate;
+  const jobs = mine ? player.zones.hand.slice(-event.count).map(card => ({
+    uid:card.uid, art:reduced ? null : drawArtwork(ownHandCard(owner, card.uid))
+  }))
+    : Array.from({length:event.count}, () => ({}));
+  if (!jobs.length) return;
+  const state = {owner, mine, jobs, reduced, sound, ready:false};
+  draws.add(state);
+  syncHand();
+  return {
+    cancel() { if (draws.has(state)) clearDraw(state); },
+    present() {
+      if (!draws.has(state) || state.ready) return;
+      state.ready = true;
+      state.artDeadline = performance.now() + artworkWait;
+      if (!mine || reduced) showNotice('', `${actor} drew ${event.count === 1 ? 'a card' : event.count + ' cards'}.`, '', '');
+      if (!reduced) {
+        const layer = byId('arena-draw-layer');
+        layer.hidden = false; layer.showPopover?.();
+      }
+      startNextDraw();
+    }
+  };
+}
+
+function presentEffect(event, owner, player, actor, sound, cardImage, revealed) {
   if (event.type === 'powerUp') {
     const allies = event.allies || [];
     showNotice(player.name, 'Power Up', [`MP +${event.gain} stages`, ...allies.map(ally =>
@@ -275,20 +308,6 @@ export function animateTableEffect(game, seat, sound, cardImage, revealed) {
     if (!presented) sound?.('reveal');
     return;
   }
-  if (event.type !== 'draw' || ![1, 3].includes(event.count)) return;
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches || !Element.prototype.animate;
-  const jobs = mine ? player.zones.hand.slice(-event.count).map(card => ({
-    uid:card.uid, art:reduced ? null : drawArtwork(ownHandCard(owner, card.uid))
-  }))
-    : Array.from({length:event.count}, () => ({}));
-  const state = {owner, mine, jobs, reduced, sound, artDeadline:performance.now() + artworkWait};
-  draws.add(state);
-  if (!mine || reduced) showNotice('', `${actor} drew ${event.count === 1 ? 'a card' : event.count + ' cards'}.`, '', '');
-  if (!reduced) {
-    const layer = byId('arena-draw-layer');
-    layer.hidden = false; layer.showPopover?.(); syncHand();
-  }
-  startNextDraw();
 }
 document.addEventListener('visibilitychange', () => { if (document.hidden) clearEffects(); });
 

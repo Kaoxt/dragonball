@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 126">
+  <defs>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#9e0011"/>
+      <stop offset=".22" stop-color="#ea001a"/>
+      <stop offset=".46" stop-color="#ff001d"/>
+      <stop offset=".61" stop-color="#fa001a"/>
+      <stop offset=".82" stop-color="#e10010"/>
+      <stop offset="1" stop-color="#88000d"/>
+    </linearGradient>
+    <path id="letters" fill-rule="evenodd" d="
+      M12 91 Q28 57 30 19 Q30 11 41 13 L56 17 Q68 20 64 30
+      L45 76 Q60 72 82 72 L91 75 Q98 79 93 98 Q91 105 82 105
+      Q52 102 24 111 Q12 116 12 91 Z
+      M101 70 C105 40 132 14 157 12 C187 11 192 41 186 67
+      C181 94 158 112 132 111 Q97 108 101 70 Z
+      M130 70 Q128 87 145 81 Q161 73 163 45 Q162 35 153 39
+      Q135 49 130 70 Z
+      M193 85 Q193 65 204 69 Q238 86 245 72
+      Q245 67 218 65 Q196 63 195 41 Q197 17 226 13
+      Q251 10 271 18 Q278 22 272 42 Q270 48 261 44
+      Q238 31 226 39 Q222 44 244 46 Q268 50 268 69
+      Q269 88 246 105 Q238 112 228 109 L197 100 Q189 98 193 85 Z
+      M280 24 Q279 14 294 16 L350 23 Q363 24 356 39
+      L351 47 Q348 51 340 49 L306 44 L304 52 L335 55
+      Q342 56 338 65 Q334 71 325 71 L304 71 L301 79 L342 75
+      Q353 73 348 87 Q343 103 332 104 Q300 104 289 112
+      Q280 115 280 104 L277 89 Q276 84 282 81 L289 45
+      Q281 44 280 24 Z"/>
+  </defs>
+  <g stroke-linejoin="round">
+    <use href="#letters" stroke="#100d1a" stroke-width="17" transform="translate(0 2)"/>
+    <use href="#letters" stroke="#350b19" stroke-width="7"/>
+    <use href="#letters" fill="url(#paint)" stroke="#750014" stroke-width="1.6"/>
+  </g>
+</svg>

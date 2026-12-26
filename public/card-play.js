@@ -76,15 +76,20 @@ export function handAttackRestriction(game, card) {
       return "Goku’s Mixing Drill must be in play for this attack.";
     return '';
   }
+  return isHandDefense(card) ? 'Play this block when defending an attack.' : '';
+}
+
+// The inspector also needs to recognize a block outside the Combat phase.
+export function isHandDefense(card) {
   const rules = combatText(card, 'hand');
-  if (!rules) return '';
+  if (!rules) return false;
   const hasDefense = ['physical','energy'].some(type =>
     defensePower(card, 'hand', {type}) || defensePower(card, 'hand', {type, focused:true}));
   // Includes restricted blocks whose printed target is narrower than the
   // automated response resolver supports, e.g. a focused Majin attack.
   const defenseTiming = /\b(?:use (?:this (?:card )?)?as (?:a |your )?defen[cs]e|use when you stop (?:a|an) (?:energy|physical) attack)\b/i.test(rules);
   const printedBlock = /(?:^|[.!?:)]\s*|\bto )(?:(?:also|or) )?stops? (?:a|an|any|one|all|that|the) (?:[\w’'-]+ ){0,7}attacks?\b/i.test(rules);
-  return hasDefense || defenseTiming || printedBlock ? 'Play this block when defending an attack.' : '';
+  return hasDefense || defenseTiming || printedBlock;
 }
 
 export function defensePower(card, zone, attack, {ignoreFocused=false} = {}) {

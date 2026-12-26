@@ -200,6 +200,11 @@ async function checkPower(page,kind,player,source,detail) {
  await expect(page.locator('#arena-combat-notice')).toBeHidden();
 }
 
+async function pauseArenaClock(page) {
+ await page.clock.install({time:new Date('2026-12-26T11:59:00Z')});
+ await page.clock.pauseAt(new Date('2026-12-26T12:00:00Z'));
+}
+
 test('both players see each Personality and Drill entry result once, in order, before the attack',async({browser,baseURL})=>{
  test.slow(); // Both clients load the catalog again on reconnect.
  const attack=card('frieza-005-red-energy-disk');
@@ -217,10 +222,7 @@ test('both players see each Personality and Drill entry result once, in order, b
   await run.pages[1].emulateMedia({reducedMotion:'reduce'});
   // Advance each reading pause separately so polling and screenshots
   // cannot skip a card on a busy browser runner.
-  await Promise.all(run.pages.map(async page=>{
-   await page.clock.install({time:new Date('2026-12-26T11:59:00Z')});
-   await page.clock.pauseAt(new Date('2026-12-26T12:00:00Z'));
-  }));
+  await Promise.all(run.pages.map(pauseArenaClock));
   await run.pages[1].getByRole('button',{name:'Enter Combat',exact:true}).click();
   await Promise.all(run.pages.map(page=>expect(page.locator('#arena-combat-notice')).toHaveAttribute('data-kind','entry')));
   run.broadcast();
@@ -243,6 +245,64 @@ test('both players see each Personality and Drill entry result once, in order, b
    await expect(cue).toBeHidden();
    await expect(page.locator('#arena-play-reveal')).toBeHidden();
   }));
+  expect(run.errors).toEqual([]);
+ } finally {await run.close();}
+});
+
+for(const seat of [0,1])test('defender draw reaches seat '+seat+' once after the entry notices',async({browser,baseURL})=>{
+ const reduced=seat===1, attack=card('saiyan-006-red-lunge-punch'), block=card('frieza-p9-red-blocking-hand');
+ const krillin=card('saiyan-182-krillin-lvl-1-ht');
+ const run=await clients(browser,baseURL,g=>{
+  g.phase='Declare';g.turn=1-seat;g.combatDeclared=false;g.computerSeat=1;
+  g.players[1-seat].zones.hand=[attack];
+  g.players[seat].zones.hand=[block];
+  g.players[seat].personalities[0]=krillin;
+ });
+ const defender=run.pages[seat],attacker=run.pages[1-seat];
+ const hand=defender.locator('#hand'), pending=hand.locator('.arena-draw-pending');
+ try {
+  await defender.emulateMedia({reducedMotion:reduced?'reduce':'no-preference'});
+  await pauseArenaClock(defender);
+  // Record every visible hand change, including any early flash or repeated deal.
+  const history=await hand.evaluateHandle(el=>{
+   const states=[];
+   const observe=()=>{
+    const visible=[...el.querySelectorAll('[data-card]')].filter(c=>getComputedStyle(c).visibility==='visible').map(c=>c.dataset.card);
+    if(visible.join()!==states.at(-1)?.join())states.push(visible);
+   };
+   observe();
+   new MutationObserver(observe).observe(el,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
+   return states;
+  });
+  await attacker.getByRole('button',{name:'Enter Combat',exact:true}).click();
+  await expect(defender.locator('#arena-combat-notice')).toHaveAttribute('data-kind','entry');
+  const ids=run.game.players[seat].zones.hand.map(c=>seat+':hand:'+c.uid);
+  expect(ids).toHaveLength(5); // Existing block, Krillin's draw, then the three defender cards.
+  await expect(hand.locator('[data-card]')).toHaveCount(5);
+  const queued=async()=>{
+   await expect(defender.locator('#arena-draw-layer')).toBeHidden();
+   await expect(pending).toHaveCount(reduced?0:3);
+   if(!reduced)expect(await pending.evaluateAll(cards=>cards.map(c=>c.dataset.card))).toEqual(ids.slice(2));
+  };
+  await queued();
+  // The first attack rebuilds the hand with block highlights while the deal is queued.
+  run.broadcast();
+  act(run.game,1-seat,{type:'attack',uid:attack.uid,from:'hand'});run.broadcast();
+  await expect(hand.locator('.can-defend')).toBeVisible();
+  await defender.clock.fastForward(1400);
+  await checkPower(defender,'trigger',run.game.players[seat].name+' · Entry Effect',krillin,'Drew 1 card.');
+  await queued();
+  await defender.clock.fastForward(2150);
+  await expect(defender.locator('#arena-combat-notice')).toHaveAttribute('data-kind','attack');
+  await defender.clock.fastForward(1000);
+  const layer=defender.locator('#arena-draw-layer');
+  if(reduced)await expect(layer).toBeHidden();
+  else await expect(layer).toBeVisible();
+  await defender.clock.resume();
+  await expect(layer).toBeHidden({timeout:15000});
+  await expect(hand.locator('[data-card]:visible')).toHaveCount(5);
+  expect(await history.jsonValue()).toEqual((reduced?[1,5]:[1,2,3,4,5]).map(n=>ids.slice(0,n)));
+  await expect(attacker.locator('#arena-draw-layer .arena-draw-face')).toHaveCount(0);
   expect(run.errors).toEqual([]);
  } finally {await run.close();}
 });

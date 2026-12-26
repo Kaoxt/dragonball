@@ -199,7 +199,12 @@ for(const win of [true,false])test(`match ${win?'victory':'defeat'} opens celebr
  // In practice the currently selected seat is the conceding player; switch to
  // the winning seat in the saved state to exercise the winner's live view too.
  if(win){await page.evaluate(()=>{const k='score-arena-session-v1',s=JSON.parse(sessionStorage.getItem(k));s.seat=0;sessionStorage.setItem(k,JSON.stringify(s));});await page.reload();}
- const result=page.locator('#arena-results');await expect(result).toBeVisible();await expect(result.locator('h2')).toHaveText(win?'Victory!':'Defeat');await expect(result.locator('.results-heading>p')).toHaveText('Kaoxt');
+ const result=page.locator('#arena-results');await expect(result).toBeVisible();await expect(result.locator('h2')).toHaveText(win?'WIN':'LOSE');await expect(result.locator('.results-heading>p')).toHaveText('Kaoxt');
+ const title=result.locator('#match-result-title img');
+ await expect(title).toHaveAttribute('src',win?'/arena/result-win.svg':'/arena/result-lose.svg');
+ await expect.poll(()=>title.evaluate(img=>img.naturalWidth)).toBeGreaterThan(0);
+ await expect(title).toBeInViewport({ratio:1});
+ await expect(result.locator('.results-proceed')).toBeInViewport({ratio:1});
  await result.screenshot({path:testInfo.outputPath(win?'victory.png':'defeat.png'),animations:'disabled'});
  await result.locator('[data-results=summary]').click();await expect(result.locator('.results-details')).toContainText('Turns played');
  await result.screenshot({path:testInfo.outputPath('results-summary.png'),animations:'disabled'});

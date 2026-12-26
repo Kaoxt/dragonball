@@ -167,9 +167,9 @@ test('browsing the hand lifts a card without inspecting or playing it', async ({
   await expect(page.locator('#turn-bar .phase-name')).toHaveText('Declare');
 });
 
-async function resumeCombat(page, hand, opponent = []) {
+async function resumeHand(page, hand, {opponent = [], phase = 'Combat'} = {}) {
   await page.goto('/arena/');
-  await page.evaluate(async hands => {
+  await page.evaluate(async ({hands, phase}) => {
     const {newGame,addPlayer,act} = await import('/game.js');
     const {practiceDeck} = await import('/practice-deck.js');
     const {catalog} = await import('/cards/catalog.js');
@@ -177,17 +177,41 @@ async function resumeCombat(page, hand, opponent = []) {
     addPlayer(game,'a','Goku'); addPlayer(game,'b','Vegeta');
     for (let seat=0;seat<2;seat++) act(game,seat,{type:'load',deck:practiceDeck(Boolean(seat))});
     act(game,0,{type:'start'}); act(game,0,{type:'ready'}); act(game,1,{type:'ready'});
-    game.phase='Combat'; game.turn=game.combatActor=0;
+    game.phase=phase; game.turn=0;
+    if (phase === 'Combat') game.combatActor=0;
     for (const [seat,ids] of hands.entries()) {
       game.players[seat].zones.hand=ids.map(id=>({...catalog.find(card=>card.id===id),uid:crypto.randomUUID()}));
     }
     sessionStorage.setItem('score-arena-session-v1',JSON.stringify({kind:'practice',game,seat:0,version:1}));
-  }, [hand,opponent]);
+  }, {hands:[hand,opponent], phase});
   await page.reload();
 }
 
+async function expectCleanHandPreview(page, card) {
+  const zoom = page.locator('#card-zoom');
+  await expect(zoom).toBeVisible();
+  await expect(zoom).toHaveAccessibleName(await card.getAttribute('title'));
+  await expect(zoom).toHaveClass(/table-card-preview/);
+  await expect(zoom).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
+  const image = zoom.locator('#card-zoom-image');
+  await expect(image).toBeVisible();
+  await expect(image).toHaveAttribute('src', await card.locator('img').getAttribute('src'));
+  await expect(zoom.locator('#inspect :is(button,select,label,h2,.inspect-meta)')).toHaveCount(0);
+}
+
+test('clicking Red Blocking Hand without an incoming attack only enlarges the card', async ({page}) => {
+  await resumeHand(page, ['frieza-p9-red-blocking-hand']);
+  const block = page.locator('#hand .card');
+  await expect(block).toHaveAccessibleName('Red Blocking Hand');
+  await block.click();
+  await expectCleanHandPreview(page, block);
+  await expect(page.locator('#inspect')).toBeHidden();
+  await page.keyboard.press('Escape');
+  await expect(block).toBeVisible();
+});
+
 test('combat offers gray Pass and orange Final Physical Attack alongside hand attacks', async ({page}) => {
-  await resumeCombat(page, ['frieza-005-red-energy-disk']);
+  await resumeHand(page, ['frieza-005-red-energy-disk']);
   const commands=page.locator('#turn-bar .turn-commands');
   await expect(commands.locator('button')).toHaveCount(2);
   const pass=commands.getByRole('button',{name:'Pass',exact:true});
@@ -206,10 +230,8 @@ test('combat offers gray Pass and orange Final Physical Attack alongside hand at
   const zoom=page.locator('#card-zoom');
   await expect(zoom).toBeVisible();
   await page.mouse.up();
-  await expect(zoom).toHaveClass(/table-card-preview/);
-  await expect(zoom).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
+  await expectCleanHandPreview(page, card);
   await expect(zoom.locator('#inspect')).toHaveText('If unblocked · 7 life cards');
-  await expect(zoom.locator('#inspect :is(button,select,label,h2,.inspect-meta)')).toHaveCount(0);
   const image=await zoom.locator('#card-zoom-image').boundingBox();
   const damage=await zoom.locator('.attack-damage-preview').boundingBox();
   const close=zoom.locator('#close-card-zoom');
@@ -237,7 +259,7 @@ test('combat offers gray Pass and orange Final Physical Attack alongside hand at
 
 test('Final Physical Attack confirms a hand discard and gives up defenses even if blocked', async ({page}) => {
   const block='frieza-p9-red-blocking-hand', setup='frieza-013-empowerment', punch='saiyan-006-red-lunge-punch';
-  await resumeCombat(page, [block,setup,punch], [block,punch]);
+  await resumeHand(page, [block,setup,punch], {opponent:[block,punch]});
   const trigger=page.locator('#turn-bar [data-action=finalPhysicalAttack]');
   const dialog=page.locator('#hand-attack-picker');
   const choices=dialog.locator('[data-discard-uid]');
@@ -303,7 +325,7 @@ test('Final Physical Attack confirms a hand discard and gives up defenses even i
 
 test("Goku's Berserk replaces the final attack and keeps defenses available", async ({page}) => {
   const block='frieza-p9-red-blocking-hand';
-  await resumeCombat(page, ['babidi-053-gokus-berserk','frieza-013-empowerment',block], [block,'saiyan-006-red-lunge-punch']);
+  await resumeHand(page, ['babidi-053-gokus-berserk','frieza-013-empowerment',block], {opponent:[block,'saiyan-006-red-lunge-punch']});
   await page.locator('#hand .can-attack').press('Shift+Enter');
   await page.locator('#combat-switch-seat').click();
   await page.locator('#choose-defense').click();
@@ -323,6 +345,53 @@ test("Goku's Berserk replaces the final attack and keeps defenses available", as
   await page.locator('#combat-switch-seat').click();
   await expect(page.locator('#choose-defense')).toBeEnabled();
   await expect(page.locator('#hand .can-defend')).toHaveCount(1);
+});
+
+test('Planning highlights only cards the active player can put into play', async ({page}) => {
+  const setup = 'frieza-013-empowerment', drill = 'frieza-065-red-energy-defense-drill';
+  await resumeHand(page, ['saiyan-006-red-lunge-punch', 'frieza-p9-red-blocking-hand', setup, drill, drill], {
+    phase:'Planning', opponent:[setup]
+  });
+  const hand = page.locator('#hand');
+  const placements = hand.locator('.can-place');
+  const phase = page.locator('#turn-bar .phase-name');
+  await expect(phase).toHaveText('Planning');
+  await expect(hand.locator('.card').nth(0)).toHaveAccessibleName('Red Lunge Punch');
+  await expect(hand.locator('.card').nth(1)).toHaveAccessibleName('Red Blocking Hand');
+  await expect(placements).toHaveCount(3);
+  await expect(placements.first()).toHaveAccessibleName('Empowerment! · Can put into play');
+  await expect(placements.last()).toHaveAccessibleName('Red Energy Defense Drill · Can put into play');
+  await expect(hand.locator('.can-attack, .can-defend')).toHaveCount(0);
+  for (const card of await placements.all()) {
+    const edge = await card.evaluate(el => {
+      const style = getComputedStyle(el, '::after');
+      return {border:style.borderTopStyle, width:style.borderTopWidth, color:style.borderTopColor, top:style.top, glow:style.boxShadow};
+    });
+    expect(edge).toMatchObject({border:'solid', width:'3px', color:'rgb(255, 64, 89)', top:'0px'});
+    expect(edge.glow).toContain('inset');
+  }
+
+  const switchSeat = async () => {
+    await page.locator('#battle-log-toggle').click();
+    await page.locator('#switch-seat').click();
+  };
+  await switchSeat();
+  await expect(hand.locator('.card')).toHaveAccessibleName('Empowerment!');
+  await expect(placements).toHaveCount(0);
+  await switchSeat();
+  await expect(placements).toHaveCount(3);
+
+  // Playing one copy makes the other Drill illegal while the Setup stays legal.
+  await placements.last().press('Enter');
+  await page.locator('#inspect [data-card-action=play]').click();
+  await expect(hand.locator('.card')).toHaveCount(4);
+  await expect(hand.locator('.card').last()).toHaveAccessibleName('Red Energy Defense Drill');
+  await expect(placements).toHaveCount(1);
+  await expect(placements).toHaveAccessibleName('Empowerment! · Can put into play');
+  await page.getByRole('button', {name:'Continue', exact:true}).click();
+  await expect(phase).toHaveText('Declare');
+  await expect(placements).toHaveCount(0);
+  await expect(hand.locator('.card').nth(2)).toHaveAccessibleName('Empowerment!');
 });
 
 test('the hand marks only legal attacks in red while the player has combat priority', async ({page}) => {
@@ -369,40 +438,77 @@ test('the hand marks only legal attacks in red while the player has combat prior
   await expect(attacks).toHaveCount(0);
 });
 
-test('discard down previews exactly the selected hand cards before confirmation', async ({page}) => {
-  await page.goto('/arena/');
-  await page.locator('#practice').click();
-  await page.locator('#start-practice-match').click();
-  await expect(page.locator('#arena-matchup')).toBeHidden();
-  await page.getByRole('button', {name:'Continue', exact:true}).click();
+test('discard down enlarges cards on tap or Enter and selects only by drag or Shift+Enter', async ({page}) => {
+  await resumeHand(page, ['saiyan-006-red-lunge-punch','frieza-013-empowerment','frieza-p9-red-blocking-hand'], {phase:'Declare'});
   await page.getByRole('button', {name:'Pass', exact:true}).click();
   await page.locator('[data-confirm-turn]').click();
 
   const hand = page.locator('#hand [data-card]');
   const box = page.locator('#power-response.discard-target');
-  const previews = box.getByRole('list', {name:'Cards selected for discard'}).getByRole('img');
+  const previews = box.getByRole('list', {name:'Cards selected for discard'}).locator('img');
   const confirm = box.getByRole('button', {name:'Confirm Discard'});
   await expect(hand).toHaveCount(3);
   const art = await hand.locator('img').evaluateAll(images => images.map(img => img.src));
   const kept = await hand.nth(1).getAttribute('data-card');
-  await hand.last().scrollIntoViewIfNeeded();
-  const last = await hand.last().boundingBox();
+  const block = hand.last();
+  await expect(block).toHaveAttribute('aria-keyshortcuts', 'Shift+Enter');
+  await block.scrollIntoViewIfNeeded();
+  const last = await block.boundingBox();
   await page.mouse.move(last.x+last.width*.7, last.y+last.height*.4);
   await page.mouse.down();
   await expect(page.locator('#card-zoom')).toBeVisible();
   await page.mouse.up();
+  await expectCleanHandPreview(page, block);
   await page.locator('#close-card-zoom').click();
   await expect(previews).toHaveCount(0);
-  await hand.nth(0).press('Enter');
+  await block.tap();
+  await expectCleanHandPreview(page, block);
+  await page.locator('#close-card-zoom').tap();
+  await expect(box).toContainText('0 of 2 selected');
+  await expect(block).toHaveAttribute('aria-pressed', 'false');
+  await expect(confirm).toBeDisabled();
+
+  const punch = hand.first();
+  for (const card of [hand.nth(1), punch]) {
+    await card.press('Enter');
+    await expectCleanHandPreview(page, card);
+    await page.keyboard.press('Escape');
+    await expect(box).toContainText('0 of 2 selected');
+  }
+
+  // Drag from the uncovered part of the first card in the overlapping fan.
+  const start = await punch.boundingBox();
+  const x = start.x+start.width*.25, y = start.y+start.height*.4;
+  await page.mouse.move(x,y);
+  await page.mouse.down();
+  await page.mouse.move(x,y-36);
+  await expect(page.locator('.drag-ghost')).toBeVisible();
+  const drop = await box.boundingBox();
+  await page.mouse.move(drop.x+drop.width/2,drop.y+drop.height/2);
+  await page.mouse.up();
+  await expect(page.locator('#card-zoom')).toBeHidden();
   await expect(previews).toHaveCount(1);
   await expect(previews.first()).toHaveJSProperty('src', art[0]);
+  await expect(box.getByText('Tap a card in this box to remove it.')).toBeVisible();
   await expect(confirm).toBeDisabled();
-  await hand.nth(1).press('Enter');
+
+  await hand.nth(1).press('Shift+Enter');
   await expect(previews).toHaveCount(2);
   await expect(previews.nth(1)).toHaveJSProperty('src', art[1]);
-  await hand.nth(1).press('Enter');
+  await hand.nth(1).press('Shift+Enter');
   await expect(previews).toHaveCount(1);
-  await hand.nth(2).press('Enter');
+  await block.press('Shift+Enter');
+  await expect(previews.nth(1)).toHaveJSProperty('src', art[2]);
+  await block.click();
+  await expectCleanHandPreview(page, block);
+  await page.keyboard.press('Escape');
+  await expect(block).toHaveAttribute('aria-pressed', 'true');
+  await expect(confirm).toBeEnabled();
+  await box.getByRole('button', {name:'Remove Red Blocking Hand from discard selection'}).tap();
+  await expect(block).toHaveAttribute('aria-pressed', 'false');
+  await expect(previews).toHaveCount(1);
+  await expect(confirm).toBeDisabled();
+  await block.press('Shift+Enter');
   await expect(previews.nth(1)).toHaveJSProperty('src', art[2]);
   await expect(hand).toHaveCount(3);
   await confirm.click();

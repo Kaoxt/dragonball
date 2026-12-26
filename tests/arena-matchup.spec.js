@@ -63,7 +63,7 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   const drop=await discard.boundingBox();
   await page.mouse.move(drop.x+drop.width/2,drop.y+drop.height/2);await page.mouse.up();
   await expect(discard).toContainText('1 of 2 selected');
-  await choices.nth(1).press('Enter');
+  await choices.nth(1).press('Shift+Enter');
   await discard.getByRole('button',{name:'Confirm Discard',exact:true}).click();
   await expect(page.locator('#power-response')).toBeHidden();
   await expect(page.locator('.player-field:not(.opponent) [data-zone=deck] .zone-label')).toContainText('48');
