@@ -219,7 +219,6 @@ body.arena-table-page #arena-results {
 #arena-results[open].results-summary{gap:clamp(5px,1.3dvh,14px)}
 .results-summary .results-heading h2 img{height:min(12dvh,25vw,100px)}
 .results-summary .results-card img{height:min(30dvh,244px)}
-#arena-results.results-log{background-image:linear-gradient(#0b0c11ce,#0b0c11ed),url('/assets/crimson-shatter-playmat.webp')}
 .results-details{margin:0 auto;width:min(100%,480px);font-size:13px}
 .results-details>p{text-align:center;margin:0 0 10px;color:#fff;text-shadow:0 2px 3px #000}
 .results-details dl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0}
@@ -231,9 +230,12 @@ body.arena-table-page #arena-results {
 .results-celebration.is-victory .results-sparks::before,.results-celebration.is-victory .results-sparks::after{content:'';position:absolute;inset:-20%;background:radial-gradient(ellipse at center,#fff9e0 0 1px,transparent 3px) 0 0/54px 70px;transform:rotate(-12deg);opacity:.25;animation:victory-sparks 2.5s ease-in-out 2}
 .results-celebration.is-victory .results-sparks::after{background-size:82px 96px;animation-delay:.6s}
 @keyframes victory-sparks{0%,100%{opacity:.1;transform:translateY(15px) rotate(-12deg)}50%{opacity:.55;transform:translateY(-15px) rotate(-12deg)}}
-.results-log-heading{display:flex;align-items:center;justify-content:space-between;gap:16px}
+#arena-results[open].results-log {
+  display:grid;grid-template:min-content minmax(0,1fr) / minmax(0,1fr);gap:clamp(10px,2dvh,18px)
+}
+.results-log-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .results-log-heading h2{font:700 24px/1.2 'Arena Display',sans-serif;margin:0}
-.results-log{list-style:none;padding:0;margin:18px 0 0;max-height:calc(95dvh - 135px);overflow:auto;overscroll-behavior:contain}
+ol.results-log{list-style:none;margin:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;overflow-wrap:anywhere}
 .results-log .battle-entry{display:flex;gap:10px;padding:9px;margin:0 0 6px;background:#40202b8c;border-left:2px solid #dd4c66;border-radius:4px}
 .results-log .battle-opponent{background:#243443ab;border-color:#8aadc4}
 .results-log .battle-system{background:#2b2b35;border-color:#8e8e9d}
@@ -444,7 +446,8 @@ body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-
    mask:var(--log-menu-shape) center/contain no-repeat;-webkit-mask:var(--log-menu-shape) center/contain no-repeat
  }
  .arena-table-page #battle-log-toggle[aria-expanded=true] .battle-log-menu::before{--log-menu-shape:var(--nav-close-shape);background:#fff}
- html:root[data-site-variant=v3] .arena-table-page #battle-log-content{
+ html:root[data-site-variant=v3] .arena-table-page #battle-log-content,
+ html:root[data-site-variant=v3] .arena-table-page #arena-results > ol.results-log{
    background:var(--panel-stripes) #101114;border:1px solid #55565b;border-radius:0;
    padding:8px;gap:6px;box-shadow:0 8px 24px #0008
  }
