@@ -5,10 +5,14 @@ const prefix='/assets/cards/';
 const extraRestorations=new Set([]);
 const images=new Map();
 const landscapeIds=new Set(),landscapeSources=new Set();
+// These Movie 7 drills have portrait V3 layouts and sideways Score prints.
+const restoredOnlyWide=new Set(['movie7-m11-goku-s-defensive-drill','movie7-m24-trunks-swordplay-drill']);
 for(const card of catalog){
  if(card.width>card.height){
   landscapeIds.add(card.id);
   for(const path of [card.image,card.downloadImage])if(path)landscapeSources.add(path.split('?')[0]);
+ }
+ if(landscapeIds.has(card.id)||restoredOnlyWide.has(card.id)){
   for(const folder of ['','downloads/'])landscapeSources.add(prefix+'restored/'+folder+card.id+'.webp');
  }
  const number=Number(card.number);
@@ -38,12 +42,13 @@ for(const card of catalog){
  }
 }
 
-// Layout belongs to the printed card. The native V3 file is already wide,
-// while Score Original exports retain the print's portrait storage dimensions.
+// Card objects follow the selected edition. A URL refers to the actual file
+// being displayed, even when the account preference has just changed.
 export function isLandscapeCard(card){
  if(!card)return false;
- if(typeof card!=='string')return landscapeIds.has(card.id)||isLandscapeCard(card.image);
+ if(typeof card!=='string')return landscapeIds.has(card.id)||isLandscapeCard(cardViewImage(card.image)||card.id);
  if(landscapeIds.has(card))return true;
+ if(restoredOnlyWide.has(card))return extraRestorations.has(card)&&globalThis.document?.documentElement?.dataset?.cardView==='classic';
  if(!card.includes(prefix))return false;
  try{
   const origin=globalThis.location?.origin||'https://dragonballocg.com';
@@ -72,6 +77,14 @@ if(typeof window!=='undefined')window.addEventListener('dragon:card-view-change'
  for(const element of document.querySelectorAll('img[src*="/assets/cards/"]:not([data-fixed-card-view]),a[download][href*="/assets/cards/"]')){
   const attr=element.tagName==='A'?'href':'src';
   const current=element.getAttribute(attr),next=cardViewImage(current);
-  if(current!==next)element.setAttribute(attr,next);
+  if(current===next)continue;
+  element.setAttribute(attr,next);
+  if(attr!=='src')continue;
+  const wide=isLandscapeCard(next);
+  if(wide===isLandscapeCard(current))continue;
+  // The gallery and deck views stay mounted while the edition changes.
+  element.closest('.catalog-card-art')?.classList.toggle('catalog-card-art-landscape',wide);
+  const frame=element.closest('#card-detail,#card-preview,.card-art,.row-name,.shared-card-grid .gallery-card');
+  if(frame)frame.dataset.layout=wide?'landscape':'portrait';
  }
 });

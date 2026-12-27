@@ -1,4 +1,4 @@
-import {isLandscapeCard} from '../public/cards/card-view.js';
+import {isLandscapeCard,needsLandscapeRotation} from '../public/cards/card-view.js';
 import {renderGatefoldDetail} from '../public/cards/gatefold-detail.js';
 import {scouterHTML, scouterPosition} from '../public/arena-scouter.js';
 import {gtBackers} from '../public/cards/gt-backers.js';
@@ -376,6 +376,25 @@ test('Arena presents wide faces upright on the table, in hand and in visible pil
     'a portrait manually dropped into a location area stays upright');
 });
 
+test('only the two sideways Movie 7 Score drills rotate in Arena',()=>{
+  const a=arena();
+  for(const id of ['movie7-m11-goku-s-defensive-drill','movie7-m24-trunks-swordplay-drill']){
+    a.context.c={uid:'drill',id,name:'Movie 7 Drill'};
+    for(const restored of [false,true]){
+      const image='/assets/cards/'+(restored?'restored/':'')+id+'.webp?v=test';
+      a.context.cardImage=()=>image;
+      for(const [zone,onMat] of [['drills',true],['hand',false],['discard',false]]){
+        const html=vm.runInContext(`cardHTML(c,0,'${zone}',${onMat})`,a.context);
+        assert.equal(html.includes('data-orientation="landscape"'),restored);
+      }
+      assert.equal(needsLandscapeRotation(image),restored);
+      assert.equal(needsLandscapeRotation(image.replace(id,'downloads/'+id)),restored);
+      assert.equal(needsLandscapeRotation('https://example.org'+image),false);
+    }
+  }
+  assert.equal(needsLandscapeRotation('/assets/cards/restored/movie7-m12-blue-android-15-s-energy-ball.webp'),false);
+});
+
 test('Score scouters follow the displayed print, including Hi-Tech and irregularly spaced rows', () => {
   // Independent measurements in 1060 × 1484 display artwork coordinates.
   for (const [id, max, centers] of [
@@ -388,7 +407,10 @@ test('Score scouters follow the displayed print, including Hi-Tech and irregular
     ['cell-161-goku-the-hero', 10, [176,684,1208]],
     ['cell-162-goku-the-saiyan', 11, [172,662,1246]],
     ['cell-090-android-19', 12, [174,712,1249]],
-    ['cell-192-gohan-super-saiyan', 11, [164,652,1236]]
+    ['cell-192-gohan-super-saiyan', 11, [164,652,1236]],
+    ['babidi-047-majin-vegeta', 10, [176,695,1213]],
+    ['babidi-122-majin-vegeta', 11, [176,649,1215]],
+    ['movie7-m16-super-saiyan-goku', 10, [182,698,1214]]
   ]) {
     const card = {id, image:'/assets/cards/restored/' + id + '.webp'};
     for (const [i,stage] of [max, Math.ceil(max / 2), 0].entries()) {

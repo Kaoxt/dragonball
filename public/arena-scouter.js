@@ -18,6 +18,13 @@ function scoreRail(card, count) {
     case 'Androids Saga':
       if (count !== 11) return;
       return {x:760, width:240, height:70, centers:[187,282,382,482,584,686,792,896,994,1094,1196]};
+    case 'Babidi Saga':
+      if (count === 12) return {x:771, width:257, height:68, first:176, last:1215};
+      if (count === 11) return {x:771, width:257, height:75, first:176, last:1213};
+      return;
+    case 'Movie 7: Super Android 13':
+      if (count !== 11) return;
+      return {x:769, width:264, height:74, first:182, last:1214};
     case 'Cell Saga':
       if (count < 11 || count > 13) return;
       if (hiTech) {

@@ -584,33 +584,35 @@ test('GT Backer appears separately and fills the same Hi-Tech in the builder, sh
  await expect(page.locator('.pd-grid')).toContainText('No Backer selected');
 });
 
-test('wide cards stay upright in shared decks and builder previews in either edition',async({page})=>{
- const card=byId.get('android-007-blasted-land');
+for(const id of ['android-007-blasted-land','movie7-m24-trunks-swordplay-drill'])
+test(`wide cards stay upright in shared decks and builder previews in either edition: ${id}`,async({page})=>{
+ const card=byId.get(id);
  const state=await account(page),deck=state.data.decks[0];
  deck.cards=[{...snapshot(card),qty:1}];
  await page.route('**/api/decks?share=wide',route=>route.fulfill({json:{deck}}));
  const view=await readFile(new URL('../public/cards/card-view.js',import.meta.url),'utf8');
  await page.route('**/cards/card-view.js*',route=>route.fulfill({contentType:'application/javascript',
   body:view.replace('const extraRestorations=new Set([]);','const extraRestorations=new Set(["'+card.id+'"]);')}));
- await page.route(/\/assets\/cards\/(?:restored\/)?android-007-blasted-land\.webp/,route=>{
+ await page.route(new RegExp('/assets/cards/(?:restored/)?'+id+'\\.webp'),route=>{
   const classic=route.request().url().includes('/restored/');
-  return route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="'+(classic?1060:1484)+'" height="'+(classic?1484:1060)+'"/>'});
+  return route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="'+(classic?1060:card.width)+'" height="'+(classic?1484:card.height)+'"/>'});
  });
  const setEdition=edition=>page.evaluate(value=>{
   document.documentElement.dataset.cardView=value;
   window.dispatchEvent(new Event('dragon:card-view-change'));
  },edition);
  const check=async(img,classic)=>{
-  await expect(img).toHaveJSProperty('naturalWidth',classic?1060:1484);
+  await expect(img).toHaveJSProperty('naturalWidth',classic?1060:card.width);
+  const wide=classic||card.width>card.height;
   await expect.poll(()=>img.evaluate(el=>{
    const b=el.getBoundingClientRect();
    return b.width/b.height;
-  })).toBeCloseTo(1.4,2);
+  })).toBeCloseTo(wide?1.4:5/7,wide?2:1);
   expect(await img.evaluate(el=>new DOMMatrix(getComputedStyle(el).transform).b)).toBeCloseTo(classic?1:0);
  };
  await page.setViewportSize({width:800,height:1280});
  await page.goto('/decks/shared.html?id=wide');
- const gallery=page.locator('.shared-card-grid img[alt="Blasted Land"]');
+ const gallery=page.locator('.shared-card-grid img[alt="'+card.name+'"]');
  await expect(gallery).toBeVisible();
  await check(gallery,false);
  await setEdition('classic');await check(gallery,true);
@@ -622,10 +624,12 @@ test('wide cards stay upright in shared decks and builder previews in either edi
  await page.goto('/decks/?view=builder&deck='+deck.id);
  await page.locator('#cards-tab').click();
  await page.locator('#query').fill(card.name);
- const tile=page.locator('.card-art img[alt="Blasted Land"]');
+ const tile=page.locator('.card-art img[alt="'+card.name+'"]');
  await check(tile,false);await setEdition('classic');await check(tile,true);
  await tile.click();
  await check(page.locator('#preview-image'),true);
  await expect(page.locator('#preview-name')).toHaveText(card.name);
  await expect(page.locator('#close-preview')).toBeInViewport();
+ await setEdition('v3');await check(page.locator('#preview-image'),false);
+ await expect(page.locator('#card-preview')).toHaveAttribute('data-layout',card.width>card.height?'landscape':'portrait');
 });
