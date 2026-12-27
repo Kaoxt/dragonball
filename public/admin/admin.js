@@ -7,8 +7,9 @@
   const hash = async data => [...new Uint8Array(await crypto.subtle.digest('SHA-256', data))].map(x => x.toString(16).padStart(2, '0')).join('');
   const notice = (text, error = false) => { $('notice').textContent = text; $('notice').classList.toggle('error', error); };
   function fail(message, status = 0) { const error = new Error(message); error.status = status; return error; }
-  async function api(path = '', options = {}) {
-    const response = await fetch('/api/admin/uploads' + path, { credentials: 'same-origin', cache: 'no-store', ...options });
+  const api = (path = '', options) => request('/api/admin/uploads' + path, options);
+  async function request(url, options = {}) {
+    const response = await fetch(url, { credentials: 'same-origin', cache: 'no-store', ...options });
     const data = await response.json().catch(() => ({}));
     if (!response.ok) throw fail(data.error || 'Could not complete the request. Please retry.', response.status);
     return data;
@@ -171,16 +172,183 @@
   for (const name of ['dragenter','dragover']) drop.addEventListener(name, event => { event.preventDefault(); if (!active) drop.classList.add('dragging'); });
   for (const name of ['dragleave','drop']) drop.addEventListener(name, event => { event.preventDefault(); drop.classList.remove('dragging'); });
   drop.addEventListener('drop', event => { resumeId = null; selectFile(event.dataTransfer.files[0]); });
-  window.addEventListener('dragon:auth-signed-out', () => { pause(); $('admin-tools').hidden = true; $('auth-shell').hidden = false; $('auth-message').textContent = 'Log in with your administrator account to continue.'; $('admin-login').hidden = false; });
+  async function reportApi(query) {
+    try {
+      return await request('/api/admin/arena-reports' + (query ? '?' + new URLSearchParams(query) : ''));
+    } catch (error) {
+      if (error.status === 401 || error.status === 403) lockAdmin();
+      throw error;
+    }
+  }
+  const dialog = $('report-dialog');
+  const reportList = $('arena-report-list');
+  let listVersion = 0, detailVersion = 0, nextBefore = null, selectedReport = null;
+  function label(report) {
+    const format = {z:'Z Focused', gt:'GT Focused', expanded:'Expanded', legacy:'Legacy'}[report.format] || 'Arena';
+    return [report.mode === 'practice' ? 'Practice' : 'Multiplayer', format, 'Turn ' + report.turnNumber, report.phase].join(' · ');
+  }
+  function textNode(tag, content) {
+    const node = document.createElement(tag);
+    node.textContent = content;
+    return node;
+  }
+  function reportRow(report) {
+    const item = document.createElement('li');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.dataset.reportId = report.id;
+    button.setAttribute('aria-haspopup', 'dialog');
+    button.append(
+      textNode('small', '#' + report.id + ' · ' + new Date(report.createdAt).toLocaleString() + ' · ' + report.reporter),
+      textNode('strong', report.comment || 'No comment provided'),
+      textNode('span', label(report))
+    );
+    button.onclick = () => openReport(report.id);
+    item.append(button);
+    return item;
+  }
+  async function loadReports(before = null) {
+    const version = ++listVersion;
+    const status = $('reports-status');
+    $('refresh-reports').disabled = $('more-reports').disabled = true;
+    status.textContent = 'Loading reports…';
+    try {
+      const page = await reportApi(before ? {before} : null);
+      if (version !== listVersion) return;
+      const rows = page.reports.map(reportRow);
+      if (!before) reportList.replaceChildren();
+      reportList.append(...rows);
+      nextBefore = page.nextBefore;
+      $('more-reports').hidden = !nextBefore;
+      const count = reportList.childElementCount;
+      status.textContent = count ? count + (count === 1 ? ' report' : ' reports') + ' shown · Newest first' : 'No Arena reports yet.';
+      if (before) rows[0]?.firstElementChild.focus();
+    } catch (error) {
+      if (version === listVersion) status.textContent = error.message;
+    } finally {
+      if (version === listVersion) $('refresh-reports').disabled = $('more-reports').disabled = false;
+    }
+  }
+  function renderReport(report) {
+    $('report-meta').textContent = report.reporter + ' · ' + new Date(report.createdAt).toLocaleString() + '\n' + label(report);
+    $('report-comment').textContent = report.comment || 'No comment provided';
+    $('report-error').hidden = !report.lastError;
+    $('report-error-text').textContent = report.lastError || '';
+    $('report-match').textContent = [report.matchId, 'Version ' + report.version, report.status].join(' · ');
+    $('report-players').replaceChildren(...report.players.map((player, seat) => {
+      const row = document.createElement('li');
+      const name = player.name + (seat === report.seat ? ' (reporter)' : '');
+      row.append(textNode('strong', name), textNode('span', [
+        player.personality, 'Level ' + player.level, player.anger + ' anger', player.stages + ' stages',
+        player.handCount + ' in hand', player.deckCount + ' in deck'
+      ].join(' · ')));
+      return row;
+    }));
+    const entries = report.log.map(entry => {
+      const row = document.createElement('li');
+      row.append(textNode('time', new Date(entry.at).toLocaleTimeString()), textNode('span', entry.text));
+      return row;
+    });
+    $('report-log').replaceChildren(...(entries.length ? entries : [textNode('li', 'No game log entries.')]));
+    selectedReport = report;
+    $('report-status').textContent = '';
+    $('report-detail').hidden = false;
+  }
+  async function openReport(id) {
+    const version = ++detailVersion;
+    selectedReport = null;
+    $('report-title').textContent = 'Arena report #' + id;
+    $('report-status').textContent = 'Loading report…';
+    $('report-detail').hidden = true;
+    dialog.showModal();
+    dialog.scrollTop = 0;
+    try {
+      const {report} = await reportApi({id});
+      if (version === detailVersion && dialog.open) renderReport(report);
+    } catch (error) {
+      if (version === detailVersion && dialog.open) $('report-status').textContent = error.message;
+    }
+  }
+  function clearDetail() {
+    detailVersion++;
+    selectedReport = null;
+    $('report-detail').hidden = true;
+    for (const id of ['report-title','report-status','report-meta','report-comment','report-error-text','report-match','report-players','report-log'])
+      $(id).replaceChildren();
+  }
+  function clearReports() {
+    listVersion++;
+    if (dialog.open) dialog.close();
+    clearDetail();
+    reportList.replaceChildren();
+    $('reports-status').textContent = '';
+    $('more-reports').hidden = true;
+    nextBefore = null;
+  }
+  $('close-report').onclick = () => dialog.close();
+  dialog.onclose = () => { if (!dialog.open) clearDetail(); };
+  $('more-reports').onclick = () => loadReports(nextBefore);
+  $('refresh-reports').onclick = () => loadReports();
+  $('copy-report').onclick = async () => {
+    const report = selectedReport;
+    if (!report) return;
+    try {
+      await navigator.clipboard.writeText(JSON.stringify(report, null, 2));
+      if (selectedReport === report) $('report-status').textContent = 'Report copied.';
+    } catch {
+      if (selectedReport === report) $('report-status').textContent = 'Clipboard unavailable. Use Download JSON to save this report.';
+    }
+  };
+  $('download-report').onclick = () => {
+    if (!selectedReport) return;
+    const data = new Blob([JSON.stringify(selectedReport, null, 2)], {type:'application/json'});
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(data);
+    link.download = 'arena-report-' + selectedReport.id + '.json';
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(link.href), 60000);
+  };
+
+  function showAdminTool() {
+    if ($('admin-tools').hidden) return;
+    const reports = location.hash === '#arena-reports';
+    $('uploads').hidden = reports;
+    $('arena-reports').hidden = !reports;
+    $(reports ? 'uploads-tab' : 'arena-reports-tab').removeAttribute('aria-current');
+    $(reports ? 'arena-reports-tab' : 'uploads-tab').setAttribute('aria-current', 'page');
+    if (reports) loadReports();
+    else {
+      clearReports();
+      if (!config) refresh().catch(error => notice(error.message, true));
+    }
+  }
+  window.addEventListener('hashchange', showAdminTool);
+  let signedOut = false;
+  function lockAdmin() {
+    signedOut = true;
+    clearReports();
+    pause();
+    $('admin-tools').hidden = true;
+    $('auth-shell').hidden = false;
+    $('auth-message').textContent = 'Log in with your administrator account to continue.';
+    $('admin-login').hidden = false;
+  }
+  window.addEventListener('dragon:auth-signed-out', lockAdmin);
+  window.addEventListener('pagehide', clearReports);
+  window.addEventListener('pageshow', event => { if (event.persisted) showAdminTool(); });
   async function init() {
     try {
       const response = await fetch('/api/auth/session', { credentials: 'same-origin', cache: 'no-store' });
       if (!response.ok) throw Error('Unable to check your session. Reload to try again.');
       const { user } = await response.json();
+      if (signedOut) return;
       if (!user) { $('auth-message').textContent = 'Log in with your Dragon Ball OCG administrator account.'; $('admin-login').hidden = false; return; }
       if (!user.isAdmin) { $('auth-message').textContent = 'This account does not have administrator access.'; $('admin-account').hidden = false; return; }
       userId = user.id; $('signed-in-name').textContent = user.displayName || user.username;
-      await refresh(); $('auth-shell').hidden = true; $('admin-tools').hidden = false;
+      $('auth-shell').hidden = true; $('admin-tools').hidden = false;
+      showAdminTool();
     } catch (error) { $('auth-message').textContent = error.message; }
   }
   init();

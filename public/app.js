@@ -20,6 +20,7 @@ import { newGame, addPlayer, act, view, parseDeck, cardImage as gameCardImage } 
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js?v=20261227-arena-formats';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261226-wide-cards';
+import { setupArenaReports } from './arena-reports.js?v=20261228-reports';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
 import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261226-defender-draw';
 import { setupArenaAudio } from './arena-audio.js?v=20261220-notices';
@@ -52,6 +53,7 @@ const renderCombat = setupCombatResponse(send, () => $('switch-seat').click(), c
 const powerChoices = setupTablePowerChoices(send, () => $('switch-seat').click(), cardImage);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let room = '', seat = 0, game, practiceGame, socket, selected, openPile, connected = false, reconnectTimer, intentional = false;
+const reports = setupArenaReports(() => ({game, seat, mode:practiceGame ? 'practice' : 'multiplayer'}));
 let lobbyDeck = null, pendingLobbyLoad = null, editingLobbyDeck = false;
 let computerTimer, computerPausedAt = null;
 const computerMatch = () => practiceGame?.computerSeat === 1;
@@ -93,6 +95,7 @@ function rememberTable() {
   }
 }
 function disconnect() {
+  reports.reset();
   $('concede-dialog').close();
   clearTimeout(computerTimer); computerPausedAt = null;
   hidePileCount();
@@ -169,7 +172,7 @@ function send(action, owner = seat) {
       if (action.type === 'ready' && next.status === 'setup' && !next.players[other].ready &&
           canAutoReady(next,other)) act(next,other,{type:'ready'});
       practiceGame = next; game = view(next, seat); render(); return true;
-    } catch (e) { toast(e.message); return false; }
+    } catch (e) { reports.recordError(e.message); toast(e.message); return false; }
   } else if (socket?.readyState === WebSocket.OPEN && connected) socket.send(JSON.stringify(action));
   else { toast('Not connected. Wait for reconnection before making a move.'); return false; }
   return true;
@@ -204,6 +207,7 @@ function requestComputerMove(snapshot) {
     const computer = await ready;
     if (!computer) {
       if (computerPlaying() && game === snapshot) {
+        reports.recordError('Computer could not load.');
         computerPausedAt = source; render(); toast('Computer could not load. Resume it from the seat controls.');
       }
       return;
@@ -262,6 +266,7 @@ function connect() {
     if (data.type === 'error') {
       if (pendingLobbyLoad?.sent) { pendingLobbyLoad = null; if(game)render(); }
       if (['Draw','Power Up'].includes(game?.phase) && automaticStepKey) { automaticStepFailed = automaticStepKey; render(); }
+      reports.recordError(data.error);
       return toast(data.error);
     }
     if (data.type === 'state') {
@@ -283,6 +288,7 @@ function connect() {
     automaticStepKey = automaticStepFailed = '';
     if (intentional) return;
     if (event.code === 4001 || event.code === 4000) {
+      reports.recordError(event.reason);
       status('Disconnected'); toast(event.reason);
       if (event.code === 4000) clearArenaSession();
       if (!game) { $('arena-resume').hidden = true; $('lobby').hidden = false; }

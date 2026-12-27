@@ -213,3 +213,58 @@ for(const win of [true,false])test(`match ${win?'victory':'defeat'} opens celebr
  await page.getByRole('button',{name:'Match Results',exact:true}).click();await expect(result.locator('.results-details')).toBeVisible();
  await page.reload();await expect(result.locator('.results-details')).toBeVisible();
 });
+
+test('Arena reports are admin-only and export the selected match with comments and its battle log',async({page},testInfo)=>{
+ await page.setViewportSize({width:390,height:844});
+ await page.emulateMedia({reducedMotion:'reduce'});
+ let isAdmin=false;
+ const timestamp=Date.UTC(2026,11,27,15,30);
+ const summary={id:42,createdAt:timestamp,reporter:'TestPlayer',mode:'multiplayer',format:'expanded',turnNumber:2,phase:'Combat',
+   comment:'Could not block <b data-test-markup>Red Energy Disk</b>.'};
+ const report={...summary,matchId:'908819eb-a649-4588-afc1-30a594f5d477',version:17,status:'playing',seat:1,
+   players:[
+     {name:'Player one',personality:'Goku',level:1,anger:0,stages:4,handCount:3,deckCount:46},
+     {name:'TestPlayer',personality:'Vegeta',level:2,anger:1,stages:6,handCount:2,deckCount:45}
+   ],
+   log:[{at:timestamp-2000,text:'Player one entered Combat.'},{at:timestamp-1000,text:'Player one used Red Energy Disk.'}],
+   lastError:'The attack changed.'};
+ const requests=[];
+ await page.route('**/api/auth/session',route=>route.fulfill({json:{user:{id:'test-account',displayName:'Administrator',isAdmin}}}));
+ await page.route('**/api/admin/arena-reports*',route=>{
+  const params=new URL(route.request().url()).searchParams;
+  requests.push(params.toString());
+  if(params.get('id')==='42')return route.fulfill({json:{report}});
+  if(params.get('before')==='42')return route.fulfill({json:{reports:[{...summary,id:41,createdAt:timestamp-5000,comment:''}],nextBefore:null}});
+  return route.fulfill({json:{reports:[summary],nextBefore:42}});
+ });
+ await page.addInitScript(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:async text=>{window.copiedReport=text;}}}));
+ await page.goto('/admin/#arena-reports');
+ await expect(page.locator('#admin-account')).toBeVisible();
+ await expect(page.locator('#arena-reports')).toBeHidden();
+ expect(requests).toHaveLength(0);
+ isAdmin=true;
+ await page.reload();
+ const list=page.locator('#arena-report-list button[data-report-id]');
+ await expect(list).toHaveCount(1);
+ await page.locator('#more-reports').click();
+ await expect(list).toHaveCount(2);
+ await expect(page.locator('#more-reports')).toBeHidden();
+ await page.locator('#arena-report-list button[data-report-id="42"]').click();
+ const dialog=page.locator('#report-dialog');
+ await expect(dialog).toBeVisible();
+ await expect(dialog.locator('#report-comment')).toContainText(summary.comment);
+ await expect(page.locator('[data-test-markup]')).toHaveCount(0);
+ await expect(dialog.locator('#report-error')).toContainText(report.lastError);
+ await expect(dialog.locator('#report-players')).toContainText('Vegeta');
+ await expect(dialog.locator('#report-log li')).toHaveCount(2);
+ await expect(dialog.locator('#report-log li').last()).toContainText(report.log[1].text);
+ await dialog.screenshot({path:testInfo.outputPath('arena-report-mobile.png'),animations:'disabled'});
+ await page.locator('#copy-report').click();
+ await expect.poll(()=>page.evaluate(()=>JSON.parse(window.copiedReport||'null'))).toEqual(report);
+ const [download]=await Promise.all([page.waitForEvent('download'),page.locator('#download-report').click()]);
+ expect(JSON.parse(readFileSync(await download.path(),'utf8'))).toEqual(report);
+ await page.locator('#close-report').click();
+ await expect(dialog).toBeHidden();
+ await page.locator('#refresh-reports').click();
+ await expect(list).toHaveCount(1);
+});

@@ -1,3 +1,4 @@
+import { arenaReportsSchema, arenaReportsRequest } from '../src/community/arena-reports.js';
 import {decksRequest} from '../src/community/decks-api.js';
 import { avatarRequest, AVATAR_LIMIT } from '../src/community/avatar-upload.js';
 import { forumImageRequest, FORUM_IMAGE_LIMIT } from '../src/community/forum-images.js';
@@ -1525,4 +1526,69 @@ test('official OCG decks publish once with independent shares, PNG codes and dis
  db.prepare('UPDATE forum_topics SET hidden=1 WHERE id=?').bind(decks[0].topic_id).run();
  assert.equal(publishOfficialDecks(db),false);
  assert.deepEqual((await get('list=1')).decks,decks.slice(1));
+});
+
+test('Arena reports persist a bounded public log with server identity and admin-only access', async () => {
+  const f = await fixture();
+  await f.register('alice');
+  await f.auth('alice','claim-owner',{code:'test-owner-code'});
+  await f.register('bob');
+  await f.auth('bob','profile',{displayName:'Player B'});
+  arenaReportsSchema(f.env.DB);
+  const origin = 'https://dragonball.test';
+  const request = (who, path, body, source=origin) => arenaReportsRequest(new Request(origin + path, {
+    method:body === undefined ? 'GET' : 'POST',
+    headers:{Origin:source, Cookie:f.cookies[who] || '', 'Content-Type':'application/json'},
+    body:JSON.stringify(body)
+  }),f.env);
+  const admin = '/api/admin/arena-reports', post = '/api/arena-reports';
+  const player = {name:'Bob', personality:'Goku', level:1, anger:0, stages:7, handCount:2, deckCount:45};
+  const event = {at:Date.now(), text:'Bob used a power.'};
+  const payload = {
+    mode:'multiplayer', format:'expanded', phase:'Combat', turnNumber:3, version:17,
+    status:'playing', seat:1, matchId:crypto.randomUUID(), lastError:'Choose a valid target.',
+    comment:'  Cannot select this ally.  ', reporter:'alice', createdAt:1, room:'private',
+    players:[{...player,name:'Sam'}, {...player,hand:['private']}],
+    log:[{...event,secret:'private'}, {at:event.at,text:'Bob : private chat'}]
+  };
+  assert.equal((await request('guest',admin)).status,401);
+  assert.equal((await request('bob',post,payload,'https://evil.test')).status,403);
+  assert.equal((await request('bob',post,{...payload,seat:2})).status,400);
+  assert.equal((await request('bob',post,{...payload,log:Array(81).fill(event)})).status,400);
+  assert.equal((await request('bob',post,{...payload,comment:'x'.repeat(2001)})).status,400);
+  assert.equal((await request('bob',post,{...payload,comment:'x'.repeat(170000)})).status,413);
+  const saved = await request('bob',post,payload);
+  assert.equal(saved.status,201);
+  const {id} = await saved.json();
+  const detail = admin + '?id=' + id;
+  assert.equal((await request('bob',admin)).status,403);
+  assert.equal((await request('bob',detail)).status,403);
+  assert.equal((await request('guest',detail)).status,401);
+  assert.equal((await request('alice',admin+'?id=0')).status,400);
+  assert.equal((await request('alice',admin+'?id=999')).status,404);
+  arenaReportsSchema(f.env.DB);
+  const opened = await request('alice',detail);
+  assert.equal(opened.headers.get('Cache-Control'),'no-store');
+  const {report} = await opened.json();
+  assert.equal(report.reporter,'Player B');
+  assert.ok(report.createdAt > 1);
+  assert.equal(report.comment,'Cannot select this ally.');
+  assert.equal(report.lastError,payload.lastError);
+  assert.deepEqual(report.log,[event]);
+  assert.deepEqual(report.players[1],player);
+  assert.doesNotMatch(JSON.stringify(report),/private/);
+
+  for (let i=0; i<20; i++) {
+    const guest = await request('guest',post,{...payload,comment:'',mode:'practice'});
+    assert.equal(guest.status,201);
+  }
+  const first = await (await request('alice',admin)).json();
+  assert.equal(first.reports.length,20);
+  assert.equal(first.reports[0].reporter,'Guest');
+  assert.equal(first.reports[0].comment,'');
+  assert.equal(first.reports[0].log,undefined);
+  assert.equal(first.nextBefore,id+1);
+  const last = await (await request('alice',admin+'?before='+first.nextBefore)).json();
+  assert.deepEqual(last.reports.map(r=>r.id),[id]);
+  assert.equal(last.nextBefore,null);
 });

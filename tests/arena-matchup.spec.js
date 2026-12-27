@@ -33,7 +33,7 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
     await expect(badge.locator('.hand-size')).toHaveCount(1);
     expect(await badge.evaluate(el=>getComputedStyle(el,'::before').maskImage)).toContain('navigation-title-v2-mask.svg');
   }
-  await expect(page.locator('#arena-sound + #concede + .arena-fullscreen-toggle')).toBeVisible();
+  await expect(page.locator('#arena-sound + #concede + #report-error + .arena-fullscreen-toggle')).toBeVisible();
   const tools = await page.locator('.arena-table-tools').boundingBox();
   const toggle = await page.locator('#battle-log-toggle').boundingBox();
   expect(tools.x + tools.width).toBeLessThanOrEqual(width + 1);

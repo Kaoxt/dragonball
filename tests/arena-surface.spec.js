@@ -210,6 +210,59 @@ for(const width of [390,1440])test(`scouter follows the displayed Score and V3 a
   for(const container of [gt,zoom])await checkRow(container,/\/cards\/baby-101-baby-gohan/,16,930,167,226,36);
 });
 
+test('phase and combat banners share one size and stay centered on the field divider',async({page})=>{
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await openPracticeTable(page);
+  for(const [width,height] of [[320,740],[575,1024],[844,390],[1440,900]]){
+    await page.setViewportSize({width,height});
+    const {seam,banners}=await page.evaluate(async()=>{
+      const {setupTurnNotices}=await import('/arena-turn-flow.js');
+      const notices=setupTurnNotices(()=>null);
+      let game={status:'playing',matchId:'layout',turn:0,turnNumber:1,version:0,phase:'Draw',
+        players:[{name:'Player'},{name:'Opponent'}]};
+      const sync=patch=>{
+        game={...game,...patch,version:game.version+1};
+        notices.sync(game,0);
+        notices.presentPhase();
+      };
+      const measure=element=>{
+        const {x,y,width,height}=element.getBoundingClientRect();
+        return {cx:x+width/2,cy:y+height/2,width,height};
+      };
+      const seam=measure(document.querySelector('.mat-controls'));
+      const banners=[];
+      const capture=()=>{
+        const notice=document.querySelector(':is(#arena-phase-notice,#arena-combat-notice):not([hidden])');
+        const title=notice.querySelector('strong');
+        banners.push({art:measure(notice.querySelector('svg,.combat-notice-stamp')),
+          title:measure(title),font:getComputedStyle(title).fontSize});
+      };
+      sync({});
+      sync({phase:'Planning'});capture();
+      sync({phase:'Power Up'});capture();
+      sync({phase:'Declare'});
+      sync({phase:'Combat',combatDeclared:true});capture();
+      notices.reset();
+      sync({});
+      sync({lastPlay:{version:game.version+1,uid:'energy',cue:{kind:'attack'}},
+        pendingAttack:{uid:'energy',owner:0,from:'hand',label:'Energy attack',name:'A long attack name that wraps on narrow screens'}});
+      capture();
+      notices.reset();
+      return {seam,banners};
+    });
+    expect(banners[0].art.width).toBeGreaterThan(0);
+    for(const {art,title,font} of banners){
+      for(const box of [art,title]){
+        expect(Math.abs(box.cx-seam.cx)).toBeLessThan(1);
+        expect(Math.abs(box.cy-seam.cy)).toBeLessThan(1);
+      }
+      expect(art.width).toBeCloseTo(banners[0].art.width,0);
+      expect(art.height).toBeCloseTo(banners[0].art.height,0);
+      expect(font).toBe(banners[0].font);
+    }
+  }
+});
+
 for(const width of [390,844,1440])test(`phase titles follow the draw and leave controls and Life Deck counts clear at ${width}px`,async({page})=>{
   await page.setViewportSize({width,height:width===844?390:900});
   await page.emulateMedia({reducedMotion:'reduce'});
@@ -354,7 +407,11 @@ test(`deliberate play target, compact log and controls at ${viewport.width}px`,a
   await preview.screenshot({path:testInfo.outputPath(`mastery-clean-${viewport.width}.png`)});
   await page.locator('#close-card-zoom').click();
   const full=page.locator('#table .arena-fullscreen-toggle'),f=await full.boundingBox(),icon=await full.locator('svg').boundingBox();
-  expect(icon.x + icon.width).toBeLessThan((await full.locator('.fullscreen-label').boundingBox()).x);
+  await expect(full).toHaveAccessibleName('Full Screen');
+  await expect(full.locator('svg')).toBeVisible();
+  if(viewport.width>=380){
+    expect(icon.x + icon.width).toBeLessThan((await full.locator('.fullscreen-label').boundingBox()).x);
+  }
   expect(Math.abs(f.y+f.height/2-icon.y-icon.height/2)).toBeLessThan(1);
   await full.click();await expect(full).toHaveAttribute('aria-pressed','true');
   await full.click();await expect(full).toHaveAttribute('aria-pressed','false');
