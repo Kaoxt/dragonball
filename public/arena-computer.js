@@ -1,6 +1,6 @@
-import {attackPower, cardPlayPlan, combatCardsIn, defensePower} from './card-play.js?v=20261224-defense-powers';
+import {attackPower, cardPlayPlan, combatCardsIn, defensePower} from './card-play.js?v=20261227-arena-formats';
 import {decisionSeat} from './arena-turn-flow.js?v=20261221-final-physical';
-import {compileCard} from './card-rules.js?v=20261224-defense-powers';
+import {compileCard} from './card-rules.js?v=20261227-arena-formats';
 
 const permanentZones = new Set(['allies', 'noncombat', 'drills', 'dragonballs', 'location']);
 

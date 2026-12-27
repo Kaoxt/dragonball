@@ -5,18 +5,19 @@ import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20
 import {printedAlignment} from './arena-setup-rules.js?v=20261208-coin-flip';
 import {setupMatchup} from './arena-matchup.js?v=20261220-versus-names';
 import {scouterHTML} from './arena-scouter.js?v=20261226-arena-effects';
-import {setupTablePowerChoices} from './arena-powers.js?v=20261226-hand-preview';
+import {setupTablePowerChoices} from './arena-powers.js?v=20261227-arena-formats';
 import {cardViewImage, isLandscapeCard} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck, count as countCards} from './decks/store.js';
-import { practiceDeck, playtestDeck } from './practice-deck.js?v=20261214-computer';
-import { attackPower, cardPlayPlan, defensePower, handAttackRestriction, isHandDefense } from './card-play.js?v=20261226-hand-preview';
-import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=20261224-defense-powers';
+import {formats, gtRules, validateFormat} from './arena-formats.js?v=20261227-arena-formats';
+import { practiceDeck, playtestDeck, gtPracticeDeck } from './practice-deck.js?v=20261227-arena-formats';
+import { attackPower, cardPlayPlan, defensePower, handAttackRestriction, isHandDefense } from './card-play.js?v=20261227-arena-formats';
+import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=20261227-arena-formats';
 import { catalog } from './cards/catalog.js';
-import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261226-wide-cards';
+import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261227-arena-formats';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion, revealPower } from './arena-play-motion.js?v=20261226-power-reveal';
-import { newGame, addPlayer, act, view, cardImage as gameCardImage } from './game.js?v=20261226-power-reveal';
-import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js';
+import { newGame, addPlayer, act, view, parseDeck, cardImage as gameCardImage } from './game.js?v=20261227-arena-formats';
+import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js?v=20261227-arena-formats';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261226-wide-cards';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
@@ -80,7 +81,8 @@ const turnConfirmation = setupTurnConfirmation(send, () => ({game, seat}));
 const handAttackPicker = setupHandAttack(send, () => ({game, seat}), cardImage);
 const senseiSetup = setupSenseiChoice(send, () => ({game, seat}), cardImage);
 let resumeAttempt = 0, resumeRoomId = '', storageWarningShown = false;
-const demo = () => practiceDeck();
+const lobbyFormat = () => $('arena-format').value;
+const demo = (format=lobbyFormat()) => format === 'gt' ? gtPracticeDeck() : practiceDeck();
 function toast(message) { $('toast').textContent = message; $('toast').hidden = false; clearTimeout(toast.timer); toast.timer = setTimeout(() => $('toast').hidden = true, 5500); }
 function status(text) { $('connection').textContent = text; }
 function rememberTable() {
@@ -191,7 +193,7 @@ function requestComputerMove(snapshot) {
   if (document.hidden || !computerPlaying() || game !== snapshot || decisionSeat(snapshot) !== 1 || computerPausedAt === practiceGame) return;
   const source = practiceGame;
   // Load during the notice and card animation, but keep the usual response delay.
-  const ready = import('./arena-computer.js?v=20261224-defense-powers').catch(() => null);
+  const ready = import('./arena-computer.js?v=20261227-arena-formats').catch(() => null);
   computerTimer = setTimeout(async () => {
     if (game !== snapshot || !computerPlaying() || document.hidden) return;
     if (snapshot.phase === 'Combat' && (turnNotices.showing ||
@@ -228,15 +230,25 @@ document.addEventListener('visibilitychange', () => {
 async function join(create) {
   await window.DragonSession?.ready;
   let chosen;
-  try { chosen = selectedLobbyDeck(); if(!chosen)throw Error('Choose your deck in the lobby first.'); } catch (e) { return toast(e.message); }
+  const format=lobbyFormat(), sample=$('lobby-deck').value==='@practice';
+  try {
+    chosen = selectedLobbyDeck();
+    if(!chosen)throw Error('Choose your deck in the lobby first.');
+    if(create)validateFormat(parseDeck(chosen),format);
+  } catch (e) { return toast(e.message); }
   const name = $('name').value.trim() || 'Player'; localStorage.setItem('score-name', name);
   let id = $('room-code').value.trim();
   if (!create) { try { id = new URL(id).hash.slice(1); } catch { id = id.replace(/^#/, ''); } if (!/^[a-f0-9]{32}$/.test(id)) return toast('Paste a valid room link or 32-character code.'); }
   const button = create ? $('create') : $('join-form').querySelector('button'); button.disabled = true;
   try {
-    const res = await (window.DragonNetwork?.fetch || fetch)(create ? '/api/rooms' : `/api/room/${id}/join`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name }) });
+    const res = await (window.DragonNetwork?.fetch || fetch)(create ? '/api/rooms' : `/api/room/${id}/join`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name, format:create?format:undefined }) });
     const data = await res.json(); if (!res.ok) throw new Error(data.error || 'Unable to join.');
     resumeAttempt++; disconnect(); room = data.id; seat = data.seat; location.hash = room; practiceGame = null; intentional = false;
+    if (!create && data.format) {
+      $('arena-format').value=data.format;
+      refreshFormat();
+      if (sample) chosen=demo(data.format);
+    }
     pendingLobbyLoad = chosen ? {room, deck:chosen, sent:false} : null;
     rememberTable(); connect();
   } catch (e) { toast(e.message); } finally { button.disabled = false; }
@@ -285,11 +297,12 @@ setInterval(() => { if (socket?.readyState === WebSocket.OPEN) socket.send('ping
 async function practice() {
   await window.DragonSession?.ready;
   // Validate before leaving the lobby; a bad saved deck must not create a broken table.
-  const next = newGame();
+  const next = newGame(lobbyFormat());
   const opponent = selectedComputerDeck();
   if (!opponent) { $('computer-deck').focus(); return; }
   try {
-    const deck = $('lobby-deck').value === '@practice' ? playtestDeck() : selectedLobbyDeck() || playtestDeck();
+    const deck = $('lobby-deck').value === '@practice' ? (next.format==='gt'?gtPracticeDeck():playtestDeck()) : selectedLobbyDeck();
+    if (!deck) throw Error('Choose your deck in the lobby first.');
     next.computerSeat = 1;
     addPlayer(next, 'practice-a', arenaProfile?.displayName || arenaProfile?.username || $('name').value || 'You', arenaProfile?.avatarUrl);
     addPlayer(next, 'practice-b', 'Computer');
@@ -324,13 +337,15 @@ function cardHTML(c, owner, zone, onMat = false) {
   const landscape = hidden ? onMat && zone === 'location' : isLandscapeCard(c);
   const defense = mine && zone === 'hand' && !game.pendingPower && !game.players[seat].finalPhysicalUsed && game.pendingAttack?.owner !== seat ? defensePower(c, zone, game.pendingAttack) : null;
   const response = defense?.outcome === 'blocked' ? 'Block' : defense?.outcome === 'reduced' ? 'Reduce' : '';
+  const repeat = available && zone === 'combat' && game.players[owner].cardPowers?.[c.uid]?.repeats && game.attackPreviews?.[c.uid];
+  const badge = response || (repeat ? 'Again' : '');
   const canAttack = available && zone === 'hand' && (game.combatActor ?? game.turn) === seat && game.attackPreviews?.[c.uid];
   const canPlace = available && zone === 'hand' && game.turn === seat && ['Planning','Non-Combat'].includes(game.phase);
-  const hint = disabled ? ' · ' + disabled : response ? ' · Can ' + response.toLowerCase() + ' this attack' : canAttack ? ' · Can attack' : canPlace ? ' · Can put into play' : '';
+  const hint = disabled ? ' · ' + disabled : response ? ' · Can ' + response.toLowerCase() + ' this attack' : repeat ? ' · Can attack again' : canAttack ? ' · Can attack' : canPlace ? ' · Can put into play' : '';
   const orientation = landscape ? ' data-orientation="landscape"' : '';
   const scouter = !hidden && (zone === 'mp' && game?.players[owner]?.personalities[game.players[owner].level-1]?.uid === c.uid || zone === 'allies' && onMat) ? scouterHTML(c, zone === 'mp' ? game.players[owner].stages : c.stages) : '';
   const position = onMat && Number.isFinite(Number(c.position?.x)) && Number.isFinite(Number(c.position?.y)) ? ` data-x="${esc(c.position.x)}" data-y="${esc(c.position.y)}"` : '';
-  return `<button class="card ${available ? 'is-available' : ''} ${response ? 'can-defend' : canAttack ? 'can-attack' : canPlace ? 'can-place' : ''} ${c.rested ? 'rested' : ''} ${selected === key ? 'selected' : ''} ${hidden ? 'back' : ''} ${c.image && !hidden ? 'has-image' : ''}" data-card="${esc(key)}"${orientation}${position} ${mine && !['mp','mastery','sensei'].includes(zone) ? 'data-movable="true"' : ''} ${canAttack ? 'aria-keyshortcuts="Shift+Enter" aria-description="Press Shift+Enter to play this attack."' : ''} title="${esc(hidden ? 'Face-down card' : c.name + (disabled ? hint : ''))}" aria-label="${esc(hidden ? 'Face-down card' : c.name + hint)}">${disabled ? disabledMark : ''}${response ? `<span class="hand-defense-label">${response}</span>` : ''}${hidden ? '' : `${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer">` : ''}<strong>${esc(c.name)}</strong><small>${esc(c.id)}${c.faceDown ? ' · Face down' : ''}${c.rested ? ' · Used' : ''}${zone === 'allies' ? `<br>Stages: ${c.stages}` : ''}</small>${scouter}${zone === 'allies' && onMat ? `<span class="ally-stage-counter" aria-label="${c.stages} stages above zero">${powerIcon}<b>${c.stages}</b></span>` : ''}${c.image&&(c.faceDown||c.rested)?`<span class="card-state">${c.faceDown?'Face down':''}${c.rested?' · Used':''}</span>`:''}`}</button>`;
+  return `<button class="card ${available ? 'is-available' : ''} ${response ? 'can-defend' : canAttack ? 'can-attack' : canPlace ? 'can-place' : ''} ${c.rested ? 'rested' : ''} ${selected === key ? 'selected' : ''} ${hidden ? 'back' : ''} ${c.image && !hidden ? 'has-image' : ''}" data-card="${esc(key)}"${orientation}${position} ${mine && !['mp','mastery','sensei'].includes(zone) ? 'data-movable="true"' : ''} ${canAttack ? 'aria-keyshortcuts="Shift+Enter" aria-description="Press Shift+Enter to play this attack."' : ''} title="${esc(hidden ? 'Face-down card' : c.name + (disabled ? hint : ''))}" aria-label="${esc(hidden ? 'Face-down card' : c.name + hint)}">${disabled ? disabledMark : ''}${badge ? `<span class="hand-defense-label">${badge}</span>` : ''}${hidden ? '' : `${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer">` : ''}<strong>${esc(c.name)}</strong><small>${esc(c.id)}${c.faceDown ? ' · Face down' : ''}${c.rested ? ' · Used' : ''}${zone === 'allies' ? `<br>Stages: ${c.stages}` : ''}</small>${scouter}${zone === 'allies' && onMat ? `<span class="ally-stage-counter" aria-label="${c.stages} stages above zero">${powerIcon}<b>${c.stages}</b></span>` : ''}${c.image&&(c.faceDown||c.rested)?`<span class="card-state">${c.faceDown?'Face down':''}${c.rested?' · Used':''}</span>`:''}`}</button>`;
 }
 function zoneHTML(p, owner, zone) {
   const data = p.zones[zone], hidden = !Array.isArray(data), count = hidden ? data.count : data.length;
@@ -508,10 +523,11 @@ function setupHTML(p) {
   const options=p.alignmentOptions||[];
   const alignment = options.length>1&&!p.ready?`<label>Alignment<select id="alignment-choice"><option value="" ${!p.alignment?'selected':''} disabled>Choose…</option>${options.map(value=>`<option value="${value}" ${p.alignment===value?'selected':''}>${value[0].toUpperCase()+value.slice(1)}</option>`).join('')}</select></label>`:'';
   const needsCards = needsSenseiChoice(game,seat);
+  const advancement=gtRules(game.format)&&!p.ready?`<label>Advance<select id="advancement-choice"><option value="anger" ${p.advancement==='anger'?'selected':''}>Anger</option><option value="discard" ${p.advancement==='discard'?'selected':''}>GT discards</option></select></label>`:'';
   const canStartPractice = practiceGame && game.players.every((player,i) => player.ready || canAutoReady(game,i));
-  if (canStartPractice) return alignment + '<button id="start-practice-match" class="arena-command">Start</button>';
+  if (canStartPractice) return alignment + advancement + '<button id="start-practice-match" class="arena-command">Start</button>';
   if (p.ready) return '<span role="status">Waiting for opponent</span>';
-  return alignment + `<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>${needsCards?'Choose Sensei Cards':'Start'}</button>`;
+  return alignment + advancement + `<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>${needsCards?'Choose Sensei Cards':'Start'}</button>`;
 }
 function mpReadout(p,owner) {
  const known=!!powerChart(p.personalities[p.level-1]);
@@ -563,7 +579,8 @@ function render() {
   const action = (label,type='turnAction',extra='') => `<button class="arena-command" data-action="${type}" ${extra} ${blocked?'disabled':''}>${label}</button>`;
   let actions = '';
   if (playing) {
-    if (game.phase === 'Declare') actions = action('Enter Combat','turnAction','data-combat="true"') + action('Pass','turnAction','data-combat="false"');
+    if (game.pendingPower?.drawOrder) actions = '<span class="turn-auto-status">Arrange cards</span>';
+    else if (game.phase === 'Declare') actions = action('Enter Combat','turnAction','data-combat="true"') + action('Pass','turnAction','data-combat="false"');
     else if (game.phase === 'Combat') {
       actions = action('Pass','passAttack');
       const option = game.handAttackOption;
@@ -582,9 +599,12 @@ function render() {
     actions += '<button class="arena-command" data-computer-seat>Resume Computer</button>';
   }
   if(game.status === 'finished') actions = '<button type="button" class="arena-command" data-show-results>Match Results</button><button type="button" class="arena-command" data-return-lobby>Lobby</button>';
+  const phaseName=game.phase==='Combat' ? (game.pendingPower?.drawOrder?'Prepare':game.pendingAttack?'Defense':'Attack')
+    : gtRules(game.format) && game.phase==='Declare' ? 'Power Up'
+    : gtRules(game.format) && game.phase==='Discard' ? 'Rejuvenation' : game.phase;
   $('turn-bar').hidden=preparing;
-  $('turn-bar').innerHTML = preparing?'':`<div class="turn-status"><h2>${turnHeading}</h2>${playing?`<p><span class="phase-turn">Turn ${esc(game.turnNumber)}</span> <strong class="phase-name">${esc(game.phase === 'Combat' ? (game.pendingAttack ? 'Defense' : 'Attack') : game.phase)}</strong></p>`:''}</div><div class="toolbar turn-commands">${actions}</div>`;
-  $('setup-bar').innerHTML = setupHTML(p);
+  $('turn-bar').innerHTML = preparing?'':`<div class="turn-status"><h2>${turnHeading}</h2>${playing?`<p><span class="phase-turn">Turn ${esc(game.turnNumber)}</span> <strong class="phase-name">${esc(phaseName)}</strong></p>`:''}</div><div class="toolbar turn-commands">${actions}</div>`;
+  $('setup-bar').innerHTML = (preparing && game.format ? '<span class="setup-format">'+formats[game.format].name+'</span>' : '') + setupHTML(p);
   $('recover-lobby-deck')?.addEventListener('click',()=>{const code=room;returnToLobby();$('room-code').value=code;});
   const board = $('board');
   board.querySelectorAll(':scope > .player-field').forEach(field=>field.remove());
@@ -677,7 +697,11 @@ function combatAction(card, zone) {
   }
   if(game.phase!=='Combat'||zone==='hand'&&handAttackRestriction(game,card))return null;
   const power = attackPower(card, zone);
-  return power ? {label:'Use ' + power.label.toLowerCase(),preview:game.attackPreviews?.[card.uid],reason:game.players[seat].cardPowers?.[card.uid]?.attackReason||'', action:{type:'attack', from:zone, uid:card.uid, previousUse:card.lastCombatUse || 0}} : null;
+  if (!power) return null;
+  const plan = game.players[seat].cardPowers?.[card.uid], preview = game.attackPreviews?.[card.uid];
+  const label = plan?.repeats ? 'Use ' + card.name + ' again' : 'Use ' + power.label.toLowerCase();
+  const reason = plan?.attackReason || (plan?.repeats && !preview ? 'This attack is unavailable.' : '');
+  return {label, preview, reason, action:{type:'attack', from:zone, uid:card.uid, previousUse:card.lastCombatUse || 0}};
 }
 function renderTableCardActions(owner, zone, card) {
   const player = game.players[owner];
@@ -760,9 +784,10 @@ function renderInspector() {
   const locked = game.players[owner].finalPhysicalUsed;
   const plan = mine && !locked && game.status === 'playing' ? cardPlayPlan(c) : null;
   const handRestriction = zone === 'hand' ? handAttackRestriction(game,c) : '';
-  const quick = !handRestriction && !game.pendingAttack && plan && (zone === 'hand' || plan.resolve && ['noncombat','combat'].includes(zone));
+  const repeat = zone === 'combat' && game.players[owner].cardPowers?.[c.uid]?.repeats;
+  const quick = !repeat && !handRestriction && !game.pendingAttack && plan && (zone === 'hand' || plan.resolve && ['noncombat','combat'].includes(zone));
   const target = zone === 'hand' ? plan?.to : plan?.afterUse;
-  const mastery = mine && !locked && isCurrent && !combat ? game.players[owner].cardPowers?.[c.uid] : null;
+  const mastery = mine && !locked && isCurrent && !combat && !repeat ? game.players[owner].cardPowers?.[c.uid] : null;
   if (level) dialog.ariaLabel = c.name + ', Level ' + level + ' of ' + stack.length;
   const showDetails = !source || (zone !== 'mp' && zone !== 'allies');
   const details = showDetails ? `<span class="eyebrow">${esc(labels[zone])}${level ? ` · Level ${level}` : ''}</span><h2 id="inspect-name">${esc(hidden ? 'Face-down card' : c.name)}</h2><p class="inspect-meta">${esc(hidden ? 'Hidden card' : c.id)}${c.rested && !hidden ? ' · Used' : ''}${mine && c.faceDown ? ' · Face down' : ''}</p>` : '';
@@ -1097,13 +1122,13 @@ async function savedArenaDecks() {
   }
 }
 function validatedDeck(deck) {
-  const scratch = newGame(); addPlayer(scratch, 'validate', 'Player'); act(scratch, 0, {type:'load',deck});
+  parseDeck(deck);
   return deck;
 }
 function selectedLobbyDeck() {
   const key=$('lobby-deck').value;
   if(!key)return null;
-  if(key==='@practice')return validatedDeck({...demo(),name:'Practice Deck'});
+  if(key==='@practice')return validatedDeck({name:'Practice Deck',...demo()});
   if(key==='@imported') {
     if(!lobbyDeck)throw Error('Import your deck again before starting.');
     return validatedDeck(lobbyDeck);
@@ -1121,7 +1146,8 @@ function selectedComputerDeck() {
   const select=$('computer-deck'), hint=$('computer-deck-status');
   try {
     const useDefault=select.value==='@practice';
-    const deck=useDefault ? playtestDeck(true) : savedLobbyDeck(select.value);
+    const deck=useDefault ? (lobbyFormat()==='gt'?gtPracticeDeck(true):playtestDeck(true)) : savedLobbyDeck(select.value);
+    validateFormat(parseDeck(deck),lobbyFormat());
     select.removeAttribute('aria-invalid');
     if (useDefault) {
       hint.textContent=lobbyDecks.length ? 'Choose a deck from My Decks to play against.' : 'Save a deck in Deck Builder to play against it here.';
@@ -1138,7 +1164,7 @@ function selectedComputerDeck() {
 }
 function refreshComputerDecks(previous) {
   const select=$('computer-deck');
-  select.replaceChildren(new Option('Vegeta · Practice Deck','@practice'));
+  select.replaceChildren(new Option(lobbyFormat()==='gt'?'Baby · GT Practice Deck':'Vegeta · Practice Deck','@practice'));
   if (lobbyDecks.length) {
     const group=document.createElement('optgroup');
     group.label='My Decks';
@@ -1148,6 +1174,16 @@ function refreshComputerDecks(previous) {
   select.value=previous;
   selectedComputerDeck();
 }
+function refreshFormat() {
+  const format=lobbyFormat();
+  $('format-description').textContent=formats[format].detail;
+  const sample=$('lobby-deck').querySelector('option[value="@practice"]');
+  if(sample)sample.textContent=format==='gt'?'Trunks · GT Practice Deck':'Practice Deck';
+  refreshComputerDecks($('computer-deck').value);
+  if ($('lobby-deck').value!=='@practice') $('lobby-deck').onchange?.();
+}
+$('arena-format').onchange=refreshFormat;
+refreshFormat();
 $('computer-deck').onchange=selectedComputerDeck;
 async function refreshLobbyDecks() {
   const request=++lobbyDeckRequest, select=$('lobby-deck');
@@ -1157,7 +1193,7 @@ async function refreshLobbyDecks() {
     const previous=select.value;
     lobbyDecks=decks;
     refreshComputerDecks($('computer-deck').value);
-    select.replaceChildren(new Option('Choose a deck…',''),new Option('Practice Deck','@practice'));
+    select.replaceChildren(new Option('Choose a deck…',''),new Option(lobbyFormat()==='gt'?'Trunks · GT Practice Deck':'Practice Deck','@practice'));
     for(const deck of decks)select.add(new Option(deck.name||'Untitled deck',deck.id));
     if(lobbyDeck)select.add(new Option(lobbyDeck.name||'Imported deck','@imported'));
     if(previous && [...select.options].some(o=>o.value===previous))select.value=previous;
@@ -1170,6 +1206,7 @@ async function refreshLobbyDecks() {
 $('lobby-deck').onchange=()=>{
   try {
     const deck=selectedLobbyDeck();
+    if(deck) validateFormat(parseDeck(deck),lobbyFormat());
     $('lobby-deck-status').textContent=deck?'Selected: '+(deck.name||'Imported deck'):'Choose your deck before joining.';
   } catch(e) { $('lobby-deck-status').textContent=e.message; }
 };
@@ -1199,7 +1236,7 @@ $('close-deck').onclick = () => $('deck-dialog').close();
 $('close-pile').onclick = () => $('pile-dialog').close();
 $('pile-dialog').addEventListener('close', () => { openPile = null; });
 $('save-deck').onclick = () => { localStorage.setItem('score-deck', JSON.stringify({ leader: $('mp-ids').value, mastery:$('mastery-id').value, sensei:$('sensei-id').value, tokui:$('tokui').value, text: $('deck-text').value })); toast('Deck draft saved in this browser.'); };
-$('demo-deck').onclick = () => { const deck = demo(); $('deck-text').value = JSON.stringify(deck, null, 2); $('mp-ids').value = deck.personalities.map(c=>c.id).join(', '); $('mastery-id').value = deck.mastery.id; $('sensei-id').value = deck.sensei.id; $('tokui').value = deck.tokui || ''; };
+$('demo-deck').onclick = () => { const deck = demo(); $('deck-text').value = JSON.stringify(deck, null, 2); $('mp-ids').value = deck.personalities.map(c=>c.id).join(', '); $('mastery-id').value = deck.mastery?.id || ''; $('sensei-id').value = deck.sensei?.id || ''; $('tokui').value = deck.tokui || ''; };
 function deckInput() {
   const text = $('deck-text').value.trim(); if (text.startsWith('{')) return JSON.parse(text);
   const cards = text.split(/\r?\n/).filter(l => l.trim() && !l.trim().startsWith('#')).map(line => {
@@ -1218,7 +1255,7 @@ $('deck-form').onsubmit = e => {
       const select=$('lobby-deck');
       for(const option of [...select.options])if(option.value==='@imported')option.remove();
       select.add(new Option(deck.name||'Imported deck','@imported')); select.value='@imported';
-      $('lobby-deck-status').textContent='Selected: '+(deck.name||'Imported deck');
+      select.onchange();
     } else if(!send({type:'load',deck}))return;
     $('deck-dialog').close();
   } catch (e) { $('deck-error').textContent = e.message; }
@@ -1229,7 +1266,10 @@ try { $('name').value = localStorage.getItem('score-name') || ''; const draft = 
 // Failed image URLs leave the readable card name and ID available.
 document.addEventListener('error', e => { if (e.target.tagName === 'IMG') { e.target.hidden = true; e.target.parentElement.classList.remove('has-image'); } }, true);
 
-document.addEventListener('change', e => { if(e.target.id==='alignment-choice')send({type:'alignment',alignment:e.target.value}); });
+document.addEventListener('change', e => {
+  if(e.target.id==='alignment-choice')send({type:'alignment',alignment:e.target.value});
+  if(e.target.id==='advancement-choice')send({type:'advancement',value:e.target.value});
+});
 
 $('close-card-zoom').onclick=()=>$('card-zoom').close();
 $('card-zoom').addEventListener('keydown', event => {

@@ -21,6 +21,83 @@ async function clients(browser,baseURL,configure){
  }
  return {game,pages,errors,broadcast,close:()=>Promise.all(pages.map(p=>p.close()))};
 }
+test('Supreme West Kai caps her shuffle at five across searches, then finishes the level 3 effect',async({browser,baseURL})=>{
+ const disk=card('frieza-005-red-energy-disk');
+ const run=await clients(browser,baseURL,g=>{
+  g.phase='Declare';g.turn=1;
+  const p=g.players[1];
+  p.level=3;p.personalities[2]=card('cosmic-anthology-ca3-supreme-west-kai');
+  p.zones.discard=[...Array.from({length:7},()=>card('saiyan-006-red-lunge-punch')),card('frieza-p9-red-blocking-hand'),disk];
+ });
+ const [opponent,owner]=run.pages;
+ const panel=owner.locator('#power-response'),boxes=panel.getByRole('checkbox');
+ const search=panel.getByRole('searchbox'),shuffle=panel.getByRole('button',{name:'Shuffle',exact:true});
+ try {
+  await owner.getByRole('button',{name:'Enter Combat',exact:true}).click();
+  await expect(panel).toContainText('Supreme West Kai');
+  await expect(opponent.locator('#power-response')).toContainText('Waiting for Bob');
+  await expect(opponent.locator('#power-response input')).toHaveCount(0);
+  await expect(boxes).toHaveCount(9);
+  for(let i=0;i<5;i++)await boxes.nth(i).check();
+  await expect(boxes.nth(5)).toBeDisabled();
+  await expect(shuffle).toBeEnabled();
+  await search.fill('Energy Disk');
+  await expect(boxes).toHaveCount(1);
+  await expect(boxes).toBeDisabled();
+  await search.clear();
+  await boxes.first().uncheck();
+  await search.fill('Energy Disk');
+  await boxes.check();
+  await search.clear();
+  await expect(panel.locator('input:checked')).toHaveCount(5);
+  await expect(shuffle).toBeInViewport({ratio:0.95});
+  await shuffle.click();
+  const top=panel.getByRole('button',{name:'Take the top card',exact:true});
+  await expect(top).toBeVisible();
+  const zones=run.game.players[1].zones;
+  expect(zones.deck).toHaveLength(45);
+  expect(zones.deck.some(c=>c.id===disk.id)).toBe(true);
+  expect(zones.discard).toHaveLength(4);
+  await top.click();
+  for(const page of run.pages)await expect(page.locator('#power-response')).toBeHidden();
+  expect(run.game.players[1].zones.hand[0].id).toBe('frieza-p9-red-blocking-hand');
+  expect(run.errors).toEqual([]);
+ }finally{await run.close();}
+});
+
+test('Supreme West Kai can clear a single discard and only the attacker can call even or odd',async({browser,baseURL})=>{
+ const run=await clients(browser,baseURL,g=>{
+  g.phase='Declare';g.turn=0;
+  g.players[0].zones.hand=[card('saiyan-006-red-lunge-punch')];
+  g.players[1].personalities[0]=card('cosmic-anthology-ca1-supreme-west-kai');
+  g.players[1].zones.discard=[card('frieza-005-red-energy-disk')];
+ });
+ const [attacker,defender]=run.pages;
+ const choice=attacker.locator('#power-response'),panel=defender.locator('#power-response');
+ try {
+  await attacker.getByRole('button',{name:'Enter Combat',exact:true}).click();
+  const only=panel.getByRole('checkbox');
+  await only.check();
+  await expect(panel.getByRole('button',{name:'Shuffle',exact:true})).toBeEnabled();
+  await only.uncheck();
+  await panel.getByRole('button',{name:'Skip',exact:true}).click();
+  await expect(panel).toBeHidden();
+  expect(run.game.players[1].zones.discard).toHaveLength(1);
+  expect(run.game.lastShuffle).toBeUndefined();
+  await attacker.locator('#hand .can-attack').press('Shift+Enter');
+  await expect(choice.getByRole('button',{name:'Odd',exact:true})).toBeEnabled();
+  await expect(panel).toContainText('Waiting for Alice');
+  await expect(panel.locator('button')).toHaveCount(0);
+  await expect(defender.locator('#combat-response')).toBeHidden();
+  await choice.getByRole('button',{name:'Even',exact:true}).click();
+  for(const page of run.pages)await expect(page.locator('#power-response')).toBeHidden();
+  expect(run.game.players[1].zones.removed).toHaveLength(1);
+  expect(run.game.lastDamage.blocked).toBe(false); // The deck contains Red Lunge Punch, #006.
+  expect(run.game.pendingAttack).toBeUndefined();
+  expect(run.errors).toEqual([]);
+ }finally{await run.close();}
+});
+
 test('mobile Weaponsmaster entry and Swordplay searches stay private and complete before defense',async({browser,baseURL})=>{
  const run=await clients(browser,baseURL,g=>{
   g.phase='Declare';g.turn=1;g.combatDeclared=false;

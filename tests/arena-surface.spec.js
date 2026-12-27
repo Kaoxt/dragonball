@@ -576,3 +576,32 @@ test('compact lobby commands, striped player panels and Arena controls at '+view
  await full.click();await expect(full).toHaveAttribute('aria-pressed','true');
  await full.click();await expect(full).toHaveAttribute('aria-pressed','false');
 });
+
+test('Expanded draw on a phone lets the player inspect and swap cards before drawing once',async({page})=>{
+  await page.setViewportSize({width:320,height:568});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/arena/');
+  await page.selectOption('#arena-format','expanded');
+  await page.locator('#practice').click();
+  await expect(page.locator('.setup-format')).toHaveText('Expanded');
+  await page.locator('#start-practice-match').click();
+  const tiles=page.locator('.draw-order button');
+  await expect(tiles).toHaveCount(6,{timeout:10000});
+  const state=()=>page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players[0].zones);
+  const zones=await state();
+  expect(zones.hand).toHaveLength(0);
+  const deck=zones.deck.map(c=>c.uid);
+  const first=tiles.first();
+  await expect(first).toHaveCSS('border-radius','6px');
+  await first.click();
+  await page.getByRole('button',{name:'View card',exact:true}).click();
+  await expect(page.locator('.draw-card-preview')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await tiles.nth(4).click();
+  await page.getByRole('button',{name:'Draw 3',exact:true}).click();
+  await expect(page.locator('#turn-bar .phase-name')).toHaveText('Planning');
+  const after=await state();
+  [deck[0],deck[4]]=[deck[4],deck[0]];
+  expect(after.hand.map(c=>c.uid)).toEqual(deck.slice(0,3));
+  expect(after.deck.map(c=>c.uid)).toEqual(deck.slice(3));
+});
