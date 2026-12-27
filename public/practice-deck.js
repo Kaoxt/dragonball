@@ -50,3 +50,23 @@ export function playtestDeck(opponent = false) {
       lookup('trunks-025-namek-dragon-ball-1'), lookup('saiyan-128-red-knee-pick-drill')]
   };
 }
+
+// Both GT practice stacks and every Life Deck card are GT printings.
+const gtPracticeCards = [
+  'baby-009-orange-close-guard','baby-013-black-agile-reaction','baby-020-black-laser-beams',
+  'baby-029-blue-distorted-knee','baby-030-blue-double-barrel','baby-043-flying-blades',
+  'baby-057-orange-revealing-attack','baby-061-orange-stomach-slam','baby-067-red-blindside',
+  'baby-070-red-earth-shatter','baby-077-red-strength-squeeze','baby-078-red-surprise-launch',
+  'baby-081-saiyan-braced-resistance','baby-089-saiyan-sole-stop','baby-090-saiyan-space-nova',
+  'baby-091-saiyan-stomp','lost-episodes-141-saiyan-catch'
+];
+export function gtPracticeDeck(opponent = false) {
+  const stack = opponent ? ['baby-254-baby','baby-255-baby','baby-256-baby']
+    : ['baby-272-trunks','baby-273-trunks-the-scientific','baby-274-trunks-super-saiyan'];
+  return {
+    name:opponent ? 'Baby · GT Practice Deck' : 'Trunks · GT Practice Deck',
+    alignment:opponent ? 'villain' : 'hero', advancement:'discard',
+    personalities:stack.map(lookup),
+    cards:gtPracticeCards.map(id => ({...lookup(id), qty:3}))
+  };
+}

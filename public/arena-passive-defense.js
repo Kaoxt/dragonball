@@ -1,7 +1,7 @@
-import {cardName, cardRules, defenseShieldRule} from './card-rules.js?v=20261221-final-physical';
+import {cardName, cardRules, defenseShieldRule} from './card-rules.js?v=20261227-arena-formats';
 import {personalityCharacter} from './cards/personality-identity.js';
-import {setupUseCost} from './card-effects.js?v=20261221-final-physical';
-import {controlledPersonality, gainStages, moveForPower} from './table-powers.js?v=20261221-final-physical';
+import {setupUseCost,personalityPowersDisabled} from './card-effects.js?v=20261227-arena-formats';
+import {controlledPersonality, gainStages, moveForPower} from './table-powers.js?v=20261227-arena-formats';
 
 // Called after the defender's response and its secondary effects, before damage.
 export function passiveDefense(g, attack, traits) {
@@ -21,6 +21,7 @@ export function passiveDefense(g, attack, traits) {
   let stages = ally ? actor.stages : p.stages;
   const options = [];
   for (const [zone, cards] of [[ally ? 'allies' : 'mp', [actor]], ['drills', p.zones.drills], ['noncombat', p.zones.noncombat]]) {
+    if ((zone==='mp'||zone==='allies') && personalityPowersDisabled(g,seat)) continue;
     for (const card of cards) {
       if (!active(card)) continue;
       const match = cardRules(card).match(defenseShieldRule);

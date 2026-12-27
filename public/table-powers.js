@@ -1,12 +1,13 @@
-import {cardRules} from './card-rules.js?v=20261224-defense-powers';
+import {cardRules} from './card-rules.js?v=20261227-arena-formats';
 import {requiresFusion} from './decks/eligibility.js';
-import {runCardEffectJob, afterCardAttack, recordEffectDeckLoss, captureDragonBall, cardPurBonus, ballEffect, queueCardEffects} from './card-effects.js?v=20261226-power-reveal';
+import {runCardEffectJob, afterCardAttack, recordEffectDeckLoss, captureDragonBall, cardPurBonus, ballEffect, queueCardEffects} from './card-effects.js?v=20261227-arena-formats';
 import {
   catalog
 } from './cards/catalog.js';
 import {
   personalityCharacter,
-  personalityMetadata
+  personalityMetadata,
+  samePersonalityCharacter
 } from './cards/personality-identity.js';
 import {
   powerChart
@@ -47,7 +48,7 @@ const privateZones = new Set(['deck', 'hand', 'senseiDeck']);
 export const protectedDrills = (g, seat) => has(g, seat, 'majin-buu-131-freestyle-mastery');
 export const discardDestination = (g, seat, c) => has(g, seat, 'majin-buu-139-namekian-style-mastery') &&
   style(c) !== 'Namekian' ? 'removed' : 'discard';
-export const cannotWinByAnger = (g, seat) => ['majin-buu-146-saiyan-style-mastery',
+export const cannotWinByAnger = (g, seat) => g.players[seat].advancement==='discard' || ['majin-buu-146-saiyan-style-mastery',
   'baby-239-saiyan-supreme-mastery'
 ].includes(activeMastery(g, seat)) || activeSensei(g, seat) === 'kid-buu-102-goku-sensei' || !!readState(g
   .players[seat]).noMppv;
@@ -187,7 +188,7 @@ export function levelUp(g, job, seat, {
 } = {}) {
   const p = g.players[seat],
     before = p.level;
-  if (gt) state(p).noMppv = true;
+  if (gt || (!anger && data(job.source).game==='Dragon Ball GT')) state(p).noMppv = true;
   p.level = Math.min(p.personalities.length, p.level + 1);
   p.stages = maximum(mp(p));
   p.power = null;
@@ -271,6 +272,7 @@ export function choose(g, job, key, prompt, options, {
   seat = job.owner,
   distinctNames = false,
   ordered = false,
+  shuffle = false,
   ruling = false
 } = {}) {
   job.answers ||= {};
@@ -291,6 +293,7 @@ export function choose(g, job, key, prompt, options, {
     seat,
     distinctNames,
     ordered,
+    ...(shuffle ? {shuffle:true} : {}),
     ruling
   };
   return null;
@@ -507,9 +510,11 @@ export function publicPowerChoice(g, seat) {
       max: q.max,
       options: q.options,
       distinctNames: q.distinctNames,
+      ...(q.shuffle ? {shuffle:true} : {}),
+      ...(q.job.key==='draw-order'?{drawOrder:true}:{}),
       ...(q.ordered?{ordered:true}:{})
     } : {
-      prompt: 'Waiting for ' + g.players[q.seat].name + ' to resolve this power.'
+      prompt: 'Waiting for ' + g.players[q.seat].name + (q.job.key==='draw-order' ? ' to arrange their draw.' : ' to resolve this power.')
     })
   };
 }
@@ -1407,6 +1412,17 @@ export function recordBanishedDamage(g, attack, count) {
     count: (old?.turn === g.turnNumber ? old.count : 0) + count
   };
 }
+export function queueEntryMastery(g, seat) {
+  const entry = tablePowerRegistry[activeMastery(g, seat)]?.actions.find(a => a.when === 'entry');
+  if (entry) enqueuePower(g, {
+    key: entry.key,
+    owner: seat,
+    source: source(g, seat),
+    limit: entry.limit,
+    confirm: true,
+    optional: ['namekian-trunks', 'red-cell', 'freestyle-buu'].includes(entry.key)
+  });
+}
 export function phasePowerTriggers(g, previous) {
   if (g.phase === 'Combat' && previous !== 'Combat') {
     g.combatId = (g.combatId || 0) + 1;
@@ -1414,17 +1430,6 @@ export function phasePowerTriggers(g, previous) {
     g.combatSequence = 0;
     g.combatStarted = false;
     g.combatPasses = 0;
-    for (const seat of [g.turn, 1 - g.turn]) {
-      const entry = tablePowerRegistry[activeMastery(g, seat)]?.actions.find(a => a.when === 'entry');
-      if (entry) enqueuePower(g, {
-        key: entry.key,
-        owner: seat,
-        source: source(g, seat),
-        limit: entry.limit,
-        confirm: true,
-        optional: ['namekian-trunks', 'red-cell', 'freestyle-buu'].includes(entry.key)
-      });
-    }
   }
   if (g.phase === 'Rejuvenation' && previous !== 'Rejuvenation' && has(g, g.turn,
       'baby-188-black-energetic-mastery')) enqueuePower(g, {
@@ -1524,6 +1529,13 @@ export function validateTablePlay(g, seat, c, to, {extraLevel=0,supremeKai=false
     const level = personalityMetadata(c).level || 1;
     require(level <= p.level+extraLevel || supremeKai || has(g, seat, 'baby-220-orange-aura-mastery'),
       'This Ally is above your MP’s level.');
+    if (g.format) require(!samePersonalityCharacter(c, mp(g.players[1-seat])),
+      'An Ally cannot match the opponent’s Main Personality.');
+    if (g.format === 'z' && !/^(?:saibaimen|cell jr\.)/.test(personalityCharacter(c))) {
+      require(!g.players[1-seat].zones.allies.some(a =>
+        samePersonalityCharacter(a,c) && personalityMetadata(a).level === level),
+      'Your opponent already has this Ally at that level.');
+    }
     require(personalityCharacter(c) !== personalityCharacter(mp(p)) && !p.zones.allies.some(a =>
       personalityCharacter(a) === personalityCharacter(c)), 'This Personality is already in play.');
   }

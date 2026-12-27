@@ -1,9 +1,9 @@
 import {catalog} from './cards/catalog.js';
-import {cardPlayPlan, attackPower, defensePower, combatZones, combatCardsIn} from './card-play.js?v=20261224-defense-powers';
-import {compileCard} from './card-rules.js?v=20261224-defense-powers';
-import {attackPhasePlacement, canPlaceInAttackPhase, validateCardUse, validateCardPlacement, setupUseCost, cardPowerPlan, allyControlPlan} from './card-effects.js?v=20261224-defense-powers';
-import {powerPlan, validateTablePlay, tableAttackRestrictions, controlledPersonality, attackStageCost, blackFocusedDefense} from './table-powers.js?v=20261224-defense-powers';
-import {damageTraits, sameDragonBall} from './attack-damage.js?v=20261224-defense-powers';
+import {cardPlayPlan, attackPower, defensePower, combatZones, combatCardsIn} from './card-play.js?v=20261227-arena-formats';
+import {compileCard} from './card-rules.js?v=20261227-arena-formats';
+import {attackPhasePlacement, canPlaceInAttackPhase, validateCardUse, validateCardPlacement, setupUseCost, cardPowerPlan, allyControlPlan} from './card-effects.js?v=20261227-arena-formats';
+import {powerPlan, validateTablePlay, tableAttackRestrictions, controlledPersonality, attackStageCost, blackFocusedDefense} from './table-powers.js?v=20261227-arena-formats';
+import {damageTraits, sameDragonBall} from './attack-damage.js?v=20261227-arena-formats';
 const byId = new Map(catalog.map(c => [c.id,c]));
 const attempt = check => { try { return check() !== false; } catch { return false; } };
 

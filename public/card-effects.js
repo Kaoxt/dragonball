@@ -1,9 +1,10 @@
-import { cardData, cardRules, cardName, compileCard, defenseShieldRule } from './card-rules.js?v=20261224-defense-powers';
-import { attackPower, cardPlayPlan, handAttackRestriction } from './card-play.js?v=20261224-defense-powers';
+import {gtRules} from './arena-formats.js?v=20261227-arena-formats';
+import { cardData, cardRules, cardName, compileCard, defenseShieldRule, playerCondition, isMajinPersonality } from './card-rules.js?v=20261227-arena-formats';
+import { attackPower, cardPlayPlan, handAttackRestriction } from './card-play.js?v=20261227-arena-formats';
 import { catalog } from './cards/catalog.js';
 import { personalityMetadata, personalityCharacter } from './cards/personality-identity.js';
 import {dragonBallEffects, dragonBallKey} from './dragon-ball-effects.js';
-import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, drainPowers, controlledPersonality, validDrills, protectedDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261226-power-reveal';
+import { activeMastery, activeSensei, opposingDiscardCount, concealedMaskedAttack, choose, pick, cardOptions, event, note, once, drawCards, shuffle, gainStages, levelUp, changeAnger, moveForPower, enqueuePower, queueEntryMastery, drainPowers, controlledPersonality, validDrills, protectedDrills, validateTablePlay, advanceAttackPhase } from './table-powers.js?v=20261227-arena-formats';
 const require=(ok,message)=>{if(!ok)throw new Error(message);};
 const mp=p=>p.personalities[p.level-1];
 const gohanSwordplay = 'majin-buu-065-gohan-s-swordplay-drill';
@@ -23,6 +24,8 @@ export function hasSwordOfTrunks(g,attack,card){
 }
 const state=p=>p.cardEffects||(p.cardEffects={uses:{},modifiers:[]});
 const period=(g,limit)=>limit==='game'?0:limit==='turn'?g.turnNumber:g.combatId??g.turnNumber;
+export const personalityPowersDisabled=(g,seat)=>g.phase==='Combat'&&g.players[seat]?.cardEffects?.personalityDisabled===period(g,'combat');
+const disabledPersonalityReason='Personality powers are disabled for the rest of Combat.';
 const source=(c,zone)=>({...c,zone});
 const location=(g,seat,uid)=>Object.keys(g.players[seat].zones).find(z=>g.players[seat].zones[z].some(c=>c.uid===uid));
 const find=(g,seat,zone,uid)=>zone==='mp'?g.players[seat].personalities.find(c=>c.uid===uid):g.players[seat].zones[zone]?.find(c=>c.uid===uid);
@@ -70,14 +73,14 @@ function manualChoice(g,job,key,text) {
 }
 function condition(g,seat,text) {
   const p=g.players[seat],q=g.players[1-seat], t=text.toLowerCase();let m;
+  const checkPlayers=playerCondition(t);
+  if(checkPlayers)return checkPlayers(p,q,controlledPersonality(g,seat));
   if((m=t.match(/^your (?:main personality|mp) is (piccolo or nail|piccolo|nail|goku|gohan|vegeta|cell|majin buu)$/)))return m[1].split(' or ').some(n=>personalityCharacter(mp(p)).startsWith(n));
-  if(t==='named:majin')return /^(?:majin |dabura|pui pui|yakon|yamu|spopovitch)/.test(personalityCharacter(controlledPersonality(g,seat)));
+  if(t==='named:majin')return isMajinPersonality(controlledPersonality(g,seat));
   if(t.startsWith('named:'))return t.slice(6).split(' and ').some(n=>personalityCharacter(controlledPersonality(g,seat)).startsWith(n));
   if(t==='saiyanheritage')return /^(?:goku|gohan|vegeta|nappa|raditz|trunks|future gohan|goten|kid trunks|majin vegeta|broly|paragus|cell|turles|bardock|baby gohan|baby goten|baby vegeta|bulla|pan|mighty mask|gogeta|vegito|gotenks|den-goku|hercule-goku|cell jr)(?:[ .,-]|$)/.test(personalityCharacter(controlledPersonality(g,seat)));
   if(t==='namekianheritage')return /^(?:piccolo|nail|cell|lord slug|dende|guru|cell jr)(?:[ .,-]|$)/.test(personalityCharacter(controlledPersonality(g,seat)));
   if(t==='hero'||t==='villain'){const alignment=p.alignment||cardData(mp(p)).alignment;return alignment?alignment.toLowerCase()===t:null;}
-  if(/^you (?:have |declared )?(?:a )?tokui[- ]waza$/.test(t))return !!p.tokui;
-  if(t==='you declared a red tokui-waza')return p.tokui==='Red';
   if(t==='your discard pile has more cards than theirs')return p.zones.discard.length>q.zones.discard.length;
   if(t==='used by vegeta or majin vegeta')return ['vegeta','majin vegeta'].includes(personalityCharacter(controlledPersonality(g,seat)));
   if(t==='trunks or kid trunks uses this')return ['trunks','kid trunks'].includes(personalityCharacter(controlledPersonality(g,seat)));
@@ -85,7 +88,6 @@ function condition(g,seat,text) {
   if((m=t.match(/^you control (\d+) or fewer dragon balls$/)))return p.zones.dragonballs.length<=Number(m[1]);
   if((m=t.match(/^your opponent has (\d+) or (fewer|more) cards in (?:their|his|her) (hand|life deck)$/)))return m[2]==='fewer'?q.zones[m[3]==='hand'?'hand':'deck'].length<=Number(m[1]):q.zones[m[3]==='hand'?'hand':'deck'].length>=Number(m[1]);
   if((m=t.match(/^you (?:have|control) at least (\d+) (dragon balls|(?:black|blue|red|orange|saiyan|namekian) setups)(?: in play)?$/))){const cards=m[2]==='dragon balls'?p.zones.dragonballs:p.zones.noncombat.filter(c=>cardData(c).style?.toLowerCase()===m[2].split(' ')[0]);return cards.length>=Number(m[1]);}
-  if((m=t.match(/^your opponent's anger is (\d+)$/)))return q.anger===Number(m[1]);
   if(t==='your opponent has an ally in play')return q.zones.allies.length>0;
   if(t==='you have an ally in play')return p.zones.allies.length>0;
   if(t==='you have no cards in your hand')return p.zones.hand.length===0;
@@ -148,8 +150,13 @@ export function validateCardPlacement(g,seat,c){
   if(program.attachesTo&&program.attachesTo!=='mp')require(g.players[seat].zones.drills.some(d=>d.id===program.attachesTo&&!d.faceDown),'Play '+cardName({id:program.attachesTo})+' first.');
   for(const op of program.immediate.filter(x=>x.op==='require'))require(condition(g,seat,op.condition)!==false,'This card requires: '+op.text);
 }
+function useLimit(g,seat,program,use) {
+  if(!program.remain)return program.uses;
+  return use?.limit??(program.remainCondition&&!condition(g,seat,program.remainCondition)?1:1+program.remain);
+}
 export function validateCardUse(g,seat,c,zone,{defense=false,attackType='',preview=false}={}) {
   if (zone === 'mastery') require(activeMastery(g,seat), 'This Mastery is currently disabled by a card effect.');
+  if (zone==='mp'||zone==='allies') require(!personalityPowersDisabled(g,seat),disabledPersonalityReason);
   const p=g.players[seat], program=compileCard(c);
   if (!defense && zone === 'hand') {
     const restriction = handAttackRestriction(g,c);
@@ -161,8 +168,8 @@ export function validateCardUse(g,seat,c,zone,{defense=false,attackType='',previ
   for(const op of program.immediate.filter(x=>x.op==='require'))require(condition(g,seat,op.condition)!==false,'This card requires: '+op.text);
   if(['mp','allies','drills'].includes(zone)||zone==='combat'&&program.remain) {
     require(c.blankTurn !== g.turnNumber, 'This power is disabled for the rest of the turn.');
-    const u=p.cardEffects?.uses?.[c.uid];
-    require(!u||u.period!==period(g,program.limit)||u.count<(program.remain?program.remain+1:program.uses),'This power has already been used '+(program.uses===1?'once':program.uses+' times')+' this '+program.limit+'.');
+    const u=p.cardEffects?.uses?.[c.uid],limit=useLimit(g,seat,program,u);
+    require(!u||u.period!==period(g,program.limit)||u.count<limit,'This power has already been used '+(limit===1?'once':limit+' times')+' this '+program.limit+'.');
     if(zone==='mp')require(c.uid===mp(p).uid&&controlledPersonality(g,seat).uid===c.uid,'Use the Personality currently controlling Combat.');
     if(zone==='allies') {
       if(controlledPersonality(g,seat).uid!==c.uid) {
@@ -179,17 +186,25 @@ export function markCardUse(g,seat,c,zone) {
   const p=g.players[seat],program=compileCard(c),s=state(p),n=period(g,program.limit),old=s.uses[c.uid];
   paySetupCost(g,{owner:seat,source:source(c,zone)},setupUseCost(g,seat,c,zone));
   s.uses[c.uid]={period:n,count:old?.period===n?old.count+1:1};
+  // A change of performer or board later in Combat cannot revoke an extra use.
+  if(program.remainCondition)s.uses[c.uid].limit=useLimit(g,seat,program,old?.period===n?old:null);
   s.actedSequence=g.combatSequence;c.lastPowerVersion=g.version+1;
 }
 export function cardPowerPlan(g,seat,c,zone) {
-  if(!c||c.faceDown||!['mp','allies','noncombat','drills','dragonballs'].includes(zone))return null;
+  if(!c||c.faceDown||!['mp','allies','noncombat','drills','dragonballs','combat'].includes(zone))return null;
   const program=compileCard(c),actions=[];
   const active=program.immediate.some(op=>op.op!=='require')&&zone!=='dragonballs';
   let reason='';
   if(g.status!=='playing')reason='Available after setup.';
   else if(g.pendingPower||g.pendingAttack)reason='Finish the current attack or card effect first.';
   else if(g.phase!=='Combat'||(g.combatActor??g.turn)!==seat)reason='Use during your Attack Phase.';
+  else if((zone==='mp'||zone==='allies')&&personalityPowersDisabled(g,seat))reason=disabledPersonalityReason;
   const u=g.players[seat].cardEffects?.uses?.[c.uid];
+  if(zone==='combat'){
+    if(!program.remain||u?.period!==period(g,program.limit)||!attackPower(c,zone))return null;
+    const repeats=useLimit(g,seat,program,u)-u.count;
+    return repeats>0?{actions:[],repeats,attackReason:reason}:null;
+  }
   if(!reason&&['mp','allies','drills'].includes(zone)&&u?.period===period(g,program.limit)&&u.count>=program.uses)reason='Already used this '+program.limit+'.';
   if(!reason)reason=setupCostReason(g,seat,setupUseCost(g,seat,c,zone));
   if(!reason&&program.immediate.some(op=>op.cost&&op.from==='table'&&targetsForMove(g,{owner:seat,source:c},op).length<op.amount))
@@ -232,6 +247,7 @@ export function queueCardEffects(g,owner,c,zone,phase='immediate',context={}) {
     const swordplay=swordAttack(g,g.pendingAttack,c)&&activeDrills(g,owner,gohanSwordplay).length>0;
     if(program.hit.length&&(nextRed||earlyAnger||swordplay))
       ops.push({op:'hitTiming',nextRed,earlyAnger,swordplay});
+    queueWestKaiDefense(g,owner,c,zone,ops);
   }
   if(context.optional&&!ops.length)return;
   if(context.optional)ops.unshift(...structuredClone(program.immediate.filter(x=>x.op==='require')));
@@ -244,7 +260,61 @@ export function queueCardEffects(g,owner,c,zone,phase='immediate',context={}) {
   if(phase==='immediate'&&(context.attack||context.consume||context.cleanup))queueNamedUse(g,owner,c);
 }
 
+// Expanded CRD, Special Personality Rules. This is mandatory whenever
+// Supreme West Kai is the MP, independently of her printed entry power.
+// Pay costs before the call and resolve secondary effects after it.
+const declarationCost = op => op.cost || ['require','fixedLifeCost','lifeCost','empower'].includes(op.op);
+export function queueWestKaiDefense(g,attacker,c,zone,ops=[]) {
+  const owner=1-attacker, kai=mp(g.players[owner]);
+  if(cardName(kai)!=='Supreme West Kai')return;
+  const costs=ops.filter(declarationCost);
+  if(costs.length){
+    ops.splice(0,ops.length,...ops.filter(op=>!declarationCost(op)));
+    enqueuePower(g,{kind:'cardEffect',owner:attacker,source:source(c,zone),ops:costs});
+  }
+  enqueuePower(g,{kind:'cardEffect',owner,source:source(kai,'mp'),ops:[{op:'westKai'}],
+    context:{attackVersion:g.pendingAttack.version}});
+}
+
+function westKaiDefense(g,job) {
+  const seat=job.owner,p=g.players[seat],attack=g.pendingAttack;
+  require(attack?.version===job.context.attackVersion && attack.owner===1-seat,'This attack changed.');
+  const pure=!p.finalPhysicalUsed&&p.zones.hand.find(c=>c.id==='movie-8-broly-the-legendary-super-saiyan-024-pure-defense');
+  if(pure&&!job.done.pure){
+    const use=choose(g,job,'pure','Play Pure Defense before your opponent calls Even or Odd?',[
+      {value:'yes',label:'Play Pure Defense'},{value:'no',label:'Skip'}]);
+    if(use===null)return false;
+    once(job,'pure',()=>{
+      if(use[0]==='yes'){
+        moveForPower(g,job,seat,'hand','discard',pure);
+        attack.pureDefense=true;
+        note(g,job,'Played Pure Defense. Secondary effects become HIT effects.');
+        drawCards(g,job,seat,1);
+      }
+    });
+  }
+  const options=[{value:'even',label:'Even'},{value:'odd',label:'Odd'}];
+  const call=choose(g,job,'westKaiParity','Call Even or Odd for the number on the top card of your opponent’s Life Deck.',options,{seat:attack.owner});
+  if(call===null)return false;
+  once(job,'banish',()=>{
+    const card=p.zones.deck[0];
+    job.context.number=cardData(card).number;
+    moveForPower(g,job,seat,'deck','removed',card);
+    note(g,job,`${g.players[attack.owner].name} called ${call[0]}. Banished ${cardName(card)}${job.context.number!=null?' (#'+job.context.number+')':''}.`);
+  });
+  const digit=String(job.context.number).match(/\d$/);
+  // A custom card may not have a catalog number. Only ask after it is public.
+  const result=digit ? [Number(digit[0])%2?'odd':'even'] :
+    choose(g,job,'number','Is the banished card’s number even or odd?',options,{ruling:true});
+  if(result===null)return false;
+  const blocked=call[0]!==result[0]&&!attack.unstoppable;
+  note(g,job,`The number is ${result[0]}. ${blocked?'The attack is stopped.':attack.unstoppable?'The attack is unstoppable.':'The call is correct.'}`);
+  g.powerDefense={owner:seat,attackVersion:attack.version,label:cardName(job.source),westKai:true,outcome:blocked?'blocked':'effect'};
+  return true;
+}
+
 function queueNamedUse(g,owner,card){
+  if(personalityPowersDisabled(g,owner))return;
   const actor=controlledPersonality(g,owner);
   const filter=faceUp(g,actor)&&compileCard(actor).onNamedUse;
   if(!filter||card.uid===actor.uid||!matches(card,filter))return;
@@ -276,8 +346,8 @@ export function finishCardUse(g,job) {
   const zone=location(g,job.owner,job.source.uid),c=zone&&find(g,job.owner,zone,job.source.uid),plan=cardPlayPlan(c);
   if(!c||!['combat','noncombat'].includes(zone)||!plan)return;
   const program=compileCard(c);if(!plan.resolve&&!program.afterUse)return;if(plan.to==='combat'&&!program.remain&&!program.afterUse&&!job.context.forceCleanup)return;
-  const count=g.players[job.owner].cardEffects?.uses?.[c.uid]?.count||0;
-  if(!job.context.forceCleanup&&program.remain&&count<program.remain+1&&(!job.context.empowered||cardRules(c).indexOf('Remain')<job.context.empowerOffset))return;
+  const use=g.players[job.owner].cardEffects?.uses?.[c.uid];
+  if(!job.context.forceCleanup&&program.remain&&(use?.count||0)<useLimit(g,job.owner,program,use)&&(!job.context.empowered||cardRules(c).indexOf('Remain')<job.context.empowerOffset))return;
   let to=plan.afterUse;
   if(job.context.empowered&&/Banish after use/i.test(cardRules(c).slice(job.context.empowerOffset||0)))to='discard';
   const destination=program.afterUse&&!(job.context.blocked&&program.afterUse.scope==='hit')&&(!job.context.empowered||program.afterUse.index<(job.context.empowerIndex??Infinity))?program.afterUse:null;
@@ -307,7 +377,10 @@ function performMove(g,job,op,key) {
   if(op.random){const pool=[...candidates];selected=[];while(pool.length&&selected.length<op.amount)selected.push(pool.splice(Math.floor(Math.random()*pool.length),1)[0]);}
   else if(op.choose) {
     const opts=candidates.map(x=>({...cardOptions([x.c])[0],value:x.seat+':'+x.zone+':'+x.c.uid}));
-    const r=choose(g,job,key,(op.cost?'Pay the cost: ':'Choose cards: ')+(op.text||`${op.from} → ${op.to}`)+(op.ordered?' — select in order, top card first':''),opts,{min:op.optional?0:Math.min(op.amount,candidates.length),max:op.amount,seat:op.chooser==='opponent'?1-job.owner:job.owner});
+    const prompt=op.shuffle&&op.optional&&op.from==='discard'&&op.to==='deck'&&op.target==='self'&&!op.filter
+      ? `Choose up to ${op.amount} ${op.amount===1?'card':'cards'} to shuffle from your discard pile into your Life Deck.`
+      : (op.cost?'Pay the cost: ':'Choose cards: ')+(op.text||`${op.from} → ${op.to}`)+(op.ordered?' — select in order, top card first':'');
+    const r=choose(g,job,key,prompt,opts,{min:op.optional?0:Math.min(op.amount,candidates.length),max:op.amount,seat:op.chooser==='opponent'?1-job.owner:job.owner,shuffle:op.shuffle});
     if(r===null)return false;selected=r.map(v=>candidates.find(x=>x.seat+':'+x.zone+':'+x.c.uid===v)).filter(Boolean);
   } else if(op.edge) {
     const from=candidates[0]?.zone;const top=from==='deck'?op.edge==='top':op.edge==='bottom';selected=top?candidates.slice(0,op.amount):candidates.slice(-op.amount).reverse();
@@ -317,7 +390,7 @@ function performMove(g,job,op,key) {
     selected=[...selected].reverse();
   }
   for(const x of selected)moveForPower(g,job,x.seat,x.zone,op.to,x.c,{bottom:!!op.bottom});
-  if(op.shuffle)shuffle(g,job.owner);
+  if(op.shuffle&&(!op.optional||selected.length))shuffle(g,job.owner);
   return true;
 }
 function searchPlayZone(g,owner,c,op={}) {
@@ -500,6 +573,11 @@ function timeHitEffects(g,job,op){
 
 export function runCardEffectJob(g,job) {
   const p=g.players[job.owner];job.pc||=0;
+  if(!job.pc&&job.context.attack&&g.powerDefense?.westKai){
+    const attack=g.pendingAttack;
+    if(attack.pureDefense)return true;
+    if(attack.empowered)job.ops=job.ops.filter(op=>op.index===undefined||op.index<attack.empowerIndex);
+  }
   // Another entry power can discard or blank this Setup before its turn.
   if(!job.pc&&job.context.optional&&job.source.zone==='noncombat'){
     const c=find(g,job.owner,'noncombat',job.source.uid);
@@ -507,7 +585,8 @@ export function runCardEffectJob(g,job) {
   }
   while(job.pc<job.ops.length) {
     const op=job.ops[job.pc],key='op'+job.pc,seat=['opponent','opponentPerformer'].includes(op.target)?1-job.owner:job.owner;
-    if(op.op==='manual'){if(!manualChoice(g,job,key,op.text))return false;note(g,job,'Resolved printed exception on the table.');}
+    if(op.op==='westKai'){if(!westKaiDefense(g,job))return false;}
+    else if(op.op==='manual'){if(!manualChoice(g,job,key,op.text))return false;note(g,job,'Resolved printed exception on the table.');}
     else if(op.op==='optional') {
       if(op.minimumDiscard&&p.zones.discard.length<op.minimumDiscard||
           op.requiresPermanent&&!targetsForMove(g,job,op.ops[0]).length){job.pc++;continue;}
@@ -592,6 +671,31 @@ export function runCardEffectJob(g,job) {
     }
     else if(op.op==='hitTiming'||op.op==='swordplay') {
       if(!timeHitEffects(g,job,op.op==='swordplay'?{swordplay:true}:op))return false;
+    } else if(op.op==='focusAttack'){
+      const attack=g.pendingAttack;
+      if(attack?.uid===job.source.uid&&!attack.focused){
+        const drills=op.discardDrill&&!protectedDrills(g,seat)?p.zones.drills:[];
+        const choice=op.discardDrill
+          ?pick(g,job,key,'Discard a Drill to make this attack focused, or skip.',drills,{min:0})
+          :choose(g,job,key,'Make this attack focused without discarding a Drill?',[{value:'yes',label:'Focus attack'},{value:'no',label:'Skip'}]);
+        if(choice===null)return false;
+        if(op.discardDrill?choice.length:choice[0]==='yes'){
+          if(op.discardDrill)moveForPower(g,job,seat,'drills','discard',choice[0]);
+          attack.focused=true;
+          attack.label='Focused '+attack.type+' attack';
+          note(g,job,'The attack is focused.');
+        }
+      }
+    } else if(op.op==='disablePersonalityPowers'){
+      state(g.players[seat]).personalityDisabled=period(g,'combat');
+      note(g,job,g.players[seat].name+' cannot use Personality powers or constant powers this Combat.');
+    } else if(op.op==='unpreventable'){
+      // Snapshot before defense. Pure Defense can defer the secondary effects
+      // to HIT, when damage has already been applied.
+      if(g.pendingAttack?.uid===job.source.uid){
+        g.pendingAttack.unpreventable=true;
+        note(g,job,'Damage from this attack cannot be prevented.');
+      }
     } else if(op.op==='combatRule') {
       state(p)[op.rule]=period(g,'combat');
       note(g,job,op.rule==='earlyAnger'?'Anger HIT effects resolve before defense this Combat.':'Red attacks from hand gain Sword this Combat.');
@@ -606,6 +710,7 @@ export function runCardEffectJob(g,job) {
         note(g,job,'Fewer than 5 Sensei Deck cards. The next attack is unchanged.');
       }
     } else if(op.op==='branch') {
+      if(job.trigger==='entry'&&cardName(job.source)==='Supreme West Kai'&&!p.zones.discard.length)return true;
       const r=choose(g,job,key,op.text,op.options.map((x,i)=>({value:String(i),label:x.label})));if(r===null)return false;
       job.ops.splice(job.pc+1,0,...structuredClone(op.options[Number(r[0])].ops));
     } else if(op.op==='setStages') {
@@ -717,6 +822,8 @@ export function afterCardAttack(g,attack,blocked) {
   if(!blocked){queuePassiveTriggers(g,seat,'afterHit',attack);if((attack.resolution?.stages||0)+(attack.resolution?.dealt||0)>0)queuePassiveTriggers(g,1-seat,'afterDamaged',attack);}
   else queuePassiveTriggers(g,1-seat,'afterBlock',attack);
   const ops=blocked||attack.hitAsSecondary?[]:hitEffects(c,attack);
+  if(!blocked&&attack.pureDefense)ops.unshift(...structuredClone(compileCard(c).immediate.filter(op=>
+    !declarationCost(op)&&(!attack.empowered||op.index<attack.empowerIndex))));
   if (ops.length && concealedMaskedAttack(g,attack)) {
     const hit = ops.splice(0);
     ops.push({op:'optional', text:'Use this Masked attack’s HIT effect?', ops:[...hit, {
@@ -772,6 +879,7 @@ export function cardPhaseTriggers(g,previous) {
       delete p.cardEffects.berserkCombat;
       delete p.cardEffects.floatingStops;
       delete p.cardEffects.shieldsDisabled;
+      delete p.cardEffects.personalityDisabled;
       delete p.cardEffects.shieldUses;
       delete p.cardEffects.reductions;
       delete p.cardEffects.redSword;
@@ -781,6 +889,8 @@ export function cardPhaseTriggers(g,previous) {
   if(which==='entry'){const defender=g.players[1-g.turn];for(const c of defender.zones.dragonballs){const f=defender.cardEffects?.floating?.[c.uid];if(f?.skipCombat){delete f.skipCombat;g.phase='Discard';delete g.combatActor;g.powerQueue=[];delete g.pendingPower;note(g,{owner:1-g.turn,source:source(c,'dragonballs')},'Skipped the declared Combat.');return;}}}
   for(const seat of [g.turn,1-g.turn]) {
     const p=g.players[seat];
+    // Queue all of the attacker's entering powers before any of the defender's.
+    if(which==='entry')queueEntryMastery(g,seat);
     if(which==='endCombat')for(const c of p.zones.allies){
       if(c.helpTurn!==g.turnNumber)continue;
       delete c.helpTurn;
@@ -856,6 +966,7 @@ export function queuePassiveTriggers(g,seat,phase,attack) {
   if(phase==='onPlay')queueNamedUse(g,seat,attack.playedCard);
   const p=g.players[seat],cards=[{c:controlledPersonality(g,seat),zone:'mp'},...p.zones.drills.map(c=>({c,zone:'drills'}))];
   for(const {c,zone} of cards.filter(x=>x.c&&!x.c.faceDown&&x.c.blankTurn!==g.turnNumber)) {
+    if(zone==='mp'&&personalityPowersDisabled(g,seat))continue;
     const ops=(compileCard(c)[phase]||[]).filter(x=>!x.triggerAttackType||x.triggerAttackType===attack.type).filter(x=>!x.playFilter||matches(attack.playedCard,x.playFilter));
     if(!ops.length)continue;
     const limit=ops[0].triggerLimit,key=c.uid+':'+phase,s=state(p);s.triggers||={};
@@ -888,10 +999,9 @@ export function cardEndTurnPowers(g) {
   }
 }
 
-// The Arena retains the published core Z one-card hand limit. Printed unconditional
-// increases are counted only while their source remains face up and active.
+// Printed increases apply to the format's hand limit while the source is active.
 export function cardHandLimit(g, seat) {
-  const p=g.players[seat]; let limit=1;
+  const p=g.players[seat]; let limit=gtRules(g.format)?2:1;
   for(const c of [mp(p),...p.zones.drills,...p.zones.noncombat,...p.zones.dragonballs]) {
     if(!c||c.faceDown||c.blankTurn===g.turnNumber||c.ballPowerActive===false)continue;
     for(const sentence of cardRules(c).split(/\.\s*/)) {

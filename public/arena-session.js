@@ -1,4 +1,5 @@
-import { ZONES, PHASES } from './game.js';
+import {formats} from './arena-formats.js?v=20261227-arena-formats';
+import { ZONES, PHASES } from './game.js?v=20261227-arena-formats';
 
 const KEY = 'score-arena-session-v1';
 export const validRoom = value => typeof value === 'string' && /^[a-f0-9]{32}$/.test(value);
@@ -20,6 +21,7 @@ export function readArenaSession() {
     // Migrate the old step name without dropping an otherwise valid saved table.
     if (g?.phase === 'Non-Combat') g.phase = 'Planning';
     if (saved.kind !== 'practice' || ![0, 1].includes(saved.seat) || g?.ruleset !== 'score-dbz-v1') return null;
+    if (g.format !== undefined && (typeof g.format !== 'string' || !Object.hasOwn(formats,g.format))) return null;
     if (!['setup', 'playing', 'finished'].includes(g.status) || !PHASES.includes(g.phase) || ![0, 1].includes(g.turn)) return null;
     if (!Array.isArray(g.log) || g.players?.length !== 2) return null;
     if (!g.players.every(p => Array.isArray(p.personalities) && p.personalities.length >= 3 &&

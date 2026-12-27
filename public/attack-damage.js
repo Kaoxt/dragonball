@@ -1,7 +1,7 @@
-import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261224-defense-powers';
-import {cardRules,compileCard} from './card-rules.js?v=20261224-defense-powers';
+import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261227-arena-formats';
+import {cardRules,compileCard} from './card-rules.js?v=20261227-arena-formats';
 import {dragonBallKey} from './dragon-ball-effects.js';
-import {cardDamageModifiers,ballEffect,ballEffectCount,hasSwordOfTrunks} from './card-effects.js?v=20261224-defense-powers';
+import {cardDamageModifiers,ballEffect,ballEffectCount,hasSwordOfTrunks,personalityPowersDisabled} from './card-effects.js?v=20261227-arena-formats';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
 import { personalityPower, powerChart } from './personality-power.js';
@@ -161,8 +161,8 @@ function baseDamage(g, attack, card) {
   const p = g.players[attack.owner], q = g.players[1-attack.owner];
   let at = attackTable(rating(g,attack.owner,attacker(g,attack)),rating(g,1-attack.owner,controlledPersonality(g,1-attack.owner)));
   if (at != null && attack.type === 'physical') {
-    if (attacker(g,attack)?.id === 'majin-buu-193-majin-vegeta') at += 2;
-    if (mp(q)?.id === 'majin-buu-193-majin-vegeta') at = clamp(at - 2);
+    if (attacker(g,attack)?.id === 'majin-buu-193-majin-vegeta' && !personalityPowersDisabled(g,attack.owner)) at += 2;
+    if (mp(q)?.id === 'majin-buu-193-majin-vegeta' && !personalityPowersDisabled(g,1-attack.owner)) at = clamp(at - 2);
   }
   const x = printedX(g,attack,card,at);
   let text = attack.damage || (attack.type === 'energy' ? '4 life cards' : 'AT stages');
@@ -184,7 +184,8 @@ function baseDamage(g, attack, card) {
 const typeMatches = (text, attack) => !/physical|energy/i.test(text) || new RegExp(attack.type,'i').test(text);
 const passiveZones = ['mp','mastery','sensei','drills','dragonballs'];
 function passiveCards(p,g=null,seat=null) {
-  return passiveZones.flatMap(zone => (zone==='mp'?[g?controlledPersonality(g,seat):mp(p)]:zone==='mastery'?[p.mastery]:zone==='sensei'?[p.sensei]:p.zones[zone]).filter(c=>c&&!c.faceDown&&(zone!=='mastery'||!g||activeMastery(g,seat))&&(zone!=='dragonballs'||c.ballPowerActive!==false)&&(!g||c.blankTurn!==g.turnNumber)).map(card=>({card,zone})));
+  const zones=g&&personalityPowersDisabled(g,seat)?passiveZones.filter(z=>z!=='mp'):passiveZones;
+  return zones.flatMap(zone => (zone==='mp'?[g?controlledPersonality(g,seat):mp(p)]:zone==='mastery'?[p.mastery]:zone==='sensei'?[p.sensei]:p.zones[zone]).filter(c=>c&&!c.faceDown&&(zone!=='mastery'||!g||activeMastery(g,seat))&&(zone!=='dragonballs'||c.ballPowerActive!==false)&&(!g||c.blankTurn!==g.turnNumber)).map(card=>({card,zone})));
 }
 export function automaticReduction(card, zone) {
   if (!card || !passiveZones.includes(zone)) return false;
@@ -217,7 +218,7 @@ function addModifiers(g, attack, damage, notes, card) {
 export function damageTraits(g, attack) {
   const p=g.players[attack.owner], card=attackCard(g,attack), rules=printedRules(card);
   const constants=passiveCards(p,g,attack.owner).filter(({card})=>!/^Physical attack|^Energy attack/.test(printedRules(card))).map(({card})=>printedRules(card)).join(' ');
-  const unpreventable=/(?:^|\.\s+)(?:This attack cannot be stopped or prevented|(?:This )?[Dd]amage(?: from this attack)? cannot be (?:reduced or )?prevented)(?=[.;]|$)/.test(rules)
+  const unpreventable=!!attack.unpreventable || /(?:^|\.\s+)(?:This attack cannot be stopped or prevented|(?:This )?[Dd]amage(?: from this attack)? cannot be (?:reduced or )?prevented)(?=[.;]|$)/.test(rules)
     || /CONSTANT: Damage from your attacks cannot be redirected, reduced or prevented/.test(constants);
   const unreducible=unpreventable || /CONSTANT: Damage from your attacks cannot be redirected(?:,| or) reduced/.test(constants);
   const noEndurance=unpreventable || /Your opponent cannot use Endurance|Damage from your attacks cannot be prevented by Endurance/i.test(constants) || /(?:Your opponent|The defending player) (?:cannot|may not) use Endurance|Damage(?: from this attack)? cannot be prevented (?:by|with) Endurance/i.test(rules);
@@ -297,7 +298,8 @@ export function attackDamage(g, attack, defense) {
 }
 
 export function enduranceValue(card, player, game=null, seat=null) {
-  if (!player.tokui || !player.mastery || /You cannot use Endurance/i.test(printedRules(mp(player)))) return 0;
+  if (!player.tokui || !player.mastery) return 0;
+  if ((!game || !personalityPowersDisabled(game,seat)) && /You cannot use Endurance/i.test(printedRules(mp(player)))) return 0;
   const rules=printedRules(card), raw=current(card)?.endurance ?? card?.endurance;
   const printed=raw==null||raw===''?NaN:Number(raw);
   // Only the printed keyword, not rules granting Endurance to other cards.
@@ -317,7 +319,7 @@ export function enduranceValue(card, player, game=null, seat=null) {
 // without banishing the revealed card. Independent attack banishment still applies.
 export function retainsEnduranceCard(g,seat,attack) {
   const card=mp(g.players[seat]), data=current(card);
-  return attack.type==='energy' && !card?.faceDown && card?.blankTurn!==g.turnNumber &&
+  return attack.type==='energy' && !personalityPowersDisabled(g,seat) && !card?.faceDown && card?.blankTurn!==g.turnNumber &&
     data?.set==='Super 17 Saga' && Number(data.number)===95;
 }
 export const isDragonBall = card => current(card)?.type === 'Dragon Ball';
