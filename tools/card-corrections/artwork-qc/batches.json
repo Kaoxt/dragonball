@@ -661,5 +661,31 @@
       "repairs.json": "85ae091ec5b3bae09e695a9ae65eaf498f170396b0dec65b327eeb55ae7c2cd0",
       "catalog-edits.json": "5686c28eb25f1921d4f0c73521b2f89f67cad4a68c7bef4c8d315ca5778e508a"
     }
+  },
+  {
+    "batch": "AX",
+    "sourceCommit": "fa3665ab92e2e830c5a385bb724161f79e5a1c28",
+    "cards": 22,
+    "repairs": 22,
+    "exports": 44,
+    "files": {
+      "verification.json": "48e0101ab27252591cab7aee11e15ed69d46ba8d9dca60213a5596a3bf621010",
+      "integration-files.json": "122b2d41c3787da2c574b9f685ccaa668b28822b55f2259c0dd2d8d33aa4e897",
+      "repairs.json": "75f6fb637eeab4c20ce035e05b30f0bc705e46b69d5e83c8267c580df0732aad",
+      "catalog-edits.json": "9c6025da9ed113593ca4e454cd7469481e873c9731d7052d077c515083fb6fe4"
+    }
+  },
+  {
+    "batch": "AY",
+    "sourceCommit": "fa3665ab92e2e830c5a385bb724161f79e5a1c28",
+    "cards": 5,
+    "repairs": 5,
+    "exports": 10,
+    "files": {
+      "verification.json": "2339f881191ac45c70b91b37195f8d2731cb697c4a05634c5c2d7ae0e4cb20fd",
+      "integration-files.json": "d3f95078d06e99a45eb4a0fd04912936a9c34cabc8ec320ed518d1308f309086",
+      "repairs.json": "8773e1b2282c0ff41e40fff3fc0f436246c55842a5ca9009fcb42739ed2e1ca8",
+      "catalog-edits.json": "39dd9dce152e36c8b0db3f52579cb63701c1628c9f5fcd3e78ac14bb1609c8c4"
+    }
   }
 ]

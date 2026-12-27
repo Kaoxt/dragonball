@@ -1,0 +1,79 @@
+[
+  {
+    "path": "public/assets/cards/android-111-saiyan-lightning-dodge.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AY/before/public/assets/cards/android-111-saiyan-lightning-dodge.webp",
+    "before_encoding": "raw",
+    "before_sha256": "556a4aaf01c79e351b46882b1141012287815e57e54b21ef8ed9a8d90e2c71f3",
+    "after_sha256": "db8585a5b3764864b49112505b9efa740ae6525363aaf1631b631c0fba21f602"
+  },
+  {
+    "path": "public/assets/cards/downloads/android-111-saiyan-lightning-dodge.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AY/before/public/assets/cards/downloads/android-111-saiyan-lightning-dodge.webp",
+    "before_encoding": "raw",
+    "before_sha256": "49191409ae6c05c55302969cccc0fde770c3294c8852cffe2454fcb7bef21157",
+    "after_sha256": "0dfd8aa63a279903710024871408069ff44a3e508482e4b4b8a747153cbb89d0"
+  },
+  {
+    "path": "public/assets/cards/world-games-037-straining-reversal-move.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AY/before/public/assets/cards/world-games-037-straining-reversal-move.webp",
+    "before_encoding": "raw",
+    "before_sha256": "36bcc94083fd87b1219d36cae042f71860e80e2490549e40c95e8a3be2eee734",
+    "after_sha256": "f3818fe7a9c9d0942f9f3a5f44f846adde22ddaaae51a18dcc22f4511930c87a"
+  },
+  {
+    "path": "public/assets/cards/downloads/world-games-037-straining-reversal-move.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AY/before/public/assets/cards/downloads/world-games-037-straining-reversal-move.webp",
+    "before_encoding": "raw",
+    "before_sha256": "37854475166f115b76daf399914aeea682a08c7668a18d4410a3c9d993a6eafb",
+    "after_sha256": "992e9a8277c33159bb143d8567827af75e46b5bc7811268ff92aaac5b55588c6"
+  },
+  {
+    "path": "public/assets/cards/fusion-094-black-uppercut.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AY/before/public/assets/cards/fusion-094-black-uppercut.webp",
+    "before_encoding": "raw",
+    "before_sha256": "3eac832e338cc1100fcba95e5fb02d47b5b3f42a63f017a0f8b506d9e732f495",
+    "after_sha256": "71faa5789ff13e8d0357427353be2e7550ed0e76fe404e84f7d9968df57085d2"
+  },
+  {
+    "path": "public/assets/cards/downloads/fusion-094-black-uppercut.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AY/before/public/assets/cards/downloads/fusion-094-black-uppercut.webp",
+    "before_encoding": "raw",
+    "before_sha256": "cf1ebc794d72e6962d22cbd2ae48124ab4f6325b8a1dcf751ef62d6f53ba32f9",
+    "after_sha256": "3ca7e083c64296801f70ed5848fd152bd14c68649873c4daccaa972ccc3dc14a"
+  },
+  {
+    "path": "public/assets/cards/baby-123-blue-seizure.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AY/before/public/assets/cards/baby-123-blue-seizure.webp",
+    "before_encoding": "raw",
+    "before_sha256": "feb69b92ee3ddaef17829c3ebb771877a88bcf0438f847dff4be559d790f3757",
+    "after_sha256": "88fbcbf1ba895f09e3a7a104a58c7e7733c7b697fd346b6a61fa017130d49311"
+  },
+  {
+    "path": "public/assets/cards/downloads/baby-123-blue-seizure.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AY/before/public/assets/cards/downloads/baby-123-blue-seizure.webp",
+    "before_encoding": "raw",
+    "before_sha256": "60887a4eabe2df347389cba79475128e6559f083472321a88e5ac55a600c897f",
+    "after_sha256": "8461df1fd58817cac25e35605d78965b45163ef55bb0554658a75c0a7f9f9b56"
+  },
+  {
+    "path": "public/assets/cards/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AY/before/public/assets/cards/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp",
+    "before_encoding": "raw",
+    "before_sha256": "55051911f97b334fc35bf62227a28ff61dea9d82555e5a8a428933551706d1a1",
+    "after_sha256": "5b4a5a645cdc888c6e28825d263be136dd1d776730115b453b86f28aaa1794d2"
+  },
+  {
+    "path": "public/assets/cards/downloads/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AY/before/public/assets/cards/downloads/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp",
+    "before_encoding": "raw",
+    "before_sha256": "f7d0ea26f0f33c938b50e26345279334e47cd3a4844943132a03f7106a9fa383",
+    "after_sha256": "b0e8262d25977cc61a8f8ef096e217c0b1144adc69398f337ca40528aea4e0d5"
+  },
+  {
+    "path": "public/cards/catalog.js",
+    "before_file": "tools/card-corrections/artwork-qc/batches/AY/before/public/cards/catalog.js.gz",
+    "before_encoding": "gzip",
+    "before_sha256": "f66e6e17a4d1e9bdb4dd7324eae1ff1df540e3763454425d01eba6ca3755b757",
+    "after_sha256": "2ce38e0d85920dd0a3ab2ebd61f06303cc67bff7e334001e15b0c2d530fb041b"
+  }
+]

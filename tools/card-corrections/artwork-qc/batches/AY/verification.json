@@ -1,0 +1,302 @@
+[
+  {
+    "index": 714,
+    "id": "android-111-saiyan-lightning-dodge",
+    "path": "public/assets/cards/android-111-saiyan-lightning-dodge.webp",
+    "field": "image",
+    "source": "556a4aaf01c79e351b46882b1141012287815e57e54b21ef8ed9a8d90e2c71f3",
+    "final": "db8585a5b3764864b49112505b9efa740ae6525363aaf1631b631c0fba21f602",
+    "changedPixels": 76681,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 76681,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1485722,
+    "originalRGBA": "008b7fc6644d2b9ef0c986b2fbc948e2583be4f0ba2292efe44ebb312627b9c2",
+    "correctedRGBA": "6837e7fd9d4720b4b7bffde236f6d85adb47c92791ad308cfee7fd09878f72cc",
+    "patch": "patches/714-image.png",
+    "patchOrigin": [
+      470,
+      544
+    ],
+    "patchSHA256": "0a6600141fb082abc72ff1f89f152ae43718a77471e2a7b335a0bd835c9107f0",
+    "changedBounds": [
+      470,
+      544,
+      1009,
+      850
+    ]
+  },
+  {
+    "index": 714,
+    "id": "android-111-saiyan-lightning-dodge",
+    "path": "public/assets/cards/downloads/android-111-saiyan-lightning-dodge.webp",
+    "field": "downloadImage",
+    "source": "49191409ae6c05c55302969cccc0fde770c3294c8852cffe2454fcb7bef21157",
+    "final": "0dfd8aa63a279903710024871408069ff44a3e508482e4b4b8a747153cbb89d0",
+    "changedPixels": 306117,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 306117,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4388066,
+    "originalRGBA": "68555e31ecd9d01eac2fa10f86fc26078bf625e5fb57242cecd274b934556f32",
+    "correctedRGBA": "a01cfe0c9d03cd041a627fe8e6f1b6a3d3fdb1f5aae2ba6e4e17be1402c28d0e",
+    "patch": "patches/714-downloadImage.png",
+    "patchOrigin": [
+      939,
+      1088
+    ],
+    "patchSHA256": "e3fdaf02d560d5679f57265a0b93c9f67649ac03de0c05c694532f4db63f393d",
+    "changedBounds": [
+      939,
+      1088,
+      2018,
+      1700
+    ]
+  },
+  {
+    "index": 1046,
+    "id": "world-games-037-straining-reversal-move",
+    "path": "public/assets/cards/world-games-037-straining-reversal-move.webp",
+    "field": "image",
+    "source": "36bcc94083fd87b1219d36cae042f71860e80e2490549e40c95e8a3be2eee734",
+    "final": "f3818fe7a9c9d0942f9f3a5f44f846adde22ddaaae51a18dcc22f4511930c87a",
+    "changedPixels": 39116,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 39116,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1399054,
+    "originalRGBA": "edb7a07bb1cf4c1b2e2e5b48f585c5d3ed17010c428b778aacb728bdf7a35889",
+    "correctedRGBA": "ff916d3db8d44d8cf1de9a93cc6dc019ac7863798e359f3ac57d3491e0272e83",
+    "patch": "patches/1046-image.png",
+    "patchOrigin": [
+      101,
+      300
+    ],
+    "patchSHA256": "66992e21ce6121a0fb8b53b33bc4ec3acfc68180d0c7eb0c9d696857e303826f",
+    "changedBounds": [
+      101,
+      300,
+      462,
+      477
+    ]
+  },
+  {
+    "index": 1046,
+    "id": "world-games-037-straining-reversal-move",
+    "path": "public/assets/cards/downloads/world-games-037-straining-reversal-move.webp",
+    "field": "downloadImage",
+    "source": "37854475166f115b76daf399914aeea682a08c7668a18d4410a3c9d993a6eafb",
+    "final": "992e9a8277c33159bb143d8567827af75e46b5bc7811268ff92aaac5b55588c6",
+    "changedPixels": 156613,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 156613,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4322502,
+    "originalRGBA": "a6a117c79c2631ce71b5e9d4e83eb74afc341bfab3f71436874a2091ec4e2578",
+    "correctedRGBA": "20df7d94a6f82eb2bb212739adb50627e51b81425814ae22f3d32e93fd6e25cd",
+    "patch": "patches/1046-downloadImage.png",
+    "patchOrigin": [
+      202,
+      600
+    ],
+    "patchSHA256": "788a84fc087323f95e53a96a8868f0b8a098faa2768256bbd2f23967ae3e44f3",
+    "changedBounds": [
+      202,
+      600,
+      924,
+      955
+    ]
+  },
+  {
+    "index": 1793,
+    "id": "fusion-094-black-uppercut",
+    "path": "public/assets/cards/fusion-094-black-uppercut.webp",
+    "field": "image",
+    "source": "3eac832e338cc1100fcba95e5fb02d47b5b3f42a63f017a0f8b506d9e732f495",
+    "final": "71faa5789ff13e8d0357427353be2e7550ed0e76fe404e84f7d9968df57085d2",
+    "changedPixels": 201,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 201,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1418034,
+    "originalRGBA": "99708fe150933a70d82b578aabc082bdc615bfd7828a422a73ac98120da1f44c",
+    "correctedRGBA": "9c23afa090a5f1e5a1e7f6cbaf92923bf25b6f8c5982a1de97f1e6c7c47d6400",
+    "patch": "patches/1793-image.png",
+    "patchOrigin": [
+      457,
+      165
+    ],
+    "patchSHA256": "6fd439f3f8a5952592769c10bc8018949d5a921ae050314d8d3d550615cb0d8f",
+    "changedBounds": [
+      457,
+      165,
+      474,
+      181
+    ]
+  },
+  {
+    "index": 1793,
+    "id": "fusion-094-black-uppercut",
+    "path": "public/assets/cards/downloads/fusion-094-black-uppercut.webp",
+    "field": "downloadImage",
+    "source": "cf1ebc794d72e6962d22cbd2ae48124ab4f6325b8a1dcf751ef62d6f53ba32f9",
+    "final": "3ca7e083c64296801f70ed5848fd152bd14c68649873c4daccaa972ccc3dc14a",
+    "changedPixels": 795,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 795,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4201642,
+    "originalRGBA": "e460d75d8b86b7933bcc2ece66bb5d56cc18d08418f0bbf8b699eac2347954cd",
+    "correctedRGBA": "37b5de7e2f30f5a1824332f27cfae2794fd2cf1f793dbe1e61dbc838ca726d46",
+    "patch": "patches/1793-downloadImage.png",
+    "patchOrigin": [
+      915,
+      330
+    ],
+    "patchSHA256": "8ae46c83896f77af46ab90f2138dc0cd0dc12c4f2a23242139274ed0a7c41d89",
+    "changedBounds": [
+      915,
+      330,
+      947,
+      361
+    ]
+  },
+  {
+    "index": 2326,
+    "id": "baby-123-blue-seizure",
+    "path": "public/assets/cards/baby-123-blue-seizure.webp",
+    "field": "image",
+    "source": "feb69b92ee3ddaef17829c3ebb771877a88bcf0438f847dff4be559d790f3757",
+    "final": "88fbcbf1ba895f09e3a7a104a58c7e7733c7b697fd346b6a61fa017130d49311",
+    "changedPixels": 106432,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 106432,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1573062,
+    "originalRGBA": "017d0a09e1cf0b85c578a38385073c7d5fe83f75a8b67c1c6dba553f59f4f555",
+    "correctedRGBA": "4425a8d892533c9eea441dc4df3922f6f5602c607b3e913de11a06a0b677a065",
+    "patch": "patches/2326-image.png",
+    "patchOrigin": [
+      285,
+      205
+    ],
+    "patchSHA256": "0ee6facba09b448fdd42022ed8d81bf067b88b82ff42b27aeec6c09e1ac0dba6",
+    "changedBounds": [
+      285,
+      205,
+      1001,
+      557
+    ]
+  },
+  {
+    "index": 2326,
+    "id": "baby-123-blue-seizure",
+    "path": "public/assets/cards/downloads/baby-123-blue-seizure.webp",
+    "field": "downloadImage",
+    "source": "60887a4eabe2df347389cba79475128e6559f083472321a88e5ac55a600c897f",
+    "final": "8461df1fd58817cac25e35605d78965b45163ef55bb0554658a75c0a7f9f9b56",
+    "changedPixels": 425432,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 425432,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5112788,
+    "originalRGBA": "f9c644c732285fe7f2548e64d361d4992131aa88edd0c553f980334a34ba35db",
+    "correctedRGBA": "fd105603f055c80c91719cf2861ca1032b6b8e4a2dc3d597195d4a1f0253d031",
+    "patch": "patches/2326-downloadImage.png",
+    "patchOrigin": [
+      569,
+      409
+    ],
+    "patchSHA256": "010e7a3953b8a1485380692132404afd5fd85a3fce3fb00597334ed05e48f880",
+    "changedBounds": [
+      569,
+      409,
+      2001,
+      1114
+    ]
+  },
+  {
+    "index": 2926,
+    "id": "shadow-dragon-199-oceanus-shenrons-whirlwind-gale",
+    "path": "public/assets/cards/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp",
+    "field": "image",
+    "source": "55051911f97b334fc35bf62227a28ff61dea9d82555e5a8a428933551706d1a1",
+    "final": "5b4a5a645cdc888c6e28825d263be136dd1d776730115b453b86f28aaa1794d2",
+    "changedPixels": 158362,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 158362,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1416792,
+    "originalRGBA": "415cb665b1073bf58b2c57aa6f764780c537f0514e5dc8dcd2d26ed669204204",
+    "correctedRGBA": "dfe5531e01557b7298db74a7a2194d556dc242c715fe4a08ed1d790d127ba7f5",
+    "patch": "patches/2926-image.png",
+    "patchOrigin": [
+      27,
+      160
+    ],
+    "patchSHA256": "62f0a41e867a4c6c8aecc2d2cfa398aa64eea10d48a39a9a0ee98bc2a46e7238",
+    "changedBounds": [
+      27,
+      160,
+      918,
+      794
+    ]
+  },
+  {
+    "index": 2926,
+    "id": "shadow-dragon-199-oceanus-shenrons-whirlwind-gale",
+    "path": "public/assets/cards/downloads/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp",
+    "field": "downloadImage",
+    "source": "f7d0ea26f0f33c938b50e26345279334e47cd3a4844943132a03f7106a9fa383",
+    "final": "b0e8262d25977cc61a8f8ef096e217c0b1144adc69398f337ca40528aea4e0d5",
+    "changedPixels": 637328,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 637328,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4557218,
+    "originalRGBA": "aeb56625b8d5c6bae3d7f026f2f0e0126cb2e757ffd2708f18f41d9461e85e00",
+    "correctedRGBA": "ca245c542ec590caf5b71aabf66fdcdcf2129df75c4b205e6277d1282243d776",
+    "patch": "patches/2926-downloadImage.png",
+    "patchOrigin": [
+      54,
+      320
+    ],
+    "patchSHA256": "9ae89cdec04cbf779ad71546eba20e5cd05a77938ac404502e06b0ecf110be6f",
+    "changedBounds": [
+      54,
+      320,
+      1836,
+      1587
+    ]
+  }
+]

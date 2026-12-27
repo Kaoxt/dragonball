@@ -7509,11 +7509,11 @@ export const catalog = [
     "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
-    "image": "/assets/cards/trunks-051-frieza-s-powering-rage.webp?v=11eaace7b80b",
+    "image": "/assets/cards/trunks-051-frieza-s-powering-rage.webp?v=99407764b502",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/trunks-saga-unlimited-51",
-    "downloadImage": "/assets/cards/downloads/trunks-051-frieza-s-powering-rage.webp?v=c4368bc4b60f",
+    "downloadImage": "/assets/cards/downloads/trunks-051-frieza-s-powering-rage.webp?v=02bc98ba33db",
     "rules": "Villains only. POWER: Any Villain Personality gains 5 stages.",
     "rarity": "Uncommon",
     "templateVersion": 3
@@ -13075,8 +13075,8 @@ export const catalog = [
     "style": "Saiyan",
     "set": "Androids Saga",
     "status": "Ready",
-    "image": "/assets/cards/android-111-saiyan-lightning-dodge.webp?v=556a4aaf01c7",
-    "downloadImage": "/assets/cards/downloads/android-111-saiyan-lightning-dodge.webp?v=49191409ae6c",
+    "image": "/assets/cards/android-111-saiyan-lightning-dodge.webp?v=db8585a5b376",
+    "downloadImage": "/assets/cards/downloads/android-111-saiyan-lightning-dodge.webp?v=0dfd8aa63a27",
     "width": 1060,
     "height": 1484,
     "source": "https://dbzoutpost.com/products/androids-saga-unlimited-111",
@@ -16484,8 +16484,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-143",
     "rules": "Physical attack. DAMAGE: 1 life card. HIT: If the top card of your opponent's discard pile is not a physical attack, they discard the top 5 cards of their Life Deck.",
     "rarity": "Rare",
-    "image": "/assets/cards/cell-143-blue-elbow-drop.webp?v=de6aec647a35",
-    "downloadImage": "/assets/cards/downloads/cell-143-blue-elbow-drop.webp?v=174703f3d69e",
+    "image": "/assets/cards/cell-143-blue-elbow-drop.webp?v=c2731ffb89bb",
+    "downloadImage": "/assets/cards/downloads/cell-143-blue-elbow-drop.webp?v=df3e5192d3c5",
     "templateVersion": 3
   },
   {
@@ -16603,8 +16603,8 @@ export const catalog = [
     "source": "https://dbzoutpost.com/products/cell-saga-unlimited-150",
     "rules": "Physical attack. DAMAGE: AT +X stages. X = the number of Allies you have in play.",
     "rarity": "Rare",
-    "image": "/assets/cards/cell-150-android-16-s-battle-charge.webp?v=1d2225c72618",
-    "downloadImage": "/assets/cards/downloads/cell-150-android-16-s-battle-charge.webp?v=87f22cc3308f",
+    "image": "/assets/cards/cell-150-android-16-s-battle-charge.webp?v=465ef47af36a",
+    "downloadImage": "/assets/cards/downloads/cell-150-android-16-s-battle-charge.webp?v=f1d0475aa1a4",
     "templateVersion": 3
   },
   {
@@ -19530,8 +19530,8 @@ export const catalog = [
     "rules": "Physical attack. DAMAGE: AT +5 stages. Lower your anger 2 levels.",
     "rarity": "Common",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-037-straining-reversal-move.webp?v=36bcc94083fd",
-    "downloadImage": "/assets/cards/downloads/world-games-037-straining-reversal-move.webp?v=37854475166f"
+    "image": "/assets/cards/world-games-037-straining-reversal-move.webp?v=f3818fe7a9c9",
+    "downloadImage": "/assets/cards/downloads/world-games-037-straining-reversal-move.webp?v=992e9a8277c3"
   },
   {
     "id": "world-games-038-the-middle-of-nowhere",
@@ -20719,8 +20719,8 @@ export const catalog = [
     "rules": "Saiyan Heritage only. Stops a physical attack. If used by Goten, prevent 2 life cards of damage from the next attack performed against you this Combat.",
     "rarity": "Uncommon",
     "templateVersion": 3,
-    "image": "/assets/cards/world-games-106-saiyan-finger-block.webp?v=0afa1cee6191",
-    "downloadImage": "/assets/cards/downloads/world-games-106-saiyan-finger-block.webp?v=cdb708ab48ce"
+    "image": "/assets/cards/world-games-106-saiyan-finger-block.webp?v=fb70732ab4fc",
+    "downloadImage": "/assets/cards/downloads/world-games-106-saiyan-finger-block.webp?v=88d8fc58c795"
   },
   {
     "id": "world-games-107-saiyan-flight",
@@ -25141,8 +25141,8 @@ export const catalog = [
     "templateVersion": 3,
     "subset": "Promo",
     "sourceNumber": "P3",
-    "image": "/assets/cards/world-games-p3-heroic-block.webp?v=edcd2aa4f332",
-    "downloadImage": "/assets/cards/downloads/world-games-p3-heroic-block.webp?v=944cbf3a9348"
+    "image": "/assets/cards/world-games-p3-heroic-block.webp?v=e7e49411207d",
+    "downloadImage": "/assets/cards/downloads/world-games-p3-heroic-block.webp?v=a5e8fcb10a22"
   },
   {
     "id": "world-games-p4-huh",
@@ -26643,8 +26643,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/babidi-034-android-18s-throwing-drill.webp?v=6392bc2f544b",
-    "downloadImage": "/assets/cards/downloads/babidi-034-android-18s-throwing-drill.webp?v=69e16a4a30be"
+    "image": "/assets/cards/babidi-034-android-18s-throwing-drill.webp?v=a7d551b2e976",
+    "downloadImage": "/assets/cards/downloads/babidi-034-android-18s-throwing-drill.webp?v=148150dfe313"
   },
   {
     "id": "babidi-035-majin-babidis-ship",
@@ -33453,8 +33453,8 @@ export const catalog = [
       1320000,
       0
     ],
-    "image": "/assets/cards/majin-buu-168-kid-trunks.webp?v=cc517bdbe819",
-    "downloadImage": "/assets/cards/downloads/majin-buu-168-kid-trunks.webp?v=5cf04816bcbb"
+    "image": "/assets/cards/majin-buu-168-kid-trunks.webp?v=1548f3a499dc",
+    "downloadImage": "/assets/cards/downloads/majin-buu-168-kid-trunks.webp?v=2527cca2fa49"
   },
   {
     "id": "majin-buu-169-kid-trunks",
@@ -36718,8 +36718,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/fusion-094-black-uppercut.webp?v=3eac832e338c",
-    "downloadImage": "/assets/cards/downloads/fusion-094-black-uppercut.webp?v=cf1ebc794d72"
+    "image": "/assets/cards/fusion-094-black-uppercut.webp?v=71faa5789ff1",
+    "downloadImage": "/assets/cards/downloads/fusion-094-black-uppercut.webp?v=3ca7e083c642"
   },
   {
     "id": "fusion-095-blue-backhand",
@@ -45312,8 +45312,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/irwin-toys-ir9-excitement.webp?v=5a691b1ed7ce",
-    "downloadImage": "/assets/cards/downloads/irwin-toys-ir9-excitement.webp?v=edef1294c4af"
+    "image": "/assets/cards/irwin-toys-ir9-excitement.webp?v=db7fc6ca4ac9",
+    "downloadImage": "/assets/cards/downloads/irwin-toys-ir9-excitement.webp?v=24f24b69f9b9"
   },
   {
     "id": "irwin-toys-ir10-strike-a-pose",
@@ -52397,8 +52397,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/baby-123-blue-seizure.webp?v=feb69b92ee3d",
-    "downloadImage": "/assets/cards/downloads/baby-123-blue-seizure.webp?v=60887a4eabe2"
+    "image": "/assets/cards/baby-123-blue-seizure.webp?v=88fbcbf1ba89",
+    "downloadImage": "/assets/cards/downloads/baby-123-blue-seizure.webp?v=8461df1fd588"
   },
   {
     "id": "baby-124-bulla",
@@ -68217,8 +68217,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/super-17-013-black-shattering-knee.webp?v=533c7e1ed078",
-    "downloadImage": "/assets/cards/downloads/super-17-013-black-shattering-knee.webp?v=a89b81a32911",
+    "image": "/assets/cards/super-17-013-black-shattering-knee.webp?v=ed9440354a44",
+    "downloadImage": "/assets/cards/downloads/super-17-013-black-shattering-knee.webp?v=58509617cbf6",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -69227,8 +69227,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/super-17-032-orange-wish-print-review.webp?v=07dd8bf5633d",
-    "downloadImage": "/assets/cards/downloads/super-17-032-orange-wish-print-review.webp?v=3e19b441f5e3",
+    "image": "/assets/cards/super-17-032-orange-wish-print-review.webp?v=c22d875147be",
+    "downloadImage": "/assets/cards/downloads/super-17-032-orange-wish-print-review.webp?v=a2e98c695e02",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -78738,8 +78738,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-054-orange-hurricane-kick.webp?v=38e681ede7f9",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-054-orange-hurricane-kick.webp?v=63c3a9c6a88c",
+    "image": "/assets/cards/shadow-dragon-054-orange-hurricane-kick.webp?v=2b77de34237c",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-054-orange-hurricane-kick.webp?v=77370f985636",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -83827,8 +83827,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-160-saiyan-invisible-hammer.webp?v=3ad237a4c6d8",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-160-saiyan-invisible-hammer.webp?v=f2e0a560ae5b",
+    "image": "/assets/cards/shadow-dragon-160-saiyan-invisible-hammer.webp?v=926847e78871",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-160-saiyan-invisible-hammer.webp?v=7568ce207128",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -85597,8 +85597,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp?v=55051911f97b",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp?v=f7d0ea26f0f3",
+    "image": "/assets/cards/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp?v=5b4a5a645cdc",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-199-oceanus-shenrons-whirlwind-gale.webp?v=b0e8262d2597",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -97723,8 +97723,8 @@ export const catalog = [
     "rarity": "Common",
     "rarityStars": 1,
     "status": "Ready",
-    "image": "/assets/cards/lost-episodes-042-red-harried-crawl.webp?v=faf4bfb9ccdb",
-    "downloadImage": "/assets/cards/downloads/lost-episodes-042-red-harried-crawl.webp?v=0ec820691362",
+    "image": "/assets/cards/lost-episodes-042-red-harried-crawl.webp?v=643b7e7b9e0a",
+    "downloadImage": "/assets/cards/downloads/lost-episodes-042-red-harried-crawl.webp?v=affd6bdc23dc",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -108313,8 +108313,8 @@ export const catalog = [
     "crdReview": {
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/gt-league-l4-4-zero-gravity.webp?v=854e8fe0ca84",
-    "downloadImage": "/assets/cards/downloads/gt-league-l4-4-zero-gravity.webp?v=6d0bbafb644a"
+    "image": "/assets/cards/gt-league-l4-4-zero-gravity.webp?v=ba7f08748898",
+    "downloadImage": "/assets/cards/downloads/gt-league-l4-4-zero-gravity.webp?v=a4355333385e"
   },
   {
     "id": "gt-league-l4-5-run-giru-run",
@@ -108725,8 +108725,8 @@ export const catalog = [
     "permittedFormats": [
       "League"
     ],
-    "image": "/assets/cards/league-l2-1-krillin-s-help.webp?v=50308dff5129",
-    "downloadImage": "/assets/cards/downloads/league-l2-1-krillin-s-help.webp?v=3cf0b6ed9ae4",
+    "image": "/assets/cards/league-l2-1-krillin-s-help.webp?v=30ee26e3f29a",
+    "downloadImage": "/assets/cards/downloads/league-l2-1-krillin-s-help.webp?v=b7d8134fefbc",
     "game": "Dragon Ball Z"
   },
   {
@@ -108942,8 +108942,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/league-l3-team-work-kamehameha.webp?v=517d326b59a5",
-    "downloadImage": "/assets/cards/downloads/league-l3-team-work-kamehameha.webp?v=66fab4c360c2",
+    "image": "/assets/cards/league-l3-team-work-kamehameha.webp?v=9d9eecfe2bc0",
+    "downloadImage": "/assets/cards/downloads/league-l3-team-work-kamehameha.webp?v=9080e3446d36",
     "game": "Dragon Ball Z"
   },
   {
@@ -109136,8 +109136,8 @@ export const catalog = [
       "League",
       "Tuff Enuff"
     ],
-    "image": "/assets/cards/league-l3-7-out-for-a-walk.webp?v=81331dcb9d80",
-    "downloadImage": "/assets/cards/downloads/league-l3-7-out-for-a-walk.webp?v=ce9220f0f3a5",
+    "image": "/assets/cards/league-l3-7-out-for-a-walk.webp?v=ed78bf7a9fef",
+    "downloadImage": "/assets/cards/downloads/league-l3-7-out-for-a-walk.webp?v=b41f56773e5c",
     "game": "Dragon Ball Z"
   },
   {
@@ -113266,8 +113266,8 @@ export const catalog = [
     },
     "limitPerDeck": 1,
     "deckLimit": 1,
-    "image": "/assets/cards/z-judge-j1-fatherly-advice.webp?v=5d0a2925a9ab",
-    "downloadImage": "/assets/cards/downloads/z-judge-j1-fatherly-advice.webp?v=cdd01bfe8bae"
+    "image": "/assets/cards/z-judge-j1-fatherly-advice.webp?v=703e22b2e99a",
+    "downloadImage": "/assets/cards/downloads/z-judge-j1-fatherly-advice.webp?v=4780ff9891a1"
   },
   {
     "id": "z-judge-j2-blue-backbreaker",
@@ -113494,8 +113494,8 @@ export const catalog = [
     },
     "banishAfterUse": true,
     "formatRestriction": "Tuff Enuff only",
-    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp3-anger-management.webp?v=705a00d0d408",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp3-anger-management.webp?v=27fc6ebdedb2"
+    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp3-anger-management.webp?v=7283aea63642",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp3-anger-management.webp?v=add52434c2da"
   },
   {
     "id": "capsule-corp-power-pack-2-ccpp4-reserves",
@@ -113555,8 +113555,8 @@ export const catalog = [
       "sha256": "d97b7cba00d5d523fe760d31f2db955f31649f5051d00b4179c2c864d9c33488",
       "card_specific_clarifications": []
     },
-    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp5-unpredictable.webp?v=55ec624ac0d8",
-    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp5-unpredictable.webp?v=8049b8c3bdcb"
+    "image": "/assets/cards/capsule-corp-power-pack-2-ccpp5-unpredictable.webp?v=a579ca542e9a",
+    "downloadImage": "/assets/cards/downloads/capsule-corp-power-pack-2-ccpp5-unpredictable.webp?v=16649c0cd664"
   },
   {
     "id": "capsule-corp-power-pack-2-ccpp6-black-thought-focus",
@@ -116277,8 +116277,8 @@ export const catalog = [
     },
     "banishAfterUse": true,
     "sourceTitle": "Krillin's Overhead Smash",
-    "image": "/assets/cards/tapkar-redemption-tr1-krillin-s-overhead-smack.webp?v=a61744507c75",
-    "downloadImage": "/assets/cards/downloads/tapkar-redemption-tr1-krillin-s-overhead-smack.webp?v=2ec6d6fe262f"
+    "image": "/assets/cards/tapkar-redemption-tr1-krillin-s-overhead-smack.webp?v=058f001c59d1",
+    "downloadImage": "/assets/cards/downloads/tapkar-redemption-tr1-krillin-s-overhead-smack.webp?v=7bcd212c1061"
   },
   {
     "id": "tapkar-redemption-tr2-vegeta-s-energy-thrust",
@@ -116789,8 +116789,8 @@ export const catalog = [
       600000
     ],
     "foilProfile": "brushed-v3",
-    "image": "/assets/cards/androids-redemption-r2-krillin-the-hero.webp?v=3a8ede531871",
-    "downloadImage": "/assets/cards/downloads/androids-redemption-r2-krillin-the-hero.webp?v=b11302315543"
+    "image": "/assets/cards/androids-redemption-r2-krillin-the-hero.webp?v=76e8c89674a7",
+    "downloadImage": "/assets/cards/downloads/androids-redemption-r2-krillin-the-hero.webp?v=9764db20ecd8"
   },
   {
     "id": "androids-redemption-r3-android-16",

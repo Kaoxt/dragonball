@@ -1,0 +1,146 @@
+[
+  {
+    "reviewNumber": 1,
+    "id": "android-111-saiyan-lightning-dodge",
+    "name": "Saiyan Lightning Dodge",
+    "set": "Androids Saga",
+    "cardNumber": "111",
+    "printReference": "tools/card-corrections/v3-android-101-125-promos/originals/111.png",
+    "localCopy": "references/713.png",
+    "printSHA256": "25b2f1983332751add03416fe7bee1e8741b28e1a6e51f44dde0678deb376c94",
+    "suppliedInChat": true,
+    "details": [
+      {
+        "source": "https://www.animehistory.org/uploads/screencaps/DBZ-SoM-130-Android-Saga/cap_05-08_62cb.jpg",
+        "file": "references/source1.jpg",
+        "sha256": "e176c3450b4816e257e7af483b8fe95ab66b5433dbfb1f06ad625b444d6b6dc9",
+        "note": "DBZ 130 at 05:08. Adjacent moment showing the raised glove and bent arm. The supplied frame establishes both poses."
+      }
+    ],
+    "change": "Restored the two bent arms of the rear-view Vegeta. His left glove reaches up to Android 19’s trousers and his right glove passes behind the outstretched palm.",
+    "review": "The supplied still and Androids #111 show two poses. Both elbows connect to the gold shoulder straps and the red absorber remains visible.",
+    "changed": true
+  },
+  {
+    "reviewNumber": 2,
+    "id": "world-games-037-straining-reversal-move",
+    "name": "Straining Reversal Move",
+    "set": "World Games Saga",
+    "cardNumber": "37",
+    "printReference": "tools/card-corrections/v3-world-games-001-050/originals/037.jpg",
+    "localCopy": "references/1045.jpg",
+    "printSHA256": "93db339b1e6abd28fc6c6be21b19fcfff4fc3f03b58129698b1d7478d2ebf33d",
+    "suppliedInChat": true,
+    "details": [
+      {
+        "source": "https://cdn.shopify.com/s/files/1/0053/9895/4056/products/37_ff165da1-fa17-4e28-adae-6df8f5b306be.png?v=1584317393",
+        "file": "references/world37-alt.png",
+        "sha256": "67cd0d76465de538caa7f610d2ac5e925a45e4844f387852e053f78d36b913f1",
+        "note": "Clear DBZ Outpost scan of the black hair and two straps."
+      },
+      {
+        "source": "https://cdn.shopify.com/s/files/1/0992/8692/products/37_Straining_Reversal_Move.jpg?v=1524925287",
+        "file": "references/world37-alt.jpg",
+        "sha256": "969fb93b50eba2046f6c24d1422ecc49fcc2ca959e1651ad107a06809e66f688",
+        "note": "Enlarged DBZ Exchange print. No name for the smaller fighter is assumed."
+      }
+    ],
+    "change": "Replaced the blond Super Saiyan with the black-haired tournament fighter in red straps and dark wristbands.",
+    "review": "Two additional scans confirm the swept hair, bare chest and fist beside the hip. The kick, the held leg and the larger fighter’s grip remain in place.",
+    "changed": true
+  },
+  {
+    "reviewNumber": 3,
+    "id": "fusion-094-black-uppercut",
+    "name": "Black Uppercut",
+    "set": "Fusion Saga",
+    "cardNumber": "94",
+    "printReference": "https://dbzexchange.com/cdn/shop/products/94_Black_Uppercut_grande.JPG?v=1453244516",
+    "localCopy": "references/1792.jpg",
+    "printSHA256": "9e67ebf6a458c06200723511abef7579917fa09b198c8d7e4a25c0ffbb9d930f",
+    "suppliedInChat": false,
+    "details": [
+      {
+        "source": "https://dbzexchange.com/cdn/shop/products/94_Black_Uppercut.JPG?v=1453244516",
+        "file": "references/f940.jpg",
+        "sha256": "cd52633be18a3c9ee7b2327892f1de39632f4a7106fbae8fbb9efb6fc36c48fd",
+        "note": "Large DBZ Exchange print."
+      },
+      {
+        "source": "https://static.zbindr.io/cards/dbz-score/fusion/94.jpg",
+        "file": "references/f942.jpg",
+        "sha256": "fe40466b5c9b1d51776d194bcdef6508b2a1904f94854b6bb4b13c5f36a2f765",
+        "note": "Zbindr print confirms that the tip is visible."
+      }
+    ],
+    "change": "Restored the small pink fingertip visible behind Buu’s palm.",
+    "review": "Both enlarged prints show the tip between the diagonal thumb and the next upright finger. The hand is strongly foreshortened.",
+    "changed": true
+  },
+  {
+    "reviewNumber": 4,
+    "id": "baby-123-blue-seizure",
+    "name": "Blue Seizure",
+    "set": "Baby Saga",
+    "cardNumber": "123",
+    "printReference": "tools/card-templates/v3/baby-101-150/originals/123.jpg",
+    "localCopy": "references/2325.jpg",
+    "printSHA256": "f2c58412a5356ea2e08e012a8284a4543a651642773a5388e87231e19e3ba189",
+    "suppliedInChat": true,
+    "details": [
+      {
+        "source": "https://cdni.fancaps.net/file/fancaps-animeimages/2859978.jpg",
+        "file": "references/bizu.jpg",
+        "sha256": "c8cb1589280edb18e35f0414e54d37fdab2cec4cce7168f65f94eb0e270451f3",
+        "note": "GT episode 17 recap. Matches the supplied frame of Bizu, Goku and Trunks."
+      }
+    ],
+    "change": "Restored Goku’s and Trunks’s startled expressions and the brown glove emerging directly from Bizu’s chest. Reconnected the segmented arm to his shoulder socket.",
+    "review": "The GT episode 17 recap shows tiny pupils and open mouths. Smooth armor surrounds the heads and glove, with part of Trunks’s shoulder still visible. The dark upper arm leads into the pale gauntlet.",
+    "changed": true
+  },
+  {
+    "reviewNumber": 5,
+    "id": "baby-253-saiyan-ground-slide",
+    "name": "Saiyan Ground Slide",
+    "set": "Baby Saga",
+    "cardNumber": "253",
+    "printReference": "https://cdn.shopify.com/s/files/1/0053/9895/4056/files/dbgt-baby-253_Saiyan_Ground_Slide.jpg?v=1781351784",
+    "localCopy": "references/2455.jpg",
+    "printSHA256": "c4e087b931118ad8afb1526284c63bf5c555fcf68eebbd2c48cfb3cbe15f4524",
+    "suppliedInChat": false,
+    "details": [
+      {
+        "source": "https://cdni.fancaps.net/file/fancaps-animeimages/2867675.jpg",
+        "file": "references/slide.jpg",
+        "sha256": "98146a925e05bb1693bcbbf09ccd4e5e4856785331978e731c39546472a1e807",
+        "note": "GT episode 27. The far leg is behind the near leg, with two dark boots below."
+      }
+    ],
+    "change": "Both regular and foil editions are unchanged.",
+    "review": "Gohan’s far leg is hidden behind his near leg. Both dark boots belong to Vegeta. The V3 image shows more of Vegeta’s hand than the debris in the episode frame does.",
+    "changed": false
+  },
+  {
+    "reviewNumber": 6,
+    "id": "shadow-dragon-199-oceanus-shenrons-whirlwind-gale",
+    "name": "Oceanus Shenron's Whirlwind Gale",
+    "set": "Shadow Dragon Saga",
+    "cardNumber": "199",
+    "printReference": "tools/card-templates/v3/shadow-dragon-151-200/editable/print-references/199.jpg",
+    "localCopy": "references/2925.jpg",
+    "printSHA256": "22fe30d6d2864e45fa10cf576e905becc0e24e47f03c199090694861067ac491",
+    "suppliedInChat": true,
+    "details": [
+      {
+        "source": "https://static.wikia.nocookie.net/dragonball/images/b/bf/WhirlwindSpinOceanusShenron.png",
+        "file": "references/source6.webp",
+        "sha256": "459e4f448633cd3647d5033a65cb0adfbde2844177b9d19864830af22072d8cb",
+        "note": "GT episode 51. Nearby frame of the two raised hands with a different blade position. The supplied frame establishes the expression."
+      }
+    ],
+    "change": "Restored Oceanus’s raised forearm, folded fingers, paired fingertips and gold wrist bangles.",
+    "review": "The GT shot confirms both gestures. On the finished card the power-stage panel covers most of the far hand. The near hand is crossed by a white energy blade.",
+    "changed": true
+  }
+]
