@@ -604,7 +604,13 @@ function render() {
     : gtRules(game.format) && game.phase==='Discard' ? 'Rejuvenation' : game.phase;
   $('turn-bar').hidden=preparing;
   $('turn-bar').innerHTML = preparing?'':`<div class="turn-status"><h2>${turnHeading}</h2>${playing?`<p><span class="phase-turn">Turn ${esc(game.turnNumber)}</span> <strong class="phase-name">${esc(phaseName)}</strong></p>`:''}</div><div class="toolbar turn-commands">${actions}</div>`;
-  $('setup-bar').innerHTML = (preparing && game.format ? '<span class="setup-format">'+formats[game.format].name+'</span>' : '') + setupHTML(p);
+  $('setup-bar').innerHTML = setupHTML(p);
+  if (preparing && Object.hasOwn(formats,game.format)) {
+    const format = document.createElement('span');
+    format.className = 'setup-format';
+    format.textContent = formats[game.format].name;
+    $('setup-bar').prepend(format);
+  }
   $('recover-lobby-deck')?.addEventListener('click',()=>{const code=room;returnToLobby();$('room-code').value=code;});
   const board = $('board');
   board.querySelectorAll(':scope > .player-field').forEach(field=>field.remove());
