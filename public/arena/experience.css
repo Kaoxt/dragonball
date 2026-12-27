@@ -453,24 +453,54 @@ body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-
  }
  .arena-log-tools {display:flex;align-items:center;justify-content:space-between;gap:6px;border-bottom:1px solid #54555b;padding-bottom:6px}
  .arena-table-page #arena-log-pane{display:flex;flex-direction:column;gap:7px;min-height:0;overflow:hidden}
- html:root[data-site-variant=v3] body.arena-table-page :is(.arena-log-tools,.arena-table-tools) button:is(#concede,#arena-sound,#switch-seat,#copy-invite) {
+ html:root[data-site-variant=v3] body.arena-table-page :is(.arena-log-tools,.arena-table-tools) button:is(#concede,#arena-sound,#report-error,#switch-seat,#copy-invite) {
    min-height:40px;padding:7px 12px;font-size:13px;font-weight:750;white-space:nowrap;
    background:#17191e;color:#fff;border:1px solid #68696e;border-radius:9px
  }
  html:root[data-site-variant=v3] body.arena-table-page .arena-table-tools button#concede {border-color:#fa5366}
+ #report-error {display:inline-flex;align-items:center;justify-content:center;gap:6px}
+ #report-error svg {color:#ffbc65}
  .arena-table-tools button:disabled {opacity:.5}
  .arena-table-tools button:hover:enabled {filter:brightness(1.25)}
  @media(max-width:530px) {
-   html:root[data-site-variant=v3] body.arena-table-page #table .arena-table-tools button:is(#concede,#arena-sound,.arena-fullscreen-toggle) {
+   html:root[data-site-variant=v3] body.arena-table-page #table .arena-table-tools button:is(#concede,#arena-sound,#report-error,.arena-fullscreen-toggle) {
      min-width:40px;padding:6px clamp(4px,calc(5vw - 12px),8px);font-size:12px
    }
+   #report-error {width:40px}
+   #report-error span,.arena-expanded .arena-table-tools .fullscreen-label {display:none}
  }
- @media(max-width:390px) {
-   .arena-expanded .arena-table-tools .fullscreen-label {display:none}
+ @media(max-width:430px) {
+   .arena-table-tools {gap:4px}
+   html:root[data-site-variant=v3] body.arena-table-page #table .arena-table-tools button:is(#concede,#arena-sound,.arena-fullscreen-toggle) {padding-inline:4px}
  }
- @media(max-width:319px) {
+ @media(max-width:379px) {
    .arena-table-tools .fullscreen-label {display:none}
  }
+ body.arena-table-page #arena-report-dialog {
+   box-sizing:border-box;width:min(460px,94vw);max-height:90dvh;overflow:auto;
+   background:var(--panel-stripes) #101114;color:white;border:1px solid #555861;
+   border-top:3px solid #f46928;border-radius:10px;box-shadow:0 20px 70px #000b;
+   padding:clamp(16px,4vw,24px);text-align:left
+ }
+ #arena-report-dialog::backdrop {background:#05060aba}
+ #arena-report-form {display:grid;gap:14px;margin:0;min-width:0}
+ #arena-report-form h2 {margin:0;font:700 24px/1.2 var(--font-ui,sans-serif);text-transform:none}
+ #arena-report-form p,#arena-report-form small,#arena-report-form ol {font:400 14px/1.5 var(--font-ui,sans-serif);color:#d2d5db;margin:0}
+ #arena-report-form #arena-report-context {color:#ffbc65;margin-bottom:14px;font-weight:700}
+ #arena-report-form label {display:block;color:white;font-size:15px;font-weight:700}
+ #arena-report-form textarea {
+   display:block;box-sizing:border-box;resize:vertical;width:100%;margin:6px 0 12px;
+   padding:10px;background:#15181d;border:1px solid #696e77;border-radius:6px;
+   color:white;font:400 16px/1.4 var(--font-ui,sans-serif)
+ }
+ #arena-report-form summary {cursor:pointer;font-weight:700;font-size:14px;padding:10px 0}
+ #arena-report-form ol {list-style:none;max-height:25dvh;overflow:auto;overflow-wrap:anywhere;padding:0 8px;background:#111318}
+ #arena-report-form li {border-bottom:1px solid #373a41;padding:6px 0}
+ #arena-report-form #arena-report-status {color:#ffce91}
+ #arena-report-status:empty {display:none}
+ .arena-report-actions {display:flex;gap:12px;justify-content:flex-end}
+ #arena-report-form button {min-height:44px;padding:8px 16px;font-size:15px;font-weight:700}
+ html:root[data-site-variant=v3] body.arena-table-page #arena-report-close {background:#191b20;color:white;border:1px solid #68696e}
  body.arena-table-page #concede-dialog {
    box-sizing:border-box;width:min(380px,92vw);padding:32px 20px 20px;text-align:center;
    background:#1e2024;color:white;border:1px solid #555861;border-radius:18px;box-shadow:0 20px 70px #0009
@@ -596,12 +626,25 @@ html[data-site-design=v2] #card-zoom .level-arrow:not([hidden]) {
 }
 .mat-controls .phase-name {letter-spacing:.055em}
 
-/* Center on the seam even when the two fields have different heights. */
-#arena-phase-notice {
-  position:absolute;top:0;left:50%;translate:-50% -50%;width:min(54%,480px);
-  aspect-ratio:480/216;container-type:inline-size;display:grid;place-items:center;
-  pointer-events:none;user-select:none;filter:drop-shadow(0 3px 3px #05070bd9);
+/* Both notices are anchored to .mat-controls, the seam between the two fields. */
+#arena-phase-notice,#arena-combat-notice {
+  position:absolute;z-index:1;top:0;left:50%;translate:-50% -50%;
+  width:min(58%,416px);aspect-ratio:480/216;container-type:inline-size;margin:0;
+  text-align:center;pointer-events:none;user-select:none;filter:drop-shadow(0 3px 3px #05070bd9);
 }
+@media(orientation:landscape) {
+  #arena-phase-notice,#arena-combat-notice {width:min(40%,340px)}
+}
+@container (max-width:360px) {
+  #arena-phase-notice,#arena-combat-notice {width:48%}
+}
+#arena-phase-notice,.combat-notice-stamp {display:grid;place-items:center}
+#arena-phase-notice strong,#arena-combat-notice strong {
+  color:#07090d;font:italic 900 11cqw/.9 var(--arena-headline);
+  text-transform:uppercase;letter-spacing:.07em;padding-left:.07em;white-space:pre-line;overflow-wrap:anywhere;
+  -webkit-text-stroke:.025em #fff;paint-order:stroke fill;text-shadow:.028em .04em #fff;
+}
+#arena-combat-notice[hidden],
 #arena-phase-notice[hidden],
 #arena-phase-notice[data-phase="Planning"] .phase-power,
 #arena-phase-notice[data-phase="Power Up"] .phase-planning {display:none}
@@ -612,50 +655,13 @@ html[data-site-design=v2] #card-zoom .level-arrow:not([hidden]) {
   mask:url('/arena/matchup-purple.webp') left center/86% 100% no-repeat,
        url('/arena/matchup-purple.webp') right center/86% 86% no-repeat;
 }
-#arena-phase-notice strong {
-  color:#07090d;font:italic 900 14cqw/.82 var(--arena-headline);text-align:center;
-  text-transform:uppercase;letter-spacing:.12em;padding-left:.12em;white-space:pre-line;
-  -webkit-text-stroke:.025em #fff;paint-order:stroke fill;text-shadow:.028em .04em #fff;scale:1.12 1;
-}
-#arena-phase-notice[data-phase="Power Up"] strong {font-size:16cqw;letter-spacing:.16em;padding-left:.16em}
-@media(orientation:landscape) {
-  #arena-phase-notice {width:min(40%,340px)}
-}
-@media(orientation:portrait) {
-  @container (max-width:480px) {
-    #arena-phase-notice {width:62%;top:-20px;translate:-50% -100%}
-  }
-}
-@media(prefers-reduced-motion:no-preference) {
-  #arena-phase-notice {animation:phase-stamp .9s ease-out both}
-  #arena-phase-notice strong {animation:phase-lettering .18s cubic-bezier(.2,.8,.3,1.15) both}
-  @keyframes phase-stamp {
-    0% {opacity:0;transform:scale(.72)}
-    16% {opacity:1;transform:scale(1.04)}
-    27%,82% {opacity:1;transform:scale(1)}
-    100% {opacity:0;transform:scale(1.03)}
-  }
-  @keyframes phase-lettering {
-    from {clip-path:inset(0 48%);transform:scaleX(.55)}
-    to {clip-path:inset(-10%);transform:scaleX(1)}
-  }
-}
-
-#arena-combat-notice {
-  position:absolute;z-index:12;top:50%;left:50%;transform:translate(-50%,-50%);
-  width:min(54%,26rem);margin:0;pointer-events:none;text-align:center;
-  filter:drop-shadow(0 3px 2px #090a0c88);
-}
-#arena-combat-notice[hidden] {display:none}
 .combat-notice-stamp {
-  --notice-ink:#fb782f;position:relative;isolation:isolate;display:grid;justify-items:center;
-  gap:.4em;padding:clamp(12px,2.4cqw,27px) 8%;color:#111318;
+  --notice-ink:#fb782f;position:absolute;inset:0;isolation:isolate;
 }
 #arena-combat-notice[data-kind=attack] .combat-notice-stamp {--notice-ink:#29cebd}
 #arena-combat-notice[data-kind=mastery] .combat-notice-stamp {--notice-ink:#ffbe38}
 #arena-combat-notice[data-kind=sensei] .combat-notice-stamp {--notice-ink:#78cbff}
 #arena-combat-notice[data-kind=trigger] .combat-notice-stamp {--notice-ink:#ffbe38}
-#arena-combat-notice[data-kind=trigger] .combat-notice-title {font-size:clamp(18px,4.6cqw,46px);overflow-wrap:anywhere}
 #arena-combat-notice[data-kind=trigger] .combat-notice-detail {white-space:pre-line;line-height:1.3;padding:.3em .65em}
 .combat-notice-stamp::before,.combat-notice-stamp::after {
   content:'';position:absolute;pointer-events:none;z-index:-1;
@@ -670,20 +676,25 @@ html[data-site-design=v2] #card-zoom .level-arrow:not([hidden]) {
     radial-gradient(var(--notice-ink) 1.1px,transparent 1.4px) center/4px 4px;
   clip-path:polygon(3% 72%,15% 43%,7% 46%,26% 12%,40% 16%,49% 0,96% 6%,82% 31%,98% 26%,87% 58%,96% 56%,70% 85%,62% 82%,56% 99%,8% 91%,18% 70%);
 }
-.combat-notice-title {
-  max-width:100%;font:italic 900 clamp(22px,5.9cqw,61px)/.9 var(--arena-headline);
-  letter-spacing:.07em;text-transform:uppercase;white-space:pre-line;
-  text-shadow:1px 2px #fff;
-}
+/* Long captions can wrap without pushing the headline off the seam. */
 .combat-notice-detail {
+  position:absolute;top:76%;left:50%;translate:-50% 0;width:max-content;box-sizing:border-box;
   max-width:100%;overflow-wrap:anywhere;padding:.14em .55em .2em;background:#15171b;color:white;
-  font:700 clamp(10px,1.7cqw,16px)/1.13 var(--font-ui,sans-serif);
+  font:700 clamp(10px,4cqw,16px)/1.13 var(--font-ui,sans-serif);
 }
 @media(prefers-reduced-motion:no-preference) {
-  #arena-combat-notice[data-kind=entry] .combat-notice-stamp {animation:combat-stamp-entry .16s ease-out both}
-  #arena-combat-notice:is([data-kind=attack],[data-kind=mastery],[data-kind=sensei],[data-kind=trigger]) .combat-notice-stamp {animation:combat-stamp-attack .14s ease-out both}
-  @keyframes combat-stamp-entry {from{opacity:.1;transform:translateX(-5%) scale(.93)}}
-  @keyframes combat-stamp-attack {from{opacity:.1;transform:scale(1.09)}}
+  #arena-phase-notice {animation:phase-stamp .9s ease-out both}
+  #arena-combat-notice {animation:combat-stamp .16s ease-out both}
+  #arena-phase-notice strong,#arena-combat-notice strong {animation:phase-lettering .18s cubic-bezier(.2,.8,.3,1.15) both}
+  @keyframes phase-stamp {
+    0%,100% {opacity:0}
+    16%,82% {opacity:1}
+  }
+  @keyframes combat-stamp {from {opacity:0}}
+  @keyframes phase-lettering {
+    from {clip-path:inset(0 48%)}
+    to {clip-path:inset(-10%)}
+  }
 }
 
 /* The playmat stays interactive behind the decision so a defender can also use their hand. */

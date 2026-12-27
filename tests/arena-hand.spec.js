@@ -516,3 +516,47 @@ test('discard down enlarges cards on tap or Enter and selects only by drag or Sh
   await expect(hand).toHaveCount(1);
   await expect(hand).toHaveAttribute('data-card', kept);
 });
+
+test('Report Error previews battle events and preserves comments on retry without sending private cards or chat', async ({page},testInfo) => {
+  const requests = [];
+  await page.route('**/api/arena-reports', route => {
+    requests.push(route.request().postDataJSON());
+    return route.fulfill(requests.length === 1 ? {status:503,json:{error:'Try again.'}} : {status:201,json:{id:42}});
+  });
+  await resumeHand(page,['frieza-p9-red-blocking-hand'],{opponent:['frieza-005-red-energy-disk']});
+  await page.evaluate(() => {
+    const key = 'score-arena-session-v1';
+    const saved = JSON.parse(sessionStorage.getItem(key));
+    saved.game.log.push({text:'Goku used a power.',at:Date.now()},{text:'Goku : secret chat',at:Date.now()});
+    sessionStorage.setItem(key,JSON.stringify(saved));
+  });
+  await page.reload();
+  const button = page.getByRole('button',{name:'Report Error',exact:true});
+  await button.click();
+  const dialog = page.getByRole('dialog',{name:'Report an error'});
+  await expect(dialog).toBeVisible();
+  await dialog.locator('summary').click();
+  await expect(dialog.locator('ol')).toContainText('Goku used a power.');
+  await expect(dialog).not.toContainText('secret chat');
+  await dialog.locator('summary').click();
+  const comment = dialog.getByRole('textbox');
+  await comment.fill('The stage counter did not move.');
+  await dialog.screenshot({path:testInfo.outputPath('arena-report.png')});
+  const send = dialog.getByRole('button',{name:'Send Report'});
+  await send.click();
+  await expect(dialog.getByRole('status')).toHaveText('Try again.');
+  await expect(comment).toHaveValue('The stage counter did not move.');
+  await send.click();
+  await expect(dialog.getByRole('status')).toContainText('Report #42 sent');
+  expect(requests).toHaveLength(2);
+  expect(requests[0]).toEqual(requests[1]);
+  expect(requests[0]).toMatchObject({comment:'The stage counter did not move.',seat:0,mode:'practice',phase:'Combat'});
+  expect(requests[0].players.map(p=>p.handCount)).toEqual([1,1]);
+  expect(JSON.stringify(requests[0])).not.toMatch(/secret chat|frieza-p9|frieza-005|zones|token/);
+  await dialog.getByRole('button',{name:'Done'}).click();
+  await expect(dialog).toBeHidden();
+  await button.click();
+  await expect(comment).toHaveValue('');
+  await dialog.getByRole('button',{name:'Cancel'}).click();
+  expect(requests).toHaveLength(2);
+});

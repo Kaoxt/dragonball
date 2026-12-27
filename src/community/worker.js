@@ -1,5 +1,6 @@
 import { mailSchema, mailRequest } from './mail.js';
 import { uploadSchema, uploadRequest } from './uploads.js';
+import { arenaReportsSchema, arenaReportsRequest } from './arena-reports.js';
 import { decksRequest } from './decks-api.js';
 import { publishOfficialDecks } from './official-decks.js';
 import { avatarRequest } from './avatar-upload.js';
@@ -17,6 +18,7 @@ export class Community extends DurableObject{
   if (grantJarrettAdministrator(this.db) === 'applied') console.info('Applied the requested Jarrett administrator grant.');
   // A failed collection import must never take the community service offline.
   try { publishOfficialDecks(this.db); } catch (error) { console.error('Official deck publication rolled back', error); }
+  arenaReportsSchema(this.db);
   mailSchema(this.db);});}
  getPublicTopic(id, news){return publicTopic(this.db,id,news);}
  async fetch(request){
@@ -25,6 +27,7 @@ export class Community extends DurableObject{
   if(u.pathname.startsWith('/api/admin/uploads')||u.pathname.startsWith('/api/files/'))return uploadRequest(request,this.communityEnv);
   if(u.pathname.startsWith('/api/avatars/')||['/api/auth/avatar','/api/auth/avatar-remove'].includes(u.pathname))return avatarRequest(request,this.communityEnv);
   if(u.pathname.startsWith('/api/auth/'))return authRequest(request,this.communityEnv);
+  if(u.pathname==='/api/arena-reports'||u.pathname==='/api/admin/arena-reports')return arenaReportsRequest(request,this.communityEnv);
   if(u.pathname==='/api/decks')return decksRequest(request,this.communityEnv);
   const context={request,env:this.communityEnv};
   if(u.pathname==='/api/forum/images'||u.pathname.startsWith('/api/forum/images/'))return forumImageRequest(request,this.communityEnv);
