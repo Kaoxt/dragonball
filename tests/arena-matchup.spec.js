@@ -65,6 +65,7 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   await expect(discard).toContainText('1 of 2 selected');
   await choices.nth(1).press('Shift+Enter');
   await discard.getByRole('button',{name:'Confirm Discard',exact:true}).click();
+  await page.getByRole('button',{name:'Rejuvenate',exact:true}).click();
   await expect(page.locator('#power-response')).toBeHidden();
   await expect(page.locator('.player-field:not(.opponent) [data-zone=deck] .zone-label')).toContainText('48');
   await expect(page.locator('#hand .card')).toHaveCount(1);

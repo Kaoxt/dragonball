@@ -91,7 +91,7 @@ export class GameRoom extends DurableObject {
       const body = JSON.parse(text);
       if (action === 'create') {
         if (this.game) return json({ error: 'Room exists.' }, 409);
-        this.game = newGame();
+        this.game = newGame(body.format ?? 'z');
       } else if (!this.game) return json({ error: 'Room not found or expired.' }, 404);
       let seat = this.game.players.findIndex(p => p.token === hash);
       if (seat < 0) {
@@ -106,7 +106,7 @@ export class GameRoom extends DurableObject {
         seat = addPlayer(this.game, hash, user?.displayName || user?.username || body.name, user?.avatarUrl);
       }
       await this.save(); this.broadcast();
-      return json({ id, seat }, 200, { 'Set-Cookie': `score_session=${secret}; Path=/api/room/${id}/; HttpOnly; SameSite=Strict; Max-Age=604800${secure}` });
+      return json({ id, seat, format:this.game.format }, 200, { 'Set-Cookie': `score_session=${secret}; Path=/api/room/${id}/; HttpOnly; SameSite=Strict; Max-Age=604800${secure}` });
     } catch (e) { return json({ error: e.message || 'Unable to join.' }, 400); }
   }
   async webSocketMessage(ws, message) {

@@ -789,3 +789,54 @@ body.arena-table-page #hand-attack-picker .turn-confirm-actions button {min-widt
 @media (max-width:379px) {
  #hand-attack-options button {width:100%;gap:12px;text-align:left;font-size:13px}
 }
+
+/* Arena format and private draw order. */
+.arena-table-page .lobby-deck-picker #format-description {font-size:12px;line-height:1.4;margin:5px 0 14px;text-wrap:pretty}
+.arena-table-page .mat-controls #setup-bar:has(label) {
+  display:grid;grid-template-columns:minmax(0,min(34%,148px)) 1fr;gap:3px
+}
+.mat-controls #setup-bar:has(label) :is(.setup-format,label) {grid-column:1;max-width:100%;display:block}
+.mat-controls #setup-bar:has(label) button {grid-column:2;grid-row:1/4;justify-self:end;max-width:53%;white-space:normal}
+.mat-controls #setup-bar:has(label) select {display:block;font-size:12px;min-height:36px}
+.mat-controls #setup-bar .setup-format {width:max-content}
+#power-response.draw-order-panel {
+  position:fixed;z-index:50;inset:0;margin:auto;width:min(840px,94vw);height:max-content;
+  max-height:94dvh;overflow:auto;overscroll-behavior:contain;
+  padding:clamp(12px,2.5vw,22px);background:var(--panel-stripes) #101114;
+  box-shadow:0 0 0 100vmax #050508ce,0 10px 36px #0009;border:1px solid #5c5c63;border-top:4px solid var(--news-red);
+  border-radius:6px;text-align:center
+}
+#power-response.draw-order-panel h3 {margin:0;color:white;font:700 22px/1.15 'Arena Display',sans-serif}
+#power-response.draw-order-panel p {margin:6px 0 12px;min-height:2.8em;display:grid;align-items:center;font:500 13px/1.4 var(--font-ui),sans-serif;color:#ddd}
+.draw-order {display:flex;gap:14px;justify-content:center}
+.draw-order>div {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%;max-width:min(390px,107dvh)}
+.draw-order strong {grid-column:1/-1;color:#ff9969;font-size:14px}
+.draw-order>div+div strong {color:#c6c8ce}
+html:root[data-site-design=v2] body.arena-table-page #table #power-response.draw-order-panel .draw-order button {
+  display:block;position:relative;aspect-ratio:5/7;width:100%;max-width:none;height:auto;min-height:0;padding:0;
+  border:0;border-radius:6px;background:#19191e;box-shadow:none;margin:0;overflow:hidden;color:white;
+  font:600 12px/1.25 var(--font-ui),sans-serif;overflow-wrap:anywhere;transform:none
+}
+#power-response .draw-order button::before,#power-response .draw-order button::after {display:none}
+#power-response .draw-order img[hidden] {display:none}
+#power-response .draw-order img:not([hidden])+span {display:none}
+#power-response .draw-order img {width:100%;height:100%;object-fit:contain;display:block}
+#power-response .draw-order button b {position:absolute;bottom:0;left:0;background:#16161b;color:white;padding:4px 7px;border-radius:0 7px 0 0}
+#power-response .draw-order button[aria-pressed=true] {outline:3px solid #ff8536;outline-offset:0}
+#power-response .draw-order button[aria-pressed=true] b {background:#ff8536;color:#111}
+.draw-order-actions {display:flex;justify-content:center;gap:8px;margin-top:16px}
+#power-response .draw-order-actions button {margin:0;min-width:0;white-space:nowrap}
+#power-response .draw-order-actions button:disabled {opacity:.55}
+#power-response .draw-card-preview {padding:0;border:0;background:none;text-align:center;max-height:95dvh}
+.draw-card-preview::backdrop {background:#07070ae8}
+.draw-card-preview img {display:block;max-height:78dvh;max-width:82vw;margin:0 auto 10px}
+@media (max-width:680px) and (orientation:portrait) {
+  #power-response.draw-order-panel {max-width:430px}
+  .draw-order {flex-direction:column;align-items:center}
+  .draw-order>div {max-width:min(370px,58dvh)}
+}
+@media (orientation:landscape) and (max-height:420px) {
+  #power-response.draw-order-panel {padding:10px 14px}
+  #power-response.draw-order-panel p {margin:2px 0 6px}
+  .draw-order-actions {margin-top:10px}
+}
