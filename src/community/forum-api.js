@@ -22,13 +22,12 @@ function categoryForPost(value, categoryId, admin, previous) {
 const protectCategory=c=>({...c,read_only:c.id===ANNOUNCEMENTS_ID?1:c.read_only});
 const categories = async db => (await db.prepare('SELECT * FROM forum_categories ORDER BY position,id').all()).results.map(protectCategory);
 const sections = async db => (await db.prepare('SELECT * FROM forum_sections ORDER BY position,id').all()).results;
-const categoryOverview = async db => (await db.prepare(`SELECT c.*,
+const overviewFields = `
  (SELECT COUNT(*) FROM forum_topics t WHERE t.category_id=c.id AND t.hidden=0) AS topic_count,
  (SELECT COUNT(*) FROM forum_replies r JOIN forum_topics t ON t.id=r.topic_id WHERE t.category_id=c.id AND t.hidden=0 AND r.hidden=0) AS reply_count,
  (SELECT t.id FROM forum_topics t WHERE t.category_id=c.id AND t.hidden=0 ORDER BY t.updated_at DESC,t.id DESC LIMIT 1) AS latest_id,
  (SELECT t.title FROM forum_topics t WHERE t.category_id=c.id AND t.hidden=0 ORDER BY t.updated_at DESC,t.id DESC LIMIT 1) AS latest_title,
- (SELECT t.updated_at FROM forum_topics t WHERE t.category_id=c.id AND t.hidden=0 ORDER BY t.updated_at DESC,t.id DESC LIMIT 1) AS latest_at
- FROM forum_categories c ORDER BY c.position,c.id`).all()).results.map(protectCategory);
+ (SELECT t.updated_at FROM forum_topics t WHERE t.category_id=c.id AND t.hidden=0 ORDER BY t.updated_at DESC,t.id DESC LIMIT 1) AS latest_at`;
 const unreadSql=`(SELECT COUNT(*) FROM forum_replies ur WHERE ur.topic_id=t.id AND ur.hidden=0 AND ur.id>f.last_read_reply AND ur.member_id!=f.member_id)`;
 const latestReply = `(SELECT lr.id FROM forum_replies lr WHERE lr.topic_id=t.id AND lr.hidden=0 ORDER BY lr.id DESC LIMIT 1)`;
 const latestPostedAt = 'COALESCE(last_reply.created_at,t.created_at)';
@@ -43,6 +42,20 @@ const memberGroup = `CASE (SELECT role FROM auth_accounts WHERE id=m.user_id)
   ELSE 'Member' END AS member_group`;
 const topicFieldsFrom = `t.*,${memberLikes},${latestFields},c.name AS category_name,${memberSelect},((SELECT COUNT(*) FROM forum_topics ft WHERE ft.member_id=m.id AND ft.hidden=0)+(SELECT COUNT(*) FROM forum_replies fr JOIN forum_topics ft ON ft.id=fr.topic_id WHERE fr.member_id=m.id AND fr.hidden=0 AND ft.hidden=0)) AS post_count,${replyCount} AS reply_count FROM forum_topics t JOIN forum_categories c ON c.id=t.category_id ${memberJoin} ${latestJoins}`;
 const topicSelect = `SELECT ${topicFieldsFrom}`;
+// Use the same read positions as the topic list. Guests get the News
+// seven-day window, measured from visible posts rather than moderation updates.
+async function categoryOverview(db,session,me,parentId=null){
+  const now=Date.now();
+  const values=session?[session.id,me?.id||'']:[new Date(now-7*86400000).toISOString(),new Date(now).toISOString()];
+  const activity=`EXISTS (SELECT 1 FROM forum_topics t ${session?'':lastReplyJoin}
+    WHERE t.category_id=c.id AND t.hidden=0 AND ${session?topicUnreadSql:`${latestPostedAt}>? AND ${latestPostedAt}<=?`})`;
+  // Topic lists show only their subforums, but still need every category
+  // name for navigation. Skip counts and unrelated activity checks there.
+  const fields=parentId?`CASE WHEN c.parent_id=? THEN ${activity} ELSE 0 END`:`${overviewFields}, ${activity}`;
+  if(parentId)values.unshift(parentId);
+  const rows=await db.prepare(`SELECT c.*, ${fields} AS has_new FROM forum_categories c ORDER BY c.position,c.id`).bind(...values).all();
+  return rows.results.map(protectCategory);
+}
 const topicPages=async(db,from,values,current)=>{
   const {total}=await db.prepare(`SELECT COUNT(*) AS total ${from}`).bind(...values).first();
   const totalPages=Math.max(1,Math.ceil(total/25)),selected=Math.min(current,totalPages);
@@ -153,12 +166,12 @@ export const onRequestGet = context => forumHandle(context,false,async({db,sessi
   if(view==='section'){
     const section=common.sections.find(s=>s.id===id(q.get('id')));
     if(!section)throw new IssueError('Section not found.',404);
-    return reply({...common,section,categories:(await categoryOverview(db)).filter(c=>c.section_id===section.id)});
+    return reply({...common,section,categories:(await categoryOverview(db,session,me)).filter(c=>c.section_id===section.id)});
   }
   if(view==='categories'){
     const stats=await db.prepare(`SELECT (SELECT COUNT(*) FROM forum_members) AS members,(SELECT COUNT(*) FROM forum_topics WHERE hidden=0) AS topics,((SELECT COUNT(*) FROM forum_topics WHERE hidden=0)+(SELECT COUNT(*) FROM forum_replies r JOIN forum_topics t ON t.id=r.topic_id WHERE r.hidden=0 AND t.hidden=0)) AS posts`).first();
     const newestMember=await db.prepare(`SELECT ${memberSelect},m.created_at FROM forum_members m LEFT JOIN account_preferences p ON p.user_id=m.user_id LEFT JOIN account_avatars a ON a.user_id=m.user_id WHERE m.banned=0 ORDER BY m.created_at DESC,m.rowid DESC LIMIT 1`).first();
-    return reply({...common,categories:await categoryOverview(db),stats,newestMember});
+    return reply({...common,categories:await categoryOverview(db,session,me),stats,newestMember});
   }
   if(view==='self'){const stats=me?await db.prepare(`SELECT ${counts} FROM forum_members m WHERE m.id=?`).bind(me.id).first():{topic_count:0,reply_count:0,likes_received:0};const follows=me?await db.prepare(`SELECT COUNT(*) AS total,COALESCE(SUM(CASE WHEN ${unreadSql}>0 THEN 1 ELSE 0 END),0) AS unread FROM forum_topics t LEFT JOIN forum_follows f ON f.topic_id=t.id AND f.member_id=? LEFT JOIN forum_category_follows cf ON cf.category_id=t.category_id AND cf.member_id=? WHERE (f.member_id IS NOT NULL OR cf.member_id IS NOT NULL) AND t.hidden=0`).bind(me.id,me.id).first():{total:0,unread:0};return reply({...common,about:me?.about||'',stats,follows});}
   if(view==='member'){
@@ -222,9 +235,11 @@ export const onRequestGet = context => forumHandle(context,false,async({db,sessi
   SELECT ${session?topicUnreadSql:'0'} AS unread,${topicFieldsFrom}
   JOIN topic_page ON topic_page.id=t.id ORDER BY ${orderBy}`)
     .bind(...values,pagination.pageSize,(pagination.page-1)*pagination.pageSize,...viewer).all()).results;
-  const categoryFollow=q.get('category')?await db.prepare('SELECT COUNT(*) AS follower_count,COALESCE(MAX(CASE WHEN member_id=? THEN 1 ELSE 0 END),0) AS following FROM forum_category_follows WHERE category_id=?').bind(me?.id||'',id(q.get('category'))).first():null;
+  const categoryId=q.get('category')?id(q.get('category')):null;
+  const categoryFollow=categoryId?await db.prepare('SELECT COUNT(*) AS follower_count,COALESCE(MAX(CASE WHEN member_id=? THEN 1 ELSE 0 END),0) AS following FROM forum_category_follows WHERE category_id=?').bind(me?.id||'',categoryId).first():null;
+  const forums=categoryId?await categoryOverview(db,session,me,categoryId):await categories(db);
   // Bodies are not needed on list pages.
-  return reply({...common,categoryFollow,lastLogin,categories:await categories(db),topics:rows.map(({body,...t})=>t),...pagination});
+  return reply({...common,categoryFollow,lastLogin,categories:forums,topics:rows.map(({body,...t})=>t),...pagination});
 });
 export const onRequestPost = context => forumHandle(context,true,async({db,session,admin,reply})=>{
   const data=await forumInput(context.request);

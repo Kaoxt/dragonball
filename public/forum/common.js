@@ -7,7 +7,7 @@
   function clearTopicLists(){
     for(const cache of [readCache,pendingReads]){
       for(const key of cache.keys()){
-        if(['list','followed'].includes(new URLSearchParams(key).get('view')))cache.delete(key);
+        if(['categories','section','list','followed'].includes(new URLSearchParams(key).get('view')))cache.delete(key);
       }
     }
   }
@@ -29,7 +29,7 @@
         const result=await response.json().catch(()=>{throw Error('Unable to load the response. Please try again.');});
         if(!response.ok)throw Error(result.error||'Unable to connect. Please try again.');
         // Opening a topic also advances the reader's position. Back must
-        // recheck the unread filter, counts and dots on the previous list.
+        // refresh both forum badges and unread topic lists.
         if(data)clearReadCache();
         else if(result.authenticated&&result.topic)clearTopicLists();
         return result;
