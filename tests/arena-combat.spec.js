@@ -8,10 +8,6 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
   const guest = await browser.newPage({baseURL, viewport:{width:390,height:844}});
   const pages = [host, guest];
   try {
-    // Private matches use a manual defender draw. Seed that hand through
-    // the local room's normal action so the Worker deals real, private cards.
-    let defender;
-    await guest.routeWebSocket('**/api/room/*/socket', socket => { defender = socket.connectToServer(); });
     for (const page of pages) await page.goto('/arena/');
     for(const [i,page] of pages.entries()) {
       const deck = practiceDeck(!!i);
@@ -31,7 +27,6 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
     await host.getByRole('button',{name:'Continue', exact:true}).click();
     await host.getByRole('button',{name:'Enter Combat', exact:true}).click();
     await expect(guest.locator('#turn-bar .phase-name')).toHaveText('Attack');
-    defender.send(JSON.stringify({type:'draw',count:3}));
     await expect(guest.locator('#hand .card')).toHaveCount(3);
     for (const page of pages) {
       await expect(page.locator('#arena-combat-notice')).toBeHidden();

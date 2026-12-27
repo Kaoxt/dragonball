@@ -1,4 +1,4 @@
-import { cardRules, compileCard } from './card-rules.js?v=20261224-defense-powers';
+import { cardRules, compileCard } from './card-rules.js?v=20261227-arena-formats';
 import { isHiTechPersonality } from './decks/eligibility.js';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js?v=20261205-combat-response';

@@ -1,5 +1,6 @@
 import {dragonBallEffects} from './dragon-ball-effects.js';
 import { catalog } from './cards/catalog.js';
+import {personalityCharacter} from './cards/personality-identity.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
 import { legacyPlayRules,legacyAlignments } from './cards/legacy-play-rules.js';
 const cards = new Map(catalog.map(c => [c.id, c]));
@@ -24,6 +25,10 @@ export function compileClause(input) {
     return [{op:'orderDeck',amount:Number(m[1]),target:m[2].toLowerCase()==='your'?'self':'opponent'}];
   if (/^For this Combat, any HIT effects that raise your anger or lower your opponent's anger become secondary effects$/i.test(text))
     return [{op:'combatRule',rule:'earlyAnger'}];
+  if (/^Your opponent cannot use Personality(?: powers)? or constant powers for (?:this|the rest of) Combat$/i.test(text))
+    return [{op:'disablePersonalityPowers',target:'opponent'}];
+  if (/^this attack cannot be prevented; raise your anger 1 level$/i.test(text))
+    return [{op:'unpreventable'},{op:'anger',target:'self',amount:1}];
   if (/^this Combat your Red attacks from hand gain Sword at the end of their titles while in use$/i.test(text))
     return [{op:'combatRule',rule:'redSword'}];
   if (/^Banish 5 cards from your Sensei Deck to make the HIT effects of your next Red attack secondary effects instead$/i.test(text))
@@ -103,8 +108,8 @@ export function compileClause(input) {
   if ((m=text.match(new RegExp('^(?:Place|Put|Return) (?:the )?(top|bottom) (?:(\\d+) )?cards? (?:of|from) your discard pile (?:on|at|to) (?:the )?(top|bottom) of your Life Deck$','i')))) return [{op:'move',target:'self',from:'discard',to:'deck',edge:m[1],bottom:m[3]==='bottom',amount:Number(m[2]||1)}];
   if ((m=text.match(/^(?:Place|Put|Return|Shuffle) (?:up to )?(\d+|a|an|one) cards? (?:from|in) your discard pile (?:on|at|to|into) (?:the )?(top|bottom)? ?(?:of )?your (Life Deck|hand)$/i))) return [{op:'move',target:'self',from:'discard',to:/hand/i.test(m[3])?'hand':'deck',amount:number(m[1]),choose:true,optional:/up to/i.test(text),bottom:m[2]==='bottom',shuffle:/^shuffle/i.test(text),ordered:m[2]==='top'}];
   if ((m=text.match(/^Choose (?:up to )?(\d+) cards? in your discard pile and (?:place|put|shuffle) (?:it|them) (?:on|at|to|into) (?:the )?(top|bottom)? ?(?:of )?your Life Deck$/i))) return [{op:'move',target:'self',from:'discard',to:'deck',amount:Number(m[1]),choose:true,optional:/up to/i.test(text),bottom:m[2]==='bottom',shuffle:/and shuffle/i.test(text),ordered:m[2]==='top'}];
-  if ((m=text.match(/^(?:Banish|Discard) (?:the )?(top|bottom) (?:(\d+) )?cards? (?:of|from) (your|your opponent's|an opponent's) (Life Deck|discard pile)$/i))) return [{op:'move',target:m[3]==='your'?'self':'opponent',from:/Life Deck/i.test(m[4])?'deck':'discard',to:/^Banish/i.test(text)?'removed':'discard',edge:m[1],amount:Number(m[2]||1)}];
-  if ((m=text.match(/^(?:Your opponent|An opponent) (?:must )?(?:discard|discards|banish|banishes) (\d+|a|an|one) cards? from (?:their|his|her) hand$/i))) return [{op:'move',target:'opponent',chooser:'opponent',from:'hand',to:/banish/i.test(text)?'removed':'discard',choose:true,amount:number(m[1])}];
+  if ((m=text.match(/^(?:Banish|Discard) (?:the )?(top|bottom) (?:(\d+) )?cards? (?:of|from) (your|your opponent's|an opponent's|their) (Life Deck|discard pile)$/i))) return [{op:'move',target:m[3]==='your'?'self':'opponent',from:/Life Deck/i.test(m[4])?'deck':'discard',to:/^Banish/i.test(text)?'removed':'discard',edge:m[1],amount:Number(m[2]||1)}];
+  if ((m=text.match(/^(?:Your opponent|An opponent|They) (?:must )?(?:discard|discards|banish|banishes) (\d+|a|an|one) cards? from (?:their|his|her) hand$/i))) return [{op:'move',target:'opponent',chooser:'opponent',from:'hand',to:/banish/i.test(text)?'removed':'discard',choose:true,amount:number(m[1])}];
   if ((m=text.match(/^(Discard|Banish) (\d+|a|an|one) cards? from your hand(?: to (.+))?$/i))) {
     const cost={op:'move',target:'self',from:'hand',to:/banish/i.test(m[1])?'removed':'discard',amount:number(m[2]),choose:true,cost:!!m[3]};
     return m[3]?[cost,...compileClause(m[3])]:[cost];
@@ -148,10 +153,93 @@ export function compileClause(input) {
   return [manual(text)];
 }
 
+// These checks read the board at resolution. In a discard pile the most
+// recent card is last, whereas the Life Deck is drawn from the front.
+function boardCondition(t) {
+  let m;
+  if((m=t.match(/^(?:at least (\d+) dragon balls are|there are at least (\d+) dragon balls) in play$/))) {
+    const count=Number(m[1]||m[2]);
+    return (p,q)=>p.zones.dragonballs.length+q.zones.dragonballs.length>=count;
+  }
+  if((m=t.match(/^your opponent (?:controls (\d+) or more|has at least (\d+)) dragon balls in play$/))) {
+    const count=Number(m[1]||m[2]);
+    return (p,q)=>q.zones.dragonballs.length>=count;
+  }
+  if((m=t.match(/^you have at least (\d+) (allies|drills) in play$/))) {
+    const [,count,zone]=m;
+    return p=>p.zones[zone].length>=Number(count);
+  }
+  if(t==='your opponent has more cards in their discard pile than you do in yours')
+    return (p,q)=>q.zones.discard.length>p.zones.discard.length;
+  if((m=t.match(/^(red flying kick|blue flying kick) is in your discard pile$/)))
+    return p=>p.zones.discard.some(c=>cardName(c).toLowerCase()===m[1]);
+  if((m=t.match(/^the (top|bottom) (?:card of your discard pile is|(\d+) cards of your discard pile are) (red|saiyan)(?: style(?: cards)?)?$/))) {
+    const count=Number(m[2]||1),style=m[3];
+    return p=>{
+      const pile=p.zones.discard;
+      if(pile.length<count)return false;
+      const cards=m[1]==='top'?pile.slice(-count):pile.slice(0,count);
+      return cards.every(card=>cardData(card).style?.toLowerCase()===style);
+    };
+  }
+  if(t==='your opponent has more stages than you')return (p,q)=>q.stages>p.stages;
+  if(t==='your main personality is krillin at level 1')
+    return p=>p.level===1&&personalityCharacter(p.personalities[0])==='krillin';
+  return null;
+}
+
+export const isMajinPersonality=card=>/^(?:majin |dabura|pui pui|yakon|yamu|spopovitch)/.test(personalityCharacter(card));
+
+// Match complete clauses. Both the compiler and the game use this same set of
+// checks so that a missing style or zero anger is a result, never a choice.
+export function playerCondition(text) {
+  const t=normalize(text).toLowerCase();
+  const parts=t.split(' and ');
+  if(parts.length>1) {
+    const checks=parts.map(playerCondition);
+    return checks.every(Boolean)?(p,q,actor)=>checks.every(check=>check(p,q,actor)):null;
+  }
+  let m;
+  if((m=t.match(/^(your|their|your opponent's) anger is (\d+)(?:(\+)| or (\d+))?$/))) {
+    const [,whose,value,minimum,other]=m;
+    return (p,q)=>{
+      const anger=whose==='your'?p.anger:q.anger;
+      return minimum?anger>=Number(value):anger===Number(value)||anger===Number(other);
+    };
+  }
+  if((m=t.match(/^(you have|your opponent has) (\d+)(?: or (more|fewer))? anger$/))) {
+    const [,whose,value,comparison]=m;
+    return (p,q)=>{
+      const anger=whose==='you have'?p.anger:q.anger;
+      return comparison==='more'?anger>=Number(value):comparison==='fewer'?anger<=Number(value):anger===Number(value);
+    };
+  }
+  if(t==='have more than 3 anger')return p=>p.anger>3;
+  if((m=t.match(/^(you|your opponent) (?:(did not declare|declared|have) )?(?:an? )?(?:(red|blue|black|orange|namekian|saiyan|freestyle) )?tokui?[- ]waza$/))) {
+    const [,who,verb,style]=m;
+    return (p,q)=>{
+      const declared=(who==='you'?p:q).tokui;
+      const matches=style?declared?.toLowerCase()===style:!!declared;
+      return verb==='did not declare'?!matches:matches;
+    };
+  }
+  if(t==='your opponent did not')return (p,q)=>!q.tokui;
+  if(/^both players declared (?:a )?tokui[- ]waza$/.test(t))return (p,q)=>!!p.tokui&&!!q.tokui;
+  if(t==='used by hercule')return (p,q,actor)=>personalityCharacter(actor)==='hercule';
+  if(t==='goku uses this'||t==='used by goku')return (p,q,actor)=>personalityCharacter(actor)==='goku';
+  if(t==="your opponent's main personality is a majin")return (p,q)=>isMajinPersonality(q.personalities[q.level-1]);
+  if(t==='goku is in play')return (p,q)=>[p,q].some(player=>
+    [player.personalities[player.level-1],...player.zones.allies].some(c=>c&&!c.faceDown&&personalityCharacter(c)==='goku'));
+  if(t==='you have at least 2 allies in play with the bojack unbound emblem')
+    return p=>p.zones.allies.filter(c=>!c.faceDown&&cardData(c).set==='Movie 9: Bojack Unbound').length>=2;
+  return boardCondition(t);
+}
+
 export function supportedCondition(text) {
+  if(playerCondition(text))return true;
   if (/^(?:your discard pile has more cards than theirs|used by Vegeta or Majin Vegeta|"Namek Dragon Ball 2" is in play)$/i.test(text))return true;
-  if (/^(?:you then have at least \d+ cards in hand|you control \d+ or fewer Dragon Balls|you declared a Red Tokui-Waza|Trunks or Kid Trunks uses this)$/i.test(text))return true;
-  return /^(?:hero|villain|(?:saiyan|namekian)Heritage|named:.+|you (?:have |declared )?(?:a )?tokui[- ]waza|your opponent has \d+ or (?:fewer|more) cards in (?:their|his|her) (?:hand|life deck)|(?:you|your opponent) (?:have|has) an ally in play|you have no cards in your hand|your opponent has no cards in their hand|your (?:main personality|mp) is (?:a )?(?:hero|villain|piccolo or nail|piccolo|nail|goku|gohan|vegeta|cell|majin buu)|your opponent's anger is \d+|you (?:have|control) at least \d+ (?:dragon balls|(?:black|blue|red|orange|saiyan|namekian) setups)(?: in play)?)$/i.test(text);
+  if (/^(?:you then have at least \d+ cards in hand|you control \d+ or fewer Dragon Balls|Trunks or Kid Trunks uses this)$/i.test(text))return true;
+  return /^(?:hero|villain|(?:saiyan|namekian)Heritage|named:.+|your opponent has \d+ or (?:fewer|more) cards in (?:their|his|her) (?:hand|life deck)|(?:you|your opponent) (?:have|has) an ally in play|you have no cards in your hand|your opponent has no cards in their hand|your (?:main personality|mp) is (?:a )?(?:hero|villain|piccolo or nail|piccolo|nail|goku|gohan|vegeta|cell|majin buu)|you (?:have|control) at least \d+ (?:dragon balls|(?:black|blue|red|orange|saiyan|namekian) setups)(?: in play)?)$/i.test(text);
 }
 export function compileCard(card) {
   const rules=normalize(cardRules(card)),key=card.id+'\0'+rules;if(cache.has(key))return cache.get(key);
@@ -162,6 +250,10 @@ export function compileCard(card) {
   const sentences=rules.replace(/\(Limit ([^)]*)\)/gi,'Limit $1.').split(/\.\s+(?=[A-Z(])|\n/).map(x=>x.replace(/\.$/,'').trim()).filter(Boolean);
   for(let index=0;index<sentences.length;index++) {
     let text=sentences[index],m;
+    if((m=text.match(/^If (.+?), this (?:(?:card|attack) stays|remains) in play to be used \d+ more times? this Combat$/i))&&playerCondition(m[1])) {
+      result.remainCondition=m[1];
+      continue;
+    }
     // Some printings omit "of damage". Leave conditional replacements intact.
     if (/^Your (?:physical |energy )?attacks (?:deal|do) \+\d+ (?:stages?|life cards?)$/i.test(text) &&
         !/^If .+ instead$/i.test(sentences[index+1]||''))text+=' of damage';
@@ -209,6 +301,10 @@ export function compileCard(card) {
   // except when the card explicitly orders the remaining cards.
   const search=(filter,to='hand',extra={})=>({op:'search',from:'deck',amount:1,filter,to,...extra});
   switch(d.id){
+    case 'babidi-025-red-uppercut':
+      result.immediate=[{op:'conditional',condition:"your opponent's anger is 0 or 1",
+        yes:[{op:'focusAttack'}],no:[{op:'focusAttack',discardDrill:true}]}];
+      break;
     case 'world-games-164-vegeta-the-dark-hero':
       result.entry=[{op:'move',from:'discard',to:'deck',target:'self',filter:'Vegeta Named cards',amount:3,choose:true,shuffle:true},
         {op:'anger',target:'opponent',amount:-2}];

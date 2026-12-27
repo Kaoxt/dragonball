@@ -1,3 +1,4 @@
+import {renderDrawOrder} from './arena-draw-order.js?v=20261227-arena-formats';
 import {isLandscapeCard} from './cards/card-view.js';
 const $ = id => document.getElementById(id);
 export function setupTablePowerChoices(send, switchSeat, imageFor) {
@@ -48,6 +49,8 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
     panel.classList.toggle('arena-play-target', Boolean(ownDiscard));
     panel.classList.toggle('discard-target', Boolean(ownDiscard));
     if (!ownDiscard && discard) { discard = null; markHand(); }
+    mat.inert = !!power?.drawOrder;
+    panel.classList.toggle('draw-order-panel',!!power?.drawOrder);
     panel.hidden = !power;
     if (!power) {
       panel.replaceChildren();
@@ -86,6 +89,10 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
         id,
         values
       });
+    if (power.drawOrder) {
+      renderDrawOrder(panel,options,answer,imageFor);
+      return;
+    }
     if (ownDiscard) {
       const icon = $('arena-play-target').querySelector('svg').cloneNode(true);
       const label = document.createElement('strong');
@@ -142,10 +149,13 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
       markHand();
       return;
     }
-    // On small screens the choice panel can start below the table controls.
-    requestAnimationFrame(() => {
-      if (id === currentId && key === lastView) panel.scrollIntoView({block:'nearest'});
-    });
+    // Clearing a search can push the submit button back below a phone's viewport.
+    function revealPanel() {
+      requestAnimationFrame(() => {
+        if (id === currentId && key === lastView) panel.scrollIntoView({block:'nearest'});
+      });
+    }
+    revealPanel();
     if (options.length <= 3 && options.every(o => !o.card) && power.min === 1 && power.max === 1) {
       const row = document.createElement('div');
       row.className = 'toolbar';
@@ -168,20 +178,27 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
     button.type = 'submit';
     button.className = 'primary';
     button.textContent = power.min === 0 ? 'Continue' : 'Confirm Choice';
+    // Allow the player to uncheck even a single optional card before skipping.
+    const radio = power.min === 1 && power.max === 1;
+    const byValue = new Map(options.map(option => [option.value, option]));
     const update = () => {
-      const valid = selected.size >= power.min && selected.size <= power.max && (!power.distinctNames ||
-        new Set([...selected].map(v => options.find(o => o.value === v)?.label)).size === selected.size);
-      button.disabled = !valid;
-      if(power.ordered){
-        const order=[...selected];
-        for(const input of list.querySelectorAll('input')){
-          const n=order.indexOf(input.value);
-          input.parentElement.querySelector('[data-order]').textContent=n<0?'':(n+1)+'. ';
+      const order = [...selected];
+      const names = power.distinctNames && new Set(order.map(value => byValue.get(value).label));
+      const full = selected.size >= power.max;
+      button.disabled = selected.size < power.min || selected.size > power.max || (names && names.size !== selected.size);
+      if (power.shuffle) button.textContent = power.min === 0 && !selected.size ? 'Skip' : 'Shuffle';
+      // Keep checked cards editable. Search may hide some of the selection.
+      for (const input of list.querySelectorAll('input')) {
+        const option = byValue.get(input.value);
+        input.disabled = !!option.disabled || (!radio && !input.checked && (full || names && names.has(option.label)));
+        if (power.ordered) {
+          const rank = order.indexOf(input.value);
+          input.parentElement.querySelector('[data-order]').textContent = rank < 0 ? '' : (rank+1)+'. ';
         }
       }
       status.hidden=power.max===0;
-      status.textContent = selected.size + ' selected · ' + (power.min === power.max ? 'Choose ' + power
-        .min : 'Choose ' + power.min + '–' + power.max);
+      const limit = power.min === power.max ? power.max : power.min + '–' + power.max;
+      status.textContent = selected.size + ' selected · Choose ' + limit;
     };
     const paint = () => {
       const filtered = options.filter(o => o.label.toLocaleLowerCase().includes(query));
@@ -190,13 +207,12 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
         const label = document.createElement('label'),
           input = document.createElement('input'),
           text = document.createElement('span');
-        input.type = power.max === 1 ? 'radio' : 'checkbox';
+        input.type = radio ? 'radio' : 'checkbox';
         input.name = 'power-choice';
         input.value = o.value;
-        input.disabled = !!o.disabled;
         input.checked = selected.has(o.value);
         input.onchange = () => {
-          if (power.max === 1) selected.clear();
+          if (radio) selected.clear();
           if (input.checked) selected.add(o.value);
           else selected.delete(o.value);
           update();
@@ -235,6 +251,7 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
         query = search.value.toLocaleLowerCase();
         paint();
         update();
+        revealPanel();
       };
       form.append(search);
     }
