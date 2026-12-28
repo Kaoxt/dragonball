@@ -36,6 +36,8 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
     await host.selectOption('#table-visibility','private');
     await host.locator('#name').fill('Goku'); await host.locator('#create').click();
     await expect(host).toHaveURL(/#[a-f0-9]{32}$/);
+    await expect(host.locator('#match-room #copy-invite')).toBeVisible();
+    await expect(host.locator('#table')).toBeHidden();
     const room = new URL(host.url()).hash.slice(1);
     const directory=await guest.request.get('/api/rooms');
     expect((await directory.json()).tables.some(t=>t.id===room)).toBe(false);
@@ -115,7 +117,7 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
   }
 });
 
-test('a waiting public table is discoverable and becomes unlisted when joined',async({browser,baseURL})=>{
+test('a public table is unlisted on join and both players stay in chat until the host starts setup',async({browser,baseURL})=>{
   test.setTimeout(90000);
   const host=await browser.newPage({baseURL,viewport:{width:1240,height:900}});
   const guest=await browser.newPage({baseURL,viewport:{width:390,height:844}});
@@ -127,13 +129,38 @@ test('a waiting public table is discoverable and becomes unlisted when joined',a
     await expect(host).toHaveURL(/#[a-f0-9]{32}$/);
     const room=host.url().split('#')[1];
     await expect.poll(tables).toContainEqual({id:room,host:'Lobby host',format:'expanded'});
+    await expect(host.locator('#match-room #leave-match')).toBeVisible();
+    await expect(host.locator('#table')).toBeHidden();
+    await expect(host.locator('[data-action=start]')).toBeDisabled();
     await guest.goto('/arena/');
     await guest.locator('#name').fill('Guest');
     await guest.selectOption('#arena-format','z');
     await guest.locator('[data-room="'+room+'"]').click();
     await expect(host.locator('[data-action=start]')).toBeEnabled();
-    await expect(guest.locator('#setup-bar .setup-format')).toHaveText('Expanded');
+    await expect(guest.locator('#match-format')).toHaveText('Expanded');
+    await expect(guest.locator('[data-action=start]')).toBeHidden();
+    for(const page of [host,guest]){
+      await expect(page.locator('#match-room #chat')).toBeVisible();
+      await expect(page.locator('#table')).toBeHidden();
+      await expect(page.locator('#close-match-chat')).toBeHidden();
+    }
     await expect.poll(async()=>(await tables()).some(t=>t.id===room)).toBe(false);
+    await guest.locator('#chat').fill('Ready!');
+    await guest.locator('#chat').press('Enter');
+    await expect(host.locator('.match-rival p')).toHaveText('Ready!');
+    await host.getByRole('button',{name:'Go to Table'}).click();
+    for(const page of [host,guest]){
+      await expect(page.locator('#match-room')).toBeHidden();
+      await expect(page.locator('#match-panel')).toBeHidden();
+      await expect(page.locator('.shared-playmat')).toBeVisible();
+      await expect(page.locator('#setup-bar .setup-format')).toHaveText('Expanded');
+    }
+    await guest.reload();
+    await expect(guest.locator('#table')).toBeVisible();
+    await expect(guest.locator('#match-room')).toBeHidden();
+    await guest.locator('#battle-log-toggle').click();
+    await guest.locator('#open-match-chat').click();
+    await expect(guest.locator('.match-self p')).toHaveText('Ready!');
   } finally {
     await host.close();await guest.close();
   }

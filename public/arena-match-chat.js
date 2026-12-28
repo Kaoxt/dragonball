@@ -19,7 +19,9 @@ function conversation(game) {
     const owner = entry.chatSeat ?? legacyOwner(entry.text);
     return {at:entry.at, owner, text:entry.text.slice(names[owner].length + 3)};
   });
-  for (const {text,at} of milestones) rows.push({at, owner:-1, text});
+  for (const {text,at} of milestones) {
+    rows.push({at, owner:-1, text:text.replace(/ joined the table\.$/, ' joined the room.')});
+  }
   return rows.sort((a,b) => a.at - b.at);
 }
 
@@ -55,9 +57,16 @@ function listedDeck(snapshot, catalog) {
 export function setupMatchChat(catalog) {
   const byId = new Map(catalog.map(card => [card.id, card]));
   const panel = $('match-panel'), messages = $('match-messages'), form = $('chat-form');
+  const room = $('match-room'), tableChat = $('table-chat'), open = $('open-match-chat');
   const cards = $('match-deck-cards'), dialog = $('match-deck-image'), grid = $('match-gallery');
   let deck, deckKey, previous = [], follow = true;
 
+  open.onclick = () => {
+    tableChat.showModal();
+    tableChat.scrollTop = 0;
+    if (follow) messages.scrollTop = messages.scrollHeight;
+  };
+  $('close-match-chat').onclick = () => tableChat.close();
   messages.onscroll = () => {
     follow = messages.scrollHeight - messages.scrollTop - messages.clientHeight < 40;
   };
@@ -88,7 +97,36 @@ export function setupMatchChat(catalog) {
     cards.scrollTop = 0;
   }
 
-  function render(game, seat) {
+  function waitingActions(game, seat, loading, format) {
+    const player = game.players[seat], opponent = game.players[1-seat];
+    const ready = player.loaded && opponent?.loaded;
+    const status = !player.loaded ? (loading ? 'Loading your deck…' : 'Choose a deck to continue.')
+      : !opponent ? (game.publicTable ? 'Waiting for an opponent…' : 'Invite an opponent to join.')
+      : !ready ? 'Waiting for ' + opponent.name + ' to load a deck…'
+      : seat === 0 ? 'Both decks loaded' : 'Waiting for ' + opponent.name + ' to start…';
+    if ($('match-status').textContent !== status) $('match-status').textContent = status;
+    $('match-format').textContent = format || '';
+    $('leave-match').hidden = player.loaded ? !!opponent : loading;
+    $('leave-match').textContent = player.loaded ? 'Back to Lobby' : 'Choose Deck in Lobby';
+    $('copy-invite').hidden = !!opponent;
+    $('match-start').hidden = seat !== 0;
+    $('match-start').disabled = !ready;
+  }
+
+  function render(game, seat, loading, format) {
+    const waiting = game.status === 'waiting';
+    room.hidden = !waiting;
+    open.hidden = waiting;
+    $('match-actions').hidden = !waiting;
+    $('match-format').hidden = !waiting;
+    $('close-match-chat').hidden = waiting;
+    if (waiting) waitingActions(game, seat, loading, format);
+    // Move the conversation only once at setup, keeping the draft and history.
+    if (!waiting && panel.parentElement !== tableChat) {
+      $('deck-card-lightbox')?.close();
+      dialog.close();
+      tableChat.append(panel);
+    }
     if (panel.hidden) {
       panel.hidden = false;
       $('match-chat').append(form);
@@ -111,7 +149,9 @@ export function setupMatchChat(catalog) {
   }
 
   function reset() {
-    panel.hidden = true;
+    tableChat.close();
+    open.hidden = room.hidden = panel.hidden = true;
+    room.append(panel);
     $('arena-log-pane').append(form);
     form.querySelector('span').hidden = true;
     form.reset();

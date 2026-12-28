@@ -944,6 +944,18 @@ test('lobby match chat and private deck image follow the player through reconnec
   await page.goto('/arena/#'+id);
   const chat=page.locator('#match-chat'), input=chat.getByRole('textbox');
   const list=page.locator('#match-deck'), image=page.locator('#match-deck-image');
+  const expectRoom=async()=>{
+    await expect(page.locator('#match-room')).toBeVisible();
+    await expect(page.locator('#table')).toBeHidden();
+    await expect(page.locator('.shared-playmat')).toBeHidden();
+    await expect(page.locator('.arena-table-tools')).toBeHidden();
+    await expect(page.locator('#battle-log')).toBeHidden();
+    await expect(page.locator('#board .player-field')).toHaveCount(0);
+    await expect(page.locator('[data-action=start]')).toBeHidden();
+    await expect(chat).toBeVisible();
+    await expect(list).toBeVisible();
+  };
+  await expectRoom();
   await expect(chat.locator('.match-rival p')).toHaveText(greeting);
   await expect(chat.locator('b')).toHaveCount(0);
   await expect(chat.locator('.match-rival time')).toHaveAttribute('datetime',/T/);
@@ -957,15 +969,16 @@ test('lobby match chat and private deck image follow the player through reconnec
   await expect(list.locator('li').filter({hasText:'Red Lunge Punch'})).toContainText('3 ×');
   await expect(page.locator('#battle-log-content')).toBeHidden();
   await page.reload();
+  await expectRoom();
   await expect(chat.locator('.match-self p')).toHaveText('Thanks!');
   await input.fill('Still typing');
-  act(game,0,{type:'start'});
   act(game,0,{type:'chat',text:'Ready?'});
   publish();
   await expect(chat.locator('.match-rival p').last()).toHaveText('Ready?');
   await expect(input).toHaveValue('Still typing');
   for(const width of [800,360]){
     await page.setViewportSize({width,height:844});
+    await expectRoom();
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
     await list.getByRole('button',{name:'Open as Image'}).click();
     await expect(image).toBeVisible();
@@ -979,8 +992,27 @@ test('lobby match chat and private deck image follow the player through reconnec
     await image.getByRole('button',{name:'Close deck image'}).click();
     await expect(image).toBeHidden();
   }
+  await chat.screenshot({path:info.outputPath('match-chat.png')});
+  // Setup may start while the other player is inspecting a card.
+  await list.getByRole('button',{name:'Open as Image'}).click();
+  await image.locator('a').first().click();
+  await expect(page.locator('#deck-card-lightbox')).toBeVisible();
+  act(game,0,{type:'start'});
+  publish();
+  await expect(page.locator('#match-room')).toBeHidden();
+  await expect(chat).toBeHidden();
+  await expect(image).toBeHidden();
+  await expect(page.locator('#deck-card-lightbox')).toBeHidden();
+  await expect(page.locator('.shared-playmat')).toBeVisible();
+  await expect(page.locator('#setup-bar [data-action=ready]')).toBeVisible();
+  await page.locator('#battle-log-toggle').click();
+  await page.locator('#open-match-chat').click();
+  await expect(chat).toBeVisible();
+  await expect(page.locator('#match-actions')).toBeHidden();
+  await expect(input).toHaveValue('Still typing');
   await input.press('Enter');
   await expect(chat.locator('.match-self p').last()).toHaveText('Still typing');
-  await chat.screenshot({path:info.outputPath('match-chat.png')});
+  await page.locator('#close-match-chat').click();
+  await expect(chat).toBeHidden();
   expect(errors).toEqual([]);
 });
