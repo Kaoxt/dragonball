@@ -1,15 +1,23 @@
 <!doctype html>
-<html lang="en" data-site-design="v2" data-site-variant="v3"><head><meta charset="utf-8"><script src="/load-recovery.js?v=20261012" defer></script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#2b2f33"><meta name="robots" content="noindex,nofollow,noarchive"><title>Admin | Dragon Ball OCG</title><link rel="icon" href="/favicon.ico?v=20261029-optical-star"><link rel="preload" as="image" href="/assets/dragon-ball-online-logo.webp"><link rel="stylesheet" href="/style.css?v=20261027-jetbrains-white-copy"><link rel="stylesheet" href="/battle-theme.css?v=20261027-jetbrains-sans"><link rel="stylesheet" href="/navigation.css?v=20261115-action-red-outline"><link rel="stylesheet" href="/account/account.css?v=20261104-navigation-layout"><link rel="stylesheet" href="/admin/admin.css?v=20261227-arena-reports"><script type="module" src="/navigation.js?v=20261210-current-only"></script><script src="/account/nav.js?v=20261213-session-alerts" defer></script><script src="/admin/admin.js?v=20261227-arena-reports" defer></script><link rel="stylesheet" href="/surfaces.css?v=20261027-thin-panel-borders"><link rel="stylesheet" href="/footer.css?v=20261213-bottom"><link rel="stylesheet" href="/navigation-design.css?v=20261127-logout-neutral"><link rel="stylesheet" href="/surfaces-design.css?v=20261213-rounded-controls"><link rel="stylesheet" href="/news-theme.css?v=20261213-rounded-controls"></head>
+<html lang="en" data-site-design="v2" data-site-variant="v3"><head><meta charset="utf-8"><script src="/load-recovery.js?v=20261012" defer></script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#2b2f33"><meta name="robots" content="noindex,nofollow,noarchive"><title>Admin | Dragon Ball OCG</title><link rel="icon" href="/favicon.ico?v=20261029-optical-star"><link rel="preload" as="image" href="/assets/dragon-ball-online-logo.webp"><link rel="stylesheet" href="/style.css?v=20261027-jetbrains-white-copy"><link rel="stylesheet" href="/battle-theme.css?v=20261027-jetbrains-sans"><link rel="stylesheet" href="/navigation.css?v=20261115-action-red-outline"><link rel="stylesheet" href="/account/account.css?v=20261104-navigation-layout"><link rel="stylesheet" href="/admin/admin.css?v=20261228-admin-tabs"><script type="module" src="/navigation.js?v=20261210-current-only"></script><script src="/account/nav.js?v=20261213-session-alerts" defer></script><script src="/admin/admin.js?v=20261228-admin-tabs" defer></script><link rel="stylesheet" href="/surfaces.css?v=20261027-thin-panel-borders"><link rel="stylesheet" href="/footer.css?v=20261213-bottom"><link rel="stylesheet" href="/navigation-design.css?v=20261127-logout-neutral"><link rel="stylesheet" href="/surfaces-design.css?v=20261228-admin-tabs"><link rel="stylesheet" href="/news-theme.css?v=20261228-admin-tabs"></head>
 <body class="arena-page admin-page"><header class="site-header"><span class="site-header-brush" aria-hidden="true"></span><a class="brand" href="/" aria-label="Dragon Ball Online home"><img class="brand-logo" src="/assets/dragon-ball-online-logo.webp" alt="Dragon Ball Online Card Game" width="185" height="69"></a><button id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path class="menu-open" d="M4 8h16M4 16h16"/><path class="menu-close" d="m6 6 12 12M6 18 18 6"/></svg></button><nav id="site-navigation" aria-label="Main navigation"><a href="/" aria-label="News"><img class="nav-wordmark nav-news" src="/assets/news/alternate/navigation/news.svg?v=mplus-black" alt="" aria-hidden="true" width="76" height="19"></a><a href="/arena/" aria-label="Arena"><img class="nav-wordmark nav-arena" src="/assets/news/alternate/navigation/arena.svg?v=mplus-black" alt="" aria-hidden="true" width="88" height="19"></a><a href="/cards/" aria-label="Cards"><img class="nav-wordmark nav-cards" src="/assets/news/alternate/navigation/cards.svg?v=mplus-black" alt="" aria-hidden="true" width="88" height="19"></a><a href="/circuit/" aria-label="Circuit"><img class="nav-wordmark" src="/assets/news/alternate/navigation/circuit.svg" alt="" aria-hidden="true" width="102" height="19"></a><a href="/decks/" aria-label="Decks"><img class="nav-wordmark nav-decks" src="/assets/news/alternate/navigation/decks.svg?v=mplus-black" alt="" aria-hidden="true" width="85" height="19"></a><a href="/forums/" aria-label="Forums"><img class="nav-wordmark nav-forums" src="/assets/news/alternate/navigation/forums.svg?v=mplus-black" alt="" aria-hidden="true" width="107" height="19"></a><a href="/rulebook/" aria-label="Rules"><img class="nav-wordmark nav-rules" src="/assets/news/alternate/navigation/rules.svg?v=mplus-black" alt="" aria-hidden="true" width="84" height="19"></a></nav></header>
 <main class="admin-main">
-<div class="admin-breadcrumb">DRAGON BALL ONLINE / ADMIN</div>
-<div class="admin-intro"><div><h1>Admin</h1><p>Your uploads, Arena reports and community tools.</p></div></div>
+<div class="admin-intro">
+  <h1>Admin</h1>
+  <p class="signed-in">Administrator <strong id="signed-in-name"></strong></p>
+</div>
 <section id="auth-shell" class="admin-panel auth-panel"><h2>Administrator access</h2><p id="auth-message" role="status">Checking your account…</p><a id="admin-login" class="admin-link" href="/account/?next=/admin/" hidden>Log In</a><a id="admin-account" class="admin-link" href="/account/" hidden>Manage account</a></section>
 <div id="admin-tools" hidden>
-<nav class="admin-tabs" aria-label="Admin tools"><a id="uploads-tab" href="#uploads" aria-current="page">File uploads</a><a id="arena-reports-tab" href="#arena-reports">Arena reports</a><a href="/mail/">Mailbox</a><a href="/forums/admin/">Community</a><a href="/cards/">Card database</a></nav>
+<nav class="admin-tabs" aria-label="Admin tools">
+  <a id="uploads-tab" href="#uploads" aria-current="page">File uploads</a>
+  <a id="arena-reports-tab" href="#arena-reports">Arena reports</a>
+  <a href="/mail/">Mailbox</a>
+  <a href="/forums/admin/">Community</a>
+  <a href="/cards/">Card database</a>
+</nav>
 <div id="uploads">
 <section class="admin-panel" aria-labelledby="upload-title">
-<div class="panel-heading"><div><h2 id="upload-title">Upload files</h2><p>Upload once. Copy a link. Continue your card work.</p></div><span id="storage-status" class="storage-status">Checking storage…</span></div>
+<div class="panel-heading"><div><h2 id="upload-title">Upload files</h2></div><span id="storage-status" class="storage-status">Checking storage…</span></div>
 <form id="upload-form">
 <div id="drop-zone" class="drop-zone"><svg class="upload-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 22V5m-6 6 6-6 6 6M6 21v5a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5"/></svg><h3>Drop your card ZIP or images here</h3><p>ZIP, PNG, JPG, or WebP · Up to 2 GiB per file</p><input id="file-input" type="file" accept=".zip,.png,.jpg,.jpeg,.webp" hidden><button id="choose-file" type="button">Choose file</button><span id="selected-name" class="selected-name">No file selected</span></div>
 <div class="upload-options"><div class="label-field"><label for="batch-label">Batch label <span>(optional)</span></label><input id="batch-label" maxlength="100" placeholder="e.g. Saiyan Saga · Cards 41–80"></div><div class="upload-actions"><button type="button" id="pause-upload" hidden>Pause</button><button type="submit" class="primary" id="start-upload" disabled>Upload file</button></div></div>
@@ -23,10 +31,15 @@
 </div>
 <section id="arena-reports" class="admin-panel" aria-labelledby="reports-title" hidden>
   <div class="panel-heading">
-    <div><h2 id="reports-title">Arena reports</h2><p>Open a report to view the player’s comments and game log.</p></div>
-    <button type="button" id="refresh-reports">Refresh</button>
+    <div>
+      <h2 id="reports-title">Arena reports</h2>
+      <p id="reports-status" role="status"></p>
+    </div>
+    <button type="button" id="refresh-reports">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4v6h-6M4 20v-6h6M20 10a8.3 8.3 0 0 0-15-3m-1 7a8.3 8.3 0 0 0 15 3"/></svg>
+      Refresh
+    </button>
   </div>
-  <p id="reports-status" class="notice" role="status"></p>
   <ul id="arena-report-list"></ul>
   <button type="button" id="more-reports" hidden>Load older reports</button>
   <dialog id="report-dialog" class="admin-dialog" aria-labelledby="report-title">
@@ -49,7 +62,6 @@
     </div>
   </dialog>
 </section>
-<p class="signed-in">Administrator <strong id="signed-in-name"></strong></p>
 </div></main>
 <dialog id="delete-dialog" class="admin-dialog" aria-labelledby="delete-title"><h2 id="delete-title">Delete this upload?</h2><p id="delete-name"></p><p>The download link will stop working. Published card images are kept.</p><form method="dialog"><button value="cancel" autofocus>Cancel</button><button value="delete">Delete upload</button></form></dialog>
 <footer class="site-footer"><span>DRAGON BALL ONLINE</span><p>© 2026 Dragon Ball OCG.</p></footer></body></html>
