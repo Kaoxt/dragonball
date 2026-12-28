@@ -20,6 +20,7 @@ import { capturePlayMotion, animatePlayMotion, resetPlayMotion, revealPower } fr
 import { newGame, addPlayer, act, view, parseDeck, cardImage as gameCardImage } from './game.js?v=20261228-table-fixes';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js?v=20261228-table-fixes';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
+import {setupMatchChat} from './arena-match-chat.js?v=20261228-match-chat';
 import { setupBattleLog } from './arena-battle-log.js?v=20261226-wide-cards';
 import { setupArenaReports } from './arena-reports.js?v=20261228-reports';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
@@ -30,6 +31,7 @@ import { setupArenaHand } from './arena-hand.js?v=20261226-wide-cards';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
 const battleLog = setupBattleLog(catalog, cardImage);
+const matchChat = setupMatchChat(catalog);
 const matchup = setupMatchup(cardImage);
 const results = setupMatchResults(cardImage);
 let arenaProfile = null;
@@ -97,6 +99,7 @@ function rememberTable() {
 }
 function disconnect() {
   reports.reset();
+  matchChat.reset();
   $('concede-dialog').close();
   clearTimeout(computerTimer); computerPausedAt = null;
   hidePileCount();
@@ -657,6 +660,7 @@ function render() {
   powerChoices.markHand();
   layoutDiscardTarget();
   $('search-panel').hidden=!p.searchCards;$('search-cards').innerHTML=p.searchCards?p.searchCards.map(c=>cardHTML(c,seat,'deck')).join(''):'';
+  if (!practiceGame) matchChat.render(game, seat);
   battleLog.render(game, seat); renderInspector(); renderPile(); results.render(game,seat);
   const snapshot = game, viewingSeat = seat;
   // Endurance is a continuation of the hit. A delayed draw or reveal must
@@ -1308,10 +1312,15 @@ $('deck-form').onsubmit = e => {
   } catch (e) { $('deck-error').textContent = e.message; }
 };
 $('deck-file').onchange = async e => { const f = e.target.files[0]; if (!f) return; if (f.size > 48000) return toast('Deck file must be under 48 KB.'); $('deck-text').value = await f.text(); };
-$('chat-form').onsubmit = e => { e.preventDefault(); const text = $('chat').value.trim(); if (text) { send({ type: 'chat', text }); $('chat').value = ''; } };
+$('chat-form').onsubmit = e => { e.preventDefault(); const text = $('chat').value.trim(); if (text && send({ type: 'chat', text })) $('chat').value = ''; };
 try { $('name').value = localStorage.getItem('score-name') || ''; const draft = JSON.parse(localStorage.getItem('score-deck') || 'null'); if (draft) { $('mp-ids').value = draft.leader; $('deck-text').value = draft.text; $('mastery-id').value=draft.mastery||''; $('sensei-id').value=draft.sensei||''; $('tokui').value=draft.tokui||''; } } catch { /* invalid saved draft */ }
 // Failed image URLs leave the readable card name and ID available.
-document.addEventListener('error', e => { if (e.target.tagName === 'IMG') { e.target.hidden = true; e.target.parentElement.classList.remove('has-image'); } }, true);
+document.addEventListener('error', e => {
+  // The reusable deck preview handles unavailable artwork and retries on the next card.
+  if (e.target.tagName !== 'IMG' || e.target.id === 'deck-card-image') return;
+  e.target.hidden = true;
+  e.target.parentElement?.classList.remove('has-image');
+}, true);
 
 document.addEventListener('change', e => {
   if(e.target.id==='alignment-choice')send({type:'alignment',alignment:e.target.value});

@@ -1,38 +1,11 @@
 import {fetchSharedDeck,qrPanel} from './public-qr.js?v=20261225-dragon-qr';
-import {cardViewImage,isLandscapeCard} from '../cards/card-view.js';
+import {gallery} from './card-gallery.js';
 import {gtBackers} from '../cards/gt-backers.js';
-import {element,link,portrait,byline,comments,deckList,previewLink} from './presentation.js?v=20261226-landscape';
-import {cardPath} from '../cards/card-links.js';
+import {element,link,portrait,byline,comments,deckList} from './presentation.js?v=20261226-landscape';
 import {deckSize} from './store.js';
 
 const root=document.getElementById('shared-deck');
 const el=(tag,text)=>element(tag,'',text);
-
-function gallery(deck,grid){
- const starting=[...deck.personalities,deck.mastery,deck.sensei].filter(Boolean);
- for(const [title,cards] of [['Starting lineup',starting],['Life Deck',deck.cards],['Sensei Deck',deck.senseiDeck]]){
-  const section=el('section');section.className='account-card';section.append(el('h2',title+' · '+cards.reduce((n,c)=>n+(c.qty||1),0)));
-  // Show the selected Backer beside the starting cards without counting it.
-  if(cards===starting){
-   if(deck.backer)starting.push(deck.backer);
-   else if(gtBackers.needsBacker(deck))section.append(el('p','GT Backer required · No Backer selected'));
-  }
-  const list=el('div');list.className='shared-card-grid';
-  for(const original of cards){let card=original;try{if(deck.personalities.some(p=>p?.id===original.id))card=gtBackers.preview(original,deck);}catch{}const figure=el('figure');
-   try{const url=new URL(card.image,location.origin);if(url.protocol==='https:'||url.origin===location.origin){const img=el('img');img.src=cardViewImage(url.href);img.alt=card.name;img.loading='lazy';img.referrerPolicy='no-referrer';figure.append(img);}}catch{}
-   const caption=el('figcaption',original===deck.backer?'GT Backer · '+card.name+' · Excluded from total':(card.qty||1)+' × '+card.name);
-   if(figure.firstChild){
-    const open=link('',card.set&&card.number!=null?cardPath(card):figure.firstChild.src,'gallery-card');
-    open.setAttribute('aria-label','Preview '+card.name);
-    if(isLandscapeCard(card))open.dataset.layout='landscape';
-    open.append(figure.firstChild);
-    figure.append(previewLink(open,card));
-   }
-   figure.append(caption);list.append(figure);
-  }
-  section.append(cards.length?list:el('p','No cards.'));grid.append(section);
- }
-}
 
 try{
  const id=new URLSearchParams(location.search).get('id');
