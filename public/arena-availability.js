@@ -1,7 +1,7 @@
 import {catalog} from './cards/catalog.js';
 import {cardPlayPlan, attackPower, defensePower, combatZones, combatCardsIn} from './card-play.js?v=20261228-table-fixes';
 import {compileCard} from './card-rules.js?v=20261228-table-fixes';
-import {attackPhasePlacement, canPlaceInAttackPhase, validateCardUse, validateCardPlacement, setupUseCost, cardPowerPlan, allyControlPlan} from './card-effects.js?v=20261228-table-fixes';
+import {nextBlockAttack, attackPhasePlacement, canPlaceInAttackPhase, validateCardUse, validateCardPlacement, setupUseCost, cardPowerPlan, allyControlPlan} from './card-effects.js?v=20261228-table-fixes';
 import {powerPlan, validateTablePlay, tableAttackRestrictions, controlledPersonality, attackStageCost, blackFocusedDefense} from './table-powers.js?v=20261228-table-fixes';
 import {damageTraits, sameDragonBall} from './attack-damage.js?v=20261228-table-fixes';
 const byId = new Map(catalog.map(c => [c.id,c]));
@@ -88,5 +88,7 @@ export function availableCards(game, seat) {
     if (zone !== 'allies' && !attempt(() => tableAttackRestrictions(game,seat,card))) continue;
     add(zone,card);
   }
+  const next=nextBlockAttack(game,seat);
+  if (next?.mandatory) return [...available].filter(key=>key==='combat:'+next.uid);
   return [...available];
 }

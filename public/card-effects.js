@@ -128,6 +128,16 @@ function titleIncludes(c,phrase) {
   const title=cardName(c).replace(/[’‘]/g,"'").toLowerCase();
   return new RegExp('\\b'+phrase.replace(/[.*+?^$()|[\]\\]/g,'\\$&')+'\\b').test(title);
 }
+function discardsOpposingHand(c) {
+  const program=compileCard(c);
+  const discards=op=>op.op==='move'&&op.target==='opponent'&&op.from==='hand'&&op.to==='discard'||
+    ['ops','yes','no'].some(key=>Array.isArray(op[key])&&op[key].some(discards));
+  if(['immediate','hit','entry','afterHit','afterBlock','afterDamaged','onAttack','onPlay','turnStart','endTurn','endCombat']
+    .some(phase=>program[phase].some(discards)))return true;
+  // Some older printings direct the attacker to discard a random card rather
+  // than the opponent. Do not match cards merely reacting to a hand discard.
+  return /(?:^|[.,:]\s*)(?:you may )?(?:(?:randomly )?discard (?:a|one|\d+) (?:random )?cards? from (?:your opponent's|the defender's) hand|(?:your opponent|they) (?:must )?discards? (?:down to \d+ cards in hand|(?:(?:a|one|\d+) )?(?:random )?cards? from their hand))/i.test(program.rules);
+}
 function matches(c,filter) {
   const d=cardData(c), f=filter.toLowerCase().replace(/ style/g,'').replace(/ cards?$/,'').replace(/^(?:a|an|one) /,'');
   const title=f.match(/^(non-personality card|card|ally) with (["'])(.+?)\2(?: or "([^"]+)")? in its title$/);
@@ -144,6 +154,14 @@ function matches(c,filter) {
   if(f==='victorious drill')return d.id==='scoring-zone-sz5-victorious-drill';
   if(f==='supreme kai ally')return /Personality/.test(d.type)&&personalityCharacter(c)==='supreme kai';
   if(f==='majin')return /Personality/.test(d.type)&&isMajinPersonality(c);
+  if(f==='card with shift in its text box')return /\bShift\b/i.test(cardRules(c));
+  if(f==='card that augments')return /\bAugment\b/i.test(cardRules(c));
+  if(f==="card that discards a card from your opponent's hand")return discardsOpposingHand(c);
+  if(f==='saiyan drill that adds damage to your attacks')return d.type==='Drill'&&d.style==='Saiyan'&&
+    /\battacks\b[^.]*\b(?:deal|do) \+\d+ (?:stages?|life cards?)\b/i.test(cardRules(c));
+  if(f==='drill that raises your pur or lets you gain stages')return d.type==='Drill'&&
+    /\bPUR (?:is|gains) \+\d+|\b(?:MP|Main Personality) (?:gains|has) \+\d+ PUR\b|\bgains? (?:\d+|X) (?:power )?stages?\b/i.test(cardRules(c));
+  if(f==='red attack other than red blowback')return d.style==='Red'&&cardName(c)!=='Red Blowback'&&!!attackPower(c,'hand');
   if(filter==='card with an energy attack below 6 life cards'){
     const power=attackPower(c,/Personality/.test(d.type)?'allies':d.type==='Setup'?'noncombat':'hand');
     const amount=power?.damage.match(/^(\d+) life cards?$/i);
@@ -189,11 +207,22 @@ function useLimit(g,seat,program,use) {
   if(!program.remain)return program.uses;
   return use?.limit??(program.remainCondition&&!condition(g,seat,program.remainCondition)?1:1+program.remain);
 }
+export function nextBlockAttack(g,seat) {
+  const p=g.players[seat], next=p?.cardEffects?.blockAttack;
+  if (!next || g.phase!=='Combat' || g.pendingAttack || g.combatActor!==seat || next.sequence!==g.combatSequence) return null;
+  return p.zones.combat.some(c=>c.uid===next.uid) ? next : null;
+}
 export function validateCardUse(g,seat,c,zone,{defense=false,attackType='',preview=false}={}) {
   require(!isNamedByGuard(g,c),guardReason(c));
   if (zone === 'mastery') require(activeMastery(g,seat), 'This Mastery is currently disabled by a card effect.');
   if (zone==='mp'||zone==='allies') require(!personalityPowersDisabled(g,seat),disabledPersonalityReason);
   const p=g.players[seat], program=compileCard(c);
+  const next=nextBlockAttack(g,seat);
+  if (!defense && next?.mandatory) require(next.uid===c.uid,'Use Orange Resistance or pass this Attack Phase.');
+  if (zone==='combat' && program.followUp) {
+    require(!defense && next?.uid===c.uid,'Block first and use the attack during your next Attack Phase.');
+    if(next.mandatory)require(controlledPersonality(g,seat)===mp(p),'Your Main Personality must use Orange Resistance.');
+  }
   if (!defense && zone === 'hand') {
     const restriction = handAttackRestriction(g,c);
     if (restriction) throw new Error(restriction);
@@ -247,6 +276,7 @@ export function cardPowerPlan(g,seat,c,zone) {
   else if((zone==='mp'||zone==='allies')&&personalityPowersDisabled(g,seat))reason=disabledPersonalityReason;
   const u=g.players[seat].cardEffects?.uses?.[c.uid];
   if(zone==='combat'){
+    if(program.followUp && nextBlockAttack(g,seat)?.uid===c.uid)return {actions:[],repeats:1,followUp:true,attackReason:reason};
     if(!program.remain||u?.period!==period(g,program.limit)||!attackPower(c,zone))return null;
     const repeats=useLimit(g,seat,program,u)-u.count;
     return repeats>0?{actions:[],repeats,attackReason:reason}:null;
@@ -422,6 +452,15 @@ export function finishCardUse(g,job) {
   const zone=location(g,job.owner,job.source.uid),c=zone&&find(g,job.owner,zone,job.source.uid),plan=cardPlayPlan(c);
   if(!c||!['combat','noncombat'].includes(zone)||!plan)return;
   const program=compileCard(c);if(!plan.resolve&&!program.afterUse)return;if(plan.to==='combat'&&!program.remain&&!program.afterUse&&!job.context.forceCleanup)return;
+  if(program.followUp && job.context.defense && g.cardResponse?.defense.outcome==='blocked'){
+    const p=g.players[job.owner], other=g.players[1-job.owner], mandatory=program.followUp==='mandatory';
+    if(mandatory || p.tokui && other.tokui?.toLowerCase()==='black'){
+      state(p).blockAttack={uid:c.uid,sequence:(g.combatSequence||0)+1,mandatory};
+      note(g,job,mandatory?'Next Attack Phase, use Orange Resistance with your Main Personality or pass.':
+        'Orange Close Call can attack during your next Attack Phase.');
+      return;
+    }
+  }
   const use=g.players[job.owner].cardEffects?.uses?.[c.uid];
   if(!job.context.forceCleanup&&program.remain&&(use?.count||0)<useLimit(g,job.owner,program,use)&&(!job.context.empowered||cardRules(c).indexOf('Remain')<job.context.empowerOffset))return;
   let to=plan.afterUse;
@@ -465,6 +504,7 @@ function performMove(g,job,op,key) {
     // The first selected card must end up on top; insertion itself is reversed.
     selected=[...selected].reverse();
   }
+  if(op.cost&&op.from==='hand'&&selected.length===1)job.paidCardType=cardData(selected[0].c).type;
   for(const x of selected)moveForPower(g,job,x.seat,x.zone,op.to,x.c,{bottom:!!op.bottom});
   if(op.shuffle&&selected.length)shuffle(g,selected[0].seat);
   else if(op.shuffle&&!op.optional&&op.target==='self')shuffle(g,job.owner);
@@ -492,8 +532,10 @@ function searchCards(g,job,op,key) {
   const zone=g.players[job.owner].zones[op.from];
   const pool=op.top ? zone.slice(0,op.top) : zone;
   // The placement validator checks both sides for duplicate fields and balls.
-  const filter=op.to==='play'?op.filter.replace(/ (?:that is )?not (?:currently )?in play$/i,''):op.filter;
+  const filter=op.to==='play'?op.filter.replace(/ (?:that is )?not (?:currently )?in play$/i,'').replace(/^different /i,''):op.filter;
   function matchesSearch(c){
+    if(op.chosenTitles?.includes(cardName(c)))return false;
+    if(filter==='card of the same type, including Dragon Balls,')return cardData(c).type===job.paidCardType;
     if(filter==="Dragon Ball whose number matches Piccolo's current personality level")
       return matches(c,'Dragon Ball')&&cardName(c).endsWith(' '+g.players[job.owner].level);
     if(filter==='"Android" card other than this card title')
@@ -508,7 +550,7 @@ function searchCards(g,job,op,key) {
   const sequential=op.to==='play'&&!op.top&&op.amount>1;
   const amount=sequential?1:op.amount;
   const from=op.from==='deck'?'Life Deck':op.from==='discard'?'discard pile':op.from;
-  const label=op.amount===1?op.filter.replace(/Allies$/,'Ally').replace(/Drills$/,'Drill'):op.filter;
+  const label=op.amount===1?op.filter.replace(/Allies$/,'Ally').replace(/Drills$/,'Drill').replace(/,$/,''):op.filter;
   const prompt=op.top ? 'Choose a '+op.filter+' from the top '+op.top+' cards of your Life Deck.'
     : 'Choose '+(op.optional?'up to ':'')+op.amount+' '+label+' from your '+from+(sequential?', one at a time.':'.');
   const selected=pick(g,job,key,prompt,candidates,{min:op.optional?0:Math.min(amount,candidates.length),max:amount});
@@ -551,7 +593,11 @@ function searchCards(g,job,op,key) {
         queueCardEffects(g,job.owner,c,to,'immediate',{cleanup:true});
     }
   }
-  if(sequential&&selected.length)job.ops.splice(job.pc+1,0,{...op,amount:op.amount-1});
+  if(sequential&&selected.length){
+    const next={...op,amount:op.amount-1};
+    if(/^different /i.test(op.filter))next.chosenTitles=[...(op.chosenTitles||[]),cardName(selected[0])];
+    job.ops.splice(job.pc+1,0,next);
+  }
   else if(op.order)job.ops.splice(job.pc+1,0,{op:'orderDeck',amount:pool.length-selected.length,bottom:op.order==='bottom'});
   else if(op.from==='deck')shuffle(g,job.owner);
   return true;
@@ -692,11 +738,18 @@ export function runCardEffectJob(g,job) {
     if(op.op==='westKai'){if(!westKaiDefense(g,job))return false;}
     else if(op.op==='manual'){if(!manualChoice(g,job,key,op.text))return false;note(g,job,'Resolved printed exception on the table.');}
     else if(op.op==='optional') {
+      // A declined cost must not be the only legal answer. Check the live
+      // board here because an earlier effect can spend the last eligible card.
+      const payment=op.ops.find(effect=>effect.op!=='require');
       if(op.minimumDiscard&&p.zones.discard.length<op.minimumDiscard||
+          payment?.op==='move'&&payment.cost&&targetsForMove(g,job,payment).length<payment.amount||
           op.requiresPermanent&&!targetsForMove(g,job,op.ops[0]).length){job.pc++;continue;}
       const cost=op.setupUse?setupUseCost(g,job.owner,job.source,job.source.zone):0;
       if(!setupCostReason(g,job.owner,cost)){
-        const r=choose(g,job,key,op.text,[{value:'yes',label:'Use effect'},{value:'no',label:'Skip'}]);if(r===null)return false;
+        const use=op.ops.some(effect=>effect.op==='manual'||effect.condition&&condition(g,job.owner,effect.condition)===null)
+          ? {value:'yes',label:'Use effect (manual resolution)',needsRuling:true}
+          : {value:'yes',label:'Use effect'};
+        const r=choose(g,job,key,op.text,[use,{value:'no',label:'Skip'}]);if(r===null)return false;
         if(r[0]==='yes'){
           paySetupCost(g,job,cost);
           job.ops.splice(job.pc+1,0,...op.ops);
@@ -818,6 +871,37 @@ export function runCardEffectJob(g,job) {
       if(g.pendingAttack?.uid===job.source.uid){
         g.pendingAttack.unpreventable=true;
         note(g,job,'Damage from this attack cannot be prevented.');
+      }
+    } else if(op.op==='enduranceDelay'||op.op==='enduranceLimit') {
+      if(g.pendingAttack?.uid===job.source.uid) {
+        g.pendingAttack[op.op]=op.amount;
+        note(g,job,op.op==='enduranceDelay'?'No Endurance on the first two life cards of damage.':'Endurance can be used at most twice against this attack.');
+      }
+    } else if(op.op==='android17Bonus') {
+      state(p).android17Bonus=period(g,'combat');
+      note(g,job,'Android 17 Named attacks deal +2 life cards this Combat.');
+    } else if(op.op==='enduranceGrant') {
+      if(op.tokui&&!p.tokui){job.pc++;continue;}
+      const effects=state(p),combat=period(g,'combat');
+      if(effects.endurance?.combat!==combat)effects.endurance={combat,grant:0,physical:0,boost:0};
+      const rule=effects.endurance;
+      rule.grant=Math.max(rule.grant,op.grant||0);
+      rule.physical=Math.max(rule.physical,op.physical||0);
+      rule.boost+=op.boost||0;
+      note(g,job,op.boost?'Cards with Endurance gain +'+op.boost+' Endurance this Combat.':
+        'Cards without Endurance gain Endurance '+(op.physical||op.grant)+(op.physical?' against physical attacks':'')+' this Combat.');
+    } else if(op.op==='enduranceRule') {
+      if(op.tokui&&!p.tokui){job.pc++;continue;}
+      const applies=!op.needsNamekBall||g.players.some(x=>x.zones.dragonballs.some(c=>/^Namek Dragon Ball [56]$/.test(cardName(c))));
+      if(applies){
+        state(g.players[seat])[op.rule]=period(g,'combat');
+        note(g,job,({
+          retainEndurance:'Use Endurance without banishing the revealed cards this Combat.',
+          retainSaiyanEndurance:'Use Saiyan Style Endurance without banishing those cards this Combat.',
+          noEndurance:'Opponent cannot use Endurance this Combat.',
+          noRedEndurance:'Opponent cannot use Endurance against Red attacks this Combat.',
+          preventRemaining:'The next Endurance use this Combat prevents all remaining damage.'
+        })[op.rule]);
       }
     } else if(op.op==='combatRule') {
       state(p)[op.rule]=period(g,'combat');
@@ -1047,6 +1131,10 @@ export function cardPhaseTriggers(g,previous) {
   }
 }
 export function supportedConstant(text) {
+  if (['Your Setup and Drill cards in your Life Deck without Endurance have ENDURANCE 1 while this Drill is in play',
+       'Cards in your Life Deck with Endurance have their Endurance increased by +1',
+       'Cards with Endurance in your Life Deck gain +1 Endurance',
+       'Cards in your Life Deck with Endurance gain +1 Endurance'].includes(text)) return true;
   if (text === "If Trunks is your MP, prevent 2 life cards of damage from your opponent's attacks" ||
       text === "When you discard or banish any number of cards from your opponent's Life Deck with a non-damage effect, prevent 4 life cards of damage from your opponent's attacks for the rest of Combat") return true;
   if(['All attacks deal +2 stages','Your Allies gain +2 PUR'].includes(text))return true;
@@ -1063,6 +1151,9 @@ export function cardDamageModifiers(g,attack,card={id:attack.cardId}) {
   const out={stages:0,life:attack.empower||0,notes:attack.empower?['Empower +'+attack.empower+' life cards']:[]};
   if(g.players.some(x=>x.zones.location.some(c=>c.id===treeOfMight&&faceUp(g,c)))){
     out.stages+=2;out.notes.push('Tree of Might: +2 stages');
+  }
+  if(p.cardEffects?.android17Bonus===period(g,'combat') && matches(card,'Android 17 Named card')) {
+    out.life+=2;out.notes.push('Android 17: +2 life cards');
   }
   if(swordAttack(g,attack,card)) {
     for(const [id,unit,label] of [[gohanSwordplay,'stages','stages'],[trunksSwordplay,'life','life cards']]) {

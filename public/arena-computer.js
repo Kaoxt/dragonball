@@ -1,10 +1,27 @@
 import {attackPower, cardPlayPlan, combatCardsIn, defensePower} from './card-play.js?v=20261228-table-fixes';
 import {decisionSeat} from './arena-turn-flow.js?v=20261228-table-fixes';
-import {compileCard} from './card-rules.js?v=20261228-table-fixes';
+import {compileCard, playerCondition, supportedCondition} from './card-rules.js?v=20261228-table-fixes';
 
 const permanentZones = new Set(['allies', 'noncombat', 'drills', 'dragonballs', 'location']);
 
 const isBlock = card => ['physical', 'energy'].some(type => defensePower(card, 'hand', {type})?.outcome === 'blocked');
+function requiresManualEffect(game, seat, card, from, includeHit = false) {
+  const program = compileCard(card), player = game.players[seat];
+  function manual(op) {
+    if (op.op === 'manual') return true;
+    if (!['require','if','conditional'].includes(op.op)) return false;
+    if (!supportedCondition(op.condition)) return true;
+    // Only follow branches determined from the same public board used by
+    // the strategy. Optional powers can still be declined when offered.
+    const check = playerCondition(op.condition);
+    if (!check || op.op === 'require') return false;
+    const actor = from === 'allies' ? card : player.zones.allies.find(a => a.uid === player.controlledAlly)
+      || player.personalities[player.level - 1];
+    const applies = check(player, game.players[1-seat], actor);
+    return (applies ? op.ops || op.yes : op.no)?.some(manual) || false;
+  }
+  return program.immediate.some(manual) || includeHit && program.hit.some(manual);
+}
 
 function keepValue(card) {
   if (!card) return 0;
@@ -17,6 +34,7 @@ function powerChoice(power, player, seat) {
   if (power.manual || power.ruling) return [];
   const discard = power.sourceName === 'Discard Step' || /discard .*from your hand|banish .*from your discard/i.test(power.prompt);
   const score = option => {
+    if (option.needsRuling) return -1;
     if (option.card) return (discard ? -1 : 1) * keepValue(option.card);
     if (option.value === 'yes') return 3;
     if (option.label === player.name && option.value === String(seat)) return 2;
@@ -31,7 +49,13 @@ function powerChoice(power, player, seat) {
     labels.add(option.label);
     values.push(option.value);
   }
-  return values.length === count ? [{type:'powerChoice', id:power.id, values}] : [];
+  if (values.length !== count) return [];
+  const choices = [{type:'powerChoice', id:power.id, values}];
+  // If the initial choice fails the reducer's live cost check, an explicit
+  // decline remains legal. Never acknowledge a manual resolution or ruling.
+  if (count === 1 && values[0] === 'yes' && eligible.some(o => o.value === 'no'))
+    choices.push({type:'powerChoice', id:power.id, values:['no']});
+  return choices;
 }
 
 function tablePowers(player, timing) {
@@ -89,6 +113,7 @@ export function computerActions(game, seat) {
     for (const {from, card} of options) {
       const defense = defensePower(card, from, attack, {ignoreFocused:player.blackFocused && /^Black /.test(card.name) && from !== 'drills'});
       if (!['blocked', 'reduced'].includes(defense?.outcome)) continue;
+      if (!attack.damageEstimate?.reason && requiresManualEffect(game,seat,card,from)) continue;
       const damage = attack.damageEstimate;
       if (defense.reduction?.mode === 'to' && damage && damage.stages + damage.life <= defense.reduction.value) continue;
       defenses.push({score:(defense.outcome === 'blocked' ? 4 : 0) + (from === 'hand' ? 0 : 1),
@@ -122,6 +147,7 @@ export function computerActions(game, seat) {
     const fields = {from, uid:card.uid};
     const attack = attackPower(card, from);
     if (attack) {
+      if (requiresManualEffect(game,seat,card,from,true)) continue;
       const damage = damageValue(game.attackPreviews[card.uid] || attack.damage);
       plays.push({score:10 + damage, action:{type:'attack', ...fields, previousUse:card.lastCombatUse || 0}});
     } else if (from === 'hand' && !isBlock(card) && !compileCard(card).warnings.length) {

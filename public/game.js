@@ -4,10 +4,10 @@ import {passiveDefense, consumePassiveDefense} from './arena-passive-defense.js?
 import {alignmentOptions, deckAlignment, prepareStartingPersonality, firstPlayerRule, publicFirstPlayer} from './arena-setup-rules.js?v=20261208-coin-flip';
 import {arenaAvatar} from './arena-identity.js';
 import {cardRules,compileCard} from './card-rules.js?v=20261228-table-fixes';
-import {attackPhasePlacement,canPlaceInAttackPhase,useAttackPhasePlacement,cardPowerPlan,activateCardPower,validateCardUse,validateCardPlacement,markCardUse,queueCardEffects,queueWestKaiDefense,sphereChoice,dragonBallPlayed,cardPhaseTriggers,cardEndTurnPowers, cardHandLimit,queuePassiveTriggers,revealedHand,afterDefenderDraw,checkAttachments} from './card-effects.js?v=20261228-table-fixes';
+import {nextBlockAttack,attackPhasePlacement,canPlaceInAttackPhase,useAttackPhasePlacement,cardPowerPlan,activateCardPower,validateCardUse,validateCardPlacement,markCardUse,queueCardEffects,queueWestKaiDefense,sphereChoice,dragonBallPlayed,cardPhaseTriggers,cardEndTurnPowers, cardHandLimit,queuePassiveTriggers,revealedHand,afterDefenderDraw,checkAttachments} from './card-effects.js?v=20261228-table-fixes';
 import {replaceField, personalityPur, activateTablePower, powerPlan, choose, cardOptions, takePowerChoice, resolvePowerChoice, publicPowerChoice, drainPowers, activeMastery, activeSensei, discardDestination, protectedDrills, beginGamePowers, phasePowerTriggers, endTurnPowers, prepareAttackPowers, afterAttackPowers, afterDefensePowers, recordBanishedDamage, controlledPersonality, tableAttackRestrictions, advanceAttackPhase, afterRejuvenation, advanceWithDiscard, canAdvanceWithDiscard, validateTablePlay, moveEffectOptions, afterManualMovement, enqueuePower, moveForPower, note} from './table-powers.js?v=20261228-table-fixes';
 import { attackPower, cardPlayPlan, combatCardName, combatCardsIn } from './card-play.js?v=20261228-table-fixes';
-import { mainPowerRating, attackDamage, damageLabel, damageTraits, enduranceValue, retainsEnduranceCard, isDragonBall, sameDragonBall } from './attack-damage.js?v=20261228-table-fixes';
+import { mainPowerRating, attackDamage, damageLabel, damageTraits, canUseEndurance, enduranceValue, retainsEnduranceCard, isDragonBall, sameDragonBall } from './attack-damage.js?v=20261228-table-fixes';
 import {gtBackers} from './cards/gt-backers.js';
 import { assertDeckEligible, assertPersonalityCharacters, requiresFusion } from './decks/eligibility.js?v=20261228-table-fixes';
 import { powerChart } from './personality-power.js';
@@ -407,12 +407,19 @@ function continueDamage(g, seat, attack, say) {
     }
     // Reveal one card at a time. Only this public card is exposed while the
     // owner decides whether to banish it for Endurance; later cards stay hidden.
-    const endurance=r.noEndurance ? 0 : enduranceValue(card,p,g,seat);
+    const allowed=!r.noEndurance && r.dealt>=(attack.enduranceDelay||0) &&
+      (r.enduranceUses||0)<(attack.enduranceLimit??Infinity);
+    const endurance=allowed ? enduranceValue(card,p,g,seat) : 0;
+    const tien=allowed && card.id==='fusion-024-tien-s-surprise-technique' &&
+      personalityCharacter(p.personalities[p.level-1])==='tien' && canUseEndurance(p,g,seat);
     const destination=r.banish?'removed':discardDestination(g,seat,card);
     p.zones.deck.shift();p.zones[destination].push(card);r.remaining--;r.dealt++;
     if(r.banish)recordBanishedDamage(g,attack,1);
-    if (endurance && r.remaining > 0) {
-      attack.endurance={uid:card.uid,id:card.id,name:combatCardName(card),value:endurance,zone:destination,retain:destination!=='removed'&&retainsEnduranceCard(g,seat,attack)};
+    if ((endurance || tien) && r.remaining > 0) {
+      const preventAll=p.cardEffects?.preventRemaining===(g.combatId??g.turnNumber);
+      attack.endurance={uid:card.uid,id:card.id,name:combatCardName(card),value:endurance,zone:destination,
+        retain:destination!=='removed'&&retainsEnduranceCard(g,seat,attack,card),
+        ...(tien?{tien:true}:{}),...(preventAll?{preventAll:true}:{})};
       attack.version=g.version+1;
       return;
     }
@@ -429,10 +436,18 @@ function answerAttack(g, seat, action, say, resuming=false) {
     const e=attack.endurance, source=g.players[seat].zones[e.zone || 'discard'], index=source.findIndex(c=>c.uid===e.uid);
     check(index>=0,'The revealed Endurance card is no longer in your discard pile.');
     if (action.choice==='endurance') {
-      if (e.zone !== 'removed' && !e.retain) {
-        const [card]=source.splice(index,1);g.players[seat].zones.removed.push(card);
+      const player=g.players[seat];
+      if (e.tien) {
+        if(e.zone!=='removed')moveCard(player,{from:e.zone,to:'hand',uid:e.uid},null,null,g);
+        const opponent=g.players[attack.owner],count=Math.min(2,opponent.zones.deck.length);
+        for(let i=0;i<count;i++) moveCard(opponent,{from:'deck',to:'discard'},null,null,g);
+        say('used Tien’s Surprise Technique to discard '+count+' opposing Life Deck cards.');
+      } else if (e.zone !== 'removed' && !e.retain) {
+        const [card]=source.splice(index,1);player.zones.removed.push(card);
       }
-      const saved=Math.min(e.value,attack.resolution.remaining);
+      attack.resolution.enduranceUses=(attack.resolution.enduranceUses||0)+1;
+      const saved=e.preventAll ? attack.resolution.remaining : Math.min(e.value,attack.resolution.remaining);
+      if(e.preventAll)delete player.cardEffects.preventRemaining;
       attack.resolution.remaining-=saved;attack.resolution.prevented+=saved;
       say(`used ${e.name}'s Endurance to prevent ${saved} life card${saved===1?'':'s'} of damage.`);
     }
@@ -617,6 +632,9 @@ function applyAction(g, seat, a) {
         check(!['move','flip'].includes(a.type), 'Keep the attacking card visible until the defender answers.');
     }
     if (g.phase === 'Combat') {
+      const followUp=nextBlockAttack(g,seat);
+      if (followUp?.mandatory && !g.pendingPower && ['play','resolve','attack','usePower','useMastery','assaultAttack','finalPhysicalAttack','berserkAttack','phase'].includes(a.type))
+        check(a.type==='attack'&&a.from==='combat'&&a.uid===followUp.uid,'Use Orange Resistance or pass this Attack Phase.');
       if (p.finalPhysicalUsed) check(!['attack','play','resolve','usePower','useMastery','passAttack'].includes(a.type),
         'You must pass and cannot actively defend after a Final Physical Attack.');
       if (a.type === 'phase') check(!g.players.some(player => player.finalPhysicalUsed),'Finish Combat with consecutive passes.');
@@ -756,6 +774,15 @@ function applyAction(g, seat, a) {
     delete g.defenderDraw;
     if(gtRules(g.format)) orderDraw(g,owner,true);
     else dealStep(g,owner,true);
+  }
+  // Passing, skipping the Attack Phase or choosing another action forfeits
+  // a block's follow-up. A used card already followed normal attack cleanup.
+  for (const player of g.players) {
+    const next=player.cardEffects?.blockAttack;
+    if (!next || g.phase==='Combat' && g.combatSequence<=next.sequence) continue;
+    delete player.cardEffects.blockAttack;
+    if (player.zones.combat.some(c=>c.uid===next.uid))
+      moveCard(player,{from:'combat',to:'discard',uid:next.uid},null,null,g);
   }
   continueTurn(g);
   checkAttachments(g);

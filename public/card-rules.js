@@ -117,9 +117,26 @@ export function compileClause(input) {
   }
   text=text.replace(/^(Discard|Banish) all of /i,'$1 all ').replace(/^banish an opponent's /i,"Banish your opponent's ");
   text=text.replace(/^(Discard|Banish) (up to )?(\d+) of (your|your opponent's|your opponents') /i,'$1 $2$3 $4 ');
-  if (/^Banish your opponent's Setup, Drill, or Ally in play$/i.test(text))
-    return [{op:'move',target:'opponent',from:'table',to:'removed',choose:true,amount:1,prompt:'Choose an opposing Setup, Drill or Ally to banish.'}];
-  if ((m=text.match(/^(Discard|Banish) (?:up to )?(?:(\d+|a|an|one|all) )?(?:(your|your opponent's|your opponents'|an opponent's|each opponent's) )?(Setups? or Drills?|Setups? and Drills?|Drills? or All(?:y|ies)|Setups?|Drills?|All(?:y|ies))(?: in play)?$/i))) return [{op:'move',target:m[3]==='your'?'self':m[3]?'opponent':'either',from:'table',filter:m[4],to:/banish/i.test(m[1])?'removed':'discard',choose:m[2]!=='all',amount:m[2]==='all'?99:number(m[2]||'a'),optional:/up to/i.test(text)}];
+  // Older cards call the opponent "the defender" and list the same
+  // permanent types in a different order. Keep the complete clause anchored.
+  const targetText=text.replace(/ of your choice$/i,'')
+    .replace(/^(Discard|Banish) (up to )?(\d+|one) of (your|the defender's) /i,'$1 $2$3 $4 ')
+    .replace(/^(Discard|Banish) (up to )?(?:(\d+|one) )?(?:an opposing|opposing|the defender's) /i,
+      (_,verb,upTo,n)=>verb+' '+(upTo||'')+(n?n+' ':'')+"your opponent's ")
+    .replace(/Setups?, Drills?,? or All(?:y|ies)/i,'Setup or Drill or Ally');
+  if ((m=targetText.match(/^(Discard|Banish) (?:up to )?(?:(\d+|a|an|one|all) )?(?:(your|your opponent's|your opponents'|an opponent's|each opponent's) )?(Setup or Drill or Ally|Setups? or Drills?|Setups? and Drills?|Drills? or All(?:y|ies)|All(?:y|ies) or Drills?|Setups?|Drills?|All(?:y|ies))(?: in play)?$/i))) {
+    const all=m[2]?.toLowerCase()==='all';
+    const target=m[3]?.toLowerCase()==='your'?'self':m[3]?'opponent':'either';
+    const to=/banish/i.test(m[1])?'removed':'discard';
+    const amount=all?99:number(m[2]||'a'),optional=/up to/i.test(text);
+    const plural=amount!==1||target==='self';
+    const types=m[4].replace(/All(?:y|ies)/g,plural?'Allies':'Ally').replace(/Setups?/g,plural?'Setups':'Setup')
+      .replace(/Drills?/g,plural?'Drills':'Drill').replace(/(Setups?) or (Drills? or All)/,'$1, $2');
+    const side=target==='opponent'?'opposing ':target==='self'?'of your ':'';
+    const quantity=optional?'up to '+amount:amount===1&&target==='opponent'?'an':String(amount);
+    const prompt='Choose '+quantity+' '+side+types+' to '+m[1].toLowerCase()+'.';
+    return [{op:'move',target,from:'table',filter:m[4],to,choose:!all,amount,optional,prompt}];
+  }
   if ((m=text.match(/^Search your (Life Deck or discard pile|Life Deck|discard pile) for (?:up to |any )?(\d+|a|an|one) (.+?)(?:, reveal (?:it|them)(?: to your opponent)?,)? and (?:(?:put|place) (?:it|them) (into your hand|in your hand|in play|into play|on top of your Life Deck)|play (?:it|them))(?: at (?:(\d+) stages above 0|its highest (?:power )?stage))?(?:, then shuffle your Life Deck)?$/i))) {
     const from=/ or /i.test(m[1])?'deckOrDiscard':/^discard/i.test(m[1])?'discard':'deck';
     const to=/hand/i.test(m[4])?'hand':/top/i.test(m[4])?'deck':'play';
@@ -309,6 +326,64 @@ export function compileCard(card) {
   // except when the card explicitly orders the remaining cards.
   const search=(filter,to='hand',extra={})=>({op:'search',from:'deck',amount:1,filter,to,...extra});
   switch(d.id){
+    // These clauses affect damage reveals, not the attack's own action
+    // window. Keep any separate costs, HIT effects and cleanup in place.
+    case 'shadow-dragon-gki2-your-wish-has-been-granted':
+      result.immediate=result.immediate.filter(op=>op.text!=="X equals your MP's current PUR");
+      break;
+    case 'cosmic-anthology-ca23-piccolos-power-blast':
+      result.immediate=[];
+      break;
+    case 'fusion-024-tien-s-surprise-technique':
+      result.immediate=result.immediate.filter(op=>op.op==='anger');
+      break;
+    case 'super-17-001-android-17':
+      result.immediate=[{op:'enduranceDelay',amount:2,index:2},{op:'android17Bonus',index:3}];
+      break;
+    case 'baby-259-baby-vegeta':
+      result.immediate=[{op:'optional',text:'Discard a card to limit the opponent to two uses of Endurance against this attack?',ops:[
+        {op:'move',from:'hand',to:'discard',target:'self',choose:true,cost:true,amount:1},{op:'enduranceLimit',amount:2}]}];
+      break;
+    case 'fusion-078-red-static-shot':
+      result.immediate=[{op:'enduranceRule',rule:'noRedEndurance',target:'opponent'}];
+      break;
+    case 'babidi-020-orange-right-punch':
+      result.immediate=[{op:'enduranceRule',rule:'noEndurance',target:'opponent',needsNamekBall:true},
+        ...result.immediate.filter(op=>op.op==='anger')];
+      break;
+    case 'majin-buu-178-piccolo':
+    case 'babidi-075-orange-high-block':
+    case 'shadow-dragon-156-saiyan-aegis':
+    case 'baby-225-red-fingertip-blast':
+      result.immediate=[{op:'enduranceRule',rule:'retainEndurance',tokui:d.id==='baby-225-red-fingertip-blast'}];
+      break;
+    case 'shadow-dragon-vi19-nappa-saiyan-warrior':
+      result.immediate=[{op:'enduranceRule',rule:'retainSaiyanEndurance'}];
+      break;
+    case 'fusion-048-blue-weaving':
+      result.immediate=[{op:'enduranceGrant',physical:3,tokui:true}];
+      break;
+    case 'collectors-club-cc9-ki-charged-palm-block':
+      result.immediate=[{op:'enduranceGrant',grant:2}];
+      break;
+    case 'world-games-ps3-piccolo-the-puppet':
+      result.hit=[{op:'enduranceGrant',grant:1}];
+      break;
+    case 'super-17-018-blue-descent':
+      result.hit=[{op:'enduranceGrant',boost:2,index:4}];
+      break;
+    case 'funimation-video-promos-f4-black-stomach-breaker':
+      result.immediate=[{op:'enduranceGrant',boost:2},...result.immediate.filter(op=>op.op==='anger')];
+      break;
+    case 'kid-buu-064-orange-obliteration':
+      result.immediate=[...result.immediate.filter(op=>op.op==='move'),{op:'enduranceRule',rule:'preventRemaining',index:4}];
+      break;
+    case 'trunks-070-orange-resistance':
+    case 'world-games-081-orange-close-call':
+      // The defense must finish before the card becomes an attack.
+      result.immediate=[];
+      result.followUp=d.id==='trunks-070-orange-resistance'?'mandatory':'optional';
+      break;
     case 'trunks-084-trunks-energy-sphere':
       // This Event interrupts the opponent's declaration in the room reducer.
       result.immediate=[];
@@ -471,6 +546,16 @@ export function compileCard(card) {
       result.immediate=[...result.immediate.filter(op=>op.op==='require'),
         {op:'move',from:'hand',target:'opponent',choose:true,amount:1,to:shuffle?'deck':'discard',shuffle,
           prompt:'Choose a card from your opponent’s hand to '+(shuffle?'shuffle into their Life Deck.':'discard.')}];
+      break;
+    }
+    case 'movie-9-bojack-unbound-006-bujin': {
+      // Without paying for a type choice there is no type to prohibit.
+      const [choice,restriction]=result.hit;
+      const typeChoice=choice?.ops?.find(op=>op.op==='manual');
+      if(choice?.op==='optional'&&typeChoice&&restriction?.op==='manual'){
+        typeChoice.text+='. '+restriction.text+'.';
+        result.hit=[choice];
+      }
       break;
     }
     case 'movie-9-bojack-unbound-011-the-sword-of-trunks':

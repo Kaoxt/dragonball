@@ -226,11 +226,15 @@ function requestComputerMove(snapshot) {
   }, 650);
 }
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) clearTimeout(computerTimer);
-  else if (computerPlaying()) {
-    const snapshot = game;
-    matchup.after(() => { if (game === snapshot) requestComputerMove(snapshot); });
-  }
+  if (document.hidden) { clearTimeout(computerTimer); return; }
+  const snapshot = game;
+  if (snapshot?.status !== 'playing') return;
+  // Hiding the table cancels pending reveals, including their draw and power-up callbacks.
+  matchup.after(() => {
+    if (document.hidden || game !== snapshot) return;
+    if (computerPlaying()) requestComputerMove(snapshot);
+    requestAutomaticStep(snapshot);
+  });
 });
 let joining = false;
 async function join(create, listing = null, joinButton = null) {
@@ -733,7 +737,7 @@ function combatAction(card, zone) {
   const power = attackPower(card, zone);
   if (!power) return null;
   const plan = game.players[seat].cardPowers?.[card.uid], preview = game.attackPreviews?.[card.uid];
-  const label = plan?.repeats ? 'Use ' + card.name + ' again' : 'Use ' + power.label.toLowerCase();
+  const label = plan?.followUp ? 'Attack with ' + card.name : plan?.repeats ? 'Use ' + card.name + ' again' : 'Use ' + power.label.toLowerCase();
   const reason = plan?.attackReason || (plan?.repeats && !preview ? 'This attack is unavailable.' : '');
   return {label, preview, reason, action:{type:'attack', from:zone, uid:card.uid, previousUse:card.lastCombatUse || 0}};
 }

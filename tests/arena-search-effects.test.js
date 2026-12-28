@@ -196,3 +196,90 @@ test('Orange Stare Down goes directly to defense without Tokui-Waza or without a
     assert.equal(q.zones.removed.length,0);
   }
 });
+
+function takeHit(g) {
+  act(g,1,{type:'respond',attackVersion:g.pendingAttack.version,choice:'take'});
+}
+
+test('target wording on Red Energy Blast and Saiyan Heads Up restricts choices to opposing permanents',()=>{
+  for(const id of ['trunks-077-red-energy-blast','android-078-saiyan-heads-up']){
+    const g=game(),[p,q]=g.players,hit=id.startsWith('android');
+    p.tokui='Saiyan';p.zones.drills=[card(drill)];
+    q.zones.noncombat=[card(setup)];q.zones.drills=[card(drill)];q.zones.allies=[card(ally)];
+    q.zones.deck=Array.from({length:20},()=>card(physical));
+    play(g,id);
+    if(hit)takeHit(g);
+    const options=choices(g);
+    assert.deepEqual(options.map(o=>o.card.id),hit?[setup,drill,ally]:[drill,ally]);
+    assert.equal(g.pendingPower.min,hit?0:1);assert.equal(g.pendingPower.max,hit?2:1);
+    answer(g,options.slice(0,g.pendingPower.max).map(o=>o.value));
+    assert.equal(p.zones.drills.length,1);
+    assert.equal(q.zones.drills.length,0);
+    assert.equal(q.zones.noncombat.length,hit?0:1);
+    assert.ok(!g.pendingPower);
+  }
+});
+
+test('Bujin skips unaffordable HIT costs and lets a computer decline a branch that needs manual resolution',()=>{
+  for(const handSize of [0,1]){
+    const g=game(),[p,q]=g.players,c=card('movie-9-bojack-unbound-006-bujin');
+    p.personalities[0]=c;p.zones.hand=handSize?[card(physical)]:[];
+    q.zones.deck=Array.from({length:20},()=>card(physical));
+    act(g,0,{type:'attack',from:'mp',uid:c.uid,previousUse:0});
+    takeHit(g);
+    if(handSize){
+      assert.match(choices(g)[0].label,/manual/i);
+      const [action]=computerActions(view(g,0),0);
+      assert.deepEqual(action.values,['no']);
+      act(g,0,action);
+    }
+    assert.ok(!g.pendingPower);assert.ok(!g.pendingAttack);
+    assert.equal(p.zones.hand.length,handSize);
+    assert.equal(g.combatActor,1);
+  }
+});
+
+test('the computer can pass on manual attacks and blocks, but cannot confirm a mandatory human ruling',()=>{
+  const g=game(),[p]=g.players,attack=card('super-17-pre1-goku-s-cosmic-ball');
+  p.zones.hand=[attack];
+  const actions=computerActions(view(g,0),0);
+  assert.ok(actions.some(action=>action.type==='passAttack'));
+  assert.ok(!actions.some(action=>action.type==='attack'&&action.uid===attack.uid));
+  act(g,0,{type:'play',uid:attack.uid});
+  assert.ok(g.pendingPower.manual);
+  assert.match(g.pendingPower.prompt,/skip an Attack Phase/i);
+  assert.deepEqual(computerActions(view(g,0),0),[]);
+  const other=game(),block=card('lost-episodes-044-red-swift-dodge');
+  other.players[1].zones.hand=[block];
+  play(other,physical);
+  const defenses=computerActions(view(other,1),1);
+  assert.ok(defenses.some(action=>action.choice==='take'));
+  assert.ok(!defenses.some(action=>action.uid===block.uid));
+});
+
+test('Caterpy searches for the discarded card type, including Dragon Balls',()=>{
+  const g=game(),p=g.players[0],c=card('cosmic-anthology-ca15-caterpy-the-tenacious');
+  p.personalities[0]=c;
+  p.zones.hand=[card(dragonBall)];
+  p.zones.deck=[energy,'saiyan-016-earth-dragon-ball-2',physical].map(card);
+  act(g,0,{type:'usePower',from:'mp',uid:c.uid,key:'card',previousUse:0});
+  answer(g,[choices(g)[0].value]);
+  assert.deepEqual(choices(g).map(o=>o.card.id),['saiyan-016-earth-dragon-ball-2']);
+  answer(g,[choices(g)[0].value]);
+  assert.deepEqual(g.lastShuffle.owners,[0]);assert.ok(!g.pendingPower);
+});
+
+test('Black Buffer Block lets the defending computer retrieve only opposing hand discard effects',()=>{
+  const g=game(),q=g.players[1],block=card('kid-buu-036-black-buffer-block');
+  q.zones.hand=[block];
+  q.zones.discard=[android,confrontation,'kid-buu-096-black-disarray-drill','frieza-p11-vegeta-s-lunge'].map(card);
+  play(g,physical);
+  const action=computerActions(view(g,1),1).find(a=>a.uid===block.uid);
+  assert.ok(action);
+  act(g,1,action);
+  assert.deepEqual(view(g,1).pendingPower.options.map(o=>o.card.id),[android,'frieza-p11-vegeta-s-lunge']);
+  assert.equal(view(g,0).pendingPower.options,undefined);
+  act(g,1,computerActions(view(g,1),1)[0]);
+  assert.equal(q.zones.hand.length,1);
+  assert.ok(!g.pendingAttack&&!g.pendingPower);
+});

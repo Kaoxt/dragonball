@@ -168,7 +168,8 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     player = game.players[seat];
     const playerName = game.players[1-seat].name;
     const reveal = attack.endurance;
-    const banish = reveal && reveal.zone !== 'removed' && !reveal.retain;
+    const banish = reveal && reveal.zone !== 'removed' && !reveal.retain && !reveal.tien;
+    const prevent = reveal?.preventAll ? attack.resolution.remaining : Math.min(reveal?.value||0,attack.resolution?.remaining||0);
     const heading = defending ? reveal ? 'Your Endurance choice' : playerName + ' attacked'
       : paused ? 'Computer needs a decision' : 'Waiting for ' + playerName;
     const estimate = attack.damageEstimate;
@@ -181,6 +182,7 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     const detail = estimate?.reason || (estimate?.notes?.length ? 'Automatic: ' + estimate.notes.join(' · ') : '');
     $('combat-response-note').textContent = !defending
       ? reveal ? playerName + ' decides whether to use Endurance.' : playerName + ' may respond to the attack.'
+      : reveal?.tien ? (reveal.zone==='removed'?'This card is banished.':'Return this card to your hand.') + ' Your opponent discards the top two Life Deck cards if you use Endurance.'
       : reveal ? (banish ? 'Banish the revealed card to prevent damage, or keep it in your discard pile.'
         : reveal.zone === 'removed' ? 'This card is already banished. You can still use its Endurance.' : 'You can use Endurance without banishing this card.')
       : player.finalPhysicalUsed && defending ? 'You can’t defend after a Final Physical Attack. Endurance and existing effects still apply. ' + detail
@@ -191,9 +193,8 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     $('use-endurance').hidden = !attack.resolution;
     $('skip-endurance').hidden = !attack.resolution;
     $('skip-endurance').textContent = attack.endurance?.zone === 'removed' || attack.endurance?.retain ? 'Continue Damage' : 'Keep in Discard';
-    $('use-endurance').textContent = banish
-      ? `Banish · Prevent ${Math.min(reveal.value,attack.resolution.remaining)}`
-      : `Use Endurance ${reveal?.value || ''}`;
+    $('use-endurance').textContent = banish ? `Banish · Prevent ${prevent}`
+      : reveal?.tien ? 'Use Endurance' : `Use Endurance · Prevent ${prevent}`;
     $('combat-response-status').textContent = heading;
     $('combat-response-name').textContent = attack.name;
     $('combat-defender-actions').hidden = !defending;
