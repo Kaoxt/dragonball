@@ -1,4 +1,4 @@
-import {fetchSharedDeck,qrPanel} from './public-qr.js?v=20261225-dragon-qr';
+import {fetchSharedDeck,qrPanel} from './public-qr.js?v=20261228-deck-directory';
 import {cardViewImage,thumbnailLayout} from '../cards/card-view.js';
 import {gtBackers} from '../cards/gt-backers.js';
 import {element,link,portrait,byline,comments,deckList,previewLink} from './presentation.js?v=20261228-mp';

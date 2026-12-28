@@ -4,6 +4,6 @@ const accountAction=params.get('deck')||params.get('new')==='1'||params.get('imp
 if(view==='library'||view==='builder'||(!view&&accountAction)){
   await import('./decks.js?v=20261228-mp');
 }else{
-  const {showDirectory}=await import('./directory.js?v=20261225-dragon-qr');
+  const {showDirectory}=await import('./directory.js?v=20261228-deck-directory');
   showDirectory(params);
 }

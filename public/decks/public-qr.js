@@ -36,7 +36,6 @@ function qrPreview(image,grid){
   return preview;
 }
 
-// Fetch just the chosen share. Never put the entire public collection in the browser.
 export function qrPanel(id,deck){
   const panel=element('section','pd-export');
   const status=element('p','pd-qr-status','Creating QR code…');
@@ -51,13 +50,13 @@ export function qrPanel(id,deck){
   async function render(){
     status.replaceChildren('Creating QR code…');
     try{
-      const [{drawDeckQR},source]=await Promise.all([import('./deck-image.js?v=20261225-dragon-qr'),deck||fetchSharedDeck(id)]);
-      const canvas=await drawDeckQR(source);
+      const {drawDeckQR}=await import('./deck-image.js?v=20261225-dragon-qr');
+      const canvas=await drawDeckQR(deck);
       const img=element('img','pd-qr-image');
       img.src=canvas.toDataURL('image/png');
-      img.alt='Deck QR code for '+source.name;
+      img.alt='Deck QR code for '+deck.name;
       const download=link('Download QR code',img.src,'pd-qr-download');
-      download.download=(source.name.replace(/[^a-z0-9_-]+/gi,'-')||'deck')+'-qr.png';
+      download.download=(deck.name.replace(/[^a-z0-9_-]+/gi,'-')||'deck')+'-qr.png';
       panel.prepend(qrPreview(img,canvas.dataset.qrGrid));
       status.textContent='Tap to enlarge or download the code to share this deck.';
       actions.append(download,add);
@@ -70,24 +69,4 @@ export function qrPanel(id,deck){
   }
   render();
   return panel;
-}
-
-export function qrButton(deck){
-  const button=element('button','pd-qr-open');
-  button.type='button';
-  button.setAttribute('aria-haspopup','dialog');
-  button.setAttribute('aria-label','QR code for '+deck.title);
-  button.innerHTML='<svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M1 1h8v8H1zM3 3v4h4V3zm8-2h8v8h-8zm2 2v4h4V3zM1 11h8v8H1zm2 2v4h4v-4z"/><path d="M4 4h2v2H4zm10 0h2v2h-2zM4 14h2v2H4zm7-3h4v4h-2v-2h-2zm6 0h2v4h-2zm-6 6h2v2h-2zm4-2h2v2h2v2h-4z"/></svg>QR code';
-  button.onclick=()=>{
-    const modal=element('dialog','pd-qr-dialog');
-    modal.setAttribute('aria-labelledby','pd-qr-title');
-    const name=element('h2','',deck.title);
-    name.id='pd-qr-title';
-    const close=closeButton(modal);
-    modal.onclose=()=>modal.remove();
-    modal.append(element('div','pd-qr-label','Share deck'),name,qrPanel(deck.share_id),close);
-    document.body.append(modal);
-    modal.showModal();
-  };
-  return button;
 }

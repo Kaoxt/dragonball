@@ -20,7 +20,7 @@ import { capturePlayMotion, animatePlayMotion, resetPlayMotion, revealPower } fr
 import { newGame, addPlayer, act, view, parseDeck, cardImage as gameCardImage } from './game.js?v=20261228-regional-deck';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js?v=20261228-regional-deck';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261228-regional-deck';
-import { setupBattleLog } from './arena-battle-log.js?v=20261226-wide-cards';
+import { setupBattleLog } from './arena-battle-log.js?v=20261228-public-chat';
 import { setupArenaReports } from './arena-reports.js?v=20261228-reports';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
 import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261228-regional-deck';
@@ -108,9 +108,11 @@ function disconnect() {
 }
 function returnToLobby() {
   arenaFullscreen.close();
+  $('chat').value = '';
   battleLog.close(); renderCombat(null, seat, false);powerChoices.render(null,seat,false);
   resumeAttempt++; intentional = true; disconnect(); clearArenaSession();
   room = ''; game = practiceGame = null; selected = openPile = null; pendingLobbyLoad = null;
+  syncTableChat();
   history.replaceState(null, '', location.pathname + location.search);
   $('arena-resume').hidden = $('table').hidden = true; $('lobby').hidden = false;
   $('search-panel').hidden = true;
@@ -549,7 +551,13 @@ window.addEventListener('resize', () => {
 });
 function counterHTML(p, owner, name, title) { return `<div class="counter" id="arena-${name}-${owner}" title="${title}"><span>${name === 'stages' ? 'Stages' : title}</span><strong>${p[name]}</strong></div>`; }
 function setupHTML(p) {
-  if(game.status==='waiting')return `${p.loaded?(game.players.length<2?'<button type="button" class="arena-command" data-return-lobby>Back to Lobby</button>':''):(pendingLobbyLoad?'<span role="status">Loading selected deck…</span>':'<button type="button" id="recover-lobby-deck" class="arena-command">Choose Deck in Lobby</button>')}${seat===0?`<button class="arena-command" data-action="start" ${game.players.length<2||!game.players.every(x=>x.loaded)?'disabled':''}>Start</button>`:''}`;
+  if (game.status==='waiting') {
+    const ready = game.players.length===2 && game.players.every(x=>x.loaded);
+    const back = game.players.length<2 ? '<button type="button" class="arena-command" data-return-lobby>Back to Lobby</button>' : '';
+    const load = pendingLobbyLoad ? '<span role="status">Loading selected deck…</span>' : '<button type="button" id="recover-lobby-deck" class="arena-command">Choose Deck in Lobby</button>';
+    const start = seat===0 ? `<button class="arena-command" data-action="start" ${ready?'':'disabled'}>${game.publicTable?'Start Game':'Start'}</button>` : '';
+    return (p.loaded ? back : load) + start;
+  }
   if(game.status!=='setup')return '';
   const first=game.firstPlayer;
   if(first?.method==='rps')return `<div class="first-player-choice"><button class="arena-command" data-action="flipFirst">Flip Coin</button></div>`;
@@ -591,6 +599,53 @@ function fieldHTML(p, owner, turnOwner) {
   return `<section class="player-field ${owner !== seat ? 'opponent' : ''}" aria-label="${owner === seat ? 'Your' : 'Opponent’s'} side"><div class="player-meta">${owner !== seat ? opponentHandBacks(p.zones.hand) : ''}<div class="player-identity" title="${esc(p.name)} · ${owner === seat ? 'You' : 'Opponent'}"><span class="player-badge"${owner === turnOwner ? ' aria-current="true"' : ''}>${characterHTML(p,cardImage,{powerLabel})}<span class="badge-details"><span class="character-caption"><strong class="player-name">${esc(p.name)}</strong>${mpReadout(p,owner)}</span>${badgeStats(p,owner)}</span></span></div></div>${tableHTML(p,owner)}</section>`;
 }
 
+// Move the live log and controls only on transitions. Incoming messages must
+// never replace the chat input or interrupt typing on a phone.
+let lastChatControls = null;
+function syncTableChat() {
+  const chat = $('table-chat');
+  const waiting = game?.publicTable && game.status==='waiting';
+  if (waiting && chat.hidden) {
+    battleLog.close();
+    chat.querySelector('.arena-log-tools').append($('copy-invite'));
+    chat.append($('arena-log-pane'), $('setup-bar'));
+    chat.hidden = false;
+    $('table-chat-title').focus();
+  } else if (!waiting && !chat.hidden) {
+    $('battle-log-content').querySelector('.arena-log-tools').append($('copy-invite'));
+    $('battle-log-content').append($('arena-log-pane'));
+    $('turn-bar').before($('setup-bar'));
+    chat.hidden = true;
+    lastChatControls = null;
+  }
+  if (waiting) {
+    const [host,guest] = game.players;
+    const message = !guest ? 'Waiting for a player to join…'
+      : !host.loaded || !guest.loaded ? 'Waiting for both decks to load…'
+      : seat===0 ? `${guest.name} joined. Start when you’re both ready.` : `${host.name} will start the game.`;
+    if ($('table-chat-status').textContent !== message) $('table-chat-status').textContent = message;
+    const controls = setupHTML(game.players[seat]);
+    if (controls !== lastChatControls) {
+      renderSetupBar(controls);
+      lastChatControls = controls;
+    }
+    battleLog.render(game,seat);
+  }
+  return waiting;
+}
+function renderSetupBar(controls) {
+  const bar=$('setup-bar');
+  bar.hidden=!['waiting','setup'].includes(game.status);
+  bar.innerHTML=controls;
+  if (!bar.hidden && Object.hasOwn(formats,game.format)) {
+    const format = document.createElement('span');
+    format.className = 'setup-format';
+    format.textContent = formats[game.format].name;
+    bar.prepend(format);
+  }
+  $('recover-lobby-deck')?.addEventListener('click',()=>{const code=room;returnToLobby();$('room-code').value=code;});
+}
+
 function render(openingShuffle = null) {
   cancelCardDrag();
   turnConfirmation.sync(game, seat); senseiSetup.sync(); handAttackPicker.sync();
@@ -599,6 +654,7 @@ function render(openingShuffle = null) {
   rememberTable(); $('arena-resume').hidden = true;
   $('lobby').hidden = true; $('table').hidden = false;
   document.body.classList.add('at-table'); $('copy-invite').hidden = !!practiceGame;
+  if (syncTableChat()) return;
   const p=game.players[seat], opponent=game.players[1-seat], playing=game.status==='playing';
   const bothSeats = !!practiceGame && !computerMatch();
   $('switch-seat').hidden = !bothSeats;
@@ -606,7 +662,7 @@ function render(openingShuffle = null) {
   renderCombat(game, seat, bothSeats || computerMatch() && seat === 1, paused);
   powerChoices.render(game,seat,bothSeats || paused || computerMatch() && seat === 1);
   const preparing=['waiting','setup'].includes(game.status);
-  $('setup-bar').hidden=!preparing;
+  renderSetupBar(setupHTML(p));
 
   const turnOwner = playing ? (game.phase === 'Combat' ? game.combatActor ?? game.turn : game.turn) : null;
   const active = turnOwner === seat;
@@ -647,14 +703,6 @@ function render(openingShuffle = null) {
     : gtRules(game.format) && game.phase==='Discard' ? 'Rejuvenation' : game.phase;
   $('turn-bar').hidden=preparing;
   $('turn-bar').innerHTML = preparing?'':`<div class="turn-status"><h2>${turnHeading}</h2>${playing?`<p><span class="phase-turn">Turn ${esc(game.turnNumber)}</span> <strong class="phase-name">${esc(phaseName)}</strong></p>`:''}</div><div class="toolbar turn-commands">${actions}</div>`;
-  $('setup-bar').innerHTML = setupHTML(p);
-  if (preparing && Object.hasOwn(formats,game.format)) {
-    const format = document.createElement('span');
-    format.className = 'setup-format';
-    format.textContent = formats[game.format].name;
-    $('setup-bar').prepend(format);
-  }
-  $('recover-lobby-deck')?.addEventListener('click',()=>{const code=room;returnToLobby();$('room-code').value=code;});
   const board = $('board');
   board.querySelectorAll(':scope > .player-field').forEach(field=>field.remove());
   board.insertAdjacentHTML('afterbegin',fieldHTML(opponent,1-seat,turnOwner));
@@ -1171,16 +1219,21 @@ $('resume-lobby').onclick = returnToLobby;
 $('copy-invite').onclick = async () => { try { await navigator.clipboard.writeText(`${location.origin}/arena/#${room}`); toast('Invite copied. Share it with your opponent.'); } catch { toast(`Room code: ${room}`); } };
 let availableBuilderDecks=[];
 let lobbyDecks = [], lobbyDeckRequest = 0;
+let chosenDeckId = '';
+function newestFirst(decks) {
+  const stamp = deck => Date.parse(deck.updatedAt || deck.createdAt || '') || 0;
+  return [...decks].sort((a,b)=>stamp(b)-stamp(a));
+}
 async function savedArenaDecks() {
   try {
     const response=await (window.DragonNetwork?.fetch || fetch)('/api/decks',{credentials:'same-origin',cache:'no-store'});
-    if(response.status===401)return readDecks().decks;
+    if(response.status===401)return newestFirst(readDecks().decks);
     const result=await response.json();
     if(!response.ok || !Array.isArray(result.data?.decks))throw Error(result.error || 'Unable to read decks.');
-    return result.data.decks;
+    return newestFirst(result.data.decks);
   } catch (error) {
     // Offline guest decks are still available even if the remote endpoint is unavailable.
-    try { const local=readDecks().decks;if(local.length)return local; } catch {}
+    try { const local=readDecks().decks;if(local.length)return newestFirst(local); } catch {}
     throw error;
   }
 }
@@ -1227,14 +1280,15 @@ function selectedComputerDeck() {
 }
 function refreshComputerDecks(previous) {
   const select=$('computer-deck');
-  select.replaceChildren(new Option(lobbyFormat()==='gt'?'Baby · GT Practice Deck':'Vegeta · Practice Deck','@practice'));
+  select.replaceChildren();
   if (lobbyDecks.length) {
     const group=document.createElement('optgroup');
     group.label='My Decks';
     for(const deck of lobbyDecks) group.append(new Option(deck.name || 'Untitled deck',deck.id));
     select.append(group);
   }
-  select.value=previous;
+  select.add(new Option(lobbyFormat()==='gt'?'Baby · GT Practice Deck':'Vegeta · Practice Deck','@practice'));
+  select.value=lobbyDecks.some(deck=>deck.id===previous)?previous:'@practice';
   selectedComputerDeck();
 }
 function refreshFormat() {
@@ -1243,37 +1297,57 @@ function refreshFormat() {
   const sample=$('lobby-deck').querySelector('option[value="@practice"]');
   if(sample)sample.textContent=format==='gt'?'Trunks · GT Practice Deck':'Practice Deck';
   refreshComputerDecks($('computer-deck').value);
-  if ($('lobby-deck').value!=='@practice') $('lobby-deck').onchange?.();
+  if ($('lobby-deck').value!=='@practice') validateLobbySelection();
 }
 $('arena-format').onchange=refreshFormat;
 refreshFormat();
 $('computer-deck').onchange=selectedComputerDeck;
+function renderLobbyDecks() {
+  const select=$('lobby-deck');
+  select.replaceChildren(...lobbyDecks.map(deck=>new Option(deck.name||'Untitled deck',deck.id)));
+  if(lobbyDeck)select.add(new Option(lobbyDeck.name||'Imported deck','@imported'));
+  select.add(new Option(lobbyFormat()==='gt'?'Trunks · GT Practice Deck':'Practice Deck','@practice'));
+  select.add(new Option('Import Deck…','@import'));
+  // Never replace an explicit choice when focus returns from another tab.
+  if(!chosenDeckId && lobbyDecks.length) {
+    const latest=lobbyDecks[0].id;
+    try {
+      validateFormat(parseDeck(savedLobbyDeck(latest)),lobbyFormat());
+      chosenDeckId=latest;
+    } catch { /* Leave unfinished or incompatible decks available for manual selection. */ }
+  }
+  select.value=chosenDeckId || '@practice';
+  if(!select.value)select.value=chosenDeckId='@practice';
+  validateLobbySelection();
+}
 async function refreshLobbyDecks() {
-  const request=++lobbyDeckRequest, select=$('lobby-deck');
+  const request=++lobbyDeckRequest;
   try {
     const decks=await savedArenaDecks();
     if(request!==lobbyDeckRequest)return;
-    const previous=select.value;
     lobbyDecks=decks;
     refreshComputerDecks($('computer-deck').value);
-    select.replaceChildren(new Option('Choose a deck…',''),new Option(lobbyFormat()==='gt'?'Trunks · GT Practice Deck':'Practice Deck','@practice'));
-    for(const deck of decks)select.add(new Option(deck.name||'Untitled deck',deck.id));
-    if(lobbyDeck)select.add(new Option(lobbyDeck.name||'Imported deck','@imported'));
-    if(previous && [...select.options].some(o=>o.value===previous))select.value=previous;
-    else select.value='@practice';
-    if(select.value && select.value!=='@practice' && select.getAttribute('aria-invalid')==='true')select.onchange();
-    else $('lobby-deck-status').textContent=decks.length?'Choose a saved deck or import your own.':'No saved decks yet. Import a deck or use the practice deck.';
+    renderLobbyDecks();
   } catch {
     if(request===lobbyDeckRequest)$('lobby-deck-status').textContent='Saved decks could not be read. You can still import a deck or practice.';
   }
 }
-$('lobby-deck').onchange=()=>{
+function validateLobbySelection() {
   try {
     const deck=selectedLobbyDeck();
     if(deck) validateFormat(parseDeck(deck),lobbyFormat());
     $('lobby-deck').removeAttribute('aria-invalid');
-    $('lobby-deck-status').textContent=deck?'Selected: '+(deck.name||'Imported deck'):'Choose your deck before joining.';
+    $('lobby-deck-status').textContent='';
   } catch(e) { $('lobby-deck').setAttribute('aria-invalid','true'); $('lobby-deck-status').textContent=e.message; }
+}
+$('lobby-deck').onchange=()=>{
+  const select=$('lobby-deck');
+  if(select.value==='@import'){
+    select.value=chosenDeckId || '@practice';
+    return openDeckEditor(true);
+  }
+  chosenDeckId=select.value;
+  validateLobbySelection();
 };
 async function openDeckEditor(forLobby=false) {
   editingLobbyDeck=forLobby;
@@ -1288,7 +1362,6 @@ async function openDeckEditor(forLobby=false) {
   } catch { $('deck-error').textContent='Saved decks could not be read. You can still import a deck file.'; }
   $('builder-saved-decks').disabled=false;
 }
-$('lobby-import').onclick=()=>openDeckEditor(true);
 window.addEventListener('focus',()=>{if(!game)refreshLobbyDecks();});
 $('builder-saved-decks').onchange = () => {
   try { const d=availableBuilderDecks.find(d=>d.id===$('builder-saved-decks').value); if(!d)return;
@@ -1317,16 +1390,14 @@ $('deck-form').onsubmit = e => {
     validatedDeck(deck);
     if(editingLobbyDeck) {
       lobbyDeck=deck;
-      const select=$('lobby-deck');
-      for(const option of [...select.options])if(option.value==='@imported')option.remove();
-      select.add(new Option(deck.name||'Imported deck','@imported')); select.value='@imported';
-      select.onchange();
+      chosenDeckId='@imported';
+      renderLobbyDecks();
     } else if(!send({type:'load',deck}))return;
     $('deck-dialog').close();
   } catch (e) { $('deck-error').textContent = e.message; }
 };
 $('deck-file').onchange = async e => { const f = e.target.files[0]; if (!f) return; if (f.size > 48000) return toast('Deck file must be under 48 KB.'); $('deck-text').value = await f.text(); };
-$('chat-form').onsubmit = e => { e.preventDefault(); const text = $('chat').value.trim(); if (text) { send({ type: 'chat', text }); $('chat').value = ''; } };
+$('chat-form').onsubmit = e => { e.preventDefault(); const text = $('chat').value.trim(); if (text && send({ type: 'chat', text })) $('chat').value = ''; };
 try { $('name').value = localStorage.getItem('score-name') || ''; const draft = JSON.parse(localStorage.getItem('score-deck') || 'null'); if (draft) { $('mp-ids').value = draft.leader; $('deck-text').value = draft.text; $('mastery-id').value=draft.mastery||''; $('sensei-id').value=draft.sensei||''; $('tokui').value=draft.tokui||''; } } catch { /* invalid saved draft */ }
 // Failed image URLs leave the readable card name and ID available.
 document.addEventListener('error', e => { if (e.target.tagName === 'IMG') { e.target.hidden = true; e.target.parentElement.classList.remove('has-image'); } }, true);
@@ -1364,4 +1435,7 @@ syncArenaProfile();
 window.addEventListener('dragon:session-member',syncArenaProfile);
 refreshLobbyDecks();
 window.addEventListener('dragon:auth-signed-in',refreshLobbyDecks);
-window.addEventListener('dragon:auth-signed-out',()=>{arenaProfile=null;lobbyDecks=[];lobbyDeck=null;refreshComputerDecks('@practice');$('lobby-deck').replaceChildren(new Option('Choose a deck…',''),new Option('Practice Deck','@practice',true,true));refreshLobbyDecks();});
+window.addEventListener('dragon:auth-signed-out',()=>{
+  arenaProfile=null;lobbyDecks=[];lobbyDeck=null;chosenDeckId='';
+  refreshComputerDecks('@practice');renderLobbyDecks();refreshLobbyDecks();
+});

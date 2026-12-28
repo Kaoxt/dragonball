@@ -25,7 +25,7 @@ export function setupBattleLog(catalog = [], cardImage = card => card.image) {
     const key = JSON.stringify([game.matchId, seat, game.log]);
     if (key === lastRender) return;
     lastRender = key;
-    const follow = content.hidden || log.scrollHeight - log.scrollTop - log.clientHeight < 40;
+    const follow = !log.clientHeight || log.scrollHeight - log.scrollTop - log.clientHeight < 40;
     const scrollTop = log.scrollTop;
     const publicCards = game.players.flatMap(p => [
       ...p.personalities, p.mastery, p.sensei,

@@ -28,7 +28,7 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
     }
     for(const [i,page] of pages.entries()) {
       const deck = practiceDeck(!!i);
-      await page.locator('#lobby-import').click();
+      await page.selectOption('#lobby-deck','@import');
       await page.locator('#deck-text').fill(JSON.stringify(deck));
       await page.locator('#deck-form button[type=submit]').click();
     }
@@ -41,6 +41,8 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
     expect((await directory.json()).tables.some(t=>t.id===room)).toBe(false);
     await guest.locator('#name').fill('Vegeta'); await guest.locator('#room-code').fill(room);
     await guest.locator('#join-form button').click();
+    await expect(host.locator('.shared-playmat [data-action=start]')).toBeVisible();
+    await expect(host.locator('#table-chat')).toBeHidden();
     await host.locator('[data-action=start]').click();
     for (const page of pages) await page.locator('[data-action=ready]').click();
     await host.getByRole('button',{name:'Continue', exact:true}).click();
@@ -115,7 +117,7 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
   }
 });
 
-test('a waiting public table is discoverable and becomes unlisted when joined',async({browser,baseURL})=>{
+test('a waiting public table opens chat for both players before the host starts setup',async({browser,baseURL},info)=>{
   test.setTimeout(90000);
   const host=await browser.newPage({baseURL,viewport:{width:1240,height:900}});
   const guest=await browser.newPage({baseURL,viewport:{width:390,height:844}});
@@ -127,6 +129,13 @@ test('a waiting public table is discoverable and becomes unlisted when joined',a
     await expect(host).toHaveURL(/#[a-f0-9]{32}$/);
     const room=host.url().split('#')[1];
     await expect.poll(tables).toContainEqual({id:room,host:'Lobby host',format:'expanded'});
+    await expect(host.locator('#table-chat #chat')).toBeInViewport();
+    await expect(host.locator('.shared-playmat')).toBeHidden();
+    await expect(host.locator('[data-action=start]')).toBeDisabled();
+    await host.locator('#chat').fill('Want to play Expanded?');
+    await host.locator('#chat').press('Enter');
+    await expect(host.locator('#log .battle-entry-chat')).toContainText('Want to play Expanded?');
+    await host.screenshot({path:info.outputPath('waiting-host.png')});
     await guest.goto('/arena/');
     await guest.locator('#name').fill('Guest');
     await guest.selectOption('#arena-format','z');
@@ -134,7 +143,47 @@ test('a waiting public table is discoverable and becomes unlisted when joined',a
     await expect(host.locator('[data-action=start]')).toBeEnabled();
     await expect(guest.locator('#setup-bar .setup-format')).toHaveText('Expanded');
     await expect.poll(async()=>(await tables()).some(t=>t.id===room)).toBe(false);
+    await expect(guest.locator('#table-chat #chat')).toBeInViewport();
+    await expect(guest.locator('#table-chat .battle-entry-chat')).toContainText('Want to play Expanded?');
+    await expect(guest.locator('[data-action=start]')).toHaveCount(0);
+    await host.locator('#chat').fill('Good luck!');
+    await host.locator('[data-action=start]').focus();
+    await guest.locator('#chat').fill('Ready <b>now</b>');
+    await guest.getByRole('button',{name:'Send chat'}).click();
+    await expect(host.locator('#log .battle-opponent.battle-entry-chat')).toContainText('Ready <b>now</b>');
+    await expect(host.locator('#chat')).toHaveValue('Good luck!');
+    await expect(host.locator('[data-action=start]')).toBeFocused();
+    await guest.reload();
+    await expect(guest.locator('#table-chat .battle-entry-chat')).toHaveCount(2);
+    await expect(guest.locator('#table-chat .setup-format')).toHaveText('Expanded');
+    await guest.keyboard.press('Escape');
+    await expect(guest.locator('#table-chat #chat')).toBeVisible();
+    await guest.screenshot({path:info.outputPath('guest-chat.png')});
+    expect(await guest.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+    await host.getByRole('button',{name:'Start Game'}).click();
+    for (const page of [host,guest]) {
+      await expect(page.locator('#table-chat')).toBeHidden();
+      await expect(page.locator('.shared-playmat #setup-bar')).toBeVisible();
+      await expect(page.locator('#battle-log #chat')).toHaveCount(1);
+      await expect(page.locator('#battle-log .battle-entry-chat')).toHaveCount(2);
+    }
   } finally {
     await host.close();await guest.close();
   }
+});
+
+test('leaving an open table clears the chat draft before practice',async({page},info)=>{
+  await page.setViewportSize({width:360,height:800});
+  await page.goto('/arena/');
+  await page.locator('#name').fill('Mobile host');
+  await page.locator('#create').click();
+  const back=page.getByRole('button',{name:'Back to Lobby'});
+  await expect(back).toBeInViewport();
+  await expect(page.locator('#table-chat [data-action=start]')).toBeDisabled();
+  await page.screenshot({path:info.outputPath('mobile-host.png')});
+  await page.locator('#chat').fill('An unsent message');
+  await back.click();
+  await page.locator('#practice').click();
+  await expect(page.locator('.shared-playmat #start-practice-match')).toBeVisible();
+  await expect(page.locator('#battle-log #chat')).toHaveValue('');
 });

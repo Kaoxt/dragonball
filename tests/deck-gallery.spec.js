@@ -46,7 +46,7 @@ for(const signedIn of [false,true])test(`Decks opens the public directory first 
  await expect(page.locator('#deck-access')).toBeHidden();
  expect(privateLoads).toBe(0);
 });
-for(const width of [390,1280])test(`public directory shows the selected deck's QR code without saving at ${width}px`,async({page})=>{
+for(const width of [390,1280])test(`public directory only shows a QR code after opening a deck at ${width}px`,async({page})=>{
  await page.setViewportSize({width,height:844});
  const decks=sample().decks.slice(0,2).map(deck=>({...deck,visibility:'public'}));
  const rows=decks.map((deck,i)=>({
@@ -66,28 +66,30 @@ for(const width of [390,1280])test(`public directory shows the selected deck's Q
   return route.abort();
  });
  await page.goto('/decks/');
- const buttons=page.locator('#public-gallery .pd-qr-open'),dialog=page.locator('dialog.pd-qr-dialog');
- await expect(buttons).toHaveCount(decks.length);
+ const gallery=page.locator('#public-gallery'),list=gallery.locator('article.pd-row');
+ await expect(list).toHaveCount(decks.length);
+ await expect(gallery.locator('.pd-head span')).toHaveText(['Deck','Mastery','Cards','Discussion','Main Personality']);
+ await expect(gallery.getByRole('button',{name:/QR code/i})).toHaveCount(0);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  for(const index of [1,0]){
-  await buttons.nth(index).click();
-  const image=dialog.locator('img'),download=dialog.locator('a[download]');
-  await expect(dialog).toHaveAccessibleName(decks[index].name);
+  const row=list.nth(index);
+  await expect(row.locator('.pd-comments')).toHaveAttribute('href','/forums/topic/'+rows[index].topic_id);
+  await row.locator('.pd-open').click();
+  const detail=page.locator('#shared-deck .pd-detail');
+  await expect(detail.locator('.pd-title h2')).toHaveText(decks[index].name);
+  const image=detail.locator('.pd-qr-image'),download=detail.locator('a[download]');
   await expect(image).toBeVisible();
   await expect(download).toBeVisible();
-  const size=(await image.boundingBox()).width;
-  expect(size).toBeGreaterThanOrEqual(280);
-  expect(size).toBeLessThanOrEqual(320);
-  await dialog.getByRole('button',{name:/Enlarge Deck QR/}).click();
+  await detail.getByRole('button',{name:/Enlarge Deck QR/}).click();
   const zoom=page.locator('.pd-qr-zoom');
   await expect(zoom).toBeVisible();
   expect(await zoom.locator('img').getAttribute('src')).toBe(await image.getAttribute('src'));
   await page.keyboard.press('Escape');
   await expect(zoom).toHaveCount(0);
-  await expect(dialog).toBeVisible();
+  await expect(detail).toBeVisible();
   await expect(download).toHaveAttribute('download',/\.png$/i);
   expect(await download.getAttribute('href')).toBe(await image.getAttribute('src'));
-  await expect(dialog.getByRole('link',{name:'Add to My Decks'})).toHaveAttribute('href','/decks/?view=library&copy='+rows[index].share_id);
+  await expect(detail.getByRole('link',{name:'Add to My Decks'})).toHaveAttribute('href','/decks/?view=library&copy='+rows[index].share_id);
   // Decode the visible image so a stale QR from a different row fails the test.
   const code=await image.evaluate(async img=>{
    await img.decode();
@@ -102,10 +104,8 @@ for(const width of [390,1280])test(`public directory shows the selected deck's Q
   const selected=await decodeDeck(code,catalog);
   expect(selected.name).toBe(decks[index].name);
   expect(selected.mastery?.id).toBe(decks[index].mastery?.id);
-  if(index)await dialog.getByRole('button',{name:/close/i}).click();
-  else await page.keyboard.press('Escape');
-  await expect(dialog).toBeHidden();
-  await expect(buttons.nth(index)).toBeVisible();
+  await page.locator('#shared-deck .pd-back').click();
+  await expect(row).toBeVisible();
  }
  expect(unexpected).toEqual([]);
 });

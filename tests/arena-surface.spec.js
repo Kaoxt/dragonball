@@ -475,20 +475,27 @@ test('Playtest loads two independent My Decks and keeps the computer deck throug
   await page.setViewportSize({width:390,height:844});
   await page.emulateMedia({reducedMotion:'reduce'});
   const {playtestDeck}=await import('../public/practice-deck.js');
-  const mine={...playtestDeck(),id:'mine',name:'Goku Red',senseiDeck:[]};
-  const opponent={...playtestDeck(true),id:'cpu',name:'Vegeta Red',advancement:'discard',senseiDeck:[{id:'frieza-013-empowerment'}]};
+  const mine={...playtestDeck(),id:'mine',name:'Goku Red',createdAt:'2026-04-21',senseiDeck:[]};
+  const opponent={...playtestDeck(true),id:'cpu',name:'Vegeta Red',createdAt:'2026-01-01',updatedAt:'2026-05-03',advancement:'discard',senseiDeck:[{id:'frieza-013-empowerment'}]};
   opponent.cards[0].qty=2;
   await page.route('**/api/decks',r=>r.fulfill({json:{data:{active:'mine',decks:[mine,opponent]}}}));
   await page.goto('/arena/');
   await page.selectOption('#arena-format','z');
   const own=page.locator('#lobby-deck'),cpu=page.getByRole('combobox',{name:'Computer deck',exact:true});
+  await expect(own.locator('option')).toHaveText(['Vegeta Red','Goku Red','Practice Deck','Import Deck…']);
+  await expect(own).toHaveValue('cpu');
   await expect(cpu).toHaveValue('@practice');
   await own.selectOption('mine');
-  await expect(cpu.locator('optgroup[label="My Decks"] option')).toHaveText(['Goku Red','Vegeta Red']);
+  await own.selectOption('@import');
+  await page.locator('#close-deck').click();
+  await expect(own).toHaveValue('mine');
+  await expect(cpu.locator('option')).toHaveText(['Vegeta Red','Goku Red','Vegeta · Practice Deck']);
   await cpu.selectOption('cpu');
   await expect(page.locator('#computer-deck-status')).toContainText('49 Life Deck cards');
+  const refreshed=page.waitForResponse('**/api/decks');
   await page.evaluate(()=>window.dispatchEvent(new Event('focus')));
-  await expect(page.locator('#lobby-deck-status')).toContainText('Choose a saved deck');
+  await refreshed;
+  await expect(page.locator('#lobby-deck-status')).toBeHidden();
   await expect(own).toHaveValue('mine');
   await expect(cpu).toHaveValue('cpu');
   await page.locator('#practice').click();
@@ -514,11 +521,13 @@ test('guest Playtest rejects incomplete opponent decks and supports a mirror mat
   const saved=await page.evaluate(async()=>{
     const {playtestDeck}=await import('/practice-deck.js');
     const deck={...playtestDeck(),id:'goku',name:'Goku',senseiDeck:[{id:'frieza-013-empowerment'}]};
-    const raw=JSON.stringify({active:'goku',decks:[deck,{...deck,id:'draft',name:'Draft',personalities:[null]}]});
+    const raw=JSON.stringify({active:'goku',decks:[deck,{...deck,id:'draft',name:'Draft',updatedAt:'2026-06-01',personalities:[null]}]});
     localStorage.setItem('score-builder-v1',raw);
     return raw;
   });
   await page.reload();
+  await expect(page.locator('#lobby-deck option').first()).toHaveText('Draft');
+  await expect(page.locator('#lobby-deck')).toHaveValue('@practice');
   await page.locator('#lobby-deck').selectOption('goku');
   const cpu=page.locator('#computer-deck');
   await cpu.selectOption('draft');
@@ -549,7 +558,7 @@ test('lobby selects a saved deck before setup; table tools stay outside the batt
   await expect(page.locator('#lobby-deck option[value=test]')).toHaveText('Vegeta Test Deck');
   await page.selectOption('#arena-format','z');
   await page.locator('#lobby-deck').selectOption('test');
-  await expect(page.locator('#lobby-deck-status')).toHaveText('Selected: Vegeta Test Deck');
+  await expect(page.locator('#lobby-deck-status')).toBeHidden();
   await page.locator('#practice').click();
   await expect(page.locator('#table')).toBeVisible();
   await expect(page.locator('.player-field:not(.opponent) [data-zone=mp] .card')).toHaveAttribute('aria-label',/Vegeta/);
@@ -670,6 +679,7 @@ for(const width of [360,1280])test(`public table list follows the host format an
   await page.setViewportSize({width,height:900});
   const id='1'.repeat(32), host='<i>Player</i>';
   const tables=[{id,host,format:'gt'}];
+  await page.route('**/api/decks',route=>route.fulfill({status:401,json:{error:'Sign in required'}}));
   await page.route('**/api/rooms',route=>route.fulfill({json:{tables}}));
   await page.route('**/api/room/*/join',route=>route.fulfill({status:409,json:{error:'Table already filled.'}}));
   await page.goto('/arena/');
@@ -677,6 +687,15 @@ for(const width of [360,1280])test(`public table list follows the host format an
   await expect(page.locator('#arena-format option')).toHaveText(['Expanded','Z Focused','GT Focused']);
   await expect(page.locator('#table-visibility')).toHaveValue('public');
   await expect(page.locator('#create-label')).toHaveText('Create Public Table');
+  await expect(page.locator('#lobby .lobby-deck-actions,#lobby-import,#lobby a[href*="/decks/"]')).toHaveCount(0);
+  await expect(page.locator('#lobby-deck-status')).toBeHidden();
+  const selects=page.locator('#lobby select');
+  await expect(selects).toHaveCount(4);
+  for(const select of await selects.all()){
+    await expect(select).toHaveCSS('background-image',/chevron-down\.svg/);
+    expect(await select.evaluate(el=>parseFloat(getComputedStyle(el).paddingRight))).toBeGreaterThanOrEqual(36);
+  }
+  await page.locator('#room-form').screenshot({path:info.outputPath('room-form.png')});
   await expect(page.locator('#open-tables li strong')).toHaveText(host);
   await expect(page.locator('#open-tables li span')).toHaveText('GT Focused');
   await expect(page.locator('#open-tables i')).toHaveCount(0);
@@ -711,7 +730,7 @@ test('regional deck changes eligibility with the format and reaches the Expanded
   await own.selectOption('tf');
   await expect(status).toContainText('Tuff Enuff');
   await own.selectOption('regional');
-  await expect(status).toContainText(deck.name);
+  await expect(status).toBeHidden();
   for(const [value,wrong] of [['gt','Supreme West Kai'],['z',"Trunks' Reconstruction"]]){
     await format.selectOption(value);
     await expect(status).toContainText(wrong);
