@@ -230,6 +230,7 @@ test('Arena reports are admin-only and export the selected match with comments a
    lastError:'The attack changed.'};
  const requests=[];
  await page.route('**/api/auth/session',route=>route.fulfill({json:{user:{id:'test-account',displayName:'Administrator',isAdmin}}}));
+ await page.route('**/api/admin/uploads',route=>route.fulfill({json:{storageReady:true,files:[]}}));
  await page.route('**/api/admin/arena-reports*',route=>{
   const params=new URL(route.request().url()).searchParams;
   requests.push(params.toString());
@@ -266,5 +267,16 @@ test('Arena reports are admin-only and export the selected match with comments a
  await page.locator('#close-report').click();
  await expect(dialog).toBeHidden();
  await page.locator('#refresh-reports').click();
+ await expect(list).toHaveCount(1);
+ const current=page.locator('.admin-tabs [aria-current=page]');
+ for(const [width,tab] of [[390,'arena-reports-tab'],[320,'uploads-tab'],[800,'arena-reports-tab']]){
+  await page.setViewportSize({width,height:844});
+  await page.locator('#'+tab).click();
+  await expect(current).toHaveId(tab);
+  await expect(current).toHaveCSS('background-color','rgba(0, 0, 0, 0)');
+  await expect(current).toHaveCSS('box-shadow',/rgb\(202, 16, 51\).*0px -4px/);
+  await expect(page.locator('.admin-tabs a')).toHaveCount(5);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ }
  await expect(list).toHaveCount(1);
 });
