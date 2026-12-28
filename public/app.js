@@ -1,4 +1,4 @@
-import {setupPublicTables} from './arena-lobby.js?v=20261228-table-fixes';
+import {setupPublicTables} from './arena-lobby.js?v=20261228-regional-deck';
 import {renderGatefoldDetail} from './cards/gatefold-detail.js';
 import {characterHTML, styleCharacterPortraits, powerIcon} from './arena-character.js?v=20261212-power-bar';
 import {setupMatchResults} from './arena-results.js?v=20261226-match-results';
@@ -6,24 +6,24 @@ import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20
 import {printedAlignment} from './arena-setup-rules.js?v=20261208-coin-flip';
 import {setupMatchup} from './arena-matchup.js?v=20261220-versus-names';
 import {scouterHTML} from './arena-scouter.js?v=20261226-arena-effects';
-import {setupTablePowerChoices} from './arena-powers.js?v=20261228-table-fixes';
+import {setupTablePowerChoices} from './arena-powers.js?v=20261228-regional-deck';
 import {cardViewImage, isLandscapeCard} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck, count as countCards} from './decks/store.js';
-import {formats, gtRules, validateFormat} from './arena-formats.js?v=20261228-table-fixes';
+import {formats, gtRules, validateFormat} from './arena-formats.js?v=20261228-regional-deck';
 import { practiceDeck, playtestDeck, gtPracticeDeck } from './practice-deck.js?v=20261227-arena-formats';
-import { attackPower, cardPlayPlan, defensePower, handAttackRestriction, isHandDefense } from './card-play.js?v=20261228-table-fixes';
-import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=20261228-table-fixes';
+import { attackPower, cardPlayPlan, defensePower, handAttackRestriction, isHandDefense } from './card-play.js?v=20261228-regional-deck';
+import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=20261228-regional-deck';
 import { catalog } from './cards/catalog.js';
-import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261228-table-fixes';
+import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261228-regional-deck';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion, revealPower } from './arena-play-motion.js?v=20261226-power-reveal';
-import { newGame, addPlayer, act, view, parseDeck, cardImage as gameCardImage } from './game.js?v=20261228-table-fixes';
-import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js?v=20261228-table-fixes';
-import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
+import { newGame, addPlayer, act, view, parseDeck, cardImage as gameCardImage } from './game.js?v=20261228-regional-deck';
+import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js?v=20261228-regional-deck';
+import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261228-regional-deck';
 import { setupBattleLog } from './arena-battle-log.js?v=20261226-wide-cards';
 import { setupArenaReports } from './arena-reports.js?v=20261228-reports';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
-import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261228-table-fixes';
+import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261228-regional-deck';
 import { setupArenaAudio } from './arena-audio.js?v=20261220-notices';
 import { afterTableDraws, captureTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261226-defender-draw';
 import { setupArenaHand } from './arena-hand.js?v=20261226-wide-cards';
@@ -197,7 +197,7 @@ function requestComputerMove(snapshot) {
   if (document.hidden || !computerPlaying() || game !== snapshot || decisionSeat(snapshot) !== 1 || computerPausedAt === practiceGame) return;
   const source = practiceGame;
   // Load during the notice and card animation, but keep the usual response delay.
-  const ready = import('./arena-computer.js?v=20261228-table-fixes').catch(() => null);
+  const ready = import('./arena-computer.js?v=20261228-regional-deck').catch(() => null);
   computerTimer = setTimeout(async () => {
     if (game !== snapshot || !computerPlaying() || document.hidden) return;
     if (!snapshot.pendingAttack?.endurance && snapshot.phase === 'Combat' && (turnNotices.showing ||
@@ -317,6 +317,7 @@ async function practice() {
   await window.DragonSession?.ready;
   // Validate before leaving the lobby; a bad saved deck must not create a broken table.
   const next = newGame(lobbyFormat());
+  let openingShuffle;
   const opponent = selectedComputerDeck();
   if (!opponent) { $('computer-deck').focus(); return; }
   try {
@@ -328,13 +329,15 @@ async function practice() {
     act(next, 0, {type:'load',deck});
     act(next, 1, {type:'load',deck:opponent});
     act(next, 0, {type:'start'});
+    // Alignment can advance the game version before the first practice render.
+    openingShuffle = next.lastShuffle;
     const computer = next.players[1];
     if (!computer.alignment) {
       act(next, 1, {type:'alignment', alignment:printedAlignment(computer.personalities[0]) || 'villain'});
     }
   } catch (e) { return toast(e.message); }
   resumeAttempt++; intentional = true; disconnect(); room = ''; location.hash = ''; seat = 0; pendingLobbyLoad = null;
-  practiceGame = next; game = view(practiceGame, seat); selected = null; practiceStatus(); render();
+  practiceGame = next; game = view(practiceGame, seat); selected = null; practiceStatus(); render(openingShuffle);
 }
 const labels = { deck: 'Life Deck', hand: 'Hand', combat: 'Combat cards', noncombat: 'Setups', drills: 'Drills', allies: 'Allies', dragonballs: 'Dragon Balls', location: 'Battleground / Location', discard: 'Discard', removed: 'Banished', senseiDeck: 'Sensei Deck', mp: 'Main Personality', mastery: 'Mastery', sensei: 'Sensei' };
 function startPracticeMatch() {
@@ -427,20 +430,25 @@ function tableHTML(player, owner) {
 }
 
 function layoutPlayedCards() {
-  const gap = 12, padding = 6;
+  const rowGap = 12, padding = 6;
   const anchors = {allies: 0, dragonballs: 0.25, location: 0.5, noncombat: 0.75, drills: 1};
   for (const table of document.querySelectorAll('.free-table')) {
     const width = table.clientWidth;
     if (!width) continue;
-    const dockCard = table.parentElement.querySelector('.arena-dock .pile-cover');
-    const short = Math.min(70, dockCard?.offsetWidth || 70, width / 1.4);
+    // Use the dock's layout width before the card's perspective transform.
+    const dock = table.parentElement.querySelector('.arena-dock');
+    const dockCard = dock.querySelector('[data-zone="mastery"] :is(.card,.pile-cover)');
+    const short = Math.min(parseFloat(getComputedStyle(dockCard).width), width / 1.4);
+    const gap = parseFloat(getComputedStyle(dock).columnGap) || 12;
+    const near = table.closest('.player-field:not(.opponent)');
     const long = short * 1.4;
     table.dataset.cardWidth = short;
     table.dataset.cardHeight = long;
 
-    // Leave room at the outer edges to turn a card. Inside a row, only the
-    // current footprint counts, so a portrait card doesn't consume a square.
-    const inset = Math.max(0, Math.min((long - short) / 2 + 1, (width - long) / 2));
+    // Keep a rotation buffer when the dock has room for it. Narrow screens
+    // use the dock edges and repack turned cards by their visible footprint.
+    const dockInset = Math.max(0, (width - dock.offsetWidth) / 2);
+    const inset = Math.min((long - short) / 2 + 1, dockInset);
     const available = width - 2 * inset;
     const rows = [], groups = new Map();
     for (const card of table.querySelectorAll('[data-card]')) {
@@ -468,18 +476,21 @@ function layoutPlayedCards() {
     let top = padding;
     for (const row of rows) {
       const spare = available - row.used;
+      // Line up the ends of a sparse row with the dock. Crowded rows
+      // and manual drags can still use the full width of the play area.
+      const gutter = Math.min(spare / 2, dockInset - inset);
       let anchor = 0;
       for (const slot of row.slots) {
         const start = inset + slot.start;
         // Empty groups claim only spare horizontal space, never another row.
         anchor = anchors[slot.zone] ?? anchor;
-        slot.left = start + spare * anchor;
+        slot.left = start + gutter + (spare - 2 * gutter) * anchor;
         slot.maxLeft = start + spare;
         slot.centerY = top + row.height / 2;
       }
-      top += row.height + gap;
+      top += row.height + rowGap;
     }
-    const height = rows.length ? top - gap + padding : 0;
+    const height = rows.length ? top - rowGap + padding : 0;
     table.style.height = `${height}px`;
     for (const slots of groups.values()) assignDraggedCards(slots, width, height);
 
@@ -493,7 +504,10 @@ function layoutPlayedCards() {
         card.style.width = `${w}px`;
         card.style.height = `${h}px`;
         card.style.left = `${left + (visibleW - w) / 2}px`;
-        card.style.top = `${slot.centerY - h / 2}px`;
+        // The field can have extra height on portrait screens. Anchor
+        // each side at its own dock, keeping that space by the center line.
+        const y = slot.centerY - h / 2;
+        card.style.top = near ? `calc(100% - ${height - y}px)` : `${y}px`;
         nextLeft = left + visibleW + gap;
       }
     }
@@ -577,7 +591,7 @@ function fieldHTML(p, owner, turnOwner) {
   return `<section class="player-field ${owner !== seat ? 'opponent' : ''}" aria-label="${owner === seat ? 'Your' : 'Opponent’s'} side"><div class="player-meta">${owner !== seat ? opponentHandBacks(p.zones.hand) : ''}<div class="player-identity" title="${esc(p.name)} · ${owner === seat ? 'You' : 'Opponent'}"><span class="player-badge"${owner === turnOwner ? ' aria-current="true"' : ''}>${characterHTML(p,cardImage,{powerLabel})}<span class="badge-details"><span class="character-caption"><strong class="player-name">${esc(p.name)}</strong>${mpReadout(p,owner)}</span>${badgeStats(p,owner)}</span></span></div></div>${tableHTML(p,owner)}</section>`;
 }
 
-function render() {
+function render(openingShuffle = null) {
   cancelCardDrag();
   turnConfirmation.sync(game, seat); senseiSetup.sync(); handAttackPicker.sync();
   const battle = captureBattleEffects(game, seat);
@@ -603,6 +617,8 @@ function render() {
   let actions = '';
   if (playing) {
     if (game.pendingPower?.drawOrder) actions = '<span class="turn-auto-status">Arrange cards</span>';
+    else if (game.phase === 'Declare' && game.forceDeclaration)
+      actions = action(game.combatSkipReason?'Declare & Skip Combat':'Declare Combat','turnAction','data-combat="true"');
     else if (game.phase === 'Declare' && game.combatSkipReason) {
       actions = action('Skip Combat','turnAction','data-combat="false"');
     }
@@ -666,7 +682,7 @@ function render() {
   matchup.after(() => turnNotices.after(() => {
     const sameTable = () => game?.matchId === snapshot.matchId && seat === viewingSeat;
     if (!sameTable()) return tableEffect?.cancel?.();
-    animateDeckShuffle(snapshot, arenaAudio.play);
+    animateDeckShuffle(snapshot, arenaAudio.play, openingShuffle);
     tableEffect?.present();
     const present = () => {
       if (!sameTable()) return;
@@ -1223,7 +1239,7 @@ function refreshComputerDecks(previous) {
 }
 function refreshFormat() {
   const format=lobbyFormat();
-  $('format-description').textContent=formats[format].detail;
+  $('format-description').textContent=formats[format].detail+' Tuff Enuff cards are excluded.';
   const sample=$('lobby-deck').querySelector('option[value="@practice"]');
   if(sample)sample.textContent=format==='gt'?'Trunks · GT Practice Deck':'Practice Deck';
   refreshComputerDecks($('computer-deck').value);
@@ -1245,7 +1261,8 @@ async function refreshLobbyDecks() {
     if(lobbyDeck)select.add(new Option(lobbyDeck.name||'Imported deck','@imported'));
     if(previous && [...select.options].some(o=>o.value===previous))select.value=previous;
     else select.value='@practice';
-    $('lobby-deck-status').textContent=decks.length?'Choose a saved deck or import your own.':'No saved decks yet. Import a deck or use the practice deck.';
+    if(select.value && select.value!=='@practice' && select.getAttribute('aria-invalid')==='true')select.onchange();
+    else $('lobby-deck-status').textContent=decks.length?'Choose a saved deck or import your own.':'No saved decks yet. Import a deck or use the practice deck.';
   } catch {
     if(request===lobbyDeckRequest)$('lobby-deck-status').textContent='Saved decks could not be read. You can still import a deck or practice.';
   }
@@ -1254,8 +1271,9 @@ $('lobby-deck').onchange=()=>{
   try {
     const deck=selectedLobbyDeck();
     if(deck) validateFormat(parseDeck(deck),lobbyFormat());
+    $('lobby-deck').removeAttribute('aria-invalid');
     $('lobby-deck-status').textContent=deck?'Selected: '+(deck.name||'Imported deck'):'Choose your deck before joining.';
-  } catch(e) { $('lobby-deck-status').textContent=e.message; }
+  } catch(e) { $('lobby-deck').setAttribute('aria-invalid','true'); $('lobby-deck-status').textContent=e.message; }
 };
 async function openDeckEditor(forLobby=false) {
   editingLobbyDeck=forLobby;

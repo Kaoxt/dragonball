@@ -1,4 +1,4 @@
-import {renderDrawOrder} from './arena-draw-order.js?v=20261227-arena-formats';
+import {renderDrawOrder} from './arena-draw-order.js?v=20261228-regional-deck';
 import {isLandscapeCard} from './cards/card-view.js';
 const $ = id => document.getElementById(id);
 export function setupTablePowerChoices(send, switchSeat, imageFor) {
