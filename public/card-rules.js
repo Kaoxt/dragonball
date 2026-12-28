@@ -3,7 +3,11 @@ import { catalog } from './cards/catalog.js';
 import {personalityCharacter} from './cards/personality-identity.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
 import { legacyPlayRules,legacyAlignments } from './cards/legacy-play-rules.js';
-const cards = new Map(catalog.map(c => [c.id, c]));
+// Expanded CRD, Freestyle Drills. The Trunks #42 artwork uses the blue
+// template, but Breakthrough Drill has no Style in play or during searches.
+export const arenaCatalog = catalog.map(c => c.id === 'trunks-042-breakthrough-drill'
+  ? {...c, style:'Freestyle'} : c);
+const cards = new Map(arenaCatalog.map(c => [c.id, c]));
 export const cardData = c => {const data=cards.get(c?.id)||c||{};return !data.alignment&&legacyAlignments[data.id]?{...data,alignment:legacyAlignments[data.id]}:data;};
 export const cardRules = c => c?.gtPower?.rules || cardData(c).rules || legacyPlayRules[c?.id] || saiyanPlayRules[c?.id] || '';
 export const cardName = c => cardData(c).name || c?.name || 'Card';

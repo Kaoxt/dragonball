@@ -1,8 +1,7 @@
 import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261228-regional-deck';
-import {cardRules,compileCard} from './card-rules.js?v=20261228-regional-deck';
+import {arenaCatalog as catalog, cardRules,compileCard} from './card-rules.js?v=20261228-regional-deck';
 import {dragonBallKey} from './dragon-ball-effects.js';
 import {isNamedByGuard,cardDamageModifiers,ballEffect,ballEffectCount,hasSwordOfTrunks,personalityPowersDisabled} from './card-effects.js?v=20261228-regional-deck';
-import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
 import { personalityPower, powerChart } from './personality-power.js';
 import { personalityCharacter } from './cards/personality-identity.js';

@@ -1,8 +1,7 @@
 import {runEventEffect, returnTrainedCards} from './arena-event-effects.js?v=20261228-regional-deck';
 import {gtRules} from './arena-formats.js?v=20261228-regional-deck';
-import { cardData, cardRules, cardName, compileCard, defenseShieldRule, playerCondition, isMajinPersonality } from './card-rules.js?v=20261228-regional-deck';
+import { arenaCatalog as catalog, cardData, cardRules, cardName, compileCard, defenseShieldRule, playerCondition, isMajinPersonality } from './card-rules.js?v=20261228-regional-deck';
 import { attackPower, cardPlayPlan, handAttackRestriction } from './card-play.js?v=20261228-regional-deck';
-import { catalog } from './cards/catalog.js';
 import { endsCombat } from './decks/eligibility.js?v=20261228-regional-deck';
 import { personalityMetadata, personalityCharacter } from './cards/personality-identity.js';
 import {dragonBallEffects, dragonBallKey} from './dragon-ball-effects.js';

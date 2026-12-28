@@ -68,6 +68,13 @@ test('all 20 Regional Drills have supported card powers in Expanded',()=>{
   }
 });
 
+test('Breakthrough is a Freestyle Drill and can join an Orange Drill in play',()=>{
+  const g=table('Planning'),p=g.players[0];
+  p.zones.drills=[card(focus)];
+  play(g,0,breakthrough);
+  assert.deepEqual(p.zones.drills.map(d=>d.id),[focus,breakthrough]);
+});
+
 test('Focusing prevents discard and banishment in choices, submitted moves, and Drill attack costs',()=>{
   const g=table(),[p,q]=g.players;
   const f=card(focus),d=card(quick);

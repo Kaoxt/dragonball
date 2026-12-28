@@ -1,10 +1,7 @@
-import {namedForPersonality, cardRules, compileCard} from './card-rules.js?v=20261228-regional-deck';
+import {arenaCatalog as catalog, namedForPersonality, cardRules, compileCard} from './card-rules.js?v=20261228-regional-deck';
 import {dragonBallKey} from './dragon-ball-effects.js';
 import {requiresFusion} from './decks/eligibility.js';
 import {isNamedByGuard, validateCardPlacement, crescentProtected, queuePassiveTriggers, runCardEffectJob, afterCardAttack, recordEffectMove, captureDragonBall, cardPurBonus, ballEffect, queueCardEffects} from './card-effects.js?v=20261228-regional-deck';
-import {
-  catalog
-} from './cards/catalog.js';
 import {
   personalityCharacter,
   personalityMetadata,
