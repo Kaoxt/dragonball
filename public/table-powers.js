@@ -1,6 +1,6 @@
-import {cardRules} from './card-rules.js?v=20261227-arena-formats';
+import {cardRules, compileCard} from './card-rules.js?v=20261228-table-fixes';
 import {requiresFusion} from './decks/eligibility.js';
-import {runCardEffectJob, afterCardAttack, recordEffectDeckLoss, captureDragonBall, cardPurBonus, ballEffect, queueCardEffects} from './card-effects.js?v=20261227-arena-formats';
+import {isNamedByGuard, queuePassiveTriggers, runCardEffectJob, afterCardAttack, recordEffectDeckLoss, captureDragonBall, cardPurBonus, ballEffect, queueCardEffects} from './card-effects.js?v=20261228-table-fixes';
 import {
   catalog
 } from './cards/catalog.js';
@@ -112,6 +112,7 @@ export function moveForPower(g, job, owner, from, to, c, {
   const p = g.players[owner],
     at = p.zones[from].findIndex(x => x.uid === c.uid);
   require(at >= 0, 'The selected card moved. Choose again.');
+  if (to === 'location' && from !== to) replaceField(g,owner,c,job);
   if (from === 'drills' && to === 'discard' && protectedDrills(g, owner)) {
     note(g, job, name(c) + ' is protected from discard.');
     return false;
@@ -124,6 +125,7 @@ export function moveForPower(g, job, owner, from, to, c, {
   c.faceDown = false;
   c.rested = false;
   delete c.position;
+  if (from === 'drills' && to !== 'drills') delete c.namedCard;
   if (privateZones.has(to)) c.uid = crypto.randomUUID();
   if (to === 'deck' && !bottom) p.zones.deck.unshift(c);
   else p.zones[to].push(c);
@@ -343,9 +345,10 @@ function returnAfterUse(g, job) {
 export function validDrills(g, seat, cards) {
   const board = g.players[seat].zones.drills;
   return cards.filter(c => {
-    if (!isType(c, 'Drill')) return false;
+    if (!isType(c, 'Drill') || isNamedByGuard(g, c)) return false;
     if (!style(c) || style(c) === 'Freestyle') return true;
-    if (board.some(x => style(x) && style(x) !== 'Freestyle' && style(x) !== style(c))) return false;
+    if (!compileCard(c).ignoreDrillStyle && board.some(x => style(x) && style(x) !== 'Freestyle' &&
+      style(x) !== style(c) && !compileCard(x).ignoreDrillStyle)) return false;
     const limit = has(g, seat, 'baby-221-orange-technique-mastery') && style(c) === 'Orange' ? 2 : 1;
     return board.filter(x => name(x) === name(c)).length < limit;
   });
@@ -879,6 +882,7 @@ function runPower(g, job) {
       for (const c of found) {
         require(validDrills(g, seat, [c]).length, 'Choose Drills from the same Style, or Freestyle Drills.');
         moveForPower(g, job, seat, 'deck', 'drills', c);
+        queuePassiveTriggers(g, seat, 'onPlay', {playedCard:c});
       }
       shuffle(g, seat);
       break;
@@ -1194,7 +1198,7 @@ export function attackStageCost(g, seat, c, actor, energy, orangeDiscount = fals
   if (id === 'trunks-146-orange-style-mastery' && energy &&
       (data(c).style === 'Orange' || actor === mp(p) && orangeDiscount)) cost = Math.max(Math.min(base, 1), base - 1);
   if (id === 'baby-197-blue-destruction-mastery' && energy && data(c).style === 'Blue') cost = Math.max(0, base - 1);
-  if (energy && p.zones.drills.some(c => !c.faceDown && c.id === 'frieza-072-black-energy-stamina-drill')) cost = 1;
+  if (energy && p.zones.drills.some(c => !c.faceDown && c.id === 'frieza-072-black-energy-stamina-drill' && !isNamedByGuard(g,c))) cost = 1;
   return cost;
 }
 export function prepareAttackPowers(g, seat, attack, c) {
@@ -1520,8 +1524,28 @@ export function advanceWithDiscard(g, seat) {
   });
   drainPowers(g);
 }
+// One shared slot. Keep the card under its controller so replacements
+// go to the correct banished pile and both players see the same object.
+const fieldName = c => name(c).trim().toLowerCase().replaceAll('’',"'");
+export function replaceField(g, seat, card, job = {owner:seat,source:{...card,zone:'location'}}) {
+  validateTablePlay(g,seat,card,'location');
+  for (const [owner,player] of g.players.entries()) {
+    for (const previous of [...player.zones.location]) {
+      moveForPower(g,job,owner,'location','removed',previous);
+      note(g,job,'Banished ' + name(previous) + ' from the shared field.');
+    }
+  }
+  if (seat === g.turn && ['Planning','Non-Combat'].includes(g.phase)) {
+    g.fieldPlayedTurn = g.turnNumber;
+    note(g,job,'Skip Combat this turn. Rejuvenation is still available.');
+  }
+}
+
 export function validateTablePlay(g, seat, c, to, {extraLevel=0,supremeKai=false}={}) {
   const p = g.players[seat];
+  if (to === 'location') require(!g.players.some(player =>
+    player.zones.location.some(other => fieldName(other) === fieldName(c))),
+    'That Battleground or Location is already in play.');
   if (to === 'dragonballs') require(!has(g, seat, 'baby-229-red-rush-mastery'),
     'Red Rush Mastery prevents playing Dragon Balls.');
   if (to === 'allies') {
@@ -1540,7 +1564,8 @@ export function validateTablePlay(g, seat, c, to, {extraLevel=0,supremeKai=false
       personalityCharacter(a) === personalityCharacter(c)), 'This Personality is already in play.');
   }
   if (to === 'drills') require(validDrills(g, seat, [c]).length,
-    'You already have the allowed copies of this Drill in play, or a conflicting Style.');
+    isNamedByGuard(g,c) ? 'Caught Off Guard Drill prevents playing '+name(c)+'.' :
+      'You already have the allowed copies of this Drill in play, or a conflicting Style.');
 }
 export function moveEffectOptions(g) {
   const cards = g.players.flatMap((p, owner) => [p.mastery, p.sensei, mp(p), ...['combat', 'noncombat',

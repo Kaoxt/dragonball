@@ -1,5 +1,5 @@
-import { cardRules, compileCard } from './card-rules.js?v=20261227-arena-formats';
-import { isHiTechPersonality } from './decks/eligibility.js';
+import { cardRules, compileCard } from './card-rules.js?v=20261228-table-fixes';
+import { isHiTechPersonality } from './decks/eligibility.js?v=20261228-table-fixes';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js?v=20261205-combat-response';
 
@@ -66,6 +66,7 @@ export function attackPower(card, zone) {
 // A block with secondary effects is still a defense. Some cards print a separate
 // attack, and two defer that attack until after the card has actually blocked.
 export function handAttackRestriction(game, card) {
+  if (card?.id === 'trunks-084-trunks-energy-sphere') return 'Use Trunks’ Energy Sphere when your opponent plays an Event.';
   if (game.phase !== 'Combat' || game.pendingAttack || !card) return '';
   if (['trunks-070-orange-resistance', 'world-games-081-orange-close-call'].includes(card.id))
     return 'Block first to unlock the follow-up attack.';

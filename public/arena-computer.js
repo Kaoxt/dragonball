@@ -1,6 +1,6 @@
-import {attackPower, cardPlayPlan, combatCardsIn, defensePower} from './card-play.js?v=20261227-arena-formats';
-import {decisionSeat} from './arena-turn-flow.js?v=20261221-final-physical';
-import {compileCard} from './card-rules.js?v=20261227-arena-formats';
+import {attackPower, cardPlayPlan, combatCardsIn, defensePower} from './card-play.js?v=20261228-table-fixes';
+import {decisionSeat} from './arena-turn-flow.js?v=20261228-table-fixes';
+import {compileCard} from './card-rules.js?v=20261228-table-fixes';
 
 const permanentZones = new Set(['allies', 'noncombat', 'drills', 'dragonballs', 'location']);
 
@@ -101,13 +101,15 @@ export function computerActions(game, seat) {
   const step = {type:'turnAction', expectedVersion:game.version};
   if (game.phase === 'Planning') {
     const placements = options.filter(({from,card}) => from === 'hand' && permanentZones.has(cardPlayPlan(card)?.to));
-    return [...placements.map(({card}) => ({type:'play', uid:card.uid})), ...tablePowers(player,'planning'), step];
+    const setups = options.filter(({from}) => from === 'noncombat');
+    return [...placements.map(({card}) => ({type:'play', uid:card.uid})),
+      ...setups.map(({card}) => ({type:'resolve',from:'noncombat',uid:card.uid})), ...tablePowers(player,'planning'), step];
   }
   if (game.phase === 'Declare') {
     const mp = player.personalities[player.level - 1];
     const offense = attackPower(mp,'mp') || player.zones.hand.some(c => attackPower(c,'hand')) ||
       player.masteryPower?.costUid || player.zones.noncombat.length;
-    return [{...step, combat:!!offense}];
+    return [{...step, combat:!!offense && !game.combatSkipReason}];
   }
   if (game.phase === 'Power Up' && player.advancement === 'discard')
     return [{type:'ascend'}, step];
@@ -136,6 +138,7 @@ export function computerActions(game, seat) {
     plays.push({score:advances ? 40 : 6, action});
   }
   const discard = discardAttack(game,seat);
+  if (game.assaultAttackOption) plays.push({score:6,action:{type:'assaultAttack',expectedVersion:game.version}});
   if (discard) plays.push(discard);
   return [...plays.sort((a,b) => b.score-a.score).map(p => p.action), {type:'passAttack'}];
 }

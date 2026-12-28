@@ -32,7 +32,7 @@ test.beforeEach(async({page})=>{
  await page.route('**/api/auth/session',r=>r.fulfill({json:{user:{displayName:'Kaoxt',avatarUrl:''}}}));
 });
 async function start(page,testInfo) {
- await page.goto('/arena/');await expect(page.locator('#arena-results')).toBeHidden();await page.locator('#practice').click();await page.locator('#start-practice-match').click();
+ await page.goto('/arena/');await expect(page.locator('#arena-results')).toBeHidden();await page.selectOption('#arena-format','z');await page.locator('#practice').click();await page.locator('#start-practice-match').click();
  if(testInfo){
   const mark=page.locator('#arena-matchup .matchup-vs img');
   await expect(mark).toHaveAccessibleName('VS');
@@ -106,7 +106,7 @@ for(const width of [320,390,1440])test(`character HUD, card proportions and neut
 test('the turn lights the acting player’s panel and long usernames fit both sides',async({page},testInfo)=>{
  await page.setViewportSize({width:960,height:1000});
  await page.emulateMedia({reducedMotion:'reduce'});
- await page.goto('/arena/');await page.locator('#practice').click();
+ await page.goto('/arena/');await page.selectOption('#arena-format','z');await page.locator('#practice').click();
  const badges=page.locator('#board .player-badge');
  const active=page.locator('#board .player-badge[aria-current=true]');
  await expect(badges).toHaveCount(2);

@@ -102,6 +102,7 @@ export function compileClause(input) {
   if ((m=text.match(/^(?:Raise|Lower) (your Main Personality|your MP|your opponent's (?:Main Personality|MP|Personality)|an opponent's Personality|1 of your personalities) (\d+) (?:power )?stages?(?:,? to a minimum of 0)?$/i))) return [{op:'stages',target:m[1].startsWith('1 ')?'ownPersonality':/opponent/.test(m[1])?'opponentPersonality':'mp',amount:Number(m[2])*(/^Lower/i.test(text)?-1:1)}];
   if (/^Raise (?:1|one|any one) of your personalities to (?:its|his|her|their) highest (?:power )?stage$/i.test(text)) return [{op:'stages',target:'ownPersonality',full:true}];
   if(/^Draw the bottom card of your Life Deck$/i.test(text))return [{op:'draw',amount:1,bottom:true}];
+  if ((m=text.match(/^Draw the top (\d+) cards? of your Life Deck$/i))) return [{op:'draw',amount:Number(m[1])}];
   if ((m=text.match(/^Draw (a|an|one|\d+) cards?(?: from your Life Deck)?$/i))) return [{op:'draw',amount:number(m[1])}];
   if ((m=text.match(/^Draw (?:cards )?until you have (\d+) cards in your hand$/i))) return [{op:'draw',until:Number(m[1])}];
   if ((m=text.match(/^Draw the (top|bottom) (?:(\d+) )?cards? (?:of|from) your discard pile$/i))) return [{op:'move',from:'discard',to:'hand',target:'self',edge:m[1],amount:Number(m[2]||1)}];
@@ -116,8 +117,15 @@ export function compileClause(input) {
   }
   text=text.replace(/^(Discard|Banish) all of /i,'$1 all ').replace(/^banish an opponent's /i,"Banish your opponent's ");
   text=text.replace(/^(Discard|Banish) (up to )?(\d+) of (your|your opponent's|your opponents') /i,'$1 $2$3 $4 ');
+  if (/^Banish your opponent's Setup, Drill, or Ally in play$/i.test(text))
+    return [{op:'move',target:'opponent',from:'table',to:'removed',choose:true,amount:1,prompt:'Choose an opposing Setup, Drill or Ally to banish.'}];
   if ((m=text.match(/^(Discard|Banish) (?:up to )?(?:(\d+|a|an|one|all) )?(?:(your|your opponent's|your opponents'|an opponent's|each opponent's) )?(Setups? or Drills?|Setups? and Drills?|Drills? or All(?:y|ies)|Setups?|Drills?|All(?:y|ies))(?: in play)?$/i))) return [{op:'move',target:m[3]==='your'?'self':m[3]?'opponent':'either',from:'table',filter:m[4],to:/banish/i.test(m[1])?'removed':'discard',choose:m[2]!=='all',amount:m[2]==='all'?99:number(m[2]||'a'),optional:/up to/i.test(text)}];
-  if ((m=text.match(/^(?:Search your Life Deck for|Search your discard pile for) (?:up to )?(\d+|a|an|one) (.+?) and (?:put|place) (?:it|them) (into your hand|in your hand|in play|into play|on top of your Life Deck)(?:, then shuffle your Life Deck)?$/i))) return [{op:'search',from:/^Search your discard/i.test(text)?'discard':'deck',filter:m[2],amount:number(m[1]),optional:/up to/i.test(text),to:/hand/.test(m[3])?'hand':/top/.test(m[3])?'deck':'play'}];
+  if ((m=text.match(/^Search your (Life Deck or discard pile|Life Deck|discard pile) for (?:up to |any )?(\d+|a|an|one) (.+?)(?:, reveal (?:it|them)(?: to your opponent)?,)? and (?:(?:put|place) (?:it|them) (into your hand|in your hand|in play|into play|on top of your Life Deck)|play (?:it|them))(?: at (?:(\d+) stages above 0|its highest (?:power )?stage))?(?:, then shuffle your Life Deck)?$/i))) {
+    const from=/ or /i.test(m[1])?'deckOrDiscard':/^discard/i.test(m[1])?'discard':'deck';
+    const to=/hand/i.test(m[4])?'hand':/top/i.test(m[4])?'deck':'play';
+    return [{op:'search',from,filter:m[3],amount:number(m[2]),optional:/up to/i.test(text),to,
+      ...(m[5]?{stages:Number(m[5])}:/highest (?:power )?stage/i.test(text)?{full:true}:{})}];
+  }
   if ((m=text.match(/^Shuffle (\d+|a|one) cards? from your discard pile into your Life Deck$/i))) return [{op:'move',target:'self',from:'discard',to:'deck',amount:number(m[1]),choose:true,shuffle:true}];
   if(/^After damage, if any, end Combat$/i.test(text))return [{op:'endCombat'}];
   if((m=text.match(/^Pay (\d+) stages? to stops? (?:a|an) (?:physical|energy|or|and| )+attack$/i)))return [{op:'stages',target:'performer',amount:-Number(m[1]),cost:true}];
@@ -301,6 +309,16 @@ export function compileCard(card) {
   // except when the card explicitly orders the remaining cards.
   const search=(filter,to='hand',extra={})=>({op:'search',from:'deck',amount:1,filter,to,...extra});
   switch(d.id){
+    case 'trunks-084-trunks-energy-sphere':
+      // This Event interrupts the opponent's declaration in the room reducer.
+      result.immediate=[];
+      break;
+    case 'androids-saga-previews-04-super-saiyan-effect':
+      result.immediate=[{op:'forbidPhysicalCards',target:'opponent'}];
+      break;
+    case 'kid-buu-065-orange-vegeta-s-assault':
+      result.immediate=[{op:'assault'}];
+      break;
     case 'babidi-025-red-uppercut':
       result.immediate=[{op:'conditional',condition:"your opponent's anger is 0 or 1",
         yes:[{op:'focusAttack'}],no:[{op:'focusAttack',discardDrill:true}]}];
@@ -311,6 +329,22 @@ export function compileCard(card) {
       break;
     case 'android-053-black-studying-drill':
       result.entry=[{op:'draw',amount:1},{op:'move',from:'hand',to:'deck',target:'self',choose:true,amount:1}];
+      break;
+    case 'android-125-trunks-guardian-drill':
+      result.immediate=[...result.immediate.filter(op=>op.op==='require'),
+        {op:'search',from:'hand',to:'play',filter:'Setup or Drill',amount:1}];
+      break;
+    case 'cell-100-speaking-with-the-king-drill':
+      result.immediate=[{op:'keepOneBanishRest',amount:3}];
+      result.constants=[];
+      break;
+    case 'cell-games-111-caught-off-guard-drill':
+      result.onPlay=[{op:'nameGuard',selfOnly:true}];
+      result.constants=[];
+      break;
+    case 'kid-buu-025-red-kaio-ken-drill':
+      result.ignoreDrillStyle=true;
+      result.constants=result.constants.filter(op=>!op.text.startsWith('Ignores Tokui-Waza'));
       break;
     case 'cell-191-goku-earth-s-hero':
       result.entry=[{op:'revealDraw',filter:'Physical Combat or Energy Combat card',ops:[
@@ -427,6 +461,18 @@ export function compileCard(card) {
     case 'irwin-toys-ir20-releasing-the-sword':
       result.entry=[{op:'revealPermanents',amount:7}];
       break;
+    case 'irwin-toys-ir21-long-journey':
+      result.planningOnly=true;
+      result.immediate=[search('Drills','hand',{amount:3,optional:true}),{op:'longJourney'}];
+      break;
+    case 'trunks-p02-confrontation':
+    case 'android-090-android-18s-stare-down': {
+      const shuffle=d.id==='trunks-p02-confrontation';
+      result.immediate=[...result.immediate.filter(op=>op.op==='require'),
+        {op:'move',from:'hand',target:'opponent',choose:true,amount:1,to:shuffle?'deck':'discard',shuffle,
+          prompt:'Choose a card from your opponent’s hand to '+(shuffle?'shuffle into their Life Deck.':'discard.')}];
+      break;
+    }
     case 'movie-9-bojack-unbound-011-the-sword-of-trunks':
       result.immediate=[];
       result.unique=true;

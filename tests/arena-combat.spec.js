@@ -17,6 +17,8 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
       await page.locator('#deck-text').fill(JSON.stringify(deck));
       await page.locator('#deck-form button[type=submit]').click();
     }
+    await host.selectOption('#arena-format','z');
+    await host.selectOption('#table-visibility','private');
     await host.locator('#name').fill('Goku'); await host.locator('#create').click();
     await expect(host).toHaveURL(/#[a-f0-9]{32}$/);
     const room = new URL(host.url()).hash.slice(1);
@@ -71,5 +73,29 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
     await expect(guest.locator('#hand .card')).toHaveCount(2);
   } finally {
     await Promise.all(pages.map(page=>page.close()));
+  }
+});
+
+test('a waiting public table is discoverable and becomes unlisted when joined',async({browser,baseURL})=>{
+  test.setTimeout(90000);
+  const host=await browser.newPage({baseURL,viewport:{width:1240,height:900}});
+  const guest=await browser.newPage({baseURL,viewport:{width:390,height:844}});
+  const tables=async()=> (await (await guest.request.get('/api/rooms')).json()).tables;
+  try {
+    await host.goto('/arena/');
+    await host.locator('#name').fill('Lobby host');
+    await host.locator('#create').click();
+    await expect(host).toHaveURL(/#[a-f0-9]{32}$/);
+    const room=host.url().split('#')[1];
+    await expect.poll(tables).toContainEqual({id:room,host:'Lobby host',format:'expanded'});
+    await guest.goto('/arena/');
+    await guest.locator('#name').fill('Guest');
+    await guest.selectOption('#arena-format','z');
+    await guest.locator('[data-room="'+room+'"]').click();
+    await expect(host.locator('[data-action=start]')).toBeEnabled();
+    await expect(guest.locator('#setup-bar .setup-format')).toHaveText('Expanded');
+    await expect.poll(async()=>(await tables()).some(t=>t.id===room)).toBe(false);
+  } finally {
+    await host.close();await guest.close();
   }
 });
