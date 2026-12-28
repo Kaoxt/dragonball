@@ -667,7 +667,6 @@ html[data-site-design=v2] :where(a,button,summary,[role=button]) {
   #account-content .settings-nav a[aria-current=page],
   .arena-menu-tabs button[aria-pressed=true],
   .forum-admin-nav a[aria-current=page],
-  .admin-tabs a[aria-current=page],
   #mail-folders button[aria-current=page]
  ) {
   background:var(--action-neutral-fill);border-color:var(--action-neutral-fill);color:var(--action-neutral-ink);

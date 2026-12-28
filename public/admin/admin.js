@@ -192,14 +192,22 @@
     node.textContent = content;
     return node;
   }
+  const reportDate = new Intl.DateTimeFormat(undefined, {dateStyle:'medium', timeStyle:'short'});
   function reportRow(report) {
     const item = document.createElement('li');
     const button = document.createElement('button');
     button.type = 'button';
     button.dataset.reportId = report.id;
     button.setAttribute('aria-haspopup', 'dialog');
+    const meta = document.createElement('span');
+    meta.className = 'report-byline';
+    const created = new Date(report.createdAt);
+    const time = textNode('time', reportDate.format(created));
+    time.dateTime = created.toISOString();
+    time.title = created.toLocaleString();
+    meta.append(textNode('b', '#' + report.id), textNode('span', report.reporter), time);
     button.append(
-      textNode('small', '#' + report.id + ' · ' + new Date(report.createdAt).toLocaleString() + ' · ' + report.reporter),
+      meta,
       textNode('strong', report.comment || 'No comment provided'),
       textNode('span', label(report))
     );
@@ -221,7 +229,7 @@
       nextBefore = page.nextBefore;
       $('more-reports').hidden = !nextBefore;
       const count = reportList.childElementCount;
-      status.textContent = count ? count + (count === 1 ? ' report' : ' reports') + ' shown · Newest first' : 'No Arena reports yet.';
+      status.textContent = count ? count + (count === 1 ? ' report' : ' reports') + (nextBefore ? ' shown' : '') + ' · Newest first' : 'No Arena reports yet.';
       if (before) rows[0]?.firstElementChild.focus();
     } catch (error) {
       if (version === listVersion) status.textContent = error.message;
