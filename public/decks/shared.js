@@ -1,7 +1,7 @@
 import {fetchSharedDeck,qrPanel} from './public-qr.js?v=20261225-dragon-qr';
-import {cardViewImage,isLandscapeCard} from '../cards/card-view.js';
+import {cardViewImage,thumbnailLayout} from '../cards/card-view.js';
 import {gtBackers} from '../cards/gt-backers.js';
-import {element,link,portrait,byline,comments,deckList,previewLink} from './presentation.js?v=20261226-landscape';
+import {element,link,portrait,byline,comments,deckList,previewLink} from './presentation.js?v=20261228-mp';
 import {cardPath} from '../cards/card-links.js';
 import {deckSize} from './store.js';
 
@@ -9,12 +9,15 @@ const root=document.getElementById('shared-deck');
 const el=(tag,text)=>element(tag,'',text);
 
 function gallery(deck,grid){
- const starting=[...deck.personalities,deck.mastery,deck.sensei].filter(Boolean);
- for(const [title,cards] of [['Starting lineup',starting],['Life Deck',deck.cards],['Sensei Deck',deck.senseiDeck]]){
+ const stack=deck.personalities.filter(Boolean);
+ const extras=[deck.mastery,deck.sensei].filter(Boolean);
+ const groups=[['Main Personality',stack]];
+ if(extras.length)groups.push(['Mastery and Sensei',extras]);
+ groups.push(['Life Deck',deck.cards],['Sensei Deck',deck.senseiDeck]);
+ for(const [title,cards] of groups){
   const section=el('section');section.className='account-card';section.append(el('h2',title+' · '+cards.reduce((n,c)=>n+(c.qty||1),0)));
-  // Show the selected Backer beside the starting cards without counting it.
-  if(cards===starting){
-   if(deck.backer)starting.push(deck.backer);
+  if(cards===stack){
+   if(deck.backer)stack.push(deck.backer);
    else if(gtBackers.needsBacker(deck))section.append(el('p','GT Backer required · No Backer selected'));
   }
   const list=el('div');list.className='shared-card-grid';
@@ -24,7 +27,7 @@ function gallery(deck,grid){
    if(figure.firstChild){
     const open=link('',card.set&&card.number!=null?cardPath(card):figure.firstChild.src,'gallery-card');
     open.setAttribute('aria-label','Preview '+card.name);
-    if(isLandscapeCard(card))open.dataset.layout='landscape';
+    open.dataset.layout=thumbnailLayout(card);
     open.append(figure.firstChild);
     figure.append(previewLink(open,card));
    }
