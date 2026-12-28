@@ -1,6 +1,6 @@
-import {cardViewImage, isLandscapeCard} from '../cards/card-view.js';
+import {cardViewImage, thumbnailLayout} from '../cards/card-view.js';
 import {gtBackers} from '../cards/gt-backers.js';
-import {element, link, previewLink} from './presentation.js?v=20261226-landscape';
+import {element, link, previewLink} from './presentation.js?v=20261228-mp';
 import {cardPath} from '../cards/card-links.js';
 
 function cardFigure(original, deck) {
@@ -24,7 +24,7 @@ function cardFigure(original, deck) {
     img.referrerPolicy = 'no-referrer';
     const open = link('', card.set && card.number != null ? cardPath(card) : img.src, 'gallery-card');
     open.setAttribute('aria-label', 'Preview ' + card.name);
-    if (isLandscapeCard(card)) open.dataset.layout = 'landscape';
+    open.dataset.layout = thumbnailLayout(card);
     open.append(img);
     figure.append(previewLink(open, card));
   }
@@ -33,14 +33,18 @@ function cardFigure(original, deck) {
 }
 
 export function gallery(deck, grid) {
-  const starting = [...deck.personalities, deck.mastery, deck.sensei].filter(Boolean);
-  for (const [title, cards] of [['Starting lineup', starting], ['Life Deck', deck.cards], ['Sensei Deck', deck.senseiDeck]]) {
+  const stack = deck.personalities.filter(Boolean);
+  const extras = [deck.mastery, deck.sensei].filter(Boolean);
+  const groups = [['Main Personality', stack]];
+  if (extras.length) groups.push(['Mastery and Sensei', extras]);
+  groups.push(['Life Deck', deck.cards], ['Sensei Deck', deck.senseiDeck]);
+  for (const [title, cards] of groups) {
     const section = element('section', 'account-card');
     const count = cards.reduce((n, c) => n + (c.qty || 1), 0);
     section.append(element('h2', '', title + ' · ' + count));
-    // Show the selected Backer beside the starting cards without counting it.
-    if (cards === starting) {
-      if (deck.backer) starting.push(deck.backer);
+    // Keep the Backer with the Main Personality without counting it as a level.
+    if (cards === stack) {
+      if (deck.backer) stack.push(deck.backer);
       else if (gtBackers.needsBacker(deck)) section.append(element('p', '', 'GT Backer required · No Backer selected'));
     }
     const list = element('div', 'shared-card-grid');

@@ -563,7 +563,7 @@
       view.textContent='View deck';
       view.className='deck-text-link';
       body.append(' · ',view);
-      import('/decks/presentation.js?v=20261225-backers').then(async({forumDeck})=>{
+      import('/decks/presentation.js?v=20261228-mp').then(async({forumDeck})=>{
         await window.DragonSession?.ready;
         if(body.isConnected)body.replaceChildren(forumDeck(t.deck));
       }).catch(()=>{}); // The plain link still works if the enhanced list cannot load.

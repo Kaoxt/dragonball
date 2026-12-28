@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {catalog} from '../public/cards/catalog.js';
-import {cardViewImage,isLandscapeCard} from '../public/cards/card-view.js';
+import {cardViewImage,isLandscapeCard,thumbnailLayout} from '../public/cards/card-view.js';
 import {cardTypeLabel} from '../public/cards/card-types.js';
 import {gtBackers} from '../public/cards/gt-backers.js';
 import * as gatefolds from '../public/cards/gatefolds.js';
@@ -13,13 +13,14 @@ import {parseDeck} from '../public/game.js';
 import * as eligibility from '../public/decks/eligibility.js';
 import * as personalityIdentity from '../public/cards/personality-identity.js';
 import * as store from '../public/decks/store.js';
+import * as backerOptions from '../public/decks/backer-options.js';
 import * as gallery from '../public/decks/gallery.js';
 
 const source=readFileSync(new URL('../public/decks/decks.js',import.meta.url),'utf8').replace(/^import .*\n/gm,'').replace("await initialize().catch(()=>showAccess('Unable to load your account decks. Please try again.'));",'await initialize();');
 const html=readFileSync(new URL('../public/decks/index.html',import.meta.url),'utf8');
 
 // Exercise the real builder event handlers with account data and a small DOM adapter.
-async function builder(){
+async function builder(deck=store.createDeck()){
  class Element {
   constructor(tag='div'){this.tagName=tag;this.children=[];this.options=[];this.dataset={};this.value='';}
   append(...children){this.children.push(...children);}
@@ -44,8 +45,8 @@ async function builder(){
  const document={getElementById:id=>elements[id],createElement:tag=>new Element(tag),addEventListener(){},
   querySelector:selector=>selector==='.builder-layout'?layout:note,
   querySelectorAll:selector=>selector.startsWith('.')?all().filter(el=>el.className?.split(' ').includes(selector.slice(1))):[]};
- const deck=store.createDeck(),data={active:deck.id,decks:[deck]};
- const context=vm.createContext({...gatefolds,renderGatefoldDetail,renderPersonalityRules,...store,...eligibility,...personalityIdentity,...gallery,catalog,cardViewImage,isLandscapeCard,cardTypeLabel,gtBackers,document,navigator:{},history:{pushState(){}},
+ const data={active:deck.id,decks:[deck]};
+ const context=vm.createContext({...gatefolds,renderGatefoldDetail,renderPersonalityRules,...store,...backerOptions,...eligibility,...personalityIdentity,...gallery,catalog,cardViewImage,isLandscapeCard,thumbnailLayout,cardTypeLabel,gtBackers,document,navigator:{},history:{pushState(){}},
   window:{addEventListener(){},scrollTo(){}},localStorage:{getItem(){return null;}},
   location:{pathname:'/decks/',search:''},URLSearchParams,structuredClone,
   Option:class{constructor(text,value){this.text=text;this.value=value;}},
@@ -70,6 +71,65 @@ test('starting destinations select their visible card type and add to the matchi
  }
  assert.match(html,/<option value="mastery">Mastery<\/option>/);
  assert.match(html,/<option value="sensei">Sensei<\/option>/);
+});
+
+function preview(builder,id){
+ const card=catalog.find(c=>c.id===id);
+ builder.elements.query.value=card.name;
+ builder.elements.query.oninput();
+ const index=builder.cards().findIndex(c=>c.id===id);
+ assert.ok(index>=0,id);
+ builder.elements['card-grid'].children[index].children[0].click();
+ return builder.elements['preview-add-sensei'];
+}
+
+test('preview moves a limited Life Deck copy only on request and reports printed capacity',async()=>{
+ const b=await builder(),get=id=>store.snapshot(catalog.find(c=>c.id===id));
+ const slash=get('shadow-dragon-240-maniacal-blinding-slash');
+ b.deck.cards=[{...slash,qty:1}];
+ b.deck.sensei=get('world-games-140-north-kai-sensei');
+ b.deck.senseiDeck=[{...get('saiyan-001-orange-standing-fist-punch'),qty:13}];
+ const action=preview(b,slash.id);
+ assert.equal(action.textContent,'Move to Sensei Deck');
+ assert.equal(action.disabled,false);
+ assert.equal(b.elements['preview-add'].disabled,true);
+ assert.equal(b.deck.cards.length,1);
+ assert.equal(store.count(b.deck.senseiDeck),13);
+ action.click();
+ assert.equal(b.deck.cards.length,0);
+ assert.equal(store.count(b.deck.senseiDeck),14);
+ assert.equal(b.deck.senseiDeck[1].id,slash.id);
+ assert.equal(action.disabled,true);
+ assert.match(b.elements['preview-status'].textContent,/Moved .* to Sensei Deck.*allows 13 Sensei Deck cards/);
+});
+
+test('preview can add a second copy to a legacy Sensei Deck entry without qty',async()=>{
+ const deck=store.createDeck(),id='saiyan-001-orange-standing-fist-punch';
+ deck.senseiDeck=[store.snapshot(catalog.find(c=>c.id===id))];
+ const b=await builder(deck);
+ preview(b,id).click();
+ assert.equal(deck.senseiDeck[0].qty,2);
+ assert.equal(deck.cards.length,0);
+});
+
+test('preview respects starting slots, automatic routing and Tokui-Waza copy exceptions',async()=>{
+ const b=await builder();
+ for(const id of ['trunks-144-red-style-mastery','world-games-140-north-kai-sensei','shadow-dragon-273-goku-child-warrior']){
+  assert.equal(preview(b,id).hidden,true,id);
+ }
+ const fusion=preview(b,'shadow-dragon-192-gogeta-super-saiyan-4');
+ assert.equal(fusion.hidden,false);
+ assert.equal(b.elements['preview-add'].hidden,true);
+ assert.equal(fusion.textContent,'Add to Sensei Deck');
+ b.deck.tokui='Orange';
+ const slash='shadow-dragon-240-maniacal-blinding-slash',action=preview(b,slash);
+ b.elements['preview-add'].click();
+ assert.equal(b.deck.cards[0].id,slash);
+ assert.equal(action.disabled,false);
+ assert.equal(action.textContent,'Add to Sensei Deck');
+ action.click();
+ assert.equal(b.deck.cards[0].id,slash);
+ assert.equal(b.deck.senseiDeck[0].id,slash);
 });
 
 test('empty starting slots reveal the Cards view with keyboard focus on the matching filter',async()=>{

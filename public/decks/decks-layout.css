@@ -182,6 +182,11 @@ body.deck-builder #deck-workspace {
 }
 
 .deck-builder #gt-backer-panel { padding: 10px 0 0; border-top: 0; }
+.deck-builder .backer-label { padding: 0 8px; color: #c2c8cd; font-size: 13px; }
+.deck-builder #deck-panel[data-layout=grid] .backer-label {
+  position: absolute; bottom: 10px; left: 0; z-index: 1; padding: 0;
+}
+.deck-builder #backer-moves button { margin-top: 6px; font-size: 13px; white-space: normal; }
 .deck-builder .list-empty { font-size: 12px; }
 .deck-builder .deck-checks ul { font-size: 12px; }
 .deck-builder .storage-note { font-size: 11px; }
@@ -230,7 +235,21 @@ body.deck-builder #deck-workspace {
 .deck-builder .gallery-actions { display: flex; gap: 8px; align-items: center; }
 .deck-builder #deck-workspace :is(.gallery-toolbar button, .builder-toolbar button, .action-menu summary) { min-height: 44px; border-radius: var(--action-radius); font-size: 14px; }
 body.deck-builder #deck-workspace .deck-action { min-height: 44px; padding: 10px 16px; border-radius: var(--action-radius); font-size: 14px; line-height: 22px; }
-body.deck-builder #card-preview .deck-action { background: var(--action-red, #b50d1b); border-color: var(--action-red, #b50d1b); color: #fff; }
+body.deck-builder #card-preview .preview-actions { display:flex; flex-wrap:wrap; gap:10px; }
+body.deck-builder #card-preview .deck-action { min-height:44px; background: var(--action-red, #b50d1b); border-color: var(--action-red, #b50d1b); color: #fff; }
+body.deck-builder #card-preview #preview-add:not([hidden]) + #preview-add-sensei { background:#252c31; border-color:#65717a; }
+body.deck-builder #card-preview .deck-action:disabled { opacity:0.6; cursor:not-allowed; }
+/* On short screens put the actions just below the card title and type. */
+@media (max-width:800px) and (max-height:1000px) {
+  #card-preview #close-preview { margin-bottom:0; }
+  #card-preview .card-motion-stage { padding-block:10px; }
+  #card-preview .preview-layout { gap:14px; }
+  #card-preview .preview-info { display:flex; flex-direction:column; }
+  #card-preview #preview-name { font-size:22px; margin:4px 0; }
+  #card-preview #preview-type { margin:0 0 12px; }
+  #card-preview #preview-status:empty { margin:0; }
+  #card-preview :is(#preview-rules,#preview-gatefold) { order:1; }
+}
 .deck-builder #gallery-import { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 16px; white-space: nowrap; line-height: 22px; }
 .deck-builder .gallery-actions svg { display: block; flex: 0 0 18px; }
 .deck-builder .gallery-display { margin-left: auto; display: flex; gap: 12px; align-items: center; }

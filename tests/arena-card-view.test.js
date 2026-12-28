@@ -239,24 +239,26 @@ test('empty Sensei Deck still opens its Sensei and works when no Sensei is loade
 
 test('compact play rows resize without collisions, clipped cards or altered game positions', () => {
   const layout = source.slice(source.indexOf('function layoutPlayedCards()'), source.indexOf("window.addEventListener('resize'"));
-  for (const [width, cardWidth] of [[240,35],[304,47],[720,70]]) {
+  for (const [width, cardWidth] of [[240,35],[304,47],[720,88]]) {
     for (const count of [0,1,3,12,25]) {
       const cards = Array.from({length:count},(_,i)=>({dataset:{card:`0:combat:card-${i}`},style:{}}));
       const gameCards = cards.map((_,i)=>({uid:`card-${i}`,position:{x:0.5,y:0.5}}));
       const original = structuredClone(gameCards);
-      const table = {clientWidth:width,style:{},dataset:{},querySelectorAll:()=>cards,parentElement:{querySelector:()=>({getBoundingClientRect:()=>({width:cardWidth})})}};
-      const context = vm.createContext({document:{querySelectorAll:()=>[table]},game:{players:[{zones:{combat:gameCards}}]}});
+      const dock = {offsetWidth:width-40,columnGap:'12px',querySelector:()=>({width:cardWidth+'px'})};
+      const table = {clientWidth:width,style:{},dataset:{},querySelectorAll:()=>cards,parentElement:{querySelector:()=>dock},closest:()=>null};
+      const context = vm.createContext({getComputedStyle:el=>el,document:{querySelectorAll:()=>[table]},game:{players:[{zones:{combat:gameCards}}]}});
       vm.runInContext(layout+'\nlayoutPlayedCards();',context);
       const positions = new Set();
       for (const card of cards) {
         const x=parseFloat(card.style.left),y=parseFloat(card.style.top),w=parseFloat(card.style.width),h=parseFloat(card.style.height);
+        assert.equal(w,cardWidth,'played card follows the starting card size');
         assert.ok(x>=0 && x+w<=width && y>=0 && y+h<=parseFloat(table.style.height),'card remains inside its mat');
         assert.ok(x+(w-h)/2>=0 && x+(w+h)/2<=width,'sideways card remains inside its column');
         positions.add(`${x}:${y}`);
       }
       assert.equal(positions.size,count,'every card has its own position');
       assert.deepEqual(gameCards,original,'layout never rewrites saved game positions');
-      if(count<=1)assert.ok(parseFloat(table.style.height)<=114,'one compact open row above the dock');
+      if(count<=1)assert.ok(parseFloat(table.style.height)<=cardWidth*1.4+12,'one compact open row above the dock');
       if(count===25)assert.ok(parseFloat(table.style.height)>114,'additional cards remain visible');
     }
   }
@@ -447,6 +449,30 @@ test('V3 stage markers use the actual chart size and GT Backer slots in top-to-b
       const row = scouterPosition({id,backerId,powerLevels},stage);
       assert.equal(row.value,powerLevels[stage]);
       assert.ok(Math.abs(row.top * 14.84 - (slot.y + slot.height / 2)) < .01);
+    }
+  }
+});
+
+test('crowded Drill rows fit both dock edges and repack turned, sideways and dragged cards',()=>{
+  const layout=source.slice(source.indexOf('function layoutPlayedCards()'),source.indexOf("window.addEventListener('resize'"));
+  for(const [width,cardWidth,gap] of [[240,32,7],[342,47.5,8.5],[728,88,18]]){
+    const dock={offsetWidth:Math.min(width,6.3*cardWidth+5*gap),columnGap:gap+'px',querySelector:()=>({width:cardWidth+'px'})};
+    const cards=Array.from({length:19},(_,i)=>({
+      dataset:{card:'0:drills:d'+i,...(i%4===0?{orientation:'landscape'}:{}),
+        ...(i%3===0?{x:i%2?'0':'1',y:'0.75'}:{})},style:{},classList:{contains:cls=>cls==='rested'&&i%5===0}
+    }));
+    const table={clientWidth:width,style:{},dataset:{},querySelectorAll:()=>cards,parentElement:{querySelector:()=>dock},closest:()=>null};
+    const context=vm.createContext({getComputedStyle:el=>el,document:{querySelectorAll:()=>[table]}});
+    vm.runInContext(layout+'\nlayoutPlayedCards();',context);
+    const rects=[];
+    for(const {style,classList} of cards){
+      const w=parseFloat(style.width),h=parseFloat(style.height);
+      assert.equal(Math.min(w,h),cardWidth);
+      const turned=classList.contains('rested'),dx=(turned?h:w)/2,dy=(turned?w:h)/2;
+      const x=parseFloat(style.left)+w/2,y=parseFloat(style.top)+h/2;
+      assert.ok(x-dx>=-0.01&&x+dx<=width+.01&&y-dy>=-0.01&&y+dy<=parseFloat(table.style.height)+.01);
+      for(const other of rects)assert.ok(Math.abs(other.x-x)>=other.dx+dx || Math.abs(other.y-y)>=other.dy+dy,'no overlap');
+      rects.push({x,y,dx,dy});
     }
   }
 });

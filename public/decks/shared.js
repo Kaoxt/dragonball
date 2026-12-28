@@ -1,7 +1,7 @@
 import {fetchSharedDeck,qrPanel} from './public-qr.js?v=20261225-dragon-qr';
 import {gallery} from './card-gallery.js';
 import {gtBackers} from '../cards/gt-backers.js';
-import {element,link,portrait,byline,comments,deckList} from './presentation.js?v=20261226-landscape';
+import {element,link,portrait,byline,comments,deckList} from './presentation.js?v=20261228-mp';
 import {deckSize} from './store.js';
 
 const root=document.getElementById('shared-deck');

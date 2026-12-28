@@ -83,24 +83,27 @@ function group(title,cards,deck){
   section.append(heading,list);
   return section;
 }
-// The selected Backer belongs to the MP stack. Any Life Deck copies are
-// still listed with the ordinary cards and use the usual quantity controls.
-function backerGroup(deck){
+// Append after the level count is calculated. A Backer is not another level.
+function backerRow(deck){
   const card=deck.backer;
-  const section=element('section','pd-group pd-backer'),heading=element('h3','','GT Backer');
-  heading.append(element('span','',card?'Excluded from total':'Required'));
-  section.append(heading);
-  if(!card)section.append(element('span','','No Backer selected'));
-  else if(card.set&&card.number!=null){
-    section.append(previewLink(link(card.name,cardPath(card)),card,deck),element('small','pd-by',card.set+' #'+card.number));
-  }else section.append(element('span','',card.name));
-  return section;
+  const row=element('li','pd-backer'),detail=element('div');
+  if(!card)detail.textContent='No Backer selected';
+  else{
+    const printed=card.set&&card.number!=null;
+    detail.append(printed?previewLink(link(card.name,cardPath(card)),card,deck):element('span','',card.name));
+    detail.append(element('small','pd-by',(printed?card.set+' #'+card.number+' · ':'')+'Excluded from total'));
+  }
+  row.append(element('span','','Backer'),detail);
+  return row;
 }
 export function deckList(deck,needsBacker=false){
   const list=element('div','pd-list');
   const stack=deck.personalities.filter(Boolean);
-  if(stack.length)list.append(group('Main Personality',stack,deck));
-  if(deck.backer||needsBacker)list.append(backerGroup(deck));
+  if(stack.length){
+    const mp=group('Main Personality',stack,deck);
+    if(deck.backer||needsBacker)mp.querySelector('ul').append(backerRow(deck));
+    list.append(mp);
+  }
   const groups=[['Mastery',[deck.masteryCard]],['Sensei',[deck.sensei]]];
   const piles=new Map([['Allies',[]],['Setups',[]],['Drills',[]],['Events',[]],['Physical Combat',[]],['Energy Combat',[]]]);
   for(const c of deck.cards){

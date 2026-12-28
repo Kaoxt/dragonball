@@ -125,7 +125,7 @@ function placementError(card, destination) {
 
 // Expanded CRD, Supreme West Kai. Exclude references that only prevent ending Combat.
 const isWestKai = card => currentCard(card)?.name === 'Supreme West Kai';
-const endsCombat = card => /(?:^|[.:,)] |\b(?:may |may also |to ))end Combat\b/i.test(cardRules(currentCard(card)));
+export const endsCombat = card => /(?:^|[.:,)] |\b(?:may |may also |to ))end Combat\b/i.test(cardRules(currentCard(card)));
 function westKaiError(deck, addition, destination) {
   const stack = deck.personalities || [];
   const addingMP = destination === 'personalities' || (destination === 'auto' && isPersonality(currentCard(addition)));

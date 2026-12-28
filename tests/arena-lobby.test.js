@@ -4,7 +4,7 @@ import {DatabaseSync} from 'node:sqlite';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {newGame, addPlayer, act, view, log, cardImage} from '../public/game.js';
-import {practiceDeck} from '../public/practice-deck.js';
+import {gtPracticeDeck, practiceDeck} from '../public/practice-deck.js';
 import {database} from '../src/community/database.js';
 import {arenaLobbySchema, setArenaTable, listArenaTables} from '../src/community/arena-lobby.js';
 import {API_SECURITY_HEADERS} from '../src/community/security.js';
@@ -137,23 +137,25 @@ test('public rooms require a connected host and a loaded deck, throttle refreshe
 test('lobby seats receive only their own submitted decklist through setup, swaps and reconnect',async()=>{
   const f=await fixture({visibility:'public'});
   const host=await f.connect();
-  const custom={id:'z-private',name:'Personal card',image:'https://example.org/art.webp'};
-  const deck={...practiceDeck(), cards:[custom, {id:'saiyan-006-red-lunge-punch'}, {...custom,qty:2}],
-    senseiDeck:[{id:'side-z'}, {id:'side-a',qty:2}]};
+  const custom={id:'saiyan-057-red-round-kick',name:'Personal card',image:'https://example.org/art.webp'};
+  const base=practiceDeck();
+  const deck={...base, cards:[custom, ...base.cards, {...custom,qty:2}],
+    senseiDeck:[{id:'saiyan-056-red-side-kick'}, {id:'saiyan-054-red-knee-strike',qty:2}]};
   await f.room.webSocketMessage(host,JSON.stringify({type:'load',deck}));
   const submitted=host.messages.at(-1).game.players[0].decklist;
   const single=({id})=>({id,qty:1});
   assert.deepEqual(submitted,{
     personalities:deck.personalities.map(single), mastery:single(deck.mastery), sensei:single(deck.sensei),
-    backer:null, tokui:'', cards:[single(deck.cards[1]), {...custom,qty:3}],
-    senseiDeck:[{id:'side-a',qty:2},{id:'side-z',qty:1}]
+    backer:null, tokui:'',
+    cards:[...base.cards.map(({id,qty=1})=>({id,qty})), {...custom,qty:3}].sort((a,b)=>a.id.localeCompare(b.id)),
+    senseiDeck:[{id:'saiyan-054-red-knee-strike',qty:2},{id:'saiyan-056-red-side-kick',qty:1}]
   });
   const joined=await f.join();
   const guest=await f.connect(joined.headers.get('Set-Cookie').split(';')[0]);
   await f.room.webSocketMessage(guest,load);
   assert.equal(host.messages.at(-1).game.players[1].decklist,undefined);
   assert.equal(guest.messages.at(-1).game.players[0].decklist,undefined);
-  assert.doesNotMatch(JSON.stringify(guest.messages),/z-private|Personal card|art.webp|side-z|side-a/);
+  assert.doesNotMatch(JSON.stringify(guest.messages),/saiyan-057-red-round-kick|Personal card|art\.webp|saiyan-056-red-side-kick|saiyan-054-red-knee-strike/);
   await f.room.webSocketMessage(host,JSON.stringify({type:'start'}));
   const uid=f.room.game.players[0].zones.senseiDeck[0].uid;
   await f.room.webSocketMessage(host,JSON.stringify({type:'senseiSwap',uids:[uid]}));
@@ -172,7 +174,7 @@ test('a compact GT decklist retains the original Hi-Tech Backer and style',()=>{
   const game=newGame('gt');
   addPlayer(game,'a','Alice');
   const deck={personalities:['baby-278-baby','baby-279-baby','baby-280-baby'].map(id=>({id})),
-    backer:{id:'super-17-092-red-essence-eruption-drill'},tokui:'Red',cards:[{id:'baby-009-orange-close-guard'}]};
+    backer:{id:'super-17-092-red-essence-eruption-drill'},tokui:'Red',cards:gtPracticeDeck().cards};
   act(game,0,{type:'load',deck});
   const list=view(game,0).players[0].decklist;
   assert.deepEqual(list.backer,{id:deck.backer.id,qty:1});

@@ -29,7 +29,21 @@ html body #deck-card-lightbox .card-view-close {
 body.arena-page.deck-builder #card-preview {border:0;box-shadow:none;background:transparent}
 body.arena-page.deck-builder #card-preview::backdrop {background:#060709f5;backdrop-filter:blur(4px)}
 
-/* Use the same wide face for the catalog, saved rows and shared galleries. */
+/* Match the Cards grid. Only the native wide files need turning. */
+.deck-builder .card-art img {aspect-ratio:5/7}
+.deck-builder .card-art[data-layout=sideways],
+.deck-builder #deck-panel[data-layout=grid] .row-name[data-layout=sideways],
+#shared-deck .shared-card-grid a[data-layout=sideways] {
+  position:relative;aspect-ratio:5/7;overflow:hidden;border-radius:7px;
+}
+.deck-builder .card-art[data-layout=sideways]:hover {outline:1px solid #65717a;outline-offset:3px}
+.deck-builder .card-art[data-layout=sideways] img:not([src*="/assets/cards/restored/"]),
+.deck-builder #deck-panel[data-layout=grid] .row-name[data-layout=sideways] img:not([src*="/assets/cards/restored/"]),
+#shared-deck .shared-card-grid [data-layout=sideways] img:not([src*="/assets/cards/restored/"]) {
+  position:absolute;left:50%;top:50%;width:140%;height:calc(100% * 5 / 7);max-width:none;
+  transform:translate(-50%,-50%) rotate(-90deg);
+}
+/* Restored-only wide prints (Movie 7 Drills) keep their landscape layout. */
 .deck-builder .card-art[data-layout=landscape],
 .deck-builder #deck-panel[data-layout=grid] .row-name[data-layout=landscape],
 #shared-deck .shared-card-grid a[data-layout=landscape] {

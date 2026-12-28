@@ -1,4 +1,4 @@
-import {deckList, element} from './decks/presentation.js?v=20261226-landscape';
+import {deckList, element} from './decks/presentation.js?v=20261228-mp';
 import {gallery} from './decks/card-gallery.js';
 import {deckSize} from './decks/store.js';
 

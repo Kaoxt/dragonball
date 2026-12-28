@@ -1,6 +1,6 @@
-import { combatCardName, combatCardsIn, combatZones, defensePower } from './card-play.js?v=20261228-table-fixes';
+import { combatCardName, combatCardsIn, combatZones, defensePower } from './card-play.js?v=20261228-regional-deck';
 
-import { damageLabel } from './attack-damage.js?v=20261228-table-fixes';
+import { damageLabel } from './attack-damage.js?v=20261228-regional-deck';
 
 const $ = id => document.getElementById(id);
 const zones = {hand:'Hand', mp:'Main Personality', mastery:'Mastery', noncombat:'Setup', drills:'Drill', allies:'Ally', combat:'In play'};
@@ -158,7 +158,7 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
       const source = attack.zone === 'rule'
         ? attacker.zones.allies.find(c => c.uid === attack.performerUid) || attacker.personalities[attacker.level-1]
         : combatCardsIn(attacker, attack.zone).find(c => c.uid === attack.uid);
-      const image = imageFor(attack.endurance || source || {id:attack.cardId});
+      const image = attack.masked && defending ? '' : imageFor(attack.endurance || source || {id:attack.cardId});
       art.hidden = !image;
       if (image) art.src = image;
       else art.removeAttribute('src');

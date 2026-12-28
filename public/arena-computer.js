@@ -1,6 +1,6 @@
-import {attackPower, cardPlayPlan, combatCardsIn, defensePower} from './card-play.js?v=20261228-table-fixes';
-import {decisionSeat} from './arena-turn-flow.js?v=20261228-table-fixes';
-import {compileCard, playerCondition, supportedCondition} from './card-rules.js?v=20261228-table-fixes';
+import {attackPower, cardPlayPlan, combatCardsIn, defensePower} from './card-play.js?v=20261228-regional-deck';
+import {decisionSeat} from './arena-turn-flow.js?v=20261228-regional-deck';
+import {compileCard, playerCondition, supportedCondition} from './card-rules.js?v=20261228-regional-deck';
 
 const permanentZones = new Set(['allies', 'noncombat', 'drills', 'dragonballs', 'location']);
 
@@ -134,7 +134,7 @@ export function computerActions(game, seat) {
     const mp = player.personalities[player.level - 1];
     const offense = attackPower(mp,'mp') || player.zones.hand.some(c => attackPower(c,'hand')) ||
       player.masteryPower?.costUid || player.zones.noncombat.length;
-    return [{...step, combat:!!offense && !game.combatSkipReason}];
+    return [{...step, combat:!!game.forceDeclaration || !!offense && !game.combatSkipReason}];
   }
   if (game.phase === 'Power Up' && player.advancement === 'discard')
     return [{type:'ascend'}, step];
