@@ -773,3 +773,47 @@ test('Caught Off Guard Drill can be named from the search input after a search p
   expect(board.players[0].zones.drills[0].namedCard).toBe('Orange Stare Down');
   expect(board.lastTriggers.notices[0].detail).toContain('Orange Stare Down');
 });
+
+test('Drills match the dock size and stay close to both players’ Mastery and Sensei after resizing',async({page},testInfo)=>{
+  test.setTimeout(60000);
+  const {newGame,addPlayer,act}=await import('../public/game.js');
+  const {playtestDeck}=await import('../public/practice-deck.js');
+  const game=newGame('z');
+  for(const i of [0,1]){
+    addPlayer(game,'a'+i,'Player '+i);
+    act(game,i,{type:'load',deck:playtestDeck(!!i)});
+  }
+  act(game,0,{type:'start'});
+  for(const i of [0,1])act(game,i,{type:'ready'});
+  game.phase='Planning';
+  for(const p of game.players){
+    const z=p.zones;
+    z.drills.push(z.deck.splice(z.deck.findIndex(c=>c.id==='saiyan-128-red-knee-pick-drill'),1)[0]);
+  }
+  await page.addInitScript(game=>sessionStorage.setItem('score-arena-session-v1',JSON.stringify({kind:'practice',version:1,seat:0,game})),game);
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/arena/');
+  await expect(page.locator('.free-zone[data-zone=drills] .card')).toHaveCount(2);
+  for(const [width,height] of [[800,1146],[390,844],[844,390],[1440,900]]){
+    await page.setViewportSize({width,height});
+    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve()))));
+    const rows=await page.locator('.arena-mat').evaluateAll(mats=>mats.map(mat=>{
+      const rect=selector=>mat.querySelector(selector).getBoundingClientRect();
+      const drill=rect('[data-zone=drills] .card'), mastery=rect('[data-zone=mastery] .card'), sensei=rect('[data-zone=senseiDeck] .pile-cover');
+      const opponent=!!mat.closest('.opponent');
+      return {opponent,drill:drill.width,mastery:mastery.width,sensei:sensei.width,
+        heightDiff:Math.abs(drill.height-sensei.height),offset:Math.abs(sensei.right-drill.right),
+        gap:opponent?drill.top-sensei.bottom:sensei.top-drill.bottom};
+    }));
+    for(const row of rows){
+      const info=width+'px '+JSON.stringify(row);
+      expect(Math.abs(row.drill-row.mastery),info).toBeLessThan(1);
+      expect(Math.abs(row.drill-row.sensei),info).toBeLessThan(1);
+      expect(row.heightDiff,info).toBeLessThan(1);
+      expect(row.offset,info).toBeLessThan(2);
+      expect(row.gap,info).toBeGreaterThanOrEqual(8);
+      expect(row.gap,info).toBeLessThanOrEqual(24);
+    }
+    if(width===800)await page.locator('#board').screenshot({path:testInfo.outputPath('drill-rows.png')});
+  }
+});

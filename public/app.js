@@ -430,20 +430,25 @@ function tableHTML(player, owner) {
 }
 
 function layoutPlayedCards() {
-  const gap = 12, padding = 6;
+  const rowGap = 12, padding = 6;
   const anchors = {allies: 0, dragonballs: 0.25, location: 0.5, noncombat: 0.75, drills: 1};
   for (const table of document.querySelectorAll('.free-table')) {
     const width = table.clientWidth;
     if (!width) continue;
-    const dockCard = table.parentElement.querySelector('.arena-dock .pile-cover');
-    const short = Math.min(70, dockCard?.offsetWidth || 70, width / 1.4);
+    // Use the dock's layout width before the card's perspective transform.
+    const dock = table.parentElement.querySelector('.arena-dock');
+    const dockCard = dock.querySelector('[data-zone="mastery"] :is(.card,.pile-cover)');
+    const short = Math.min(parseFloat(getComputedStyle(dockCard).width), width / 1.4);
+    const gap = parseFloat(getComputedStyle(dock).columnGap) || 12;
+    const near = table.closest('.player-field:not(.opponent)');
     const long = short * 1.4;
     table.dataset.cardWidth = short;
     table.dataset.cardHeight = long;
 
-    // Leave room at the outer edges to turn a card. Inside a row, only the
-    // current footprint counts, so a portrait card doesn't consume a square.
-    const inset = Math.max(0, Math.min((long - short) / 2 + 1, (width - long) / 2));
+    // Keep a rotation buffer when the dock has room for it. Narrow screens
+    // use the dock edges and repack turned cards by their visible footprint.
+    const dockInset = Math.max(0, (width - dock.offsetWidth) / 2);
+    const inset = Math.min((long - short) / 2 + 1, dockInset);
     const available = width - 2 * inset;
     const rows = [], groups = new Map();
     for (const card of table.querySelectorAll('[data-card]')) {
@@ -471,18 +476,21 @@ function layoutPlayedCards() {
     let top = padding;
     for (const row of rows) {
       const spare = available - row.used;
+      // Line up the ends of a sparse row with the dock. Crowded rows
+      // and manual drags can still use the full width of the play area.
+      const gutter = Math.min(spare / 2, dockInset - inset);
       let anchor = 0;
       for (const slot of row.slots) {
         const start = inset + slot.start;
         // Empty groups claim only spare horizontal space, never another row.
         anchor = anchors[slot.zone] ?? anchor;
-        slot.left = start + spare * anchor;
+        slot.left = start + gutter + (spare - 2 * gutter) * anchor;
         slot.maxLeft = start + spare;
         slot.centerY = top + row.height / 2;
       }
-      top += row.height + gap;
+      top += row.height + rowGap;
     }
-    const height = rows.length ? top - gap + padding : 0;
+    const height = rows.length ? top - rowGap + padding : 0;
     table.style.height = `${height}px`;
     for (const slots of groups.values()) assignDraggedCards(slots, width, height);
 
@@ -496,7 +504,10 @@ function layoutPlayedCards() {
         card.style.width = `${w}px`;
         card.style.height = `${h}px`;
         card.style.left = `${left + (visibleW - w) / 2}px`;
-        card.style.top = `${slot.centerY - h / 2}px`;
+        // The field can have extra height on portrait screens. Anchor
+        // each side at its own dock, keeping that space by the center line.
+        const y = slot.centerY - h / 2;
+        card.style.top = near ? `calc(100% - ${height - y}px)` : `${y}px`;
         nextLeft = left + visibleW + gap;
       }
     }

@@ -28,6 +28,9 @@
 .arena-table-page .shared-playmat .arena-dock .pile-cover.stacked{box-shadow:0 2px #55565b,0 3px #191a1d,0 5px #404147,0 6px #16171a,0 9px 8px #0007}
 .arena-table-page .shared-playmat .arena-mat{row-gap:12px}
 .arena-table-page .shared-playmat .arena-mat:has(.free-table [data-card]){row-gap:24px}
+/* Face both docks toward the played cards. Leave room for Ally stage labels. */
+html[data-site-variant=v3] .arena-table-page .shared-playmat .opponent .arena-dock{align-items:end}
+html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-mat:has([data-zone=drills] [data-card]):not(:has([data-zone=allies] [data-card])){row-gap:10px}
 .arena-table-page .shared-playmat .free-table{padding-bottom:0}
 .opponent-hand-backs{display:none}
 /* Stages sit beside the username. The portrait carries the power level. */
