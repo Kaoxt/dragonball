@@ -45,9 +45,10 @@ test('a saved Score preference switches the gallery, viewer and full-size downlo
  await expect(page.locator('#download')).toHaveAttribute('href',last.downloadImage);
 });
 
-for(const id of ['android-007-blasted-land','movie7-m11-goku-s-defensive-drill'])
-test(`wide cards remain upright in the gallery and detail view when switching editions: ${id}`,async({page})=>{
+for(const id of ['android-007-blasted-land','android-008-gravity-chamber','movie7-m11-goku-s-defensive-drill'])
+test(`thumbnail and readable detail orientation when switching editions: ${id}`,async({page})=>{
  const card=catalog.find(c=>c.id===id);
+ const sideways=card.type==='Battleground'||card.type==='Location';
  // Packaging normally supplies the R2 card list. Simulate its two file shapes
  // without depending on production storage in the static browser test.
  const source=await readFile(new URL('../public/cards/card-view.js',import.meta.url),'utf8');
@@ -71,7 +72,9 @@ test(`wide cards remain upright in the gallery and detail view when switching ed
   }).toBeCloseTo(ratio,2);
  };
  await expect(thumb).toHaveJSProperty('naturalWidth',card.width);
- await checkRatio(thumb,card.width/card.height);
+ const rotation=locator=>locator.evaluate(img=>new DOMMatrix(getComputedStyle(img).transform).b);
+ await checkRatio(thumb,5/7);
+ expect(await rotation(thumb)).toBeCloseTo(sideways?-1:0);
  await thumb.click();
  await expect(image).toHaveJSProperty('naturalWidth',card.width);
  await checkRatio(image,card.width/card.height);
@@ -81,8 +84,9 @@ test(`wide cards remain upright in the gallery and detail view when switching ed
  });
  for(const locator of [thumb,image]){
   await expect(locator).toHaveJSProperty('naturalWidth',1060);
-  await expect.poll(()=>locator.evaluate(img=>new DOMMatrix(getComputedStyle(img).transform).b)).toBeCloseTo(1);
-  await checkRatio(locator);
+  const keepPrint=locator===thumb&&sideways;
+  await expect.poll(()=>rotation(locator)).toBeCloseTo(keepPrint?0:1);
+  await checkRatio(locator,keepPrint?5/7:1.4);
  }
  await expect(page.locator('#download')).toHaveAttribute('href','/assets/cards/restored/downloads/'+card.id+'.webp');
  for(const [width,height] of [[800,1280],[390,844],[1280,800],[844,390]]){
@@ -102,7 +106,8 @@ test(`wide cards remain upright in the gallery and detail view when switching ed
  });
  await expect(image).toHaveJSProperty('naturalWidth',card.width);
  await checkRatio(image,card.width/card.height);
- await checkRatio(thumb,card.width/card.height);
+ await checkRatio(thumb,5/7);
+ expect(await rotation(thumb)).toBeCloseTo(sideways?-1:0);
 });
 
 for(const width of [320,390,768,1280]) test(`database browsing at ${width}`,async({page})=>{

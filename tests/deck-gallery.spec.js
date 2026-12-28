@@ -521,7 +521,7 @@ test('shared list and gallery keep the same tiltable card viewer without navigat
  expect(state.posts).toBe(0);
 });
 
-test('GT Backer appears separately and fills the same Hi-Tech in the builder, shared list and gallery',async({page})=>{
+test('GT Backer belongs with the MP in the builder, shared list and gallery',async({page})=>{
  const deck=createDeck(),hi=snapshot(byId.get('shadow-dragon-273-goku-child-warrior')),backer=snapshot(byId.get('shadow-dragon-036-gokus-return'));
  deck.personalities[1]=hi;
  deck.cards=[{...backer,qty:2}];
@@ -531,13 +531,14 @@ test('GT Backer appears separately and fills the same Hi-Tech in the builder, sh
  await page.route('**/api/cards/gt-composite?*',art);
  await page.goto('/decks/?view=builder&deck='+deck.id);
  await page.locator('#gt-backer').selectOption(backer.id);
- const selected=page.locator('#starting-extras .extra-row').filter({hasText:'GT Backer'});
+ const selected=page.locator('#personalities .mp-backer');
+ await expect(page.locator('#starting-extras')).not.toContainText(backer.name);
  await expect(selected).toContainText(backer.name);
  await expect(page.locator('#deck-total')).toHaveText('3 cards');
  await expect(page.locator('#starting-count')).toHaveText('1');
  const composite=new RegExp('hiTech='+hi.id+'&backer='+backer.id);
- await expect(page.locator('#personalities img')).toHaveAttribute('src',composite);
- await page.locator('#personalities .deck-row .row-name').click();
+ await expect(page.locator('#personalities img').first()).toHaveAttribute('src',composite);
+ await page.locator('#personalities .deck-row .row-name').first().click();
  await expect(page.locator('#deck-card-image')).toHaveAttribute('src',composite);
  await page.keyboard.press('Escape');
  await expect.poll(()=>state.data.decks[0].backer?.id).toBe(backer.id);
@@ -563,7 +564,7 @@ test('GT Backer appears separately and fills the same Hi-Tech in the builder, sh
    backer:{name:backer.name,set:backer.set,number:backer.number,qty:1},cards:deck.cards,senseiDeck:[]};
  await page.route('**/api/decks?share=gt',route=>route.fulfill({json:{deck}}));
  await page.goto('/decks/shared.html?id=gt');
- await expect(page.locator('.pd-backer')).toContainText('Excluded from total');
+ await expect(page.locator('.pd-group').filter({hasText:'Main Personality'}).locator('.pd-backer')).toContainText('Excluded from total');
  await expect(page.locator('.pd-backer')).toContainText('Shadow Dragon Saga #36');
  await expect(page.locator('.pd-total')).toHaveText('Total 3 cards');
  await page.locator('.pd-backer a').click();
@@ -573,7 +574,7 @@ test('GT Backer appears separately and fills the same Hi-Tech in the builder, sh
  await expect(page.locator('#deck-card-image')).toHaveAttribute('src',composite);
  await page.keyboard.press('Escape');
  await page.locator('.pd-grid summary').click();
- await expect(page.locator('.pd-grid h2').first()).toHaveText('Starting lineup · 1');
+ await expect(page.locator('.pd-grid h2').first()).toHaveText('Main Personality · 1');
  await expect(page.locator('.shared-card-grid img').first()).toHaveAttribute('src',composite);
  await expect(page.locator('.shared-card-grid').first()).toContainText('GT Backer · '+backer.name);
  deck.discussion=null;
@@ -584,8 +585,76 @@ test('GT Backer appears separately and fills the same Hi-Tech in the builder, sh
  await expect(page.locator('.pd-grid')).toContainText('No Backer selected');
 });
 
-for(const id of ['android-007-blasted-land','movie7-m24-trunks-swordplay-drill'])
-test(`wide cards stay upright in shared decks and builder previews in either edition: ${id}`,async({page})=>{
+for(const viewport of [{width:800,height:1150},{width:390,height:844}])
+test('Sensei preview action adds directly to a separate pile at '+viewport.width+'px',async({page})=>{
+ const deck=createDeck(),card=byId.get('shadow-dragon-240-maniacal-blinding-slash');
+ deck.sensei=snapshot(byId.get('world-games-140-north-kai-sensei'));
+ deck.cards=[{...snapshot(byId.get('saiyan-001-orange-standing-fist-punch')),qty:84}];
+ const state=await account(page,{active:deck.id,decks:[deck]});
+ await page.route('**/assets/cards/**',route=>route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="1484"/>'}));
+ await page.setViewportSize(viewport);
+ await page.goto('/decks/?view=builder&deck='+deck.id);
+ await expect(page.locator('#deck-total')).toHaveText('85 cards');
+ if(await page.locator('#cards-tab').isVisible())await page.locator('#cards-tab').click();
+ await page.locator('#query').fill(card.name);
+ const art=page.getByRole('button',{name:/^Preview Maniacal Blinding Slash,/});
+ await art.click();
+ const primary=page.locator('#preview-add'),sensei=page.getByRole('button',{name:'Add to Sensei Deck',exact:true});
+ await expect(primary).toBeInViewport({ratio:1});
+ await expect(sensei).toBeInViewport({ratio:1});
+ await expect(sensei).toBeEnabled();
+ await expect(page.locator('#card-preview')).toHaveJSProperty('open',true);
+ expect(await page.locator('#card-preview').evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);
+ await sensei.click();
+ await expect(page.locator('#preview-status')).toHaveText('Added '+card.name+' to Sensei Deck');
+ await expect(sensei).toBeDisabled();
+ await expect(primary).toBeDisabled();
+ await expect.poll(()=>state.data.decks[0].senseiDeck[0]?.id).toBe(card.id);
+ expect(state.data.decks[0].cards).toEqual(deck.cards);
+ await page.locator('#close-preview').click();
+ await expect(page.locator('#destination')).toHaveValue('auto');
+ await expect(page.locator('#sensei-count')).toHaveText('1');
+ await expect(page.locator('#deck-total')).toHaveText('85 cards');
+ await page.locator('#destination').selectOption('senseiDeck');
+ await art.click();
+ await expect(primary).toBeHidden();
+ await expect(sensei).toBeDisabled();
+ await expect(page.locator('#preview-status')).toContainText('limited to one per deck');
+});
+
+test('GT Backer moves one existing Sensei card to the MP, persists, and can repair a duplicate',async({page})=>{
+ const deck=createDeck(),get=id=>snapshot(byId.get(id));
+ const backer=get('baby-046-goku-s-chin-break');
+ deck.personalities[1]=get('shadow-dragon-273-goku-child-warrior');
+ deck.sensei=get('world-games-140-north-kai-sensei');
+ deck.senseiDeck=[{...backer,qty:1},{...get('android-092-city-in-turmoil'),qty:13}];
+ const state=await account(page,{active:deck.id,decks:[deck]});
+ await page.route('**/assets/cards/**',route=>route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="1484"/>'}));
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/decks/?view=builder&deck='+deck.id);
+ await expect(page.locator('#checks')).toContainText('13 Sensei Deck cards');
+ await expect(page.locator('#gt-backer option[value="'+backer.id+'"]')).toContainText('from Sensei Deck');
+ await page.locator('#gt-backer').selectOption(backer.id);
+ await expect(page.locator('#personalities .mp-backer')).toContainText(backer.name);
+ await expect(page.locator('#sensei-list')).not.toContainText(backer.name);
+ await expect(page.locator('#sensei-count')).toHaveText('13');
+ await expect(page.locator('#checks')).not.toContainText('13 Sensei Deck cards');
+ await expect(page.locator('#deck-total')).toHaveText('2 cards');
+ await expect.poll(()=>state.data.decks[0].backer?.id).toBe(backer.id);
+ expect(state.data.decks[0].senseiDeck).toHaveLength(1);
+ // A legacy save may have both the selection and an extra playable copy.
+ state.data.decks[0].senseiDeck.push({...backer});
+ await page.reload();
+ await expect(page.locator('#sensei-count')).toHaveText('14');
+ await page.getByRole('button',{name:'Remove one extra copy from Sensei Deck'}).click();
+ await expect(page.locator('#sensei-count')).toHaveText('13');
+ await expect(page.locator('#personalities .mp-backer')).toContainText(backer.name);
+ await expect.poll(()=>state.data.decks[0].senseiDeck.length).toBe(1);
+ expect(state.data.decks[0].visibility).toBe('private');
+});
+
+for(const id of ['android-007-blasted-land','android-008-gravity-chamber','movie7-m24-trunks-swordplay-drill'])
+test(`shared and builder thumbnails preserve portrait slots and previews stay readable: ${id}`,async({page})=>{
  const card=byId.get(id);
  const state=await account(page),deck=state.data.decks[0];
  deck.cards=[{...snapshot(card),qty:1}];
@@ -601,31 +670,38 @@ test(`wide cards stay upright in shared decks and builder previews in either edi
   document.documentElement.dataset.cardView=value;
   window.dispatchEvent(new Event('dragon:card-view-change'));
  },edition);
- const check=async(img,classic)=>{
+ const check=async(img,classic,thumbnail=false)=>{
   await expect(img).toHaveJSProperty('naturalWidth',classic?1060:card.width);
-  const wide=classic||card.width>card.height;
+  const sideways=thumbnail&&(card.type==='Battleground'||card.type==='Location');
+  const wide=!sideways&&(classic||card.width>card.height);
   await expect.poll(()=>img.evaluate(el=>{
    const b=el.getBoundingClientRect();
    return b.width/b.height;
-  })).toBeCloseTo(wide?1.4:5/7,wide?2:1);
-  expect(await img.evaluate(el=>new DOMMatrix(getComputedStyle(el).transform).b)).toBeCloseTo(classic?1:0);
+  })).toBeCloseTo(wide?1.4:5/7,2);
+  const rotation=sideways?(classic?0:-1):(classic?1:0);
+  expect(await img.evaluate(el=>new DOMMatrix(getComputedStyle(el).transform).b)).toBeCloseTo(rotation);
  };
  await page.setViewportSize({width:800,height:1280});
  await page.goto('/decks/shared.html?id=wide');
  const gallery=page.locator('.shared-card-grid img[alt="'+card.name+'"]');
  await expect(gallery).toBeVisible();
- await check(gallery,false);
- await setEdition('classic');await check(gallery,true);
+ await check(gallery,false,true);
+ await setEdition('classic');await check(gallery,true,true);
  await gallery.locator('..').click();
  const image=page.locator('#deck-card-image');
  await check(image,true);
  await setEdition('v3');await check(image,false);
  await page.keyboard.press('Escape');
  await page.goto('/decks/?view=builder&deck='+deck.id);
+ await page.getByRole('button',{name:'Card grid',exact:true}).click();
+ const row=page.locator('#life-list .row-thumbnail');
+ await check(row,false,true);
+ await setEdition('classic');await check(row,true,true);
+ await setEdition('v3');await check(row,false,true);
  await page.locator('#cards-tab').click();
  await page.locator('#query').fill(card.name);
  const tile=page.locator('.card-art img[alt="'+card.name+'"]');
- await check(tile,false);await setEdition('classic');await check(tile,true);
+ await check(tile,false,true);await setEdition('classic');await check(tile,true,true);
  await tile.click();
  await check(page.locator('#preview-image'),true);
  await expect(page.locator('#preview-name')).toHaveText(card.name);

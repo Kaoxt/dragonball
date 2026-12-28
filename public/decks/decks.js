@@ -1,16 +1,17 @@
 import {renderGatefoldDetail, renderPersonalityRules} from '../cards/gatefold-detail.js';
 import {gatefoldPair, gatefoldLabel, gatefoldStackError} from '../cards/gatefolds.js';
-import {cardViewImage,isLandscapeCard} from '../cards/card-view.js';
+import {cardViewImage,isLandscapeCard,thumbnailLayout} from '../cards/card-view.js';
 import {gtBackers} from '../cards/gt-backers.js';
 import {cardTypeLabel} from '../cards/card-types.js';
-import {personalityStackError} from '../cards/personality-identity.js';
-import {deckAdditionError, hiTechAllies, assertDeckEligible, assertTokuiRestrictions} from './eligibility.js';
+import {personalityStackError, samePersonalityCharacter} from '../cards/personality-identity.js';
+import {deckAdditionError, hiTechAllies, isHiTechPersonality, startsInSenseiDeck, assertDeckEligible, assertTokuiRestrictions} from './eligibility.js';
 import {openCardPreview} from './card-preview.js?v=20261226-landscape';
 import {setupDeckImages} from './deck-image.js?v=20261225-dragon-qr';
 import {catalog} from '../cards/catalog.js';
 import {coverChoices, deckCover, masteryCoverImage, sortedDecks} from './gallery.js?v=20261205-mastery-covers';
 import {parseDeck} from '../game.js';
 import {STORAGE_KEY, createDeck, readDecks, snapshot, count, exportDeck, addCard, selectBacker, removePersonality, removalTarget, deckSize, deckLimit, refreshPersonalityMetadata} from './store.js';
+import {backerOptions, moveToBacker} from './backer-options.js';
 const catalogById = new Map(catalog.map(card => [card.id, card]));
 const $ = id => document.getElementById(id);
 const node = (tag, text, className) => { const el=document.createElement(tag); if(text!==undefined)el.textContent=text;if(className)el.className=className;return el; };
@@ -41,7 +42,11 @@ const result=await response.json();
 if(!response.ok)throw Error(result.error||'Unable to load account decks.');
 if(!result.userId)throw Error('Unable to verify your account.');
 shares=result.shares||{};topics=result.topics||{};syncUser=result.userId;syncVersion=result.version;data=result.data;storageBroken=false;
-data.decks.forEach(refreshPersonalityMetadata);
+for(const saved of data.decks){
+ refreshPersonalityMetadata(saved);
+ // Older single copies may omit qty. Normalize them before any +/- action.
+ for(const pile of [saved.cards,saved.senseiDeck])for(const card of pile)card.qty??=1;
+}
 const requestedDeck=new URLSearchParams(location.search).get('deck');
 let deck=data.decks.find(d=>d.id===(requestedDeck||data.active))||data.decks[0]||createDeck();
 function message(text){$('builder-message').textContent=text;clearTimeout(messageTimer);messageTimer=setTimeout(()=>$('builder-message').textContent='',4500);}
@@ -124,7 +129,40 @@ function changed(){
  if(deck.coverCardId&&!coverChoices(deck,catalogById).some(c=>c.id===deck.coverCardId))deck.coverCardId=null;
  save();renderDeck();renderCounts();
 }
-function add(c){try{addCard(deck,c,$('destination').value);changed();const pair=gatefoldPair(c);const status=pair?'Added '+gatefoldLabel(pair)+' · Levels 1 and 2':'Added '+c.name;message(status);$('preview-status').textContent=status;}catch(e){message(e.message);$('preview-status').textContent=e.message;}}
+function senseiWarning(){
+ const capacity=catalogById.get(deck.sensei?.id)?.senseiDeckSize,side=count(deck.senseiDeck);
+ return Number.isInteger(capacity)&&side>capacity?`${deck.sensei.name} allows ${capacity} Sensei Deck cards. You have ${side}.`:'';
+}
+// A shared copy limit can block a new card while permitting a transfer.
+// Check both piles together before changing either one in the saved deck.
+function senseiTransfer(card){
+ const index=deck.cards.findIndex(c=>c.id===card.id);
+ if(index<0)return null;
+ const draft=structuredClone(deck);
+ const copy=draft.cards[index];
+ if(copy.qty>1)copy.qty--;
+ else draft.cards.splice(index,1);
+ try{addCard(draft,card,'senseiDeck');}catch{return null;}
+ return {cards:draft.cards,senseiDeck:draft.senseiDeck};
+}
+function add(c,destination=$('destination').value,move=false){
+ try{
+  if(move){
+   const transfer=senseiTransfer(c);
+   if(!transfer)throw new Error('This copy cannot be moved to the Sensei Deck.');
+   Object.assign(deck,transfer);
+  }else addCard(deck,c,destination);
+  changed();
+  const pair=gatefoldPair(c);
+  const toSensei=destination==='senseiDeck'||(destination==='auto'&&startsInSenseiDeck(c));
+  const status=pair?'Added '+gatefoldLabel(pair)+' · Levels 1 and 2':(move?'Moved ':'Added ')+c.name+(toSensei?' to Sensei Deck':'');
+  message(status);
+  if($('card-preview').open){
+   const warning=toSensei&&senseiWarning();
+   updatePreviewEligibility(warning?status+'. '+warning:status);
+  }
+ }catch(e){message(e.message);$('preview-status').textContent=e.message;}
+}
 function previewFace(card){
  if(deck.personalities.some(p=>p?.id===card.id)){
   try{return gtBackers.preview(card,deck);}catch(e){message(e.message);}
@@ -132,12 +170,24 @@ function previewFace(card){
  return card;
 }
 function openPreview(c){previewCard=c;const shown=previewFace(c);$('card-preview').dataset.layout=isLandscapeCard(shown)?'landscape':'portrait';$('preview-image').src=cardViewImage(shown.image);$('preview-image').alt=c.name;$('preview-name').textContent=c.name;$('preview-meta').textContent=[c.set,c.number&&`#${c.number}`].filter(Boolean).join(' · ');$('preview-type').textContent=[cardTypeLabel(c.type),c.style,c.level&&`Level ${c.level}`].filter(Boolean).join(' · ');renderPersonalityRules($('preview-rules'),shown,document);renderGatefoldDetail($('preview-gatefold'),c,document);$('download-composite').hidden=!shown.backerId;$('download-composite').href=shown.backerId?shown.downloadImage:'#';$('download-composite').download=c.id+'-with-backer.svg';updatePreviewEligibility();$('card-preview').showModal();}
-function updatePreviewEligibility(){
- const error=deckAdditionError(previewCard,$('destination').value,deck.tokui,deck);
+function updatePreviewEligibility(status=''){
+ const destination=$('destination').value;
+ const senseiOnly=destination==='senseiDeck'||(destination==='auto'&&startsInSenseiDeck(previewCard));
+ const startingOnly=['Mastery','Sensei'].includes(previewCard.type)||isHiTechPersonality(previewCard)||
+  previewCard.canBeAlly===false||deck.personalities.some(p=>samePersonalityCharacter(p,previewCard));
+ const error=senseiOnly?'':deckAdditionError(previewCard,destination,deck.tokui,deck);
+ const senseiError=startingOnly?'':deckAdditionError(previewCard,'senseiDeck',deck.tokui,deck);
  const pair=gatefoldPair(previewCard);
- $('preview-add').textContent=pair && ['auto','personalities'].includes($('destination').value)?'Add Both Levels':'Add card';
+ $('preview-add').hidden=senseiOnly;
+ $('preview-add').textContent=pair && ['auto','personalities'].includes(destination)?'Add Both Levels':'Add card';
  $('preview-add').disabled=Boolean(error) || !!pair?.every(face=>deck.personalities[face.level-1]?.id===face.id);
- $('preview-status').textContent=error;
+ const sensei=$('preview-add-sensei'),move=Boolean(senseiError&&senseiTransfer(previewCard));
+ sensei.hidden=startingOnly;
+ sensei.disabled=Boolean(senseiError)&&!move;
+ sensei.textContent=move?'Move to Sensei Deck':'Add to Sensei Deck';
+ sensei.onclick=()=>add(previewCard,'senseiDeck',move);
+ const reason=move?'Copy limit reached. You can move one copy from your Life Deck.':error||senseiError;
+ $('preview-status').textContent=status||reason||(senseiOnly&&startingOnly?'This card cannot go in the Sensei Deck.':'');
 }
 function totalFor(id){return [...deck.cards,...deck.senseiDeck,...deck.personalities.filter(Boolean),deck.mastery,deck.sensei].filter(c=>c?.id===id).reduce((n,c)=>n+(c.qty||1),0);}
 function removeFromBrowser(c){const target=removalTarget(deck,c,$('destination').value);if(!target)return;remove(target.zone,target.card,target.index);}
@@ -178,7 +228,7 @@ function browse(){
  $('results').textContent=`${cards.length} card${cards.length===1?'':'s'}`;$('empty-results').hidden=cards.length>0;$('more-cards').hidden=cards.length<=visible;
  $('card-grid').replaceChildren(...cards.slice(0,visible).map(c=>{
   const article=node('article',undefined,'browse-card'),art=button('',`Preview ${c.name}, ${c.set} #${c.number}`,()=>openPreview(c),'card-art');
-  const img=node('img');if(isLandscapeCard(c))art.dataset.layout='landscape';
+  const img=node('img');art.dataset.layout=thumbnailLayout(c);
   img.src=cardViewImage(c.image);img.alt=c.name;img.loading='lazy';img.width=1070;img.height=1470;art.append(img);
   const addButton=button('+ Add',`Add ${c.name}, ${c.set} #${c.number}`,()=>add(c),'add-card');addButton.dataset.id=c.id;
   const removeButton=button('− Remove',`Remove one ${c.name}, ${c.set} #${c.number}`,()=>removeFromBrowser(c),'remove-card');removeButton.dataset.id=c.id;
@@ -205,7 +255,7 @@ function row(c,zone,index){
   const img=node('img',undefined,'row-thumbnail');
   img.alt='';img.loading='lazy';img.decoding='async';
   img.onerror=()=>img.remove();
-  if(isLandscapeCard(card))title.dataset.layout='landscape';
+  title.dataset.layout=thumbnailLayout(card);
   img.src=cardViewImage(zone==='personalities'?previewFace(card).image:card.image);title.append(img);
  }
  title.append(node('span',c.name,'row-title'));el.append(title);
@@ -251,10 +301,29 @@ function renderSharing(){
 function renderBacker(){
  const panel=$('gt-backer-panel');panel.hidden=!gtBackers.needsBacker(deck);
  if(panel.hidden)return;
- const options=gtBackers.choices(deck),select=$('gt-backer');
- select.replaceChildren(new Option('Choose a Backer',''),...options.map(c=>new Option(c.name+' · '+c.set+' #'+c.number,c.id)));
+ const options=backerOptions(deck),select=$('gt-backer');
+ select.replaceChildren(new Option('Choose a Backer',''),...options.map(o=>new Option(o.label,o.value)));
  select.value=deck.backer?.id||'';
- $('gt-backer-note').textContent=deck.backer?'One Backer applies to all GT Hi-Tech levels. Only copies in the Life Deck count toward deck size.':options.length?'Choose one Backer for all GT Hi-Tech levels before playing.':'No Backers match this Main Personality and Tokui-Waza.';
+ select.onchange=()=>{
+  const choice=options.find(o=>o.value===select.value);
+  try{
+   if(choice?.source)moveToBacker(deck,choice.card,choice.source);
+   else selectBacker(deck,choice?.card||null);
+   changed();
+   if(choice?.source)message('Moved '+deck.backer.name+' to Main Personality as the GT Backer.');
+  }catch(e){message(e.message);renderBacker();}
+ };
+ // Older saves may include both the Backer and an ordinary copy. Let the
+ // player resolve that ambiguity without silently rewriting their decks.
+ const moves=$('backer-moves');
+ moves.replaceChildren();
+ for(const [zone,label] of [['senseiDeck','Sensei Deck'],['cards','Life Deck']]){
+  const copy=deck[zone].find(c=>c.id===deck.backer?.id);
+  if(!copy)continue;
+  const text='Remove one extra copy from '+label;
+  moves.append(button(text,text,()=>remove(zone,copy),'quiet-button'));
+ }
+ $('gt-backer-note').textContent=deck.backer?'This Backer uses no Life or Sensei Deck slot. Extra copies count normally.':options.length?'Choose one Backer for all GT Hi-Tech levels. It uses no Life or Sensei Deck slot.':'No Backers match this Main Personality and Tokui-Waza.';
 }
 function renderDeck(){
  coverArt($('builder-cover'),deck);
@@ -264,32 +333,39 @@ function renderDeck(){
  const advancement=$('deck-advancement');
  advancement.options[1].textContent=deck.sensei?.id==='shadow-dragon-234-vegeta-sensei'?'6 or 10 discards (GT)':'10 discards (GT)';
  advancement.value=deck.advancement ?? 'anger';
- const total=deckSize(deck);
+ const total=deckSize(deck),life=count(deck.cards),starting=total-life;
  $('deck-total').textContent=`${total} ${total===1?'card':'cards'}`;
- $('life-count').textContent=count(deck.cards);
- $('starting-count').textContent=total-count(deck.cards);
+ $('life-count').textContent=life;
+ $('starting-count').textContent=starting;
  const side=count(deck.senseiDeck);
  const senseiSection=$('sensei-section');
  if(senseiSection.dataset.deck!==deck.id||!Number($('sensei-count').textContent))senseiSection.open=side>0;
  senseiSection.dataset.deck=deck.id;
  $('sensei-count').textContent=side;
  $('personalities').replaceChildren(...deck.personalities.map((c,i)=>{const slot=node('div',undefined,'mp-slot');slot.append(node('span',i+1,'level-number'));slot.append(c?row(c,'personalities',i):button('Choose a personality',`Choose a level ${i+1} personality`,()=>chooseDestination('personalities',true),'row-name empty-slot'));return slot;}));
+ if(deck.backer){
+  const slot=node('div',undefined,'mp-slot mp-backer');
+  slot.append(node('span','Backer','backer-label'),row(deck.backer,'backer'));
+  $('personalities').append(slot);
+ }
  const extras=[['mastery','Mastery'],['sensei','Sensei']];
- if(deck.backer)extras.unshift(['backer','GT Backer · Excluded from total']);
  $('starting-extras').replaceChildren(...extras.map(([key,label])=>{
   const el=node('div',undefined,'extra-row');
   el.append(node('span',label,'extra-label'),deck[key]?row(deck[key],key):button(`Choose a ${key}`,`Choose a ${label}`,()=>chooseDestination(key,true),'row-name empty-slot'));
   return el;
  }));
  renderGroups('cards',$('life-list'),'Add cards from Search to start your Life Deck.');
- renderGroups('senseiDeck',$('sensei-list'),'Choose “Sensei Deck” above the collection to add cards here.');
+ renderGroups('senseiDeck',$('sensei-list'),'Open a card in Search and choose “Add to Sensei Deck”.');
  const checks=hiTechAllies(deck).map(({card,zone})=>`${card.name}: remove this Hi-Tech Personality from the ${zone==='cards'?'Life Deck':'Sensei Deck'}; it cannot be an Ally.`);
  try{gtBackers.validateDeck(deck,{required:true});}catch(e){checks.push(e.message);}
  const gatefoldError=gatefoldStackError(deck.personalities);if(gatefoldError)checks.push(gatefoldError);
  const stack=deck.personalities.filter(Boolean);
  if(new Set(stack.map(c=>c.id)).size!==stack.length)checks.push('Remove duplicate Main Personality cards: use each card only once.');
  const stackError=personalityStackError(stack);if(stackError)checks.push(stackError);
-if(deckSize(deck)<50||deckSize(deck)>deckLimit(deck))checks.push(`Deck size: ${deckSize(deck)} of 50–${deckLimit(deck)} cards, including starting cards.`);const last=deck.personalities.findLastIndex(Boolean);
+ if(total<50||total>deckLimit(deck))checks.push(`Deck size: ${total} of 50–${deckLimit(deck)} cards (${life} Life Deck + ${starting} starting cards).`);
+ const warning=senseiWarning();
+ if(warning)checks.push(warning);
+ const last=deck.personalities.findLastIndex(Boolean);
  if(last<2||deck.personalities.slice(0,last+1).some(c=>!c))checks.push('Choose consecutive Main Personality levels starting at level 1 (at least three).');
  if(deck.personalities.some((c,i)=>c?.level&&c.level!==i+1))checks.push('One or more personalities are in the wrong level slot.');
  if(!checks.length){try{checks.push(...parseDeck(exportDeck(deck)).warnings);}catch(e){checks.push(e.message);}}
@@ -298,7 +374,6 @@ if(deckSize(deck)<50||deckSize(deck)>deckLimit(deck))checks.push(`Deck size: ${d
  $('checks').replaceChildren(...(checks.length?checks:['Basic tabletop checks passed. Review card-specific restrictions.']).map(t=>node('li',t)));
 }
 for(const key of ['set','style','type']){for(const value of [...new Set(catalog.map(c=>c[key]).filter(Boolean))].sort())$(key).add(new Option(key==='type'?cardTypeLabel(value):value,value));$(key).onchange=()=>{if(key==='type')destinationType='';visible=48;browse();};}
-$('gt-backer').onchange=()=>{try{selectBacker(deck,$('gt-backer').value?{id:$('gt-backer').value}:null);changed();}catch(e){message(e.message);renderBacker();}};
 $('destination').onchange=()=>chooseDestination($('destination').value);
 $('filters').onsubmit=e=>e.preventDefault();$('query').oninput=()=>{visible=48;browse();};$('reset-filters').onclick=()=>{const destination=$('destination').value;$('filters').reset();$('destination').value=destination;destinationType='';visible=48;browse();};$('more-cards').onclick=()=>{visible+=48;browse();};
 $('deck-name').oninput=()=>{deck.name=$('deck-name').value.slice(0,70);save();library();};$('deck-name').onblur=()=>{if(!deck.name.trim()){deck.name='Untitled deck';save();library();renderDeck();}};
