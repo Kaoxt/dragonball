@@ -105,6 +105,7 @@ export function assertTokuiRestrictions(deck, tokui = deck.tokui) {
 const printedLimits = new Map(catalog.filter(card => Number.isInteger(card.limitPerDeck))
   .map(card => [card.name, card.limitPerDeck]));
 printedLimits.set('Saiyan Discovery', 1);
+printedLimits.set('Caught Off Guard Drill', 2);
 export const requiresFusion = card => card?.id === 'shadow-dragon-192-gogeta-super-saiyan-4';
 export function startsInSenseiDeck(card) {
   const current = currentCard(card);

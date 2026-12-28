@@ -1,7 +1,7 @@
-import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261227-arena-formats';
-import {cardRules,compileCard} from './card-rules.js?v=20261227-arena-formats';
+import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261228-table-fixes';
+import {cardRules,compileCard} from './card-rules.js?v=20261228-table-fixes';
 import {dragonBallKey} from './dragon-ball-effects.js';
-import {cardDamageModifiers,ballEffect,ballEffectCount,hasSwordOfTrunks,personalityPowersDisabled} from './card-effects.js?v=20261227-arena-formats';
+import {isNamedByGuard,cardDamageModifiers,ballEffect,ballEffectCount,hasSwordOfTrunks,personalityPowersDisabled} from './card-effects.js?v=20261228-table-fixes';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
 import { personalityPower, powerChart } from './personality-power.js';
@@ -185,7 +185,7 @@ const typeMatches = (text, attack) => !/physical|energy/i.test(text) || new RegE
 const passiveZones = ['mp','mastery','sensei','drills','dragonballs'];
 function passiveCards(p,g=null,seat=null) {
   const zones=g&&personalityPowersDisabled(g,seat)?passiveZones.filter(z=>z!=='mp'):passiveZones;
-  return zones.flatMap(zone => (zone==='mp'?[g?controlledPersonality(g,seat):mp(p)]:zone==='mastery'?[p.mastery]:zone==='sensei'?[p.sensei]:p.zones[zone]).filter(c=>c&&!c.faceDown&&(zone!=='mastery'||!g||activeMastery(g,seat))&&(zone!=='dragonballs'||c.ballPowerActive!==false)&&(!g||c.blankTurn!==g.turnNumber)).map(card=>({card,zone})));
+  return zones.flatMap(zone => (zone==='mp'?[g?controlledPersonality(g,seat):mp(p)]:zone==='mastery'?[p.mastery]:zone==='sensei'?[p.sensei]:p.zones[zone]).filter(c=>c&&!c.faceDown&&(zone!=='mastery'||!g||activeMastery(g,seat))&&(zone!=='dragonballs'||c.ballPowerActive!==false)&&(!g||c.blankTurn!==g.turnNumber&&!isNamedByGuard(g,c))).map(card=>({card,zone})));
 }
 export function automaticReduction(card, zone) {
   if (!card || !passiveZones.includes(zone)) return false;
@@ -221,8 +221,13 @@ export function damageTraits(g, attack) {
   const unpreventable=!!attack.unpreventable || /(?:^|\.\s+)(?:This attack cannot be stopped or prevented|(?:This )?[Dd]amage(?: from this attack)? cannot be (?:reduced or )?prevented)(?=[.;]|$)/.test(rules)
     || /CONSTANT: Damage from your attacks cannot be redirected, reduced or prevented/.test(constants);
   const unreducible=unpreventable || /CONSTANT: Damage from your attacks cannot be redirected(?:,| or) reduced/.test(constants);
-  const noEndurance=unpreventable || /Your opponent cannot use Endurance|Damage from your attacks cannot be prevented by Endurance/i.test(constants) || /(?:Your opponent|The defending player) (?:cannot|may not) use Endurance|Damage(?: from this attack)? cannot be prevented (?:by|with) Endurance/i.test(rules);
-  const banish=masteryBanishesDamage(g,attack)||hasSwordOfTrunks(g,attack,card)||/Life cards of damage from your attacks are banished|Your attacks' life damage is Banished/i.test(constants);
+  const defender=g.players[1-attack.owner],combat=g.combatId??g.turnNumber;
+  const noEndurance=unpreventable || /Your opponent cannot use Endurance|Damage from your attacks cannot be prevented by Endurance/i.test(constants)
+    || /(?:Your opponent|The defending player) (?:cannot|may not) use Endurance(?: against this attack)?[.]|Damage(?: from this attack)? cannot be prevented (?:by|with) Endurance/i.test(rules)
+    || defender.cardEffects?.noEndurance===combat
+    || defender.cardEffects?.noRedEndurance===combat && current(card)?.style==='Red';
+  const banish=masteryBanishesDamage(g,attack)||hasSwordOfTrunks(g,attack,card)||/Life cards of damage from your attacks are banished|Your attacks' life damage is Banished/i.test(constants) ||
+    card.id==='cosmic-anthology-ca23-piccolos-power-blast';
   return {unpreventable,unreducible,noEndurance,banish};
 }
 function reductionPlan(g, attack, defense) {
@@ -297,28 +302,65 @@ export function attackDamage(g, attack, defense) {
   return {...damage,notes};
 }
 
-export function enduranceValue(card, player, game=null, seat=null) {
-  if (!player.tokui || !player.mastery) return 0;
-  if ((!game || !personalityPowersDisabled(game,seat)) && /You cannot use Endurance/i.test(printedRules(mp(player)))) return 0;
+// A printed zero has a value for modifiers, unlike a card without an
+// Endurance box. Mentions of Endurance granted to other cards don't count.
+function printedEndurance(card, player, game, seat) {
   const rules=printedRules(card), raw=current(card)?.endurance ?? card?.endurance;
-  const printed=raw==null||raw===''?NaN:Number(raw);
-  // Only the printed keyword, not rules granting Endurance to other cards.
-  const keyword=rules.match(/(?:^|[.\n]\s*)Endurance\s*:?\s*(\d+|X)\b/i)?.[1];
-  const ballEndurance=game&&ballEffect(game,seat,'endurance1capture7')&&current(card)?.style&&current(card).style!=='Freestyle'&&!/Endurance/i.test(rules)&&!(printed>0);
-  if(ballEndurance)return 1;
-  let value=Number.isFinite(printed)&&printed>0?printed:Number(keyword||0);
-  if (String(raw).toUpperCase()==='X'||keyword?.toUpperCase()==='X') {
-    if (/X (?:=|is) (?:the number of )?Dragon Balls you control/i.test(rules))value=player.zones.dragonballs.length;
-    else if (/X (?:=|is) your (?:current )?anger/i.test(rules))value=player.anger;
-    else if (/X (?:=|is) your (?:Main Personality|MP)[’']s PUR\s*-\s*1/i.test(rules))value=clamp((game?personalityPur(game,seat,mp(player)):Number(mp(player).pur))-1);
+  const keyword=rules.match(/(?:^|[.\n)]\s*)Endurance\s*:?\s*([\d,]+|X)\b/i)?.[1];
+  const value=raw==null || raw==='' ? keyword : raw;
+  if (card.id==='cosmic-anthology-ca23-piccolos-power-blast' && personalityCharacter(mp(player))==='piccolo') return 3;
+  if (value==null) return null;
+  if (String(value).toUpperCase()!=='X') return Number(String(value).replaceAll(',',''));
+  if (/X (?:=|is) (?:the number of )?Dragon Balls you control/i.test(rules)) return player.zones.dragonballs.length;
+  if (/X (?:=|is) your (?:current )?anger/i.test(rules)) return player.anger;
+  if (card.id==='movie-8-broly-the-legendary-super-saiyan-011-saiyan-broly-smash')
+    return personalityCharacter(mp(player))==='broly' ? 6 : 3;
+  const pur=game?personalityPur(game,seat,mp(player)):Number(mp(player).pur);
+  if (/X (?:=|is) your (?:Main Personality|MP)[’']s PUR\s*-\s*1/i.test(rules)) return clamp(pur-1);
+  if (/X equals your MP[’']s current PUR/i.test(rules)) return clamp(pur);
+  return 0;
+}
+export function canUseEndurance(player, game, seat) {
+  if (!player.tokui || !player.mastery) return false;
+  return !!(game && personalityPowersDisabled(game,seat)) || !/You cannot use Endurance/i.test(printedRules(mp(player)));
+}
+export function enduranceValue(card, player, game=null, seat=null) {
+  if (!canUseEndurance(player,game,seat)) return 0;
+  const printed=printedEndurance(card,player,game,seat);
+  let value=printed??0;
+  if (game) {
+    const data=current(card), combat=game.combatId??game.turnNumber;
+    const effect=player.cardEffects?.endurance;
+    const active=effect?.combat===combat;
+    if (printed===null) {
+      if (active) {
+        value=effect.grant||0;
+        if (effect.physical && game.pendingAttack?.type==='physical') value=Math.max(value,effect.physical);
+      }
+      if (ballEffect(game,seat,'endurance1capture7') && data?.style && data.style!=='Freestyle') value=Math.max(value,1);
+    }
+    if (value===0 && ballEffect(game,seat,'crackedPrevention')) value=1;
+    let boost=active ? effect.boost||0 : 0;
+    for (const {card:source} of passiveCards(player,game,seat)) {
+      if (['fusion-018-red-striking-drill','shadow-dragon-024-blue-perfect-body-drill','shadow-dragon-038-haze-shenron',
+        'shadow-dragon-121-haze-shenron-polluted','shadow-dragon-122-haze-shenron-the-desecrator'].includes(source.id)) boost++;
+      if (printed!==null) continue;
+      if (source.id==='cell-games-112-vegetas-anger-drill' && ['Setup','Drill'].includes(data?.type)) value=Math.max(value,1);
+      if (source.id==='world-games-ps1-cell-the-puppet' && data?.type==='Physical Combat') value=Math.max(value,2);
+      if (!/Personality|Mastery|Sensei|Dragon Ball/.test(data?.type||'')) {
+        if (source.id==='babidi-098-gohan-energized' && /\bGohan\b/i.test(data?.name)) value=Math.max(value,3);
+        if (source.id==='capsule-corp-power-pack-2-cp30-krillin' && /\bKrillin\b/i.test(data?.name)) value=Math.max(value,2);
+      }
+    }
+    if (printed!==null || value>0) value+=boost;
   }
-  if (game && value === 0 && ballEffect(game,seat,'crackedPrevention')) return 1;
   return Number.isFinite(value)?Math.max(0,Math.floor(value)):0;
 }
-// Expanded CRD: Super Android 17 #95 can spend Endurance against energy attacks
-// without banishing the revealed card. Independent attack banishment still applies.
-export function retainsEnduranceCard(g,seat,attack) {
-  const card=mp(g.players[seat]), data=current(card);
+// Independent attack banishment still applies even under a retention power.
+export function retainsEnduranceCard(g,seat,attack,revealed) {
+  const player=g.players[seat],card=mp(player),data=current(card),combat=g.combatId??g.turnNumber;
+  if (player.cardEffects?.retainEndurance===combat ||
+      player.cardEffects?.retainSaiyanEndurance===combat && current(revealed)?.style==='Saiyan') return true;
   return attack.type==='energy' && !personalityPowersDisabled(g,seat) && !card?.faceDown && card?.blankTurn!==g.turnNumber &&
     data?.set==='Super 17 Saga' && Number(data.number)===95;
 }

@@ -1,12 +1,12 @@
 import {catalog} from './cards/catalog.js';
 import {isPersonality} from './cards/card-types.js';
 import {personalityMetadata} from './cards/personality-identity.js';
-import {requiresFusion} from './decks/eligibility.js';
+import {requiresFusion} from './decks/eligibility.js?v=20261228-table-fixes';
 
 const byId = new Map(catalog.map(card => [card.id, card]));
 export const formats = {
-  z: {name:'Z Focused', detail:'Z cards only. Draw 3 and keep 1 at the end of the turn.'},
   expanded: {name:'Expanded', detail:'Z and GT cards. Reorder the top 6, draw 3 and keep 2.'},
+  z: {name:'Z Focused', detail:'Z cards only. Draw 3 and keep 1 at the end of the turn.'},
   gt: {name:'GT Focused', detail:'GT cards only. Reorder the top 6, draw 3 and keep 2.'}
 };
 export const gtRules = format => format === 'expanded' || format === 'gt';

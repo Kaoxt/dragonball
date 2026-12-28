@@ -64,7 +64,7 @@ export function setupTablePowerChoices(send, switchSeat, imageFor) {
       query = '';
       lastView = '';
     }
-    const key = JSON.stringify([power, seat]);
+    const key = JSON.stringify([power, seat, practice]);
     if (key === lastView) return;
     lastView = key;
     panel.replaceChildren();

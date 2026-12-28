@@ -41,9 +41,9 @@ export function setupTurnConfirmation(send, current) {
     ask(game, seat, action) {
       pending = {matchId: game.matchId, version: game.version, seat, action};
       const skip = game.phase === 'Declare' && action.combat === false;
-      document.getElementById('end-turn-title').textContent = skip ? 'Pass without entering Combat?' : 'End your turn?';
+      document.getElementById('end-turn-title').textContent = skip && !game.combatSkipReason ? 'Pass without entering Combat?' : 'End your turn?';
       document.getElementById('end-turn-detail').textContent = skip
-        ? 'You can still enter Combat. Passing will finish this turn.'
+        ? game.combatSkipReason || 'You can still enter Combat. Passing will finish this turn.'
         : 'Finish this turn and let your opponent take their turn?';
       document.getElementById('end-turn-followup').textContent =
         'Arena will handle required discards and recovery, pausing for any choices, then draw for the next player.';

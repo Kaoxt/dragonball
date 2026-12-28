@@ -1,6 +1,6 @@
 # Dragon Ball production package
 
-Generated from [8c32fbd27efb09f019fa236f125a07730e09fe44](https://github.com/Kaoxt/dragonball/commit/8c32fbd27efb09f019fa236f125a07730e09fe44).
+Generated from [b4d8e32ec175b5638551bdb50209d49ce4727ee9](https://github.com/Kaoxt/dragonball/commit/b4d8e32ec175b5638551bdb50209d49ce4727ee9).
 
 Do not edit this branch directly. The source repository retains historical card assets and the approved R2 image registry. New Restored Score masters and proofs remain in the private Drive archive. See `docs/small-deployments.md` on the source branch. The private R2 bucket serves original image bytes at unchanged URLs.
 
