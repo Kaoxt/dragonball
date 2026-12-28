@@ -1,3 +1,4 @@
+import {setupPublicTables} from './arena-lobby.js?v=20261228-table-fixes';
 import {renderGatefoldDetail} from './cards/gatefold-detail.js';
 import {characterHTML, styleCharacterPortraits, powerIcon} from './arena-character.js?v=20261212-power-bar';
 import {setupMatchResults} from './arena-results.js?v=20261226-match-results';
@@ -5,24 +6,24 @@ import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20
 import {printedAlignment} from './arena-setup-rules.js?v=20261208-coin-flip';
 import {setupMatchup} from './arena-matchup.js?v=20261220-versus-names';
 import {scouterHTML} from './arena-scouter.js?v=20261226-arena-effects';
-import {setupTablePowerChoices} from './arena-powers.js?v=20261227-arena-formats';
+import {setupTablePowerChoices} from './arena-powers.js?v=20261228-table-fixes';
 import {cardViewImage, isLandscapeCard} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck, count as countCards} from './decks/store.js';
-import {formats, gtRules, validateFormat} from './arena-formats.js?v=20261227-arena-formats';
+import {formats, gtRules, validateFormat} from './arena-formats.js?v=20261228-table-fixes';
 import { practiceDeck, playtestDeck, gtPracticeDeck } from './practice-deck.js?v=20261227-arena-formats';
-import { attackPower, cardPlayPlan, defensePower, handAttackRestriction, isHandDefense } from './card-play.js?v=20261227-arena-formats';
-import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=20261227-arena-formats';
+import { attackPower, cardPlayPlan, defensePower, handAttackRestriction, isHandDefense } from './card-play.js?v=20261228-table-fixes';
+import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=20261228-table-fixes';
 import { catalog } from './cards/catalog.js';
-import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261227-arena-formats';
+import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261228-table-fixes';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion, revealPower } from './arena-play-motion.js?v=20261226-power-reveal';
-import { newGame, addPlayer, act, view, parseDeck, cardImage as gameCardImage } from './game.js?v=20261227-arena-formats';
-import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js?v=20261227-arena-formats';
+import { newGame, addPlayer, act, view, parseDeck, cardImage as gameCardImage } from './game.js?v=20261228-table-fixes';
+import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js?v=20261228-table-fixes';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261226-wide-cards';
 import { setupArenaReports } from './arena-reports.js?v=20261228-reports';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
-import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261226-defender-draw';
+import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261228-table-fixes';
 import { setupArenaAudio } from './arena-audio.js?v=20261220-notices';
 import { afterTableDraws, captureTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261226-defender-draw';
 import { setupArenaHand } from './arena-hand.js?v=20261226-wide-cards';
@@ -126,7 +127,7 @@ async function resumeTable(id) {
   $('join-form').querySelector('button').textContent = 'Join / Resume This Table';
   try {
     const res = await (window.DragonNetwork?.fetch || fetch)(`/api/room/${id}/resume`, {
-      method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: '{}'
+      method: 'POST', credentials: 'same-origin'
     });
     if (attempt !== resumeAttempt) return;
     if (res.status === 401 || res.status === 404) {
@@ -196,10 +197,10 @@ function requestComputerMove(snapshot) {
   if (document.hidden || !computerPlaying() || game !== snapshot || decisionSeat(snapshot) !== 1 || computerPausedAt === practiceGame) return;
   const source = practiceGame;
   // Load during the notice and card animation, but keep the usual response delay.
-  const ready = import('./arena-computer.js?v=20261227-arena-formats').catch(() => null);
+  const ready = import('./arena-computer.js?v=20261228-table-fixes').catch(() => null);
   computerTimer = setTimeout(async () => {
     if (game !== snapshot || !computerPlaying() || document.hidden) return;
-    if (snapshot.phase === 'Combat' && (turnNotices.showing ||
+    if (!snapshot.pendingAttack?.endurance && snapshot.phase === 'Combat' && (turnNotices.showing ||
         !$('arena-draw-layer').hidden || !$('arena-play-reveal').hidden || !$('arena-battle-layer').hidden)) {
       requestComputerMove(snapshot);
       return;
@@ -225,27 +226,35 @@ function requestComputerMove(snapshot) {
   }, 650);
 }
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) clearTimeout(computerTimer);
-  else if (computerPlaying()) {
-    const snapshot = game;
-    matchup.after(() => { if (game === snapshot) requestComputerMove(snapshot); });
-  }
+  if (document.hidden) { clearTimeout(computerTimer); return; }
+  const snapshot = game;
+  if (snapshot?.status !== 'playing') return;
+  // Hiding the table cancels pending reveals, including their draw and power-up callbacks.
+  matchup.after(() => {
+    if (document.hidden || game !== snapshot) return;
+    if (computerPlaying()) requestComputerMove(snapshot);
+    requestAutomaticStep(snapshot);
+  });
 });
-async function join(create) {
+let joining = false;
+async function join(create, listing = null, joinButton = null) {
   await window.DragonSession?.ready;
   let chosen;
-  const format=lobbyFormat(), sample=$('lobby-deck').value==='@practice';
+  if (joining || $('lobby').hidden) return;
+  const format=listing?.format || lobbyFormat(), sample=$('lobby-deck').value==='@practice';
   try {
-    chosen = selectedLobbyDeck();
+    chosen = listing && sample ? demo(format) : selectedLobbyDeck();
     if(!chosen)throw Error('Choose your deck in the lobby first.');
-    if(create)validateFormat(parseDeck(chosen),format);
+    if(create || listing)validateFormat(parseDeck(chosen),format);
   } catch (e) { return toast(e.message); }
   const name = $('name').value.trim() || 'Player'; localStorage.setItem('score-name', name);
-  let id = $('room-code').value.trim();
+  let id = listing?.id || $('room-code').value.trim();
   if (!create) { try { id = new URL(id).hash.slice(1); } catch { id = id.replace(/^#/, ''); } if (!/^[a-f0-9]{32}$/.test(id)) return toast('Paste a valid room link or 32-character code.'); }
-  const button = create ? $('create') : $('join-form').querySelector('button'); button.disabled = true;
+  const button = create ? $('create') : joinButton || $('join-form').querySelector('button');
+  button.disabled = joining = true;
+  const visibility = create ? $('table-visibility').value : undefined;
   try {
-    const res = await (window.DragonNetwork?.fetch || fetch)(create ? '/api/rooms' : `/api/room/${id}/join`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name, format:create?format:undefined }) });
+    const res = await (window.DragonNetwork?.fetch || fetch)(create ? '/api/rooms' : `/api/room/${id}/join`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name, format:create?format:undefined, visibility }) });
     const data = await res.json(); if (!res.ok) throw new Error(data.error || 'Unable to join.');
     resumeAttempt++; disconnect(); room = data.id; seat = data.seat; location.hash = room; practiceGame = null; intentional = false;
     if (!create && data.format) {
@@ -255,7 +264,7 @@ async function join(create) {
     }
     pendingLobbyLoad = chosen ? {room, deck:chosen, sent:false} : null;
     rememberTable(); connect();
-  } catch (e) { toast(e.message); } finally { button.disabled = false; }
+  } catch (e) { toast(e.message); if (listing) refreshTables(); } finally { button.disabled = joining = false; }
 }
 function connect() {
   clearTimeout(reconnectTimer); status('Connecting…'); connected = false;
@@ -299,7 +308,11 @@ function connect() {
   };
   socket.onerror = () => status('Connection interrupted');
 }
-setInterval(() => { if (socket?.readyState === WebSocket.OPEN) socket.send('ping'); }, 30000);
+setInterval(() => {
+  if (socket?.readyState !== WebSocket.OPEN) return;
+  socket.send('ping');
+  if (seat === 0 && game?.publicTable && game.players.length === 1) socket.send('listing');
+}, 30000);
 async function practice() {
   await window.DragonSession?.ready;
   // Validate before leaving the lobby; a bad saved deck must not create a broken table.
@@ -341,7 +354,7 @@ function cardHTML(c, owner, zone, onMat = false) {
   const available = !disabled && mine && game?.players[owner]?.availableCards?.includes(`${zone}:${c.uid}`) &&
     (zone !== 'hand' || !handAttackRestriction(game, c));
   const landscape = hidden ? onMat && zone === 'location' : isLandscapeCard(c);
-  const defense = mine && zone === 'hand' && !game.pendingPower && !game.players[seat].finalPhysicalUsed && game.pendingAttack?.owner !== seat ? defensePower(c, zone, game.pendingAttack) : null;
+  const defense = available && mine && zone === 'hand' && !game.pendingPower && !game.players[seat].finalPhysicalUsed && game.pendingAttack?.owner !== seat ? defensePower(c, zone, game.pendingAttack) : null;
   const response = defense?.outcome === 'blocked' ? 'Block' : defense?.outcome === 'reduced' ? 'Reduce' : '';
   const repeat = available && zone === 'combat' && game.players[owner].cardPowers?.[c.uid]?.repeats && game.attackPreviews?.[c.uid];
   const badge = response || (repeat ? 'Again' : '');
@@ -522,7 +535,7 @@ window.addEventListener('resize', () => {
 });
 function counterHTML(p, owner, name, title) { return `<div class="counter" id="arena-${name}-${owner}" title="${title}"><span>${name === 'stages' ? 'Stages' : title}</span><strong>${p[name]}</strong></div>`; }
 function setupHTML(p) {
-  if(game.status==='waiting')return `${p.loaded?(game.players.length<2?'<span role="status">Waiting for opponent</span>':''):(pendingLobbyLoad?'<span role="status">Loading selected deck…</span>':'<button type="button" id="recover-lobby-deck" class="arena-command">Choose Deck in Lobby</button>')}${seat===0?`<button class="arena-command" data-action="start" ${game.players.length<2||!game.players.every(x=>x.loaded)?'disabled':''}>Start</button>`:''}`;
+  if(game.status==='waiting')return `${p.loaded?(game.players.length<2?'<button type="button" class="arena-command" data-return-lobby>Back to Lobby</button>':''):(pendingLobbyLoad?'<span role="status">Loading selected deck…</span>':'<button type="button" id="recover-lobby-deck" class="arena-command">Choose Deck in Lobby</button>')}${seat===0?`<button class="arena-command" data-action="start" ${game.players.length<2||!game.players.every(x=>x.loaded)?'disabled':''}>Start</button>`:''}`;
   if(game.status!=='setup')return '';
   const first=game.firstPlayer;
   if(first?.method==='rps')return `<div class="first-player-choice"><button class="arena-command" data-action="flipFirst">Flip Coin</button></div>`;
@@ -556,7 +569,9 @@ function opponentHandBacks(hand) {
 }
 
 function fieldHTML(p, owner, turnOwner) {
-  if (!p) return '<section class="player-field opponent"><p>Waiting for your opponent. Copy the invite to bring them to the table.</p></section>';
+  if (!p) return `<section class="player-field opponent"><p>${game.publicTable
+    ? 'Public table · Waiting for a player to join from the lobby.'
+    : 'Waiting for your opponent. Copy the invite to bring them to the table.'}</p></section>`;
   const rating = p.power ?? personalityPower(p);
   const powerLabel = rating == null ? '—' : rating.toLocaleString('en-US');
   return `<section class="player-field ${owner !== seat ? 'opponent' : ''}" aria-label="${owner === seat ? 'Your' : 'Opponent’s'} side"><div class="player-meta">${owner !== seat ? opponentHandBacks(p.zones.hand) : ''}<div class="player-identity" title="${esc(p.name)} · ${owner === seat ? 'You' : 'Opponent'}"><span class="player-badge"${owner === turnOwner ? ' aria-current="true"' : ''}>${characterHTML(p,cardImage,{powerLabel})}<span class="badge-details"><span class="character-caption"><strong class="player-name">${esc(p.name)}</strong>${mpReadout(p,owner)}</span>${badgeStats(p,owner)}</span></span></div></div>${tableHTML(p,owner)}</section>`;
@@ -573,7 +588,9 @@ function render() {
   const p=game.players[seat], opponent=game.players[1-seat], playing=game.status==='playing';
   const bothSeats = !!practiceGame && !computerMatch();
   $('switch-seat').hidden = !bothSeats;
-  renderCombat(game, seat, bothSeats);powerChoices.render(game,seat,bothSeats);
+  const paused = computerPlaying() && computerPausedAt === practiceGame && decisionSeat(game) === 1;
+  renderCombat(game, seat, bothSeats || computerMatch() && seat === 1, paused);
+  powerChoices.render(game,seat,bothSeats || paused || computerMatch() && seat === 1);
   const preparing=['waiting','setup'].includes(game.status);
   $('setup-bar').hidden=!preparing;
 
@@ -586,10 +603,14 @@ function render() {
   let actions = '';
   if (playing) {
     if (game.pendingPower?.drawOrder) actions = '<span class="turn-auto-status">Arrange cards</span>';
+    else if (game.phase === 'Declare' && game.combatSkipReason) {
+      actions = action('Skip Combat','turnAction','data-combat="false"');
+    }
     else if (game.phase === 'Declare') actions = action('Enter Combat','turnAction','data-combat="true"') + action('Pass','turnAction','data-combat="false"');
     else if (game.phase === 'Combat') {
       actions = action('Pass','passAttack');
       const option = game.handAttackOption;
+      if (game.assaultAttackOption && !blocked) actions += action('Orange Vegeta’s Assault','assaultAttack');
       if (option && !blocked) actions += action(esc(option.label), option.final ? 'finalPhysicalAttack' : 'berserkAttack', 'aria-haspopup="dialog" aria-controls="hand-attack-picker"');
     }
     else if (game.phase === 'Draw' && automaticStepFailed !== `${game.matchId}:${game.turnNumber}:${game.version}`) actions = '<span class="turn-auto-status" role="status">Drawing cards…</span>';
@@ -638,6 +659,10 @@ function render() {
   $('search-panel').hidden=!p.searchCards;$('search-cards').innerHTML=p.searchCards?p.searchCards.map(c=>cardHTML(c,seat,'deck')).join(''):'';
   battleLog.render(game, seat); renderInspector(); renderPile(); results.render(game,seat);
   const snapshot = game, viewingSeat = seat;
+  // Endurance is a continuation of the hit. A delayed draw or reveal must
+  // never strand the computer between the reveal and its decision.
+  const endurance = !!snapshot.pendingAttack?.endurance;
+  if (endurance) requestComputerMove(snapshot);
   matchup.after(() => turnNotices.after(() => {
     const sameTable = () => game?.matchId === snapshot.matchId && seat === viewingSeat;
     if (!sameTable()) return tableEffect?.cancel?.();
@@ -654,7 +679,7 @@ function render() {
       animateBattleEffects(battle, snapshot, cardImage);
       if (game === snapshot) {
         turnNotices.presentPhase();
-        requestComputerMove(snapshot);
+        if (!endurance) requestComputerMove(snapshot);
         requestAutomaticStep(snapshot);
       }
     };
@@ -708,10 +733,11 @@ function combatAction(card, zone) {
     return {label, action:{type:'respond', choice:'card', attackVersion:attack.version, from:zone, uid:card.uid}};
   }
   if(game.phase!=='Combat'||zone==='hand'&&handAttackRestriction(game,card))return null;
+  if (game.format && !game.players[seat].availableCards.includes(`${zone}:${card.uid}`)) return null;
   const power = attackPower(card, zone);
   if (!power) return null;
   const plan = game.players[seat].cardPowers?.[card.uid], preview = game.attackPreviews?.[card.uid];
-  const label = plan?.repeats ? 'Use ' + card.name + ' again' : 'Use ' + power.label.toLowerCase();
+  const label = plan?.followUp ? 'Attack with ' + card.name : plan?.repeats ? 'Use ' + card.name + ' again' : 'Use ' + power.label.toLowerCase();
   const reason = plan?.attackReason || (plan?.repeats && !preview ? 'This attack is unavailable.' : '');
   return {label, preview, reason, action:{type:'attack', from:zone, uid:card.uid, previousUse:card.lastCombatUse || 0}};
 }
@@ -797,7 +823,9 @@ function renderInspector() {
   const plan = mine && !locked && game.status === 'playing' ? cardPlayPlan(c) : null;
   const handRestriction = zone === 'hand' ? handAttackRestriction(game,c) : '';
   const repeat = zone === 'combat' && game.players[owner].cardPowers?.[c.uid]?.repeats;
-  const quick = !repeat && !handRestriction && !game.pendingAttack && plan && (zone === 'hand' || plan.resolve && ['noncombat','combat'].includes(zone));
+  const legalPlay = !game.format || zone !== 'hand' || game.players[owner].availableCards.includes('hand:'+c.uid) ||
+    !attackPower(c,zone) && ['combat','removed','discard'].includes(plan?.to);
+  const quick = legalPlay && !repeat && !handRestriction && !game.pendingAttack && plan && (zone === 'hand' || plan.resolve && ['noncombat','combat'].includes(zone));
   const target = zone === 'hand' ? plan?.to : plan?.afterUse;
   const mastery = mine && !locked && isCurrent && !combat && !repeat ? game.players[owner].cardPowers?.[c.uid] : null;
   if (level) dialog.ariaLabel = c.name + ', Level ' + level + ' of ' + stack.length;
@@ -805,6 +833,8 @@ function renderInspector() {
   const details = showDetails ? `<span class="eyebrow">${esc(labels[zone])}${level ? ` · Level ${level}` : ''}</span><h2 id="inspect-name">${esc(hidden ? 'Face-down card' : c.name)}</h2><p class="inspect-meta">${esc(hidden ? 'Hidden card' : c.id)}${c.rested && !hidden ? ' · Used' : ''}${mine && c.faceDown ? ' · Face down' : ''}</p>` : '';
   $('inspect').hidden = false;
   $('inspect').innerHTML = `${details}
+    ${!hidden && zone === 'drills' && c.namedCard ? `<p class="inspect-meta">Named card · ${esc(c.namedCard)}</p>` : ''}
+    ${zone === 'location' ? '<p class="inspect-meta">Shared Battleground / Location</p>' : ''}
     ${combat ? `<div class="inspect-actions">${combat.preview ? `<p class="attack-damage-preview">${esc(combat.preview)}</p>` : ''}<button type="button" class="primary wide arena-play-card" data-card-action="combatPower" ${combat.reason?'disabled':''}>${esc(combat.label)}</button>${combat.reason?`<p class="fine">${esc(combat.reason)}</p>`:''}</div>` : ''}
     ${mastery ? `<div class="inspect-actions">${mastery.actions.map(power=>`<button type="button" class="primary wide" data-card-action="usePower" data-power-key="${esc(power.key)}" data-previous-use="${c.lastPowerVersion||0}" ${power.reason?`disabled title="${esc(power.reason)}"`:''}>${esc(power.label)}</button>${power.reason?`<p class="fine">${esc(power.reason)}</p>`:''}`).join('')}<p id="mastery-power-note" class="fine">${esc(mastery.reason||mastery.note)}</p>${mastery.exceptions?.length?`<details class="fine"><summary>Printed effects to resolve on the table</summary>${mastery.exceptions.map(text=>`<p>${esc(text)}</p>`).join('')}</details>`:''}</div>` : ''}
     ${zone === 'mp' ? '<div class="inspect-actions"><button type="button" class="primary" id="view-mp-levels">View All Levels</button></div>' : ''}
@@ -860,7 +890,7 @@ document.addEventListener('click', e => {
       return;
     }
     const next = action.dataset.action === 'draw3' ? {type:'draw', count:3} : {type:action.dataset.action,
-      ...(action.dataset.action === 'turnAction' ? {expectedVersion:game.version} : {}),
+      ...(['turnAction','assaultAttack'].includes(action.dataset.action) ? {expectedVersion:game.version} : {}),
       ...(action.dataset.combat !== undefined ? {combat:action.dataset.combat === 'true'} : {})};
     if (next.type === 'turnAction' && (['Discard','Rejuvenation'].includes(game.phase) || game.phase === 'Declare' && next.combat === false)) {
       turnConfirmation.ask(game, seat, next); return;
@@ -985,8 +1015,12 @@ document.addEventListener('pointerdown',e=>{
  const [owner,from,uid]=c.dataset.card.split(':');if(+owner!==seat||['mp','mastery','sensei'].includes(from))return;
  const handCard=from==='hand' && game.players[seat].zones.hand.find(card=>card.uid===uid);
  const discardId = handCard && powerChoices.discardId();
- const blockedHandPlay = handCard && !discardId && (game.players[seat].finalPhysicalUsed || handAttackRestriction(game,handCard));
- const play=!blockedHandPlay && handCard && game.status==='playing' ? discardId || cardPlayPlan(handCard) : null;
+ const plan = handCard && cardPlayPlan(handCard);
+ const needsPermission = handCard && game.format && (attackPower(handCard,from) ||
+   ['noncombat','drills','allies','location','dragonballs'].includes(plan?.to));
+ const blockedHandPlay = handCard && !discardId && (game.players[seat].finalPhysicalUsed ||
+   handAttackRestriction(game,handCard) || needsPermission && !game.players[seat].availableCards.includes('hand:'+uid));
+ const play=!blockedHandPlay && handCard && game.status==='playing' ? discardId || plan : null;
  const combat=handCard && combatAction(handCard, from);
 
  const d={key:c.dataset.card,startX:e.clientX,startY:e.clientY,card:c,pointer:e.pointerId,play,combat,discardId,
@@ -1102,6 +1136,7 @@ window.addEventListener('resize',resizeCardDrag);
 window.visualViewport?.addEventListener('resize',resizeCardDrag);
 $('room-form').onsubmit = e => { e.preventDefault(); join(true); };
 $('join-form').onsubmit = e => { e.preventDefault(); join(false); };
+const refreshTables = setupPublicTables(join);
 $('practice').onclick = practice;
 $('switch-seat').onclick = () => { if (!practiceGame) return; clearTimeout(computerTimer); computerPausedAt = null; hidePileCount(); battleLog.close(); seat = 1 - seat; selected = null; game = view(practiceGame, seat); practiceStatus(); render(); };
 $('concede').onclick = () => {

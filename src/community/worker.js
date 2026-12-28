@@ -1,6 +1,7 @@
 import { mailSchema, mailRequest } from './mail.js';
 import { uploadSchema, uploadRequest } from './uploads.js';
 import { arenaReportsSchema, arenaReportsRequest } from './arena-reports.js';
+import { arenaLobbySchema, setArenaTable, listArenaTables } from './arena-lobby.js';
 import { decksRequest } from './decks-api.js';
 import { publishOfficialDecks } from './official-decks.js';
 import { avatarRequest } from './avatar-upload.js';
@@ -19,8 +20,11 @@ export class Community extends DurableObject{
   // A failed collection import must never take the community service offline.
   try { publishOfficialDecks(this.db); } catch (error) { console.error('Official deck publication rolled back', error); }
   arenaReportsSchema(this.db);
+  arenaLobbySchema(this.db);
   mailSchema(this.db);});}
  getPublicTopic(id, news){return publicTopic(this.db,id,news);}
+ setArenaTable(id, table){setArenaTable(this.db,id,table);}
+ listArenaTables(){return listArenaTables(this.db);}
  async fetch(request){
   const u=new URL(request.url);
   if(u.pathname==='/api/mail'||u.pathname.startsWith('/api/mail/')||u.pathname==='/api/admin/mailboxes')return mailRequest(request,this.communityEnv);

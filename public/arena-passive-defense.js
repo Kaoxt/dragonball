@@ -1,7 +1,7 @@
-import {cardName, cardRules, defenseShieldRule} from './card-rules.js?v=20261227-arena-formats';
+import {cardName, cardRules, defenseShieldRule} from './card-rules.js?v=20261228-table-fixes';
 import {personalityCharacter} from './cards/personality-identity.js';
-import {setupUseCost,personalityPowersDisabled} from './card-effects.js?v=20261227-arena-formats';
-import {controlledPersonality, gainStages, moveForPower} from './table-powers.js?v=20261227-arena-formats';
+import {isNamedByGuard,setupUseCost,personalityPowersDisabled} from './card-effects.js?v=20261228-table-fixes';
+import {controlledPersonality, gainStages, moveForPower} from './table-powers.js?v=20261228-table-fixes';
 
 // Called after the defender's response and its secondary effects, before damage.
 export function passiveDefense(g, attack, traits) {
@@ -14,7 +14,7 @@ export function passiveDefense(g, attack, traits) {
   if (floating) return {stops:true, options:[{uid:floating.uid, name:floating.name, zone:'floating'}]};
   if (effects?.shieldsDisabled === combat) return null;
 
-  const active = c => c && !c.faceDown && c.blankTurn !== g.turnNumber;
+  const active = c => c && !c.faceDown && c.blankTurn !== g.turnNumber && !isNamedByGuard(g,c);
   const focusedAllowed = p.zones.drills.some(c => active(c) && c.id === 'kid-buu-021-orange-hand-clasp-drill');
   const stops = !bypass && !traits.unpreventable && (!attack.focused || focusedAllowed);
   const actor = controlledPersonality(g, seat), ally = p.zones.allies.includes(actor);

@@ -9,6 +9,7 @@ test.beforeEach(async ({page}) => {
 
 test('swiping browses the hand while holding or tapping enlarges the chosen card', async ({page,browserName}) => {
   await page.goto('/arena/');
+  await page.selectOption('#arena-format','z');
   await page.locator('#practice').click();
   await page.locator('#start-practice-match').click();
   await expect(page.locator('#arena-matchup')).toBeHidden();
@@ -64,6 +65,7 @@ test('swiping browses the hand while holding or tapping enlarges the chosen card
 test('the default board lifts the selected card slightly inside the bottom fan', async ({page}) => {
   await page.goto('/arena/');
   await expect(page.locator('html')).toHaveAttribute('data-site-variant', 'v3');
+  await page.selectOption('#arena-format','z');
   await page.locator('#practice').click();
   await page.locator('#start-practice-match').click();
   await expect(page.locator('#arena-matchup')).toBeHidden();
@@ -121,6 +123,7 @@ test('the default board lifts the selected card slightly inside the bottom fan',
 
 test('browsing the hand lifts a card without inspecting or playing it', async ({page,browserName}) => {
   await page.goto('/arena/');
+  await page.selectOption('#arena-format','z');
   await page.locator('#practice').click();
   await page.locator('#start-practice-match').click();
   await expect(page.locator('#arena-matchup')).toBeHidden();
@@ -559,4 +562,30 @@ test('Report Error previews battle events and preserves comments on retry withou
   await expect(comment).toHaveValue('');
   await dialog.getByRole('button',{name:'Cancel'}).click();
   expect(requests).toHaveLength(2);
+});
+
+test("Orange Vegeta's Assault offers a separate Drill attack on a phone",async({page})=>{
+  await page.setViewportSize({width:360,height:800});
+  await resumeHand(page,['saiyan-006-red-lunge-punch']);
+  await page.evaluate(async()=>{
+    const {catalog}=await import('/cards/catalog.js');
+    const key='score-arena-session-v1', saved=JSON.parse(sessionStorage.getItem(key));
+    const g=saved.game,p=g.players[0];
+    g.format='expanded';p.cardEffects={assaultCombat:g.combatId??g.turnNumber};
+    p.zones.drills=[{...catalog.find(c=>c.id==='frieza-072-black-energy-stamina-drill'),uid:crypto.randomUUID()}];
+    sessionStorage.setItem(key,JSON.stringify(saved));
+  });
+  await page.reload();
+  const assault=page.locator('[data-action=assaultAttack]');
+  await expect(assault).toBeVisible();
+  await expect(page.locator('#turn-bar .turn-commands button')).toHaveCount(3);
+  expect(await assault.evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);
+  await assault.click();
+  await expect(page.locator('#power-response')).toContainText('Discard one of your Drills');
+  await page.locator('#power-response label').first().click();
+  await page.locator('#power-response button[type=submit]').click();
+  await expect(page.locator('#combat-response-name')).toHaveText("Orange Vegeta's Assault");
+  const saved=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game);
+  expect(saved.players[0].zones.drills).toHaveLength(0);
+  expect(saved.pendingAttack.damage).toBe('AT +3 stages');
 });

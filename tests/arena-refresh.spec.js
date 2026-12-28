@@ -1,7 +1,45 @@
 import { test, expect } from '@playwright/test';
+import {newGame, addPlayer, act} from '../public/game.js';
+import {practiceDeck} from '../public/practice-deck.js';
+
+test('returning during a turn-start Drill reveal restores the human Expanded draw exactly once', async ({page}) => {
+  const game = newGame('expanded');
+  addPlayer(game,'a','Player');
+  addPlayer(game,'b','Computer');
+  for(const seat of [0,1]) act(game,seat,{type:'load',deck:practiceDeck(!!seat)});
+  act(game,0,{type:'start'});
+  for(const seat of [0,1]) act(game,seat,{type:'ready'});
+  Object.assign(game,{computerSeat:1,turn:1,turnNumber:4,phase:'Rejuvenation',combatDeclared:true});
+  game.players[0].zones.drills.push({id:'kid-buu-025-red-kaio-ken-drill',name:'Red Kaio-Ken Drill',uid:'kaioken'});
+  const computer = game.players[1].zones;
+  computer.discard.push(...computer.deck.splice(0,4));
+  await page.addInitScript(game => {
+    sessionStorage.setItem('score-arena-session-v1',JSON.stringify({kind:'practice',version:1,seat:0,game}));
+  },game);
+  await page.goto('/arena/');
+  // Interrupt the reveal before its completion callback advances the draw.
+  const reveal = page.locator('#arena-play-reveal[data-power=trigger]:visible');
+  const title = await reveal.evaluate(el => {
+    const name = el.querySelector('#arena-play-reveal-name').textContent;
+    Object.defineProperty(document,'hidden',{value:true,configurable:true});
+    document.dispatchEvent(new Event('visibilitychange'));
+    delete document.hidden;
+    document.dispatchEvent(new Event('visibilitychange'));
+    return name;
+  });
+  expect(title).toBe('Red Kaio-Ken Drill');
+  await expect(page.locator('.draw-order button')).toHaveCount(6);
+  await page.getByRole('button',{name:'Draw 3'}).click();
+  await expect(page.locator('#turn-bar .phase-name')).toHaveText('Planning');
+  await expect(page.locator('#hand .card')).toHaveCount(3);
+  const saved = await page.evaluate(() => JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game);
+  expect(saved.players[1].zones.removed).toHaveLength(3);
+  expect(saved.players[0].zones.deck).toHaveLength(game.players[0].zones.deck.length-3);
+});
 
 test('practice refresh retains the current hand, deck count, counters and turn; confirmed concession returns to the lobby', async ({page}) => {
   await page.goto('/arena/');
+  await page.selectOption('#arena-format','z');
   await page.getByRole('button', {name:'Playtest', exact:true}).click();
   await page.getByRole('button', {name:'Start', exact:true}).click();
   await expect(page.locator('#arena-matchup')).toBeHidden();
@@ -43,6 +81,7 @@ test('practice refresh retains the current hand, deck count, counters and turn; 
 test('Playtest computer blocks, responds with an attack and waits for the player through refresh', async ({page}) => {
   await page.emulateMedia({reducedMotion:'reduce'});
   await page.goto('/arena/');
+  await page.selectOption('#arena-format','z');
   await page.getByRole('button',{name:'Playtest',exact:true}).click();
   // Fix only the opening shuffle so the same real deck always offers the
   // defender a matching block and an affordable counterattack.

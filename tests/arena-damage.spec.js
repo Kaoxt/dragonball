@@ -75,3 +75,53 @@ for (const viewport of [{width:390,height:844},{width:1120,height:840}]) {
   } finally {await page.close();}
  });
 }
+
+for (const mode of ['banish', 'keep', 'computer']) {
+ test(`Orange Stare Down reveals Orange Vegeta's Assault and resumes after Endurance · ${mode}`, async ({page})=>{
+  const errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  await page.setViewportSize(mode==='banish'?{width:320,height:640}:{width:800,height:1060});
+  await page.goto('/arena/');
+  await page.evaluate(async mode=>{
+    const {newGame,addPlayer,act}=await import('/game.js');
+    const {practiceDeck}=await import('/practice-deck.js');
+    const {catalog}=await import('/cards/catalog.js');
+    const g=newGame('z'); addPlayer(g,'a','Attacker');addPlayer(g,'b',mode==='computer'?'Computer':'Defender');
+    for(let i=0;i<2;i++)act(g,i,{type:'load',deck:practiceDeck(!!i)});
+    act(g,0,{type:'start'});act(g,0,{type:'ready'});act(g,1,{type:'ready'});
+    g.phase='Combat';g.turn=g.combatActor=0;
+    if(mode==='computer')g.computerSeat=1;
+    const card=id=>({...catalog.find(c=>c.id===id),uid:crypto.randomUUID()});
+    for(const p of g.players){p.sensei=null;p.zones.hand=[];p.stages=10;}
+    g.players[1].tokui='Red';
+    const attack=card('android-070-orange-stare-down');
+    g.players[0].zones.hand=[attack];
+    g.players[1].zones.deck=[card('kid-buu-065-orange-vegeta-s-assault'),...Array.from({length:20},()=>card('saiyan-006-red-lunge-punch'))];
+    act(g,0,{type:'attack',from:'hand',uid:attack.uid});
+    if(mode!=='banish')act(g,1,{type:'respond',attackVersion:g.pendingAttack.version,choice:'take'});
+    sessionStorage.setItem('score-arena-session-v1',JSON.stringify({kind:'practice',game:g,seat:mode==='banish'?1:0,version:1}));
+  },mode);
+  await page.reload();
+  if(mode==='banish') await page.locator('#take-hit').click();
+  if(mode==='keep'){
+    await expect(page.locator('#combat-response-note')).toHaveText('Defender decides whether to use Endurance.');
+    await expect(page.locator('#combat-defender-actions')).toBeHidden();
+    await page.locator('#combat-switch-seat').click();
+  }
+  if(mode!=='computer'){
+    await expect(page.locator('#combat-response-name')).toHaveText('Orange Stare Down');
+    await expect(page.locator('#combat-response-detail')).toHaveText("Orange Vegeta's Assault · Endurance 3 · 3 life cards remaining");
+    await expect(page.locator('#use-endurance')).toHaveText('Banish · Prevent 3');
+    for (const id of ['use-endurance','skip-endurance']) await expect(page.locator('#'+id)).toBeInViewport({ratio:.99});
+    await page.locator(mode==='banish'?'#use-endurance':'#skip-endurance').click();
+  }
+  const outcome=()=>page.evaluate(()=>{
+    const g=JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game;
+    const zones=g.players[1].zones;
+    return [!!g.pendingAttack,g.lastDamage?.prevented,g.lastDamage?.life,zones.removed.some(c=>c.id==='kid-buu-065-orange-vegeta-s-assault')];
+  });
+  await expect.poll(outcome).toEqual(mode==='keep'?[false,0,4,false]:[false,3,1,true]);
+  await expect(page.locator('#combat-response')).toBeHidden();
+  expect(errors).toEqual([]);
+ });
+}

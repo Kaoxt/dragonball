@@ -29,7 +29,7 @@ for(const width of [390,1440])test(`only the current navigation link is underlin
 for(const viewport of [{width:320,height:740},{width:390,height:844},{width:440,height:858},{width:844,height:390},{width:1440,height:900}])
 test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,async({page},testInfo)=>{
   await page.setViewportSize(viewport);
-  await page.goto('/arena/');await page.locator('#practice').click();
+  await page.goto('/arena/');await page.selectOption('#arena-format','z');await page.locator('#practice').click();
   await page.clock.install({time:new Date('2026-12-09T11:59:00Z')});await page.clock.pauseAt(new Date('2026-12-09T12:00:00Z'));
   await page.locator('#start-practice-match').click();await page.clock.runFor(700);
   const intro=page.locator('#arena-matchup');await expect(intro).toBeVisible();
@@ -152,6 +152,7 @@ test('level arrows browse either MP stack outside the card without changing the 
 // Activate the focused button and wait for the saved table before inspecting it.
 async function openPracticeTable(page) {
   await page.goto('/arena/');
+  await page.selectOption('#arena-format','z');
   await page.locator('#practice').press('Enter');
   await expect(page.locator('#start-practice-match')).toBeVisible();
 }
@@ -337,7 +338,7 @@ test('desktop hover, fine wheel, keyboard and large hands stay responsive withou
 for(const viewport of [{width:320,height:740},{width:390,height:844},{width:844,height:390},{width:1440,height:900}])
 test(`deliberate play target, compact log and controls at ${viewport.width}px`,async({page},testInfo)=>{
   await page.setViewportSize(viewport);await page.emulateMedia({reducedMotion:'reduce'});
-  await page.goto('/arena/');await page.locator('#practice').press('Enter');await page.locator('#start-practice-match').click();await expect(page.locator('#arena-matchup')).toBeHidden();
+  await page.goto('/arena/');await page.selectOption('#arena-format','z');await page.locator('#practice').press('Enter');await page.locator('#start-practice-match').click();await expect(page.locator('#arena-matchup')).toBeHidden();
   await expect(page.locator('#hand .card')).toHaveCount(3);
   await expect(page.locator('#turn-bar')).toContainText('Planning');
   await page.evaluate(async()=>{
@@ -479,6 +480,7 @@ test('Playtest loads two independent My Decks and keeps the computer deck throug
   opponent.cards[0].qty=2;
   await page.route('**/api/decks',r=>r.fulfill({json:{data:{active:'mine',decks:[mine,opponent]}}}));
   await page.goto('/arena/');
+  await page.selectOption('#arena-format','z');
   const own=page.locator('#lobby-deck'),cpu=page.getByRole('combobox',{name:'Computer deck',exact:true});
   await expect(cpu).toHaveValue('@practice');
   await own.selectOption('mine');
@@ -545,6 +547,7 @@ test('lobby selects a saved deck before setup; table tools stay outside the batt
   });
   await page.reload();
   await expect(page.locator('#lobby-deck option[value=test]')).toHaveText('Vegeta Test Deck');
+  await page.selectOption('#arena-format','z');
   await page.locator('#lobby-deck').selectOption('test');
   await expect(page.locator('#lobby-deck-status')).toHaveText('Selected: Vegeta Test Deck');
   await page.locator('#practice').click();
@@ -638,7 +641,7 @@ test('Expanded draw on a phone lets the player inspect and swap cards before dra
   await page.setViewportSize({width:320,height:568});
   await page.emulateMedia({reducedMotion:'reduce'});
   await page.goto('/arena/');
-  await page.selectOption('#arena-format','expanded');
+  await expect(page.locator('#arena-format')).toHaveValue('expanded');
   await page.locator('#practice').click();
   await expect(page.locator('.setup-format')).toHaveText('Expanded');
   await page.locator('#start-practice-match').click();
@@ -661,4 +664,35 @@ test('Expanded draw on a phone lets the player inspect and swap cards before dra
   [deck[0],deck[4]]=[deck[4],deck[0]];
   expect(after.hand.map(c=>c.uid)).toEqual(deck.slice(0,3));
   expect(after.deck.map(c=>c.uid)).toEqual(deck.slice(3));
+});
+
+for(const width of [360,1280])test(`public table list follows the host format and respects visibility at ${width}px`,async({page},info)=>{
+  await page.setViewportSize({width,height:900});
+  const id='1'.repeat(32), host='<i>Player</i>';
+  const tables=[{id,host,format:'gt'}];
+  await page.route('**/api/rooms',route=>route.fulfill({json:{tables}}));
+  await page.route('**/api/room/*/join',route=>route.fulfill({status:409,json:{error:'Table already filled.'}}));
+  await page.goto('/arena/');
+  await expect(page.locator('#arena-format')).toHaveValue('expanded');
+  await expect(page.locator('#arena-format option')).toHaveText(['Expanded','Z Focused','GT Focused']);
+  await expect(page.locator('#table-visibility')).toHaveValue('public');
+  await expect(page.locator('#create-label')).toHaveText('Create Public Table');
+  await expect(page.locator('#open-tables li strong')).toHaveText(host);
+  await expect(page.locator('#open-tables li span')).toHaveText('GT Focused');
+  await expect(page.locator('#open-tables i')).toHaveCount(0);
+  const panel=page.locator('#public-tables');
+  await panel.scrollIntoViewIfNeeded();
+  await panel.screenshot({path:info.outputPath('public-lobby.png')});
+  expect(await panel.evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);
+  await page.selectOption('#table-visibility','private');
+  await expect(page.locator('#create-label')).toHaveText('Create Private Table');
+  tables.length=0;
+  const joining=page.waitForRequest('**/api/room/'+id+'/join');
+  await page.locator('#open-tables button').click();
+  expect((await joining).method()).toBe('POST');
+  await expect(page.locator('#toast')).toHaveText('Table already filled.');
+  await expect(page.locator('#tables-status')).toContainText('No open tables');
+  tables.push({id,host,format:'expanded'});
+  await page.locator('#tables-refresh').click();
+  await expect(page.locator('#open-tables li span')).toHaveText('Expanded');
 });

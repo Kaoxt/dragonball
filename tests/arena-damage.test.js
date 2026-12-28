@@ -736,3 +736,200 @@ test('manual damage still spends a bypassed shield and advances past the locked 
   assert.equal(g.combatActor,1);
   assert.equal(g.combatPasses,1);
 });
+
+test('Every positive or variable printed Endurance card offers a usable choice after reload',()=>{
+ const seed=table(),defender=seed.players[1];
+ seed.format='expanded';
+ defender.anger=3;
+ defender.personalities[0].pur=4;
+ defender.tokui='Red';
+ defender.zones.dragonballs=[copy('saiyan-015-earth-dragon-ball-1'),copy('cell-039-dende-dragon-ball-1')];
+ // Use a small, deterministic deck and re-use the same attack declaration.
+ defender.zones.deck=defender.zones.deck.slice(0,6).map(({id,uid})=>({id,uid}));
+ seed.players[0].zones.deck=seed.players[0].zones.deck.slice(0,6).map(({id,uid})=>({id,uid}));
+ seed.players[0].tokui='';
+ attack(seed,'android-070-orange-stare-down');
+ delete seed.undo;
+ let count=0;
+ for(const card of catalog){
+  const raw=card.endurance||printedRules(card).match(/(?:^|[.\n)]\s*)Endurance\s*:?\s*([\d,]+|X)\b/i)?.[1];
+  if(raw!=='X'&&!(Number(String(raw).replaceAll(',',''))>0))continue;
+  const g=structuredClone(seed);
+  g.players[1].zones.deck.unshift({id:card.id,uid:'revealed'});
+  act(g,1,reply(g,'take'));
+  assert.ok(g.pendingAttack?.endurance?.value>0,card.id);
+  const [answer]=computerActions(view(g,1),1);
+  assert.equal(answer?.choice,'endurance',card.id);
+  const saved=JSON.stringify(g);
+  for(const choice of ['endurance','skipEndurance']){
+   const restored=JSON.parse(saved);
+   act(restored,1,{...answer,choice});
+   assert.equal(restored.pendingAttack,undefined,card.id);
+   const prevented=choice==='endurance'?Math.min(g.pendingAttack.endurance.value,3):0;
+   assert.equal(restored.lastDamage.prevented,prevented,card.id);
+   assert.equal(restored.lastDamage.life,4-prevented,card.id);
+   assert.ok(restored.players[1].zones[prevented?'removed':'discard'].some(c=>c.uid==='revealed'),card.id);
+  }
+  count++;
+ }
+ assert.ok(count>750);
+});
+test('Endurance values track Broly, Piccolo and live PUR, including bonuses and disabled grants',()=>{
+ const g=table(),p=g.players[1];p.tokui='Red';
+ const broly=copy('movie-8-broly-the-legendary-super-saiyan-011-saiyan-broly-smash');
+ const blast=copy('cosmic-anthology-ca23-piccolos-power-blast');
+ const wish=copy('shadow-dragon-gki2-your-wish-has-been-granted');
+ const value=card=>enduranceValue(card,p,g,1);
+ assert.equal(value(broly),3);assert.equal(value(blast),0);
+ p.personalities[0]=copy('movie-8-broly-the-legendary-super-saiyan-001-broly');
+ assert.equal(value(broly),6);
+ p.personalities[0]=copy('saiyan-161-piccolo');
+ p.personalities[0].pur=4;
+ assert.equal(value(blast),3);assert.equal(value(wish),4);
+ p.mastery=copy('shadow-dragon-177-blue-amplified-mastery');
+ assert.equal(value(wish),7);
+ const drill=copy('cell-games-112-vegetas-anger-drill'),setup=copy('frieza-013-empowerment');
+ p.zones.drills=[drill];
+ assert.equal(value(setup),1);
+ drill.faceDown=true;
+ assert.equal(value(setup),0);
+ p.zones.drills=[copy('fusion-018-red-striking-drill')];
+ assert.equal(value(setup),0);
+ assert.equal(value(blast),4);
+ assert.equal(value(copy('baby-007-red-ducking-coverage')),1);
+});
+test('Android 17 delays Endurance only for the first two life cards and later choices advance',()=>{
+ const g=table(),[p,q]=g.players;
+ q.tokui='Red';
+ p.personalities[0]=copy('super-17-001-android-17');
+ q.zones.deck.unshift(...Array.from({length:5},()=>copy('cell-games-034-black-double-attack-drill')));
+ act(g,0,{type:'attack',from:'mp',uid:p.personalities[0].uid});
+ assert.ok(!g.pendingPower);
+ act(g,1,reply(g,'take'));
+ assert.equal(g.pendingAttack.resolution.dealt,3);
+ const first=reply(g,'skipEndurance');act(g,1,first);
+ assert.equal(g.pendingAttack.resolution.dealt,4);
+ assert.throws(()=>act(g,1,first),/no longer/);
+ act(g,1,reply(g,'endurance'));
+ act(g,1,reply(g,'endurance'));
+ assert.equal(g.lastDamage.life,5);
+ assert.equal(g.lastDamage.prevented,3);
+});
+test('Tien’s Surprise Technique has a usable reveal effect at Endurance 0 only for Tien',()=>{
+ const g=table(),[p,q]=g.players;
+ q.tokui='Red';q.personalities[0]=copy('saiyan-082-tien');
+ const technique=copy('fusion-024-tien-s-surprise-technique');
+ q.zones.deck.unshift(technique);
+ attack(g,'android-070-orange-stare-down');
+ act(g,1,reply(g,'take'));
+ assert.ok(g.pendingAttack.endurance.tien);
+ assert.equal(g.pendingAttack.endurance.value,0);
+ act(g,1,reply(g,'endurance'));
+ assert.equal(p.zones.deck.length,28);
+ assert.ok(q.zones.hand.some(c=>c.id===technique.id));
+ assert.equal(g.lastDamage.life,4);
+});
+test('Saiyan Aegis allows a later Endurance choice to keep its card for this Combat only',()=>{
+ const g=table(),q=g.players[1];q.tokui='Red';g.combatId=1;
+ attack(g,'android-070-orange-stare-down');
+ defend(g,'shadow-dragon-156-saiyan-aegis');
+ assert.ok(!g.pendingAttack&&!g.pendingPower);
+ for(const combat of [1,2]){
+  g.combatId=combat;g.combatActor=0;g.players[0].stages=6;
+  const c=copy('kid-buu-065-orange-vegeta-s-assault');
+  q.zones.deck.unshift(c);
+  attack(g,'android-070-orange-stare-down');act(g,1,reply(g,'take'));
+  assert.equal(g.pendingAttack.endurance.retain,combat===1);
+  act(g,1,reply(g,'endurance'));
+  assert.ok(q.zones[combat===1?'discard':'removed'].some(x=>x.uid===c.uid));
+ }
+});
+
+for (const mandatory of [true,false]) {
+ const id=mandatory?'trunks-070-orange-resistance':'world-games-081-orange-close-call';
+ test(lookup(id).name+' can only attack after blocking and allows Endurance on the return hit',()=>{
+  for(const pass of [true,false]){
+   const g=table(),[p,q]=g.players;
+   Object.assign(g,{format:'expanded',combatActor:0,combatSequence:0,combatId:1,turn:0});
+   q.tokui='Orange';p.tokui='Black';
+   const block=copy(id),other=copy('saiyan-006-red-lunge-punch');
+   q.zones.hand=[block,other];
+   p.zones.deck.unshift(copy('kid-buu-065-orange-vegeta-s-assault'));
+   attack(g,mandatory?'frieza-005-red-energy-disk':'saiyan-006-red-lunge-punch');
+   act(g,1,reply(g,'card',{from:'hand',uid:block.uid}));
+   assert.ok(!g.pendingPower&&!g.pendingAttack);
+   assert.equal(g.combatActor,1);
+   const legal=view(g,1).players[1].availableCards;
+   assert.ok(legal.includes('combat:'+block.uid));
+   assert.equal(legal.includes('hand:'+other.uid),!mandatory);
+   if(mandatory)assert.throws(()=>act(g,1,{type:'attack',from:'hand',uid:other.uid}),/Resistance or pass/);
+   if(pass)act(g,1,{type:'passAttack'});
+   else {
+    p.stages=0;
+    act(g,1,{type:'attack',from:'combat',uid:block.uid});
+    assert.equal(g.pendingAttack.cardId,id);
+    if(mandatory)assert.equal(q.stages,3);
+    act(g,0,reply(g,'take'));
+    assert.ok(g.pendingAttack?.endurance);
+    act(g,0,reply(g,'endurance'));
+    assert.equal(g.lastDamage.life,1);
+   }
+   assert.ok(!g.pendingPower&&!g.pendingAttack);
+   assert.ok(q.zones.discard.some(c=>c.uid===block.uid));
+   assert.ok(!q.zones.combat.some(c=>c.uid===block.uid));
+   assert.ok(!q.cardEffects.blockAttack);
+  }
+ });
+}
+test('Orange Close Call has no follow-up against a non-Black Tokui-Waza',()=>{
+ const g=table();
+ g.players[0].tokui='Red';g.players[1].tokui='Orange';
+ attack(g,'saiyan-006-red-lunge-punch');
+ const c=defend(g,'world-games-081-orange-close-call');
+ assert.ok(g.players[1].zones.discard.some(x=>x.uid===c.uid));
+ assert.ok(!g.pendingPower);
+});
+test('Blue Weaving grants Endurance only against physical damage, unlike Ki-Charged Palm Block',()=>{
+ for (const [block,physical,energy] of [['fusion-048-blue-weaving',3,0],['collectors-club-cc9-ki-charged-palm-block',2,2]]) {
+  const g=table(),q=g.players[1];q.tokui='Blue';g.combatId=1;
+  attack(g,'saiyan-006-red-lunge-punch');
+  defend(g,block);
+  assert.ok(!g.pendingAttack&&!g.pendingPower);
+  for(const [id,value] of [['android-070-orange-stare-down',energy],['saiyan-006-red-lunge-punch',physical]]){
+   g.combatActor=0;q.stages=0;g.players[0].stages=6;
+   attack(g,id);act(g,1,reply(g,'take'));
+   assert.equal(g.pendingAttack?.endurance?.value||0,value,block+' against '+id);
+   while(g.pendingAttack?.endurance)act(g,1,reply(g,'endurance'));
+   assert.ok(!g.pendingAttack&&!g.pendingPower);
+  }
+ }
+});
+test('Orange Right Punch only suppresses Endurance when Namek Dragon Ball 5 or 6 is on the table',()=>{
+ for (const ball of [null,'trunks-136-namek-dragon-ball-5','trunks-113-namek-dragon-ball-6']) {
+  const g=table(),q=g.players[1];q.tokui='Red';q.stages=0;
+  if(ball)g.players[0].zones.dragonballs=[copy(ball)];
+  q.zones.deck.unshift(copy('kid-buu-065-orange-vegeta-s-assault'));
+  attack(g,'babidi-020-orange-right-punch');act(g,1,reply(g,'take'));
+  assert.equal(!!g.pendingAttack?.endurance,!ball);
+  if(!ball)act(g,1,reply(g,'endurance'));
+  assert.ok(!g.pendingPower&&!g.pendingAttack);
+ }
+});
+test('Baby Vegeta limits Endurance to two uses only after paying the discard',()=>{
+ for (const pay of [true,false]) {
+  const g=table(),[p,q]=g.players;q.tokui='Red';q.stages=0;
+  p.personalities[0]=copy('baby-259-baby-vegeta');
+  p.zones.hand=[copy('saiyan-006-red-lunge-punch')];
+  q.zones.deck=Array.from({length:30},()=>copy('cell-games-034-black-double-attack-drill'));
+  act(g,0,{type:'attack',from:'mp',uid:p.personalities[0].uid});
+  const choose=value=>act(g,0,{type:'powerChoice',id:g.pendingPower.id,values:[value]});
+  choose(pay?'yes':'no');
+  if(pay&&g.pendingPower)choose(view(g,0).pendingPower.options[0].value);
+  assert.equal(p.zones.hand.length,pay?0:1);
+  act(g,1,reply(g,'take'));
+  let uses=0;
+  while(g.pendingAttack?.endurance){act(g,1,reply(g,'endurance'));uses++;}
+  assert.ok(!g.pendingPower&&!g.pendingAttack);
+  assert.ok(pay?uses===2:uses>2,'Endurance choices: '+uses);
+ }
+});

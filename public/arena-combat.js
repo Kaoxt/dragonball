@@ -1,6 +1,6 @@
-import { combatCardName, combatCardsIn, combatZones, defensePower } from './card-play.js?v=20261227-arena-formats';
+import { combatCardName, combatCardsIn, combatZones, defensePower } from './card-play.js?v=20261228-table-fixes';
 
-import { damageLabel } from './attack-damage.js?v=20261227-arena-formats';
+import { damageLabel } from './attack-damage.js?v=20261228-table-fixes';
 
 const $ = id => document.getElementById(id);
 const zones = {hand:'Hand', mp:'Main Personality', mastery:'Mastery', noncombat:'Setup', drills:'Drill', allies:'Ally', combat:'In play'};
@@ -137,7 +137,7 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
   $('defense-close').onclick = () => picker.close();
   $('combat-switch-seat').onclick = switchSeat;
 
-  return (game, seat, practice) => {
+  return (game, seat, practice, paused = false) => {
     const attack = game?.pendingPower?null:game?.pendingAttack;
     const newChoice = current?.version !== attack?.version || defending !== (attack?.owner === 1-seat);
     if (newChoice || !attack) {
@@ -146,6 +146,7 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     }
     current = attack; defending = attack?.owner === 1-seat;
     tray.hidden = !attack;
+    tray.toggleAttribute('data-endurance', !!attack?.endurance);
     tray.toggleAttribute('data-defending', !!attack && defending);
     if (!attack) {
       art.removeAttribute('src');
@@ -157,7 +158,7 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
       const source = attack.zone === 'rule'
         ? attacker.zones.allies.find(c => c.uid === attack.performerUid) || attacker.personalities[attacker.level-1]
         : combatCardsIn(attacker, attack.zone).find(c => c.uid === attack.uid);
-      const image = imageFor(source || {id:attack.cardId});
+      const image = imageFor(attack.endurance || source || {id:attack.cardId});
       art.hidden = !image;
       if (image) art.src = image;
       else art.removeAttribute('src');
@@ -166,7 +167,11 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     }
     player = game.players[seat];
     const playerName = game.players[1-seat].name;
-    const heading = defending ? playerName + ' attacked' : 'Waiting for ' + playerName;
+    const reveal = attack.endurance;
+    const banish = reveal && reveal.zone !== 'removed' && !reveal.retain && !reveal.tien;
+    const prevent = reveal?.preventAll ? attack.resolution.remaining : Math.min(reveal?.value||0,attack.resolution?.remaining||0);
+    const heading = defending ? reveal ? 'Your Endurance choice' : playerName + ' attacked'
+      : paused ? 'Computer needs a decision' : 'Waiting for ' + playerName;
     const estimate = attack.damageEstimate;
     const label = attack.from === 'rule' ? 'If unblocked' : attack.label;
     const description = attack.resolution
@@ -175,7 +180,11 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
       : label + (estimate && !estimate.reason ? ' · ' + damageLabel(estimate) : attack.damage ? ' · ' + attack.damage : '');
     $('combat-response-detail').textContent = description;
     const detail = estimate?.reason || (estimate?.notes?.length ? 'Automatic: ' + estimate.notes.join(' · ') : '');
-    $('combat-response-note').textContent = attack.resolution ? (attack.endurance?.zone === 'removed' ? 'This card is already banished. Choose whether to use its Endurance.' : attack.endurance?.retain ? 'Use this card’s Endurance without banishing it, or continue damage.' : 'Banish this revealed card to prevent damage, or keep it in your discard pile.')
+    $('combat-response-note').textContent = !defending
+      ? reveal ? playerName + ' decides whether to use Endurance.' : playerName + ' may respond to the attack.'
+      : reveal?.tien ? (reveal.zone==='removed'?'This card is banished.':'Return this card to your hand.') + ' Your opponent discards the top two Life Deck cards if you use Endurance.'
+      : reveal ? (banish ? 'Banish the revealed card to prevent damage, or keep it in your discard pile.'
+        : reveal.zone === 'removed' ? 'This card is already banished. You can still use its Endurance.' : 'You can use Endurance without banishing this card.')
       : player.finalPhysicalUsed && defending ? 'You can’t defend after a Final Physical Attack. Endurance and existing effects still apply. ' + detail
       : detail || (attack.passiveStop ? 'Continue to resolve the effect.' : 'Choose a block or take the hit. Damage resolves automatically.');
     $('choose-defense').hidden = !!attack.resolution || !!player.finalPhysicalUsed;
@@ -184,14 +193,13 @@ export function setupCombatResponse(send, switchSeat, imageFor) {
     $('use-endurance').hidden = !attack.resolution;
     $('skip-endurance').hidden = !attack.resolution;
     $('skip-endurance').textContent = attack.endurance?.zone === 'removed' || attack.endurance?.retain ? 'Continue Damage' : 'Keep in Discard';
-    $('use-endurance').textContent = `Use Endurance ${attack.endurance?.value || ''}`;
-    if (newChoice) {
-      $('combat-response-status').textContent = heading;
-      $('combat-response-name').textContent = attack.name;
-      $('combat-response-detail').textContent = description;
-    }
+    $('use-endurance').textContent = banish ? `Banish · Prevent ${prevent}`
+      : reveal?.tien ? 'Use Endurance' : `Use Endurance · Prevent ${prevent}`;
+    $('combat-response-status').textContent = heading;
+    $('combat-response-name').textContent = attack.name;
     $('combat-defender-actions').hidden = !defending;
-    $('combat-switch-seat').hidden = !practice || defending;
+    $('combat-switch-seat').hidden = !(practice || paused) || defending;
+    $('combat-switch-seat').textContent = paused ? 'Resolve for Computer' : 'Switch to Defender';
     $('defense-against').textContent = attack.name + ' · ' + description;
     if (picker.open) renderOptions();
   };

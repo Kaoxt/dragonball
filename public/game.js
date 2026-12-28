@@ -1,15 +1,15 @@
-import {formats,gtRules,validateFormat} from './arena-formats.js?v=20261227-arena-formats';
-import {availableCards, combatDefense} from './arena-availability.js?v=20261227-arena-formats';
-import {passiveDefense, consumePassiveDefense} from './arena-passive-defense.js?v=20261227-arena-formats';
+import {formats,gtRules,validateFormat} from './arena-formats.js?v=20261228-table-fixes';
+import {availableCards, cardCostReason, combatDefense} from './arena-availability.js?v=20261228-table-fixes';
+import {passiveDefense, consumePassiveDefense} from './arena-passive-defense.js?v=20261228-table-fixes';
 import {alignmentOptions, deckAlignment, prepareStartingPersonality, firstPlayerRule, publicFirstPlayer} from './arena-setup-rules.js?v=20261208-coin-flip';
 import {arenaAvatar} from './arena-identity.js';
-import {cardRules,compileCard} from './card-rules.js?v=20261227-arena-formats';
-import {attackPhasePlacement,canPlaceInAttackPhase,useAttackPhasePlacement,cardPowerPlan,activateCardPower,validateCardUse,validateCardPlacement,markCardUse,queueCardEffects,queueWestKaiDefense,dragonBallPlayed,cardPhaseTriggers,cardEndTurnPowers, cardHandLimit,queuePassiveTriggers,revealedHand,afterDefenderDraw,checkAttachments} from './card-effects.js?v=20261227-arena-formats';
-import {personalityPur, activateTablePower, powerPlan, choose, cardOptions, takePowerChoice, resolvePowerChoice, publicPowerChoice, drainPowers, activeMastery, activeSensei, discardDestination, protectedDrills, beginGamePowers, phasePowerTriggers, endTurnPowers, prepareAttackPowers, afterAttackPowers, afterDefensePowers, recordBanishedDamage, controlledPersonality, tableAttackRestrictions, advanceAttackPhase, afterRejuvenation, advanceWithDiscard, canAdvanceWithDiscard, validateTablePlay, moveEffectOptions, afterManualMovement, enqueuePower, moveForPower, note} from './table-powers.js?v=20261227-arena-formats';
-import { attackPower, cardPlayPlan, combatCardName, combatCardsIn } from './card-play.js?v=20261227-arena-formats';
-import { mainPowerRating, attackDamage, damageLabel, damageTraits, enduranceValue, retainsEnduranceCard, isDragonBall, sameDragonBall } from './attack-damage.js?v=20261227-arena-formats';
+import {cardRules,compileCard} from './card-rules.js?v=20261228-table-fixes';
+import {nextBlockAttack,attackPhasePlacement,canPlaceInAttackPhase,useAttackPhasePlacement,cardPowerPlan,activateCardPower,validateCardUse,validateCardPlacement,markCardUse,queueCardEffects,queueWestKaiDefense,sphereChoice,dragonBallPlayed,cardPhaseTriggers,cardEndTurnPowers, cardHandLimit,queuePassiveTriggers,revealedHand,afterDefenderDraw,checkAttachments} from './card-effects.js?v=20261228-table-fixes';
+import {replaceField, personalityPur, activateTablePower, powerPlan, choose, cardOptions, takePowerChoice, resolvePowerChoice, publicPowerChoice, drainPowers, activeMastery, activeSensei, discardDestination, protectedDrills, beginGamePowers, phasePowerTriggers, endTurnPowers, prepareAttackPowers, afterAttackPowers, afterDefensePowers, recordBanishedDamage, controlledPersonality, tableAttackRestrictions, advanceAttackPhase, afterRejuvenation, advanceWithDiscard, canAdvanceWithDiscard, validateTablePlay, moveEffectOptions, afterManualMovement, enqueuePower, moveForPower, note} from './table-powers.js?v=20261228-table-fixes';
+import { attackPower, cardPlayPlan, combatCardName, combatCardsIn } from './card-play.js?v=20261228-table-fixes';
+import { mainPowerRating, attackDamage, damageLabel, damageTraits, canUseEndurance, enduranceValue, retainsEnduranceCard, isDragonBall, sameDragonBall } from './attack-damage.js?v=20261228-table-fixes';
 import {gtBackers} from './cards/gt-backers.js';
-import { assertDeckEligible, assertPersonalityCharacters, requiresFusion } from './decks/eligibility.js';
+import { assertDeckEligible, assertPersonalityCharacters, requiresFusion } from './decks/eligibility.js?v=20261228-table-fixes';
 import { powerChart } from './personality-power.js';
 import { catalog } from './cards/catalog.js';
 import {personalityMetadata, personalityCharacter, currentPersonalityStack} from './cards/personality-identity.js';
@@ -100,6 +100,11 @@ function powerUpStep(g, seat, say) {
     (gohanBonus ? ' Gohan, the Protector: +1 extra stage per Ally.' : '') +
     (pur == null ? (mp.pur === 'X' ? ' Both MPs have printed PUR X. Adjust the MP stages manually.' : ' Main Personality PUR is unresolved; adjust manually.') : ''));
 }
+function combatSkipReason(g) {
+  if (g.fieldPlayedTurn === g.turnNumber) return 'A Battleground or Location was played this turn.';
+  if (g.players[g.turn]?.cardEffects?.longJourneyTurns > 0) return 'Long Journey prevents entering Combat this turn.';
+  return '';
+}
 function normalRejuvenation(g) {
   if (g.rejuvenated || g.combatDeclared) return;
   g.rejuvenated = true;
@@ -174,7 +179,11 @@ function draw(p, n) { check(p.zones.deck.length >= n, 'Not enough Life Deck card
 function moveCard(p, a, say, verb = null, g = null) {
   if(g && a.to === 'discard') { const seat=g.players.indexOf(p), c=p.zones[a.from]?.find(c=>c.uid===a.uid)||p.zones[a.from]?.[0]; check(a.from!=='drills'||!protectedDrills(g,seat),'Your Drills are protected from discard.'); if(c)a={...a,to:discardDestination(g,seat,c)}; }
 
-  if(a.position !== undefined) check(PUBLIC.includes(a.to) && validPosition(a.position), 'Invalid table position.'); check(ZONES.includes(a.from) && ZONES.includes(a.to) && a.from !== a.to, 'Choose a different area.'); const source = p.zones[a.from], index = a.from === 'deck' ? (p.searching && a.uid ? source.findIndex(c => c.uid === a.uid) : 0) : source.findIndex(c => c.uid === a.uid); check(index >= 0 && index < source.length, 'Card no longer in that area.'); const [c] = source.splice(index, 1); const named = PUBLIC.includes(a.to) || (PUBLIC.includes(a.from) && !c.faceDown); c.rested = false; c.faceDown = false; delete c.position; if(a.position) c.position={x:a.position.x,y:a.position.y}; if (['deck','hand','senseiDeck'].includes(a.to)) c.uid = crypto.randomUUID(); if (a.to === 'deck' && !a.bottom) p.zones.deck.unshift(c); else p.zones[a.to].push(c); const areas = {deck:'Life Deck',hand:'hand',combat:'combat',noncombat:'Setups',drills:'Drills',allies:'Allies',dragonballs:'Dragon Balls',location:'Battleground / Location',discard:'discard pile',removed:'banished pile',senseiDeck:'Sensei Deck'}; const played = verb || a.from === 'hand' && PUBLIC.includes(a.to) && !['discard','removed'].includes(a.to); say?.(played ? `${verb || 'played'} ${c.name} from ${areas[a.from]} to ${areas[a.to]}.` : `moved ${named ? c.name : 'a card'} from ${areas[a.from]} to ${areas[a.to]}${a.to === 'deck' ? a.bottom ? ' (bottom)' : ' (top)' : ''}.`);
+  if(a.position !== undefined) check(PUBLIC.includes(a.to) && validPosition(a.position), 'Invalid table position.'); check(ZONES.includes(a.from) && ZONES.includes(a.to) && a.from !== a.to, 'Choose a different area.'); const source = p.zones[a.from], index = a.from === 'deck' ? (p.searching && a.uid ? source.findIndex(c => c.uid === a.uid) : 0) : source.findIndex(c => c.uid === a.uid); check(index >= 0 && index < source.length, 'Card no longer in that area.');
+  if(g && a.to === 'location') replaceField(g,g.players.indexOf(p),source[index]);
+  const [c] = source.splice(index, 1);
+  if(a.from === 'drills') delete c.namedCard;
+  const named = PUBLIC.includes(a.to) || (PUBLIC.includes(a.from) && !c.faceDown); c.rested = false; c.faceDown = false; delete c.position; if(a.position) c.position={x:a.position.x,y:a.position.y}; if (['deck','hand','senseiDeck'].includes(a.to)) c.uid = crypto.randomUUID(); if (a.to === 'deck' && !a.bottom) p.zones.deck.unshift(c); else p.zones[a.to].push(c); const areas = {deck:'Life Deck',hand:'hand',combat:'combat',noncombat:'Setups',drills:'Drills',allies:'Allies',dragonballs:'Dragon Balls',location:'Battleground / Location',discard:'discard pile',removed:'banished pile',senseiDeck:'Sensei Deck'}; const played = verb || a.from === 'hand' && PUBLIC.includes(a.to) && !['discard','removed'].includes(a.to); say?.(played ? `${verb || 'played'} ${c.name} from ${areas[a.from]} to ${areas[a.to]}.` : `moved ${named ? c.name : 'a card'} from ${areas[a.from]} to ${areas[a.to]}${a.to === 'deck' ? a.bottom ? ' (bottom)' : ' (top)' : ''}.`);
 }
 function masteryPower(g,seat) { return powerPlan(g,seat,'mastery'); }
 
@@ -192,10 +201,79 @@ function useCombatCard(g, seat, card, from, cue) {
   return to;
 }
 
-function declareAttack(g, seat, action, from, card, power, say) {
-  if (from !== 'hand') check((action.previousUse ?? 0) === (card.lastCombatUse || 0), 'This use of the card was already processed.');
-  validateCardUse(g,seat,card,from,{attackType:power.type});markCardUse(g,seat,card,from);
+// Trunks' Energy Sphere interrupts an Event before *any* costs/effects, including
+// those of Event attacks and blocks. Do not serialize a client action for replay.
+function interruptEvent(g, owner, card, from, mode) {
+  if (from !== 'hand' || catalogById.get(card.id)?.type !== 'Event' || card.id === 'majin-buu-134-losing-battle') return false;
+  const attack = mode === 'attack' && attackPower(card,from);
+  const costReason=cardCostReason(g,owner,card,from,attack);
+  check(!costReason,costReason);
+  if (!sphereChoice(g,owner,card,{owner,uid:card.uid,mode,negated:false})) return false;
+  log(g,g.players[owner].name+' declared '+combatCardName(card)+'.');
+  return true;
+}
+
+function answerSphere(g,seat,action) {
+  const {answers,declaration,sphereUid,source} = takePowerChoice(g,seat,action);
+  if (answers.negate[0] === 'yes') {
+    const sphere = g.players[seat].zones.hand.find(c => c.uid===sphereUid);
+    check(sphere,'That Sphere is no longer in hand.');
+    validateCardUse(g,seat,sphere,'hand',{defense:true});
+    markCardUse(g,seat,sphere,'hand');
+    const to = discardDestination(g,seat,sphere);
+    moveCard(g.players[seat],{from:'hand',to,uid:sphere.uid},null,null,g);
+    g.lastPlay = {version:g.version+1,owner:seat,uid:sphere.uid,from:'hand',to};
+    log(g,g.players[seat].name+' used '+combatCardName(sphere)+' against '+combatCardName(source)+'.');
+    // A Sphere is itself an Event. Every successive Sphere negates the last.
+    declaration.negated = !declaration.negated;
+    if (sphereChoice(g,seat,sphere,declaration)) return;
+  }
+  const {owner,uid,mode,negated,resume} = declaration;
+  const player = g.players[owner], card = player.zones.hand.find(c=>c.uid===uid);
+  check(card,'The announced Event is no longer in hand.');
+  const say = text => log(g, player.name+' '+text);
+  if (negated) {
+    moveCard(player,{from:'hand',to:'discard',uid},null,null,g);
+    say('had '+combatCardName(card)+' negated by Trunks’ Energy Sphere.');
+    if (resume) {
+      resume.done.pure=true;
+      drainPowers(g,resume);
+    } else if (mode === 'defense') {
+      const attack=g.pendingAttack;
+      applyAttackDamage(g,owner,attack,{outcome:'effect',negated:true},'took the hit from '+attack.name+'.',say);
+    } else {
+      g.combatStarted=true;
+      g.combatPasses=0;
+      advanceAttackPhase(g,owner);
+    }
+    return;
+  }
+  if (resume) drainPowers(g,resume);
+  else if (mode === 'defense') answerAttack(g,owner,{choice:'card',from:'hand',uid,attackVersion:g.pendingAttack.version},say,true);
+  else if (mode === 'attack') declareAttack(g,owner,{},'hand',card,attackPower(card,'hand'),say,true);
+  else playCombatEffect(g,owner,card,say,true);
+}
+
+function playCombatEffect(g,seat,card,say,resuming=false) {
+  validateCardUse(g,seat,card,'hand');
+  validateTablePlay(g,seat,card,'combat');
+  validateCardPlacement(g,seat,card);
   tableAttackRestrictions(g,seat,card);
+  if (!resuming && interruptEvent(g,seat,card,'hand','effect')) return;
+  markCardUse(g,seat,card,'hand');
+  useCombatCard(g,seat,card,'hand');
+  say('played '+card.name+' from hand to combat.');
+  g.combatStarted=true;
+  g.combatPasses=0;
+  queueCardEffects(g,seat,card,'hand','immediate',{cleanup:true,consume:true});
+}
+
+function declareAttack(g, seat, action, from, card, power, say, skipReaction=false) {
+  if (from !== 'hand') check((action.previousUse ?? 0) === (card.lastCombatUse || 0), 'This use of the card was already processed.');
+  validateCardUse(g,seat,card,from,{attackType:power.type});
+  tableAttackRestrictions(g,seat,card);
+  if (!skipReaction && interruptEvent(g,seat,card,from,'attack')) return;
+  markCardUse(g,seat,card,from);
   const zone = useCombatCard(g, seat, card, from, {kind:'attack', label:power.label, detail:power.damage});
   g.pendingAttack = {effectId:crypto.randomUUID(),version:g.version+1, owner:seat, uid:card.uid, cardId:card.id, zone, from, name:card.name, ...power};
   say(`used ${card.name} for a ${power.label.toLowerCase()}. ${g.players[1-seat].name} may respond.`);
@@ -241,16 +319,57 @@ function declareHandAttack(g, seat, action, say) {
   if (isDragonBall(card)) to = g.players.some(player => player.zones.dragonballs.some(ball => sameDragonBall(ball,card))) ? 'removed' : 'deck';
   moveCard(p,{from:'hand',uid:card.uid,to,bottom:true},null,null,g);
   if (attack.final) p.finalPhysicalUsed = true;
+  say('discarded a card for ' + (attack.final ? 'a Final Physical Attack. They must pass and cannot actively defend for the rest of Combat.' : 'a physical attack using Goku’s Berserk.'));
+  startRuleAttack(g,seat,source,attack);
+}
+
+function startRuleAttack(g,seat,source,attack) {
   g.combatActor ??= seat;
   delete g.effectSource;
   g.pendingAttack = {...attack, uid:source.uid, version:g.version+1, effectId:crypto.randomUUID()};
   g.lastPlay = {version:g.version+1, owner:seat, uid:source.uid, from:'rule', to:'rule',
     cue:{kind:'attack',label:attack.name,detail:attack.damage}};
-  say('discarded a card for ' + (attack.final ? 'a Final Physical Attack. They must pass and cannot actively defend for the rest of Combat.' : 'a physical attack using Goku’s Berserk.'));
   prepareAttackPowers(g,seat,g.pendingAttack,source);
   queueWestKaiDefense(g,seat,source,'rule');
   queuePassiveTriggers(g,seat,'onAttack',g.pendingAttack);
   drainPowers(g);
+}
+
+// Orange Vegeta's Assault leaves a floating permission, not a reusable copy
+// of the original card. Paying a Drill gives a fresh, defendable attack.
+const assault = catalogById.get('kid-buu-065-orange-vegeta-s-assault');
+function assaultDrills(g,seat) {
+  const p=g.players[seat];
+  if (!p || p.cardEffects?.assaultCombat !== (g.combatId ?? g.turnNumber) ||
+      g.status!=='playing' || g.phase!=='Combat' || (g.combatActor ?? g.turn)!==seat ||
+      p.finalPhysicalUsed || g.pendingPower || g.pendingAttack || g.autoTurn ||
+      g.defenderDraw!==undefined || protectedDrills(g,seat)) return [];
+  try { validateCardUse(g,seat,{id:'assault-attack'},'rule',{attackType:'physical',preview:true}); }
+  catch { return []; }
+  return p.zones.drills.filter(c => catalogById.get(c.id)?.type==='Drill');
+}
+
+function chooseAssault(g,seat,action) {
+  check(action.expectedVersion===g.version,'The table changed. Choose an attack again.');
+  const cards=assaultDrills(g,seat);
+  check(cards.length,'Orange Vegeta’s Assault needs an eligible Drill during your Attack Phase.');
+  choose(g,{key:'assault',owner:seat,source:{id:assault.id,name:assault.name,zone:'rule'}},'drill',
+    'Discard one of your Drills to perform a physical attack for AT +3 stages, or select none to cancel.',
+    cardOptions(cards),{min:0});
+}
+
+function finishAssault(g,seat,action,say) {
+  const {answers}=takePowerChoice(g,seat,action);
+  if (!answers.drill.length) return;
+  const drill=assaultDrills(g,seat).find(c=>c.uid===answers.drill[0]);
+  check(drill,'That Drill is no longer available.');
+  const source={id:'assault-attack',uid:crypto.randomUUID(),name:assault.name};
+  validateCardUse(g,seat,source,'rule',{attackType:'physical'});
+  tableAttackRestrictions(g,seat,source);
+  moveCard(g.players[seat],{from:'drills',to:'discard',uid:drill.uid},null,null,g);
+  say('discarded '+combatCardName(drill)+' for a physical attack using '+source.name+' (AT +3 stages).');
+  startRuleAttack(g,seat,source,{owner:seat,from:'rule',zone:'rule',cardId:source.id,
+    name:source.name,type:'physical',label:'Physical attack',damage:'AT +3 stages',focused:false,unstoppable:false,restricted:false});
 }
 
 function passAttack(g, seat) {
@@ -288,12 +407,19 @@ function continueDamage(g, seat, attack, say) {
     }
     // Reveal one card at a time. Only this public card is exposed while the
     // owner decides whether to banish it for Endurance; later cards stay hidden.
-    const endurance=r.noEndurance ? 0 : enduranceValue(card,p,g,seat);
+    const allowed=!r.noEndurance && r.dealt>=(attack.enduranceDelay||0) &&
+      (r.enduranceUses||0)<(attack.enduranceLimit??Infinity);
+    const endurance=allowed ? enduranceValue(card,p,g,seat) : 0;
+    const tien=allowed && card.id==='fusion-024-tien-s-surprise-technique' &&
+      personalityCharacter(p.personalities[p.level-1])==='tien' && canUseEndurance(p,g,seat);
     const destination=r.banish?'removed':discardDestination(g,seat,card);
     p.zones.deck.shift();p.zones[destination].push(card);r.remaining--;r.dealt++;
     if(r.banish)recordBanishedDamage(g,attack,1);
-    if (endurance && r.remaining > 0) {
-      attack.endurance={uid:card.uid,id:card.id,name:combatCardName(card),value:endurance,zone:destination,retain:destination!=='removed'&&retainsEnduranceCard(g,seat,attack)};
+    if ((endurance || tien) && r.remaining > 0) {
+      const preventAll=p.cardEffects?.preventRemaining===(g.combatId??g.turnNumber);
+      attack.endurance={uid:card.uid,id:card.id,name:combatCardName(card),value:endurance,zone:destination,
+        retain:destination!=='removed'&&retainsEnduranceCard(g,seat,attack,card),
+        ...(tien?{tien:true}:{}),...(preventAll?{preventAll:true}:{})};
       attack.version=g.version+1;
       return;
     }
@@ -301,7 +427,7 @@ function continueDamage(g, seat, attack, say) {
   if (r.dealt > 0 && !p.zones.deck.length) {g.status='finished';g.winner=attack.owner;}
   finishDamage(g,seat,attack,say);
 }
-function answerAttack(g, seat, action, say) {
+function answerAttack(g, seat, action, say, resuming=false) {
   const attack = g.pendingAttack;
   check(attack && seat === 1-attack.owner, 'Only the defending player can answer the current attack.');
   check(action.attackVersion === attack.version, 'This attack is no longer awaiting that response.');
@@ -310,10 +436,18 @@ function answerAttack(g, seat, action, say) {
     const e=attack.endurance, source=g.players[seat].zones[e.zone || 'discard'], index=source.findIndex(c=>c.uid===e.uid);
     check(index>=0,'The revealed Endurance card is no longer in your discard pile.');
     if (action.choice==='endurance') {
-      if (e.zone !== 'removed' && !e.retain) {
-        const [card]=source.splice(index,1);g.players[seat].zones.removed.push(card);
+      const player=g.players[seat];
+      if (e.tien) {
+        if(e.zone!=='removed')moveCard(player,{from:e.zone,to:'hand',uid:e.uid},null,null,g);
+        const opponent=g.players[attack.owner],count=Math.min(2,opponent.zones.deck.length);
+        for(let i=0;i<count;i++) moveCard(opponent,{from:'deck',to:'discard'},null,null,g);
+        say('used Tien’s Surprise Technique to discard '+count+' opposing Life Deck cards.');
+      } else if (e.zone !== 'removed' && !e.retain) {
+        const [card]=source.splice(index,1);player.zones.removed.push(card);
       }
-      const saved=Math.min(e.value,attack.resolution.remaining);
+      attack.resolution.enduranceUses=(attack.resolution.enduranceUses||0)+1;
+      const saved=e.preventAll ? attack.resolution.remaining : Math.min(e.value,attack.resolution.remaining);
+      if(e.preventAll)delete player.cardEffects.preventRemaining;
       attack.resolution.remaining-=saved;attack.resolution.prevented+=saved;
       say(`used ${e.name}'s Endurance to prevent ${saved} life card${saved===1?'':'s'} of damage.`);
     }
@@ -348,8 +482,10 @@ function answerAttack(g, seat, action, say) {
       : defense.outcome==='effect' ? `used ${combatCardName(card)} for its secondary effects. ${attack.name} still hits.`
       : `reduced ${attack.name} with ${combatCardName(card)}.`;
   }
-  if(card){validateCardUse(g,seat,card,action.from,{defense:true});markCardUse(g,seat,card,action.from);}
   if (card) {
+    validateCardUse(g,seat,card,action.from,{defense:true});
+    if (!resuming && interruptEvent(g,seat,card,action.from,'defense')) return;
+    markCardUse(g,seat,card,action.from);
     const stopped=defense.outcome==='blocked';
     useCombatCard(g,seat,card,action.from,{kind:stopped?'block':'defense',label:defense.label,detail:stopped?`Stopped ${attack.name}`:`Against ${attack.name}`});
   } else if(action.choice!=='power') g.lastTableEffect={type:'attackResponse',version:g.version+1,owner:seat,choice:action.choice,name:attack.name};
@@ -379,8 +515,8 @@ function applyAttackDamage(g,seat,attack,defense,response,say,shieldUid){
     } else response += ' ' + message;
   }
   const damage=attackDamage(g,attack,defense);
-  if(damage.reason&&defense?.westKai){
-    const job={key:'west-kai-damage',owner:seat,source:{name:attack.name,zone:attack.from}};
+  if(damage.reason&&(defense?.westKai||defense?.negated)){
+    const job={key:'manual-hit-damage',owner:seat,source:{name:attack.name,zone:attack.from}};
     choose(g,job,'damage','The attack hits. Resolve its damage on the table. '+damage.reason,[{value:'done',label:'Damage resolved'}]);
     g.pendingPower.manual=true;
     return;
@@ -496,6 +632,9 @@ function applyAction(g, seat, a) {
         check(!['move','flip'].includes(a.type), 'Keep the attacking card visible until the defender answers.');
     }
     if (g.phase === 'Combat') {
+      const followUp=nextBlockAttack(g,seat);
+      if (followUp?.mandatory && !g.pendingPower && ['play','resolve','attack','usePower','useMastery','assaultAttack','finalPhysicalAttack','berserkAttack','phase'].includes(a.type))
+        check(a.type==='attack'&&a.from==='combat'&&a.uid===followUp.uid,'Use Orange Resistance or pass this Attack Phase.');
       if (p.finalPhysicalUsed) check(!['attack','play','resolve','usePower','useMastery','passAttack'].includes(a.type),
         'You must pass and cannot actively defend after a Final Physical Attack.');
       if (a.type === 'phase') check(!g.players.some(player => player.finalPhysicalUsed),'Finish Combat with consecutive passes.');
@@ -507,11 +646,13 @@ function applyAction(g, seat, a) {
       case 'usePower': if(['mastery','sensei'].includes(a.from))activateTablePower(g,seat,a);else activateCardPower(g,seat,a); break;
       case 'powerChoice': {
         if (g.pendingPower?.job.key === 'draw-order') finishOrder(g,seat,a);
+        else if (g.pendingPower?.job.key === 'energy-sphere') answerSphere(g,seat,a);
+        else if (g.pendingPower?.job.key === 'assault') finishAssault(g,seat,a,say);
         else if (g.pendingPower?.job.key === 'shared-rejuvenation') {
           const {answers}=takePowerChoice(g,seat,a);
           if(answers.recover[0]==='yes')normalRejuvenation(g);
           else say('skipped Rejuvenation.');
-        } else if (g.pendingPower?.job.key === 'west-kai-damage') {
+        } else if (['manual-hit-damage','west-kai-damage'].includes(g.pendingPower?.job.key)) {
           takePowerChoice(g,seat,a);
           const attack=g.pendingAttack;
           delete g.pendingAttack;
@@ -526,6 +667,7 @@ function applyAction(g, seat, a) {
       case 'advancement': check(g.format!=='z'&&g.status==='setup'&&!p.ready&&['anger','discard'].includes(a.value),'Choose your advancement mechanic before finishing setup.');p.advancement=a.value;say('will advance using '+(a.value==='anger'?'anger':'10 discarded cards')+'.');break;
       case 'ascend': advanceWithDiscard(g,seat);break;
       case 'passAttack': passAttack(g,seat); break;
+      case 'assaultAttack': chooseAssault(g,seat,a); break;
       case 'finalPhysicalAttack': case 'berserkAttack': declareHandAttack(g,seat,a,say); break;
       case 'draw': {
         check(!g.format || g.pendingPower?.manual || (g.defenderDraw===undefined && g.phase!=='Draw' && !(g.phase==='Combat' && seat!==g.turn && a.count===3)),
@@ -565,13 +707,14 @@ function applyAction(g, seat, a) {
         if (power) { declareAttack(g, seat, a, from, c, power, say); break; }
         if(a.type==='resolve'&&from==='noncombat'){activateCardPower(g,seat,{...a,key:'card',previousUse:c.lastPowerVersion||0});break;}
         const isEffect=a.type==='play'&&['Physical Combat','Energy Combat','Event','Combat'].includes(catalogById.get(c.id)?.type);
-        if(isEffect){validateCardUse(g,seat,c,from);markCardUse(g,seat,c,from);}
-        const to = isEffect?'combat':a.type === 'play' ? plan.to : plan.afterUse;
+        if(isEffect){playCombatEffect(g,seat,c,say);break;}
+        const to = a.type === 'play' ? plan.to : plan.afterUse;
+        if (g.format && !permission && a.type === 'play' && ['noncombat','drills','allies','location','dragonballs'].includes(to))
+          check(g.turn === seat && ['Planning','Non-Combat'].includes(g.phase),'Play this card during your Planning Step.');
         validateTablePlay(g,seat,c,to);validateCardPlacement(g,seat,c);
         if(to==='dragonballs')check(!g.players.some(player=>player.zones.dragonballs.some(ball=>sameDragonBall(ball,c))),'That Dragon Ball is already in play.');
         moveCard(p, {from, to, uid:c.uid}, say, a.type === 'play' ? 'played' : 'used',g);
         if(to==='allies')c.stages=Math.min(3,c.maxStages);
-        if(isEffect){tableAttackRestrictions(g,seat,c);g.combatStarted=true;g.combatPasses=0;queueCardEffects(g,seat,c,from,'immediate',{cleanup:true,consume:true});}
         if(to==='dragonballs')dragonBallPlayed(g,seat,c);
         if(['allies','noncombat','drills'].includes(to))queuePassiveTriggers(g,seat,'onPlay',{playedCard:c});
         if(to==='noncombat'&&/When you (?:place|play) this card in play/i.test(cardRules(c)))queueCardEffects(g,seat,c,to,'immediate',{cleanup:true});
@@ -594,14 +737,21 @@ function applyAction(g, seat, a) {
         }
         else if(['Planning','Non-Combat'].includes(g.phase))g.phase='Power Up';
         else if(g.phase==='Power Up'){powerUpStep(g,seat,say);g.phase='Declare';}
-        else if(g.phase==='Declare') {check(typeof a.combat==='boolean','Choose Enter Combat or Pass.');g.combatDeclared=a.combat;g.phase=a.combat?'Combat':'Discard';if(!a.combat)g.autoTurn={step:'discard'};}
+        else if(g.phase==='Declare') {
+          check(typeof a.combat==='boolean','Choose Enter Combat or Pass.');
+          const reason=combatSkipReason(g);
+          check(!a.combat || !reason,reason);
+          g.combatDeclared=a.combat;
+          g.phase=a.combat?'Combat':'Discard';
+          if(!a.combat)g.autoTurn={step:'discard'};
+        }
         else if(g.phase==='Discard')g.autoTurn={step:'discard'};
         else if(g.phase==='Rejuvenation')g.autoTurn={step:'recover'};
         else throw new Error('Use Attack or Pass during Combat.');
         if(g.phase!==previous)phasePowerTriggers(g,previous);
         break;
       }
-      case 'phase': { check(!g.format,'Use the current turn action.'); check(g.turn === seat, 'Only the active player advances steps.'); if(g.phase==='Rejuvenation'){endTurnPowers(g);cardEndTurnPowers(g);drainPowers(g);if(g.pendingPower){g.resumePhase={seat};break;}}const previousPhase=g.phase;delete g.effectSource; if (g.phase === 'Power Up') { powerUpStep(g,seat,say); g.phase='Declare'; } else if (g.phase === 'Declare') { check(typeof a.combat === 'boolean', 'Choose declare or skip Combat.'); g.combatDeclared = a.combat; g.phase = a.combat ? 'Combat' : 'Discard'; } else if (g.phase === 'Rejuvenation') { g.turn = 1-g.turn; g.turnNumber++; g.phase = 'Draw'; g.combatDeclared = false; g.rejuvenated = false; } else g.phase = PHASES[PHASES.indexOf(g.phase === 'Non-Combat' ? 'Planning' : g.phase)+1]; log(g, `Turn ${g.turnNumber} · ${g.players[g.turn].name} · ${g.phase} Step.`); phasePowerTriggers(g,previousPhase); break; }
+      case 'phase': { check(!g.format,'Use the current turn action.'); check(g.turn === seat, 'Only the active player advances steps.'); if(g.phase==='Rejuvenation'){endTurnPowers(g);cardEndTurnPowers(g);drainPowers(g);if(g.pendingPower){g.resumePhase={seat};break;}}const previousPhase=g.phase;delete g.effectSource; if (g.phase === 'Power Up') { powerUpStep(g,seat,say); g.phase='Declare'; } else if (g.phase === 'Declare') { check(typeof a.combat === 'boolean', 'Choose declare or skip Combat.'); const reason=combatSkipReason(g); check(!a.combat || !reason,reason); g.combatDeclared = a.combat; g.phase = a.combat ? 'Combat' : 'Discard'; } else if (g.phase === 'Rejuvenation') { g.turn = 1-g.turn; g.turnNumber++; g.phase = 'Draw'; g.combatDeclared = false; g.rejuvenated = false; } else g.phase = PHASES[PHASES.indexOf(g.phase === 'Non-Combat' ? 'Planning' : g.phase)+1]; log(g, `Turn ${g.turnNumber} · ${g.players[g.turn].name} · ${g.phase} Step.`); phasePowerTriggers(g,previousPhase); break; }
       case 'concede': for(const key of ['pendingAttack','pendingPower','cardResponse','powerDefense','resumePhase','autoTurn'])delete g[key];g.powerQueue=[]; g.status = 'finished'; g.winner = 1-seat; say('conceded the game.'); break;
       default: throw new Error('Unknown action.');
     }
@@ -624,6 +774,15 @@ function applyAction(g, seat, a) {
     delete g.defenderDraw;
     if(gtRules(g.format)) orderDraw(g,owner,true);
     else dealStep(g,owner,true);
+  }
+  // Passing, skipping the Attack Phase or choosing another action forfeits
+  // a block's follow-up. A used card already followed normal attack cleanup.
+  for (const player of g.players) {
+    const next=player.cardEffects?.blockAttack;
+    if (!next || g.phase==='Combat' && g.combatSequence<=next.sequence) continue;
+    delete player.cardEffects.blockAttack;
+    if (player.zones.combat.some(c=>c.uid===next.uid))
+      moveCard(player,{from:'combat',to:'discard',uid:next.uid},null,null,g);
   }
   continueTurn(g);
   checkAttachments(g);
@@ -658,7 +817,7 @@ function pileArrivals(before, after) {
   return moves;
 }
 // One action of history, kept server-side and never included in a player view.
-const undoable = new Set(['turnAction','usePower','powerChoice','ascend','passAttack','finalPhysicalAttack','berserkAttack','advancement','attack','respond','useMastery','play','resolve','counter','power','powerUp','move','position','rest','flip','stages','damage','draw','rejuvenate','shuffle','senseiSwap','phase','giveDragonBall']);
+const undoable = new Set(['turnAction','usePower','powerChoice','ascend','passAttack','assaultAttack','finalPhysicalAttack','berserkAttack','advancement','attack','respond','useMastery','play','resolve','counter','power','powerUp','move','position','rest','flip','stages','damage','draw','rejuvenate','shuffle','senseiSwap','phase','giveDragonBall']);
 export function act(g, seat, a) {
  check(g.players[seat], 'Not a player.');
  if (a?.type === 'undo') {
@@ -721,7 +880,7 @@ function attackPreviews(g, seat, available) {
     try {
       const copy = forecastBoard(g, seat);
       const source = combatCardsIn(copy.players[seat], from).find(c => c.uid === uid);
-      declareAttack(copy, seat, {previousUse:source.lastCombatUse || 0}, from, source, power, () => {});
+      declareAttack(copy, seat, {previousUse:source.lastCombatUse || 0}, from, source, power, () => {}, true);
       // Show the current damage bonus without searching or choosing targets in the preview.
       if (copy.pendingPower?.key === 'swordplay')
         resolvePowerChoice(copy,seat,{id:copy.pendingPower.id,values:['no']});
@@ -747,8 +906,8 @@ export function view(g, seat) {
     const detail = g.pendingPower ? 'After card effects' : damageEstimate.reason ? (pending.damage || 'Resolve on the table') : damageLabel(damageEstimate);
     lastPlay = {...lastPlay, cue:{...lastPlay.cue, detail}};
   }
-  return { format:g.format, lastTriggers:g.lastTriggers || null,
-    handAttackOption:handAttackOption(g,seat), canAdvanceWithDiscard:canAdvanceWithDiscard(g,g.turn), attackPreviews:attackPreviews(g,seat,available), matchId:g.matchId, firstPlayer:publicFirstPlayer(g,seat), turnResolving:!!g.autoTurn, pendingPower:publicPowerChoice(g,seat),combatActor:g.combatActor,moveEffectSources:moveEffectOptions(g), lastDamage:g.lastDamage || null, pendingAttack:g.pendingAttack ? {...g.pendingAttack, passiveStop, damageEstimate} : null, undonePlayVersion:g.undonePlayVersion, lastTableEffect:g.lastTableEffect || null, lastPlay, lastPileMoves:g.lastPileMoves || null, lastShuffle:g.lastShuffle || null, canUndo: g.undo?.seat===seat && (['setup','playing'].includes(g.status) || g.status==='finished' && !!g.undo), ruleset: g.ruleset, status: g.status, turn: g.turn, turnNumber: g.turnNumber, phase: g.phase === 'Non-Combat' ? 'Planning' : g.phase, combatDeclared: g.combatDeclared, winner: g.winner, log: g.log, version: g.version, players: g.players.map((p,i) => ({ name:p.name, finalPhysicalUsed:!!p.finalPhysicalUsed, alignment:p.alignment||deckAlignment(p,null), alignmentOptions:alignmentOptions(p), avatarUrl:arenaAvatar(p.avatarUrl), availableCards:i===seat?available:[], personalities:p.personalities, level:p.level, anger:p.anger, stages:p.stages, power:mainPowerRating(g,i), mastery:p.mastery,
+  return { format:g.format, publicTable:!!g.publicRoomId, combatSkipReason:combatSkipReason(g), lastTriggers:g.lastTriggers || null,
+    handAttackOption:handAttackOption(g,seat), assaultAttackOption:assaultDrills(g,seat).length>0, canAdvanceWithDiscard:canAdvanceWithDiscard(g,g.turn), attackPreviews:attackPreviews(g,seat,available), matchId:g.matchId, firstPlayer:publicFirstPlayer(g,seat), turnResolving:!!g.autoTurn, pendingPower:publicPowerChoice(g,seat),combatActor:g.combatActor,moveEffectSources:moveEffectOptions(g), lastDamage:g.lastDamage || null, pendingAttack:g.pendingAttack ? {...g.pendingAttack, passiveStop, damageEstimate} : null, undonePlayVersion:g.undonePlayVersion, lastTableEffect:g.lastTableEffect || null, lastPlay, lastPileMoves:g.lastPileMoves || null, lastShuffle:g.lastShuffle || null, canUndo: g.undo?.seat===seat && (['setup','playing'].includes(g.status) || g.status==='finished' && !!g.undo), ruleset: g.ruleset, status: g.status, turn: g.turn, turnNumber: g.turnNumber, phase: g.phase === 'Non-Combat' ? 'Planning' : g.phase, combatDeclared: g.combatDeclared, winner: g.winner, log: g.log, version: g.version, players: g.players.map((p,i) => ({ name:p.name, finalPhysicalUsed:!!p.finalPhysicalUsed, alignment:p.alignment||deckAlignment(p,null), alignmentOptions:alignmentOptions(p), avatarUrl:arenaAvatar(p.avatarUrl), availableCards:i===seat?available:[], personalities:p.personalities, level:p.level, anger:p.anger, stages:p.stages, power:mainPowerRating(g,i), mastery:p.mastery,
     masteryDisabled: g.status === 'playing' && p.mastery && !activeMastery(g,i)
       ? (p.masteryDisabledTurn === g.turnNumber ? 'Mastery disabled for the rest of this turn.' : 'Mastery disabled by a Dragon Ball.') : '',
     senseiDisabled: g.status === 'playing' && p.sensei && !activeSensei(g,i) ? 'Sensei disabled by a Dragon Ball.' : '',
