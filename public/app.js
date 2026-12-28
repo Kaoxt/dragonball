@@ -127,7 +127,7 @@ async function resumeTable(id) {
   $('join-form').querySelector('button').textContent = 'Join / Resume This Table';
   try {
     const res = await (window.DragonNetwork?.fetch || fetch)(`/api/room/${id}/resume`, {
-      method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: '{}'
+      method: 'POST', credentials: 'same-origin'
     });
     if (attempt !== resumeAttempt) return;
     if (res.status === 401 || res.status === 404) {

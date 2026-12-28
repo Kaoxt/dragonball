@@ -22,6 +22,8 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
     await host.locator('#name').fill('Goku'); await host.locator('#create').click();
     await expect(host).toHaveURL(/#[a-f0-9]{32}$/);
     const room = new URL(host.url()).hash.slice(1);
+    const directory=await guest.request.get('/api/rooms');
+    expect((await directory.json()).tables.some(t=>t.id===room)).toBe(false);
     await guest.locator('#name').fill('Vegeta'); await guest.locator('#room-code').fill(room);
     await guest.locator('#join-form button').click();
     await host.locator('[data-action=start]').click();
