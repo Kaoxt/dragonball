@@ -87547,8 +87547,8 @@ export const catalog = [
     "rarity": "Ultra Rare",
     "rarityStars": 6,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-238-goku-the-invincible-ss4-art-review.webp?v=d2d8b69e8668",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-238-goku-the-invincible-ss4-art-review.webp?v=f7ed61e8797a",
+    "image": "/assets/cards/shadow-dragon-238-goku-the-invincible-ss4-art-review.webp?v=b0059330c6d0",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-238-goku-the-invincible-ss4-art-review.webp?v=d4ab185451c9",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -87609,8 +87609,8 @@ export const catalog = [
       "life_cards": 25,
       "stages": null
     },
-    "foilImage": "/assets/cards/foil/shadow-dragon-238-goku-the-invincible-ss4-foil-art-review.webp?v=079cdbcb90f3",
-    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-238-goku-the-invincible-ss4-foil-art-review.webp?v=6459e763f760"
+    "foilImage": "/assets/cards/foil/shadow-dragon-238-goku-the-invincible-ss4-foil-art-review.webp?v=0c95eba6e1b3",
+    "foilDownloadImage": "/assets/cards/downloads/foil/shadow-dragon-238-goku-the-invincible-ss4-foil-art-review.webp?v=b719f19f8dde"
   },
   {
     "id": "shadow-dragon-239-majin-destruction",
@@ -106688,8 +106688,8 @@ export const catalog = [
     ],
     "crd": "Supreme West Kai cannot be an Ally. See her Expanded CRD entry for Z power ratings, the even/odd defense and deck restrictions.",
     "canBeAlly": false,
-    "image": "/assets/cards/cosmic-anthology-ca1-supreme-west-kai.webp?v=a0ef7293a946",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca1-supreme-west-kai.webp?v=a925b663e3b6"
+    "image": "/assets/cards/cosmic-anthology-ca1-supreme-west-kai.webp?v=e85af2abf676",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca1-supreme-west-kai.webp?v=ad807bbf1dda"
   },
   {
     "id": "cosmic-anthology-ca2-supreme-west-kai",
@@ -106749,8 +106749,8 @@ export const catalog = [
     ],
     "crd": "Supreme West Kai cannot be an Ally. See her Expanded CRD entry for Z power ratings, the even/odd defense and deck restrictions.",
     "canBeAlly": false,
-    "image": "/assets/cards/cosmic-anthology-ca2-supreme-west-kai.webp?v=313d5553eb3e",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca2-supreme-west-kai.webp?v=f38757ba80e1"
+    "image": "/assets/cards/cosmic-anthology-ca2-supreme-west-kai.webp?v=8b8832d3cf89",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca2-supreme-west-kai.webp?v=39034d5a6abd"
   },
   {
     "id": "cosmic-anthology-ca3-supreme-west-kai",
@@ -106812,8 +106812,8 @@ export const catalog = [
     ],
     "crd": "Supreme West Kai cannot be an Ally. See her Expanded CRD entry for Z power ratings, the even/odd defense and deck restrictions.",
     "canBeAlly": false,
-    "image": "/assets/cards/cosmic-anthology-ca3-supreme-west-kai.webp?v=cd5100b50810",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca3-supreme-west-kai.webp?v=1013995da771"
+    "image": "/assets/cards/cosmic-anthology-ca3-supreme-west-kai.webp?v=e90224b1deb7",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca3-supreme-west-kai.webp?v=c5f5c05520f0"
   },
   {
     "id": "cosmic-anthology-ca7-zarbon",

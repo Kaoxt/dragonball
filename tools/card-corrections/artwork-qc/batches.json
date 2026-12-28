@@ -687,5 +687,18 @@
       "repairs.json": "8773e1b2282c0ff41e40fff3fc0f436246c55842a5ca9009fcb42739ed2e1ca8",
       "catalog-edits.json": "39dd9dce152e36c8b0db3f52579cb63701c1628c9f5fcd3e78ac14bb1609c8c4"
     }
+  },
+  {
+    "batch": "WEST-KAI-GOKU",
+    "sourceCommit": "b0a5504cba36d7087ef4da965a73c755add15b40",
+    "cards": 4,
+    "repairs": 5,
+    "exports": 10,
+    "files": {
+      "catalog-edits.json": "cc5717b62693f7cb9ee4eb0d2b7223e13fe778244c8b365371ba2e674ccc47ec",
+      "integration-files.json": "ac1d87b603deafca81a09842b525e52c4233801da9ef0e79832fd229023fa2ed",
+      "verification.json": "bca0fb051e9094af758c5b19dfba99aad4c8439ca3124f3e6aa1498f8b851a87",
+      "repairs.json": "e0a78503214021898800527b88692b01d9a4ef4df77aa846c17176281d994b4e"
+    }
   }
 ]
