@@ -21,9 +21,14 @@ export function resetDeckShuffle() {
 
 // Only a confirmed shuffle event starts this effect. It never changes cards or
 // derives a shuffle from a play/reveal, a deck count change, or a chat message.
-export function animateDeckShuffle(game, sound) {
-  const event = game.lastShuffle;
-  if (!initialized) { initialized = true; lastVersion = game.version ?? -1; return; }
+export function animateDeckShuffle(game, sound, openingShuffle = null) {
+  const event = openingShuffle || game.lastShuffle;
+  if (!initialized) {
+    initialized = true;
+    // A restored game can contain an old event. Only a freshly started
+    // local table has an explicit opening event on its first render.
+    if (!openingShuffle) { lastVersion = game.version ?? -1; return; }
+  }
   const fresh = event && event.version > lastVersion;
   lastVersion = Math.max(lastVersion, game.version ?? -1);
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;

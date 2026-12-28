@@ -222,6 +222,7 @@ function boardCondition(t) {
     };
   }
   if(t==='your opponent has more stages than you')return (p,q)=>q.stages>p.stages;
+  if((m=t.match(/^your mp is at least (\d+) stages above 0$/)))return p=>p.stages>=Number(m[1]);
   if(t==='your main personality is krillin at level 1')
     return p=>p.level===1&&personalityCharacter(p.personalities[0])==='krillin';
   return null;
@@ -309,6 +310,22 @@ export function compileCard(card) {
       result.defenseReduction = {attackType:m[1].toLowerCase(), mode:m[2].toLowerCase(),
         value:Number(m[3]), unit:/stage/i.test(m[4]) ? 'stages' : 'life'};
       result.limit = 'turn';
+      continue;
+    }
+    // A conditional return changes the destination at cleanup, after the
+    // attack or defense has resolved. Its other effect still applies on use.
+    if((m=text.match(/^If (.+?), (?:(?:raise your anger (\d+) levels|deal \+(\d+) life cards) and )?shuffle this card into your Life Deck after use$/i))&&playerCondition(m[1])){
+      result.afterUse={to:'deck',shuffle:true,condition:m[1],index,scope};
+      if(m[2])result[scope].push({op:'if',condition:m[1],index,ops:[{op:'anger',target:'self',amount:Number(m[2])}]});
+      if(m[3])result.conditionalLife={condition:m[1],amount:Number(m[3])};
+      if(/^Otherwise, banish after use$/i.test(sentences[index+1])){
+        result.afterUse.otherwise='removed';
+        index++;
+      }
+      continue;
+    }
+    if(/^If this attack damages an Ally, discard that Ally$/i.test(text)){
+      result.discardDamagedAlly=true;
       continue;
     }
     if((m=text.match(/^(Shuffle|Place|Put) this(?: card)? (into|on the bottom of) your Life Deck after use$/i))) result.afterUse={to:'deck',bottom:/bottom/i.test(m[2]),shuffle:/shuffle/i.test(m[1]),index,scope};

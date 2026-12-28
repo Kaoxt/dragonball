@@ -1,3 +1,4 @@
+import {randomInt, shuffleLifeDeck} from './arena-shuffle.js?v=20261228-regional-deck';
 import {formats,gtRules,validateFormat} from './arena-formats.js?v=20261228-regional-deck';
 import {availableCards, cardCostReason, combatDefense} from './arena-availability.js?v=20261228-regional-deck';
 import {passiveDefense, consumePassiveDefense} from './arena-passive-defense.js?v=20261228-regional-deck';
@@ -18,8 +19,7 @@ export const ZONES = ['deck', 'hand', 'combat', 'noncombat', 'drills', 'allies',
 export const PHASES = ['Draw', 'Planning', 'Power Up', 'Declare', 'Combat', 'Discard', 'Rejuvenation'];
 const PUBLIC = ZONES.filter(z => !['deck', 'hand', 'senseiDeck'].includes(z));
 export function check(ok, message) { if (!ok) throw new Error(message); }
-export function randomInt(n) { const limit = 4294967296 - 4294967296 % n; let x; do { x = crypto.getRandomValues(new Uint32Array(1))[0]; } while (x >= limit); return x % n; }
-export function shuffle(cards) { for (let i = cards.length - 1; i > 0; i--) { const j = randomInt(i + 1); [cards[i], cards[j]] = [cards[j], cards[i]]; } for (const c of cards) c.uid = crypto.randomUUID(); }
+export {randomInt, shuffleCards as shuffle} from './arena-shuffle.js?v=20261228-regional-deck';
 const clean = (v, max = 100) => String(v ?? '').trim().slice(0, max);
 const integer = (v, fallback, max = 20) => Number.isInteger(v) && v >= 0 && v <= max ? v : fallback;
 function url(v) { if (!v) return ''; if (typeof v === 'string' && /^\/assets\/cards\/(?:downloads\/)?[a-zA-Z0-9-]+\.(?:jpg|webp)(?:\?v=[a-zA-Z0-9-]+)?$/.test(v)) return v.replace(/\.jpg(?=\?|$)/, '.webp'); try { const u = new URL(v); return u.protocol === 'https:' ? u.href.slice(0, 1000) : ''; } catch { return ''; } }
@@ -679,9 +679,8 @@ function applyAction(g, seat, a) {
     check(seat===0 && g.status==='waiting' && g.players.length===2 && g.players.every(x=>x.loaded),'Both players must load a deck; the host starts setup.');
     for(const x of g.players)prepareStartingPersonality(x);
     g.status='setup';
-    for(const x of g.players)shuffle(x.zones.deck);
-    g.lastShuffle={version:g.version+1,owners:[0,1]};
-    log(g,'Setup: confirm alignment and Sensei swaps. Arena determines the first player after both players are ready.');
+    for (const seat of [0,1]) shuffleLifeDeck(g,seat);
+    log(g,'Both Life Decks were shuffled. Confirm alignment and Sensei swaps. Arena determines the first player when both players are ready.');
   }
   else if(a.type==='alignment') {
     check(g.status==='setup'&&!p.ready,'Alignment locks when you finish setup.');
@@ -784,9 +783,9 @@ function applyAction(g, seat, a) {
         break;
       }
       case 'rejuvenate': check(g.turn===seat&&g.phase==='Rejuvenation'&&!g.combatDeclared&&!g.rejuvenated,'Rejuvenation is already resolved or unavailable.'); normalRejuvenation(g); break;
-      case 'shuffle': shuffle(p.zones.deck); g.lastShuffle = {version:g.version+1, owners:[seat]}; p.searching = false; say('shuffled their Life Deck.'); break;
+      case 'shuffle': shuffleLifeDeck(g,seat); say('shuffled their Life Deck.'); break;
       case 'search': p.searching = true; say('is searching their Life Deck; shuffle when finished.'); break;
-      case 'senseiSwap': { check(g.status === 'setup' && !p.ready && !p.senseiSwapped, 'Sensei swaps happen before you finish setup.'); const ids = a.uids; check(Array.isArray(ids) && ids.length > 0 && ids.length <= p.zones.deck.length && new Set(ids).size === ids.length, 'Select distinct Sensei cards to swap.'); const cards = ids.map(id => p.zones.senseiDeck.find(c => c.uid === id)); check(cards.every(Boolean), 'Sensei card not found.'); check(!cards.some(requiresFusion), 'Gogeta, Super Saiyan 4 cannot be swapped out at the beginning of the game.'); let outgoing; if(activeSensei(g,seat)==='kid-buu-125-piccolo-sensei'){check(Array.isArray(a.deckUids)&&a.deckUids.length===cards.length&&new Set(a.deckUids).size===cards.length,'Choose an equal number of Life Deck cards for Piccolo Sensei.');outgoing=a.deckUids.map(uid=>p.zones.deck.find(c=>c.uid===uid));check(outgoing.every(Boolean),'Choose Life Deck cards currently in your deck.');p.zones.deck=p.zones.deck.filter(c=>!a.deckUids.includes(c.uid));}else outgoing=p.zones.deck.splice(0,cards.length);p.zones.senseiDeck = p.zones.senseiDeck.filter(c => !ids.includes(c.uid)); p.zones.senseiDeck.push(...outgoing); p.zones.deck.push(...cards); shuffle(p.zones.deck); g.lastShuffle = {version:g.version+1, owners:[seat]}; p.senseiSwapped = true; say(`revealed Sensei choices: ${cards.map(c => c.name).join(', ')}; swapped ${cards.length} ${activeSensei(g,seat)==='kid-buu-125-piccolo-sensei'?'chosen':'top'} Life Deck cards and shuffled.`); break; }
+      case 'senseiSwap': { check(g.status === 'setup' && !p.ready && !p.senseiSwapped, 'Sensei swaps happen before you finish setup.'); const ids = a.uids; check(Array.isArray(ids) && ids.length > 0 && ids.length <= p.zones.deck.length && new Set(ids).size === ids.length, 'Select distinct Sensei cards to swap.'); const cards = ids.map(id => p.zones.senseiDeck.find(c => c.uid === id)); check(cards.every(Boolean), 'Sensei card not found.'); check(!cards.some(requiresFusion), 'Gogeta, Super Saiyan 4 cannot be swapped out at the beginning of the game.'); let outgoing; if(activeSensei(g,seat)==='kid-buu-125-piccolo-sensei'){check(Array.isArray(a.deckUids)&&a.deckUids.length===cards.length&&new Set(a.deckUids).size===cards.length,'Choose an equal number of Life Deck cards for Piccolo Sensei.');outgoing=a.deckUids.map(uid=>p.zones.deck.find(c=>c.uid===uid));check(outgoing.every(Boolean),'Choose Life Deck cards currently in your deck.');p.zones.deck=p.zones.deck.filter(c=>!a.deckUids.includes(c.uid));}else outgoing=p.zones.deck.splice(0,cards.length);p.zones.senseiDeck = p.zones.senseiDeck.filter(c => !ids.includes(c.uid)); p.zones.senseiDeck.push(...outgoing); p.zones.deck.push(...cards); shuffleLifeDeck(g,seat); p.senseiSwapped = true; say(`revealed Sensei choices: ${cards.map(c => c.name).join(', ')}; swapped ${cards.length} ${activeSensei(g,seat)==='kid-buu-125-piccolo-sensei'?'chosen':'top'} Life Deck cards and shuffled.`); break; }
       case 'counter': { check(['stages','level'].includes(a.counter) && [-1,1].includes(a.delta), 'Invalid counter.'); const max = a.counter === 'level' ? p.personalities.length : a.counter === 'anger' ? (activeMastery(g,1-seat)==='trunks-149-blue-style-mastery'?6:5) : p.personalities[p.level - 1].maxStages; const min = a.counter === 'level' ? 1 : 0; p[a.counter] = Math.max(min, Math.min(max, p[a.counter] + a.delta)); if (['level','stages'].includes(a.counter)) p.power = null; if (a.counter === 'level') p.stages = Math.min(p.stages, p.personalities[p.level - 1].maxStages); say(['level','stages'].includes(a.counter)?`set ${mpStatus(g,seat)} (manual).`:`set ${a.counter} to ${p[a.counter]} (manual).`); break; }
       case 'powerUp': powerUpStep(g,seat,say); break;
       case 'respond': answerAttack(g, seat, a, say); break;

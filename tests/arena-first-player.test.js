@@ -3,8 +3,9 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {catalog} from '../public/cards/catalog.js';
 import {powerChart} from '../public/personality-power.js';
-import {newGame,addPlayer,act,view,parseDeck} from '../public/game.js';
-import {practiceDeck} from '../public/practice-deck.js';
+import {shuffleLifeDeck} from '../public/arena-shuffle.js';
+import {newGame,addPlayer,act,view,parseDeck,shuffle,randomInt} from '../public/game.js';
+import {practiceDeck,gtPracticeDeck} from '../public/practice-deck.js';
 import {alignmentOptions,printedAlignment,firstPlayerRule} from '../public/arena-setup-rules.js';
 import {needsSenseiChoice} from '../public/arena-sensei-setup.js';
 const custom=(rating,alignment)=>({alignment,personalities:[1,2,3].map(level=>({id:`custom-${alignment}-${level}`,level,pur:1,powerLevels:[0,10,20,30,40,rating,rating+1]})),cards:[{id:'test-life',qty:20}]});
@@ -150,4 +151,80 @@ test('each seat uses the advancement method from its loaded deck',()=>{
   const g=setup([{...a,advancement:'discard'},b]);
   for(const seat of [0,1]) assert.deepEqual(view(g,seat).players.map(p=>p.advancement),['discard','anger']);
   assert.throws(()=>parseDeck({...a,advancement:'invalid'}),/advancement/);
+});
+
+test('each of the 24 orders of four distinct copies is reachable exactly once',t=>{
+  const draws=[], orders=new Set();
+  t.mock.method(crypto,'getRandomValues',array=>{
+    assert.ok(draws.length);
+    return array.fill(draws.shift());
+  });
+  for(let i=0;i<4;i++)for(let j=0;j<3;j++)for(let k=0;k<2;k++){
+    draws.push(i,j,k);
+    const cards=[0,1,2,3].map(copy=>({id:'same',copy,uid:'old'+copy}));
+    shuffle(cards);
+    assert.equal(draws.length,0);
+    assert.deepEqual(cards.map(c=>c.copy).sort(),[0,1,2,3]);
+    assert.ok(cards.every(c=>!c.uid.startsWith('old')));
+    assert.equal(new Set(cards.map(c=>c.uid)).size,4);
+    orders.add(cards.map(c=>c.copy).join(''));
+  }
+  assert.equal(orders.size,24);
+  // For three choices 2^32-1 is the one value outside a whole interval.
+  draws.push(0xffffffff,2);
+  assert.equal(randomInt(3),2);
+  assert.equal(draws.length,0);
+  assert.throws(()=>randomInt(0),RangeError);
+  shuffle([]);
+});
+
+test('both Life Decks use independent fresh samples at every start in all three formats',t=>{
+  const draws=[];
+  t.mock.method(crypto,'getRandomValues',array=>{
+    assert.ok(draws.length);
+    return array.fill(draws.shift());
+  });
+  for(const format of ['expanded','z','gt']){
+    const deck=format==='gt'?gtPracticeDeck():practiceDeck();
+    for(const round of [0,1]){
+      const game=newGame(format),expected=[];
+      for(const seat of [0,1]){
+        addPlayer(game,'p'+seat,'Player '+seat);
+        act(game,seat,{type:'load',deck});
+        const order=game.players[seat].zones.deck.map(c=>c.id);
+        // Choosing 0 at every step rotates left, choosing i keeps the order.
+        const rotate=round===seat;
+        for(let i=order.length-1;i>0;i--)draws.push(rotate?0:i);
+        if(rotate)order.push(order.shift());
+        expected.push(order);
+      }
+      act(game,0,{type:'start'});
+      assert.deepEqual(game.players.map(p=>p.zones.deck.map(c=>c.id)),expected);
+      assert.equal(draws.length,0);
+      assert.deepEqual(view(game,0).lastShuffle.owners,[0,1]);
+      assert.deepEqual(view(game,1).players[0].zones.deck,{count:expected[0].length});
+      assert.match(game.log.at(-1).text,/Both Life Decks were shuffled/);
+    }
+  }
+});
+
+test('manual and card-effect shuffles both close searches, renew IDs and report each affected owner once',t=>{
+  const deck={...custom(100,'hero'),cards:['a','b','c','d'].map(id=>({id}))};
+  const g=ready(setup([deck,custom(200,'villain')]));
+  const ids=()=>g.players[0].zones.deck.map(c=>c.id);
+  const original=ids(),oldIds=new Set(g.players[0].zones.deck.map(c=>c.uid));
+  t.mock.method(crypto,'getRandomValues',array=>array.fill(0));
+  act(g,0,{type:'search'});
+  act(g,0,{type:'shuffle'});
+  assert.deepEqual(ids(),original.slice(1).concat(original[0]));
+  assert.ok(g.players[0].zones.deck.every(c=>!oldIds.has(c.uid)));
+  assert.equal(view(g,0).players[0].searchCards,null);
+  act(g,0,{type:'search'});
+  assert.equal(view(g,0).players[0].searchCards.length,4);
+  shuffleLifeDeck(g,0);
+  assert.deepEqual(ids(),original.slice(2).concat(original.slice(0,2)));
+  assert.equal(view(g,0).players[0].searchCards,null);
+  shuffleLifeDeck(g,1);
+  shuffleLifeDeck(g,0);
+  assert.deepEqual(g.lastShuffle,{version:g.version+1,owners:[0,1]});
 });

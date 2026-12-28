@@ -1,3 +1,4 @@
+import {randomInt, shuffleLifeDeck as shuffle} from './arena-shuffle.js?v=20261228-regional-deck';
 import {arenaCatalog as catalog, namedForPersonality, cardRules, compileCard} from './card-rules.js?v=20261228-regional-deck';
 import {dragonBallKey} from './dragon-ball-effects.js';
 import {requiresFusion} from './decks/eligibility.js';
@@ -120,23 +121,7 @@ export function once(job, key, fn) {
   }
 }
 
-export function shuffle(g, seat) {
-  const cards = g.players[seat].zones.deck;
-  for (let i = cards.length - 1; i > 0; i--) {
-    const limit = 4294967296 - 4294967296 % (i + 1);
-    let x;
-    do {
-      x = crypto.getRandomValues(new Uint32Array(1))[0];
-    } while (x >= limit);
-    const j = x % (i + 1);
-    [cards[i], cards[j]] = [cards[j], cards[i]];
-  }
-  for (const c of cards) c.uid = crypto.randomUUID();
-  g.lastShuffle = {
-    version: g.version + 1,
-    owners: [seat]
-  };
-}
+export {shuffle};
 export function moveForPower(g, job, owner, from, to, c, {
   bottom = false,
   skipReplacement = false,
@@ -848,12 +833,7 @@ function runPower(g, job) {
       });
       if (q.zones.hand.length) {
         if (ctx.black) {
-          const limit = 4294967296 - 4294967296 % q.zones.hand.length;
-          let n;
-          do {
-            n = crypto.getRandomValues(new Uint32Array(1))[0];
-          } while (n >= limit);
-          moveForPower(g, job, other, 'hand', 'discard', q.zones.hand[n % q.zones.hand.length]);
+          moveForPower(g, job, other, 'hand', 'discard', q.zones.hand[randomInt(q.zones.hand.length)]);
         } else {
           const selected = pick(g, job, 'opponent', 'Choose a card to discard for Black Style Mastery.', q
             .zones.hand, {

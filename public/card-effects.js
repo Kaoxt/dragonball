@@ -1,3 +1,4 @@
+import {randomInt} from './arena-shuffle.js?v=20261228-regional-deck';
 import {runEventEffect, returnTrainedCards} from './arena-event-effects.js?v=20261228-regional-deck';
 import {gtRules} from './arena-formats.js?v=20261228-regional-deck';
 import { arenaCatalog as catalog, cardData, cardRules, cardName, compileCard, defenseShieldRule, playerCondition, isMajinPersonality } from './card-rules.js?v=20261228-regional-deck';
@@ -521,14 +522,20 @@ export function finishCardUse(g,job) {
   if(!job.context.forceCleanup&&program.remain&&(use?.count||0)<useLimit(g,job.owner,program,use)&&(!job.context.empowered||cardRules(c).indexOf('Remain')<job.context.empowerOffset))return;
   let to=plan.afterUse;
   if(job.context.empowered&&/Banish after use/i.test(cardRules(c).slice(job.context.empowerOffset||0)))to='discard';
-  const destination=program.afterUse&&!(job.context.blocked&&program.afterUse.scope==='hit')&&(!job.context.empowered||program.afterUse.index<(job.context.empowerIndex??Infinity))?program.afterUse:null;
+  let destination=program.afterUse&&!(job.context.blocked&&program.afterUse.scope==='hit')&&(!job.context.empowered||program.afterUse.index<(job.context.empowerIndex??Infinity))?program.afterUse:null;
+  if(destination?.condition&&!condition(g,job.owner,destination.condition)){
+    to=destination.otherwise||to;
+    destination=null;
+  }
   if(destination)to=destination.to;
   const bottomForPinpoint = job.context.pinpoint && zone === 'combat' && to !== 'removed' &&
     ['Physical Combat','Energy Combat','Event'].includes(cardData(c).type);
   if (bottomForPinpoint) to = 'deck';
-  moveForPower(g,job,job.owner,zone,to,c,{bottom:bottomForPinpoint || !!destination?.bottom});
-  if(destination?.shuffle && !bottomForPinpoint)shuffle(g,job.owner);
-  if(g.lastPlay?.uid===c.uid&&g.lastPlay.version===g.version+1)g.lastPlay.to=to;
+  // Entering a private zone changes the UID and gives borrowed cards back.
+  const uid=c.uid,owner=c.borrowedFrom??job.owner;
+  if(!moveForPower(g,job,job.owner,zone,to,c,{bottom:bottomForPinpoint || !!destination?.bottom}))return;
+  if(destination?.shuffle && !bottomForPinpoint)shuffle(g,owner);
+  if(g.lastPlay?.uid===uid&&g.lastPlay.version===g.version+1)g.lastPlay.to=to;
 }
 function targetsForMove(g,job,op) {
   return seats(job.owner,op.target).flatMap(seat=>{
@@ -549,7 +556,7 @@ function performMove(g,job,op,key) {
   let candidates=targetsForMove(g,job,op),selected;if(op.amount===0)return true;
   if(op.bottomChoices)candidates=candidates.slice(0,op.bottomChoices);
   if(op.cost)require(candidates.length>=op.amount,'Not enough cards to pay this cost.');
-  if(op.random){const pool=[...candidates];selected=[];while(pool.length&&selected.length<op.amount)selected.push(pool.splice(Math.floor(Math.random()*pool.length),1)[0]);}
+  if(op.random){const pool=[...candidates];selected=[];while(pool.length&&selected.length<op.amount)selected.push(pool.splice(randomInt(pool.length),1)[0]);}
   else if(op.choose) {
     const opts=candidates.map(x=>({...cardOptions([x.c])[0],value:x.seat+':'+x.zone+':'+x.c.uid}));
     const prompt=op.prompt||(op.shuffle&&op.optional&&op.from==='discard'&&op.to==='deck'&&op.target==='self'&&!op.filter
@@ -566,7 +573,9 @@ function performMove(g,job,op,key) {
   }
   if(op.cost&&op.from==='hand'&&selected.length===1)job.paidCardType=cardData(selected[0].c).type;
   for(const x of selected)moveForPower(g,job,x.seat,x.zone,op.to,x.c,{bottom:!!op.bottom});
-  if(op.shuffle&&selected.length)shuffle(g,selected[0].seat);
+  if(op.shuffle&&selected.length){
+    for(const seat of new Set(selected.map(x=>x.seat)))shuffle(g,seat);
+  }
   else if(op.shuffle&&!op.optional&&op.target==='self')shuffle(g,job.owner);
   return true;
 }
@@ -1158,6 +1167,9 @@ export function runCardEffectJob(g,job) {
         job.ops=job.ops.filter((x,i)=>i<=job.pc||x.index===undefined||x.index<choice.index);
         note(g,job,'Used Empower '+choice.amount+'.');
       }
+    } else if(op.op==='discardDamagedAlly'){
+      const ally=find(g,1-job.owner,'allies',op.uid);
+      if(ally)moveForPower(g,job,1-job.owner,'allies','discard',ally);
     } else if(op.op==='cleanup')finishCardUse(g,job);
     else throw new Error('Unknown card effect.');
     job.pc++;
@@ -1199,6 +1211,8 @@ export function afterCardAttack(g,attack,blocked) {
       ]
     }]});
   }
+  if(!blocked&&attack.resolution?.stages>0&&compileCard(c).discardDamagedAlly)
+    ops.push({op:'discardDamagedAlly',uid:attack.resolution.targetUid});
   ops.push({op:'cleanup'});
   enqueuePower(g,{kind:'cardEffect',key:'card-effect',owner:seat,source:source(c,attack.from),ops,context:{blocked,pinpoint:!!(attack.focused && attack.orangePinpoint),empowered:attack.empowered,empowerIndex:attack.empowerIndex,empowerOffset:attack.empowerOffset}});
   const player=g.players[seat];if(player.cardEffects)player.cardEffects.modifiers=player.cardEffects.modifiers.filter(x=>!x.next||x.attackType&&x.attackType!==attack.type||x.afterAttack===(attack.effectId||attack.version));
@@ -1362,6 +1376,11 @@ export function cardDamageModifiers(g,attack,card={id:attack.cardId}) {
   const p=g.players[attack.owner],mods=p.cardEffects?.modifiers||[];
   const active=mods.filter(x=>(x.duration==='turn'?x.turn===g.turnNumber:x.combat===(g.combatId??g.turnNumber))&&(!x.attackType||x.attackType===attack.type)&&(!x.next||x.afterAttack!==(attack.effectId||attack.version)));
   const out={stages:0,life:attack.empower||0,notes:attack.empower?['Empower +'+attack.empower+' life cards']:[]};
+  const bonus=card?.id&&compileCard(card).conditionalLife;
+  if(bonus&&condition(g,attack.owner,bonus.condition)){
+    out.life+=bonus.amount;
+    out.notes.push(cardName(card)+': +'+bonus.amount+' life cards');
+  }
   if(g.players.some(x=>x.zones.location.some(c=>c.id===treeOfMight&&faceUp(g,c)))){
     out.stages+=2;out.notes.push('Tree of Might: +2 stages');
   }

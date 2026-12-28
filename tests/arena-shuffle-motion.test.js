@@ -111,3 +111,17 @@ test('restored sessions, hidden tabs, reduced motion and fewer than two cards do
   g.players[0].zones.deck.length=1;act(g,0,{type:'shuffle'});h.render(g);assert.equal(h.visible().length,0);
 });
 
+
+test('a new practice game shows its actual opening shuffle once even after an alignment change',()=>{
+  const g=table({setup:true}), h=harness(), opening=g.lastShuffle;
+  act(g,1,{type:'alignment',alignment:'villain'});
+  assert.equal(g.lastShuffle,undefined);
+  h.context.animateDeckShuffle(view(g,0),null,opening);
+  assert.deepEqual(h.piles.map(pile=>pile.cards.length),[3,3]);
+  h.advance(900);
+  h.render(g);
+  assert.equal(h.visible().length,0);
+  const restored=harness();
+  restored.render(table({setup:true}));
+  assert.equal(restored.visible().length,0);
+});

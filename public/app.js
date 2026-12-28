@@ -19,7 +19,7 @@ import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from '
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion, revealPower } from './arena-play-motion.js?v=20261226-power-reveal';
 import { newGame, addPlayer, act, view, parseDeck, cardImage as gameCardImage } from './game.js?v=20261228-regional-deck';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js?v=20261228-regional-deck';
-import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
+import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261228-regional-deck';
 import { setupBattleLog } from './arena-battle-log.js?v=20261226-wide-cards';
 import { setupArenaReports } from './arena-reports.js?v=20261228-reports';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
@@ -317,6 +317,7 @@ async function practice() {
   await window.DragonSession?.ready;
   // Validate before leaving the lobby; a bad saved deck must not create a broken table.
   const next = newGame(lobbyFormat());
+  let openingShuffle;
   const opponent = selectedComputerDeck();
   if (!opponent) { $('computer-deck').focus(); return; }
   try {
@@ -328,13 +329,15 @@ async function practice() {
     act(next, 0, {type:'load',deck});
     act(next, 1, {type:'load',deck:opponent});
     act(next, 0, {type:'start'});
+    // Alignment can advance the game version before the first practice render.
+    openingShuffle = next.lastShuffle;
     const computer = next.players[1];
     if (!computer.alignment) {
       act(next, 1, {type:'alignment', alignment:printedAlignment(computer.personalities[0]) || 'villain'});
     }
   } catch (e) { return toast(e.message); }
   resumeAttempt++; intentional = true; disconnect(); room = ''; location.hash = ''; seat = 0; pendingLobbyLoad = null;
-  practiceGame = next; game = view(practiceGame, seat); selected = null; practiceStatus(); render();
+  practiceGame = next; game = view(practiceGame, seat); selected = null; practiceStatus(); render(openingShuffle);
 }
 const labels = { deck: 'Life Deck', hand: 'Hand', combat: 'Combat cards', noncombat: 'Setups', drills: 'Drills', allies: 'Allies', dragonballs: 'Dragon Balls', location: 'Battleground / Location', discard: 'Discard', removed: 'Banished', senseiDeck: 'Sensei Deck', mp: 'Main Personality', mastery: 'Mastery', sensei: 'Sensei' };
 function startPracticeMatch() {
@@ -577,7 +580,7 @@ function fieldHTML(p, owner, turnOwner) {
   return `<section class="player-field ${owner !== seat ? 'opponent' : ''}" aria-label="${owner === seat ? 'Your' : 'Opponent’s'} side"><div class="player-meta">${owner !== seat ? opponentHandBacks(p.zones.hand) : ''}<div class="player-identity" title="${esc(p.name)} · ${owner === seat ? 'You' : 'Opponent'}"><span class="player-badge"${owner === turnOwner ? ' aria-current="true"' : ''}>${characterHTML(p,cardImage,{powerLabel})}<span class="badge-details"><span class="character-caption"><strong class="player-name">${esc(p.name)}</strong>${mpReadout(p,owner)}</span>${badgeStats(p,owner)}</span></span></div></div>${tableHTML(p,owner)}</section>`;
 }
 
-function render() {
+function render(openingShuffle = null) {
   cancelCardDrag();
   turnConfirmation.sync(game, seat); senseiSetup.sync(); handAttackPicker.sync();
   const battle = captureBattleEffects(game, seat);
@@ -668,7 +671,7 @@ function render() {
   matchup.after(() => turnNotices.after(() => {
     const sameTable = () => game?.matchId === snapshot.matchId && seat === viewingSeat;
     if (!sameTable()) return tableEffect?.cancel?.();
-    animateDeckShuffle(snapshot, arenaAudio.play);
+    animateDeckShuffle(snapshot, arenaAudio.play, openingShuffle);
     tableEffect?.present();
     const present = () => {
       if (!sameTable()) return;
