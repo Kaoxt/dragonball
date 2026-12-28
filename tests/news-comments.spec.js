@@ -9,6 +9,42 @@ async function serveForumTopic(route, topic) {
   return route.fulfill({contentType:'text/html',status:response.status,body:await response.text()});
 }
 
+test.describe('mobile news images',()=>{
+  test.use({hasTouch:true,viewport:{width:390,height:844}});
+  test('tapping a feed image opens the story, while article images stay on the page',async({page,context})=>{
+    const cover='/api/forum/images/7bb505ce-46ce-4aae-a031-31e7e7767310';
+    const detail='/api/forum/images/c1b18480-1471-45aa-9a3b-d53df48d8a9c';
+    const topic={id:7,title:'Arena update',author:'Editor',member_id:'editor',category_id:4,
+      category_name:'Announcements',created_at:'2026-12-24T11:10:00Z',
+      body:`![Cover](${cover})\n\n[Discussion](/forums/topic/7)\n![Details](${detail})`};
+    await page.route('**/news/7',route=>route.fulfill({path:'public/index.html'}));
+    await page.route('**/forums/topic/7',route=>serveForumTopic(route,topic));
+    await page.route('**/api/auth/session',route=>route.fulfill({json:{user:null}}));
+    await page.route('**/api/forum/images/*',route=>route.fulfill({path:'public/apple-touch-icon.png'}));
+    await page.route('**/api/forum?*',route=>{
+      const view=new URL(route.request().url()).searchParams.get('view');
+      return route.fulfill({json:view==='news'?{articles:[topic]}:{topic,replies:[],sections:[],categories:[]}});
+    });
+    await page.goto('/');
+    await page.locator(`a.latest-story[href="/news/7"] img[src="${cover}"]`).tap();
+    const article=page.locator('.story-detail');
+    const discussion=article.getByRole('link',{name:'Discussion'});
+    for(const reload of [false,true]){
+      if(reload)await page.reload();
+      await expect(page).toHaveURL(/\/news\/7$/);
+      await expect(article.locator('img')).toHaveCount(2);
+      await expect(article.locator('a img')).toHaveCount(0);
+      await article.locator(`.story-cover img[src="${cover}"]`).tap();
+      await article.locator(`.story-body img[src="${detail}"]`).tap();
+      await expect(discussion).toHaveAttribute('href','/forums/topic/7');
+      await expect(page).toHaveURL(/\/news\/7$/);
+      expect(context.pages()).toHaveLength(1);
+    }
+    await page.goto('/forums/topic/7');
+    await expect(page.locator('#topic-7 a.forum-post-image[target="_blank"] img')).toHaveCount(2);
+  });
+});
+
 // Serve both detail routes from their normal shells with one shared topic.
 test('an article and its forum topic read and write the same replies',async({page})=>{
   const author={author:'Reader',member_id:'reader',created_at:'2026-10-08T12:00:00Z'};
