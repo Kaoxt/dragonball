@@ -1,6 +1,7 @@
-import {cardRules, compileCard} from './card-rules.js?v=20261228-table-fixes';
+import {namedForPersonality, cardRules, compileCard} from './card-rules.js?v=20261228-regional-deck';
+import {dragonBallKey} from './dragon-ball-effects.js';
 import {requiresFusion} from './decks/eligibility.js';
-import {isNamedByGuard, queuePassiveTriggers, runCardEffectJob, afterCardAttack, recordEffectDeckLoss, captureDragonBall, cardPurBonus, ballEffect, queueCardEffects} from './card-effects.js?v=20261228-table-fixes';
+import {isNamedByGuard, validateCardPlacement, crescentProtected, queuePassiveTriggers, runCardEffectJob, afterCardAttack, recordEffectMove, captureDragonBall, cardPurBonus, ballEffect, queueCardEffects} from './card-effects.js?v=20261228-regional-deck';
 import {
   catalog
 } from './cards/catalog.js';
@@ -45,9 +46,43 @@ const source = (g, seat, zone = 'mastery') => ({
   ...g.players[seat][zone]
 });
 const privateZones = new Set(['deck', 'hand', 'senseiDeck']);
-export const protectedDrills = (g, seat) => has(g, seat, 'majin-buu-131-freestyle-mastery');
-export const discardDestination = (g, seat, c) => has(g, seat, 'majin-buu-139-namekian-style-mastery') &&
-  style(c) !== 'Namekian' ? 'removed' : 'discard';
+const focusingDrill = 'saiyan-234-orange-focusing-drill';
+const trainingDrill = 'shadow-dragon-210-orange-training-drill';
+const hasDrill = (g, seat, id) => g.players[seat].zones.drills.some(c =>
+  c.id === id && !c.faceDown && c.blankTurn !== g.turnNumber && !isNamedByGuard(g, c));
+export function protectedDrills(g, seat, card, to = 'discard', levelChange = false) {
+  if (to === 'discard' && has(g, seat, 'majin-buu-131-freestyle-mastery')) return true;
+  return (to === 'discard' || to === 'removed') && !levelChange && !!card &&
+    card.id !== focusingDrill && hasDrill(g, seat, focusingDrill);
+}
+export function discardDrillsOnLevelChange(g, job, seat) {
+  // Check Training before moving any cards, so the order on the table is immaterial.
+  const training = hasDrill(g, seat, trainingDrill);
+  for (const card of [...g.players[seat].zones.drills]) {
+    if (training && card.id !== trainingDrill && card.id !== focusingDrill) continue;
+    moveForPower(g, job, seat, 'drills', 'discard', card, {levelChange:true});
+  }
+}
+export function nonDamageProtection(g, seat, from, to, job) {
+  if (!['discard','removed'].includes(to) || !['hand','deck','discard'].includes(from)) return '';
+  // Discarding down, discard advancement and parity are game rules.
+  if (!job.source.id || job.key==='gt-advance') return '';
+  if (crescentProtected(g, seat)) return "Hercule's Crescent Punch";
+  if (from === 'deck' && hasDrill(g, seat, 'kid-buu-071-recoome-s-vogue-drill') &&
+      (seat !== job.owner || to === 'discard' && /Personality/.test(data(job.source).type)))
+    return "Recoome's Vogue Drill";
+  return '';
+}
+export function discardDestination(g, seat, c) {
+  // Non-damage discards count even if a Dragon Ball goes straight to the
+  // bottom of the deck. An alternate printing of a ball in play also counts.
+  if (isType(c, 'Dragon Ball')) {
+    const key = dragonBallKey(name(c));
+    const duplicate = g.players.some(p=>p.zones.dragonballs.some(b=>b.uid!==c.uid && dragonBallKey(name(b))===key));
+    return duplicate ? 'removed' : 'deck';
+  }
+  return has(g, seat, 'majin-buu-139-namekian-style-mastery') && style(c) !== 'Namekian' ? 'removed' : 'discard';
+}
 export const cannotWinByAnger = (g, seat) => g.players[seat].advancement==='discard' || ['majin-buu-146-saiyan-style-mastery',
   'baby-239-saiyan-supreme-mastery'
 ].includes(activeMastery(g, seat)) || activeSensei(g, seat) === 'kid-buu-102-goku-sensei' || !!readState(g
@@ -107,18 +142,27 @@ export function shuffle(g, seat) {
 }
 export function moveForPower(g, job, owner, from, to, c, {
   bottom = false,
-  skipReplacement = false
+  skipReplacement = false,
+  levelChange = false,
+  ruleMove = false
 } = {}) {
   const p = g.players[owner],
     at = p.zones[from].findIndex(x => x.uid === c.uid);
   require(at >= 0, 'The selected card moved. Choose again.');
   if (to === 'location' && from !== to) replaceField(g,owner,c,job);
-  if (from === 'drills' && to === 'discard' && protectedDrills(g, owner)) {
-    note(g, job, name(c) + ' is protected from discard.');
+  const protection = !ruleMove && nonDamageProtection(g, owner, from, to, job);
+  if (protection) {
+    note(g, job, protection + ' prevents this card effect.');
+    return false;
+  }
+  if (from === 'drills' && protectedDrills(g, owner, c, to, levelChange)) {
+    note(g, job, name(c) + ' is protected from ' + (to === 'discard' ? 'discard.' : 'banishment.'));
     return false;
   }
   if(to==='removed'&&job.owner!==owner&&['allies','noncombat'].includes(from)&&ballEffect(g,owner,'protectBanish'))to='discard';
+  const discardingBall = to === 'discard' && isType(c, 'Dragon Ball') && !skipReplacement;
   if (to === 'discard' && !skipReplacement) to = discardDestination(g, owner, c);
+  if (discardingBall) bottom = true;
   const oldUid = c.uid,
     shown = !privateZones.has(to) || !privateZones.has(from);
   p.zones[from].splice(at, 1);
@@ -126,14 +170,25 @@ export function moveForPower(g, job, owner, from, to, c, {
   c.rested = false;
   delete c.position;
   if (from === 'drills' && to !== 'drills') delete c.namedCard;
+  if (from === 'dragonballs' && to !== 'dragonballs') {
+    delete c.ballBlanked;
+    delete c.ballPowerActive;
+  }
   if (privateZones.has(to)) c.uid = crypto.randomUUID();
-  if (to === 'deck' && !bottom) p.zones.deck.unshift(c);
-  else p.zones[to].push(c);
-  recordEffectDeckLoss(g, job, owner, from, to);
+  // Cards played from the other player's hand revert to their original
+  // owner when leaving play (Expanded CRD, Ownership).
+  const returning=c.borrowedFrom!=null && (privateZones.has(to)||to==='removed'||to==='discard');
+  const destination=returning?c.borrowedFrom:owner;
+  if(returning)delete c.borrowedFrom;
+  const pile=g.players[destination].zones[to];
+  if (to === 'deck' && !bottom) pile.unshift(c);
+  else pile.push(c);
+  recordEffectMove(g, job, owner, from, discardingBall ? 'discard' : to, c);
   event(g, job).moves.push({
     owner,
     from,
     to,
+    ...(destination!==owner?{toOwner:destination}:{}),
     ...(shown ? {
       id: c.id,
       name: name(c),
@@ -186,12 +241,14 @@ export function gainStages(g, job, seat, n, {
 
 export function levelUp(g, job, seat, {
   anger = false,
-  gt = false
+  gt = false,
+  keepDrills = false,
+  target = null
 } = {}) {
   const p = g.players[seat],
     before = p.level;
-  if (gt || (!anger && data(job.source).game==='Dragon Ball GT')) state(p).noMppv = true;
-  p.level = Math.min(p.personalities.length, p.level + 1);
+  if (gt || (!anger && job.owner===seat && data(job.source).game==='Dragon Ball GT')) state(p).noMppv = true;
+  p.level = Math.min(p.personalities.length, target ?? (p.level + 1));
   p.stages = maximum(mp(p));
   p.power = null;
   delete state(p).allyControl;
@@ -202,7 +259,7 @@ export function levelUp(g, job, seat, {
       before,
       after: p.level
     });
-    for (const c of [...p.zones.drills]) moveForPower(g, job, seat, 'drills', 'discard', c);
+    if (!keepDrills) discardDrillsOnLevelChange(g, job, seat);
   }
   if (anger) {
     p.anger = 0;
@@ -222,6 +279,21 @@ export function changeAnger(g, job, seat, amount) {
     return;
   }
   if (amount > 0 && job.owner === seat && p.advancement === 'discard') return;
+  // Winter Countryside caps each source separately, including repeat uses
+  // of the same card. A second copy has its own allowance (Expanded CRD).
+  if (amount > 0 && g.players.some(player=>player.zones.location.some(c=>
+      c.id==='android-093-winter-countryside' && !c.faceDown && c.blankTurn!==g.turnNumber))) {
+    const effects=state(p);
+    if(effects.winter?.turn!==g.turnNumber)effects.winter={turn:g.turnNumber,sources:[]};
+    const key=job.source.uid || job.owner+':'+(job.source.id || job.source.name);
+    if(effects.winter.sources.includes(key)){
+      note(g,job,'Winter Countryside already allowed this card to raise '+p.name+'’s anger this turn.');
+      return;
+    }
+    effects.winter.sources.push(key);
+    if(amount>1)note(g,job,'Winter Countryside capped the anger gain at 1.');
+    amount=1;
+  }
   const threshold = ['trunks-149-blue-style-mastery', cosmicBlue].includes(activeMastery(g, 1 - seat)) ? 6 : 5,
     raised = Math.max(0, Math.min(threshold, before + amount));
   p.anger = raised;
@@ -247,13 +319,7 @@ export function changeAnger(g, job, seat, amount) {
 }
 
 function matchingNamed(p, c) {
-  if (/Personality|Mastery|Sensei|Dragon Ball/.test(data(c).type || '')) return false;
-  const character = personalityCharacter(mp(p)),
-    aliases = character === 'majin buu' ? ['majin buu', 'buu'] : character === 'mighty mask' ? ['mighty mask',
-      'goten', 'kid trunks'
-    ] : character === 'ginyu force' ? ['captain ginyu', 'jeice', 'guldo', 'recoome', 'burter'] : [character];
-  return aliases.some(n => n && new RegExp('(?:^|[^a-z])' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') +
-    '(?:[^a-z]|$)', 'i').test(name(c)));
+  return namedForPersonality(mp(p), c);
 }
 
 export function cardOptions(cards, prefix = '') {
@@ -368,6 +434,8 @@ function capture(g, job, key = 'capture', optional = false) {
   });
   return true;
 }
+const crescentCosts = new Set(['blue-cell','black-cell','black-buu','blue-summoning','blue-buu',
+  'freestyle-buu','freestyle-world','red-trunks','red-cell','saiyan-cell']);
 export function powerPlan(g, seat, zone = 'mastery') {
   const p = g.players[seat],
     c = p?.[zone],
@@ -402,12 +470,16 @@ export function powerPlan(g, seat, zone = 'mastery') {
     else if (a.when === 'rejuvenation' && g.phase !== 'Rejuvenation') reason = 'Use during Rejuvenation.';
     else if (a.when === 'combat' && (g.phase !== 'Combat' || g.pendingAttack || currentActor(g) !== seat))
       reason = 'Use during Combat outside an opponent’s Attack Phase.';
+    if (!reason && crescentCosts.has(a.key) && crescentProtected(g, seat))
+      reason = "Hercule's Crescent Punch prevents paying this cost.";
     if (!reason && a.key === 'black-smoke-dragon' && !g.players[1-seat].zones.discard.length)
       reason = 'Your opponent’s discard pile is empty.';
     if (!reason && a.key === 'eternal-dragon' && String(p.alignment || data(mp(p)).alignment).toLowerCase() !== 'hero')
       reason = 'Your MP must be a Hero.';
     if (!reason && a.key === 'giru-sensei' && !p.zones.hand.some(card => isType(card,'Dragon Ball')))
       reason = 'You need a Dragon Ball in hand.';
+    if (!reason && a.key === 'orange-rejuvenate' && !p.zones.discard.some(c=>isType(c,'Drill')))
+      reason = 'No discarded Drill to rejuvenate.';
     if (!reason && a.key === 'red-trunks' && !p.zones.discard.length) reason =
       'Your discard pile is empty.';
     if (!reason && ['blue-cell', 'black-cell'].includes(a.key) && !p.zones.hand.length) reason =
@@ -418,8 +490,8 @@ export function powerPlan(g, seat, zone = 'mastery') {
       reason = 'Two Blue Style cards in hand are required.';
     if (!reason && a.key === 'blue-buu' && !p.zones.discard.some(c => style(c) === 'Blue')) reason =
       'A Blue Style discard is required.';
-    if (!reason && a.key === 'orange-buu' && (protectedDrills(g, seat) || !p.zones.drills.some(c => style(
-        c) === 'Orange'))) reason = 'An Orange Drill you can discard is required.';
+    if (!reason && a.key === 'orange-buu' && !p.zones.drills.some(c => style(c) === 'Orange' &&
+        !protectedDrills(g, seat, c))) reason = 'An Orange Drill you can discard is required.';
     if (!reason && a.key === 'blue-destruction' && !p.zones.noncombat.some(c => style(c) === 'Blue'))
       reason = 'A Blue Setup in play is required.';
     if (!reason && a.key === 'orange-aura' && !p.zones.allies.length) reason =
@@ -502,7 +574,8 @@ export function publicPowerChoice(g, seat) {
     id: q.id,
     owner: q.job.owner,
     chooser: q.seat,
-    sourceName: q.job.source.zone==='deck'&&q.seat!==seat?'Life Deck':name(q.job.source),
+    sourceName: q.seat!==seat && q.job.source.zone==='deck' ? 'Life Deck' :
+      q.seat!==seat && q.job.source.zone==='senseiDeck' ? 'Sensei Deck' : name(q.job.source),
     sourceType: q.job.source.zone,
     manual:!!q.manual,
     ...(q.ruling ? {ruling:true} : {}),
@@ -835,7 +908,7 @@ function runPower(g, job) {
       break;
     }
     case 'west-kai': {
-      const cards = protectedDrills(g, other) ? [] : q.zones.drills,
+      const cards = q.zones.drills.filter(c => !protectedDrills(g, other, c)),
         chosen = pick(g, job, 'drills', 'Choose up to two opposing Drills to discard.', cards, {
           min: 0,
           max: 2
@@ -863,8 +936,8 @@ function runPower(g, job) {
       break;
     }
     case 'orange-buu': {
-      const c = pick(g, job, 'cost', 'Choose your Orange Drill to discard.', protectedDrills(g, seat) ? [] : p
-        .zones.drills.filter(c => style(c) === 'Orange'));
+      const c = pick(g, job, 'cost', 'Choose your Orange Drill to discard.',
+        p.zones.drills.filter(c => style(c) === 'Orange' && !protectedDrills(g, seat, c)));
       if (c === null) return false;
       
   once(job, 'cost', () => {
@@ -872,8 +945,11 @@ function runPower(g, job) {
         markUse(g, job);
         moveForPower(g, job, seat, 'drills', 'discard', c[0]);
       });
-      const found = pick(g, job, 'search', 'Search for two Drills with different names.', validDrills(g, seat,
-        p.zones.deck), {
+      const eligible = validDrills(g, seat, p.zones.deck).filter(drill => {
+        try { validateCardPlacement(g, seat, drill); return true; }
+        catch { return false; }
+      });
+      const found = pick(g, job, 'search', 'Search for two Drills with different names.', eligible, {
         min: 0,
         max: 2,
         distinctNames: true
@@ -881,6 +957,7 @@ function runPower(g, job) {
       if (found === null) return false;
       for (const c of found) {
         require(validDrills(g, seat, [c]).length, 'Choose Drills from the same Style, or Freestyle Drills.');
+        validateCardPlacement(g, seat, c);
         moveForPower(g, job, seat, 'deck', 'drills', c);
         queuePassiveTriggers(g, seat, 'onPlay', {playedCard:c});
       }
@@ -958,7 +1035,7 @@ function runPower(g, job) {
       const c = pick(g, job, 'cost', 'Choose a Blue Setup to discard.', p.zones.noncombat.filter(c => style(
         c) === 'Blue'));
       if (c === null) return false;
-      const targets = [...q.zones.noncombat, ...(protectedDrills(g, other) ? [] : q.zones.drills)],
+      const targets = [...q.zones.noncombat, ...q.zones.drills.filter(c => !protectedDrills(g, other, c))],
         target = pick(g, job, 'target', 'Choose an opposing Setup or Drill.', targets);
       if (target === null) return false;
       require(c[0] && target[0], 'Choose both a Blue Setup and an opposing card.');
@@ -1017,8 +1094,8 @@ function runPower(g, job) {
       break;
     }
     case 'black-world-hit': {
-      const targets = g.players.flatMap((player, i) => [...(!protectedDrills(g, i) ? player.zones.drills :
-        []), ...(ctx.blackPhysical ? player.zones.noncombat : [])
+      const targets = g.players.flatMap((player, i) => [...player.zones.drills.filter(c =>
+        !protectedDrills(g, i, c)), ...(ctx.blackPhysical ? player.zones.noncombat : [])
         ].map(c => ({
           value: i + ':' + c.uid,
           label: player.name + ' · ' + name(c),
@@ -1281,7 +1358,7 @@ function setupAttack(g, job) {
     if (id === 'baby-238-saiyan-blitz-mastery' && s === 'Saiyan' && /Saiyan Heritage only/i.test(c
         .rules || '')) state(g.players[other]).skipNextAttack = true;
   });
-  if (id === 'majin-buu-144-red-style-mastery' && s === 'Red' && p.zones.deck.length) {
+  if (id === 'majin-buu-144-red-style-mastery' && s === 'Red' && p.zones.deck.length && !crescentProtected(g, seat)) {
     const focused = yesNo(g, job, 'focused',
       'Discard your top Life Deck card to make this Red attack focused?');
     if (focused === null) return false;
@@ -1313,7 +1390,7 @@ export function afterAttackPowers(g, attack, blocked) {
     };
   if (blocked) {
     if (id === 'world-games-147-red-style-mastery' && s === 'Red' && attack.type === 'energy') {
-      const count = Math.min(q.zones.deck.length, opposingDiscardCount(g, other, 2));
+      const count = nonDamageProtection(g, other, 'deck', 'discard', job) ? 0 : Math.min(q.zones.deck.length, opposingDiscardCount(g, other, 2));
       for (let i = 0; i < count; i++) moveForPower(g, job, other, 'deck', 'discard', q.zones.deck[0]);
       note(g, job, 'The stopped Red energy attack discarded ' + count + ' Life Deck ' + (count === 1 ? 'card.' : 'cards.'));
     }
@@ -1418,7 +1495,7 @@ export function recordBanishedDamage(g, attack, count) {
 }
 export function queueEntryMastery(g, seat) {
   const entry = tablePowerRegistry[activeMastery(g, seat)]?.actions.find(a => a.when === 'entry');
-  if (entry) enqueuePower(g, {
+  if (entry && !(crescentCosts.has(entry.key) && crescentProtected(g, seat))) enqueuePower(g, {
     key: entry.key,
     owner: seat,
     source: source(g, seat),
@@ -1446,6 +1523,8 @@ export function phasePowerTriggers(g, previous) {
 export function beginGamePowers(g) {
   // Both players have closed their swap windows. Resolve setup before start-of-game Masteries.
   for (const [seat, player] of g.players.entries()) {
+    const invitation=player.zones.senseiDeck.find(c=>c.id==='grand-kai-invitational-gki1-you-re-invited');
+    if(invitation)queueCardEffects(g,seat,invitation,'senseiDeck','beforeGame');
     const victorious=player.zones.deck.find(c=>c.id==='scoring-zone-sz5-victorious-drill');
     if(victorious)queueCardEffects(g,seat,victorious,'deck','beforeGame');
     if (activeSensei(g, seat) === 'lost-episodes-151-bulma-sensei' &&
@@ -1555,13 +1634,20 @@ export function validateTablePlay(g, seat, c, to, {extraLevel=0,supremeKai=false
       'This Ally is above your MP’s level.');
     if (g.format) require(!samePersonalityCharacter(c, mp(g.players[1-seat])),
       'An Ally cannot match the opponent’s Main Personality.');
-    if (g.format === 'z' && !/^(?:saibaimen|cell jr\.)/.test(personalityCharacter(c))) {
+    const ally = personalityCharacter(c);
+    const multiple = ally === 'saibaimen' || ally.startsWith('cell jr.');
+    if (ally.startsWith('cell jr.')) require(personalityCharacter(mp(p)) === 'cell', 'Cell Jr. requires Cell as your MP.');
+    if (multiple) {
+      const copies = g.players.flatMap(player => player.zones.allies).filter(a =>
+        samePersonalityCharacter(a,c) && personalityMetadata(a).level === level);
+      require(copies.length < 3, 'Three copies of this Ally are already in play.');
+    } else if (g.format === 'z') {
       require(!g.players[1-seat].zones.allies.some(a =>
         samePersonalityCharacter(a,c) && personalityMetadata(a).level === level),
       'Your opponent already has this Ally at that level.');
     }
-    require(personalityCharacter(c) !== personalityCharacter(mp(p)) && !p.zones.allies.some(a =>
-      personalityCharacter(a) === personalityCharacter(c)), 'This Personality is already in play.');
+    require(ally !== personalityCharacter(mp(p)) && (multiple || !p.zones.allies.some(a =>
+      personalityCharacter(a) === ally)), 'This Personality is already in play.');
   }
   if (to === 'drills') require(validDrills(g, seat, [c]).length,
     isNamedByGuard(g,c) ? 'Caught Off Guard Drill prevents playing '+name(c)+'.' :
@@ -1595,7 +1681,9 @@ export function afterManualMovement(g, seat, a, before, card) {
         zone: isType(effect, 'Mastery') ? 'mastery' : isType(effect, 'Sensei') ? 'sensei' : 'combat'
       }
     };
-  recordEffectDeckLoss(g, job, seat, a.from, a.to);
+  const protection = nonDamageProtection(g, seat, a.from, a.to, job);
+  require(!protection, protection + ' prevents this card effect.');
+  recordEffectMove(g, job, seat, a.from, a.to, card);
   if (a.from === 'deck' && a.to === 'discard' && owner !== seat && has(g, owner,
       'baby-187-black-science-mastery') && style(effect) === 'Black' && !isType(card, 'Dragon Ball')) {
     const p = g.players[seat];

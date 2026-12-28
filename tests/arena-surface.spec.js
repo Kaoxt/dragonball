@@ -696,3 +696,80 @@ for(const width of [360,1280])test(`public table list follows the host format an
   await page.locator('#tables-refresh').click();
   await expect(page.locator('#open-tables li span')).toHaveText('Expanded');
 });
+
+test('regional deck changes eligibility with the format and reaches the Expanded draw on a phone',async({page})=>{
+  test.setTimeout(60000);
+  const {regionalDeck}=await import('./arena-regional-fixture.js');
+  const deck={...regionalDeck(),id:'regional'};
+  const tuff={...regionalDeck(),id:'tf',name:'Restricted promo',cards:[{id:'tuff-enuff-tf1-black-smackdown'},...deck.cards.slice(1)]};
+  await page.route('**/api/decks',r=>r.fulfill({json:{data:{active:deck.id,decks:[deck,tuff]}}}));
+  await page.setViewportSize({width:390,height:844});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/arena/');
+  const own=page.locator('#lobby-deck'),format=page.locator('#arena-format');
+  const status=page.locator('#lobby-deck-status');
+  await own.selectOption('tf');
+  await expect(status).toContainText('Tuff Enuff');
+  await own.selectOption('regional');
+  await expect(status).toContainText(deck.name);
+  for(const [value,wrong] of [['gt','Supreme West Kai'],['z',"Trunks' Reconstruction"]]){
+    await format.selectOption(value);
+    await expect(status).toContainText(wrong);
+    await expect(own).toHaveAttribute('aria-invalid','true');
+  }
+  await format.selectOption('expanded');
+  await expect(own).not.toHaveAttribute('aria-invalid','true');
+  await page.locator('#practice').click();
+  await page.getByRole('button',{name:'Choose Sensei Cards'}).click();
+  await expect(page.locator('#sensei-setup-cards input')).toHaveCount(6);
+  await expect(page.locator('#sensei-outgoing-cards input')).toHaveCount(80);
+  await page.getByRole('button',{name:'Skip Swaps & Start'}).click();
+  const panel=page.locator('#power-response');
+  await expect(panel.locator('h3')).toHaveText("You're Invited",{timeout:12000});
+  await panel.getByRole('button',{name:'Use effect'}).click();
+  await expect(panel.locator('h3')).toHaveText('Victorious Drill');
+  await panel.getByRole('button',{name:'Use effect'}).click();
+  await panel.getByRole('radio',{name:'Victorious Drill'}).check();
+  await panel.getByRole('button',{name:'Confirm Choice'}).click();
+  await expect(page.locator('.draw-order button')).toHaveCount(6,{timeout:12000});
+  await page.getByRole('button',{name:'Draw 3'}).click();
+  await expect(page.locator('#hand .card')).toHaveCount(3);
+  await expect(page.locator('#turn-bar .phase-name')).toHaveText('Planning');
+});
+
+test('Caught Off Guard Drill can be named from the search input after a search places it',async({page})=>{
+  test.setTimeout(60000);
+  const {newGame,addPlayer,act}=await import('../public/game.js');
+  const {practiceDeck}=await import('../public/practice-deck.js');
+  const {printing}=await import('./arena-regional-fixture.js');
+  const game=newGame('expanded');
+  for (const i of [0,1]) {
+    addPlayer(game,'a'+i,'Player '+i);
+    act(game,i,{type:'load',deck:practiceDeck(!!i)});
+  }
+  act(game,0,{type:'start'});
+  for (const i of [0,1])act(game,i,{type:'ready'});
+  Object.assign(game,{phase:'Combat',turn:0,combatActor:0,combatId:1,combatSequence:0});
+  const setup=printing(14),zones=game.players[0].zones;
+  zones.noncombat=[setup];zones.deck.unshift(printing(33));
+  act(game,0,{type:'usePower',from:'noncombat',key:'card',uid:setup.uid,previousUse:0});
+  await page.setViewportSize({width:360,height:780});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.addInitScript(game=>sessionStorage.setItem('score-arena-session-v1',JSON.stringify({kind:'practice',version:1,seat:0,game})),game);
+  await page.goto('/arena/');
+  const panel=page.locator('#power-response');
+  const pick=async title=>{
+    await panel.getByRole('radio',{name:title,exact:true}).check();
+    await panel.getByRole('button',{name:'Confirm Choice'}).click();
+  };
+  await panel.getByRole('searchbox').fill('caught off guard');
+  await pick('Caught Off Guard Drill');
+  await pick('Caught Off Guard Drill');
+  await expect(panel.locator('h3')).toHaveText('Caught Off Guard Drill');
+  await panel.getByRole('searchbox').fill('orange stare down');
+  await pick('Orange Stare Down');
+  await expect(panel).toBeHidden();
+  const board=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game);
+  expect(board.players[0].zones.drills[0].namedCard).toBe('Orange Stare Down');
+  expect(board.lastTriggers.notices[0].detail).toContain('Orange Stare Down');
+});

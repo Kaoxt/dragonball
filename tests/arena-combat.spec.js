@@ -1,18 +1,33 @@
 import {test, expect} from '@playwright/test';
 import {practiceDeck} from '../public/practice-deck.js';
-import {catalog} from '../public/cards/catalog.js';
 
 test('two seats see combat reveals and a defender can keep a block, reconnect, and play it later', async ({browser, baseURL}) => {
-  test.setTimeout(75000);
+  test.setTimeout(120000);
   const host = await browser.newPage({baseURL, viewport:{width:1120,height:840}});
   const guest = await browser.newPage({baseURL, viewport:{width:390,height:844}});
   const pages = [host, guest];
   try {
-    for (const page of pages) await page.goto('/arena/');
+    // Keep the real Worker and its shuffle. Use the table's search and move
+    // actions after the draw so this scenario starts from two legal decks.
+    for (const page of pages) {
+      await page.addInitScript(()=>{
+        window.WebSocket=class extends WebSocket {
+          constructor(...args) {
+            super(...args);
+            if(!this.url.includes('/api/room/'))return;
+            window.tableSocket=this;
+            this.addEventListener('message',e=>{
+              if(e.data==='pong')return;
+              const data=JSON.parse(e.data);
+              if(data.type==='state')window.tablePlayer=data.game.players[data.seat];
+            });
+          }
+        };
+      });
+      await page.goto('/arena/');
+    }
     for(const [i,page] of pages.entries()) {
       const deck = practiceDeck(!!i);
-      const id = i ? 'frieza-p9-red-blocking-hand' : 'saiyan-006-red-lunge-punch';
-      deck.cards = [{...catalog.find(c=>c.id===id),qty:12}];
       await page.locator('#lobby-import').click();
       await page.locator('#deck-text').fill(JSON.stringify(deck));
       await page.locator('#deck-form button[type=submit]').click();
@@ -30,11 +45,33 @@ test('two seats see combat reveals and a defender can keep a block, reconnect, a
     for (const page of pages) await page.locator('[data-action=ready]').click();
     await host.getByRole('button',{name:'Continue', exact:true}).click();
     await host.getByRole('button',{name:'Enter Combat', exact:true}).click();
-    await expect(guest.locator('#turn-bar .phase-name')).toHaveText('Attack');
+    await expect(guest.locator('#turn-bar .phase-name')).toHaveText('Attack',{timeout:15000});
     await expect(guest.locator('#hand .card')).toHaveCount(3);
     for (const page of pages) {
       await expect(page.locator('#arena-combat-notice')).toBeHidden();
       await expect(page.locator('#arena-draw-layer')).toBeHidden({timeout:15000});
+    }
+    for (const [i,page] of pages.entries()) {
+      await page.evaluate(async id=>{
+        const ws=window.tableSocket;
+        const play=action=>new Promise((resolve,reject)=>{
+          const receive=e=>{
+            if(e.data==='pong')return;
+            ws.removeEventListener('message',receive);
+            const msg=JSON.parse(e.data);
+            msg.type==='error'?reject(Error(msg.error)):resolve();
+          };
+          ws.addEventListener('message',receive);
+          ws.send(JSON.stringify(action));
+        });
+        for(const {uid} of window.tablePlayer.zones.hand)
+          await play({type:'move',from:'hand',to:'deck',uid,bottom:true});
+        await play({type:'search'});
+        for(const {uid} of window.tablePlayer.searchCards.filter(c=>c.id===id))
+          await play({type:'move',from:'deck',to:'hand',uid});
+        await play({type:'shuffle'});
+      }, i?'frieza-p9-red-blocking-hand':'saiyan-006-red-lunge-punch');
+      await expect(page.locator('#hand .card')).toHaveCount(3);
     }
     let forecast;
     const attack = async () => {

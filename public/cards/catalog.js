@@ -7353,7 +7353,7 @@ export const catalog = [
     "name": "Breakthrough Drill",
     "number": "42",
     "type": "Drill",
-    "style": "Blue",
+    "style": "Freestyle",
     "set": "Trunks Saga",
     "status": "Ready",
     "image": "/assets/cards/trunks-042-breakthrough-drill.webp?v=367c0e4aa1d1",

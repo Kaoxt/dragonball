@@ -1,4 +1,4 @@
-import {setupPublicTables} from './arena-lobby.js?v=20261228-table-fixes';
+import {setupPublicTables} from './arena-lobby.js?v=20261228-regional-deck';
 import {renderGatefoldDetail} from './cards/gatefold-detail.js';
 import {characterHTML, styleCharacterPortraits, powerIcon} from './arena-character.js?v=20261212-power-bar';
 import {setupMatchResults} from './arena-results.js?v=20261226-match-results';
@@ -6,24 +6,24 @@ import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20
 import {printedAlignment} from './arena-setup-rules.js?v=20261208-coin-flip';
 import {setupMatchup} from './arena-matchup.js?v=20261220-versus-names';
 import {scouterHTML} from './arena-scouter.js?v=20261226-arena-effects';
-import {setupTablePowerChoices} from './arena-powers.js?v=20261228-table-fixes';
+import {setupTablePowerChoices} from './arena-powers.js?v=20261228-regional-deck';
 import {cardViewImage, isLandscapeCard} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
 import {readDecks, exportDeck, count as countCards} from './decks/store.js';
-import {formats, gtRules, validateFormat} from './arena-formats.js?v=20261228-table-fixes';
+import {formats, gtRules, validateFormat} from './arena-formats.js?v=20261228-regional-deck';
 import { practiceDeck, playtestDeck, gtPracticeDeck } from './practice-deck.js?v=20261227-arena-formats';
-import { attackPower, cardPlayPlan, defensePower, handAttackRestriction, isHandDefense } from './card-play.js?v=20261228-table-fixes';
-import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=20261228-table-fixes';
+import { attackPower, cardPlayPlan, defensePower, handAttackRestriction, isHandDefense } from './card-play.js?v=20261228-regional-deck';
+import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=20261228-regional-deck';
 import { catalog } from './cards/catalog.js';
-import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261228-table-fixes';
+import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261228-regional-deck';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion, revealPower } from './arena-play-motion.js?v=20261226-power-reveal';
-import { newGame, addPlayer, act, view, parseDeck, cardImage as gameCardImage } from './game.js?v=20261228-table-fixes';
-import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js?v=20261228-table-fixes';
+import { newGame, addPlayer, act, view, parseDeck, cardImage as gameCardImage } from './game.js?v=20261228-regional-deck';
+import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js?v=20261228-regional-deck';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261210-safari';
 import { setupBattleLog } from './arena-battle-log.js?v=20261226-wide-cards';
 import { setupArenaReports } from './arena-reports.js?v=20261228-reports';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
-import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261228-table-fixes';
+import { automaticDrawAction, automaticPowerUpAction, decisionSeat, setupTurnNotices, setupTurnConfirmation } from './arena-turn-flow.js?v=20261228-regional-deck';
 import { setupArenaAudio } from './arena-audio.js?v=20261220-notices';
 import { afterTableDraws, captureTableEffect, resetTableEffects } from './arena-table-effects.js?v=20261226-defender-draw';
 import { setupArenaHand } from './arena-hand.js?v=20261226-wide-cards';
@@ -197,7 +197,7 @@ function requestComputerMove(snapshot) {
   if (document.hidden || !computerPlaying() || game !== snapshot || decisionSeat(snapshot) !== 1 || computerPausedAt === practiceGame) return;
   const source = practiceGame;
   // Load during the notice and card animation, but keep the usual response delay.
-  const ready = import('./arena-computer.js?v=20261228-table-fixes').catch(() => null);
+  const ready = import('./arena-computer.js?v=20261228-regional-deck').catch(() => null);
   computerTimer = setTimeout(async () => {
     if (game !== snapshot || !computerPlaying() || document.hidden) return;
     if (!snapshot.pendingAttack?.endurance && snapshot.phase === 'Combat' && (turnNotices.showing ||
@@ -603,6 +603,8 @@ function render() {
   let actions = '';
   if (playing) {
     if (game.pendingPower?.drawOrder) actions = '<span class="turn-auto-status">Arrange cards</span>';
+    else if (game.phase === 'Declare' && game.forceDeclaration)
+      actions = action(game.combatSkipReason?'Declare & Skip Combat':'Declare Combat','turnAction','data-combat="true"');
     else if (game.phase === 'Declare' && game.combatSkipReason) {
       actions = action('Skip Combat','turnAction','data-combat="false"');
     }
@@ -1223,7 +1225,7 @@ function refreshComputerDecks(previous) {
 }
 function refreshFormat() {
   const format=lobbyFormat();
-  $('format-description').textContent=formats[format].detail;
+  $('format-description').textContent=formats[format].detail+' Tuff Enuff cards are excluded.';
   const sample=$('lobby-deck').querySelector('option[value="@practice"]');
   if(sample)sample.textContent=format==='gt'?'Trunks · GT Practice Deck':'Practice Deck';
   refreshComputerDecks($('computer-deck').value);
@@ -1245,7 +1247,8 @@ async function refreshLobbyDecks() {
     if(lobbyDeck)select.add(new Option(lobbyDeck.name||'Imported deck','@imported'));
     if(previous && [...select.options].some(o=>o.value===previous))select.value=previous;
     else select.value='@practice';
-    $('lobby-deck-status').textContent=decks.length?'Choose a saved deck or import your own.':'No saved decks yet. Import a deck or use the practice deck.';
+    if(select.value && select.value!=='@practice' && select.getAttribute('aria-invalid')==='true')select.onchange();
+    else $('lobby-deck-status').textContent=decks.length?'Choose a saved deck or import your own.':'No saved decks yet. Import a deck or use the practice deck.';
   } catch {
     if(request===lobbyDeckRequest)$('lobby-deck-status').textContent='Saved decks could not be read. You can still import a deck or practice.';
   }
@@ -1254,8 +1257,9 @@ $('lobby-deck').onchange=()=>{
   try {
     const deck=selectedLobbyDeck();
     if(deck) validateFormat(parseDeck(deck),lobbyFormat());
+    $('lobby-deck').removeAttribute('aria-invalid');
     $('lobby-deck-status').textContent=deck?'Selected: '+(deck.name||'Imported deck'):'Choose your deck before joining.';
-  } catch(e) { $('lobby-deck-status').textContent=e.message; }
+  } catch(e) { $('lobby-deck').setAttribute('aria-invalid','true'); $('lobby-deck-status').textContent=e.message; }
 };
 async function openDeckEditor(forLobby=false) {
   editingLobbyDeck=forLobby;

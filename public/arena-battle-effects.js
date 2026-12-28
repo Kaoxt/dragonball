@@ -1,5 +1,5 @@
 import {isLandscapeCard} from './cards/card-view.js';
-import {damageLabel} from './attack-damage.js?v=20261228-table-fixes';
+import {damageLabel} from './attack-damage.js?v=20261228-regional-deck';
 
 const byId = id => document.getElementById(id);
 const back = '/assets/dragon-ball-online-card-back.webp?v=burnt-red-1';

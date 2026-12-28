@@ -1,7 +1,7 @@
-import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261228-table-fixes';
-import {cardRules,compileCard} from './card-rules.js?v=20261228-table-fixes';
+import {personalityPur, activeMastery, controlledPersonality, tableDamageModifiers, tablePrevention, masteryBanishesDamage} from './table-powers.js?v=20261228-regional-deck';
+import {cardRules,compileCard} from './card-rules.js?v=20261228-regional-deck';
 import {dragonBallKey} from './dragon-ball-effects.js';
-import {isNamedByGuard,cardDamageModifiers,ballEffect,ballEffectCount,hasSwordOfTrunks,personalityPowersDisabled} from './card-effects.js?v=20261228-table-fixes';
+import {isNamedByGuard,cardDamageModifiers,ballEffect,ballEffectCount,hasSwordOfTrunks,personalityPowersDisabled} from './card-effects.js?v=20261228-regional-deck';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
 import { personalityPower, powerChart } from './personality-power.js';
@@ -250,6 +250,11 @@ function reductionPlan(g, attack, defense) {
     if (!typeMatches(text,attack)) continue;
     if (/During your opponent's turn/i.test(text) && g.turn!==attack.owner) continue;
     if (card.id === 'fusion-025-underdog-drill' && (powerChart(mp(p))?.at(-1) ?? Infinity)>=500000) continue;
+    if (card.id==='cell-147-orange-haulting-drill') {
+      // Cap only the stage component of physical damage before overflow.
+      reductions.push({mode:'stageCap',value:3,name:current(card).name});
+      continue;
+    }
     const simple=text.match(/(?:^|\.\s+|CONSTANT:\s*)Reduce (life card|stage) damage from all (physical|energy) attacks against you by (\d+)(?:, to a minimum of 0)?(?=\.|$)/i);
     if(simple){if(simple[2].toLowerCase()===attack.type)reductions.push({mode:'by',value:Number(simple[3]),unit:simple[1].toLowerCase()==='life card'?'life':'stages',name:current(card)?.name});continue;}
     const cap=text.match(/(?:reduced|Reduce damage[^.]*?) to (\d+) (life cards?|stages?)/i);
@@ -283,6 +288,12 @@ export function attackDamage(g, attack, defense) {
   for(const r of reductions.filter(r=>r.modifier)) {
     const saved=Math.min(damage[r.unit],r.value);damage[r.unit]-=saved;
     if(saved)notes.push(`${r.name}: -${amount(saved,r.unit==='life'?'life card':'stage')}`);
+  }
+  for(const r of reductions.filter(r=>r.mode==='stageCap')) {
+    if(damage.stages>r.value){
+      damage.stages=r.value;
+      notes.push(r.name+': physical damage capped at '+r.value+' stages');
+    }
   }
   for(const r of reductions.filter(r=>r.mode==='to')) {
     const before=damage.life+damage.stages;

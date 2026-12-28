@@ -1,5 +1,5 @@
-import { cardRules, compileCard } from './card-rules.js?v=20261228-table-fixes';
-import { isHiTechPersonality } from './decks/eligibility.js?v=20261228-table-fixes';
+import { cardRules, compileCard } from './card-rules.js?v=20261228-regional-deck';
+import { isHiTechPersonality } from './decks/eligibility.js?v=20261228-regional-deck';
 import { catalog } from './cards/catalog.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js?v=20261205-combat-response';
 
@@ -60,12 +60,13 @@ export function attackPower(card, zone) {
   return {type, focused, unstoppable, label:label[0].toUpperCase()+label.slice(1),
     damage:rules.match(/\bDAMAGE:\s*(.*?)(?:\.(?=\s+[A-Z]|$)|$)/)?.[1]?.trim() || '',
     // Card-specific exceptions have to be checked at the table.
-    restricted:!unstoppable && /\b(?:cannot|can't|may not) (?:stop|be stopped|use [^.!?]*to stop)|\bif\b[^.!?]*\b(?:focused|unstoppable)\b/i.test(rules)};
+    restricted:card.id!=='majin-buu-p2-gokus-power-strike' && !unstoppable && /\b(?:cannot|can't|may not) (?:stop|be stopped|use [^.!?]*to stop)|\bif\b[^.!?]*\b(?:focused|unstoppable)\b/i.test(rules)};
 }
 
 // A block with secondary effects is still a defense. Some cards print a separate
 // attack, and two defer that attack until after the card has actually blocked.
 export function handAttackRestriction(game, card) {
+  if (card?.id === 'shadow-dragon-205-orange-breakout') return 'Use Orange Breakout when your opponent plays an Event if you declared a Tokui-Waza.';
   if (card?.id === 'trunks-084-trunks-energy-sphere') return 'Use Trunks’ Energy Sphere when your opponent plays an Event.';
   if (game.phase !== 'Combat' || game.pendingAttack || !card) return '';
   if (['trunks-070-orange-resistance', 'world-games-081-orange-close-call'].includes(card.id))
