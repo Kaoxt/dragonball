@@ -1,0 +1,37 @@
+{
+  "shadow-dragon-238-goku-the-invincible-ss4": {
+    "index": 2965,
+    "x": 29,
+    "y": 292,
+    "description": "Replaced the background with the lavender-gray ground and yellow aura, and closed Goku’s eyes in the retained red eye markings.",
+    "check": "GT episode 58 and the supplied shot establish the charging pose and closed lids. Removed no new anatomy. The existing printed crop, title, stage ladder, rules and emblem remain."
+  },
+  "shadow-dragon-238-goku-the-invincible-ss4@foil": {
+    "index": "2965foil",
+    "x": 29,
+    "y": 292,
+    "description": "Applied the corrected ground, yellow aura and eyelids to the foil edition.",
+    "check": "The retained foil treatment and locked pixels outside the approved background and eye masks match each previous export."
+  },
+  "cosmic-anthology-ca1-supreme-west-kai": {
+    "index": 3245,
+    "x": 29,
+    "y": 292,
+    "description": "Restored the pale sky, flowers, black tunic and orange sash from the supplied scene. Moved West Kai ten gallery pixels right and used angular stage marks.",
+    "check": "The raised arms and smile remain. The zero and the ten original Z ratings are intact."
+  },
+  "cosmic-anthology-ca2-supreme-west-kai": {
+    "index": 3246,
+    "x": 29,
+    "y": 292,
+    "description": "Replaced the radial burst with the supplied vertical yellow and olive strokes. Shifted the retained action pose eleven gallery pixels right and used angular stage marks.",
+    "check": "The reach, rear fist, bent legs, windblown hair and red earring survive. All eleven Z rows and the zero remain."
+  },
+  "cosmic-anthology-ca3-supreme-west-kai": {
+    "index": 3247,
+    "x": 29,
+    "y": 292,
+    "description": "Applied the yellow close-up background and shifted the portrait 115 gallery pixels left without changing scale. Added angular stage marks.",
+    "check": "Both earrings remain visible. The ear tips reach the crop at the left and the power stages at the right. The twelve Z rows and zero remain."
+  }
+}

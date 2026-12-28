@@ -1,0 +1,302 @@
+[
+  {
+    "index": 2965,
+    "id": "shadow-dragon-238-goku-the-invincible-ss4",
+    "path": "public/assets/cards/shadow-dragon-238-goku-the-invincible-ss4-art-review.webp",
+    "field": "image",
+    "source": "d2d8b69e8668fea79a876842d1f2d522692b249716e007ec258e0d5ec9fcd265",
+    "final": "b0059330c6d0fa7bb377d8b4dd79d7bb26f7692ca6d2a17d50b2232e47ea0705",
+    "changedPixels": 217977,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 217977,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1522826,
+    "originalRGBA": "ca7bdee426874f9f81b496983171fce9ac9a34eccadfab4bad3cc830d0e6c732",
+    "correctedRGBA": "43048d272b5e75a37fb1bc00cc1238c9cdad9bc8530103429c8bd7cb46a311bb",
+    "patch": "patches/2965-image.png",
+    "patchOrigin": [
+      14,
+      146
+    ],
+    "patchSHA256": "c0ea63c54a7f27d42e373eb6201146275080ce76c9404793100d19169a1ac674",
+    "changedBounds": [
+      14,
+      146,
+      1047,
+      852
+    ]
+  },
+  {
+    "index": "2965foil",
+    "id": "shadow-dragon-238-goku-the-invincible-ss4",
+    "path": "public/assets/cards/foil/shadow-dragon-238-goku-the-invincible-ss4-foil-art-review.webp",
+    "field": "foilImage",
+    "source": "079cdbcb90f37619c19baf9b1186c30120e15d1d703f7812338b53547a47e3eb",
+    "final": "0c95eba6e1b3bfeb3741a237679f2b3d7ef637a8d653843b7530ad8be1422c03",
+    "changedPixels": 217693,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 217693,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1774034,
+    "originalRGBA": "c97b8babbc9a57a9ac1ccdddee4eb09c2741897d34005b2fdae630371a439492",
+    "correctedRGBA": "cf3b2bf65e958d7af371cdaa82723332ba78b52152903a528a7e59af20b11527",
+    "patch": "patches/2965foil-foilImage.png",
+    "patchOrigin": [
+      14,
+      146
+    ],
+    "patchSHA256": "61787804ee525dd00d196004f9f111fe76cc9a6b411f86a6415158b461a6a38e",
+    "changedBounds": [
+      14,
+      146,
+      1047,
+      852
+    ]
+  },
+  {
+    "index": 2965,
+    "id": "shadow-dragon-238-goku-the-invincible-ss4",
+    "path": "public/assets/cards/downloads/shadow-dragon-238-goku-the-invincible-ss4-art-review.webp",
+    "field": "downloadImage",
+    "source": "f7ed61e8797a86a96568f60df759ca559debeeaeeb137f2a6895870a0a3e1b8d",
+    "final": "d4ab185451c946ed1a8ecb2405a6d94b65ed8670018e65cd97479b987a4ce1b1",
+    "changedPixels": 856318,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 856318,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4817058,
+    "originalRGBA": "3c82d7523c89074f9a3e6a674002ac907978ebcd15bd34240eaeddbf6b696c57",
+    "correctedRGBA": "bdc54e8c52924de8cb40022a5d34921e05dad807184aa69f94b81ef2e7bf4fda",
+    "patch": "patches/2965-downloadImage.png",
+    "patchOrigin": [
+      29,
+      292
+    ],
+    "patchSHA256": "0d9e6199ed4e9d59ea3a2d00c262b7ae48911436d97e4e59e259b27fe3eac451",
+    "changedBounds": [
+      29,
+      292,
+      2093,
+      1703
+    ]
+  },
+  {
+    "index": "2965foil",
+    "id": "shadow-dragon-238-goku-the-invincible-ss4",
+    "path": "public/assets/cards/downloads/foil/shadow-dragon-238-goku-the-invincible-ss4-foil-art-review.webp",
+    "field": "foilDownloadImage",
+    "source": "6459e763f7602d4dd0577f78ee3a6db0d495518481f28b3e5314d4c717379858",
+    "final": "b719f19f8dde99e5a04acd4d90c9c55d574ff291a0710249af082630ebe5038d",
+    "changedPixels": 855812,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 855812,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5635290,
+    "originalRGBA": "83439e17211d79ff38bca2cad05a1b9c01f2af42965d8ddb186627d84994a364",
+    "correctedRGBA": "d70517955a82c5ce09a3e4be5b239e07546b45a9316a72cd3fad4ea11c5a2163",
+    "patch": "patches/2965foil-foilDownloadImage.png",
+    "patchOrigin": [
+      29,
+      292
+    ],
+    "patchSHA256": "57d4b67bdb62498818263e8637cc720cdb2a720c32de0085895268bb819776cc",
+    "changedBounds": [
+      29,
+      292,
+      2093,
+      1703
+    ]
+  },
+  {
+    "index": 3245,
+    "id": "cosmic-anthology-ca1-supreme-west-kai",
+    "path": "public/assets/cards/cosmic-anthology-ca1-supreme-west-kai.webp",
+    "field": "image",
+    "source": "a0ef7293a946589467a51e76284a9530426832d0f7abca0ca268e223a2806329",
+    "final": "e85af2abf6760e5514e08803309b62883a13e18696c851a1c4cfaa6e1349d939",
+    "changedPixels": 576900,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 576900,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1469144,
+    "originalRGBA": "32a3d1a8c8734ebd252347f0b36e8c240be62378f10f2afcbdc98ab753b29124",
+    "correctedRGBA": "50de2a7f2d27b9028936c03a253ca15772786d1922a2593d0dbfbc72bc5c83d6",
+    "patch": "patches/3245-image.png",
+    "patchOrigin": [
+      14,
+      146
+    ],
+    "patchSHA256": "25296f1ad0a9601de54f0a2e26b128aa349e08aa6854afbd635f47a9e7f5ff77",
+    "changedBounds": [
+      14,
+      146,
+      1047,
+      852
+    ]
+  },
+  {
+    "index": 3245,
+    "id": "cosmic-anthology-ca1-supreme-west-kai",
+    "path": "public/assets/cards/downloads/cosmic-anthology-ca1-supreme-west-kai.webp",
+    "field": "downloadImage",
+    "source": "a925b663e3b6c935d6007676e0b63a0d9577fe1da5a28180ea4c7cd4b4966e6b",
+    "final": "ad807bbf1dda41550a5d717e608deed0fde3348f9b87227267452a66fd94e4cf",
+    "changedPixels": 2301911,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2301911,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4702304,
+    "originalRGBA": "59d69eb9edd512ff21c45efde81701b27a792a6ec7ac29732d8b5f5f94ee106d",
+    "correctedRGBA": "ab558ecd71b0b8962339231a4988bf65099fb396928b8a0c86da2cfe2a538282",
+    "patch": "patches/3245-downloadImage.png",
+    "patchOrigin": [
+      29,
+      292
+    ],
+    "patchSHA256": "66c6c069f03cc063b27a6e2c4c7ebb43c48efc421233553ce280f73206dc3b8b",
+    "changedBounds": [
+      29,
+      292,
+      2093,
+      1703
+    ]
+  },
+  {
+    "index": 3246,
+    "id": "cosmic-anthology-ca2-supreme-west-kai",
+    "path": "public/assets/cards/cosmic-anthology-ca2-supreme-west-kai.webp",
+    "field": "image",
+    "source": "313d5553eb3e1974ddb03c91c8e6b2c1b00d65c9935a9fc36f9473879aa3e01c",
+    "final": "8b8832d3cf89ea8533c38ddc4e157d30ce5f10c70a6bbded3e3bcbeb59c9c05f",
+    "changedPixels": 580135,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 580135,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1586944,
+    "originalRGBA": "140704782a4680e2e2f216704fe988361e1b6a74dcf4bc03772b9546dcae4f92",
+    "correctedRGBA": "97eba62934aca486e7ed43766a63e85b77904af3141a50335a01de0297ac4312",
+    "patch": "patches/3246-image.png",
+    "patchOrigin": [
+      14,
+      146
+    ],
+    "patchSHA256": "8690d0c0238af10de3d5984e577a176f8f52ec4e7b770b483a1a1d3d4a6be85c",
+    "changedBounds": [
+      14,
+      146,
+      1047,
+      852
+    ]
+  },
+  {
+    "index": 3246,
+    "id": "cosmic-anthology-ca2-supreme-west-kai",
+    "path": "public/assets/cards/downloads/cosmic-anthology-ca2-supreme-west-kai.webp",
+    "field": "downloadImage",
+    "source": "f38757ba80e1e6e513c5c996ccaa52160a7fdd8fc867c7e7a86e3bd5af2417c9",
+    "final": "39034d5a6abd5bbc0af41ae2b6588659c1869fbef398f5843839fc06e53fbaa8",
+    "changedPixels": 2314172,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2314172,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5140854,
+    "originalRGBA": "f3bdc78fee7a46edebaf280c2469a9f6d5c55f02d9235157c4fc01a5b412c07f",
+    "correctedRGBA": "6169e2140e22de421eb699a97947b4977f21d875868e3f7a97b7c6f7bcc91f91",
+    "patch": "patches/3246-downloadImage.png",
+    "patchOrigin": [
+      29,
+      292
+    ],
+    "patchSHA256": "e5db8c8d0687d0d7a45bb9659bda12f77abebb25a4b502315c60ff7be3c2ae48",
+    "changedBounds": [
+      29,
+      292,
+      2093,
+      1703
+    ]
+  },
+  {
+    "index": 3247,
+    "id": "cosmic-anthology-ca3-supreme-west-kai",
+    "path": "public/assets/cards/cosmic-anthology-ca3-supreme-west-kai.webp",
+    "field": "image",
+    "source": "cd5100b508109002a39a7d6486c4068aa7d91d2ed52d9091173792b2f8ea3bf3",
+    "final": "e90224b1deb7dd6e2b235290d32daedfbff6435faf19e1802f7dee86d6fa5345",
+    "changedPixels": 581975,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 581975,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1474976,
+    "originalRGBA": "9032d2088300e4f26745f9fe90836c8c0556ee4337991db51a37dd1a6ba4bf1b",
+    "correctedRGBA": "e6125354560dda79bacce1ff9c252709dcb158474d3adfd39f765e44266f8f53",
+    "patch": "patches/3247-image.png",
+    "patchOrigin": [
+      14,
+      146
+    ],
+    "patchSHA256": "b4a7cde31bee6f56b608f9acb97e16ad1af019d90ba2b6b95fce7989aef85a9f",
+    "changedBounds": [
+      14,
+      146,
+      1047,
+      852
+    ]
+  },
+  {
+    "index": 3247,
+    "id": "cosmic-anthology-ca3-supreme-west-kai",
+    "path": "public/assets/cards/downloads/cosmic-anthology-ca3-supreme-west-kai.webp",
+    "field": "downloadImage",
+    "source": "1013995da771c8b52c725431aa1a106aa9e4169ce8dc29558dbfaf169c24feeb",
+    "final": "c5f5c05520f0061716cddaf31486a8a4670d9b162381ce26ad6cb1d148f4e532",
+    "changedPixels": 2321359,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2321359,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4681234,
+    "originalRGBA": "8135d4e7f0f2000394efb4337063c99c6d6d58ab00ce945a0d9c8bcead670309",
+    "correctedRGBA": "5d3c15033e9c989cc2107ddddc03f3a6c7aa75af570bcd2f6de280303293e00a",
+    "patch": "patches/3247-downloadImage.png",
+    "patchOrigin": [
+      29,
+      292
+    ],
+    "patchSHA256": "b2e9fc8c2cacd851bd65b8d51ea8b3369ca9192bf056e9783a51a0463f5d180a",
+    "changedBounds": [
+      29,
+      292,
+      2093,
+      1703
+    ]
+  }
+]
