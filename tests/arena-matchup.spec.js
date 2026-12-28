@@ -64,10 +64,13 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   await page.mouse.move(drop.x+drop.width/2,drop.y+drop.height/2);await page.mouse.up();
   await expect(discard).toContainText('1 of 2 selected');
   await choices.nth(1).press('Shift+Enter');
+  // The shuffled practice deck has one Dragon Ball. If selected, it
+  // returns to the Life Deck in addition to the rejuvenated card.
+  const returnedBall=await discard.getByRole('button',{name:/Remove Namek Dragon Ball 1 from discard selection/}).count();
   await discard.getByRole('button',{name:'Confirm Discard',exact:true}).click();
   await page.getByRole('button',{name:'Rejuvenate',exact:true}).click();
   await expect(page.locator('#power-response')).toBeHidden();
-  await expect(page.locator('.player-field:not(.opponent) [data-zone=deck] .zone-label')).toContainText('48');
+  await expect(page.locator('.player-field:not(.opponent) [data-zone=deck] .zone-label')).toHaveText(String(48+returnedBall));
   await expect(page.locator('#hand .card')).toHaveCount(1);
   await page.reload();await expect(page.locator('#table')).toBeVisible();await expect(intro).toBeHidden();
   // The computer finishes its own setup, draw and planning after a reload.
