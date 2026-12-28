@@ -831,6 +831,17 @@ html:root[data-site-design=v2] body.arena-table-page #table #power-response.draw
   border:0;border-radius:6px;background:#19191e;box-shadow:none;margin:0;overflow:hidden;color:white;
   font:600 12px/1.25 var(--font-ui),sans-serif;overflow-wrap:anywhere;transform:none
 }
+#power-response .draw-order button {
+  touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab
+}
+#power-response .draw-order button.draw-drag-source {opacity:.35;cursor:grabbing}
+#power-response .draw-order button.draw-drop-target {outline:3px solid #7de7c1;outline-offset:0}
+#power-response .draw-order button.draw-drop-target b {background:#7de7c1;color:#121619}
+#power-response .draw-drag-card {
+  position:fixed;inset:0 auto auto 0;z-index:5;pointer-events:none;overflow:hidden;
+  border-radius:6px;opacity:.86;background:#19191e;outline:2px solid #ff8536;box-shadow:0 8px 24px #000a
+}
+#power-response .draw-drag-card img {display:block;width:100%;height:100%;object-fit:contain}
 #power-response .draw-order button::before,#power-response .draw-order button::after {display:none}
 #power-response .draw-order img[hidden] {display:none}
 #power-response .draw-order img:not([hidden])+span {display:none}

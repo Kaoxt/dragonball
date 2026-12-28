@@ -817,3 +817,101 @@ test('Drills match the dock size and stay close to both players’ Mastery and S
     if(width===800)await page.locator('#board').screenshot({path:testInfo.outputPath('drill-rows.png')});
   }
 });
+
+test('draw order swaps by dragging across groups, cancels safely and submits the exact six only once',async({page})=>{
+  test.setTimeout(60000);
+  await page.setViewportSize({width:1150,height:830});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/arena/');
+  await page.locator('#practice').click();
+  await page.locator('#start-practice-match').click();
+  const tiles=page.locator('.draw-order button'),ghost=page.locator('.draw-drag-card');
+  const zones=()=>page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players[0].zones);
+  await expect(tiles).toHaveCount(6,{timeout:12000});
+  const original=(await zones()).deck.map(c=>c.uid);
+  const reset=page.getByRole('button',{name:'Reset',exact:true});
+  async function moveTo(tile) {
+    const r=await tile.boundingBox();
+    await page.mouse.move(r.x+r.width/2,r.y+r.height/2,{steps:4});
+    return r;
+  }
+  async function begin(from,to) {
+    await moveTo(tiles.nth(from));
+    await page.mouse.down();
+    const target=await moveTo(tiles.nth(to));
+    await expect(ghost).toBeVisible();
+    await expect(tiles.nth(to)).toHaveClass(/draw-drop-target/);
+    const box=await ghost.boundingBox();
+    expect(Math.abs(box.x-target.x)).toBeLessThan(2);
+    expect(Math.abs(box.y-target.y)).toBeLessThan(2);
+  }
+  await begin(0,4);
+  await page.mouse.move(2,2);
+  await page.mouse.up();
+  await expect(reset).toBeDisabled();
+  await begin(4,0);
+  await page.keyboard.press('Escape');
+  await page.mouse.up();
+  await expect(ghost).toHaveCount(0);
+  await expect(reset).toBeDisabled();
+  await begin(4,0);
+  await page.mouse.up();
+  await expect(reset).toBeEnabled();
+  await expect(page.locator('.draw-order [aria-pressed=true]')).toHaveCount(0);
+  await expect(ghost).toHaveCount(0);
+  await reset.click();
+  await expect(reset).toBeDisabled();
+  await begin(5,1);
+  await page.mouse.up();
+  await begin(2,0);
+  await page.mouse.up();
+  await tiles.nth(3).press('Enter');
+  await tiles.nth(4).press('Enter');
+  const before=await zones();
+  expect(before.hand).toHaveLength(0);
+  expect(before.deck.map(c=>c.uid)).toEqual(original);
+  await page.getByRole('button',{name:'Draw 3',exact:true}).click();
+  await expect(tiles).toHaveCount(0);
+  const after=await zones();
+  expect(after.hand.map(c=>c.uid)).toEqual([original[2],original[5],original[0]]);
+  expect(after.deck.map(c=>c.uid)).toEqual([original[4],original[3],original[1],...original.slice(6)]);
+});
+
+test('drag a kept card into the Expanded draw on a phone',async({page,browserName})=>{
+  test.setTimeout(60000);
+  await page.setViewportSize({width:360,height:700});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/arena/');
+  await page.locator('#practice').click();
+  await page.locator('#start-practice-match').click();
+  const tiles=page.locator('.draw-order button');
+  await expect(tiles).toHaveCount(6,{timeout:12000});
+  const zones=()=>page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players[0].zones);
+  const order=(await zones()).deck.map(c=>c.uid);
+  const center=async i=>{
+    const r=await tiles.nth(i).boundingBox();
+    return {x:r.x+r.width/2,y:r.y+r.height/2};
+  };
+  const from=await center(5),to=await center(0);
+  // Exercise native touch when available, plus Firefox's narrow pointer layout.
+  const cdp=browserName==='chromium'?await page.context().newCDPSession(page):null;
+  if(cdp) {
+    await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[from]});
+    await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[to]});
+  } else {
+    await page.mouse.move(from.x,from.y);
+    await page.mouse.down();
+    await page.mouse.move(to.x,to.y,{steps:4});
+  }
+  await expect(tiles.first()).toHaveClass(/draw-drop-target/);
+  if(cdp)await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+  else await page.mouse.up();
+  await expect(page.locator('.draw-drag-card')).toHaveCount(0);
+  await expect(page.getByRole('button',{name:'View card',exact:true})).toBeDisabled();
+  await page.getByRole('button',{name:'Draw 3',exact:true}).click();
+  await expect(tiles).toHaveCount(0);
+  [order[0],order[5]]=[order[5],order[0]];
+  const drawn=await zones();
+  expect(drawn.hand.map(c=>c.uid)).toEqual(order.slice(0,3));
+  expect(drawn.deck.map(c=>c.uid)).toEqual(order.slice(3));
+});
