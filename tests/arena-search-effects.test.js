@@ -264,7 +264,8 @@ test('Caterpy searches for the discarded card type, including Dragon Balls',()=>
   p.zones.deck=[energy,'saiyan-016-earth-dragon-ball-2',physical].map(card);
   act(g,0,{type:'usePower',from:'mp',uid:c.uid,key:'card',previousUse:0});
   answer(g,[choices(g)[0].value]);
-  assert.deepEqual(choices(g).map(o=>o.card.id),['saiyan-016-earth-dragon-ball-2']);
+  // The cost put the first Ball at the bottom of the deck before the search.
+  assert.deepEqual(choices(g).map(o=>o.card.id),['saiyan-016-earth-dragon-ball-2',dragonBall]);
   answer(g,[choices(g)[0].value]);
   assert.deepEqual(g.lastShuffle.owners,[0]);assert.ok(!g.pendingPower);
 });

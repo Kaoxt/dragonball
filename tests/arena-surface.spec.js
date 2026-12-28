@@ -696,3 +696,222 @@ for(const width of [360,1280])test(`public table list follows the host format an
   await page.locator('#tables-refresh').click();
   await expect(page.locator('#open-tables li span')).toHaveText('Expanded');
 });
+
+test('regional deck changes eligibility with the format and reaches the Expanded draw on a phone',async({page})=>{
+  test.setTimeout(60000);
+  const {regionalDeck}=await import('./arena-regional-fixture.js');
+  const deck={...regionalDeck(),id:'regional'};
+  const tuff={...regionalDeck(),id:'tf',name:'Restricted promo',cards:[{id:'tuff-enuff-tf1-black-smackdown'},...deck.cards.slice(1)]};
+  await page.route('**/api/decks',r=>r.fulfill({json:{data:{active:deck.id,decks:[deck,tuff]}}}));
+  await page.setViewportSize({width:390,height:844});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/arena/');
+  const own=page.locator('#lobby-deck'),format=page.locator('#arena-format');
+  const status=page.locator('#lobby-deck-status');
+  await own.selectOption('tf');
+  await expect(status).toContainText('Tuff Enuff');
+  await own.selectOption('regional');
+  await expect(status).toContainText(deck.name);
+  for(const [value,wrong] of [['gt','Supreme West Kai'],['z',"Trunks' Reconstruction"]]){
+    await format.selectOption(value);
+    await expect(status).toContainText(wrong);
+    await expect(own).toHaveAttribute('aria-invalid','true');
+  }
+  await format.selectOption('expanded');
+  await expect(own).not.toHaveAttribute('aria-invalid','true');
+  await page.locator('#practice').click();
+  await page.getByRole('button',{name:'Choose Sensei Cards'}).click();
+  await expect(page.locator('#sensei-setup-cards input')).toHaveCount(6);
+  await expect(page.locator('#sensei-outgoing-cards input')).toHaveCount(80);
+  await page.getByRole('button',{name:'Skip Swaps & Start'}).click();
+  const panel=page.locator('#power-response');
+  await expect(panel.locator('h3')).toHaveText("You're Invited",{timeout:12000});
+  await panel.getByRole('button',{name:'Use effect'}).click();
+  await expect(panel.locator('h3')).toHaveText('Victorious Drill');
+  await panel.getByRole('button',{name:'Use effect'}).click();
+  await panel.getByRole('radio',{name:'Victorious Drill'}).check();
+  await panel.getByRole('button',{name:'Confirm Choice'}).click();
+  await expect(page.locator('.draw-order button')).toHaveCount(6,{timeout:12000});
+  await page.getByRole('button',{name:'Draw 3'}).click();
+  await expect(page.locator('#hand .card')).toHaveCount(3);
+  await expect(page.locator('#turn-bar .phase-name')).toHaveText('Planning');
+});
+
+test('Caught Off Guard Drill can be named from the search input after a search places it',async({page})=>{
+  test.setTimeout(60000);
+  const {newGame,addPlayer,act}=await import('../public/game.js');
+  const {practiceDeck}=await import('../public/practice-deck.js');
+  const {printing}=await import('./arena-regional-fixture.js');
+  const game=newGame('expanded');
+  for (const i of [0,1]) {
+    addPlayer(game,'a'+i,'Player '+i);
+    act(game,i,{type:'load',deck:practiceDeck(!!i)});
+  }
+  act(game,0,{type:'start'});
+  for (const i of [0,1])act(game,i,{type:'ready'});
+  Object.assign(game,{phase:'Combat',turn:0,combatActor:0,combatId:1,combatSequence:0});
+  const setup=printing(14),zones=game.players[0].zones;
+  zones.noncombat=[setup];zones.deck.unshift(printing(33));
+  act(game,0,{type:'usePower',from:'noncombat',key:'card',uid:setup.uid,previousUse:0});
+  await page.setViewportSize({width:360,height:780});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.addInitScript(game=>sessionStorage.setItem('score-arena-session-v1',JSON.stringify({kind:'practice',version:1,seat:0,game})),game);
+  await page.goto('/arena/');
+  const panel=page.locator('#power-response');
+  const pick=async title=>{
+    await panel.getByRole('radio',{name:title,exact:true}).check();
+    await panel.getByRole('button',{name:'Confirm Choice'}).click();
+  };
+  await panel.getByRole('searchbox').fill('caught off guard');
+  await pick('Caught Off Guard Drill');
+  await pick('Caught Off Guard Drill');
+  await expect(panel.locator('h3')).toHaveText('Caught Off Guard Drill');
+  await panel.getByRole('searchbox').fill('orange stare down');
+  await pick('Orange Stare Down');
+  await expect(panel).toBeHidden();
+  const board=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game);
+  expect(board.players[0].zones.drills[0].namedCard).toBe('Orange Stare Down');
+  expect(board.lastTriggers.notices[0].detail).toContain('Orange Stare Down');
+});
+
+test('Drills match the dock size and stay close to both players’ Mastery and Sensei after resizing',async({page},testInfo)=>{
+  test.setTimeout(60000);
+  const {newGame,addPlayer,act}=await import('../public/game.js');
+  const {playtestDeck}=await import('../public/practice-deck.js');
+  const game=newGame('z');
+  for(const i of [0,1]){
+    addPlayer(game,'a'+i,'Player '+i);
+    act(game,i,{type:'load',deck:playtestDeck(!!i)});
+  }
+  act(game,0,{type:'start'});
+  for(const i of [0,1])act(game,i,{type:'ready'});
+  game.phase='Planning';
+  for(const p of game.players){
+    const z=p.zones;
+    z.drills.push(z.deck.splice(z.deck.findIndex(c=>c.id==='saiyan-128-red-knee-pick-drill'),1)[0]);
+  }
+  await page.addInitScript(game=>sessionStorage.setItem('score-arena-session-v1',JSON.stringify({kind:'practice',version:1,seat:0,game})),game);
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/arena/');
+  await expect(page.locator('.free-zone[data-zone=drills] .card')).toHaveCount(2);
+  for(const [width,height] of [[800,1146],[390,844],[844,390],[1440,900]]){
+    await page.setViewportSize({width,height});
+    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve()))));
+    const rows=await page.locator('.arena-mat').evaluateAll(mats=>mats.map(mat=>{
+      const rect=selector=>mat.querySelector(selector).getBoundingClientRect();
+      const drill=rect('[data-zone=drills] .card'), mastery=rect('[data-zone=mastery] .card'), sensei=rect('[data-zone=senseiDeck] .pile-cover');
+      const opponent=!!mat.closest('.opponent');
+      return {opponent,drill:drill.width,mastery:mastery.width,sensei:sensei.width,
+        heightDiff:Math.abs(drill.height-sensei.height),offset:Math.abs(sensei.right-drill.right),
+        gap:opponent?drill.top-sensei.bottom:sensei.top-drill.bottom};
+    }));
+    for(const row of rows){
+      const info=width+'px '+JSON.stringify(row);
+      expect(Math.abs(row.drill-row.mastery),info).toBeLessThan(1);
+      expect(Math.abs(row.drill-row.sensei),info).toBeLessThan(1);
+      expect(row.heightDiff,info).toBeLessThan(1);
+      expect(row.offset,info).toBeLessThan(2);
+      expect(row.gap,info).toBeGreaterThanOrEqual(8);
+      expect(row.gap,info).toBeLessThanOrEqual(24);
+    }
+    if(width===800)await page.locator('#board').screenshot({path:testInfo.outputPath('drill-rows.png')});
+  }
+});
+
+test('draw order swaps by dragging across groups, cancels safely and submits the exact six only once',async({page})=>{
+  test.setTimeout(60000);
+  await page.setViewportSize({width:1150,height:830});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/arena/');
+  await page.locator('#practice').click();
+  await page.locator('#start-practice-match').click();
+  const tiles=page.locator('.draw-order button'),ghost=page.locator('.draw-drag-card');
+  const zones=()=>page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players[0].zones);
+  await expect(tiles).toHaveCount(6,{timeout:12000});
+  const original=(await zones()).deck.map(c=>c.uid);
+  const reset=page.getByRole('button',{name:'Reset',exact:true});
+  async function moveTo(tile) {
+    const r=await tile.boundingBox();
+    await page.mouse.move(r.x+r.width/2,r.y+r.height/2,{steps:4});
+    return r;
+  }
+  async function begin(from,to) {
+    await moveTo(tiles.nth(from));
+    await page.mouse.down();
+    const target=await moveTo(tiles.nth(to));
+    await expect(ghost).toBeVisible();
+    await expect(tiles.nth(to)).toHaveClass(/draw-drop-target/);
+    const box=await ghost.boundingBox();
+    expect(Math.abs(box.x-target.x)).toBeLessThan(2);
+    expect(Math.abs(box.y-target.y)).toBeLessThan(2);
+  }
+  await begin(0,4);
+  await page.mouse.move(2,2);
+  await page.mouse.up();
+  await expect(reset).toBeDisabled();
+  await begin(4,0);
+  await page.keyboard.press('Escape');
+  await page.mouse.up();
+  await expect(ghost).toHaveCount(0);
+  await expect(reset).toBeDisabled();
+  await begin(4,0);
+  await page.mouse.up();
+  await expect(reset).toBeEnabled();
+  await expect(page.locator('.draw-order [aria-pressed=true]')).toHaveCount(0);
+  await expect(ghost).toHaveCount(0);
+  await reset.click();
+  await expect(reset).toBeDisabled();
+  await begin(5,1);
+  await page.mouse.up();
+  await begin(2,0);
+  await page.mouse.up();
+  await tiles.nth(3).press('Enter');
+  await tiles.nth(4).press('Enter');
+  const before=await zones();
+  expect(before.hand).toHaveLength(0);
+  expect(before.deck.map(c=>c.uid)).toEqual(original);
+  await page.getByRole('button',{name:'Draw 3',exact:true}).click();
+  await expect(tiles).toHaveCount(0);
+  const after=await zones();
+  expect(after.hand.map(c=>c.uid)).toEqual([original[2],original[5],original[0]]);
+  expect(after.deck.map(c=>c.uid)).toEqual([original[4],original[3],original[1],...original.slice(6)]);
+});
+
+test('drag a kept card into the Expanded draw on a phone',async({page,browserName})=>{
+  test.setTimeout(60000);
+  await page.setViewportSize({width:360,height:700});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/arena/');
+  await page.locator('#practice').click();
+  await page.locator('#start-practice-match').click();
+  const tiles=page.locator('.draw-order button');
+  await expect(tiles).toHaveCount(6,{timeout:12000});
+  const zones=()=>page.evaluate(()=>JSON.parse(sessionStorage.getItem('score-arena-session-v1')).game.players[0].zones);
+  const order=(await zones()).deck.map(c=>c.uid);
+  const center=async i=>{
+    const r=await tiles.nth(i).boundingBox();
+    return {x:r.x+r.width/2,y:r.y+r.height/2};
+  };
+  const from=await center(5),to=await center(0);
+  // Exercise native touch when available, plus Firefox's narrow pointer layout.
+  const cdp=browserName==='chromium'?await page.context().newCDPSession(page):null;
+  if(cdp) {
+    await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[from]});
+    await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[to]});
+  } else {
+    await page.mouse.move(from.x,from.y);
+    await page.mouse.down();
+    await page.mouse.move(to.x,to.y,{steps:4});
+  }
+  await expect(tiles.first()).toHaveClass(/draw-drop-target/);
+  if(cdp)await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+  else await page.mouse.up();
+  await expect(page.locator('.draw-drag-card')).toHaveCount(0);
+  await expect(page.getByRole('button',{name:'View card',exact:true})).toBeDisabled();
+  await page.getByRole('button',{name:'Draw 3',exact:true}).click();
+  await expect(tiles).toHaveCount(0);
+  [order[0],order[5]]=[order[5],order[0]];
+  const drawn=await zones();
+  expect(drawn.hand.map(c=>c.uid)).toEqual(order.slice(0,3));
+  expect(drawn.deck.map(c=>c.uid)).toEqual(order.slice(3));
+});

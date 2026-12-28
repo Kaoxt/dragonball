@@ -28,6 +28,9 @@
 .arena-table-page .shared-playmat .arena-dock .pile-cover.stacked{box-shadow:0 2px #55565b,0 3px #191a1d,0 5px #404147,0 6px #16171a,0 9px 8px #0007}
 .arena-table-page .shared-playmat .arena-mat{row-gap:12px}
 .arena-table-page .shared-playmat .arena-mat:has(.free-table [data-card]){row-gap:24px}
+/* Face both docks toward the played cards. Leave room for Ally stage labels. */
+html[data-site-variant=v3] .arena-table-page .shared-playmat .opponent .arena-dock{align-items:end}
+html[data-site-variant=v3] .arena-table-page .shared-playmat .arena-mat:has([data-zone=drills] [data-card]):not(:has([data-zone=allies] [data-card])){row-gap:10px}
 .arena-table-page .shared-playmat .free-table{padding-bottom:0}
 .opponent-hand-backs{display:none}
 /* Stages sit beside the username. The portrait carries the power level. */
@@ -828,6 +831,17 @@ html:root[data-site-design=v2] body.arena-table-page #table #power-response.draw
   border:0;border-radius:6px;background:#19191e;box-shadow:none;margin:0;overflow:hidden;color:white;
   font:600 12px/1.25 var(--font-ui),sans-serif;overflow-wrap:anywhere;transform:none
 }
+#power-response .draw-order button {
+  touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab
+}
+#power-response .draw-order button.draw-drag-source {opacity:.35;cursor:grabbing}
+#power-response .draw-order button.draw-drop-target {outline:3px solid #7de7c1;outline-offset:0}
+#power-response .draw-order button.draw-drop-target b {background:#7de7c1;color:#121619}
+#power-response .draw-drag-card {
+  position:fixed;inset:0 auto auto 0;z-index:5;pointer-events:none;overflow:hidden;
+  border-radius:6px;opacity:.86;background:#19191e;outline:2px solid #ff8536;box-shadow:0 8px 24px #000a
+}
+#power-response .draw-drag-card img {display:block;width:100%;height:100%;object-fit:contain}
 #power-response .draw-order button::before,#power-response .draw-order button::after {display:none}
 #power-response .draw-order img[hidden] {display:none}
 #power-response .draw-order img:not([hidden])+span {display:none}

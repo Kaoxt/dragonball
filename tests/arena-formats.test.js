@@ -189,3 +189,111 @@ test('Allies can match an opposing Ally but cannot match either current MP, even
     assert.deepEqual(ids(g.players[seat].zones.allies),['shared']);
   }
 });
+
+import {catalog} from '../public/cards/catalog.js';
+import {formatError,validateFormat} from '../public/arena-formats.js';
+import {parseDeck} from '../public/game.js';
+import {regionalDeck} from './arena-regional-fixture.js';
+
+test('Focused pools and Tuff Enuff exclusions apply to the whole published catalog, including restricted promos',()=>{
+  const excluded=catalog.filter(c=>c.set==='Tuff Enuff'||/Tuff Enuff.*only/i.test(c.formatRestriction||'')||
+    /Tuff Enuff only/i.test(c.rules||''));
+  assert.ok(excluded.length>22);
+  for(const c of catalog) {
+    const gt=c.game==='Dragon Ball GT';
+    assert.ok(formatError(c,gt?'z':'gt'),c.id);
+    if(excluded.includes(c)){
+      for(const f of ['z','gt','expanded']) assert.match(formatError(c,f),/Tuff Enuff/,c.id);
+    }
+  }
+  const find=id=>catalog.find(c=>c.id===id);
+  assert.equal(formatError(find('babidi-100-hercules-close-save'),'z'),'');
+  assert.equal(formatError(find('shadow-dragon-191-giru-sensei'),'gt'),'');
+  assert.match(formatError(find('shadow-dragon-191-giru-sensei'),'expanded'),/only eligible/);
+  assert.match(formatError(find('super-17-op34-super-android-17-s-ki-intensity'),'gt'),/Expanded/);
+  assert.match(formatError({id:'invented',game:'Dragon Ball Z'},'expanded'),/Unrecognized/);
+});
+
+test('each deck zone respects the host format even with missing or forged metadata',()=>{
+  for(const format of ['gt','z','expanded']){
+    const legal=parseDeck(format==='gt'?gtPracticeDeck():playtestDeck());
+    const wrong=format==='gt'?playtestDeck():gtPracticeDeck();
+    for(const zone of ['personalities','mastery','sensei','backer','cards','senseiDeck']){
+      const forged={id:format==='expanded'?'tuff-enuff-tf1-black-smackdown':wrong.cards[0].id,game:'Dragon Ball Z',set:'Saiyan Saga'};
+      const d={...legal,[zone]:Array.isArray(legal[zone])?[forged]:forged};
+      assert.throws(()=>validateFormat(d,format),/eligible|Tuff Enuff/,format+' '+zone);
+    }
+    const g=newGame(format);addPlayer(g,'a','Host');
+    const bad=format==='gt'?gtPracticeDeck():playtestDeck();
+    bad.cards[0]={id:'capsule-corp-power-pack-2-ccpp11-tuff-enuff-crush'};
+    assert.throws(()=>act(g,0,{type:'load',deck:bad}),/Tuff Enuff/);
+    assert.equal(g.players[0].loaded,false);
+  }
+});
+
+test('Expanded regional list uses 80 Life Deck cards, five starting cards and six separate Sensei cards',()=>{
+  const deck=parseDeck(regionalDeck());
+  assert.equal(deck.cards.length,80);
+  assert.equal(deck.senseiDeck.length,6);
+  assert.doesNotThrow(()=>validateFormat(deck,'expanded'));
+  for(const f of ['z','gt'])assert.throws(()=>validateFormat(deck,f),/eligible/);
+  const extra=playtestDeck().cards[0];
+  assert.throws(()=>validateFormat({...deck,cards:deck.cards.concat(extra)},'expanded'),/50–85/);
+  assert.throws(()=>validateFormat({...deck,tokui:'Namekian',cards:deck.cards.concat(extra)},'expanded'),/cannot declare/);
+  const piccolo = {...deck,tokui:'Namekian',personalities:[161,162,163].map(n=>({id:'saiyan-'+n+'-piccolo'}))};
+  assert.doesNotThrow(()=>validateFormat({...piccolo,cards:deck.cards.concat(extra)},'expanded'));
+  assert.throws(()=>validateFormat({...piccolo,cards:deck.cards.concat(Array(6).fill(extra))},'expanded'),/50–90/);
+  for(const format of ['z','gt','expanded']){
+    const d=parseDeck(format==='gt'?gtPracticeDeck():playtestDeck());
+    const smallest=50-d.personalities.length-Number(!!d.mastery)-Number(!!d.sensei);
+    assert.doesNotThrow(()=>validateFormat({...d,cards:d.cards.slice(0,smallest)},format));
+    assert.throws(()=>validateFormat({...d,cards:d.cards.slice(0,smallest-1)},format),/50–85/);
+    assert.throws(()=>validateFormat({...d,cards:d.cards.concat(d.cards[0])},format),/limited to 3/);
+  }
+  const goku=parseDeck(playtestDeck());
+  const four=Array(4).fill({id:'majin-buu-p2-gokus-power-strike'});
+  assert.doesNotThrow(()=>validateFormat({...goku,cards:goku.cards.concat(four)},'expanded'));
+  assert.throws(()=>validateFormat({...goku,cards:goku.cards.concat(four),senseiDeck:[four[0]]},'expanded'),/limited to 4/);
+});
+
+test('printed copy limits distinguish card references and exact MP exceptions',()=>{
+  const d=parseDeck(playtestDeck());
+  function copies(id, mp, qty=2){
+    const personalities=mp?[{id:mp},...d.personalities.slice(1)]:d.personalities;
+    validateFormat({...d,personalities,cards:d.cards.concat(Array(qty).fill({id}))},'expanded');
+  }
+  assert.doesNotThrow(()=>copies('gt-league-l4-1-giru-s-surprise',null,3));
+  const garlic='trunks-031-garlic-jr-s-kyokaika-technique';
+  assert.throws(()=>copies(garlic),/limited to 1/);
+  assert.doesNotThrow(()=>copies(garlic,'trunks-176-garlic-jr'));
+  const absorption='super-17-147-super-android-17s-absorption';
+  assert.throws(()=>copies(absorption,'android-115-android-17'),/limited to 1/);
+  assert.doesNotThrow(()=>copies(absorption,'super-17-095-super-android-17'));
+  const jr='cell-games-094-cell-jr-1';
+  assert.throws(()=>copies(jr),/only be an Ally/);
+  assert.doesNotThrow(()=>copies(jr,'cell-188-cell-stage-one',3));
+  assert.throws(()=>copies(jr,'cell-188-cell-stage-one',4),/limited to 3/);
+  assert.doesNotThrow(()=>copies('saiyan-243-saibaimen',null,3));
+  assert.throws(()=>copies('saiyan-243-saibaimen',null,4),/limited to 3/);
+  assert.throws(()=>copies('trunks-154-krillin'),/limited to 1/);
+});
+
+test('starting slots, Sensei-only cards and alternate Dragon Balls respect deck limits',()=>{
+  const d=parseDeck(playtestDeck());
+  const add=(...ids)=>validateFormat({...d,cards:d.cards.concat(ids.map(id=>({id})))},'expanded');
+  assert.throws(()=>add(d.mastery.id),/starting slot/);
+  assert.throws(()=>add('world-games-p4-huh'),/must start in the Sensei Deck/);
+  assert.throws(()=>add('cell-039-dende-dragon-ball-1'),/same set/);
+  const alt=n=>catalog.find(c=>c.name==='Alternate Namek Dragon Ball '+n).id;
+  assert.doesNotThrow(()=>add(alt(2)));
+  assert.throws(()=>add(alt(1)),/limited to 1/);
+});
+
+test('three Saibaimen at one level can share the field',()=>{
+  const g=match('z'),s=g.turn,p=g.players[s];
+  g.phase='Planning';
+  p.zones.hand=Array.from({length:4},(_,i)=>({id:'saiyan-243-saibaimen',uid:String(i)}));
+  for(let i=0;i<3;i++)act(g,s,{type:'play',uid:String(i)});
+  assert.equal(p.zones.allies.length,3);
+  assert.throws(()=>act(g,s,{type:'play',uid:'3'}),/Three copies/);
+});

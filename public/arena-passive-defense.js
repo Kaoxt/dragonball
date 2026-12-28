@@ -1,7 +1,7 @@
-import {cardName, cardRules, defenseShieldRule} from './card-rules.js?v=20261228-table-fixes';
+import {cardName, cardRules, defenseShieldRule} from './card-rules.js?v=20261228-regional-deck';
 import {personalityCharacter} from './cards/personality-identity.js';
-import {isNamedByGuard,setupUseCost,personalityPowersDisabled} from './card-effects.js?v=20261228-table-fixes';
-import {controlledPersonality, gainStages, moveForPower} from './table-powers.js?v=20261228-table-fixes';
+import {isNamedByGuard,setupUseCost,personalityPowersDisabled} from './card-effects.js?v=20261228-regional-deck';
+import {controlledPersonality, gainStages, moveForPower} from './table-powers.js?v=20261228-regional-deck';
 
 // Called after the defender's response and its secondary effects, before damage.
 export function passiveDefense(g, attack, traits) {

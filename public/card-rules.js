@@ -3,13 +3,27 @@ import { catalog } from './cards/catalog.js';
 import {personalityCharacter} from './cards/personality-identity.js';
 import { saiyanPlayRules } from './cards/saiyan-play-rules.js';
 import { legacyPlayRules,legacyAlignments } from './cards/legacy-play-rules.js';
-const cards = new Map(catalog.map(c => [c.id, c]));
+// Expanded CRD, Freestyle Drills. The Trunks #42 artwork uses the blue
+// template, but Breakthrough Drill has no Style in play or during searches.
+export const arenaCatalog = catalog.map(c => c.id === 'trunks-042-breakthrough-drill'
+  ? {...c, style:'Freestyle'} : c);
+const cards = new Map(arenaCatalog.map(c => [c.id, c]));
 export const cardData = c => {const data=cards.get(c?.id)||c||{};return !data.alignment&&legacyAlignments[data.id]?{...data,alignment:legacyAlignments[data.id]}:data;};
 export const cardRules = c => c?.gtPower?.rules || cardData(c).rules || legacyPlayRules[c?.id] || saiyanPlayRules[c?.id] || '';
 export const cardName = c => cardData(c).name || c?.name || 'Card';
 const number = s => /^(?:a|an|one|the)$/i.test(s) ? 1 : Number(s);
 const quantity = '(\\d+|a|an|one|the)';
 const normalize = s => s.replace(/[’‘]/g,"'").replace(/[“”]/g,'"').replace(/\s+/g,' ').trim();
+export function namedForPersonality(personality, c) {
+  if (/Personality|Mastery|Sensei|Dragon Ball/.test(cardData(c).type || '')) return false;
+  const character = personalityCharacter(personality),
+    aliases = character === 'majin buu' ? ['majin buu', 'buu'] : character === 'mighty mask' ? ['mighty mask',
+      'goten', 'kid trunks'
+    ] : character === 'ginyu force' ? ['captain ginyu', 'jeice', 'guldo', 'recoome', 'burter'] : [character];
+  return aliases.some(n => n && new RegExp('(?:^|[^a-z])' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') +
+    '(?:[^a-z]|$)', 'i').test(cardName(c)));
+}
+
 const cache = new Map();
 const manual = text => ({op:'manual', text});
 
@@ -208,6 +222,7 @@ function boardCondition(t) {
     };
   }
   if(t==='your opponent has more stages than you')return (p,q)=>q.stages>p.stages;
+  if((m=t.match(/^your mp is at least (\d+) stages above 0$/)))return p=>p.stages>=Number(m[1]);
   if(t==='your main personality is krillin at level 1')
     return p=>p.level===1&&personalityCharacter(p.personalities[0])==='krillin';
   return null;
@@ -251,6 +266,7 @@ export function playerCondition(text) {
   if(t==='your opponent did not')return (p,q)=>!q.tokui;
   if(/^both players declared (?:a )?tokui[- ]waza$/.test(t))return (p,q)=>!!p.tokui&&!!q.tokui;
   if(t==='used by hercule')return (p,q,actor)=>personalityCharacter(actor)==='hercule';
+  if(t==='used by majin buu')return (p,q,actor)=>personalityCharacter(actor)==='majin buu';
   if(t==='goku uses this'||t==='used by goku')return (p,q,actor)=>personalityCharacter(actor)==='goku';
   if(t==="your opponent's main personality is a majin")return (p,q)=>isMajinPersonality(q.personalities[q.level-1]);
   if(t==='goku is in play')return (p,q)=>[p,q].some(player=>
@@ -296,6 +312,22 @@ export function compileCard(card) {
       result.limit = 'turn';
       continue;
     }
+    // A conditional return changes the destination at cleanup, after the
+    // attack or defense has resolved. Its other effect still applies on use.
+    if((m=text.match(/^If (.+?), (?:(?:raise your anger (\d+) levels|deal \+(\d+) life cards) and )?shuffle this card into your Life Deck after use$/i))&&playerCondition(m[1])){
+      result.afterUse={to:'deck',shuffle:true,condition:m[1],index,scope};
+      if(m[2])result[scope].push({op:'if',condition:m[1],index,ops:[{op:'anger',target:'self',amount:Number(m[2])}]});
+      if(m[3])result.conditionalLife={condition:m[1],amount:Number(m[3])};
+      if(/^Otherwise, banish after use$/i.test(sentences[index+1])){
+        result.afterUse.otherwise='removed';
+        index++;
+      }
+      continue;
+    }
+    if(/^If this attack damages an Ally, discard that Ally$/i.test(text)){
+      result.discardDamagedAlly=true;
+      continue;
+    }
     if((m=text.match(/^(Shuffle|Place|Put) this(?: card)? (into|on the bottom of) your Life Deck after use$/i))) result.afterUse={to:'deck',bottom:/bottom/i.test(m[2]),shuffle:/shuffle/i.test(m[1]),index,scope};
     if(/^CONSTANT:\s*/i.test(text)){scope='constants';trigger={};text=text.replace(/^CONSTANT:\s*/i,'');}
     if((m=text.match(/^Use when entering Combat(?: as the (attacker|defender))?$/i))){activationScope=scope='entry';trigger={entryRole:m[1]||''};continue;}
@@ -329,7 +361,26 @@ export function compileCard(card) {
     // These clauses affect damage reveals, not the attack's own action
     // window. Keep any separate costs, HIT effects and cleanup in place.
     case 'shadow-dragon-gki2-your-wish-has-been-granted':
-      result.immediate=result.immediate.filter(op=>op.text!=="X equals your MP's current PUR");
+      result.immediate=[{op:'stages',target:'mp',full:true},{op:'wishRecovery'},{op:'borrowHand'}];
+      break;
+    case 'trunks-119-heros-lucky-break':
+      result.immediate=[{op:'namePermanent'}];
+      break;
+    case 'super-17-154-trunks-reconstruction':
+      result.immediate=[search('Ally or Setup or Drill','play')];
+      break;
+    case 'world-games-p4-huh':
+      result.immediate=[{op:'move',target:'either',from:'dragonballs',to:'removed',choose:true,amount:1,
+        prompt:'Choose a Dragon Ball in play to banish.'}];
+      break;
+    case 'grand-kai-invitational-gki1-you-re-invited':
+      result.immediate=[];
+      result.beforeGame=[{op:'optional',text:'Put You’re Invited into play from your Sensei Deck?',ops:[{op:'placeInvitation'}]}];
+      result.opposingPowerUp=[
+        {op:'move',from:'hand',to:'discard',target:'self',choose:true,amount:1,cost:true,
+          prompt:'Discard a card from your hand to force your opponent to declare Combat.'},
+        {op:'forceDeclaration'}
+      ];
       break;
     case 'cosmic-anthology-ca23-piccolos-power-blast':
       result.immediate=[];
@@ -378,12 +429,80 @@ export function compileCard(card) {
     case 'kid-buu-064-orange-obliteration':
       result.immediate=[...result.immediate.filter(op=>op.op==='move'),{op:'enduranceRule',rule:'preventRemaining',index:4}];
       break;
+    case 'kid-buu-049-energy-lob':
+      result.immediate=[{op:'optional',text:'Discard one of your Setups or Drills to search your Life Deck and play a Setup or Drill?',ops:[
+        {op:'move',target:'self',from:'table',filter:'Setups or Drills',amount:1,choose:true,cost:true,to:'discard'},
+        search('Setup or Drill','play')
+      ]}];
+      break;
+    case 'super-17-op34-super-android-17-s-ki-intensity':
+      // The opponent's banish precedes Empower, the level change follows it.
+      result.immediate=result.immediate.filter(op=>op.op==='move');
+      result.hit=[{op:'levelUp',keepDrills:true,index:result.empower[0].index+1}];
+      break;
+    case 'majin-buu-p2-gokus-power-strike':
+      result.immediate=[{op:'powerStrike'}];
+      break;
+    case 'fusion-006-dimension-scream':
+      result.immediate=[{op:'move',from:'location',to:'discard',target:'either',amount:1},
+        {op:'if',condition:'used by Majin Buu',ops:[{op:'anger',target:'self',amount:1}]}];
+      break;
+    case 'super-17-025-hercules-crescent-punch':
+      // The draw instead triggers on an opponent's hand discard, outside attack resolution.
+      result.immediate=[{op:'crescentProtection'}];
+      break;
+    case 'lost-episodes-072-orange-uppercut':
+      result.immediate=[{op:'if',condition:'you declared a Tokui-Waza',ops:[
+        {op:'optional',text:'Pay 2 stages to search your Life Deck for an Energy Combat card, reveal it and add it to your hand?',ops:[
+          {op:'stages',target:'performer',amount:-2,cost:true},search('Energy Combat')
+        ]}
+      ]}];
+      break;
+    case 'cell-games-008-gohans-kick':
+      result.immediate=[{op:'gohanKick'}];
+      break;
+    case 'android-106-orange-searching-maneuver': {
+      const reserve=style=>({op:'optional',text:'Search for a '+style+' Drill to play at the end of Combat?',
+        ops:[search(style+' Drill','reserve')]});
+      result.immediate=[reserve('Freestyle'),{op:'if',condition:'you declared Tokui-Waza',ops:[reserve('Orange')]}];
+      break;
+    }
+    case 'fusion-113-orange-reflex':
+      result.immediate=[{op:'optional',text:'Pay 4 additional stages to replace Orange Reflex with an energy attack from your Life Deck?',ops:[
+        {op:'stages',target:'performer',amount:-4,cost:true},{op:'reflex'}
+      ]}];
+      break;
     case 'trunks-070-orange-resistance':
     case 'world-games-081-orange-close-call':
       // The defense must finish before the card becomes an attack.
       result.immediate=[];
       result.followUp=d.id==='trunks-070-orange-resistance'?'mandatory':'optional';
       break;
+    case 'lost-episodes-125-gust-of-wind':
+      result.immediate=[{op:'opponentLevel'}];
+      break;
+    case 'fusion-098-dazed':
+      result.immediate=[{op:'forcePasses',amount:2}];
+      break;
+    case 'super-17-152-mark-of-the-dragon':
+      result.immediate=[search('Event, Physical Combat, or Energy Combat card')];
+      break;
+    case 'kid-buu-p6-hercule-s-amazing-techniques':
+      result.immediate=[{op:'senseiAttack'}];
+      break;
+    case 'shadow-dragon-t4-old-school-beatdown':
+      // Expanded CRD: no Remain, Banish after use. Empower deletes the
+      // subsequent text, including Banish, when the attacker chooses it.
+      result.masked=true;
+      result.immediate=[
+        {op:'shiftUltraRare',index:9},
+        {op:'augmentZ',index:10},
+        {op:'trainAbility',index:11},
+        ...result.immediate.filter(op=>op.op==='if'),
+        {op:'discardSenseiCards',index:13}
+      ];
+      break;
+    case 'shadow-dragon-205-orange-breakout':
     case 'trunks-084-trunks-energy-sphere':
       // This Event interrupts the opponent's declaration in the room reducer.
       result.immediate=[];
