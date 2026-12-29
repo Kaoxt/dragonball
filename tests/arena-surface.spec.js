@@ -50,7 +50,9 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
     expect(await name.innerText()).toBe(i===0?'Computer':'Kaoxt');
     const type=el=>{const s=getComputedStyle(el);return [s.fontFamily,s.fontWeight,s.fontStyle,s.letterSpacing]};
     expect(await name.evaluate(type)).toEqual(await barName.evaluate(type));
-    await expect(name).toHaveCSS('font-family',/Arena Display/);
+    await expect(name).toHaveCSS('font-family',/^["']?Teko/);
+    await expect(name).toHaveCSS('font-style','normal');
+    expect(await page.evaluate(()=>document.fonts.check('600 17px Teko'))).toBe(true);
     await expect(name).toHaveCSS('color','rgb(255, 255, 255)');
     expect(await name.evaluate(el=>Math.abs(el.clientHeight-parseFloat(getComputedStyle(el).lineHeight)))).toBeLessThan(1);
   }
@@ -81,7 +83,7 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
     await expect(badge.locator('.anger-readout')).toHaveText(/^\d+$/);
     const b=await badge.boundingBox(),stats=await badge.locator('.badge-stats').boundingBox();
     expect(b.height).toBeLessThanOrEqual(viewport.width<=440?35:43);
-    expect(await badge.locator('.player-name').evaluate(el=>parseFloat(getComputedStyle(el).fontSize))).toBeLessThanOrEqual(viewport.width<=440?13:17);
+    expect(await badge.locator('.player-name').evaluate(el=>parseFloat(getComputedStyle(el).fontSize))).toBeLessThanOrEqual(viewport.width<=440?17:22);
     expect(stats.x-b.x).toBeGreaterThanOrEqual(11);
     expect(b.x+b.width-stats.x-stats.width).toBeGreaterThanOrEqual(11);
     const rim=await mat.evaluate(el=>parseFloat(getComputedStyle(el,'::after').bottom));
@@ -954,6 +956,9 @@ test('lobby match chat and private deck image follow the player through reconnec
     await expect(page.locator('[data-action=start]')).toBeHidden();
     await expect(chat).toBeVisible();
     await expect(list).toBeVisible();
+    for(const selector of ['#match-chat-title','#match-deck-title','.match-sender strong','#match-deck h3']){
+      await expect(page.locator(selector).first()).toHaveCSS('font-family',/^["']?Teko/);
+    }
   };
   await expectRoom();
   await expect(chat.locator('.match-rival p')).toHaveText(greeting);

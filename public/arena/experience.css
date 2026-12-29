@@ -1,5 +1,17 @@
 /* Character HUD and card-table presentation. Artwork is never resampled or stretched. */
 @font-face{font-family:'Arena Display';src:url('/assets/fonts/play-bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}
+@font-face {
+  font-family:'Teko';src:url('/arena/teko-semibold.woff2') format('woff2');
+  font-weight:600;font-style:normal;font-display:swap;
+  /* Center the condensed lettering in the existing rows and player badges. */
+  ascent-override:78%;descent-override:22%;line-gap-override:0%;
+}
+.arena-table-page {
+  --arena-title-family:'Teko','Arena Display',sans-serif;
+  --arena-section-title:600 26px/1.05 var(--arena-title-family);
+  --arena-subheading:600 20px/1 var(--arena-title-family);
+  --arena-username:600 17px/1 var(--arena-title-family);
+}
 .arena-table-page .shared-playmat .arena-dock{max-width:760px;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.8fr) repeat(2,minmax(0,1fr));align-items:start;gap:clamp(5px,1.2vw,14px);padding-bottom:8px}
 .arena-table-page .shared-playmat .arena-dock .zone{display:flex;flex-direction:column;align-items:center;position:relative;min-height:0;padding:0;border:0;background:none;overflow:visible}
 .arena-table-page .shared-playmat .arena-dock :is(.card,.pile-cover){width:100%;max-width:88px;min-height:0;height:auto;aspect-ratio:5/7;padding:0;flex:none;border-radius:5%;overflow:visible}
@@ -209,7 +221,7 @@ body.arena-table-page #arena-results {
 .results-heading .character-avatar{width:46px;height:46px;flex:0 0 46px}
 .results-heading :is(p,.results-rival){
   margin:0;max-width:32%;overflow-wrap:anywhere;color:white;
-  font:italic 900 clamp(17px,4.8vw,24px)/1.1 var(--arena-headline);
+  font:600 clamp(20px,5.6vw,28px)/1 var(--arena-title-family);
 }
 .results-heading b{color:#ffb13d;font:italic 900 17px/1 var(--arena-headline)}
 .results-card{display:flex;flex-direction:column;align-items:center;min-height:0;text-align:center}
@@ -237,7 +249,7 @@ body.arena-table-page #arena-results {
   display:grid;grid-template:min-content minmax(0,1fr) / minmax(0,1fr);gap:clamp(10px,2dvh,18px)
 }
 .results-log-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.results-log-heading h2{font:700 24px/1.2 'Arena Display',sans-serif;margin:0}
+.results-log-heading h2{font:var(--arena-section-title);margin:0}
 ol.results-log{list-style:none;margin:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;overflow-wrap:anywhere}
 .results-log .battle-entry{display:flex;gap:10px;padding:9px;margin:0 0 6px;background:#40202b8c;border-left:2px solid #dd4c66;border-radius:4px}
 .results-log .battle-opponent{background:#243443ab;border-color:#8aadc4}
@@ -399,13 +411,13 @@ body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-
  }
  .mat-controls #setup-bar select {width:100%;margin:3px 0 0;min-height:32px;padding:3px}
  .mat-controls .turn-status h2,.mat-controls .turn-status p {margin:0;font:inherit}
- .mat-controls .turn-status h2 {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .mat-controls .turn-status h2 {font:var(--arena-username);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
  .mat-controls .turn-status p {font-size:11px;color:#dfdfe4}
  .mat-controls .turn-status:has(.phase-name) {
    display:grid;gap:2px;max-width:min(48%,240px);padding:0;background:transparent;
  }
  .mat-controls .turn-status:has(.phase-name) h2 {
-   width:fit-content;max-width:100%;padding:2px 6px;background:#101116df;font-size:11px;
+   width:fit-content;max-width:100%;padding:2px 6px;background:#101116df;
  }
  .mat-controls .turn-status p:has(.phase-name) {
    display:flex;align-items:center;isolation:isolate;width:fit-content;max-width:100%;padding:3px 10px 3px 7px;
@@ -455,6 +467,7 @@ body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-
    padding:8px;gap:6px;box-shadow:0 8px 24px #0008
  }
  .arena-log-tools {display:flex;align-items:center;justify-content:space-between;gap:6px;border-bottom:1px solid #54555b;padding-bottom:6px}
+ .arena-log-tools > strong {font:var(--arena-subheading)}
  .arena-table-page #arena-log-pane{display:flex;flex-direction:column;gap:7px;min-height:0;overflow:hidden}
  html:root[data-site-variant=v3] body.arena-table-page :is(.arena-log-tools,.arena-table-tools) button:is(#concede,#arena-sound,#report-error,#switch-seat,#copy-invite) {
    min-height:40px;padding:7px 12px;font-size:13px;font-weight:750;white-space:nowrap;
@@ -537,6 +550,7 @@ body.arena-table-page .shared-playmat :is(.arena-dock .pile-count-badge,.player-
  html[data-site-variant=v3] .arena-table-page #log .battle-system .battle-entry-icon{color:#b8bac2}
  html[data-site-variant=v3] .arena-table-page #log .battle-entry-heading{gap:3px 6px;margin-bottom:2px}
  html[data-site-variant=v3] .arena-table-page #log .battle-entry-heading>strong{font-size:12px}
+ html[data-site-variant=v3] .arena-table-page :is(#log,.results-log) .battle-entry:not(.battle-system) .battle-entry-heading>strong {font:var(--arena-username)}
  html[data-site-variant=v3] .arena-table-page #log .battle-entry p{line-height:1.35}
  html[data-site-variant=v3] .arena-table-page #battle-log #chat-form{gap:6px}
  html[data-site-variant=v3] .arena-table-page #battle-log #chat{background:#121316;border:1px solid #56585d;border-radius:3px;color:#fff}
@@ -883,11 +897,11 @@ html:root[data-site-design=v2] body.arena-table-page #table #power-response.draw
 #public-tables .public-tables-heading,#open-tables li {
   display:flex;align-items:center;justify-content:space-between;gap:12px;
 }
-#public-tables h2 {font:700 19px/1.2 var(--font-ui);color:#fff;margin:0}
+#public-tables h2 {font:var(--arena-section-title);color:#fff;margin:0}
 .arena-table-page #lobby #public-tables button {font-size:13px;min-height:40px;padding:8px 16px;flex-shrink:0}
 #open-tables {list-style:none;margin:0;padding:0;max-height:300px;overflow:auto}
 #open-tables li {border-top:1px solid #ffffff20;padding:10px 0}
-#open-tables strong {display:block;overflow-wrap:anywhere;font-size:15px}
+#open-tables strong {display:block;overflow-wrap:anywhere;font:var(--arena-subheading)}
 #open-tables span {display:block;font-size:12px;color:#c3c8ce}
 html:root[data-site-design=v2] body.arena-table-page #lobby #open-tables button {
   --command-paper:#ca1033;--command-dots:#890a23;--command-ink:#fff;
