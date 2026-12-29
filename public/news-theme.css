@@ -639,7 +639,7 @@
   html[data-site-variant=v3] #arena-matchup .matchup-banner>strong {
     grid-area:1/1;align-self:end;justify-self:start;width:max-content;max-width:100%;margin:0;
     font-size:clamp(15px,min(8.5cqw,70cqw / var(--matchup-name-length,1),16cqh),78px);line-height:1;
-    color:#fff;-webkit-text-stroke:.055em #101115;paint-order:stroke fill;text-shadow:.025em .04em #101115;
+    color:#fff;-webkit-text-stroke:0;text-shadow:none;
   }
   html[data-site-variant=v3] #arena-matchup .matchup-banner>span {
     grid-area:2/1;align-self:start;justify-self:start;max-width:100%;width:auto;margin:5px 0 0;color:#fff;

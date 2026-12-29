@@ -52,6 +52,8 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
     expect(await name.evaluate(type)).toEqual(await barName.evaluate(type));
     await expect(name).toHaveCSS('font-family',/^["']?Teko/);
     await expect(name).toHaveCSS('font-style','normal');
+    await expect(name).toHaveCSS('-webkit-text-stroke-width','0px');
+    await expect(name).toHaveCSS('text-shadow','none');
     expect(await page.evaluate(()=>document.fonts.check('600 17px Teko'))).toBe(true);
     await expect(name).toHaveCSS('color','rgb(255, 255, 255)');
     expect(await name.evaluate(el=>Math.abs(el.clientHeight-parseFloat(getComputedStyle(el).lineHeight)))).toBeLessThan(1);
@@ -680,6 +682,8 @@ for(const width of [360,1280])test(`public table list follows the host format an
   await expect(page.locator('#table-visibility')).toHaveValue('public');
   await expect(page.locator('#create-label')).toHaveText('Create Public Table');
   await expect(page.locator('#open-tables li strong')).toHaveText(host);
+  await expect(page.locator('#public-tables h2')).toHaveCSS('font-family',/^["']?Teko/);
+  await expect(page.locator('#open-tables li strong')).toHaveCSS('font-family',/JetBrains Sans/);
   await expect(page.locator('#open-tables li span')).toHaveText('GT Focused');
   await expect(page.locator('#open-tables i')).toHaveCount(0);
   const panel=page.locator('#public-tables');
@@ -956,8 +960,11 @@ test('lobby match chat and private deck image follow the player through reconnec
     await expect(page.locator('[data-action=start]')).toBeHidden();
     await expect(chat).toBeVisible();
     await expect(list).toBeVisible();
-    for(const selector of ['#match-chat-title','#match-deck-title','.match-sender strong','#match-deck h3']){
-      await expect(page.locator(selector).first()).toHaveCSS('font-family',/^["']?Teko/);
+    for(const selector of ['#match-chat-title','#match-deck-title']){
+      await expect(page.locator(selector)).toHaveCSS('font-family',/^["']?Teko/);
+    }
+    for(const selector of ['.match-sender strong','#match-deck h3']){
+      await expect(page.locator(selector).first()).toHaveCSS('font-family',/JetBrains Sans/);
     }
   };
   await expectRoom();
@@ -988,6 +995,8 @@ test('lobby match chat and private deck image follow the player through reconnec
     await list.getByRole('button',{name:'Open as Image'}).click();
     await expect(image).toBeVisible();
     await expect(image.locator('img').first()).toHaveAttribute('alt','Vegeta');
+    await expect(image.locator('#deck-image-title')).toHaveCSS('font-family',/^["']?Teko/);
+    await expect(image.locator('#match-gallery h2').first()).toHaveCSS('font-family',/JetBrains Sans/);
     await expect(image.locator('figure').filter({hasText:'Red Lunge Punch'})).toHaveCount(1);
     await expect(image.locator('figure').filter({hasText:'Red Lunge Punch'})).toContainText('3 ×');
     await image.locator('a').first().click();
