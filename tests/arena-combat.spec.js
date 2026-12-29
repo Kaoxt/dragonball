@@ -164,9 +164,14 @@ test('a waiting public table opens chat for both players before the host starts 
     for (const page of [host,guest]) {
       await expect(page.locator('#table-chat')).toBeHidden();
       await expect(page.locator('.shared-playmat #setup-bar')).toBeVisible();
+      await expect(page.locator('#advancement-choice option')).toHaveText(['Anger','GT discards']);
       await expect(page.locator('#battle-log #chat')).toHaveCount(1);
       await expect(page.locator('#battle-log .battle-entry-chat')).toHaveCount(2);
     }
+    await guest.selectOption('#advancement-choice','discard');
+    await expect(host.locator('#battle-log #log')).toContainText('will advance using 10 discarded cards.');
+    await guest.reload();
+    await expect(guest.locator('#advancement-choice')).toHaveValue('discard');
   } finally {
     await host.close();await guest.close();
   }

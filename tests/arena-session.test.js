@@ -1,7 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { newGame, addPlayer, act, view } from '../public/game.js';
+import { newGame, addPlayer, act, view, parseDeck } from '../public/game.js';
 import { practiceDeck } from '../public/practice-deck.js';
+import { exportDeck } from '../public/decks/store.js';
+import { characterHTML } from '../public/arena-character.js';
 import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from '../public/arena-session.js';
 
 function storage(t) {
@@ -24,6 +26,48 @@ function practice() {
   act(game, 0, { type: 'ready' }); act(game, 1, { type: 'ready' });
   return game;
 }
+test('avatars travel with each deck through setup, both seats, level changes and refresh', t => {
+  storage(t);
+  const game = newGame();
+  const forms = ['goku-ssj3-z','goku-ssj4-gt'];
+  for (const [seat,avatarId] of forms.entries()) {
+    const deck = exportDeck({...practiceDeck(),senseiDeck:[],avatarId});
+    assert.equal(deck.avatarId, avatarId);
+    addPlayer(game, 'secret-'+seat, 'Player '+seat);
+    act(game, seat, {type:'load',deck});
+  }
+  act(game, 0, {type:'start'});
+  act(game, 0, {type:'ready'});
+  act(game, 1, {type:'ready'});
+  act(game, 0, {type:'counter',counter:'level',delta:1});
+  assert.equal(saveArenaSession({kind:'practice',seat:0,game}),true);
+  const restored = readArenaSession().game;
+  for (const seat of [0,1]) {
+    const {players} = view(restored,seat);
+    assert.deepEqual(players.map(p=>p.avatarId), forms);
+    for (const [owner,p] of players.entries()) {
+      const noCrop = () => assert.fail('A supported MP must use its avatar');
+      assert.ok(characterHTML(p,noCrop).includes(`src="/arena/portraits/${forms[owner]}.webp"`));
+      assert.ok(characterHTML(p,noCrop,{hd:true}).includes(`src="/arena/portraits/hd/${forms[owner]}.webp"`));
+    }
+  }
+});
+test('stale or untrusted form IDs revert to the MP default, even when reloading a different deck', () => {
+  for (const avatarId of ['vegeta','../../bad','https://example.org/fake','" onerror="bad',{},['goku-ssj-z']]) {
+    assert.equal(parseDeck({...practiceDeck(),avatarId}).avatarId,null);
+  }
+  const game = newGame();
+  addPlayer(game,'secret','Tester');
+  act(game,0,{type:'load',deck:{...practiceDeck(),avatarId:'goku-ssj-z'}});
+  assert.equal(game.players[0].avatarId,'goku-ssj-z');
+  act(game,0,{type:'load',deck:practiceDeck(true)});
+  assert.equal(game.players[0].avatarId,null);
+  const kai = {personalities:[1,2,3].map(level=>({id:`cosmic-anthology-ca${level}-supreme-west-kai`}))};
+  for (const level of [1,2,3]) {
+    const markup = characterHTML({...kai,level},()=>assert.fail('card crop'),{hd:true});
+    assert.match(markup,/src="\/arena\/portraits\/hd\/supreme-west-kai\.webp"/);
+  }
+});
 test('practice refresh restores exact deck order, cards, positions, counters, turn, log and Undo', t => {
   storage(t);
   const game = practice();

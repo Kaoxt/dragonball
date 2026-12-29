@@ -700,5 +700,18 @@
       "verification.json": "bca0fb051e9094af758c5b19dfba99aad4c8439ca3124f3e6aa1498f8b851a87",
       "repairs.json": "e0a78503214021898800527b88692b01d9a4ef4df77aa846c17176281d994b4e"
     }
+  },
+  {
+    "batch": "SCENE-BACKGROUNDS-11-R04",
+    "sourceCommit": "28a0924a38a901c9a77c9b5dba4008703df49cdb",
+    "cards": 11,
+    "repairs": 11,
+    "exports": 22,
+    "files": {
+      "catalog-edits.json": "ecb83c3cc7594e6ee3367f56b6233bd1321329d93a571476fe748f2752600816",
+      "integration-files.json": "78bcc0dacda9b0464ce0637b58d9f7162d31f4bf04a125e8a496659c524232c4",
+      "verification.json": "9bfc0066e18169a465a1aaa3e724e2f0df46d45dc27d7f0f9fb76479b5195bca",
+      "repairs.json": "ff21ad59e858214eb76dc8a1b1e03daaeafaaf1d845f8cb0174c6bc49dbdf9a1"
+    }
   }
 ]

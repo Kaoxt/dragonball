@@ -1,4 +1,4 @@
-import {element,link} from './presentation.js?v=20261224-public';
+import {element,link} from './presentation.js?v=20261228-avatars';
 
 export async function fetchSharedDeck(id){
   const response=await (window.DragonNetwork?.fetch||fetch)('/api/decks?share='+encodeURIComponent(id),{cache:'no-store'});
@@ -50,7 +50,7 @@ export function qrPanel(id,deck){
   async function render(){
     status.replaceChildren('Creating QR code…');
     try{
-      const {drawDeckQR}=await import('./deck-image.js?v=20261225-dragon-qr');
+      const {drawDeckQR}=await import('./deck-image.js?v=20261228-avatars');
       const canvas=await drawDeckQR(deck);
       const img=element('img','pd-qr-image');
       img.src=canvas.toDataURL('image/png');

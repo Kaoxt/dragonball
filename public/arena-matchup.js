@@ -1,4 +1,5 @@
-import {characterHTML, styleCharacterPortraits} from './arena-character.js?v=20261209-matchup-form';
+import {characterHTML, styleCharacterPortraits} from './arena-character.js?v=20261228-avatars';
+import {portraitCharacter, portraitUrl} from './arena-portraits.js?v=20261228-avatars';
 export function setupMatchup(imageFor) {
   const dialog = document.createElement('dialog');
   dialog.id = 'arena-matchup';
@@ -24,6 +25,7 @@ export function setupMatchup(imageFor) {
     window.removeEventListener('resize', fitPlaymat);
   });
   const seen = new Set();
+  const preloaded = new Set();
   const waiting = [];
   const timers = new Set();
   const later = (run, delay) => { const id = setTimeout(() => { timers.delete(id); run(); }, delay); timers.add(id); };
@@ -36,6 +38,15 @@ export function setupMatchup(imageFor) {
     close,
     after(run) { if (dialog.open) waiting.push(run); else run(); },
     render(game, seat) {
+      // Use the setup window to load just the two portraits for the short intro.
+      if (game.status === 'setup') for (const player of game.players) {
+        const url = portraitUrl(portraitCharacter(player.personalities[0]), player.avatarId, {hd:true});
+        if (!url || preloaded.has(url)) continue;
+        preloaded.add(url);
+        const image = new Image();
+        image.referrerPolicy = 'no-referrer';
+        image.src = url;
+      }
       if (game.status !== 'playing') return close();
       const key = game.matchId;
       if (!key || seen.has(key)) return;
@@ -52,9 +63,8 @@ export function setupMatchup(imageFor) {
         const player = game.players[owner];
         const banner = document.createElement('div');
         banner.className = 'matchup-banner ' + (owner === seat ? 'matchup-self' : 'matchup-opponent');
-        const portrait = document.createElement('div'); portrait.className = 'matchup-portrait'; portrait.innerHTML = characterHTML(player, imageFor, {
-          preferFormArt: document.documentElement.dataset.siteVariant === 'v3'
-        });
+        const portrait = document.createElement('div'); portrait.className = 'matchup-portrait';
+        portrait.innerHTML = characterHTML(player, imageFor, {hd:true});
         styleCharacterPortraits(portrait);
         const name = document.createElement('strong'); name.textContent = player.name;
         name.style.setProperty('--matchup-name-length', String(Math.max(1, Array.from(player.name).length)));

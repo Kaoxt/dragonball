@@ -3,6 +3,7 @@ import {gtBackers} from '../cards/gt-backers.js';
 import {isPersonality} from '../cards/card-types.js';
 import {personalityMetadata, currentPersonalityStack, samePersonalityCharacter, personalityStackError} from '../cards/personality-identity.js';
 import {deckAdditionError, startsInSenseiDeck} from './eligibility.js';
+import {validPortraitId} from '../arena-portraits.js?v=20261228-avatars';
 
 export const STORAGE_KEY = 'score-builder-v1';
 export function createDeck() {
@@ -27,7 +28,9 @@ export function snapshot(card) {
 export function count(cards) { return cards.reduce((n,c) => n + (c.qty || 1), 0); }
 export function exportDeck(deck) {
   const clean = c => {const current = {...c, ...personalityMetadata(c)};return {id:c.id, name:c.name, image:c.image, ...(current.pur !== undefined ? {pur:current.pur} : {}), ...(c.qty ? {qty:c.qty} : {})};};
-  return {name:deck.name, tokui:deck.tokui, advancement:deck.advancement ?? 'anger', ...(deck.backer ? {backer:clean(deck.backer)} : {}), personalities:currentPersonalityStack(deck.personalities).filter(Boolean).map(clean), mastery:deck.mastery ? clean(deck.mastery) : null, sensei:deck.sensei ? clean(deck.sensei) : null, cards:deck.cards.map(clean), senseiDeck:deck.senseiDeck.map(clean)};
+  const personalities = currentPersonalityStack(deck.personalities).filter(Boolean);
+  const avatarId = validPortraitId(personalities[0], deck.avatarId);
+  return {name:deck.name, tokui:deck.tokui, advancement:deck.advancement ?? 'anger', ...(avatarId ? {avatarId} : {}), ...(deck.backer ? {backer:clean(deck.backer)} : {}), personalities:personalities.map(clean), mastery:deck.mastery ? clean(deck.mastery) : null, sensei:deck.sensei ? clean(deck.sensei) : null, cards:deck.cards.map(clean), senseiDeck:deck.senseiDeck.map(clean)};
 }
 export const deckLimit = deck => deck.tokui.toLowerCase() === 'namekian' ? 90 : 85;
 export const deckSize = deck => count(deck.cards) + deck.personalities.filter(Boolean).length + Number(!!deck.mastery) + Number(!!deck.sensei);

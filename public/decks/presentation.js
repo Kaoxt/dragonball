@@ -50,6 +50,13 @@ export function portrait(deck){
   span.dataset.character=deck.character;
   span.style.setProperty('--character-color',deck.colors[0]);
   span.style.setProperty('--character-dark',deck.colors[1]);
+  if(deck.hdPortrait){
+    img.loading='lazy';
+    img.width=img.height=240;
+    img.sizes='auto, 160px';
+    img.srcset=`${deck.portrait} 240w, ${deck.hdPortrait} 512w`;
+    img.addEventListener('error',()=>img.removeAttribute('srcset'),{once:true});
+  }
   img.src=deck.portrait;img.alt=deck.character;img.decoding='async';
   art.append(img);span.append(art);
   return span;

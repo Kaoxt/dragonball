@@ -103,7 +103,7 @@ html body #shared-deck .deck-text-link {color:#fff!important;font-weight:450;tex
 html body .pd-list .deck-text-link:hover {text-decoration-thickness:2px}
 html:root body .forum-shell .forum-breadcrumbs a,html:root body .forum-shell .forum-topic-details a,html:root body .forum-shell .forum-post-bar-author {color:#fff}
 
-/* Use the same ink and halftone as the Arena, with a closer crop for small rows. */
+/* All deck portraits use the same headroom and brush as the Arena. */
 .pd-face {display:block;position:relative;isolation:isolate;pointer-events:none;justify-self:center;flex:none;width:var(--sz,95px);height:var(--sz,95px)}
 .pd-face[data-character]::before,.pd-face[data-character]::after {content:'';position:absolute;left:-24%;width:148%;bottom:-2%;height:88%}
 .pd-face::before {
@@ -112,15 +112,9 @@ html:root body .forum-shell .forum-breadcrumbs a,html:root body .forum-shell .fo
 }
 .pd-face::after {z-index:-2;background:url('/arena/portrait-dots.svg') center/100% 100% no-repeat}
 .pd-art {display:block;overflow:hidden;position:absolute;left:-14%;bottom:-1%;width:128%;height:105%;
-  mask:url('/arena/portrait-paint.svg') center/100% 100% no-repeat,radial-gradient(ellipse var(--hair,43% 55% at 50% 46%),#000 98%,transparent 100%)}
-html body .pd-face .pd-art img {display:block;position:absolute;width:var(--zoom,85%);left:var(--x,7.5%);top:var(--y,0);height:auto;max-width:none;max-height:none;border:0;border-radius:0;margin:0;box-shadow:none}
+  mask:url('/arena/portrait-paint.svg') center/100% 100% no-repeat,radial-gradient(ellipse 43% 55% at 50% 46%,#000 98%,transparent 100%)}
+html body .pd-face .pd-art img {display:block;position:absolute;width:85%;left:7.5%;top:0;height:auto;max-width:none;max-height:none;border:0;border-radius:0;margin:0;box-shadow:none}
 html body .pd-face img.pd-placeholder {display:block;width:74%;height:74%;margin:13%;object-fit:contain}
-.pd-face[data-character="broly"] {--zoom:115%;--x:-17%;--y:-7%}
-.pd-face[data-character="gohan"] {--zoom:103%;--x:-1.5%;--y:-2%}
-.pd-face[data-character="goku"] {--zoom:101%;--x:-2%;--y:-6%}
-.pd-face[data-character="supreme west kai"] {--zoom:89%;--x:9%;--hair:0 0 at 50% 50%}
-.pd-face[data-character="piccolo"] {--zoom:142%;--x:-33%;--y:-35.6%;--hair:30% 44% at 50% 43%}
-.pd-face[data-character="trunks"] {--zoom:118%;--x:-16.5%;--y:-16%}
 
 @media(max-width:1100px){
  .pd-row .pd-comments span {display:none}

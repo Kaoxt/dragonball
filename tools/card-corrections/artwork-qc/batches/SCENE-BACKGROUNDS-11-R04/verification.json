@@ -1,0 +1,662 @@
+[
+  {
+    "index": 2892,
+    "id": "shadow-dragon-165-vegeta-super-saiyan-4",
+    "path": "public/assets/cards/shadow-dragon-165-vegeta-super-saiyan-4.webp",
+    "field": "image",
+    "source": "0cde5b481b238f1993f23df1dc5fcb36e39bc40a7ced9b012df976ce0270a136",
+    "final": "1aa1dd7b6a9e31144a46066c660eb9d40e651a61c57aef751bf0c4c88d81df9f",
+    "changedPixels": 571244,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 571244,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1410496,
+    "originalRGBA": "200189ff63aeb1272d7e056d32d3413c0722c117e38bb239871ad6b0cc5dd321",
+    "correctedRGBA": "8c124f9dc9de42258aaa80011c8ce3c6596f381576c2a1b52d1b01d787edaac6",
+    "patch": "patches/2892-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "e1e91bafb9d1aea40dcb51eca9109a64ae3232c324ef5d4ffbce6252e67deffe",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 2892,
+    "id": "shadow-dragon-165-vegeta-super-saiyan-4",
+    "path": "public/assets/cards/downloads/shadow-dragon-165-vegeta-super-saiyan-4.webp",
+    "field": "downloadImage",
+    "source": "c4e1b8e20b7e5912fa0e895d697485904a9434a734b92daca63c59e5e24fb8b3",
+    "final": "9e5d765faa7e15c49cb5272b72a545c0c3791320812c2eb1b7de06350136d44d",
+    "changedPixels": 2283323,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2283323,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4208100,
+    "originalRGBA": "8719aa633a6ecdb089564070d09421ca1770203c63408b3d442882a1493c22d2",
+    "correctedRGBA": "43a1f5915bcc81ba7fe108d151ed89d8a1be03e7ee34b20faba4e8114edaf643",
+    "patch": "patches/2892-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "36eab4dd2cec3e503e8599c2c351856586b4f8f211d8d59abb05f369d88790eb",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 2928,
+    "id": "shadow-dragon-201-omega-shenron-leader-of-dragons",
+    "path": "public/assets/cards/shadow-dragon-201-omega-shenron-leader-of-dragons.webp",
+    "field": "image",
+    "source": "2d7cf03ebe0f41752a8ba2630d2428b88b0b05475de31b2e5945ae0c88b7a643",
+    "final": "f64c10ee467303b794dd064066747d3e0033702e49b8bb69949e64448fbee285",
+    "changedPixels": 573010,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 573010,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1603578,
+    "originalRGBA": "f8c2a296363056cf0294ec1d8ba6d11f2b63a04f362a51ef4ec77e18f603b69d",
+    "correctedRGBA": "8ffb1e345dbea9868cd52f198331f69bf3bf94a543e323349c1f7cbc8d82e207",
+    "patch": "patches/2928-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "48de7f760b63a2124b395c3f05902072769d0be02e822e967b9bbcb639eacf0f",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 2928,
+    "id": "shadow-dragon-201-omega-shenron-leader-of-dragons",
+    "path": "public/assets/cards/downloads/shadow-dragon-201-omega-shenron-leader-of-dragons.webp",
+    "field": "downloadImage",
+    "source": "f5f0dd7cb602acf8226338d1f8297424ddaa13316197279d0f303340f47f0dad",
+    "final": "7db282cf2aaf74c7047de39916a702c9b890c88c112afedb116b31e0f39adb25",
+    "changedPixels": 2289627,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2289627,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5045778,
+    "originalRGBA": "34d329b61c34db60dd2067729114dfcadf473f4f967b872338d2f2ffecd51499",
+    "correctedRGBA": "cfb3c8d03bff5a6a4975d66aacc82ea80d9f2c2e0cdd83b554755ec96132bb93",
+    "patch": "patches/2928-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "bb167cac3fb083635e3598ec863cf78e862ffc60a663bdaced472b4440d6837c",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 2962,
+    "id": "shadow-dragon-235-vegeta-ss4-king-of-saiyans",
+    "path": "public/assets/cards/shadow-dragon-235-vegeta-ss4-king-of-saiyans.webp",
+    "field": "image",
+    "source": "d284a2d90e7aee65e9bf2bc014b9c6e243ef0f735c74de078073b331c3615baf",
+    "final": "a8ef093213df2d42fdca48260f87b7b29f101fb11682e643b1d5c363c0705ecf",
+    "changedPixels": 565338,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 565338,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1499472,
+    "originalRGBA": "3f6cdb7d6c09fa7ee235af324bc87b70cfea063091ce366c5c2410adce1e63e4",
+    "correctedRGBA": "91c01690b71cd447da78f44ea1173a563ab1b54e34dc392d5849283a9fa23e7a",
+    "patch": "patches/2962-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "ef32e26bad008572c41e7a685d39289029fffc08bd652424a50ecd8e1b93a582",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 2962,
+    "id": "shadow-dragon-235-vegeta-ss4-king-of-saiyans",
+    "path": "public/assets/cards/downloads/shadow-dragon-235-vegeta-ss4-king-of-saiyans.webp",
+    "field": "downloadImage",
+    "source": "3d6b70855bac9a48b83ee1c4b5bc9d07c9685ba394dcd54e2a85679c549f868a",
+    "final": "f0dd357a045acb7bd8d59649785f90e337bf798b14875c791a519269ee9ad402",
+    "changedPixels": 2259389,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2259389,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4613114,
+    "originalRGBA": "a618705cbe675cae467dcf3f534deb93c841fc1e7ec6a2210ebc669bbe079503",
+    "correctedRGBA": "daa679d20343b632895499a2d494ce9828f6f82f0fa10684298bf3dda94d113b",
+    "patch": "patches/2962-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "ff68799dde61e2e28ec54d45bf6bafe2bcba76d063a4dcf27262e036bc9d0bf7",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 2188,
+    "id": "cosmic-anthology-ca12-turles-the-saiyan-warrior",
+    "path": "public/assets/cards/cosmic-anthology-ca12-turles-the-saiyan-warrior.webp",
+    "field": "image",
+    "source": "c44571e114d36e5fb250a4523c8f8f8ad6166da985784c51a17abb5d79f801a3",
+    "final": "fb988d9189c989a3ffd6703eeba14bbc4263e78e34ece6ce23a1e92668b8ff4f",
+    "changedPixels": 570491,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 570491,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1489128,
+    "originalRGBA": "04cc5b6dc1367f5c275de44342017edd6d7a66179238936101f7f543004f4b0d",
+    "correctedRGBA": "48b3e61bb26411d119ace8341dc89b05aac5a7e6b1726d7ffc445601e73bc379",
+    "patch": "patches/2188-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "246045db24238ef747ccb9355c363456e0ecea790a193ce7ca7ab77c037f2b52",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 2188,
+    "id": "cosmic-anthology-ca12-turles-the-saiyan-warrior",
+    "path": "public/assets/cards/downloads/cosmic-anthology-ca12-turles-the-saiyan-warrior.webp",
+    "field": "downloadImage",
+    "source": "1ac600e486dc85167ef9ed83eda265449b3aa338721099d2843ddd724e4d9bdd",
+    "final": "a5aad79c34fcde9f71640412e25cd54afc44f42b0c1cf8c756accc07d5af1e67",
+    "changedPixels": 2286377,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2286377,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4666270,
+    "originalRGBA": "49a840673dc15900086ef0d38211bafde1a59d41bcb2d3b1004322c27a278066",
+    "correctedRGBA": "2f1d61efd5d108b3b9ed6dbfde2dfabb6e2e37b7e8c637abbadce37c2f0f7f22",
+    "patch": "patches/2188-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "d29f50327fdeb2a8fed82a493c009f16e94588d4b9d1b6f7f4cb4ec0a7f8dce9",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 3253,
+    "id": "cosmic-anthology-ca15-caterpy-the-tenacious",
+    "path": "public/assets/cards/cosmic-anthology-ca15-caterpy-the-tenacious.webp",
+    "field": "image",
+    "source": "33bc0dadf87ba53a0f2d5f61bc71655f76e95f0b8ce72d39e94317f1b3c0a6c5",
+    "final": "41ad84ba485bd84324004c4e88d666b6c0d503d12ba5c2949a343a042c92f2b6",
+    "changedPixels": 570473,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 570473,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1471668,
+    "originalRGBA": "18b5d5ff7ef574d1b924d9219e63aaf8f798e9db1b15f39199327678f2262f0f",
+    "correctedRGBA": "8ad2e1850f6ac30af4699078d5c338408416372d50d87c77cf7b76aa9287ce30",
+    "patch": "patches/3253-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "049c5f214d01a58b7a3339f2d7e7231b63be613f405a0b10761bd0da160c7ed1",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 3253,
+    "id": "cosmic-anthology-ca15-caterpy-the-tenacious",
+    "path": "public/assets/cards/downloads/cosmic-anthology-ca15-caterpy-the-tenacious.webp",
+    "field": "downloadImage",
+    "source": "3d4d89f896712b24aad8d8b3e70d72a3b9307d5363804fbc86490a32bb5247de",
+    "final": "4c53baaa677c3cac2d0458fe4ac192548d6ab6e895cc17b809cccb51bf6eb8bb",
+    "changedPixels": 2285691,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2285691,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4620248,
+    "originalRGBA": "7535876728b57c51e21fad4b338cc5b6e890161968e4d9f981c667af50ae4360",
+    "correctedRGBA": "353b2fdf3d576b3c11e5d8bb7cc6da474e7b57fc1b546df44105bc7eeafc8215",
+    "patch": "patches/3253-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "c9fff52669294922359c12086570f46ffd335540192eba78e2db6584ddef5bab",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 2189,
+    "id": "cosmic-anthology-ca16-gohans-immense-power",
+    "path": "public/assets/cards/cosmic-anthology-ca16-gohans-immense-power.webp",
+    "field": "image",
+    "source": "54f52ddb2ba4175fd148fadfaf70d082696d0eba2b177433ec6e296271cb05df",
+    "final": "ffa0eec63bfa0d8ed3cacd586e855473a5aba7ca05909b1d0e49a42d18bfaa0e",
+    "changedPixels": 319448,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 319448,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1340848,
+    "originalRGBA": "d968ebe6bb06e10871f653365b9ecfab2477da6c3405fd45e138287ee29c41ec",
+    "correctedRGBA": "898b63b775efa4cd505ccdba88d8ad941a9eaf954e94c8776adf3c0b6c099465",
+    "patch": "patches/2189-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "1492519fda1743017bc715554e51a2693ed03c6f11e85d014a1e2a0d16581458",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      791
+    ]
+  },
+  {
+    "index": 2189,
+    "id": "cosmic-anthology-ca16-gohans-immense-power",
+    "path": "public/assets/cards/downloads/cosmic-anthology-ca16-gohans-immense-power.webp",
+    "field": "downloadImage",
+    "source": "a600e8f14d6b6da3b4a1d308c9b9bb18aca610d6310394e57c19e7aa6e0c8e75",
+    "final": "56ad0f1482811a8c28328140baa52c227fd2cd929dfc094f17d15c0f715b0123",
+    "changedPixels": 1276582,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1276582,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4318012,
+    "originalRGBA": "63afc95799f96763b842b074012d1b4c6896b5f27df40221714cb79aadbe9c7e",
+    "correctedRGBA": "6b9e6039c93996984ac4e1ff0764d8107611bdf1da2f64e5d4d8a230a742e441",
+    "patch": "patches/2189-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "44c2899c0a4ea2a1d7da947b0dcd2af4ce0c3aebb2075ff0230d4281dd3aff0b",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1581
+    ]
+  },
+  {
+    "index": 2195,
+    "id": "cosmic-anthology-ca22-knowledge-transfer",
+    "path": "public/assets/cards/cosmic-anthology-ca22-knowledge-transfer.webp",
+    "field": "image",
+    "source": "1ea12daf6704eeb0db7b30fe55869633688403a172a0bd4b159527cf0b862978",
+    "final": "1724fda89cf88a953b412ddfedb7461539c2ac19d25b4c02c733e4f2225b3157",
+    "changedPixels": 145057,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 145057,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1360058,
+    "originalRGBA": "bdd8259d54a2bcba9abdbb15fa31e588152fb6bf5faa6d7f544a66a298f03912",
+    "correctedRGBA": "7a271a12db01511879761248fe8cfe90e03cdd2292b7b525872d00fe1c7c4789",
+    "patch": "patches/2195-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "ccd4f8e95a0f5dcc5d778590981d31281f595204f3160e61b0edd58ddd0c5dd7",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 2195,
+    "id": "cosmic-anthology-ca22-knowledge-transfer",
+    "path": "public/assets/cards/downloads/cosmic-anthology-ca22-knowledge-transfer.webp",
+    "field": "downloadImage",
+    "source": "036808f0bc88127d9e5fe56c4065abe5be1596ad06ee15f01299d5382d127666",
+    "final": "3d99dc1551dcc6a1eb1389432ebc1e3f5e4df570a51cebe8cfef9f6bb50ceac3",
+    "changedPixels": 578527,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 578527,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4548120,
+    "originalRGBA": "f4fd00c991820d2a3665f1c7d32f4286928ae7c61d2026513b49d4e937f10216",
+    "correctedRGBA": "8cb7e4bba318206f830860e67a73d5d596e3e96ded3076ac67c460e5dba6130b",
+    "patch": "patches/2195-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "afa08d303f419c1844ec12e181287f629e445716a9c6539e942b0c27463bdd96",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 2196,
+    "id": "cosmic-anthology-ca23-piccolos-power-blast",
+    "path": "public/assets/cards/cosmic-anthology-ca23-piccolos-power-blast.webp",
+    "field": "image",
+    "source": "2e7ee44369f3ee23babb2bd10c5d274e6fb0f2e88d8af09e95b299b34c30e760",
+    "final": "73fd8abeb3db6caa4fc195991826a84d4405cebb7bd5d7a047d5888aa0f0fba9",
+    "changedPixels": 222741,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 222741,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1570052,
+    "originalRGBA": "bde8feb3c16a40f1e43b3dce3f3a2835b87b850c076a6d9ce853decdbb999ae5",
+    "correctedRGBA": "8fe7b4d4db244a9d745bbba918f04160238e20793f6f8354e69248e83b419093",
+    "patch": "patches/2196-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "209864aa6550ac2ff862cf202af3a1ca5cf36a2e4377dc1986e9cf20dc21f7cf",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 2196,
+    "id": "cosmic-anthology-ca23-piccolos-power-blast",
+    "path": "public/assets/cards/downloads/cosmic-anthology-ca23-piccolos-power-blast.webp",
+    "field": "downloadImage",
+    "source": "e87460d8cc0af16a096cb479f15ae74f44c7f5365a82e1f432a74f6b4a6d0039",
+    "final": "163cb1b2461864201d2cd7ea98bff83b6ba21dfa70587d7b56383ab2321793df",
+    "changedPixels": 884046,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 884046,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5184984,
+    "originalRGBA": "5ccd2a4e5e78b9f44f7174d9ce140af5a234a452da22f7c9897249edc9ed6700",
+    "correctedRGBA": "d6654d74637a8ee989fce5c6cbfa4b6aa93ddfd2ad031f85bad2e56fb700025e",
+    "patch": "patches/2196-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "f1fa7e75fde847833ac20481b2ef560e1feca4d1e94b2746719c6b982efd953a",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 2150,
+    "id": "cosmic-anthology-ca24-coolers-surprise-attack",
+    "path": "public/assets/cards/cosmic-anthology-ca24-coolers-surprise-attack.webp",
+    "field": "image",
+    "source": "8b2be9ab792bfa38e09962466c367e634cf516b4e510076f85db776dc10ddb4b",
+    "final": "98e87b5ebf78f6361972efd42a016c06c4b5b936d0e080cba76aa237a18a8813",
+    "changedPixels": 369598,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 369598,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1478388,
+    "originalRGBA": "47c6d80265ce844164162dc82bf5e0feb2f0e7b334ef89a85c5f5302778b8b79",
+    "correctedRGBA": "2538bf6a79d0bcdee58648be179279c91041c65a4bbd4bd6262a38fa784a79e0",
+    "patch": "patches/2150-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "0fd741d37da355509642df8e749f349f2d840a66a0733ff1d0bd006746831c84",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 2150,
+    "id": "cosmic-anthology-ca24-coolers-surprise-attack",
+    "path": "public/assets/cards/downloads/cosmic-anthology-ca24-coolers-surprise-attack.webp",
+    "field": "downloadImage",
+    "source": "32507193784eea2500bad048ee2d48a4632c3616aad0c7bcd3d9bc64dbf8571e",
+    "final": "74d26c1567b519b81ea44623d7e74fafb37fcefc170381eab7ad85f787be842b",
+    "changedPixels": 1470439,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1470439,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4780396,
+    "originalRGBA": "5176187e29caefa9a88c70da2fa2e36ff00470d23149d5d079d8f2e2b8ce1b83",
+    "correctedRGBA": "c652be8ed119cdab4547e9df00790a8687409c1d20b8271d30db98486542c82f",
+    "patch": "patches/2150-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "cd528f36cbbd5a9bba9c73eed1c36f09504330d37804daa932ec101c9e43b1a7",
+    "changedBounds": [
+      30,
+      292,
+      2092,
+      1702
+    ]
+  },
+  {
+    "index": 2201,
+    "id": "cosmic-anthology-ca31-gohans-energy-deflection",
+    "path": "public/assets/cards/cosmic-anthology-ca31-gohans-energy-deflection.webp",
+    "field": "image",
+    "source": "8a7e9c2a199b2b429bfefae603c37e28ac9cbeb63df8fdcc24c2d97e4ebfaf6d",
+    "final": "ed88d8c097bc5266f9046cff7f133702c94a4ef07284f3aa357421fa55b87a03",
+    "changedPixels": 304543,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 304543,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1533762,
+    "originalRGBA": "837398b5bced65e874a61c0a95116ba528b3777981771f64429e4bbcc928be40",
+    "correctedRGBA": "df93c35f4d3daa215050952addf9d0160e4dd39caf08b7f62dad4ffdad40f486",
+    "patch": "patches/2201-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "7c004a5693a8920a8db115ac11d5f4e1575cb609a84d130cf0d67bdc30d159b3",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 2201,
+    "id": "cosmic-anthology-ca31-gohans-energy-deflection",
+    "path": "public/assets/cards/downloads/cosmic-anthology-ca31-gohans-energy-deflection.webp",
+    "field": "downloadImage",
+    "source": "16bff8a166f2b5bb0f5576353391a1cb3193f27d0f977285a760ca3d021481a4",
+    "final": "44b6e1ee4db55b6b9175ed3a57de6f4695935b108df092c7681aec7ea8725264",
+    "changedPixels": 1215264,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 1215264,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4892252,
+    "originalRGBA": "e78a6138b8e36ef120274b8f0b9c8f299251dcb9054c4623bf17f612d21b6339",
+    "correctedRGBA": "ef4881bb856db20a4a0ae25c052278e12f69d31997af6316c9ddcb37f9752150",
+    "patch": "patches/2201-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "a1e3f03a1158f036589023605449834435ac4a23b04d397980f74476a6bcb53f",
+    "changedBounds": [
+      30,
+      292,
+      2093,
+      1702
+    ]
+  },
+  {
+    "index": 2203,
+    "id": "cosmic-anthology-ca33-piccolos-destruction-attack",
+    "path": "public/assets/cards/cosmic-anthology-ca33-piccolos-destruction-attack.webp",
+    "field": "image",
+    "source": "c35b9a70f4058f768e03648663a9095f3887e1718f3ebded9eefa18a2db7da8a",
+    "final": "38d128adb3817308b7e6a854180e23fddffcb41324701e7c7e2fd799b15afb3c",
+    "changedPixels": 719276,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 719276,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1392924,
+    "originalRGBA": "c38fa511777ad7fe368a1ef7fcc555af0469406fa749f878dc7c96f39f796e7e",
+    "correctedRGBA": "46a0e55e2be0eb4da569f355a66a25216a6e6f52f5711aeccbd2d79317e2a944",
+    "patch": "patches/2203-image.png",
+    "patchOrigin": [
+      15,
+      146
+    ],
+    "patchSHA256": "9906c079046421ff41415a9e4505b72eeb150d9c7597a584b8e22a3c92418a1b",
+    "changedBounds": [
+      15,
+      146,
+      1046,
+      851
+    ]
+  },
+  {
+    "index": 2203,
+    "id": "cosmic-anthology-ca33-piccolos-destruction-attack",
+    "path": "public/assets/cards/downloads/cosmic-anthology-ca33-piccolos-destruction-attack.webp",
+    "field": "downloadImage",
+    "source": "19f46afdf1a45ef58fb25ad32e5683660f07b81cbc6e5d30b605d29fe540c5b5",
+    "final": "214bb6862e89b59384474fe3468bf1261f6e87ce981de1f472879e04a35113c3",
+    "changedPixels": 2879737,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2879737,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4492808,
+    "originalRGBA": "59a91850043e5f8520e805388b7e674c9ad9581f91364156c1ad6624d7a33335",
+    "correctedRGBA": "ba44e4c0eeb5d4d3d8ec1341afe396aa70c9b27b24f04043302a57aa050ebc11",
+    "patch": "patches/2203-downloadImage.png",
+    "patchOrigin": [
+      30,
+      292
+    ],
+    "patchSHA256": "13736dadfd345c9c4d2808d2f6d3f048f2e41b5eccafa76a29b832587b77a41a",
+    "changedBounds": [
+      30,
+      292,
+      2093,
+      1702
+    ]
+  }
+]

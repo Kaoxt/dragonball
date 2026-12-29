@@ -1,15 +1,15 @@
-import {setupPublicTables} from './arena-lobby.js?v=20261228-regional-deck';
+import {setupPublicTables} from './arena-lobby.js?v=20261228-avatars';
 import {renderGatefoldDetail} from './cards/gatefold-detail.js';
-import {characterHTML, styleCharacterPortraits, powerIcon} from './arena-character.js?v=20261212-power-bar';
-import {setupMatchResults} from './arena-results.js?v=20261226-match-results';
+import {characterHTML, styleCharacterPortraits, powerIcon} from './arena-character.js?v=20261228-avatars';
+import {setupMatchResults} from './arena-results.js?v=20261228-avatars';
 import {needsSenseiChoice, setupSenseiChoice} from './arena-sensei-setup.js?v=20261226-wide-cards';
 import {printedAlignment} from './arena-setup-rules.js?v=20261208-coin-flip';
-import {setupMatchup} from './arena-matchup.js?v=20261220-versus-names';
+import {setupMatchup} from './arena-matchup.js?v=20261228-avatars';
 import {scouterHTML} from './arena-scouter.js?v=20261226-arena-effects';
 import {setupTablePowerChoices} from './arena-powers.js?v=20261228-regional-deck';
 import {cardViewImage, isLandscapeCard} from './cards/card-view.js';
 import { powerChart, personalityPower } from './personality-power.js';
-import {readDecks, exportDeck, count as countCards} from './decks/store.js';
+import {readDecks, exportDeck, count as countCards} from './decks/store.js?v=20261228-avatars';
 import {formats, gtRules, validateFormat} from './arena-formats.js?v=20261228-regional-deck';
 import { practiceDeck, playtestDeck, gtPracticeDeck } from './practice-deck.js?v=20261227-arena-formats';
 import { attackPower, cardPlayPlan, defensePower, handAttackRestriction, isHandDefense } from './card-play.js?v=20261228-regional-deck';
@@ -17,8 +17,8 @@ import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=202612
 import { catalog } from './cards/catalog.js';
 import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261228-regional-deck';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion, revealPower } from './arena-play-motion.js?v=20261226-power-reveal';
-import { newGame, addPlayer, act, view, parseDeck, cardImage as gameCardImage } from './game.js?v=20261228-regional-deck';
-import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js?v=20261228-regional-deck';
+import { newGame, addPlayer, act, view, parseDeck, cardImage as gameCardImage } from './game.js?v=20261228-avatars';
+import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js?v=20261228-avatars';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261228-regional-deck';
 import { setupBattleLog } from './arena-battle-log.js?v=20261228-public-chat';
 import { setupArenaReports } from './arena-reports.js?v=20261228-reports';
@@ -550,25 +550,76 @@ window.addEventListener('resize', () => {
  });
 });
 function counterHTML(p, owner, name, title) { return `<div class="counter" id="arena-${name}-${owner}" title="${title}"><span>${name === 'stages' ? 'Stages' : title}</span><strong>${p[name]}</strong></div>`; }
-function setupHTML(p) {
-  if (game.status==='waiting') {
-    const ready = game.players.length===2 && game.players.every(x=>x.loaded);
-    const back = game.players.length<2 ? '<button type="button" class="arena-command" data-return-lobby>Back to Lobby</button>' : '';
-    const load = pendingLobbyLoad ? '<span role="status">Loading selected deck…</span>' : '<button type="button" id="recover-lobby-deck" class="arena-command">Choose Deck in Lobby</button>';
-    const start = seat===0 ? `<button class="arena-command" data-action="start" ${ready?'':'disabled'}>${game.publicTable?'Start Game':'Start'}</button>` : '';
-    return (p.loaded ? back : load) + start;
+function renderSetupBar(p) {
+  const bar = $('setup-bar');
+  bar.replaceChildren();
+  bar.hidden = !['waiting','setup'].includes(game.status);
+  if (bar.hidden) return;
+  if (Object.hasOwn(formats,game.format)) {
+    const format = document.createElement('span');
+    format.className = 'setup-format';
+    format.textContent = formats[game.format].name;
+    bar.append(format);
   }
-  if(game.status!=='setup')return '';
-  const first=game.firstPlayer;
-  if(first?.method==='rps')return `<div class="first-player-choice"><button class="arena-command" data-action="flipFirst">Flip Coin</button></div>`;
-  const options=p.alignmentOptions||[];
-  const alignment = options.length>1&&!p.ready?`<label>Alignment<select id="alignment-choice"><option value="" ${!p.alignment?'selected':''} disabled>Choose…</option>${options.map(value=>`<option value="${value}" ${p.alignment===value?'selected':''}>${value[0].toUpperCase()+value.slice(1)}</option>`).join('')}</select></label>`:'';
-  const needsCards = needsSenseiChoice(game,seat);
-  const advancement=gtRules(game.format)&&!p.ready?`<label>Advance<select id="advancement-choice"><option value="anger" ${p.advancement==='anger'?'selected':''}>Anger</option><option value="discard" ${p.advancement==='discard'?'selected':''}>GT discards</option></select></label>`:'';
+  function command(label, action, parent=bar) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'arena-command';
+    button.textContent = label;
+    if (action) button.dataset.action = action;
+    parent.append(button);
+    return button;
+  }
+  function notice(text) {
+    const span = document.createElement('span');
+    span.setAttribute('role','status');
+    span.textContent = text;
+    bar.append(span);
+  }
+  function choice(label, id, options) {
+    const field = document.createElement('label');
+    const select = document.createElement('select');
+    select.id = id;
+    select.append(...options);
+    field.append(label,select);
+    bar.append(field);
+  }
+  if (game.status==='waiting') {
+    if (!p.loaded && pendingLobbyLoad) notice('Loading selected deck…');
+    else if (!p.loaded) {
+      const recover = command('Choose Deck in Lobby');
+      recover.id = 'recover-lobby-deck';
+      recover.onclick = () => { const code=room; returnToLobby(); $('room-code').value=code; };
+    } else if (game.players.length<2) command('Back to Lobby').dataset.returnLobby = '';
+    if (seat===0) {
+      const start = command(game.publicTable?'Start Game':'Start','start');
+      start.disabled = game.players.length<2 || !game.players.every(x=>x.loaded);
+    }
+    return;
+  }
+  if (game.firstPlayer?.method==='rps') {
+    const flip = document.createElement('div');
+    flip.className = 'first-player-choice';
+    command('Flip Coin','flipFirst',flip);
+    bar.append(flip);
+    return;
+  }
+  if (!p.ready && p.alignmentOptions?.length>1) {
+    const placeholder = new Option('Choose…','',false,!p.alignment);
+    placeholder.disabled = true;
+    const options = p.alignmentOptions.map(value=>new Option(value[0].toUpperCase()+value.slice(1),value,false,p.alignment===value));
+    choice('Alignment','alignment-choice',[placeholder,...options]);
+  }
+  if (!p.ready && gtRules(game.format)) {
+    choice('Advance','advancement-choice',[
+      new Option('Anger','anger',false,p.advancement==='anger'),
+      new Option('GT discards','discard',false,p.advancement==='discard')
+    ]);
+  }
   const canStartPractice = practiceGame && game.players.every((player,i) => player.ready || canAutoReady(game,i));
-  if (canStartPractice) return alignment + advancement + '<button id="start-practice-match" class="arena-command">Start</button>';
-  if (p.ready) return '<span role="status">Waiting for opponent</span>';
-  return alignment + advancement + `<button class="arena-command" data-action="ready" ${p.alignment?'':'disabled'}>${needsCards?'Choose Sensei Cards':'Start'}</button>`;
+  if (canStartPractice) command('Start').id = 'start-practice-match';
+  else if (p.ready) notice('Waiting for opponent');
+  else command(needsSenseiChoice(game,seat)?'Choose Sensei Cards':'Start','ready').disabled = !p.alignment;
 }
 function mpReadout(p,owner) {
  const known=!!powerChart(p.personalities[p.level-1]);
@@ -624,28 +675,16 @@ function syncTableChat() {
       : !host.loaded || !guest.loaded ? 'Waiting for both decks to load…'
       : seat===0 ? `${guest.name} joined. Start when you’re both ready.` : `${host.name} will start the game.`;
     if ($('table-chat-status').textContent !== message) $('table-chat-status').textContent = message;
-    const controls = setupHTML(game.players[seat]);
+    const loading = !game.players[seat].loaded && !!pendingLobbyLoad;
+    const controls = JSON.stringify([seat, host.loaded, guest?.loaded, loading]);
     if (controls !== lastChatControls) {
-      renderSetupBar(controls);
+      renderSetupBar(game.players[seat]);
       lastChatControls = controls;
     }
     battleLog.render(game,seat);
   }
   return waiting;
 }
-function renderSetupBar(controls) {
-  const bar=$('setup-bar');
-  bar.hidden=!['waiting','setup'].includes(game.status);
-  bar.innerHTML=controls;
-  if (!bar.hidden && Object.hasOwn(formats,game.format)) {
-    const format = document.createElement('span');
-    format.className = 'setup-format';
-    format.textContent = formats[game.format].name;
-    bar.prepend(format);
-  }
-  $('recover-lobby-deck')?.addEventListener('click',()=>{const code=room;returnToLobby();$('room-code').value=code;});
-}
-
 function render(openingShuffle = null) {
   cancelCardDrag();
   turnConfirmation.sync(game, seat); senseiSetup.sync(); handAttackPicker.sync();
@@ -662,7 +701,7 @@ function render(openingShuffle = null) {
   renderCombat(game, seat, bothSeats || computerMatch() && seat === 1, paused);
   powerChoices.render(game,seat,bothSeats || paused || computerMatch() && seat === 1);
   const preparing=['waiting','setup'].includes(game.status);
-  renderSetupBar(setupHTML(p));
+  renderSetupBar(p);
 
   const turnOwner = playing ? (game.phase === 'Combat' ? game.combatActor ?? game.turn : game.turn) : null;
   const active = turnOwner === seat;

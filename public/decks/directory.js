@@ -1,4 +1,4 @@
-import {element,link,deckURL,portrait,byline,mastery,comments} from './presentation.js?v=20261224-public';
+import {element,link,deckURL,portrait,byline,mastery,comments} from './presentation.js?v=20261228-avatars';
 
 function row(deck){
   const item=element('article','pd-row');
