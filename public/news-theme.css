@@ -543,11 +543,11 @@
   html[data-site-variant=v3] .shared-playmat .player-badge .character-caption {flex:1 1 auto;max-width:none}
   html[data-site-variant=v3] .shared-playmat .player-badge .player-name,
   html[data-site-variant=v3] #arena-matchup .matchup-banner>strong {
-    font-family:'Arena Display',sans-serif;font-weight:700;font-style:italic;
+    font-family:var(--arena-title-family);font-weight:600;font-style:normal;
     text-transform:none;letter-spacing:normal;
   }
   html[data-site-variant=v3] .shared-playmat .player-badge .player-name {
-    box-sizing:border-box;padding-inline:.08em .16em;font-size:clamp(13px,1.45vw,17px);line-height:1.1;
+    box-sizing:border-box;padding-inline:.08em;font-size:clamp(17px,1.85vw,22px);line-height:.9;
     white-space:normal;overflow-wrap:anywhere;overflow:visible;text-overflow:clip;
   }
   html[data-site-variant=v3] .shared-playmat .player-meta .mp-readout {margin-top:0}
@@ -636,14 +636,17 @@
   }
   html[data-site-variant=v3] #arena-matchup .character-avatar::before,
   html[data-site-variant=v3] #arena-matchup .character-avatar::after {content:none}
+  html[data-site-variant=v3] #arena-matchup .matchup-banner>:is(strong,span) {
+    color:#fff;text-shadow:0 2px 3px #000;
+  }
   html[data-site-variant=v3] #arena-matchup .matchup-banner>strong {
     grid-area:1/1;align-self:end;justify-self:start;width:max-content;max-width:100%;margin:0;
-    font-size:clamp(12px,min(7cqw,55cqw / var(--matchup-name-length,1),15cqh),70px);line-height:1.1;
-    color:#fff;-webkit-text-stroke:.055em #101115;paint-order:stroke fill;text-shadow:.025em .04em #101115;
+    font-size:clamp(15px,min(8.5cqw,70cqw / var(--matchup-name-length,1),16cqh),78px);line-height:1;
+    -webkit-text-stroke:0;
   }
   html[data-site-variant=v3] #arena-matchup .matchup-banner>span {
-    grid-area:2/1;align-self:start;justify-self:start;max-width:100%;width:auto;margin:5px 0 0;color:#fff;
-    font-size:clamp(10px,2.7cqw,20px);text-shadow:0 2px 3px #000;
+    grid-area:2/1;align-self:start;justify-self:start;max-width:100%;width:auto;margin:5px 0 0;
+    font-size:clamp(10px,2.7cqw,20px);
   }
   html[data-site-variant=v3] #arena-matchup .matchup-vs {z-index:2}
   html[data-site-variant=v3] #arena-matchup:not(.matchup-coin-phase)::before {
@@ -652,7 +655,7 @@
   }
   html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .matchup-banner {height:24%}
   html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .matchup-banner>strong {
-    font-size:clamp(10px,min(4cqw,55cqw / var(--matchup-name-length,1),9cqh),30px);
+    font-size:clamp(13px,min(5cqw,70cqw / var(--matchup-name-length,1),9cqh),36px);
   }
   html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .character-avatar {width:min(100%,24cqh)}
   html[data-site-variant=v3] #arena-matchup.matchup-coin-phase .matchup-coin {inset:24% 6%;gap:3px}

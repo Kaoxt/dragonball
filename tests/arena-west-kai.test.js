@@ -19,7 +19,12 @@ function table(level = 1, attacker = 0) {
   const g = newGame();
   addPlayer(g,'a','Alice');
   addPlayer(g,'b','Bob');
-  for (const seat of [0,1]) act(g,seat,{type:'load',deck:practiceDeck()});
+  for (const seat of [0,1]) {
+    const deck = practiceDeck();
+    // Keep the defender's hidden #P9 distinct from the attacker's own decklist.
+    if (seat === attacker) deck.cards = deck.cards.filter(c => c.id !== odd);
+    act(g,seat,{type:'load',deck});
+  }
   act(g,0,{type:'start'});
   for (const seat of [0,1]) act(g,seat,{type:'ready'});
   finishFirstPlayer(g);

@@ -50,7 +50,13 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
     expect(await name.innerText()).toBe(i===0?'Computer':'Kaoxt');
     const type=el=>{const s=getComputedStyle(el);return [s.fontFamily,s.fontWeight,s.fontStyle,s.letterSpacing]};
     expect(await name.evaluate(type)).toEqual(await barName.evaluate(type));
-    await expect(name).toHaveCSS('font-family',/Arena Display/);
+    await expect(name).toHaveCSS('font-family',/^["']?Teko/);
+    await expect(name).toHaveCSS('font-style','normal');
+    await expect(name).toHaveCSS('-webkit-text-stroke-width','0px');
+    const labelShadow=await intro.locator('.matchup-banner > span').nth(i).evaluate(el=>getComputedStyle(el).textShadow);
+    expect(labelShadow).not.toBe('none');
+    await expect(name).toHaveCSS('text-shadow',labelShadow);
+    expect(await page.evaluate(()=>document.fonts.check('600 17px Teko'))).toBe(true);
     await expect(name).toHaveCSS('color','rgb(255, 255, 255)');
     expect(await name.evaluate(el=>Math.abs(el.clientHeight-parseFloat(getComputedStyle(el).lineHeight)))).toBeLessThan(1);
   }
@@ -81,7 +87,7 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
     await expect(badge.locator('.anger-readout')).toHaveText(/^\d+$/);
     const b=await badge.boundingBox(),stats=await badge.locator('.badge-stats').boundingBox();
     expect(b.height).toBeLessThanOrEqual(viewport.width<=440?35:43);
-    expect(await badge.locator('.player-name').evaluate(el=>parseFloat(getComputedStyle(el).fontSize))).toBeLessThanOrEqual(viewport.width<=440?13:17);
+    expect(await badge.locator('.player-name').evaluate(el=>parseFloat(getComputedStyle(el).fontSize))).toBeLessThanOrEqual(viewport.width<=440?17:22);
     expect(stats.x-b.x).toBeGreaterThanOrEqual(11);
     expect(b.x+b.width-stats.x-stats.width).toBeGreaterThanOrEqual(11);
     const rim=await mat.evaluate(el=>parseFloat(getComputedStyle(el,'::after').bottom));
@@ -686,6 +692,8 @@ for(const width of [360,1280])test(`public table list follows the host format an
   await expect(page.locator('#table-visibility')).toHaveValue('public');
   await expect(page.locator('#create-label')).toHaveText('Create Public Table');
   await expect(page.locator('#open-tables li strong')).toHaveText(host);
+  await expect(page.locator('#public-tables h2')).toHaveCSS('font-family',/^["']?Teko/);
+  await expect(page.locator('#open-tables li strong')).toHaveCSS('font-family',/JetBrains Sans/);
   await expect(page.locator('#open-tables li span')).toHaveText('GT Focused');
   await expect(page.locator('#open-tables i')).toHaveCount(0);
   const panel=page.locator('#public-tables');
@@ -922,4 +930,113 @@ test('drag a kept card into the Expanded draw on a phone',async({page,browserNam
   const drawn=await zones();
   expect(drawn.hand.map(c=>c.uid)).toEqual(order.slice(0,3));
   expect(drawn.deck.map(c=>c.uid)).toEqual(order.slice(3));
+});
+
+test('lobby match chat and private deck image follow the player through reconnect',async({page},info)=>{
+  const {newGame, addPlayer, act, view}=await import('../public/game.js');
+  const {practiceDeck}=await import('../public/practice-deck.js');
+  const game=newGame('expanded'), id='2'.repeat(32);
+  const errors=[];
+  page.on('pageerror',error=>errors.push(error.message));
+  // Names can be identical. Only the server's seat distinguishes the two sides.
+  for(const seat of [0,1]){
+    addPlayer(game,'token'+seat,'Player');
+    act(game,seat,{type:'load',deck:practiceDeck(!!seat)});
+  }
+  const greeting='<b>Good luck</b>';
+  act(game,0,{type:'chat',text:greeting});
+  await page.route('**/api/room/*/resume',route=>route.fulfill({json:{id,seat:1}}));
+  let publish;
+  await page.routeWebSocket('**/api/room/*/socket',socket=>{
+    publish=()=>socket.send(JSON.stringify({type:'state',seat:1,game:view(game,1)}));
+    socket.onMessage(message=>{
+      if(message==='ping'){socket.send('pong');return;}
+      act(game,1,JSON.parse(message));
+      publish();
+    });
+    publish();
+  });
+  await page.setViewportSize({width:1280,height:900});
+  await page.goto('/arena/#'+id);
+  const chat=page.locator('#match-chat'), input=chat.getByRole('textbox');
+  const list=page.locator('#match-deck'), image=page.locator('#match-deck-image');
+  const expectRoom=async()=>{
+    await expect(page.locator('#match-room')).toBeVisible();
+    await expect(page.locator('#table')).toBeHidden();
+    await expect(page.locator('.shared-playmat')).toBeHidden();
+    await expect(page.locator('.arena-table-tools')).toBeHidden();
+    await expect(page.locator('#battle-log')).toBeHidden();
+    await expect(page.locator('#board .player-field')).toHaveCount(0);
+    await expect(page.locator('[data-action=start]')).toBeHidden();
+    await expect(chat).toBeVisible();
+    await expect(list).toBeVisible();
+    for(const selector of ['#match-chat-title','#match-deck-title']){
+      await expect(page.locator(selector)).toHaveCSS('font-family',/^["']?Teko/);
+    }
+    for(const selector of ['.match-sender strong','#match-deck h3']){
+      await expect(page.locator(selector).first()).toHaveCSS('font-family',/JetBrains Sans/);
+    }
+  };
+  await expectRoom();
+  await expect(chat.locator('.match-rival p')).toHaveText(greeting);
+  await expect(chat.locator('b')).toHaveCount(0);
+  await expect(chat.locator('.match-rival time')).toHaveAttribute('datetime',/T/);
+  await input.fill('Thanks!');
+  await chat.getByRole('button',{name:'Send chat'}).click();
+  await expect(input).toHaveValue('');
+  await expect(chat.locator('.match-self p')).toHaveText('Thanks!');
+  await expect(list).toContainText('Vegeta Lv. 1');
+  await expect(list).not.toContainText('Goku Lv. 1');
+  await expect(list.locator('#match-deck-size')).toHaveText('56 cards');
+  await expect(list.locator('li').filter({hasText:'Red Lunge Punch'})).toContainText('3 ×');
+  await expect(page.locator('#battle-log-content')).toBeHidden();
+  await page.reload();
+  await expectRoom();
+  await expect(chat.locator('.match-self p')).toHaveText('Thanks!');
+  await input.fill('Still typing');
+  act(game,0,{type:'chat',text:'Ready?'});
+  publish();
+  await expect(chat.locator('.match-rival p').last()).toHaveText('Ready?');
+  await expect(input).toHaveValue('Still typing');
+  for(const width of [800,360]){
+    await page.setViewportSize({width,height:844});
+    await expectRoom();
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+    await list.getByRole('button',{name:'Open as Image'}).click();
+    await expect(image).toBeVisible();
+    await expect(image.locator('img').first()).toHaveAttribute('alt','Vegeta');
+    await expect(image.locator('#deck-image-title')).toHaveCSS('font-family',/^["']?Teko/);
+    await expect(image.locator('#match-gallery h2').first()).toHaveCSS('font-family',/JetBrains Sans/);
+    await expect(image.locator('figure').filter({hasText:'Red Lunge Punch'})).toHaveCount(1);
+    await expect(image.locator('figure').filter({hasText:'Red Lunge Punch'})).toContainText('3 ×');
+    await image.locator('a').first().click();
+    await expect(page.locator('#deck-card-lightbox')).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(image).toBeVisible();
+    await image.getByRole('button',{name:'Close deck image'}).click();
+    await expect(image).toBeHidden();
+  }
+  await chat.screenshot({path:info.outputPath('match-chat.png')});
+  // Setup may start while the other player is inspecting a card.
+  await list.getByRole('button',{name:'Open as Image'}).click();
+  await image.locator('a').first().click();
+  await expect(page.locator('#deck-card-lightbox')).toBeVisible();
+  act(game,0,{type:'start'});
+  publish();
+  await expect(page.locator('#match-room')).toBeHidden();
+  await expect(chat).toBeHidden();
+  await expect(image).toBeHidden();
+  await expect(page.locator('#deck-card-lightbox')).toBeHidden();
+  await expect(page.locator('.shared-playmat')).toBeVisible();
+  await expect(page.locator('#setup-bar [data-action=ready]')).toBeVisible();
+  await page.locator('#battle-log-toggle').click();
+  await page.locator('#open-match-chat').click();
+  await expect(chat).toBeVisible();
+  await expect(page.locator('#match-actions')).toBeHidden();
+  await expect(input).toHaveValue('Still typing');
+  await input.press('Enter');
+  await expect(chat.locator('.match-self p').last()).toHaveText('Still typing');
+  await page.locator('#close-match-chat').click();
+  await expect(chat).toBeHidden();
+  expect(errors).toEqual([]);
 });

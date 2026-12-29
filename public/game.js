@@ -73,6 +73,32 @@ export function parseDeck(input, {backers = gtBackers} = {}) {
   const avatarId = validPortraitId(personalities[0], input.avatarId);
   return { advancement, avatarId, alignment:deckAlignment({personalities},input.alignment), personalities, cards, mastery, sensei, senseiDeck, tokui, warnings, backer:backing?{id:backing.id,name:backing.name,image:backing.image}:null };
 }
+// Keep the submitted list separate from the live zones. Only MP levels have
+// a meaningful order, and no card tracking IDs belong in the reference list.
+function decklistCard(card) {
+  if (!card) return null;
+  const printed = catalogById.get(card.id);
+  const entry = {id:card.id, qty:1};
+  if (card.name !== printed?.name && card.name !== card.id) entry.name = card.name;
+  if (card.image && !card.backerId && card.image !== printed?.image) entry.image = card.image;
+  return entry;
+}
+function decklistPile(cards) {
+  const entries = new Map();
+  for (const card of cards) {
+    const entry = entries.get(card.id);
+    if (entry) entry.qty++;
+    else entries.set(card.id, decklistCard(card));
+  }
+  return [...entries.values()].sort((a,b) => a.id.localeCompare(b.id));
+}
+function originalDecklist(deck) {
+  return {
+    personalities:deck.personalities.map(decklistCard), mastery:decklistCard(deck.mastery),
+    sensei:decklistCard(deck.sensei), backer:decklistCard(deck.backer), tokui:deck.tokui,
+    cards:decklistPile(deck.cards), senseiDeck:decklistPile(deck.senseiDeck)
+  };
+}
 function powerUpStep(g, seat, say) {
   const p = g.players[seat], mp = p.personalities[p.level - 1];
   // Persist the mandatory step so either phase path, reconnect or replay cannot
@@ -182,8 +208,20 @@ function continueTurn(g) {
 }
 export function newGame(format) {
   if (format !== undefined) check(typeof format==='string' && Object.hasOwn(formats,format),'Choose a valid Arena format.');
-  return { ...(format ? {format} : {}), matchId: crypto.randomUUID(), ruleset: 'score-dbz-v1', players: [], status: 'waiting', turn: 0, turnNumber: 1, phase: 'Draw', combatDeclared: false, log: [], updated: Date.now(), version: 0 }; }
-export function log(g, text) { g.log.push({ text, at: Date.now() }); g.log = g.log.slice(-80); }
+  return { ...(format ? {format} : {}), matchId: crypto.randomUUID(), ruleset: 'score-dbz-v1', players: [], status: 'waiting', turn: 0, turnNumber: 1, phase: 'Draw', combatDeclared: false, log: [], chat: [], updated: Date.now(), version: 0 }; }
+function chatHistory(g) {
+  // Older saved rooms kept messages only in the battle log.
+  return g.chat ?? g.log.filter(entry => g.players.some(p => entry.text.startsWith(p.name + ' : '))).slice(-50);
+}
+export function log(g, text, chatSeat) {
+  const entry = {text, at:Date.now()};
+  if (chatSeat !== undefined) {
+    entry.chatSeat = chatSeat;
+    g.chat = [...chatHistory(g), entry].slice(-50);
+  }
+  g.log.push(entry);
+  g.log = g.log.slice(-80);
+}
 export function addPlayer(g, token, name, avatarUrl) { check(g.players.length < 2 && g.status === 'waiting', 'This room is full.'); g.players.push({ token, avatarUrl: arenaAvatar(avatarUrl), name: clean(name, 24) || `Player ${g.players.length + 1}`, zones: Object.fromEntries(ZONES.map(z => [z, []])), personalities: [], level: 1, anger: 0, stages: 5, mastery: null, sensei: null, tokui: '', loaded: false, ready: false, warnings: [] }); log(g, `${g.players.at(-1).name} joined the table.`); return g.players.length - 1; }
 function mpStatus(g,seat) {
  const p=g.players[seat], power=mainPowerRating(g,seat);
@@ -680,8 +718,19 @@ function finishOrder(g, seat, action) {
 function applyAction(g, seat, a) {
   const previousPhase=g.phase, previousLevels=g.players.map(p=>p.level);
   check(a && typeof a === 'object' && !Array.isArray(a), 'Invalid action.'); const p = g.players[seat]; check(p, 'Not a player.'); const say = text => log(g, `${p.name} ${text}`);
-  if (a.type === 'chat') { const text = clean(a.text, 300); check(text, 'Enter a message.'); say(`: ${text}`); }
-  else if (a.type === 'load') { check(g.status === 'waiting', 'Decks lock when setup begins.'); const d = parseDeck(a.deck); validateFormat(d,g.format); Object.assign(p, { avatarId:d.avatarId, personalities: d.personalities, mastery: d.mastery, sensei: d.sensei, backer: d.backer, tokui: d.tokui, advancement: d.advancement, warnings: d.warnings, alignment:d.alignment, loaded: true }); p.zones.deck = d.cards;for(const c of p.zones.deck)if(catalogById.get(c.id)?.type==='Dragon Ball')c.originalOwner=seat; p.zones.senseiDeck = d.senseiDeck; say(`loaded ${d.cards.length} Life Deck cards and ${d.personalities.length} MP levels.`); }
+  if (a.type === 'chat') { const text = clean(a.text, 300); check(text, 'Enter a message.'); log(g, `${p.name} : ${text}`, seat); }
+  else if (a.type === 'load') {
+    check(g.status === 'waiting', 'Decks lock when setup begins.');
+    const d = parseDeck(a.deck);
+    validateFormat(d,g.format);
+    g.decklists ??= {};
+    g.decklists[seat] = originalDecklist(d);
+    Object.assign(p, { avatarId:d.avatarId, personalities: d.personalities, mastery: d.mastery, sensei: d.sensei, backer: d.backer, tokui: d.tokui, advancement: d.advancement, warnings: d.warnings, alignment:d.alignment, loaded: true });
+    p.zones.deck = d.cards;
+    for(const c of p.zones.deck)if(catalogById.get(c.id)?.type==='Dragon Ball')c.originalOwner=seat;
+    p.zones.senseiDeck = d.senseiDeck;
+    say(`loaded ${d.cards.length} Life Deck cards and ${d.personalities.length} MP levels.`);
+  }
   else if (a.type === 'start') {
     check(seat===0 && g.status==='waiting' && g.players.length===2 && g.players.every(x=>x.loaded),'Both players must load a deck; the host starts setup.');
     for(const x of g.players)prepareStartingPersonality(x);
@@ -935,12 +984,14 @@ function pileArrivals(before, after) {
 const undoable = new Set(['turnAction','usePower','powerChoice','ascend','passAttack','assaultAttack','finalPhysicalAttack','berserkAttack','advancement','attack','respond','useMastery','play','resolve','counter','power','powerUp','move','position','rest','flip','stages','damage','draw','rejuvenate','shuffle','senseiSwap','phase','giveDragonBall']);
 export function act(g, seat, a) {
  check(g.players[seat], 'Not a player.');
+ // Deck submissions and message history persist independently of board undo.
+ const {undo, log:history, chat, decklists, ...state}=g;
  if (a?.type === 'undo') {
   check(g.undo?.seat === seat && (['setup','playing'].includes(g.status) || g.status === 'finished' && !!g.undo), 'There is no action you can undo. Another game action may have been made.');
-  const name=g.players[seat].name, history=g.log, version=g.version, previous=g.undo.state, action=g.undo.action;
+  const name=g.players[seat].name, version=g.version, previous=undo.state, action=undo.action;
   const undonePlayVersion = g.lastPlay?.version;
   Object.keys(g).forEach(key=>delete g[key]);
-  Object.assign(g,previous,{log:history,version:version+1,updated:Date.now()});
+  Object.assign(g,previous,{log:history,chat,decklists,version:version+1,updated:Date.now()});
   if (undonePlayVersion) g.undonePlayVersion = undonePlayVersion;
   if (action === 'respond' && g.pendingAttack) g.pendingAttack.version = g.version;
   if (g.pendingPower) g.pendingPower.id=crypto.randomUUID();
@@ -948,7 +999,6 @@ export function act(g, seat, a) {
   log(g, `${name} undid their last action (${action}). ${mpStatus(g,seat)}.`);
   return;
  }
- const {undo,...state}=g;
  const previous=undoable.has(a?.type)?structuredClone(state):null;
  const rollback=structuredClone(g);
  try{applyAction(g,seat,a);}catch(error){if(JSON.stringify(g)===JSON.stringify(rollback))throw error;Object.keys(g).forEach(key=>delete g[key]);Object.assign(g,rollback);throw error;}
@@ -1034,8 +1084,9 @@ export function view(g, seat) {
     const detail = g.pendingPower ? 'After card effects' : damageEstimate.reason ? (pending.damage || 'Resolve on the table') : damageLabel(damageEstimate);
     lastPlay = {...lastPlay, cue:{...lastPlay.cue, detail}};
   }
-  return { format:g.format, publicTable:!!g.publicRoomId, combatSkipReason:combatSkipReason(g),forceDeclaration:g.forcedDeclarationTurn===g.turnNumber, lastTriggers:g.lastTriggers || null,
+  return { format:g.format, publicTable:!!g.publicRoomId, chat:chatHistory(g), combatSkipReason:combatSkipReason(g), forceDeclaration:g.forcedDeclarationTurn===g.turnNumber, lastTriggers:g.lastTriggers || null,
     handAttackOption:handAttackOption(g,seat), assaultAttackOption:assaultDrills(g,seat).length>0, canAdvanceWithDiscard:canAdvanceWithDiscard(g,g.turn), attackPreviews:attackPreviews(g,seat,available), matchId:g.matchId, firstPlayer:publicFirstPlayer(g,seat), turnResolving:!!g.autoTurn, pendingPower:publicPowerChoice(g,seat),combatActor:g.combatActor,moveEffectSources:moveEffectOptions(g), lastDamage:g.lastDamage || null, pendingAttack:g.pendingAttack ? {...g.pendingAttack, passiveStop, damageEstimate} : null, undonePlayVersion:g.undonePlayVersion, lastTableEffect:g.lastTableEffect || null, lastPlay, lastPileMoves:g.lastPileMoves || null, lastShuffle:g.lastShuffle || null, canUndo: g.undo?.seat===seat && (['setup','playing'].includes(g.status) || g.status==='finished' && !!g.undo), ruleset: g.ruleset, status: g.status, turn: g.turn, turnNumber: g.turnNumber, phase: g.phase === 'Non-Combat' ? 'Planning' : g.phase, combatDeclared: g.combatDeclared, winner: g.winner, log: g.log, version: g.version, players: g.players.map((p,i) => ({ name:p.name, finalPhysicalUsed:!!p.finalPhysicalUsed, alignment:p.alignment||deckAlignment(p,null), alignmentOptions:alignmentOptions(p), avatarUrl:arenaAvatar(p.avatarUrl), avatarId:p.avatarId || null, availableCards:i===seat?available:[], personalities:p.personalities, level:p.level, anger:p.anger, stages:p.stages, power:mainPowerRating(g,i), mastery:p.mastery,
+    ...(i === seat && g.decklists?.[i] ? {decklist:g.decklists[i]} : {}),
     masteryDisabled: g.status === 'playing' && p.mastery && !activeMastery(g,i)
       ? (p.masteryDisabledTurn === g.turnNumber ? 'Mastery disabled for the rest of this turn.' : 'Mastery disabled by a Dragon Ball.') : '',
     senseiDisabled: g.status === 'playing' && p.sensei && !activeSensei(g,i) ? 'Sensei disabled by a Dragon Ball.' : '',

@@ -1,4 +1,4 @@
-import {setupPublicTables} from './arena-lobby.js?v=20261228-avatars';
+import {setupPublicTables} from './arena-lobby.js?v=20261229-match-chat';
 import {renderGatefoldDetail} from './cards/gatefold-detail.js';
 import {characterHTML, styleCharacterPortraits, powerIcon} from './arena-character.js?v=20261228-avatars';
 import {setupMatchResults} from './arena-results.js?v=20261228-avatars';
@@ -17,9 +17,10 @@ import { setupCombatResponse, setupHandAttack } from './arena-combat.js?v=202612
 import { catalog } from './cards/catalog.js';
 import { captureBattleEffects, animateBattleEffects, resetBattleEffects } from './arena-battle-effects.js?v=20261228-regional-deck';
 import { capturePlayMotion, animatePlayMotion, resetPlayMotion, revealPower } from './arena-play-motion.js?v=20261226-power-reveal';
-import { newGame, addPlayer, act, view, parseDeck, cardImage as gameCardImage } from './game.js?v=20261228-avatars';
-import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js?v=20261228-avatars';
+import { newGame, addPlayer, act, view, parseDeck, cardImage as gameCardImage } from './game.js?v=20261229-match-chat';
+import { saveArenaSession, readArenaSession, clearArenaSession, sessionToRestore } from './arena-session.js?v=20261229-match-chat';
 import { animateDeckShuffle, resetDeckShuffle } from './arena-shuffle-motion.js?v=20261228-regional-deck';
+import {setupMatchChat} from './arena-match-chat.js?v=20261229-match-chat';
 import { setupBattleLog } from './arena-battle-log.js?v=20261226-wide-cards';
 import { setupArenaReports } from './arena-reports.js?v=20261228-reports';
 import { setupArenaFullscreen } from './arena-fullscreen.js?v=20261214-mat-controls';
@@ -30,6 +31,7 @@ import { setupArenaHand } from './arena-hand.js?v=20261226-wide-cards';
 const $ = id => document.getElementById(id);
 const cardImage = card => cardViewImage(gameCardImage(card));
 const battleLog = setupBattleLog(catalog, cardImage);
+const matchChat = setupMatchChat(catalog);
 const matchup = setupMatchup(cardImage);
 const results = setupMatchResults(cardImage);
 let arenaProfile = null;
@@ -97,6 +99,7 @@ function rememberTable() {
 }
 function disconnect() {
   reports.reset();
+  matchChat.reset();
   $('concede-dialog').close();
   clearTimeout(computerTimer); computerPausedAt = null;
   hidePileCount();
@@ -549,7 +552,6 @@ window.addEventListener('resize', () => {
 });
 function counterHTML(p, owner, name, title) { return `<div class="counter" id="arena-${name}-${owner}" title="${title}"><span>${name === 'stages' ? 'Stages' : title}</span><strong>${p[name]}</strong></div>`; }
 function setupHTML(p) {
-  if(game.status==='waiting')return `${p.loaded?(game.players.length<2?'<button type="button" class="arena-command" data-return-lobby>Back to Lobby</button>':''):(pendingLobbyLoad?'<span role="status">Loading selected deck…</span>':'<button type="button" id="recover-lobby-deck" class="arena-command">Choose Deck in Lobby</button>')}${seat===0?`<button class="arena-command" data-action="start" ${game.players.length<2||!game.players.every(x=>x.loaded)?'disabled':''}>Start</button>`:''}`;
   if(game.status!=='setup')return '';
   const first=game.firstPlayer;
   if(first?.method==='rps')return `<div class="first-player-choice"><button class="arena-command" data-action="flipFirst">Flip Coin</button></div>`;
@@ -583,9 +585,6 @@ function opponentHandBacks(hand) {
 }
 
 function fieldHTML(p, owner, turnOwner) {
-  if (!p) return `<section class="player-field opponent"><p>${game.publicTable
-    ? 'Public table · Waiting for a player to join from the lobby.'
-    : 'Waiting for your opponent. Copy the invite to bring them to the table.'}</p></section>`;
   const rating = p.power ?? personalityPower(p);
   const powerLabel = rating == null ? '—' : rating.toLocaleString('en-US');
   return `<section class="player-field ${owner !== seat ? 'opponent' : ''}" aria-label="${owner === seat ? 'Your' : 'Opponent’s'} side"><div class="player-meta">${owner !== seat ? opponentHandBacks(p.zones.hand) : ''}<div class="player-identity" title="${esc(p.name)} · ${owner === seat ? 'You' : 'Opponent'}"><span class="player-badge"${owner === turnOwner ? ' aria-current="true"' : ''}>${characterHTML(p,cardImage,{powerLabel})}<span class="badge-details"><span class="character-caption"><strong class="player-name">${esc(p.name)}</strong>${mpReadout(p,owner)}</span>${badgeStats(p,owner)}</span></span></div></div>${tableHTML(p,owner)}</section>`;
@@ -593,19 +592,28 @@ function fieldHTML(p, owner, turnOwner) {
 
 function render(openingShuffle = null) {
   cancelCardDrag();
+  rememberTable();
+  $('arena-resume').hidden = $('lobby').hidden = true;
+  const waiting = !practiceGame && game.status === 'waiting';
+  const changeScreen = waiting ? $('match-room').hidden : $('table').hidden;
+  // A live transition from chat is a fresh shuffle. Resuming setup isn't.
+  if (!$('match-room').hidden && game.status === 'setup') openingShuffle = game.lastShuffle;
+  $('table').hidden = waiting;
+  document.body.classList.toggle('at-table', !waiting);
+  if (!practiceGame) matchChat.render(game, seat, !!pendingLobbyLoad, formats[game.format]?.name);
+  if (changeScreen) window.scrollTo(0, 0);
+  // The host starts setup for both seats. Nothing on the mat runs before then.
+  if (waiting) return;
   turnConfirmation.sync(game, seat); senseiSetup.sync(); handAttackPicker.sync();
   const battle = captureBattleEffects(game, seat);
   const motion = capturePlayMotion(game, seat, cardImage);
-  rememberTable(); $('arena-resume').hidden = true;
-  $('lobby').hidden = true; $('table').hidden = false;
-  document.body.classList.add('at-table'); $('copy-invite').hidden = !!practiceGame;
   const p=game.players[seat], opponent=game.players[1-seat], playing=game.status==='playing';
   const bothSeats = !!practiceGame && !computerMatch();
   $('switch-seat').hidden = !bothSeats;
   const paused = computerPlaying() && computerPausedAt === practiceGame && decisionSeat(game) === 1;
   renderCombat(game, seat, bothSeats || computerMatch() && seat === 1, paused);
   powerChoices.render(game,seat,bothSeats || paused || computerMatch() && seat === 1);
-  const preparing=['waiting','setup'].includes(game.status);
+  const preparing=game.status==='setup';
   $('setup-bar').hidden=!preparing;
 
   const turnOwner = playing ? (game.phase === 'Combat' ? game.combatActor ?? game.turn : game.turn) : null;
@@ -654,7 +662,6 @@ function render(openingShuffle = null) {
     format.textContent = formats[game.format].name;
     $('setup-bar').prepend(format);
   }
-  $('recover-lobby-deck')?.addEventListener('click',()=>{const code=room;returnToLobby();$('room-code').value=code;});
   const board = $('board');
   board.querySelectorAll(':scope > .player-field').forEach(field=>field.remove());
   board.insertAdjacentHTML('afterbegin',fieldHTML(opponent,1-seat,turnOwner));
@@ -1168,6 +1175,12 @@ $('concede').onclick = () => {
 $('cancel-concede').onclick = () => $('concede-dialog').close();
 $('resume-retry').onclick = () => resumeTable(resumeRoomId);
 $('resume-lobby').onclick = returnToLobby;
+$('leave-match').onclick = () => {
+  const retry = !game.players[seat].loaded;
+  const code = room;
+  returnToLobby();
+  if (retry) $('room-code').value = code;
+};
 $('copy-invite').onclick = async () => { try { await navigator.clipboard.writeText(`${location.origin}/arena/#${room}`); toast('Invite copied. Share it with your opponent.'); } catch { toast(`Room code: ${room}`); } };
 let availableBuilderDecks=[];
 let lobbyDecks = [], lobbyDeckRequest = 0;
@@ -1326,10 +1339,15 @@ $('deck-form').onsubmit = e => {
   } catch (e) { $('deck-error').textContent = e.message; }
 };
 $('deck-file').onchange = async e => { const f = e.target.files[0]; if (!f) return; if (f.size > 48000) return toast('Deck file must be under 48 KB.'); $('deck-text').value = await f.text(); };
-$('chat-form').onsubmit = e => { e.preventDefault(); const text = $('chat').value.trim(); if (text) { send({ type: 'chat', text }); $('chat').value = ''; } };
+$('chat-form').onsubmit = e => { e.preventDefault(); const text = $('chat').value.trim(); if (text && send({ type: 'chat', text })) $('chat').value = ''; };
 try { $('name').value = localStorage.getItem('score-name') || ''; const draft = JSON.parse(localStorage.getItem('score-deck') || 'null'); if (draft) { $('mp-ids').value = draft.leader; $('deck-text').value = draft.text; $('mastery-id').value=draft.mastery||''; $('sensei-id').value=draft.sensei||''; $('tokui').value=draft.tokui||''; } } catch { /* invalid saved draft */ }
 // Failed image URLs leave the readable card name and ID available.
-document.addEventListener('error', e => { if (e.target.tagName === 'IMG') { e.target.hidden = true; e.target.parentElement.classList.remove('has-image'); } }, true);
+document.addEventListener('error', e => {
+  // The reusable deck preview handles unavailable artwork and retries on the next card.
+  if (e.target.tagName !== 'IMG' || e.target.id === 'deck-card-image') return;
+  e.target.hidden = true;
+  e.target.parentElement?.classList.remove('has-image');
+}, true);
 
 document.addEventListener('change', e => {
   if(e.target.id==='alignment-choice')send({type:'alignment',alignment:e.target.value});

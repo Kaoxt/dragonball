@@ -1,5 +1,5 @@
 import {formats} from './arena-formats.js?v=20261228-regional-deck';
-import {validRoom} from './arena-session.js?v=20261228-avatars';
+import {validRoom} from './arena-session.js?v=20261229-match-chat';
 
 const $ = id => document.getElementById(id);
 

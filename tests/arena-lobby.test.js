@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import {DatabaseSync} from 'node:sqlite';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
-import {newGame, addPlayer, act, view} from '../public/game.js';
-import {practiceDeck} from '../public/practice-deck.js';
+import {newGame, addPlayer, act, view, log, cardImage} from '../public/game.js';
+import {gtPracticeDeck, practiceDeck} from '../public/practice-deck.js';
 import {database} from '../src/community/database.js';
 import {arenaLobbySchema, setArenaTable, listArenaTables} from '../src/community/arena-lobby.js';
 import {API_SECURITY_HEADERS} from '../src/community/security.js';
@@ -90,9 +90,9 @@ async function fixture(options={}) {
   const cookie=created.headers.get('Set-Cookie').split(';')[0];
   const {id,format}=await created.json();
   return {room,id,format,updates,community,env,
-    async connect() {
+    async connect(session=cookie) {
       const res=await worker.fetch(new Request(origin+'/api/room/'+id+'/socket',{
-        headers:{Origin:origin,Upgrade:'WebSocket',Cookie:cookie}
+        headers:{Origin:origin,Upgrade:'WebSocket',Cookie:session}
       }),env);
       assert.equal(res.status,101);
       return sockets.at(-1);
@@ -132,6 +132,94 @@ test('public rooms require a connected host and a loaded deck, throttle refreshe
   assert.deepEqual(await (await f.list()).json(),{tables:[]});
   assert.equal((await f.join()).status,409);
   assert.equal(f.room.game.players.length,2);
+});
+
+test('lobby seats receive only their own submitted decklist through setup, swaps and reconnect',async()=>{
+  const f=await fixture({visibility:'public'});
+  const host=await f.connect();
+  const custom={id:'saiyan-057-red-round-kick',name:'Personal card',image:'https://example.org/art.webp'};
+  const base=practiceDeck();
+  const deck={...base, cards:[custom, ...base.cards, {...custom,qty:2}],
+    senseiDeck:[{id:'saiyan-056-red-side-kick'}, {id:'saiyan-054-red-knee-strike',qty:2}]};
+  await f.room.webSocketMessage(host,JSON.stringify({type:'load',deck}));
+  const submitted=host.messages.at(-1).game.players[0].decklist;
+  const single=({id})=>({id,qty:1});
+  assert.deepEqual(submitted,{
+    personalities:deck.personalities.map(single), mastery:single(deck.mastery), sensei:single(deck.sensei),
+    backer:null, tokui:'',
+    cards:[...base.cards.map(({id,qty=1})=>({id,qty})), {...custom,qty:3}].sort((a,b)=>a.id.localeCompare(b.id)),
+    senseiDeck:[{id:'saiyan-054-red-knee-strike',qty:2},{id:'saiyan-056-red-side-kick',qty:1}]
+  });
+  const joined=await f.join();
+  const guest=await f.connect(joined.headers.get('Set-Cookie').split(';')[0]);
+  await f.room.webSocketMessage(guest,load);
+  assert.equal(host.messages.at(-1).game.players[1].decklist,undefined);
+  assert.equal(guest.messages.at(-1).game.players[0].decklist,undefined);
+  assert.doesNotMatch(JSON.stringify(guest.messages),/saiyan-057-red-round-kick|Personal card|art\.webp|saiyan-056-red-side-kick|saiyan-054-red-knee-strike/);
+  await f.room.webSocketMessage(host,JSON.stringify({type:'start'}));
+  const uid=f.room.game.players[0].zones.senseiDeck[0].uid;
+  await f.room.webSocketMessage(host,JSON.stringify({type:'senseiSwap',uids:[uid]}));
+  assert.equal(f.room.game.players[0].senseiSwapped,true);
+  await f.room.webSocketMessage(guest,JSON.stringify({type:'chat',text:'Hi',chatSeat:0}));
+  const resumed=await f.connect();
+  const state=resumed.messages.at(-1).game;
+  assert.deepEqual(state.players[0].decklist,submitted);
+  assert.equal(state.players[1].decklist,undefined);
+  assert.equal(state.chat[0].chatSeat,1);
+  assert.deepEqual(state.chat[0],state.log.at(-1));
+  assert.deepEqual(state.chat,guest.messages.at(-1).game.chat);
+});
+
+test('a compact GT decklist retains the original Hi-Tech Backer and style',()=>{
+  const game=newGame('gt');
+  addPlayer(game,'a','Alice');
+  const deck={personalities:['baby-278-baby','baby-279-baby','baby-280-baby'].map(id=>({id})),
+    backer:{id:'super-17-092-red-essence-eruption-drill'},tokui:'Red',cards:gtPracticeDeck().cards};
+  act(game,0,{type:'load',deck});
+  const list=view(game,0).players[0].decklist;
+  assert.deepEqual(list.backer,{id:deck.backer.id,qty:1});
+  assert.equal(list.tokui,'Red');
+  assert.equal(cardImage({...list.personalities[0],backerId:list.backer.id,backerTokui:list.tokui}),
+    game.players[0].personalities[0].image);
+  assert.throws(()=>act(game,0,{type:'load',deck:practiceDeck()}),/not eligible/);
+  assert.deepEqual(view(game,0).players[0].decklist,list);
+});
+
+test('chat is bounded, distinguishes identical names, and survives a busy battle log and Undo',()=>{
+  const g=newGame();
+  for (const seat of [0,1]) {
+    addPlayer(g,'token-'+seat,'Player');
+    act(g,seat,{type:'load',deck:practiceDeck(!!seat)});
+  }
+  const submitted=view(g,0).players[0].decklist;
+  act(g,0,{type:'start'});
+  for (let i=0;i<51;i++) act(g,i%2,{type:'chat',text:'Message '+i});
+  assert.equal(view(g,0).chat.length,50);
+  assert.equal(g.chat[0].text,'Player : Message 1');
+  assert.equal(g.chat[0].chatSeat,1);
+  assert.equal(g.chat[1].chatSeat,0);
+  for (let i=0;i<80;i++) log(g,'Action '+i);
+  assert.equal(g.log.some(entry=>entry.chatSeat!==undefined),false);
+  act(g,0,{type:'counter',counter:'stages',delta:-1});
+  assert.equal(g.undo.state.chat,undefined);
+  assert.equal(g.undo.state.decklists,undefined);
+  act(g,1,{type:'chat',text:'Still here'});
+  const restored=JSON.parse(JSON.stringify(g));
+  act(restored,0,{type:'undo'});
+  assert.deepEqual(view(restored,1).chat,g.chat);
+  assert.equal(view(restored,0).chat.at(-1).text,'Player : Still here');
+  assert.deepEqual(view(restored,0).players[0].decklist,submitted);
+});
+
+test('older rooms retain chat from the shared log and do not reconstruct private piles',()=>{
+  const g=newGame();
+  addPlayer(g,'a','Alice');
+  delete g.chat;
+  log(g,'Alice : Hello');
+  assert.deepEqual(view(g,0).chat,[g.log.at(-1)]);
+  assert.equal(view(g,0).players[0].decklist,undefined);
+  act(g,0,{type:'chat',text:'Again'});
+  assert.deepEqual(view(g,0).chat.map(entry=>entry.text),['Alice : Hello','Alice : Again']);
 });
 
 test('replacement sockets stay listed, disconnects delist, reconnects restore, and room expiry clears listings',async()=>{

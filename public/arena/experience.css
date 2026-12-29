@@ -1,5 +1,15 @@
 /* Character HUD and card-table presentation. Artwork is never resampled or stretched. */
 @font-face{font-family:'Arena Display';src:url('/assets/fonts/play-bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}
+@font-face {
+  font-family:'Teko';src:url('/arena/teko-semibold.woff2') format('woff2');
+  font-weight:600;font-style:normal;font-display:swap;
+  /* Center the condensed lettering in the existing rows and player badges. */
+  ascent-override:78%;descent-override:22%;line-gap-override:0%;
+}
+.arena-table-page {
+  --arena-title-family:'Teko','Arena Display',sans-serif;
+  --arena-section-title:600 26px/1.05 var(--arena-title-family);
+}
 .arena-table-page .shared-playmat .arena-dock{max-width:760px;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.8fr) repeat(2,minmax(0,1fr));align-items:start;gap:clamp(5px,1.2vw,14px);padding-bottom:8px}
 .arena-table-page .shared-playmat .arena-dock .zone{display:flex;flex-direction:column;align-items:center;position:relative;min-height:0;padding:0;border:0;background:none;overflow:visible}
 .arena-table-page .shared-playmat .arena-dock :is(.card,.pile-cover){width:100%;max-width:88px;min-height:0;height:auto;aspect-ratio:5/7;padding:0;flex:none;border-radius:5%;overflow:visible}
@@ -216,7 +226,7 @@ body.arena-table-page #arena-results {
 .results-heading .character-avatar{width:46px;height:46px;flex:0 0 46px}
 .results-heading :is(p,.results-rival){
   margin:0;max-width:32%;overflow-wrap:anywhere;color:white;
-  font:italic 900 clamp(17px,4.8vw,24px)/1.1 var(--arena-headline);
+  font:600 clamp(20px,5.6vw,28px)/1 var(--arena-title-family);
 }
 .results-heading b{color:#ffb13d;font:italic 900 17px/1 var(--arena-headline)}
 .results-card{display:flex;flex-direction:column;align-items:center;min-height:0;text-align:center}
@@ -244,7 +254,7 @@ body.arena-table-page #arena-results {
   display:grid;grid-template:min-content minmax(0,1fr) / minmax(0,1fr);gap:clamp(10px,2dvh,18px)
 }
 .results-log-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.results-log-heading h2{font:700 24px/1.2 'Arena Display',sans-serif;margin:0}
+.results-log-heading h2{font:var(--arena-section-title);margin:0}
 ol.results-log{list-style:none;margin:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;overflow-wrap:anywhere}
 .results-log .battle-entry{display:flex;gap:10px;padding:9px;margin:0 0 6px;background:#40202b8c;border-left:2px solid #dd4c66;border-radius:4px}
 .results-log .battle-opponent{background:#243443ab;border-color:#8aadc4}
@@ -890,7 +900,7 @@ html:root[data-site-design=v2] body.arena-table-page #table #power-response.draw
 #public-tables .public-tables-heading,#open-tables li {
   display:flex;align-items:center;justify-content:space-between;gap:12px;
 }
-#public-tables h2 {font:700 19px/1.2 var(--font-ui);color:#fff;margin:0}
+#public-tables h2 {font:var(--arena-section-title);color:#fff;margin:0}
 .arena-table-page #lobby #public-tables button {font-size:13px;min-height:40px;padding:8px 16px;flex-shrink:0}
 #open-tables {list-style:none;margin:0;padding:0;max-height:300px;overflow:auto}
 #open-tables li {border-top:1px solid #ffffff20;padding:10px 0}
