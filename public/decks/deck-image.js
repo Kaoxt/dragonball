@@ -1,4 +1,4 @@
-import {encodeDeck,decodeDeck} from './deck-code.js';
+import {encodeDeck,decodeDeck} from './deck-code.js?v=20261228-avatars';
 import {count,deckSize} from './store.js';
 
 const $=id=>document.getElementById(id);
@@ -123,7 +123,7 @@ export function setupDeckImages({catalog,getDeck,onImport}){
   const token=open('Add to My Decks');
   status.textContent='Loading shared deck…';
   try{
-   const {fetchSharedDeck}=await import('./public-qr.js?v=20261225-dragon-qr');
+   const {fetchSharedDeck}=await import('./public-qr.js?v=20261228-avatars');
    const source=await fetchSharedDeck(id);
    const imported=await decodeDeck(await encodeDeck(source),catalog);
    if(token===generation)showCopy(imported);

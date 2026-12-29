@@ -1454,6 +1454,62 @@ test('deck portrait colors follow the declared Tokui-Waza independently of the M
  assert.deepEqual((await listing()).colors,characterPalette('goku'));
 });
 
+test('a deck avatar follows the canonical MP across saves, shares, the directory and forum',async()=>{
+ const {portraitChoices}=await import('../public/arena-portraits.js');
+ const f=await fixture();await f.register('alice');
+ const request=async(query='',body)=>{
+  const r=await decksRequest(new Request('https://dragonball.test/api/decks'+query,{
+   method:body?'POST':'GET',headers:{Cookie:query?'':f.cookies.alice,Origin:'https://dragonball.test','Content-Type':'application/json'},
+   body:JSON.stringify(body)
+  }),f.env);
+  assert.equal(r.status,200);return r.json();
+ };
+ const {userId}=await request();
+ const mp={id:'saiyan-158-goku',name:'Vegeta'};
+ const [base,form]=portraitChoices(mp);
+ const deck={id:'portrait',name:'Hero',visibility:'public',tokui:'',personalities:[mp,null,null,null,null],
+  avatarId:form.id,cards:[],senseiDeck:[]};
+ const other={...deck,id:'other',avatarId:base.id,visibility:'unlisted'};
+ let version=0;
+ const save=async()=>{
+  const saved=await request('',{userId,version,data:{active:deck.id,decks:[deck,other]},listPublic:true});
+  version=saved.version;
+  return saved;
+ };
+ const {shares,topics}=await save();
+ const listed=async()=>(await request('?list=1')).decks[0];
+ const saved=async()=>(await request()).data.decks;
+ assert.deepEqual((await saved()).map(d=>d.avatarId),[form.id,base.id]);
+ assert.equal((await request('?share='+shares.other)).deck.avatarId,base.id);
+ assert.equal((await listed()).portrait,form.url);
+ const {deck:shared}=await request('?share='+shares.portrait);
+ assert.equal(shared.avatarId,form.id);
+ assert.equal(shared.discussion.portrait,form.url);
+ assert.equal(shared.discussion.hdPortrait,'/arena/portraits/hd/'+form.id+'.webp');
+ const post=await f.forum(null,null,{view:'topic',id:topics.portrait});
+ assert.equal(post.data.topic.deck.portrait,form.url);
+ for(const bad of ['vegeta','https://example.org/portrait.webp',[form.id]]){
+  deck.avatarId=bad;
+  await save();
+  assert.equal((await saved())[0].avatarId,undefined);
+  assert.equal((await listed()).portrait,base.url);
+ }
+ deck.avatarId=form.id;
+ deck.personalities=[{id:'unknown',type:'Main Personality',name:'Goku'},null,null,null,null];
+ await save();
+ assert.equal((await saved())[0].avatarId,undefined);
+ assert.equal((await listed()).portrait,null);
+ // A legal Kid Trunks / Trunks stack can have different portraits at levels
+ // 1 and 3. Simulate an older listing whose summary cached the third card.
+ deck.personalities=[{id:'kid-buu-053-kid-trunks-teenager',name:'Kid Trunks'},null,
+  {id:'trunks-187-super-saiyan-trunks',name:'Trunks'},null,null];
+ delete deck.avatarId;
+ await save();
+ f.env.DB.prepare('UPDATE deck_discussions SET personality=? WHERE topic_id=?')
+  .bind(deck.personalities[2].id,topics.portrait).run();
+ assert.equal((await listed()).portrait,portraitChoices(deck.personalities[0])[0].url);
+});
+
 test('legacy links remain unlisted and forum restrictions roll back failed publication',async()=>{
  const f=await fixture();await f.register('alice');
  const user=(await f.auth('alice','session')).data.user;

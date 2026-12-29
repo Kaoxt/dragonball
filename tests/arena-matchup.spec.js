@@ -12,7 +12,7 @@ for(const width of [320,390,844,1440])test(`matchup, scouter and automatic pass 
   const intro=page.locator('#arena-matchup');await expect(intro).toBeVisible();
   await expect(intro).toContainText('Kaoxt');await expect(intro).toContainText('Computer');
   await expect(intro.locator('.matchup-portrait img')).toHaveCount(2);
-  await expect(intro.locator('.matchup-portrait img').first()).toHaveAttribute('src','/arena/portraits/vegeta.webp');
+  await expect(intro.locator('.matchup-portrait img').first()).toHaveAttribute('src','/arena/portraits/hd/vegeta.webp');
   expect(await page.locator('.arena-play-reveal:popover-open').count()).toBe(0);
   await expect(page.locator('#arena-draw-layer')).toBeHidden();
   await expect(intro.getByRole('button',{name:'Continue',exact:true})).toHaveCount(0);

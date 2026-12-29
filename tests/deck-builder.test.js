@@ -1,20 +1,23 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {catalog} from '../public/cards/catalog.js';
 import {cardViewImage,isLandscapeCard,thumbnailLayout} from '../public/cards/card-view.js';
-import {cardTypeLabel} from '../public/cards/card-types.js';
+import {cardTypeLabel,isPersonality} from '../public/cards/card-types.js';
 import {gtBackers} from '../public/cards/gt-backers.js';
 import * as gatefolds from '../public/cards/gatefolds.js';
 import {renderGatefoldDetail, renderPersonalityRules} from '../public/cards/gatefold-detail.js';
 import {decodeDeck,encodeDeck} from '../public/decks/deck-code.js';
 import {parseDeck} from '../public/game.js';
+import {characterHTML} from '../public/arena-character.js';
 import * as eligibility from '../public/decks/eligibility.js';
 import * as personalityIdentity from '../public/cards/personality-identity.js';
 import * as store from '../public/decks/store.js';
 import * as backerOptions from '../public/decks/backer-options.js';
 import * as gallery from '../public/decks/gallery.js';
+import {deckAvatars} from '../public/decks/avatars.js';
 
 const source=readFileSync(new URL('../public/decks/decks.js',import.meta.url),'utf8').replace(/^import .*\n/gm,'').replace("await initialize().catch(()=>showAccess('Unable to load your account decks. Please try again.'));",'await initialize();');
 const html=readFileSync(new URL('../public/decks/index.html',import.meta.url),'utf8');
@@ -46,7 +49,7 @@ async function builder(deck=store.createDeck()){
   querySelector:selector=>selector==='.builder-layout'?layout:note,
   querySelectorAll:selector=>selector.startsWith('.')?all().filter(el=>el.className?.split(' ').includes(selector.slice(1))):[]};
  const data={active:deck.id,decks:[deck]};
- const context=vm.createContext({...gatefolds,renderGatefoldDetail,renderPersonalityRules,...store,...backerOptions,...eligibility,...personalityIdentity,...gallery,catalog,cardViewImage,isLandscapeCard,thumbnailLayout,cardTypeLabel,gtBackers,document,navigator:{},history:{pushState(){}},
+ const context=vm.createContext({...gatefolds,renderGatefoldDetail,renderPersonalityRules,...store,...backerOptions,...eligibility,...personalityIdentity,...gallery,deckAvatars,portrait:avatar=>Object.assign(new Element('img'),{src:avatar.portrait}),catalog,cardViewImage,isLandscapeCard,thumbnailLayout,cardTypeLabel,gtBackers,document,navigator:{},history:{pushState(){}},
   window:{addEventListener(){},scrollTo(){}},localStorage:{getItem(){return null;}},
   location:{pathname:'/decks/',search:''},URLSearchParams,structuredClone,
   Option:class{constructor(text,value){this.text=text;this.value=value;}},
@@ -177,17 +180,47 @@ test('banned cards retain their ban reason in every destination',()=>{
  }
 });
 
-test('covers use current starting artwork and fall back when a selected card is removed',()=>{
- const byId=new Map(catalog.map(c=>[c.id,c]));
- const mp=catalog.find(c=>c.type==='Main Personality'),mastery=catalog.find(c=>c.type==='Mastery');
- const ally=catalog.find(c=>c.type==='Main Personality'&&c.id!==mp.id);
- const deck=store.createDeck();deck.personalities[0]={...store.snapshot(mp),image:'https://untrusted.test/image'};
- deck.mastery=store.snapshot(mastery);deck.cards=[{...store.snapshot(ally),qty:1}];
- assert.deepEqual(gallery.coverChoices(deck,byId).map(c=>c.id),[mp.id,mastery.id]);
- assert.equal(gallery.deckCover(deck,byId).image,mp.image);
- deck.coverCardId=mastery.id;assert.equal(gallery.deckCover(deck,byId).id,mastery.id);
- deck.mastery=null;assert.equal(gallery.deckCover(deck,byId).id,mp.id);
- deck.personalities.fill(null);assert.equal(gallery.deckCover(deck,byId),null);
+test('avatar choices use the first canonical MP and ignore legacy covers, URLs and other characters',()=>{
+ const card=id=>store.snapshot(catalog.find(c=>c.id===id));
+ const deck=store.createDeck();
+ deck.mastery=card('trunks-144-red-style-mastery');
+ deck.coverCardId=deck.mastery.id;
+ deck.cards=[{...card('saiyan-158-goku'),qty:1}];
+ assert.equal(deckAvatars(deck).selected,null);
+ deck.personalities[2]={...card('saiyan-160-goku'),name:'Vegeta',image:'https://untrusted.test/image'};
+ deck.avatarId='https://untrusted.test/image';
+ const {choices,selected}=deckAvatars(deck);
+ assert.equal(selected.character,'goku');
+ assert.equal(selected.id,'goku');
+ assert.ok(choices.every(c=>c.portrait.startsWith('/arena/portraits/')));
+ assert.equal(new Set(choices.map(c=>c.id)).size,choices.length);
+ for(const id of ['goku-ssj-z','goku-ssj-gt','goku-ssj3-z','goku-ssj4-gt']){
+  deck.avatarId=id;
+  assert.equal(deckAvatars(deck).selected.id,id);
+ }
+ deck.personalities[0]={...card('saiyan-158-goku'),id:'unknown'};
+ assert.equal(deckAvatars(deck).selected,null);
+ deck.personalities[0]=card('saiyan-184-vegeta-lvl-1-ht');
+ assert.equal(deckAvatars(deck).selected.character,'vegeta');
+ deck.personalities.fill(null);
+ assert.equal(deckAvatars(deck).selected,null);
+});
+
+test('builder persists an avatar with its deck and clears it when the last MP is removed',async()=>{
+ const deck=store.createDeck();
+ deck.personalities[0]=store.snapshot(catalog.find(c=>c.id==='saiyan-158-goku'));
+ const {elements}=await builder(deck);
+ elements['choose-cover'].click();
+ const choices=elements['cover-options'].children;
+ assert.equal(choices.filter(c=>c['aria-pressed']==='true').length,1);
+ choices[1].click();
+ assert.equal(deck.avatarId,deckAvatars(deck).choices[1].id);
+ assert.equal(elements['cover-dialog'].open,false);
+ elements.personalities.children[0].children[1].children[1].children[0].click();
+ assert.equal(Object.hasOwn(deck,'avatarId'),false);
+ elements['choose-cover'].click();
+ assert.equal(elements['cover-empty'].hidden,false);
+ assert.equal(elements['cover-options'].children.length,0);
 });
 
 test('all catalog Masteries resolve to a shared cover for their style',()=>{
@@ -253,4 +286,69 @@ test('pairing is atomic at the deck limit and preserves existing choices during 
   store.addCard(deck,buu(199));
   assert.deepEqual(deck.personalities.slice(0,2).map(c=>c.number),['199','200']);
   assert.throws(()=>store.addCard(deck,buu(200),'senseiDeck'),/Allies/);
+});
+
+test('every complete Main Personality stack has alternate avatars that survive QR sharing and appear in Arena HD', async () => {
+ const characters = Object.groupBy(catalog.filter(isPersonality), personalityIdentity.personalityCharacter);
+ const attack = catalog.find(c => c.type === 'Physical Combat' && !c.banned);
+ let complete = 0;
+ for (const [name, cards] of Object.entries(characters)) {
+  // Prefer regular printings so a GT Hi-Tech backer is not required for a QR round trip.
+  const stack = [1, 2, 3].map(level => cards.find(c => Number(c.level) === level && !c.gtHiTech)
+    ?? cards.find(c => Number(c.level) === level));
+  if (!stack.every(Boolean)) continue;
+  complete++;
+  const deck = store.createDeck();
+  deck.personalities.splice(0, 3, ...stack.map(store.snapshot));
+  store.addCard(deck, attack);
+  const {choices} = deckAvatars(deck);
+  assert.ok(choices.length >= 2, 'Missing alternate avatar for ' + name);
+  assert.equal(new Set(choices.map(c => c.label)).size, choices.length, name);
+  for (const {id, portrait} of choices) {
+   deck.avatarId = id;
+   const restored = await decodeDeck(await encodeDeck(deck), catalog);
+   assert.equal(restored.avatarId, id, name);
+   const {selected} = deckAvatars(restored);
+   assert.equal(selected.portrait, portrait, name);
+   assert.equal(selected.hdPortrait, '/arena/portraits/hd/' + id + '.webp', name);
+   const arena = parseDeck(store.exportDeck(restored));
+   assert.equal(arena.avatarId, id, name);
+   const markup = characterHTML({...arena, level:3}, () => assert.fail('Unexpected card crop for ' + name), {hd:true});
+   assert.ok(markup.includes(`src="${selected.hdPortrait}"`), name);
+  }
+ }
+ assert.ok(complete >= 93, 'Expected coverage of at least 93 full Main Personality stacks');
+});
+
+test('every catalog personality and selectable form has a transparent thumbnail and versus portrait', async () => {
+ const {portraitChoices, portraitCharacter, portraitUrl, validPortraitId} = await import('../public/arena-portraits.js');
+ const checked = new Set(), owners = new Map(), fingerprints = new Map();
+ for (const card of catalog.filter(isPersonality)) {
+  const name = portraitCharacter(card);
+  const choices = portraitChoices(card);
+  assert.ok(choices.length, card.id);
+  assert.equal(portraitUrl(name), choices[0].url);
+  assert.equal(portraitUrl(name, '../other'), choices[0].url);
+  assert.equal(new Set(choices.map(c => c.id)).size, choices.length);
+  for (const {id, label, url} of choices) {
+   assert.ok(label.trim());
+   assert.equal(validPortraitId(card, id), id);
+   assert.equal(portraitUrl(name, id), url);
+   if (checked.has(id)) continue;
+   checked.add(id);
+   for (const [path, size] of [[url, 240], [portraitUrl(name, id, {hd:true}), 512]]) {
+    assert.match(path, /^\/arena\/portraits\/(hd\/)?[a-z0-9-]+\.webp$/);
+    assert.ok(!owners.has(path), path);
+    owners.set(path, id);
+    const bytes = readFileSync(new URL('../public'+path, import.meta.url));
+    const digest = createHash('sha256').update(bytes).digest('hex');
+    assert.ok(!fingerprints.has(digest), path + ' duplicates ' + fingerprints.get(digest));
+    fingerprints.set(digest, path);
+    assert.equal(bytes.toString('ascii', 8, 16), 'WEBPVP8X', path);
+    assert.ok(bytes[20] & 0x10, 'Alpha channel required for ' + path);
+    assert.equal(bytes.readUIntLE(24, 3)+1, size, path);
+    assert.equal(bytes.readUIntLE(27, 3)+1, size, path);
+   }
+  }
+ }
 });

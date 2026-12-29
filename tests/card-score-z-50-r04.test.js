@@ -85,7 +85,7 @@ test('all 50 V3 masters use the supplied artwork and both lossless image sizes',
   for (const face of read('arena-portraits.json')) {
     const card = additions.find(c => c.id === face.fromCard);
     assert.equal('public' + portraitUrl(portraitCharacter(card)), face.path);
-    assert.equal(sha(readFileSync(face.path)), face.sha256);
+    assert.equal(sha(beforeSolid(face.path)), face.sha256);
     assert.equal(sha(readFileSync(source + face.source)), face.sourceSHA256);
   }
   assert.equal(assets.length, 100);

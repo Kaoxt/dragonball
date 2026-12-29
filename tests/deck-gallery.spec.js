@@ -1,5 +1,6 @@
 import {test, expect} from '@playwright/test';
 import {catalog} from '../public/cards/catalog.js';
+import {portraitChoices} from '../public/arena-portraits.js';
 import {decodeDeck} from '../public/decks/deck-code.js';
 import {createDeck, snapshot} from '../public/decks/store.js';
 import {readFile} from 'node:fs/promises';
@@ -109,13 +110,18 @@ for(const width of [390,1280])test(`public directory shows the selected deck's Q
  }
  expect(unexpected).toEqual([]);
 });
-for(const width of [360,390,768,1280])test(`deck gallery and builder persist covers and share at ${width}px`,async({page})=>{
+for(const width of [360,390,768,1280])test(`deck gallery and builder persist avatars and share at ${width}px`,async({page})=>{
  await page.setViewportSize({width,height:850});
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const state=await account(page);
  await page.goto('/decks/?view=library');
  await expect(page.locator('.deck-tile')).toHaveCount(3);
- await expect(page.getByRole('link',{name:'Open Goku • Red Mastery',exact:true}).locator('img')).toHaveAttribute('src','/assets/deck-covers/red.webp');
+ const choices=portraitChoices(goku);
+ const base=choices[0],ssj=choices.find(c=>c.id==='goku-ssj-z'),ssj4=choices.find(c=>c.id==='goku-ssj4-gt');
+ const tile=page.getByRole('link',{name:'Open Goku • Red Mastery',exact:true});
+ await expect(tile.locator('.pd-face img')).toHaveAttribute('src',base.url);
+ await expect(tile.locator('.pd-face img')).toHaveAttribute('loading','lazy');
+ await expect(tile.locator('.pd-face img')).toHaveAttribute('srcset',/\/hd\/goku\.webp 512w/);
  await expect(page.locator('#builder-view')).toBeHidden();
  expect(state.posts).toBe(0);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
@@ -123,20 +129,34 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
  await page.screenshot({path:`test-results/decks-gallery-${width}.png`,fullPage:true});
  await page.getByRole('button',{name:'List view',exact:true}).click();
  await expect(page.locator('#deck-tiles')).toHaveAttribute('data-layout','list');
+ const edit=page.getByRole('button',{name:'Change avatar for Goku • Red Mastery',exact:true});
+ await edit.click();
+ const picker=page.locator('#cover-dialog');
+ await expect(picker).toBeVisible();
+ await expect(picker.locator('.cover-choice')).toHaveCount(choices.length);
+ await expect(picker.locator('img[srcset]')).toHaveCount(0);
+ await expect(picker.locator('[aria-pressed=true] img')).toHaveAttribute('src',base.url);
+ expect(await picker.evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);
+ await picker.getByRole('button',{name:'Use '+ssj.label+' as deck avatar',exact:true}).click();
+ await expect(edit).toBeFocused();
+ await expect(tile.locator('.pd-face img')).toHaveAttribute('src',ssj.url);
+ await expect.poll(()=>state.data.decks[0].avatarId).toBe(ssj.id);
+ expect(state.data.decks[1].avatarId).toBeUndefined();
  await page.getByRole('button',{name:'Grid view',exact:true}).click();
  await page.locator('#deck-sort').selectOption('name');
  await page.evaluate(()=>window.scrollTo(0,document.body.scrollHeight));
  await page.getByRole('link',{name:'Open Goku • Red Mastery',exact:true}).click();
  await expect(page.locator('#builder-view')).toBeVisible();
  await expect.poll(()=>page.evaluate(()=>scrollY)).toBe(0);
- await expect(page.locator('#builder-cover img')).toHaveAttribute('src','/assets/deck-covers/red.webp');
+ await expect(page.locator('#builder-cover img')).toHaveAttribute('src',ssj.url);
  await page.locator('#choose-cover').click();
- await expect(page.locator('#cover-options button').last().locator('img')).toHaveAttribute('src','/assets/deck-covers/red.webp');
- await page.locator('#cover-options button').first().click();
+ await expect(picker.locator('[aria-pressed=true] img')).toHaveAttribute('src',ssj.url);
+ await picker.getByRole('button',{name:'Use '+ssj4.label+' as deck avatar',exact:true}).click();
  await expect(page.locator('#save-status')).toHaveText('Saved to your account');
- expect(state.data.decks[0].coverCardId).toBe(goku.id);
+ expect(state.data.decks[0].avatarId).toBe(ssj4.id);
+ expect(state.data.decks[0].coverCardId).toBeUndefined();
  await page.reload();
- await expect(page.locator('#builder-cover img')).toHaveAttribute('src',goku.image);
+ await expect(page.locator('#builder-cover img')).toHaveAttribute('src',ssj4.url);
  await expect.poll(()=>page.locator('#builder-cover img').evaluate(img=>img.complete&&img.naturalWidth>0)).toBe(true);
  await page.screenshot({path:`test-results/decks-builder-${width}.png`,fullPage:true});
  if(width<=1000){
@@ -184,10 +204,57 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist cov
  await expect(page.locator('#builder-view')).toBeVisible();
  await expect(page.locator('#save-status')).toHaveText('Saved to your account');
  expect(state.data.decks).toHaveLength(4);expect(state.data.decks[3].visibility).toBe('private');
+ expect(state.data.decks[3].avatarId).toBe(ssj4.id);
  await page.locator('#library-tab').click();
  await expect(page.locator('.deck-tile')).toHaveCount(4);
  expect(errors).toEqual([]);
 });
+test('My Decks replaces a legacy level-one cover and remembers separate Supreme West Kai and Piccolo avatars',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ const deck=createDeck();
+ deck.name='West Kai';
+ deck.tokui='Orange';
+ deck.personalities[0]=snapshot(byId.get('cosmic-anthology-ca1-supreme-west-kai'));
+ deck.coverCardId=deck.personalities[0].id;
+ const piccolo=createDeck();
+ piccolo.name='Piccolo';
+ piccolo.personalities[0]=snapshot(byId.get('saiyan-161-piccolo'));
+ const state=await account(page,{active:deck.id,decks:[deck,piccolo]});
+ await page.goto('/decks/?view=library');
+ const face=d=>page.getByRole('link',{name:'Open '+d.name,exact:true}).locator('.pd-face');
+ const image=face(deck).locator('img');
+ await expect(image).toHaveAttribute('src','/arena/portraits/supreme-west-kai.webp');
+ await expect(image).toHaveAttribute('srcset',/\/hd\/supreme-west-kai\.webp/);
+ await expect(face(deck)).toHaveCSS('--character-color','#f29216');
+ await page.getByRole('button',{name:'Options for West Kai'}).click();
+ await page.locator('#tile-actions-dialog').getByRole('button',{name:'Change avatar',exact:true}).click();
+ const picker=page.locator('#cover-dialog');
+ await expect(picker.locator('[aria-pressed=true] img')).toHaveAttribute('src',await image.getAttribute('src'));
+ await page.keyboard.press('Escape');
+ expect(state.posts).toBe(0);
+
+ const saved=d=>state.data.decks.find(item=>item.id===d.id);
+ for(const d of [deck,piccolo]){
+  const choices=portraitChoices(d.personalities[0]);
+  expect(choices.length).toBeGreaterThan(1);
+  const alternate=choices[1];
+  await page.getByRole('button',{name:'Change avatar for '+d.name,exact:true}).click();
+  await expect(picker.locator('.cover-choice')).toHaveCount(choices.length);
+  await expect(picker.locator('[aria-pressed=true] img')).toHaveAttribute('src',choices[0].url);
+  await picker.getByRole('button',{name:'Use '+alternate.label+' as deck avatar',exact:true}).click();
+  await expect.poll(()=>saved(d).avatarId).toBe(alternate.id);
+  expect(saved(d).coverCardId).toBeUndefined();
+  await expect(face(d).locator('img')).toHaveAttribute('src',alternate.url);
+ }
+ await page.reload();
+ for(const d of [deck,piccolo]){
+  const alternate=portraitChoices(d.personalities[0])[1];
+  const portrait=face(d).locator('img');
+  await expect(portrait).toHaveAttribute('src',alternate.url);
+  await expect.poll(()=>portrait.evaluate(img=>img.naturalWidth)).toBeGreaterThan(0);
+ }
+});
+
 test('empty accounts create, save, duplicate and delete decks without phantom decks',async({page})=>{
  await page.setViewportSize({width:390,height:850});
  const state=await account(page,{active:null,decks:[]});
@@ -381,12 +448,15 @@ for(const width of [360,1280])test(`listed deck keeps its compact QR below the c
 
 test('Add to My Decks waits for confirmation and preserves the existing library',async({page})=>{
  const deck=sample().decks[0];
- deck.visibility='public';
+ deck.visibility='unlisted';
+ const avatar=portraitChoices(goku).find(c=>c.id==='goku-ssj3-z');
+ deck.avatarId=avatar.id;
  const existing=createDeck();
  existing.name='Keep my private deck';
  const state=await account(page,{decks:[existing],active:existing.id});
  await page.route('**/api/decks?share=sample',route=>route.fulfill({json:{deck}}));
  await page.goto('/decks/shared.html?id=sample');
+ await expect(page.locator('.pd-intro .pd-face img')).toHaveAttribute('src',avatar.url);
  await page.getByRole('link',{name:'Add to My Decks'}).click();
  const confirm=page.locator('#confirm-image-import');
  await expect(confirm).toBeVisible();
@@ -398,6 +468,7 @@ test('Add to My Decks waits for confirmation and preserves the existing library'
  expect(state.posts).toBe(1);
  expect(state.data.decks[0]).toEqual(existing);
  const copy=state.data.decks[1];
+ expect(copy.avatarId).toBe(avatar.id);
  expect(copy.id).not.toBe(deck.id);
  expect(copy.visibility).toBe('private');
  expect(copy.name).toBe(deck.name);

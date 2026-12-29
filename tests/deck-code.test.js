@@ -1,5 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
+import {deflateSync,inflateSync} from 'node:zlib';
+import {portraitChoices} from '../public/arena-portraits.js';
 import {catalog as liveCatalog} from '../public/cards/catalog.js';
 const catalog=[...liveCatalog,...Array.from({length:5},(_,i)=>({id:'test-goku-'+i,name:'Goku',type:'Main Personality',level:i+1})),{id:'test-mastery',name:'Mastery',type:'Mastery'},{id:'test-sensei',name:'Sensei',type:'Sensei'}];
 import {createDeck,snapshot,addCard} from '../public/decks/store.js';
@@ -65,4 +67,28 @@ test('legacy deck codes use anger and GT advancement survives image and Arena ex
  const imported=await decodeDeckCode(deck);
  assert.equal(imported.advancement,'discard');
  assert.equal(exportDeck(imported).advancement,'discard');
+});
+
+test('portable deck codes keep the selected form separate from Backer and advancement',async()=>{
+ const deck=createDeck(), get=id=>snapshot(liveCatalog.find(card=>card.id===id));
+ deck.personalities[1]=get('shadow-dragon-273-goku-child-warrior');
+ const [,form]=portraitChoices(deck.personalities[1]);
+ const payload=code=>JSON.parse(inflateSync(Buffer.from(code.slice(5),'base64')).toString());
+ assert.equal(payload(await encodeDeck(deck)).length,7);
+ deck.avatarId=form.id;
+ assert.equal((await decodeDeckCode(deck)).avatarId,form.id);
+ assert.equal((await decodeDeckCode(deck)).advancement,'anger');
+ deck.backer=get('baby-046-goku-s-chin-break');
+ deck.advancement='discard';
+ const imported=await decodeDeckCode(deck);
+ assert.equal(imported.avatarId,form.id);
+ assert.equal(imported.backer.id,deck.backer.id);
+ assert.equal(imported.advancement,'discard');
+ const slots=payload(await encodeDeck(deck));
+ for(const bad of ['https://example.org/x.webp','vegeta',[form.id],null]){
+  slots[9]=bad;
+  const code='DBO1:'+deflateSync(JSON.stringify(slots)).toString('base64');
+  assert.equal((await decodeDeck(code,catalog)).avatarId,undefined);
+  assert.equal(payload(await encodeDeck({...deck,avatarId:bad})).length,9);
+ }
 });

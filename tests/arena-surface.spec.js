@@ -475,8 +475,8 @@ test('Playtest loads two independent My Decks and keeps the computer deck throug
   await page.setViewportSize({width:390,height:844});
   await page.emulateMedia({reducedMotion:'reduce'});
   const {playtestDeck}=await import('../public/practice-deck.js');
-  const mine={...playtestDeck(),id:'mine',name:'Goku Red',senseiDeck:[]};
-  const opponent={...playtestDeck(true),id:'cpu',name:'Vegeta Red',advancement:'discard',senseiDeck:[{id:'frieza-013-empowerment'}]};
+  const mine={...playtestDeck(),id:'mine',name:'Goku Red',avatarId:'goku-ssj-gt',senseiDeck:[]};
+  const opponent={...playtestDeck(true),id:'cpu',name:'Vegeta Red',avatarId:'vegeta-ssj-z',advancement:'discard',senseiDeck:[{id:'frieza-013-empowerment'}]};
   opponent.cards[0].qty=2;
   await page.route('**/api/decks',r=>r.fulfill({json:{data:{active:'mine',decks:[mine,opponent]}}}));
   await page.goto('/arena/');
@@ -498,10 +498,18 @@ test('Playtest loads two independent My Decks and keeps the computer deck throug
   expect(loaded.computerSeat).toBe(1);
   expect(loaded.players.map(p=>p.zones.deck.length)).toEqual([50,49]);
   expect(loaded.players.map(p=>p.advancement)).toEqual(['anger','discard']);
+  expect(loaded.players.map(p=>p.avatarId)).toEqual([mine.avatarId,opponent.avatarId]);
   expect(loaded.players[1].alignment).toBe('villain');
   expect(loaded.players[1].zones.deck.map(c=>c.id).sort()).toEqual(opponent.cards.flatMap(c=>Array(c.qty||1).fill(c.id)).sort());
   await page.reload();
   await page.locator('#start-practice-match').click();
+  for (const [side,deck] of [['self',mine],['opponent',opponent]]) {
+    const image=page.locator(`#arena-matchup .matchup-${side} .player-avatar`);
+    await expect(image).toHaveAttribute('src',`/arena/portraits/hd/${deck.avatarId}.webp`);
+    expect(await image.evaluate(async img=>{await img.decode();return img.naturalWidth;})).toBeGreaterThanOrEqual(512);
+    const field=page.locator(side==='self'?'.player-field:not(.opponent)':'.player-field.opponent');
+    await expect(field.locator('.player-avatar')).toHaveAttribute('src',`/arena/portraits/${deck.avatarId}.webp`);
+  }
   await expect(page.locator('#turn-bar .phase-name')).toHaveText('Planning');
   const playing=await game();
   expect(playing.players[1].zones.senseiDeck.map(c=>c.id)).toEqual(['frieza-013-empowerment']);

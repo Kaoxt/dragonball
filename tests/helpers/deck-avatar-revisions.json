@@ -1,0 +1,72 @@
+[
+  {
+    "path": "public/arena-portraits.js",
+    "before_file": "tools/site-revisions/deck-avatars-20261228/before/public/arena-portraits.js",
+    "before_encoding": "raw",
+    "before_sha256": "0f09979b65871f2d470768ed3f646a5d134e45479806e645be4f764c5c26b169",
+    "after_sha256": "8b69e7ee90d0fe345784f8b9f26a16a68d4a2e3b630a6259000f1cc2ab9a9343"
+  },
+  {
+    "path": "public/decks/store.js",
+    "before_file": "tools/site-revisions/deck-avatars-20261228/before/public/decks/store.js",
+    "before_encoding": "raw",
+    "before_sha256": "5c5a4b33d5a915c2232d9f2b0b343952c817b5dfa6a9d1abce06fb7315089895",
+    "after_sha256": "45409c1ccc9c043786b267b8d148b4f8e0b407b355ab92a046b6cc99b257e7ad"
+  },
+  {
+    "path": "tests/card-score-z-50-r04.test.js",
+    "before_file": "tools/site-revisions/deck-avatars-20261228/before/tests/card-score-z-50-r04.test.js",
+    "before_encoding": "raw",
+    "before_sha256": "611dd00ac3f3bae297c077cfe49e00f679419e71cd302b5a6b283f506fe2a293",
+    "after_sha256": "0875e23035a00a914143e474ad4d7d4a0bf46cecadde7975a2437ea0fc2ad79b"
+  },
+  {
+    "path": "public/arena/portraits/bardock.webp",
+    "before_file": "tools/site-revisions/deck-avatars-20261228/before/public/arena/portraits/bardock.webp",
+    "before_encoding": "raw",
+    "before_sha256": "57f467bcd6024c5e54a470603b044dfb90856341ad273cb9c19e12c6dc4b4495",
+    "after_sha256": "b9334c23019d5489050937397684a9f89a876c12c5dae8e2f1c6a04d37e79f4e"
+  },
+  {
+    "path": "public/arena/portraits/future-gohan.webp",
+    "before_file": "tools/site-revisions/deck-avatars-20261228/before/public/arena/portraits/future-gohan.webp",
+    "before_encoding": "raw",
+    "before_sha256": "72ff2b13877c14b2434bcd6d9949fcdba9180f6ed1abd8d48bb2ab9fd085750a",
+    "after_sha256": "788b8ec3f2d3f6e65e4617fbd09a98627d19392862c974234f600e4a685c973f"
+  },
+  {
+    "path": "public/arena/portraits/ginyu-force.webp",
+    "before_file": "tools/site-revisions/deck-avatars-20261228/before/public/arena/portraits/ginyu-force.webp",
+    "before_encoding": "raw",
+    "before_sha256": "d10f3094bd39f5eea2d8cb49c7be52670f7cfae3a7db9fd41f2dd7b7948ce0fd",
+    "after_sha256": "2ee78693b1fe4e0112ed5b836faa98881475ade2540e4bf4885b7c9487490592"
+  },
+  {
+    "path": "public/arena/portraits/lord-slug.webp",
+    "before_file": "tools/site-revisions/deck-avatars-20261228/before/public/arena/portraits/lord-slug.webp",
+    "before_encoding": "raw",
+    "before_sha256": "7bd44b95a25f3621a83f406b3d02fc4ef1431f8e3eed4e5383ef51f14de51b25",
+    "after_sha256": "bfa0fad7327f13f36ee2e6fd487f1df9cf9805ee76443cdda3347d10e8598c2d"
+  },
+  {
+    "path": "public/arena/portraits/bubbles.webp",
+    "before_file": "tools/site-revisions/deck-avatars-20261228/before/public/arena/portraits/bubbles.webp",
+    "before_encoding": "raw",
+    "before_sha256": "1044ea46cd029ff54561d1ceee6ea3011503d24380bdb5e07a12cbdfc3d931c3",
+    "after_sha256": "dbe977abb8998812832cd059e395bfc2ea3d47c09c545b54168286d973b40eff"
+  },
+  {
+    "path": "public/arena/portraits/mighty-mask.webp",
+    "before_file": "tools/site-revisions/deck-avatars-20261228/before/public/arena/portraits/mighty-mask.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ba4e704eed9a13413e91255dfe59e9b92e76a7f416977313f94c4b4e0ac50e28",
+    "after_sha256": "52442a80909c3492970a1b5d571d17f9190a8c9e2cb3315c81b143dcb6b716a7"
+  },
+  {
+    "path": "public/arena/portraits/meta-cooler.webp",
+    "before_file": "tools/site-revisions/deck-avatars-20261228/before/public/arena/portraits/meta-cooler.webp",
+    "before_encoding": "raw",
+    "before_sha256": "401e39aa74aa7bdd4830376bf847b89228526995fd2ab827cc9188448cf023af",
+    "after_sha256": "33fb83de71abe6548a352f9ea48027783f9420caf61abb8836c9ad1e3ff65ac9"
+  }
+]

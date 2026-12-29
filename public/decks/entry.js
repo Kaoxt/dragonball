@@ -2,8 +2,8 @@ const params=new URLSearchParams(location.search);
 const view=params.get('view');
 const accountAction=params.get('deck')||params.get('new')==='1'||params.get('import')==='1';
 if(view==='library'||view==='builder'||(!view&&accountAction)){
-  await import('./decks.js?v=20261228-mp');
+  await import('./decks.js?v=20261228-avatars');
 }else{
-  const {showDirectory}=await import('./directory.js?v=20261225-dragon-qr');
+  const {showDirectory}=await import('./directory.js?v=20261228-avatars');
   showDirectory(params);
 }
