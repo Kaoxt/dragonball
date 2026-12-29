@@ -6,11 +6,13 @@ import {cardTypeLabel} from '../cards/card-types.js';
 import {personalityStackError, samePersonalityCharacter} from '../cards/personality-identity.js';
 import {deckAdditionError, hiTechAllies, isHiTechPersonality, startsInSenseiDeck, assertDeckEligible, assertTokuiRestrictions} from './eligibility.js';
 import {openCardPreview} from './card-preview.js?v=20261226-landscape';
-import {setupDeckImages} from './deck-image.js?v=20261225-dragon-qr';
+import {setupDeckImages} from './deck-image.js?v=20261228-avatars';
 import {catalog} from '../cards/catalog.js';
-import {coverChoices, deckCover, masteryCoverImage, sortedDecks} from './gallery.js?v=20261205-mastery-covers';
-import {parseDeck} from '../game.js';
-import {STORAGE_KEY, createDeck, readDecks, snapshot, count, exportDeck, addCard, selectBacker, removePersonality, removalTarget, deckSize, deckLimit, refreshPersonalityMetadata} from './store.js';
+import {sortedDecks} from './gallery.js?v=20261228-avatars';
+import {deckAvatars} from './avatars.js?v=20261228-avatars';
+import {portrait} from './presentation.js?v=20261228-avatars';
+import {parseDeck} from '../game.js?v=20261228-avatars';
+import {STORAGE_KEY, createDeck, readDecks, snapshot, count, exportDeck, addCard, selectBacker, removePersonality, removalTarget, deckSize, deckLimit, refreshPersonalityMetadata} from './store.js?v=20261228-avatars';
 import {backerOptions, moveToBacker} from './backer-options.js';
 const catalogById = new Map(catalog.map(card => [card.id, card]));
 const $ = id => document.getElementById(id);
@@ -67,19 +69,14 @@ function save(touch=true){
  renderSharing();
  clearTimeout(syncTimer);syncTimer=setTimeout(syncDecks,400);
 }
-function coverArt(container, d){
- const card=deckCover(d,catalogById);
- container.dataset.kind=card?.type==='Mastery'?'mastery':'personality';
- container.replaceChildren();
- if(card){
-  const styleImage=masteryCoverImage(card);
-  const img=node('img');
-  if(styleImage)img.className='mastery-style-cover';
-  img.src=styleImage||cardViewImage(card.image);img.alt='';img.loading='lazy';img.decoding='async';container.append(img);
- }
- else container.append(node('span','Choose an image','cover-placeholder'));
+function coverArt(avatar){
+ const art=node('span',undefined,'deck-cover');
+ art.append(portrait(avatar || {}));
+ if(avatar)art.title=avatar.label;
+ return art;
 }
-function library(){
+function library(focusAvatarId){
+ let focusButton;
  $('gallery-count').textContent=`${data.decks.length} deck${data.decks.length===1?'':'s'}`;
  $('empty-library').hidden=data.decks.length>0;
  $('deck-tiles').replaceChildren(...sortedDecks(data.decks,$('deck-sort').value).map(d=>{
@@ -87,16 +84,26 @@ function library(){
   open.href='/decks/?view=builder&deck='+encodeURIComponent(d.id);
   open.setAttribute('aria-label',`Open ${d.name||'Untitled deck'}`);
   open.onclick=event=>{if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();selectDeck(d);showView('builder');};
-  const art=node('span',undefined,'deck-cover');coverArt(art,d);
+  const {selected,choices}=deckAvatars(d);
   const copy=node('span',undefined,'deck-tile-copy');copy.append(node('strong',d.name||'Untitled deck'));
   const stamp=Date.parse(d.updatedAt||d.createdAt||'');
   if(Number.isFinite(stamp))copy.append(node('span',new Date(stamp).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'}),'deck-date'));
   copy.append(node('span',`${deckSize(d)} card${deckSize(d)===1?'':'s'} · ${d.visibility==='public'?'Public':d.visibility==='unlisted'?'Unlisted':'Private'}`,'deck-tile-meta'));
   if(d.backer)copy.append(node('span','GT Backer · '+d.backer.name,'deck-tile-meta'));
-  open.append(art,copy);
+  open.append(coverArt(selected),copy);
+  tile.append(open);
+  if(choices.length>1){
+   const edit=button('',`Change avatar for ${d.name||'Untitled deck'}`,()=>{selectDeck(d);openCover();},'avatar-edit');
+   edit.title='Change avatar';
+   edit.setAttribute('aria-haspopup','dialog');
+   edit.innerHTML='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4a2.83 2.83 0 0 1 4 4L8 20l-5 1 1-5ZM14 6l4 4"/></svg>';
+   tile.append(edit);
+   if(focusAvatarId===d.id)focusButton=edit;
+  }
   const options=button('⋮',`Options for ${d.name||'Untitled deck'}`,()=>{selectDeck(d);$('tile-actions-title').textContent=d.name||'Untitled deck';$('tile-actions-dialog').showModal();},'deck-tile-options');
-  tile.append(open,options);return tile;
+  tile.append(options);return tile;
  }));
+ focusButton?.focus();
 }
 function closeMenus(){for(const id of ['share-menu','tools-menu'])$(id).open=false;}
 function showView(view,updateURL=true){
@@ -113,20 +120,30 @@ function showView(view,updateURL=true){
 }
 function selectDeck(next){deck=next;renderDeck();renderCounts();}
 function openCover(){
- closeMenus();const choices=coverChoices(deck,catalogById),selected=deckCover(deck,catalogById);
+ closeMenus();
+ const {choices,selected}=deckAvatars(deck);
+ $('cover-title').textContent=choices.length===1?'Deck avatar':'Choose avatar';
  $('cover-empty').hidden=choices.length>0;
- $('cover-options').replaceChildren(...choices.map(card=>{
-  const choice=button('',`Use ${card.name}${card.level?' level '+card.level:''}, ${card.set} #${card.number} as deck image`,()=>{deck.coverCardId=card.id;changed();library();$('cover-dialog').close();},'cover-choice');
-  choice.setAttribute('aria-pressed',String(card.id===selected?.id));
-  const art=node('span',undefined,'deck-cover');coverArt(art,{personalities:[],mastery:card,coverCardId:card.id});
-  choice.append(art,node('strong',card.name),node('span',`${card.level?'Level '+card.level+' · ':''}${card.set} #${card.number}`));return choice;
+ $('cover-note').hidden=!choices.length;
+ $('cover-options').replaceChildren(...choices.map(avatar=>{
+  const choice=button('',`Use ${avatar.label} as deck avatar`,()=>{
+   $('cover-dialog').close();
+   if(avatar.id===selected.id)return;
+   deck.avatarId=avatar.id;
+   delete deck.coverCardId;
+   changed();
+   if(!$('deck-gallery').hidden)library(deck.id);
+  },'cover-choice');
+  choice.setAttribute('aria-pressed',String(avatar.id===selected.id));
+  choice.append(coverArt(avatar),node('strong',avatar.label));
+  return choice;
  }));
  $('cover-dialog').showModal();
 }
 function changed(){
  if(deck.backer){try{gtBackers.validateDeck(deck);}catch{deck.backer=null;message('The Backer was cleared because it no longer matches this Main Personality or style.');}}
  if(!gtBackers.needsBacker(deck)&&deck.personalities.length===6&&!deck.personalities[5])deck.personalities.length=5;
- if(deck.coverCardId&&!coverChoices(deck,catalogById).some(c=>c.id===deck.coverCardId))deck.coverCardId=null;
+ if(deck.avatarId && deckAvatars(deck).selected?.id!==deck.avatarId)delete deck.avatarId;
  save();renderDeck();renderCounts();
 }
 function senseiWarning(){
@@ -326,7 +343,11 @@ function renderBacker(){
  $('gt-backer-note').textContent=deck.backer?'This Backer uses no Life or Sensei Deck slot. Extra copies count normally.':options.length?'Choose one Backer for all GT Hi-Tech levels. It uses no Life or Sensei Deck slot.':'No Backers match this Main Personality and Tokui-Waza.';
 }
 function renderDeck(){
- coverArt($('builder-cover'),deck);
+ const {choices,selected}=deckAvatars(deck);
+ const action=choices.length===1?'View avatar':'Change avatar';
+ $('builder-cover').replaceChildren(coverArt(selected));
+ $('choose-cover').setAttribute('aria-label',selected?action+', '+selected.label:'Choose deck avatar');
+ $('tools-cover').textContent=$('tile-cover').textContent=action;
  renderBacker();
  renderSharing();
  $('deck-name').value=deck.name;$('tokui').value=deck.tokui;

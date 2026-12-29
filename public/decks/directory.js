@@ -1,5 +1,5 @@
-import {qrButton} from './public-qr.js?v=20261225-dragon-qr';
-import {element,link,deckURL,portrait,byline,mastery,comments} from './presentation.js?v=20261224-public';
+import {qrButton} from './public-qr.js?v=20261228-avatars';
+import {element,link,deckURL,portrait,byline,mastery,comments} from './presentation.js?v=20261228-avatars';
 
 function row(deck){
   const item=element('article','pd-row');

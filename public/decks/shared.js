@@ -1,9 +1,10 @@
-import {fetchSharedDeck,qrPanel} from './public-qr.js?v=20261225-dragon-qr';
+import {fetchSharedDeck,qrPanel} from './public-qr.js?v=20261228-avatars';
 import {cardViewImage,thumbnailLayout} from '../cards/card-view.js';
 import {gtBackers} from '../cards/gt-backers.js';
-import {element,link,portrait,byline,comments,deckList,previewLink} from './presentation.js?v=20261228-mp';
+import {element,link,portrait,byline,comments,deckList,previewLink} from './presentation.js?v=20261228-avatars';
 import {cardPath} from '../cards/card-links.js';
-import {deckSize} from './store.js';
+import {deckSize} from './store.js?v=20261228-avatars';
+import {deckAvatars} from './avatars.js?v=20261228-avatars';
 
 const root=document.getElementById('shared-deck');
 const el=(tag,text)=>element(tag,'',text);
@@ -49,7 +50,8 @@ try{
  header.append(title);
  if(info)header.append(comments(info));
  header.append(link('Open deck builder','/decks/?view=builder','pd-new'));
- if(info)header.append(portrait(info));
+ const avatar=info || deckAvatars(deck).selected;
+ if(avatar)header.append(portrait(avatar));
  panel.append(header);
  const size=info?.card_count??deckSize(deck);
  const total=element('div','pd-total','Total ');
