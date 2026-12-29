@@ -53,7 +53,9 @@ test(`continuous mat, brush intro and external scouter at ${viewport.width}px`,a
     await expect(name).toHaveCSS('font-family',/^["']?Teko/);
     await expect(name).toHaveCSS('font-style','normal');
     await expect(name).toHaveCSS('-webkit-text-stroke-width','0px');
-    await expect(name).toHaveCSS('text-shadow','none');
+    const labelShadow=await intro.locator('.matchup-banner > span').nth(i).evaluate(el=>getComputedStyle(el).textShadow);
+    expect(labelShadow).not.toBe('none');
+    await expect(name).toHaveCSS('text-shadow',labelShadow);
     expect(await page.evaluate(()=>document.fonts.check('600 17px Teko'))).toBe(true);
     await expect(name).toHaveCSS('color','rgb(255, 255, 255)');
     expect(await name.evaluate(el=>Math.abs(el.clientHeight-parseFloat(getComputedStyle(el).lineHeight)))).toBeLessThan(1);

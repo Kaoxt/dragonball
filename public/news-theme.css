@@ -636,14 +636,17 @@
   }
   html[data-site-variant=v3] #arena-matchup .character-avatar::before,
   html[data-site-variant=v3] #arena-matchup .character-avatar::after {content:none}
+  html[data-site-variant=v3] #arena-matchup .matchup-banner>:is(strong,span) {
+    color:#fff;text-shadow:0 2px 3px #000;
+  }
   html[data-site-variant=v3] #arena-matchup .matchup-banner>strong {
     grid-area:1/1;align-self:end;justify-self:start;width:max-content;max-width:100%;margin:0;
     font-size:clamp(15px,min(8.5cqw,70cqw / var(--matchup-name-length,1),16cqh),78px);line-height:1;
-    color:#fff;-webkit-text-stroke:0;text-shadow:none;
+    -webkit-text-stroke:0;
   }
   html[data-site-variant=v3] #arena-matchup .matchup-banner>span {
-    grid-area:2/1;align-self:start;justify-self:start;max-width:100%;width:auto;margin:5px 0 0;color:#fff;
-    font-size:clamp(10px,2.7cqw,20px);text-shadow:0 2px 3px #000;
+    grid-area:2/1;align-self:start;justify-self:start;max-width:100%;width:auto;margin:5px 0 0;
+    font-size:clamp(10px,2.7cqw,20px);
   }
   html[data-site-variant=v3] #arena-matchup .matchup-vs {z-index:2}
   html[data-site-variant=v3] #arena-matchup:not(.matchup-coin-phase)::before {
