@@ -16,7 +16,13 @@ for (const width of [390, 1280]) {
       for (const seat of [0, 1]) act(game, seat, {type:'ready'});
       game.phase = 'Planning';
       const zones = game.players[0].zones;
-      zones.removed.push(...zones.deck.splice(-3));
+      // Use ordinary combat cards. A randomly chosen Dragon Ball would go to
+      // the bottom of the Life Deck when moved to the discard pile.
+      for (const id of ['saiyan-006-red-lunge-punch','saiyan-007-red-reverse-punch','frieza-005-red-energy-disk']) {
+        const index = zones.deck.findIndex(card=>card.id===id);
+        if (index < 0) throw Error('Missing pile test card ' + id);
+        zones.removed.push(...zones.deck.splice(index,1));
+      }
       saveArenaSession({kind:'practice', game, seat:0});
     });
     await page.reload();
