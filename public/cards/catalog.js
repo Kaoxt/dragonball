@@ -45246,8 +45246,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/cosmic-anthology-ca24-coolers-surprise-attack.webp?v=8b2be9ab792b",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca24-coolers-surprise-attack.webp?v=32507193784e"
+    "image": "/assets/cards/cosmic-anthology-ca24-coolers-surprise-attack.webp?v=98e87b5ebf78",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca24-coolers-surprise-attack.webp?v=74d26c1567b5"
   },
   {
     "id": "cosmic-anthology-ca25-returning-the-favor",
@@ -46285,8 +46285,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/cosmic-anthology-ca12-turles-the-saiyan-warrior.webp?v=c44571e114d3",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca12-turles-the-saiyan-warrior.webp?v=1ac600e486dc",
+    "image": "/assets/cards/cosmic-anthology-ca12-turles-the-saiyan-warrior.webp?v=fb988d9189c9",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca12-turles-the-saiyan-warrior.webp?v=a5aad79c34fc",
     "level": 3,
     "pur": 3,
     "alignment": "Villain",
@@ -46351,8 +46351,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/cosmic-anthology-ca16-gohans-immense-power.webp?v=54f52ddb2ba4",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca16-gohans-immense-power.webp?v=a600e8f14d6b"
+    "image": "/assets/cards/cosmic-anthology-ca16-gohans-immense-power.webp?v=ffa0eec63bfa",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca16-gohans-immense-power.webp?v=56ad0f148281"
   },
   {
     "id": "cosmic-anthology-ca17-gokus-power-pole",
@@ -46513,8 +46513,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/cosmic-anthology-ca22-knowledge-transfer.webp?v=1ea12daf6704",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca22-knowledge-transfer.webp?v=036808f0bc88"
+    "image": "/assets/cards/cosmic-anthology-ca22-knowledge-transfer.webp?v=1724fda89cf8",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca22-knowledge-transfer.webp?v=3d99dc1551dc"
   },
   {
     "id": "cosmic-anthology-ca23-piccolos-power-blast",
@@ -46535,8 +46535,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/cosmic-anthology-ca23-piccolos-power-blast.webp?v=2e7ee44369f3",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca23-piccolos-power-blast.webp?v=e87460d8cc0a"
+    "image": "/assets/cards/cosmic-anthology-ca23-piccolos-power-blast.webp?v=73fd8abeb3db",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca23-piccolos-power-blast.webp?v=163cb1b24618"
   },
   {
     "id": "cosmic-anthology-ca27-alt-earth-dragon-ball-3",
@@ -46648,8 +46648,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/cosmic-anthology-ca31-gohans-energy-deflection.webp?v=8a7e9c2a199b",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca31-gohans-energy-deflection.webp?v=16bff8a166f2"
+    "image": "/assets/cards/cosmic-anthology-ca31-gohans-energy-deflection.webp?v=ed88d8c097bc",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca31-gohans-energy-deflection.webp?v=44b6e1ee4db5"
   },
   {
     "id": "cosmic-anthology-ca32-makyo-star",
@@ -46692,8 +46692,8 @@ export const catalog = [
     "templateVersion": 3,
     "width": 1060,
     "height": 1484,
-    "image": "/assets/cards/cosmic-anthology-ca33-piccolos-destruction-attack.webp?v=c35b9a70f405",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca33-piccolos-destruction-attack.webp?v=19f46afdf1a4"
+    "image": "/assets/cards/cosmic-anthology-ca33-piccolos-destruction-attack.webp?v=38d128adb381",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca33-piccolos-destruction-attack.webp?v=214bb6862e89"
   },
   {
     "id": "baby-001-metal-mending",
@@ -83977,8 +83977,8 @@ export const catalog = [
     "rarity": "Uncommon",
     "rarityStars": 3,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-165-vegeta-super-saiyan-4.webp?v=0cde5b481b23",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-165-vegeta-super-saiyan-4.webp?v=c4e1b8e20b7e",
+    "image": "/assets/cards/shadow-dragon-165-vegeta-super-saiyan-4.webp?v=1aa1dd7b6a9e",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-165-vegeta-super-saiyan-4.webp?v=9e5d765faa7e",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -85766,8 +85766,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-201-omega-shenron-leader-of-dragons.webp?v=2d7cf03ebe0f",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-201-omega-shenron-leader-of-dragons.webp?v=f5f0dd7cb602",
+    "image": "/assets/cards/shadow-dragon-201-omega-shenron-leader-of-dragons.webp?v=f64c10ee4673",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-201-omega-shenron-leader-of-dragons.webp?v=7db282cf2aaf",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -87312,8 +87312,8 @@ export const catalog = [
     "rarity": "Rare",
     "rarityStars": 5,
     "status": "Ready",
-    "image": "/assets/cards/shadow-dragon-235-vegeta-ss4-king-of-saiyans.webp?v=d284a2d90e7a",
-    "downloadImage": "/assets/cards/downloads/shadow-dragon-235-vegeta-ss4-king-of-saiyans.webp?v=3d6b70855bac",
+    "image": "/assets/cards/shadow-dragon-235-vegeta-ss4-king-of-saiyans.webp?v=a8ef093213df",
+    "downloadImage": "/assets/cards/downloads/shadow-dragon-235-vegeta-ss4-king-of-saiyans.webp?v=f0dd357a045a",
     "width": 1060,
     "height": 1484,
     "templateVersion": 3,
@@ -107183,8 +107183,8 @@ export const catalog = [
     ],
     "crd": "Caterpy is a Celestial Fighter and a Hero.",
     "celestialFighter": true,
-    "image": "/assets/cards/cosmic-anthology-ca15-caterpy-the-tenacious.webp?v=33bc0dadf87b",
-    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca15-caterpy-the-tenacious.webp?v=3d4d89f89671"
+    "image": "/assets/cards/cosmic-anthology-ca15-caterpy-the-tenacious.webp?v=41ad84ba485b",
+    "downloadImage": "/assets/cards/downloads/cosmic-anthology-ca15-caterpy-the-tenacious.webp?v=4c53baaa677c"
   },
   {
     "id": "cosmic-anthology-ca34-blue-style-mastery",

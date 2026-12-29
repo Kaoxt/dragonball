@@ -176,8 +176,15 @@ body.arena-table-page :is(.shared-playmat,#arena-matchup,#arena-results) :is(.ch
 .arena-play-reveal.is-revealing .arena-play-reveal-art img{animation:none}
 .arena-play-reveal.is-revealing .arena-play-reveal-art::after{content:'';position:absolute;inset:2%;border:2px solid #ffb6be;box-shadow:0 0 25px #ff315777;opacity:0;pointer-events:none;animation:card-play-flash .55s ease-out both}
 @keyframes card-play-flash{0%{opacity:0;transform:scale(.82)}35%{opacity:.85}100%{opacity:0;transform:scale(1.12)}}
-/* Character splash intro, using each deck's current Personality. */
+/* Character splash intro, using each deck's selected avatar. */
 #arena-matchup{position:fixed;inset:0;margin:auto;box-sizing:border-box;width:min(850px,100vw);height:min(740px,100dvh)}
+/* The V3 divider tilts by six degrees. End the opponent art at its
+   centerline so a shoulder can't peek through on the player's side. */
+html[data-site-variant=v3] #arena-matchup:not(.matchup-coin-phase) .matchup-opponent {
+ --divider-center:calc(49cqh + clamp(2px,.8cqh,6.5px));
+ --divider-rise:calc(50cqw * tan(6deg));
+ clip-path:polygon(0 0,100% 0,100% calc(var(--divider-center) - var(--divider-rise)),0 calc(var(--divider-center) + var(--divider-rise)));
+}
 .matchup-banner{height:37%;flex-direction:row;flex-wrap:wrap;align-content:center;justify-content:flex-start;column-gap:24px;padding:20px 7%}
 .matchup-banner::before{background:linear-gradient(105deg,#98172a,#e42a41 65%,#831329);transform:rotate(-6deg);inset:0 -3%}
 .matchup-banner::after{background:radial-gradient(#090b10 2px,transparent 2.5px) 0 0/9px 9px,linear-gradient(100deg,#111 25%,#4e182b);transform:rotate(-9deg);inset:2% -4%}

@@ -1,4 +1,4 @@
-import {characterHTML, styleCharacterPortraits} from './arena-character.js?v=20261209-matchup-form';
+import {characterHTML, styleCharacterPortraits} from './arena-character.js?v=20261228-avatars';
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 export function setupMatchResults(imageFor) {

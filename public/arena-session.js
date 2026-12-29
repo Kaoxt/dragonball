@@ -1,5 +1,5 @@
 import {formats} from './arena-formats.js?v=20261228-regional-deck';
-import { ZONES, PHASES } from './game.js?v=20261228-regional-deck';
+import { ZONES, PHASES } from './game.js?v=20261229-match-chat';
 
 const KEY = 'score-arena-session-v1';
 export const validRoom = value => typeof value === 'string' && /^[a-f0-9]{32}$/.test(value);

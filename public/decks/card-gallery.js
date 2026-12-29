@@ -1,6 +1,6 @@
 import {cardViewImage, thumbnailLayout} from '../cards/card-view.js';
 import {gtBackers} from '../cards/gt-backers.js';
-import {element, link, previewLink} from './presentation.js?v=20261228-mp';
+import {element, link, previewLink} from './presentation.js?v=20261228-avatars';
 import {cardPath} from '../cards/card-links.js';
 
 function cardFigure(original, deck) {

@@ -1,6 +1,6 @@
-import {deckList, element} from './decks/presentation.js?v=20261228-mp';
+import {deckList, element} from './decks/presentation.js?v=20261228-avatars';
 import {gallery} from './decks/card-gallery.js';
-import {deckSize} from './decks/store.js';
+import {deckSize} from './decks/store.js?v=20261228-avatars';
 
 const $ = id => document.getElementById(id);
 const clock = new Intl.DateTimeFormat(undefined, {hour:'2-digit', minute:'2-digit'});

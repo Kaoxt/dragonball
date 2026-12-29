@@ -3,7 +3,7 @@ import {gtBackers} from '../../public/cards/gt-backers.js';
 import {assertNoHiTechAllyAdditions, assertNoBannedCards, assertTokuiRestrictions} from '../../public/decks/eligibility.js';
 import {readSession,assertSameOrigin} from './session.js';
 import {IssueError} from './issues.js';
-import {directoryPage, discussion, ownerTopics, syncDiscussions} from './deck-discussions.js';
+import {directoryPage, discussion, normalizeDeckAvatar, ownerTopics, syncDiscussions} from './deck-discussions.js';
 import {API_SECURITY_HEADERS} from './security.js';
 export async function decksRequest(request,env,{backers=gtBackers}={}){
  const db=env.DB,reply=(data,status=200)=>Response.json(data,{status,headers:{...API_SECURITY_HEADERS,'Cache-Control':'no-store'}});
@@ -13,7 +13,7 @@ export async function decksRequest(request,env,{backers=gtBackers}={}){
   if(request.method==='GET'&&share){
    const row=db.prepare('SELECT data FROM public_decks WHERE share_id=?').bind(share).first();
    if(!row)throw new IssueError('This deck is private or no longer available.',404);
-   return reply({deck:{...JSON.parse(row.data),discussion:discussion(db,{share})}});
+   return reply({deck:{...normalizeDeckAvatar(JSON.parse(row.data)),discussion:discussion(db,{share})}});
   }
   const sharesFor=id=>Object.fromEntries(db.prepare('SELECT deck_id,share_id FROM public_decks WHERE user_id=?').bind(id).all().results.map(r=>[r.deck_id,r.share_id]));
   const user=await readSession(request,env);if(!user)throw new IssueError('Log in to create and save decks.',401);
@@ -22,7 +22,10 @@ export async function decksRequest(request,env,{backers=gtBackers}={}){
    const row=db.prepare('SELECT data,version FROM account_decks WHERE user_id=?').bind(user.id).first();
    const data=row?JSON.parse(row.data):{decks:[],active:null},topics=ownerTopics(db,user.id);
    // Before the directory, share links were the only audience promised.
-   for(const deck of data.decks)if(deck.visibility==='public'&&!Object.hasOwn(topics,deck.id))deck.visibility='unlisted';
+   for(const deck of data.decks){
+    normalizeDeckAvatar(deck);
+    if(deck.visibility==='public'&&!Object.hasOwn(topics,deck.id))deck.visibility='unlisted';
+   }
    return reply({shares:sharesFor(user.id),topics,userId:user.id,version:row?.version||0,data});
   }
   if(request.method!=='POST')throw new IssueError('Method not allowed.',405);
@@ -42,6 +45,7 @@ export async function decksRequest(request,env,{backers=gtBackers}={}){
    if(d.advancement!==undefined&&!['anger','discard'].includes(d.advancement))throw new IssueError('Invalid advancement method.');
    if(d.visibility!==undefined&&!['private','unlisted','public'].includes(d.visibility))throw new IssueError('Invalid deck visibility.');
    d.visibility=d.visibility||'private';
+   normalizeDeckAvatar(d);
    try {
     if(d.personalities.length===6&&!backers.supportsSixthLevel(d))throw new Error('Six levels require a GT Main Personality stack.');
     const backer=backers.validateDeck(d);
