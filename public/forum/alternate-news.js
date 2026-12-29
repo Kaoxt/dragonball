@@ -126,11 +126,17 @@ export function renderNewsArticle(root, article, {rich, date, esc, back, release
       first.remove();
       if (body.firstElementChild?.matches('br')) body.firstElementChild.remove();
     }
-    if (hasLead && article.id !== 4) {
-      leadLink.replaceChildren(hero);
-      cover.append(leadLink);
-    } else cover.append(hero);
+    if (hasLead && article.id !== 4) cover.classList.add('forum-post-image');
+    cover.append(hero);
     body.before(cover);
+  }
+  // The shared forum renderer links uploads to their files. Article images
+  // keep the same layout without giving taps a navigation target.
+  for (const link of body.querySelectorAll('a.forum-post-image')) {
+    const image = document.createElement('span');
+    image.className = 'forum-post-image';
+    image.append(...link.childNodes);
+    link.replaceWith(image);
   }
   root.replaceChildren(template.content);
   const title = root.querySelector('#story-title');
