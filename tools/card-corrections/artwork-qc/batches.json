@@ -713,5 +713,18 @@
       "verification.json": "9bfc0066e18169a465a1aaa3e724e2f0df46d45dc27d7f0f9fb76479b5195bca",
       "repairs.json": "ff21ad59e858214eb76dc8a1b1e03daaeafaaf1d845f8cb0174c6bc49dbdf9a1"
     }
+  },
+  {
+    "batch": "FILM-AND-FAREWELL-2-R02",
+    "sourceCommit": "20f5ce4e144877fe5f033a8122078a906707ed45",
+    "cards": 2,
+    "repairs": 2,
+    "exports": 4,
+    "files": {
+      "catalog-edits.json": "b58854f4e8a7875903748a731c3d00ba1484b5aad1c36428c2ae9a105ae0851e",
+      "integration-files.json": "beea2bf762d79036080d8bc4455b0407c12c9eb8f837e92babee42fdd9c4eef6",
+      "verification.json": "c583b73db02f56492d588d82c7b1d7b731b6222dff0d9c38a75c58dc21912c7f",
+      "repairs.json": "26dbe754512c8719e67475dff3130f3a9bb76031dbb1cb67f9a741782ba562cb"
+    }
   }
 ]

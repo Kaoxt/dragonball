@@ -1,0 +1,122 @@
+[
+  {
+    "index": 1433,
+    "id": "movie7-m19-straining-spirit-bomb-move",
+    "path": "public/assets/cards/movie7-m19-straining-spirit-bomb-move.webp",
+    "field": "image",
+    "source": "ea14d2b5e4f8304a05f710b76b8df98ba2857546a729a90284d7a0a6cede5854",
+    "final": "950caf220551cff5602b15b5f66f41c919c7813f9229027db7757029c60cf810",
+    "changedPixels": 728964,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 728964,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1358814,
+    "originalRGBA": "682d19f3e82a9e9461e00db9bbcffa90860b754eb2933f9db234b810ac716589",
+    "correctedRGBA": "a2187bd50834ae39b55d9312090bec6178f0843e48d4f1718c058bab006617b1",
+    "patch": "patches/1433-image.png",
+    "patchOrigin": [
+      14,
+      146
+    ],
+    "patchSHA256": "8978b8fa5cffb9d4bc60f774036bc156b5ce00beee2505d2a433e4f05d9263cd",
+    "changedBounds": [
+      14,
+      146,
+      1047,
+      852
+    ]
+  },
+  {
+    "index": 1433,
+    "id": "movie7-m19-straining-spirit-bomb-move",
+    "path": "public/assets/cards/downloads/movie7-m19-straining-spirit-bomb-move.webp",
+    "field": "downloadImage",
+    "source": "a2080d7c4408534e512f430f60cf23021ad8a0ea4b560dad99301ecd8dba954f",
+    "final": "c2461c07317bb9b1eae9ad917d2f821280b9cbd96240b664b690e14144bdbbd4",
+    "changedPixels": 2910972,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2910972,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 4100880,
+    "originalRGBA": "248404b154450442ae83244965246ce5d81ddee57403d4a8250e4bdb39add254",
+    "correctedRGBA": "8decc60e45b81baa21b927a2397ba40dd3d39513ea39c02bff83a0ca80d00807",
+    "patch": "patches/1433-downloadImage.png",
+    "patchOrigin": [
+      29,
+      292
+    ],
+    "patchSHA256": "a4a3ce49ad3449a354ff1c7adcd65a5801e142c7f4ee1069dc52a91f924b7b4f",
+    "changedBounds": [
+      29,
+      292,
+      2093,
+      1703
+    ]
+  },
+  {
+    "index": 3497,
+    "id": "scoring-zone-sz3-champion-drill",
+    "path": "public/assets/cards/scoring-zone-sz3-champion-drill.webp",
+    "field": "image",
+    "source": "673ce190c67538da94e83c9af31f9fbf7162f8e55ed472a94e9cdb5f2fbb2a9d",
+    "final": "a5fefbab080caaea97077b81e3287827c4281fc82d9d837640b80177ce1db8c4",
+    "changedPixels": 728964,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 728964,
+    "size": [
+      1060,
+      1484
+    ],
+    "bytes": 1702704,
+    "originalRGBA": "e2ef267d005a19c4cf8034d7bd29b652c9cabe4e7d66951fa8aecb5df992e592",
+    "correctedRGBA": "25d8a03c4df5c24b304ec3f823f3c560a53c2a7edcbd68a8f59ba9a34434d405",
+    "patch": "patches/3497-image.png",
+    "patchOrigin": [
+      14,
+      146
+    ],
+    "patchSHA256": "5ed27b2016a137a72dc42a0fe929ebe12394a47ba4e3fede09b61c9119990662",
+    "changedBounds": [
+      14,
+      146,
+      1047,
+      852
+    ]
+  },
+  {
+    "index": 3497,
+    "id": "scoring-zone-sz3-champion-drill",
+    "path": "public/assets/cards/downloads/scoring-zone-sz3-champion-drill.webp",
+    "field": "downloadImage",
+    "source": "27866ca5e42278ddaaed8b3db2e88f76a37da1683b5f8669b90aa69cd7e5b2ba",
+    "final": "c136b07d43b6bdb3b6afa2130287e49d411e146411517ec3404dcfabf3d96ec1",
+    "changedPixels": 2910970,
+    "outsideMaskChangedPixels": 0,
+    "maskPixels": 2910970,
+    "size": [
+      2120,
+      2968
+    ],
+    "bytes": 5967418,
+    "originalRGBA": "fe6f60c2749f0e1488d68caf203e35b3a8d05cb48d36363d3e021ad252ba38b8",
+    "correctedRGBA": "21a3e137295aa82e5329c8664b6d936ac1cf76d1fccce5af3af32a3fe5ecc5e6",
+    "patch": "patches/3497-downloadImage.png",
+    "patchOrigin": [
+      29,
+      292
+    ],
+    "patchSHA256": "0024b814a6c7192e944c17f245ce7ac5b4df72b1217f92a8af7e55e65e10c1fc",
+    "changedBounds": [
+      29,
+      292,
+      2093,
+      1703
+    ]
+  }
+]
