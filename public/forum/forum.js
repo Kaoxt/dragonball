@@ -146,7 +146,8 @@
   function roleBadge(member,{staffOnly=false}={}) {
     const name = Object.hasOwn(badgeWidths, member.member_group) ? member.member_group : 'Member';
     if(staffOnly && name==='Member')return '';
-    return `<img class="forum-role-badge" src="/assets/news/forum-badges/${name.toLowerCase()}.webp?v=20261221-clean" alt="${name}" width="${badgeWidths[name]}" height="138">`;
+    const revision = name === 'Administrator' ? '20261229-teko' : '20261221-clean';
+    return `<img class="forum-role-badge" src="/assets/news/forum-badges/${name.toLowerCase()}.webp?v=${revision}" alt="${name}" width="${badgeWidths[name]}" height="138">`;
   }
   const postHtml=(post,d,kind)=>`<article class="forum-post" id="${kind}-${post.id}"><header class="forum-post-bar"><a class="forum-post-bar-author" href="/forums/#member/${encodeURIComponent(post.member_id)}">${esc(post.author)}</a><div class="forum-post-meta"><span class="forum-post-date">${topicDate(post.created_at,'Posted ')}</span>${kind==='reply'&&post.hidden?'<span class="issue-badge">Hidden</span>':''}${postActions(post,d,kind)}</div></header><aside class="forum-post-author">${author(post,{avatarOnly:true})}<div class="forum-author-stats" data-author-stats="${esc(post.member_id)}">${stat('posts',post.post_count,'posts')}<span data-author-likes>${stat('likes',post.likes_received,'likes received')}</span></div>${roleBadge(post,{staffOnly:true})}</aside><div class="forum-post-main">${kind==='topic'?`${d.isAdmin?`<section id="topic-management" class="forum-management" hidden><h3>Manage discussion</h3><form id="moderate-topic" class="issue-form"><label>Category<select name="categoryId">${options(d.categories,post.category_id)}</select></label><div class="forum-controls">${['pinned','locked','hidden'].map(k=>`<label><input type="checkbox" name="${k}" ${post[k]?'checked':''}>${k[0].toUpperCase()+k.slice(1)}</label>`).join('')}</div>${status}<button class="forum-management-save">Save changes</button></form></section>`:''}`:''}<div class="forum-rich">${rich(post.body)}</div>${kind==='topic'?`<div data-release-link>${releaseLink(post)}</div>`:''}<div data-edited-note>${editedNote(post,kind)}</div>${socialFooter(post,d,kind)}</div></article>`;
   const postUrl=(kind,id,topicId)=>location.origin+'/forums/topic/'+topicId+(kind==='reply'?'?reply='+id:'');
@@ -562,8 +563,9 @@
       view.href='/decks/shared.html?id='+encodeURIComponent(t.deck.share_id);
       view.textContent='View deck';
       view.className='deck-text-link';
+      if(t.deck.format)body.append(' · '+t.deck.format);
       body.append(' · ',view);
-      import('/decks/presentation.js?v=20261228-mp').then(async({forumDeck})=>{
+      import('/decks/presentation.js?v=20261228-formats').then(async({forumDeck})=>{
         await window.DragonSession?.ready;
         if(body.isConnected)body.replaceChildren(forumDeck(t.deck));
       }).catch(()=>{}); // The plain link still works if the enhanced list cannot load.

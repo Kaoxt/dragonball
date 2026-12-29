@@ -9,6 +9,7 @@ import {openCardPreview} from './card-preview.js?v=20261226-landscape';
 import {setupDeckImages} from './deck-image.js?v=20261228-avatars';
 import {catalog} from '../cards/catalog.js';
 import {sortedDecks} from './gallery.js?v=20261228-avatars';
+import {deckFormatLabel} from './format.js';
 import {deckAvatars} from './avatars.js?v=20261228-avatars';
 import {portrait} from './presentation.js?v=20261228-avatars';
 import {parseDeck} from '../game.js?v=20261228-avatars';
@@ -88,7 +89,9 @@ function library(focusAvatarId){
   const copy=node('span',undefined,'deck-tile-copy');copy.append(node('strong',d.name||'Untitled deck'));
   const stamp=Date.parse(d.updatedAt||d.createdAt||'');
   if(Number.isFinite(stamp))copy.append(node('span',new Date(stamp).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'}),'deck-date'));
-  copy.append(node('span',`${deckSize(d)} card${deckSize(d)===1?'':'s'} · ${d.visibility==='public'?'Public':d.visibility==='unlisted'?'Unlisted':'Private'}`,'deck-tile-meta'));
+  const size=deckSize(d),visibility=d.visibility==='public'?'Public':d.visibility==='unlisted'?'Unlisted':'Private';
+  const meta=[size+(size===1?' card':' cards'),deckFormatLabel(d),visibility];
+  copy.append(node('span',meta.filter(Boolean).join(' · '),'deck-tile-meta'));
   if(d.backer)copy.append(node('span','GT Backer · '+d.backer.name,'deck-tile-meta'));
   open.append(coverArt(selected),copy);
   tile.append(open);
