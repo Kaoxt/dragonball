@@ -19,6 +19,7 @@ import * as personalityIdentity from '../public/cards/personality-identity.js';
 import * as store from '../public/decks/store.js';
 import * as backerOptions from '../public/decks/backer-options.js';
 import * as gallery from '../public/decks/gallery.js';
+import {deckFormatLabel} from '../public/decks/format.js';
 import {deckAvatars} from '../public/decks/avatars.js';
 
 const source=readFileSync(new URL('../public/decks/decks.js',import.meta.url),'utf8').replace(/^import .*\n/gm,'').replace("await initialize().catch(()=>showAccess('Unable to load your account decks. Please try again.'));",'await initialize();');
@@ -51,7 +52,7 @@ async function builder(deck=store.createDeck()){
   querySelector:selector=>selector==='.builder-layout'?layout:note,
   querySelectorAll:selector=>selector.startsWith('.')?all().filter(el=>el.className?.split(' ').includes(selector.slice(1))):[]};
  const data={active:deck.id,decks:[deck]};
- const context=vm.createContext({...gatefolds,renderGatefoldDetail,renderPersonalityRules,...store,...backerOptions,...eligibility,...personalityIdentity,...gallery,deckAvatars,portrait:avatar=>Object.assign(new Element('img'),{src:avatar.portrait}),catalog,cardViewImage,isLandscapeCard,thumbnailLayout,cardTypeLabel,gtBackers,document,navigator:{},history:{pushState(){}},
+ const context=vm.createContext({...gatefolds,renderGatefoldDetail,renderPersonalityRules,...store,...backerOptions,...eligibility,...personalityIdentity,...gallery,deckFormatLabel,deckAvatars,portrait:avatar=>Object.assign(new Element('img'),{src:avatar.portrait}),catalog,cardViewImage,isLandscapeCard,thumbnailLayout,cardTypeLabel,gtBackers,document,navigator:{},history:{pushState(){}},
   window:{addEventListener(){},scrollTo(){}},localStorage:{getItem(){return null;}},
   location:{pathname:'/decks/',search:''},URLSearchParams,structuredClone,
   Option:class{constructor(text,value){this.text=text;this.value=value;}},
@@ -223,6 +224,31 @@ test('builder persists an avatar with its deck and clears it when the last MP is
  elements['choose-cover'].click();
  assert.equal(elements['cover-empty'].hidden,false);
  assert.equal(elements['cover-options'].children.length,0);
+});
+
+test('deck format uses printed IDs in every zone, including older decks without a format',()=>{
+ const deck=store.createDeck();
+ const z={id:'saiyan-158-goku',game:'Dragon Ball GT'};
+ const gt={id:'baby-015-black-combat-defense',game:'Dragon Ball Z'};
+ assert.equal(deckFormatLabel(deck),'');
+ deck.cards=[gt];
+ assert.equal(deckFormatLabel(deck),'Focused GT');
+ deck.cards=[z];
+ assert.equal(deckFormatLabel({...deck,format:'Focused GT'}),'Focused Z');
+ assert.equal(deckFormatLabel({...deck,advancement:'discard'}),'Expanded');
+ for(const slot of ['mastery','sensei','backer','personalities','senseiDeck']){
+  const value=['personalities','senseiDeck'].includes(slot)?[gt]:gt;
+  assert.equal(deckFormatLabel({...deck,[slot]:value}),'Expanded',slot);
+ }
+ deck.cards=[{id:'super-17-op32-terrible-torture-tour'}];
+ assert.equal(deckFormatLabel(deck),'Expanded');
+ deck.cards=[{id:'baby-172-sugoro-shapeshifter'}];
+ assert.equal(deckFormatLabel(deck),'Focused GT');
+ deck.cards.push(z);
+ assert.equal(deckFormatLabel(deck),'','Focused-only card in a mixed list');
+ for(const id of ['unknown','tuff-enuff-tf1-black-smackdown']){
+  assert.equal(deckFormatLabel({...deck,cards:[z,{id}]}),'');
+ }
 });
 
 test('all catalog Masteries resolve to a shared cover for their style',()=>{

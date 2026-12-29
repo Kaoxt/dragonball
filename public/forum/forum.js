@@ -562,8 +562,9 @@
       view.href='/decks/shared.html?id='+encodeURIComponent(t.deck.share_id);
       view.textContent='View deck';
       view.className='deck-text-link';
+      if(t.deck.format)body.append(' · '+t.deck.format);
       body.append(' · ',view);
-      import('/decks/presentation.js?v=20261228-mp').then(async({forumDeck})=>{
+      import('/decks/presentation.js?v=20261228-formats').then(async({forumDeck})=>{
         await window.DragonSession?.ready;
         if(body.isConnected)body.replaceChildren(forumDeck(t.deck));
       }).catch(()=>{}); // The plain link still works if the enhanced list cannot load.

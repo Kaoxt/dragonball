@@ -1387,10 +1387,13 @@ test('public directory binds one discussion per owner, counts visible replies, a
  assert.equal(post.category_id,2);
  assert.equal(post.deck.personalities[0].name,'Goku');
  assert.equal(post.deck.share_id,a.shares.deck);
+ assert.equal(post.deck.format,'Focused Z');
+ assert.equal((await list('&q=alice'))[0].format,'Focused Z');
  assert.equal(post.can_edit,false);
  assert.equal((await f.forum('alice',{action:'topicEdit',id,title:'Hijack post',body:'Changed body'})).status,403);
  assert.equal((await f.forum('bobby',{action:'reply',id,body:'How does it play?'})).status,201);
  deck.name='Renamed by Alice';
+ deck.cards=[{id:'baby-015-black-combat-defense',name:'Legacy card',qty:1}];
  const update=await save('alice',[deck]);
  assert.equal(update.topics.deck,id);
  assert.equal(update.shares.deck,a.shares.deck);
@@ -1399,7 +1402,12 @@ test('public directory binds one discussion per owner, counts visible replies, a
  assert.equal(rows.length,2);
  assert.equal(rows[0].comments,1);
  assert.equal(rows[0].topic_id,id);
- assert.equal((await call(null,'?share='+a.shares.deck)).deck.discussion.comments,1);
+ assert.equal(rows[0].format,'Expanded');
+ assert.equal(Object.hasOwn(rows[0],'data'),false);
+ assert.equal((await topic()).data.topic.deck.format,'Expanded');
+ const shared=(await call(null,'?share='+a.shares.deck)).deck;
+ assert.equal(shared.discussion.comments,1);
+ assert.equal(shared.discussion.format,'Expanded');
  f.env.DB.prepare('UPDATE forum_replies SET hidden=1 WHERE topic_id=?').bind(id).run();
  assert.equal((await list('&q=Renamed'))[0].comments,0);
  deck.visibility='private';
@@ -1569,6 +1577,8 @@ test('official OCG decks publish once with independent shares, PNG codes and dis
   if(info.character==='goku')assert.equal(info.mastery.name,'Black Energetic Mastery');
   const {deck}=await get('share='+info.share_id);
   assert.equal(deck.discussion.topic_id,info.topic_id);
+  assert.equal(info.format,info.title==='Saiyan Gohan'?'Focused Z':'Expanded');
+  assert.equal(deck.discussion.format,info.format);
   assert.equal(deck.name,info.title);
   assert.equal(deckSize(deck),info.card_count);
   assert.deepEqual(parseDeck(exportDeck(deck)).warnings,[]);
@@ -1578,6 +1588,7 @@ test('official OCG decks publish once with independent shares, PNG codes and dis
   const {data}=await f.forum(null,null,{view:'topic',id:info.topic_id});
   assert.equal(data.topic.author,info.author);
   assert.equal(data.topic.deck.share_id,info.share_id);
+  assert.equal(data.topic.deck.format,info.format);
  }
  db.prepare('UPDATE forum_topics SET hidden=1 WHERE id=?').bind(decks[0].topic_id).run();
  assert.equal(publishOfficialDecks(db),false);

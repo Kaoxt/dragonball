@@ -4,7 +4,9 @@ import {element,link,deckURL,portrait,byline,mastery,comments} from './presentat
 function row(deck){
   const item=element('article','pd-row');
   const info=element('div','pd-title');
-  info.append(link(deck.title,deckURL(deck.share_id),'pd-open'),byline(deck));
+  const meta=byline(deck);
+  if(deck.format)meta.append(' · '+deck.format);
+  info.append(link(deck.title,deckURL(deck.share_id),'pd-open'),meta);
   item.append(info,mastery(deck),element('span','pd-count',deck.card_count),comments(deck),qrButton(deck),portrait(deck));
   return item;
 }
