@@ -354,7 +354,7 @@
     "before_file": "tools/card-corrections/artwork-qc/batches/A/before/public/cards/catalog.js.gz",
     "before_encoding": "gzip",
     "before_sha256": "c0c2b1539dce77f29b8d0137a06752277f9c4a6732e6a57eb8d960e88629e6ce",
-    "after_sha256": "a7e1bfd06bc4ea2714133807b7b89e8f7080731a3b75c992fb77741cdc567bd2"
+    "after_sha256": "5735c516ce2650beaf7323a7b04d8a25068dac48479091f0132c738ccfce888f"
   },
   {
     "path": "public/ultra-rare-profiles.js",
@@ -12800,14 +12800,14 @@
     "before_file": "tools/card-corrections/artwork-qc/batches/AK/before/public/assets/cards/downloads/scoring-zone-sz3-champion-drill.webp",
     "before_encoding": "raw",
     "before_sha256": "71c23a9274a05be3b4123707a64b6cfc0b2275ce7adc0659036c6ff15a4cb784",
-    "after_sha256": "27866ca5e42278ddaaed8b3db2e88f76a37da1683b5f8669b90aa69cd7e5b2ba"
+    "after_sha256": "c136b07d43b6bdb3b6afa2130287e49d411e146411517ec3404dcfabf3d96ec1"
   },
   {
     "path": "public/assets/cards/scoring-zone-sz3-champion-drill.webp",
     "before_file": "tools/card-corrections/artwork-qc/batches/AK/before/public/assets/cards/scoring-zone-sz3-champion-drill.webp",
     "before_encoding": "raw",
     "before_sha256": "957859996c9ca7329a36230bf04cb8bbfbd8b21d3599bb2d58664c5c7a63250c",
-    "after_sha256": "673ce190c67538da94e83c9af31f9fbf7162f8e55ed472a94e9cdb5f2fbb2a9d"
+    "after_sha256": "a5fefbab080caaea97077b81e3287827c4281fc82d9d837640b80177ce1db8c4"
   },
   {
     "path": "public/assets/cards/downloads/scoring-zone-sz4-champion-belt.webp",
@@ -17232,5 +17232,19 @@
     "before_encoding": "raw",
     "before_sha256": "16bff8a166f2b5bb0f5576353391a1cb3193f27d0f977285a760ca3d021481a4",
     "after_sha256": "44b6e1ee4db55b6b9175ed3a57de6f4695935b108df092c7681aec7ea8725264"
+  },
+  {
+    "path": "public/assets/cards/movie7-m19-straining-spirit-bomb-move.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/FILM-AND-FAREWELL-2-R02/before/public/assets/cards/movie7-m19-straining-spirit-bomb-move.webp",
+    "before_encoding": "raw",
+    "before_sha256": "ea14d2b5e4f8304a05f710b76b8df98ba2857546a729a90284d7a0a6cede5854",
+    "after_sha256": "950caf220551cff5602b15b5f66f41c919c7813f9229027db7757029c60cf810"
+  },
+  {
+    "path": "public/assets/cards/downloads/movie7-m19-straining-spirit-bomb-move.webp",
+    "before_file": "tools/card-corrections/artwork-qc/batches/FILM-AND-FAREWELL-2-R02/before/public/assets/cards/downloads/movie7-m19-straining-spirit-bomb-move.webp",
+    "before_encoding": "raw",
+    "before_sha256": "a2080d7c4408534e512f430f60cf23021ad8a0ea4b560dad99301ecd8dba954f",
+    "after_sha256": "c2461c07317bb9b1eae9ad917d2f821280b9cbd96240b664b690e14144bdbbd4"
   }
 ]

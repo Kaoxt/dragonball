@@ -51,7 +51,7 @@ for(const width of [390,1280])test(`public directory only shows a QR code after 
  await page.setViewportSize({width,height:844});
  const decks=sample().decks.slice(0,2).map(deck=>({...deck,visibility:'public'}));
  const rows=decks.map((deck,i)=>({
-  share_id:'share-'+i,title:deck.name,author:'Dragon Ball OCG',created_at:'2026-12-24T12:00:00Z',
+  share_id:'share-'+i,title:deck.name,format:'Focused Z',author:'Dragon Ball OCG',created_at:'2026-12-24T12:00:00Z',
   style:deck.mastery?mastery.style:'Non-Tokui-Waza',mastery:deck.mastery?mastery:null,card_count:deck.mastery?2:1,comments:0,topic_id:i+1
  }));
  const unexpected=[];
@@ -71,6 +71,7 @@ for(const width of [390,1280])test(`public directory only shows a QR code after 
  await expect(list).toHaveCount(decks.length);
  await expect(gallery.locator('.pd-head span')).toHaveText(['Deck','Mastery','Cards','Discussion','Main Personality']);
  await expect(gallery.getByRole('button',{name:/QR code/i})).toHaveCount(0);
+ await expect(page.locator('.pd-row .pd-by').first()).toContainText(' · Focused Z');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  for(const index of [1,0]){
   const row=list.nth(index);
@@ -116,6 +117,7 @@ for(const width of [360,390,768,1280])test(`deck gallery and builder persist ava
  const state=await account(page);
  await page.goto('/decks/?view=library');
  await expect(page.locator('.deck-tile')).toHaveCount(3);
+ await expect(page.locator('.deck-tile-meta').filter({hasText:'2 cards · Focused Z · Private'})).toHaveCount(1);
  const choices=portraitChoices(goku);
  const base=choices[0],ssj=choices.find(c=>c.id==='goku-ssj-z'),ssj4=choices.find(c=>c.id==='goku-ssj4-gt');
  const tile=page.getByRole('link',{name:'Open Goku • Red Mastery',exact:true});
@@ -415,6 +417,18 @@ test('deck advancement saves per deck and travels from Deck Builder into an Aren
  expect(players.map(player=>player.advancement)).toEqual(['discard','anger']);
 });
 
+test('forum deck puts the format beside the count and preserves the share link',async({page})=>{
+ await account(page);
+ await page.goto('/decks/?view=library');
+ const meta=await page.evaluate(async()=>{
+  const {forumDeck}=await import('/decks/presentation.js');
+  const post=forumDeck({title:'Broly',style:'Saiyan',card_count:85,format:'Focused Z',
+   share_id:'example',personalities:[],cards:[],senseiDeck:[]});
+  return [post.querySelector('.pd-title small').textContent,post.querySelector('.pd-intro a').getAttribute('href')];
+ });
+ expect(meta).toEqual(['Saiyan · 85 cards · Focused Z','/decks/shared.html?id=example']);
+});
+
 for(const width of [360,1280])test(`listed deck keeps its compact QR below the cards and expanded gallery at ${width}px`,async({page})=>{
  await page.setViewportSize({width,height:844});
  const deck=sample().decks[0];
@@ -427,6 +441,7 @@ for(const width of [360,1280])test(`listed deck keeps its compact QR below the c
  await page.goto('/decks/shared.html?id=listed');
  await expect(page.locator('.pd-summary')).toHaveCount(0);
  await expect(page.getByRole('button',{name:'Copy link'})).toHaveCount(0);
+ await expect(page.locator('.pd-title small')).toHaveText('2 cards · Focused Z');
  await expect(page.locator('.pd-intro + .pd-list + .pd-total')).toHaveText('Total 2 cards');
  const qr=page.locator('.pd-total + .pd-grid + .pd-export:last-child img');
  await expect(qr).toBeVisible();

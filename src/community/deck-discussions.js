@@ -1,6 +1,7 @@
 import {catalog} from '../../public/cards/catalog.js';
 import {isPersonality} from '../../public/cards/card-types.js';
 import {deckSize} from '../../public/decks/store.js';
+import {deckFormatLabel} from '../../public/decks/format.js';
 import {deckPalette} from '../../public/decks/avatars.js';
 import {portraitCharacter, portraitUrl, validPortraitId} from '../../public/arena-portraits.js';
 import {IssueError} from './issues.js';
@@ -98,17 +99,15 @@ const author="COALESCE(NULLIF(a.display_name,''),m.author)";
 // Earlier listings preferred level 3, which can disagree with the first MP
 // for mixed Kid Trunks stacks. Respect those earlier slots without a resave.
 // The saved Tokui-Waza may also differ from the Mastery used for filtering.
-const columns=`p.share_id,t.id AS topic_id,t.title,t.created_at,d.style,d.card_count,d.mastery,
-  COALESCE(json_extract(p.data,'$.personalities[0].id'),json_extract(p.data,'$.personalities[1].id'),d.personality) AS personality,
-  json_extract(p.data,'$.tokui') AS tokui, json_extract(p.data,'$.avatarId') AS avatarId,
+const columns=`p.share_id,t.id AS topic_id,t.title,t.created_at,d.style,d.card_count,d.mastery,d.personality,
   ${author} AS author,(SELECT COUNT(*) FROM forum_replies r WHERE r.topic_id=t.id AND r.hidden=0) AS comments`;
 
-function describe(row) {
-  const {personality,mastery,tokui,avatarId,...info}=row;
-  const card=byId.get(personality), character=portraitCharacter(card);
+function describe({personality,mastery,...info},deck) {
+  const {personalities,tokui,avatarId}=deck;
+  const card=byId.get(personalities[0]?.id ?? personalities[1]?.id ?? personality), character=portraitCharacter(card);
   const style=byId.get(mastery);
   const colors=deckPalette(tokui,character);
-  return {...info,portrait:portraitUrl(character,avatarId),hdPortrait:portraitUrl(character,avatarId,{hd:true}),character,colors,
+  return {...info,format:deckFormatLabel(deck),portrait:portraitUrl(character,avatarId),hdPortrait:portraitUrl(character,avatarId,{hd:true}),character,colors,
     mastery:style ? {name:style.name,set:style.set,style:style.style,type:style.type}:null};
 }
 
@@ -120,9 +119,11 @@ export function directoryPage(db,params) {
   const args=[];
   if(style){from+=' AND d.style=?';args.push(style);}
   if(term){from+=` AND (instr(lower(t.title),lower(?)) OR instr(lower(${author}),lower(?)))`;args.push(term,term);}
-  const rows=db.prepare(`SELECT ${columns} ${from} ORDER BY ${order} LIMIT ? OFFSET ?`)
+  const rows=db.prepare(`SELECT ${columns},p.data ${from} ORDER BY ${order} LIMIT ? OFFSET ?`)
     .bind(...args,pageSize+1,(page-1)*pageSize).all().results;
-  return {decks:rows.slice(0,pageSize).map(describe),page,hasMore:rows.length>pageSize};
+  // Derive the label on read so old posts and later edits need no migration.
+  const decks=rows.slice(0,pageSize).map(({data,...info})=>describe(info,JSON.parse(data)));
+  return {decks,page,hasMore:rows.length>pageSize};
 }
 
 // Only a live, visible listing can populate an opening post. Send a bounded
@@ -139,6 +140,6 @@ export function discussion(db, {topic,share}) {
     const {name,set,number,type,level}=current;
     return {name,set,number,type,level:isPersonality(current)?level:null,qty:value.qty||1};
   };
-  return {...describe(info),personalities:deck.personalities.filter(Boolean).map(card),masteryCard:card(deck.mastery),
+  return {...describe(info,deck),personalities:deck.personalities.filter(Boolean).map(card),masteryCard:card(deck.mastery),
     sensei:card(deck.sensei),backer:card(deck.backer),cards:deck.cards.map(card),senseiDeck:deck.senseiDeck.map(card)};
 }

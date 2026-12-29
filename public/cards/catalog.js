@@ -28807,8 +28807,8 @@ export const catalog = [
     "rules": "Limit 1 per deck. Endurance 3. Goku only. Energy attack costing 5 stages. DAMAGE: 12 life cards. Discard all Setups/Drills. Pass this Combat. If stopped: MP to 0; your Allies cannot control this Combat. Banish after use.",
     "templateVersion": 3,
     "crd": "No card-specific correction found in the supplied Expanded CRD. General energy default: cost 2 stages and 4 life cards when omitted. Non-Combat includes Setups and Drills.",
-    "image": "/assets/cards/movie7-m19-straining-spirit-bomb-move.webp?v=ea14d2b5e4f8",
-    "downloadImage": "/assets/cards/downloads/movie7-m19-straining-spirit-bomb-move.webp?v=a2080d7c4408"
+    "image": "/assets/cards/movie7-m19-straining-spirit-bomb-move.webp?v=950caf220551",
+    "downloadImage": "/assets/cards/downloads/movie7-m19-straining-spirit-bomb-move.webp?v=c2461c07317b"
   },
   {
     "id": "movie7-m20-super-android-13-s-physical-resistance",
@@ -116022,8 +116022,8 @@ export const catalog = [
     },
     "limitPerDeck": 1,
     "deckLimit": 1,
-    "image": "/assets/cards/scoring-zone-sz3-champion-drill.webp?v=673ce190c675",
-    "downloadImage": "/assets/cards/downloads/scoring-zone-sz3-champion-drill.webp?v=27866ca5e422"
+    "image": "/assets/cards/scoring-zone-sz3-champion-drill.webp?v=a5fefbab080c",
+    "downloadImage": "/assets/cards/downloads/scoring-zone-sz3-champion-drill.webp?v=c136b07d43b6"
   },
   {
     "id": "scoring-zone-sz4-champion-belt",

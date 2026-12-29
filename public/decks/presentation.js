@@ -127,10 +127,13 @@ export function deckList(deck,needsBacker=false){
   if(!list.childElementCount)list.append(element('p','','No cards yet.'));
   return list;
 }
+export function deckSummary(style,size,format){
+  return element('small','',[style, size+(size===1?' card':' cards'),format].filter(Boolean).join(' · '));
+}
 export function forumDeck(deck){
   const post=element('div','pd-post'),head=element('div','pd-intro');
   const info=element('div','pd-title');
-  info.append(element('strong','',deck.title),element('small','',deck.style+' · '+deck.card_count+' cards'));
+  info.append(element('strong','',deck.title),deckSummary(deck.style,deck.card_count,deck.format));
   head.append(mastery(deck),info,link('View deck',deckURL(deck.share_id)),portrait(deck));
   post.append(head,deckList(deck));
   return post;
