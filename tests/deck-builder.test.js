@@ -12,6 +12,8 @@ import {renderGatefoldDetail, renderPersonalityRules} from '../public/cards/gate
 import {decodeDeck,encodeDeck} from '../public/decks/deck-code.js';
 import {parseDeck} from '../public/game.js';
 import {characterHTML} from '../public/arena-character.js';
+import {prepareStartingPersonality} from '../public/arena-setup-rules.js';
+import {powerChart} from '../public/personality-power.js';
 import * as eligibility from '../public/decks/eligibility.js';
 import * as personalityIdentity from '../public/cards/personality-identity.js';
 import * as store from '../public/decks/store.js';
@@ -313,6 +315,8 @@ test('every complete Main Personality stack has alternate avatars that survive Q
    assert.equal(selected.hdPortrait, '/arena/portraits/hd/' + id + '.webp', name);
    const arena = parseDeck(store.exportDeck(restored));
    assert.equal(arena.avatarId, id, name);
+   prepareStartingPersonality(arena);
+   assert.deepEqual(powerChart(arena.personalities[0]), powerChart(stack[0]), name);
    const markup = characterHTML({...arena, level:3}, () => assert.fail('Unexpected card crop for ' + name), {hd:true});
    assert.ok(markup.includes(`src="${selected.hdPortrait}"`), name);
   }

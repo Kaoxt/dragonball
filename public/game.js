@@ -53,6 +53,11 @@ export function parseDeck(input, {backers = gtBackers} = {}) {
       Object.assign(entry,{pur:resolved.pur,powerLevels:resolved.powerLevels,maxStages:resolved.stages.length-1,
         rules:resolved.power.rules,gtPower:resolved.power,backerId:backing.id,backerTokui:input.tokui || '',
         image:backers.imageURL(value,backing,input.tokui)});
+    } else if (!entry.powerLevels) {
+      // Compact saved decks omit charts. Some promos carry their printed
+      // stages only in the catalog, so restore them before match setup.
+      const chart = powerChart(catalogById.get(entry.id));
+      if (chart) Object.assign(entry, {powerLevels:[...chart], maxStages:chart.length-1});
     }
     return entry;
   }), cards = expand(input.cards), mastery = input.mastery ? card(input.mastery) : null, sensei = input.sensei ? card(input.sensei) : null, senseiDeck = expand(input.senseiDeck || []);
